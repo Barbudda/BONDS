@@ -1,0 +1,9 @@
+* text=auto
+*.mjs text eol=lf
+*.md text eol=lf
+*.json text eol=lf
+*.py text eol=lf
+*.png binary
+*.jpg binary
+*.gif binary
+*.woff2 binary

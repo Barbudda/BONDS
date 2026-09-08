@@ -1,0 +1,15 @@
+# Dépendances
+node_modules/
+
+# Secrets (jamais versionnés — voir .env.example)
+.env
+.env.*
+!.env.example
+
+# Artefacts locaux
+.playwright-cli/
+tmp/
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini

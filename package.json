@@ -1,0 +1,24 @@
+{
+  "name": "bonds",
+  "version": "0.1.0",
+  "private": true,
+  "description": "BONDS — l'armurerie : bibliothèque personnelle de skills, agents et MCP pour Claude Code, avec veille intégrée.",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "manifest": "node scripts/build-manifest.mjs",
+    "doctor": "node scripts/doctor.mjs",
+    "equip": "node scripts/equip.mjs",
+    "audit": "node scripts/audit.mjs",
+    "veille": "node veille/run.mjs",
+    "import-second": "node scripts/import-second.mjs",
+    "install-skill": "node scripts/install-skill.mjs"
+  },
+  "dependencies": {
+    "fast-xml-parser": "^5.2.5",
+    "rss-parser": "^3.13.0",
+    "yaml": "^2.8.1"
+  }
+}

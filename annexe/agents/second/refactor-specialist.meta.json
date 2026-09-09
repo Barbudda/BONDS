@@ -1,0 +1,17 @@
+{
+  "source": "second:Second/.claude/agents/refactor-specialist.md",
+  "sourceType": "second",
+  "licence": null,
+  "langue": "fr",
+  "statut": "non-testé",
+  "runtime": "markdown",
+  "plateformes": [],
+  "tags": [
+    "second"
+  ],
+  "categories": [],
+  "resume_fr": "Spécialiste du refactoring. À utiliser pour réduire la dette, supprimer la duplication, clarifier des modules sans changer le comportement.",
+  "importe_le": "2026-09-09",
+  "derniere_verif": null,
+  "note": "résumé FR à rédiger"
+}

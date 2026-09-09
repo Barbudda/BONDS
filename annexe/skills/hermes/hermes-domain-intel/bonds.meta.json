@@ -1,0 +1,21 @@
+{
+  "source": "https://github.com/NousResearch/hermes-agent",
+  "sourceType": "github",
+  "licence": null,
+  "langue": "en",
+  "statut": "non-testé",
+  "runtime": "python-stdlib",
+  "plateformes": [
+    "linux",
+    "macos",
+    "windows"
+  ],
+  "tags": [
+    "hermes"
+  ],
+  "categories": [],
+  "resume_fr": "Passive domain reconnaissance using Python stdlib. Subdomain discovery, SSL certificate inspection, WHOIS lookups, DNS records, domain availability checks, and…",
+  "importe_le": "2026-09-09",
+  "derniere_verif": null,
+  "note": "résumé FR à rédiger ; repris de ~/.second/skills/hermes-domain-intel"
+}

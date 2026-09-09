@@ -1,0 +1,19 @@
+{
+  "source": "second:Second/packages/core/src/provision/workers.ts#database-expert",
+  "sourceType": "second",
+  "licence": null,
+  "langue": "fr",
+  "statut": "non-testé",
+  "runtime": "markdown",
+  "plateformes": [],
+  "tags": [
+    "second-workers"
+  ],
+  "categories": [
+    "saas-webapp"
+  ],
+  "resume_fr": "Expert base de données : modélisation, migrations, index, requêtes performantes et intégrité des données.",
+  "importe_le": "2026-09-09",
+  "derniere_verif": null,
+  "note": "worker Second (import TypeScript natif)"
+}

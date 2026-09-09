@@ -1,0 +1,26 @@
+{
+  "source": "https://github.com/NousResearch/hermes-agent",
+  "sourceType": "github",
+  "licence": "MIT",
+  "langue": "en",
+  "statut": "non-testé",
+  "runtime": "markdown",
+  "plateformes": [
+    "linux",
+    "macos",
+    "windows"
+  ],
+  "tags": [
+    "hermes",
+    "search",
+    "duckduckgo",
+    "web-search",
+    "free",
+    "fallback"
+  ],
+  "categories": [],
+  "resume_fr": "Free web search via DuckDuckGo — text, news, images, videos. No API key needed. Prefer the `ddgs` CLI when installed; use the Python DDGS library only after ve…",
+  "importe_le": "2026-09-09",
+  "derniere_verif": null,
+  "note": "résumé FR à rédiger ; repris de ~/.second/skills/hermes-duckduckgo-search"
+}

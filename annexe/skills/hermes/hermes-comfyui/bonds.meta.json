@@ -1,0 +1,31 @@
+{
+  "source": "https://github.com/NousResearch/hermes-agent",
+  "sourceType": "github",
+  "licence": "MIT",
+  "langue": "en",
+  "statut": "non-testé",
+  "runtime": "python-stdlib",
+  "plateformes": [
+    "macos",
+    "linux",
+    "windows"
+  ],
+  "tags": [
+    "hermes",
+    "comfyui",
+    "image-generation",
+    "stable-diffusion",
+    "flux",
+    "sd3",
+    "wan-video",
+    "hunyuan-video",
+    "creative",
+    "generative-ai",
+    "video-generation"
+  ],
+  "categories": [],
+  "resume_fr": "Generate images, video, and audio with ComfyUI — install, launch, manage nodes/models, run workflows with parameter injection. Uses the official comfy-cli for…",
+  "importe_le": "2026-09-09",
+  "derniere_verif": null,
+  "note": "résumé FR à rédiger ; repris de ~/.second/skills/hermes-comfyui"
+}

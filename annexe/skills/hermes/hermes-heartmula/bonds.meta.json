@@ -1,0 +1,29 @@
+{
+  "source": "https://github.com/NousResearch/hermes-agent",
+  "sourceType": "github",
+  "licence": null,
+  "langue": "en",
+  "statut": "non-testé",
+  "runtime": "markdown",
+  "plateformes": [
+    "linux",
+    "macos",
+    "windows"
+  ],
+  "tags": [
+    "hermes",
+    "music",
+    "audio",
+    "generation",
+    "ai",
+    "heartmula",
+    "heartcodec",
+    "lyrics",
+    "songs"
+  ],
+  "categories": [],
+  "resume_fr": "HeartMuLa: Suno-like song generation from lyrics + tags.",
+  "importe_le": "2026-09-09",
+  "derniere_verif": null,
+  "note": "résumé FR à rédiger ; repris de ~/.second/skills/hermes-heartmula"
+}

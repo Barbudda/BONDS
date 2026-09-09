@@ -1,0 +1,31 @@
+{
+  "source": "https://github.com/NousResearch/hermes-agent",
+  "sourceType": "github",
+  "licence": "MIT",
+  "langue": "en",
+  "statut": "incompatible",
+  "runtime": "markdown",
+  "plateformes": [
+    "macos",
+    "linux"
+  ],
+  "tags": [
+    "hermes",
+    "here.now",
+    "herenow",
+    "publish",
+    "deploy",
+    "hosting",
+    "static-site",
+    "web",
+    "share",
+    "URL",
+    "drive",
+    "storage"
+  ],
+  "categories": [],
+  "resume_fr": "Publish static sites to {slug}.here.now and store private files in cloud Drives for agent-to-agent handoff.",
+  "importe_le": "2026-09-09",
+  "derniere_verif": null,
+  "note": "résumé FR à rédiger ; repris de ~/.second/skills/hermes-here-now ; frontmatter platforms = [macos, linux] : Windows exclu ; origine amont : https://here.now"
+}

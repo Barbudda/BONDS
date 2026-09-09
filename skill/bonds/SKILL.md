@@ -1,0 +1,145 @@
+---
+name: bonds
+description: Pioche dans BONDS (l'armurerie de Hugo) — équiper un projet avec un loadout (skills, agents, MCP, CLAUDE.md), le mettre à jour, l'auditer « pas l'air fait par une IA », trier la veille, voir le statut. À utiliser dès qu'il est question d'équiper ou d'outiller un projet, de checklist pas-IA, de veille BONDS, de bonds-lock.json ou de /bonds.
+---
+
+# /bonds — l'armurerie
+
+BONDS est une bibliothèque personnelle de skills, agents et serveurs MCP. Les scripts sont
+déterministes (aucun appel IA) ; l'intelligence est dans cette session. Tout ce que tu écris ou
+affiches ici est en **français** ; les assets importés gardent leur langue.
+
+## Localiser BONDS
+
+Dans l'ordre, le premier qui existe :
+
+1. la variable d'environnement `BONDS_HOME` ;
+2. le fichier `~/.claude/skills/bonds/bonds.home.txt` (une ligne : le chemin, écrit par `install-skill`) ;
+3. `C:/Users/hugo8/OneDrive/Desktop/BONDS`.
+
+Vérifie que `<BONDS>/scripts/equip.mjs` existe avant toute commande. Ci-dessous `<BONDS>` désigne ce
+chemin et `<cwd>` le dossier du projet courant. Lance toujours les scripts avec `node "<BONDS>/scripts/…"`
+(chemins Windows entre guillemets).
+
+## Sous-commandes
+
+| Commande | Rôle |
+|---|---|
+| `/bonds equip [loadout]` | Analyse la stack, propose un loadout, installe après validation |
+| `/bonds update` | Compare `bonds-lock.json` au manifeste, propose puis applique le diff |
+| `/bonds audit` | Checklist bloquante pas-IA : script déterministe + vérifications en session |
+| `/bonds veille` | Trie les candidats de la veille par lots de 10 |
+| `/bonds status` | Ce qui est installé ici, ce qui est disponible dans BONDS |
+| `/bonds doctor` | Santé de BONDS (`npm run doctor`) |
+
+Sans argument, demande à Hugo laquelle il veut.
+
+## equip
+
+1. `node "<BONDS>/scripts/equip.mjs" "<cwd>" --dry-run` (ajoute `--loadout=<id>` si Hugo l'a précisé :
+   `base`, `vitrine-premium`, `saas-webapp`). Rien n'est écrit.
+2. Montre la proposition telle quelle : stack détectée, loadout et raison du choix, skills, agents
+   (plafond 5), serveurs MCP, template. Signale les notes du script (secrets `${VAR}` attendus, assets
+   `non-testé`).
+3. Demande à Hugo s'il valide, ou s'il veut un autre loadout / retirer un élément. S'il veut retirer un
+   élément, relance le dry-run avec le loadout voulu ; ne bricole pas les copies à la main.
+4. Sur validation explicite seulement : `node "<BONDS>/scripts/equip.mjs" "<cwd>" --yes` (mêmes options).
+   Le script n'écrit que dans `.claude/`, `.mcp.json` (`.bak` une seule fois), `CLAUDE.md` (bloc
+   `<!-- bonds:start -->` … `<!-- bonds:end -->`) et `bonds-lock.json`. Il n'écrase rien sans `--force`
+   et ne supprime jamais.
+5. Après l'installation, rappelle que **les serveurs MCP ne sont chargés qu'au prochain démarrage de
+   session** et que les secrets `${VAR}` doivent exister dans l'environnement.
+6. Si le loadout est `vitrine-premium` : propose une graine de `DESIGN.md` à partir d'un fichier de
+   `.claude/design-md/` (lis l'index, propose 2-3 références proches du ton voulu, demande à Hugo) ; la
+   direction se fait ensuite avec `taste-skill` en amont et Impeccable en aval.
+
+Si le script échoue (manifeste absent, loadout introuvable, cible sans marqueur de projet), affiche son
+message tel quel et propose la correction (`npm run manifest` dans BONDS, autre dossier, etc.).
+
+## update
+
+1. `node "<BONDS>/scripts/equip.mjs" "<cwd>" --update` : liste en français les assets modifiés dans
+   BONDS, les nouveaux du loadout, les retirés du core (copies conservées).
+2. Montre le diff à Hugo. Sur validation : `… --update --force` (écrase les copies modifiées, ajoute les
+   nouvelles, actualise le lock). Jamais de suppression : un asset retiré du core reste dans le projet
+   tant que Hugo ne l'enlève pas lui-même.
+
+## audit
+
+Deux temps. Ne saute jamais le second.
+
+1. **Déterministe** : `node "<BONDS>/scripts/audit.mjs" "<cwd>"` (ajoute `--json` si tu veux traiter la
+   sortie). Code de sortie 1 = au moins un BLOQUANT. Reproduis le rapport groupé par catégorie.
+2. **En session** : lis `<BONDS>/docs/PAS-IA.md` et parcours chaque item, en notant OK / BLOQUANT /
+   AVERTISSEMENT avec une preuve (fichier, capture, extrait) :
+   - **Visuel** : lance le projet et prends des captures desktop / tablette / mobile avec `playwright-cli`
+     (skill installé) ou le MCP Playwright ; cherche le hero à dégradé générique, le look shadcn par
+     défaut, l'absence de point focal, les états vides / erreur / chargement non dessinés. Si Impeccable
+     est installé dans le projet, lance `/audit` (et `/critique`) et intègre ses détecteurs.
+   - **Texte** : passe `hermes-humanizer` sur les textes visibles (README, pages, e-mails) ; vérifie que
+     les textes sont réels, pas des remplissages.
+   - **Code + git** : plausibilité de l'historique (`git log --oneline -30`) — commits granulaires, sujets
+     humains, pas de commit initial géant ; sur-abstraction, commentaires signature. Le trailer
+     `Co-Authored-By: Claude` est un AVERTISSEMENT tant que Hugo n'a pas confirmé la règle.
+   - **Perf / a11y** : Lighthouse via `chrome-devtools` si disponible (LCP < 2,5 s, CLS < 0,1, INP < 200 ms),
+     contraste AA, `prefers-reduced-motion`.
+3. Rends un **verdict en français** : tableau catégorie → constat → sévérité, puis la ligne finale.
+4. **Refuse de déclarer le projet « fini » tant qu'un BLOQUANT subsiste.** Si Hugo passe outre
+   explicitement, consigne la dérogation dans `<cwd>/bonds-lock.json`, tableau `derogations`, une entrée
+   `{ "critere": "<section>/<critère court>", "raison": "<ses mots>", "par": "Hugo", "le": "<ISO>" }`, et
+   dis-le dans le verdict. Sans dérogation écrite, le verdict reste « BLOQUÉ ».
+
+## veille
+
+Source : `<BONDS>/veille/candidats/*.json` avec `"statut": "nouveau"` (voir `<BONDS>/docs/VEILLE.md`).
+Traite par **lots de 10**, du plus récent au plus ancien.
+
+Pour chaque candidat du lot :
+
+1. Récupère le README avec WebFetch sur `url` ; en cas d'échec, `https://r.jina.ai/<url>`.
+2. Classe : `skill` | `mcp` | `agent` | `cli` | `design` | `plugin` | `inconnu` (corrige `kind` si besoin).
+3. Vérifie la compatibilité machine : Windows 11, `npx` uniquement (pas d'`uvx`/`pipx`/`bun`), Python
+   stdlib toléré, aucune dépendance native, licence lisible (SPDX ou texte).
+4. Écris un résumé d'**une phrase en français** (ce que ça fait, pour quel loadout ce serait utile).
+
+Présente le lot en tableau (titre, kind, étoiles, compatibilité, résumé, lien), puis demande à Hugo
+avec AskUserQuestion, **une question par candidat**, options : `admettre-core` / `admettre-annexe` /
+`rejeter` / `plus tard`.
+
+- **admettre-core** ou **admettre-annexe** : clone (`git clone --depth 1`) ou copie dans un dossier
+  temporaire du scratchpad, puis copie l'asset à sa place : skill → `core/skills/<nom>/` ou
+  `annexe/skills/autres/<nom>/` ; agent → `core/agents/<nom>.md` ou `annexe/agents/autres/<nom>.md` ;
+  MCP → entrée dans `core/mcp/servers.json` (env en `${VAR}` uniquement, bloc `bonds`) ; design →
+  `core/design-md/<slug>.md`. Écris le sidecar (`bonds.meta.json` pour un skill, `<nom>.meta.json` pour
+  un agent ou un design-md) avec `source`, `sourceType`, `licence`, `langue`, `statut: "non-testé"`,
+  `runtime`, `plateformes`, `tags`, `categories`, `resume_fr`, `importe_le`. Passe le candidat en
+  `"statut": "admis"` puis lance `npm run manifest` dans BONDS et vérifie qu'il passe. Le core reste
+  petit (30-40 assets) : en cas de doute, annexe.
+- **rejeter** : ajoute `id` et `url` à `<BONDS>/veille/rejets.json`, passe le candidat en
+  `"statut": "rejeté"`. Ne supprime aucun fichier.
+- **plus tard** : ne touche à rien.
+
+Après chaque lot, demande si Hugo veut continuer. Ne clone jamais sans sa réponse.
+
+## status
+
+1. Si `<cwd>/bonds-lock.json` existe : loadout, date d'équipement, commit BONDS, liste des assets par
+   type, dérogations. Sinon dis que le projet n'est pas équipé et propose `equip`.
+2. Lis `<BONDS>/bonds.manifest.json` : `compte.core` / `compte.annexe`, date de génération, et compte
+   les candidats de veille `nouveau`. Compare les hashes du lock au manifeste et signale s'il y a des
+   mises à jour (`update`).
+
+## doctor
+
+`npm run doctor` dans `<BONDS>` ; reproduis la sortie et propose les corrections (jamais d'édition du
+manifeste à la main : `npm run manifest`).
+
+## Règles
+
+- **Rien ne s'installe sans validation** : toujours `--dry-run` puis question à Hugo, puis `--yes`.
+- **Petits lots séquentiels** d'appels d'outils ; préférer le Bash tool à PowerShell ; chemins entre
+  guillemets. Pas de rafales parallèles : elles se télescopent sur cette machine.
+- **Français** pour tout ce que tu écris (verdicts, résumés, sidecars). Les assets restent tels quels.
+- Jamais de secret en clair : `.mcp.json` ne contient que des `${VAR}` ; ne lis ni n'affiche `.env`.
+- Ne modifie jamais `bonds.manifest.json` à la main, ne supprime rien dans `annexe/`, pas de `git push`.
+- Un projet avec un BLOQUANT n'est pas fini. Point.

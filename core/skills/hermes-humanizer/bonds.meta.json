@@ -1,0 +1,30 @@
+{
+  "source": "https://github.com/NousResearch/hermes-agent",
+  "sourceType": "github",
+  "licence": "MIT",
+  "langue": "en",
+  "statut": "non-testé",
+  "runtime": "markdown",
+  "plateformes": [
+    "linux",
+    "macos",
+    "windows"
+  ],
+  "tags": [
+    "hermes",
+    "writing",
+    "editing",
+    "humanize",
+    "anti-ai-slop",
+    "voice",
+    "prose",
+    "text"
+  ],
+  "categories": [
+    "base"
+  ],
+  "resume_fr": "Réécrit un texte pour supprimer les tics d'écriture IA et lui rendre une voix humaine et précise.",
+  "importe_le": "2026-09-09",
+  "derniere_verif": null,
+  "note": "repris de ~/.second/skills/hermes-humanizer ; origine amont : https://github.com/blader/humanizer"
+}

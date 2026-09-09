@@ -1,0 +1,26 @@
+{
+  "source": "https://github.com/NousResearch/hermes-agent",
+  "sourceType": "github",
+  "licence": "MIT",
+  "langue": "en",
+  "statut": "non-testé",
+  "runtime": "python-stdlib",
+  "plateformes": [
+    "linux",
+    "macos",
+    "windows"
+  ],
+  "tags": [
+    "hermes",
+    "Canvas",
+    "LMS",
+    "Education",
+    "Courses",
+    "Assignments"
+  ],
+  "categories": [],
+  "resume_fr": "Canvas LMS integration — fetch enrolled courses and assignments using API token authentication.",
+  "importe_le": "2026-09-09",
+  "derniere_verif": null,
+  "note": "résumé FR à rédiger ; repris de ~/.second/skills/hermes-canvas"
+}

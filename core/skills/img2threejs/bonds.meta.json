@@ -1,0 +1,28 @@
+{
+  "source": "https://github.com/img2threejs/img2threejs",
+  "sourceType": "github",
+  "licence": "Apache-2.0",
+  "langue": "en",
+  "statut": "vérifié",
+  "runtime": "python-stdlib",
+  "plateformes": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "tags": [
+    "threejs",
+    "3d",
+    "image-to-3d",
+    "python",
+    "procedural",
+    "webgl"
+  ],
+  "categories": [
+    "vitrine-premium"
+  ],
+  "resume_fr": "Transforme une image de référence (objet ou personnage) en modèle Three.js procédural généré par étapes et validé par des gates qualité, avec des scripts Python stdlib pour l'analyse, la spec et la validation.",
+  "importe_le": "2026-09-08",
+  "derniere_verif": "2026-09-08",
+  "note": "Clone --depth 1 (commit 6e60b5e, v2.0.0) directement dans core/skills/img2threejs, dossier .git supprimé ; SKILL.md à la racine. Smoke test Windows OK avec `py -3` (Python 3.10.11) : `forge/next.py --help`, `forge/state.py --help`, `forge/stage2_spec/validate_sculpt_spec.py --help` et une vraie invocation `forge/stage1_intake/probe_image.py <png>` qui renvoie le JSON attendu ; stdlib uniquement (forge/requirements.txt vide). Installation upstream : cloner le dépôt puis le lier dans ~/.claude/skills/img2threejs (ici : copie). Le harnais optionnel `npx github:img2threejs/img2 install` et les plugins (CS2, animated-character) ne sont pas installés ; integrations/ (vision, glb_character_pipeline) demandent uv/pyproject et restent hors périmètre stdlib."
+}

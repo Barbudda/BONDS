@@ -1,0 +1,27 @@
+{
+  "source": "https://github.com/bergside/awesome-design-skills/tree/main/skills/refined",
+  "sourceType": "github",
+  "licence": "MIT",
+  "langue": "en",
+  "statut": "non-testé",
+  "runtime": "markdown",
+  "plateformes": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "tags": [
+    "design-system",
+    "design-skill",
+    "typeui",
+    "refined",
+    "minimal"
+  ],
+  "categories": [
+    "vitrine-premium"
+  ],
+  "resume_fr": "Style minimal moderne soigneusement curaté : serif élégante, palettes sobres et sophistiquées, pour des sites vitrine qui respirent le raffinement.",
+  "importe_le": "2026-09-08",
+  "derniere_verif": null,
+  "note": "Dossier upstream skills/refined/ (SKILL.md + DESIGN.md, généré par typeui.sh) copié tel quel (commit f631a09). Installation upstream : npx typeui.sh pull refined. Frontmatter name: refined conservé."
+}

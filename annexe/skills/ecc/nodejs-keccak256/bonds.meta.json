@@ -1,0 +1,17 @@
+{
+  "source": "https://github.com/affaan-m/ECC",
+  "sourceType": "github",
+  "licence": null,
+  "langue": "en",
+  "statut": "non-testé",
+  "runtime": "markdown",
+  "plateformes": [],
+  "tags": [
+    "ecc"
+  ],
+  "categories": [],
+  "resume_fr": "Prevent Ethereum hashing bugs in JavaScript and TypeScript. Node's sha3-256 is NIST SHA3, not Ethereum Keccak-256, and silently breaks selectors, signatures, s…",
+  "importe_le": "2026-09-09",
+  "derniere_verif": null,
+  "note": "résumé FR à rédiger"
+}

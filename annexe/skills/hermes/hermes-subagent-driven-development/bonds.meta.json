@@ -1,0 +1,26 @@
+{
+  "source": "https://github.com/NousResearch/hermes-agent",
+  "sourceType": "github",
+  "licence": "MIT",
+  "langue": "en",
+  "statut": "non-testé",
+  "runtime": "markdown",
+  "plateformes": [
+    "linux",
+    "macos",
+    "windows"
+  ],
+  "tags": [
+    "hermes",
+    "delegation",
+    "subagent",
+    "implementation",
+    "workflow",
+    "parallel"
+  ],
+  "categories": [],
+  "resume_fr": "Execute plans via delegate_task subagents (2-stage review).",
+  "importe_le": "2026-09-09",
+  "derniere_verif": null,
+  "note": "résumé FR à rédiger ; repris de ~/.second/skills/hermes-subagent-driven-development"
+}

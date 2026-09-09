@@ -1,0 +1,29 @@
+{
+  "source": "https://github.com/NousResearch/hermes-agent",
+  "sourceType": "github",
+  "licence": "MIT",
+  "langue": "en",
+  "statut": "incompatible",
+  "runtime": "markdown",
+  "plateformes": [
+    "linux",
+    "macos"
+  ],
+  "tags": [
+    "hermes",
+    "Abliteration",
+    "Uncensoring",
+    "Refusal-Removal",
+    "LLM",
+    "Weight-Projection",
+    "SVD",
+    "Mechanistic-Interpretability",
+    "HuggingFace",
+    "Model-Surgery"
+  ],
+  "categories": [],
+  "resume_fr": "OBLITERATUS: abliterate LLM refusals (diff-in-means).",
+  "importe_le": "2026-09-09",
+  "derniere_verif": null,
+  "note": "résumé FR à rédiger ; repris de ~/.second/skills/hermes-obliteratus ; frontmatter platforms = [linux, macos] : Windows exclu"
+}

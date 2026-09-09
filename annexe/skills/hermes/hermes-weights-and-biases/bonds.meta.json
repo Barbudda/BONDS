@@ -1,0 +1,32 @@
+{
+  "source": "https://github.com/NousResearch/hermes-agent",
+  "sourceType": "github",
+  "licence": "MIT",
+  "langue": "en",
+  "statut": "non-testé",
+  "runtime": "markdown",
+  "plateformes": [
+    "linux",
+    "macos",
+    "windows"
+  ],
+  "tags": [
+    "hermes",
+    "MLOps",
+    "Weights And Biases",
+    "WandB",
+    "Experiment Tracking",
+    "Hyperparameter Tuning",
+    "Model Registry",
+    "Collaboration",
+    "Real-Time Visualization",
+    "PyTorch",
+    "TensorFlow",
+    "HuggingFace"
+  ],
+  "categories": [],
+  "resume_fr": "W&B: log ML experiments, sweeps, model registry, dashboards.",
+  "importe_le": "2026-09-09",
+  "derniere_verif": null,
+  "note": "résumé FR à rédiger ; repris de ~/.second/skills/hermes-weights-and-biases"
+}

@@ -1,0 +1,24 @@
+{
+  "source": "https://github.com/NousResearch/hermes-agent",
+  "sourceType": "github",
+  "licence": "MIT",
+  "langue": "en",
+  "statut": "incompatible",
+  "runtime": "markdown",
+  "plateformes": [
+    "linux",
+    "macos"
+  ],
+  "tags": [
+    "hermes",
+    "Coding-Agent",
+    "OpenHands",
+    "Model-Agnostic",
+    "LiteLLM"
+  ],
+  "categories": [],
+  "resume_fr": "Delegate coding to OpenHands CLI (model-agnostic, LiteLLM).",
+  "importe_le": "2026-09-09",
+  "derniere_verif": null,
+  "note": "résumé FR à rédiger ; repris de ~/.second/skills/hermes-openhands ; frontmatter platforms = [linux, macos] : Windows exclu"
+}

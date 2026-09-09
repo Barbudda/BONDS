@@ -1,0 +1,30 @@
+{
+  "source": "https://github.com/NousResearch/hermes-agent",
+  "sourceType": "github",
+  "licence": "MIT",
+  "langue": "en",
+  "statut": "incompatible",
+  "runtime": "markdown",
+  "plateformes": [
+    "linux",
+    "macos"
+  ],
+  "tags": [
+    "hermes",
+    "Evaluation",
+    "LM Evaluation Harness",
+    "Benchmarking",
+    "MMLU",
+    "HumanEval",
+    "GSM8K",
+    "EleutherAI",
+    "Model Quality",
+    "Academic Benchmarks",
+    "Industry Standard"
+  ],
+  "categories": [],
+  "resume_fr": "lm-eval-harness: benchmark LLMs (MMLU, GSM8K, etc.).",
+  "importe_le": "2026-09-09",
+  "derniere_verif": null,
+  "note": "résumé FR à rédiger ; repris de ~/.second/skills/hermes-lm-evaluation-harness ; frontmatter platforms = [linux, macos] : Windows exclu"
+}

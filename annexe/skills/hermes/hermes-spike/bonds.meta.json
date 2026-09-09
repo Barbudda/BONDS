@@ -1,0 +1,31 @@
+{
+  "source": "https://github.com/NousResearch/hermes-agent",
+  "sourceType": "github",
+  "licence": "MIT",
+  "langue": "en",
+  "statut": "non-testé",
+  "runtime": "markdown",
+  "plateformes": [
+    "linux",
+    "macos",
+    "windows"
+  ],
+  "tags": [
+    "hermes",
+    "spike",
+    "prototype",
+    "experiment",
+    "feasibility",
+    "throwaway",
+    "exploration",
+    "research",
+    "planning",
+    "mvp",
+    "proof-of-concept"
+  ],
+  "categories": [],
+  "resume_fr": "Throwaway experiments to validate an idea before build.",
+  "importe_le": "2026-09-09",
+  "derniere_verif": null,
+  "note": "résumé FR à rédiger ; repris de ~/.second/skills/hermes-spike"
+}

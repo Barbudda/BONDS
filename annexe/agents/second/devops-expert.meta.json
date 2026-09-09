@@ -1,0 +1,17 @@
+{
+  "source": "second:Second/packages/core/src/provision/workers.ts#devops-expert",
+  "sourceType": "second",
+  "licence": null,
+  "langue": "fr",
+  "statut": "non-testé",
+  "runtime": "markdown",
+  "plateformes": [],
+  "tags": [
+    "second-workers"
+  ],
+  "categories": [],
+  "resume_fr": "Expert build, packaging, CI/CD, release. À utiliser pour les pipelines, le packaging et le démarrage.",
+  "importe_le": "2026-09-09",
+  "derniere_verif": null,
+  "note": "résumé FR à rédiger ; worker Second (import TypeScript natif)"
+}

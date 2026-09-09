@@ -1,0 +1,34 @@
+{
+  "source": "https://github.com/NousResearch/hermes-agent",
+  "sourceType": "github",
+  "licence": "MIT",
+  "langue": "en",
+  "statut": "incompatible",
+  "runtime": "markdown",
+  "plateformes": [
+    "linux",
+    "macos"
+  ],
+  "tags": [
+    "hermes",
+    "Research",
+    "Paper Writing",
+    "Experiments",
+    "ML",
+    "AI",
+    "NeurIPS",
+    "ICML",
+    "ICLR",
+    "ACL",
+    "AAAI",
+    "COLM",
+    "LaTeX",
+    "Citations",
+    "Statistical Analysis"
+  ],
+  "categories": [],
+  "resume_fr": "Write ML papers for NeurIPS/ICML/ICLR: design→submit.",
+  "importe_le": "2026-09-09",
+  "derniere_verif": null,
+  "note": "résumé FR à rédiger ; repris de ~/.second/skills/hermes-research-paper-writing ; frontmatter platforms = [linux, macos] : Windows exclu"
+}

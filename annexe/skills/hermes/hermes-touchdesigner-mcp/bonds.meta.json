@@ -1,0 +1,31 @@
+{
+  "source": "https://github.com/NousResearch/hermes-agent",
+  "sourceType": "github",
+  "licence": "MIT",
+  "langue": "en",
+  "statut": "non-testé",
+  "runtime": "markdown",
+  "plateformes": [
+    "linux",
+    "macos",
+    "windows"
+  ],
+  "tags": [
+    "hermes",
+    "TouchDesigner",
+    "MCP",
+    "twozero",
+    "creative-coding",
+    "real-time-visuals",
+    "generative-art",
+    "audio-reactive",
+    "VJ",
+    "installation",
+    "GLSL"
+  ],
+  "categories": [],
+  "resume_fr": "Control a running TouchDesigner instance via twozero MCP — create operators, set parameters, wire connections, execute Python, build real-time visuals. 36 nati…",
+  "importe_le": "2026-09-09",
+  "derniere_verif": null,
+  "note": "résumé FR à rédiger ; repris de ~/.second/skills/hermes-touchdesigner-mcp"
+}

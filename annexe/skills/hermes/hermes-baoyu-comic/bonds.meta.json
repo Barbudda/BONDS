@@ -1,0 +1,25 @@
+{
+  "source": "https://github.com/NousResearch/hermes-agent",
+  "sourceType": "github",
+  "licence": "MIT",
+  "langue": "en",
+  "statut": "non-testé",
+  "runtime": "markdown",
+  "plateformes": [
+    "linux",
+    "macos",
+    "windows"
+  ],
+  "tags": [
+    "hermes",
+    "comic",
+    "knowledge-comic",
+    "creative",
+    "image-generation"
+  ],
+  "categories": [],
+  "resume_fr": "Knowledge comics (知识漫画): educational, biography, tutorial.",
+  "importe_le": "2026-09-09",
+  "derniere_verif": null,
+  "note": "résumé FR à rédiger ; repris de ~/.second/skills/hermes-baoyu-comic ; origine amont : https://github.com/JimLiu/baoyu-skills#baoyu-comic"
+}

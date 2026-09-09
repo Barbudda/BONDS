@@ -1,0 +1,26 @@
+{
+  "source": "https://github.com/NousResearch/hermes-agent",
+  "sourceType": "github",
+  "licence": "MIT",
+  "langue": "en",
+  "statut": "non-testé",
+  "runtime": "markdown",
+  "plateformes": [
+    "linux",
+    "macos",
+    "windows"
+  ],
+  "tags": [
+    "hermes",
+    "skills",
+    "authoring",
+    "hermes-agent",
+    "conventions",
+    "skill-md"
+  ],
+  "categories": [],
+  "resume_fr": "Author in-repo SKILL.md: frontmatter, validator, structure.",
+  "importe_le": "2026-09-09",
+  "derniere_verif": null,
+  "note": "résumé FR à rédiger ; repris de ~/.second/skills/hermes-hermes-agent-skill-authoring"
+}

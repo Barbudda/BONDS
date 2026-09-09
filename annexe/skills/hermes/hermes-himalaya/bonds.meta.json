@@ -1,0 +1,26 @@
+{
+  "source": "https://github.com/NousResearch/hermes-agent",
+  "sourceType": "github",
+  "licence": "MIT",
+  "langue": "en",
+  "statut": "non-testé",
+  "runtime": "markdown",
+  "plateformes": [
+    "linux",
+    "macos",
+    "windows"
+  ],
+  "tags": [
+    "hermes",
+    "Email",
+    "IMAP",
+    "SMTP",
+    "CLI",
+    "Communication"
+  ],
+  "categories": [],
+  "resume_fr": "Himalaya CLI: IMAP/SMTP email from terminal.",
+  "importe_le": "2026-09-09",
+  "derniere_verif": null,
+  "note": "résumé FR à rédiger ; repris de ~/.second/skills/hermes-himalaya ; origine amont : https://github.com/pimalaya/himalaya"
+}

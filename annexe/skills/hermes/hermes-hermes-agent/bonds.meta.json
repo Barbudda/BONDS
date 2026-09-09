@@ -1,0 +1,28 @@
+{
+  "source": "https://github.com/NousResearch/hermes-agent",
+  "sourceType": "github",
+  "licence": "MIT",
+  "langue": "en",
+  "statut": "non-testé",
+  "runtime": "markdown",
+  "plateformes": [
+    "linux",
+    "macos",
+    "windows"
+  ],
+  "tags": [
+    "hermes",
+    "setup",
+    "configuration",
+    "multi-agent",
+    "spawning",
+    "cli",
+    "gateway",
+    "development"
+  ],
+  "categories": [],
+  "resume_fr": "Configure, extend, or contribute to Hermes Agent.",
+  "importe_le": "2026-09-09",
+  "derniere_verif": null,
+  "note": "résumé FR à rédiger ; repris de ~/.second/skills/hermes-hermes-agent ; origine amont : https://github.com/NousResearch/hermes-agent"
+}

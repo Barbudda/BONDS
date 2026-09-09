@@ -1,0 +1,28 @@
+{
+  "source": "https://github.com/NousResearch/hermes-agent",
+  "sourceType": "github",
+  "licence": "MIT",
+  "langue": "en",
+  "statut": "vérifié",
+  "runtime": "markdown",
+  "plateformes": [
+    "linux",
+    "macos",
+    "windows"
+  ],
+  "tags": [
+    "hermes",
+    "design",
+    "css",
+    "html",
+    "ui",
+    "web-development",
+    "design-systems",
+    "templates"
+  ],
+  "categories": [],
+  "resume_fr": "54 real design systems (Stripe, Linear, Vercel) as HTML/CSS.",
+  "importe_le": "2026-09-09",
+  "derniere_verif": "2026-09-09",
+  "note": "résumé FR à rédiger ; repris de ~/.second/skills/hermes-popular-web-designs ; utilisé dans 3 projets voisins"
+}

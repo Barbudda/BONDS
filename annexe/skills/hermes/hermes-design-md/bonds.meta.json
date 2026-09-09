@@ -1,0 +1,30 @@
+{
+  "source": "https://github.com/NousResearch/hermes-agent",
+  "sourceType": "github",
+  "licence": "MIT",
+  "langue": "en",
+  "statut": "vérifié",
+  "runtime": "markdown",
+  "plateformes": [
+    "linux",
+    "macos",
+    "windows"
+  ],
+  "tags": [
+    "hermes",
+    "design",
+    "design-system",
+    "tokens",
+    "ui",
+    "accessibility",
+    "wcag",
+    "tailwind",
+    "dtcg",
+    "google"
+  ],
+  "categories": [],
+  "resume_fr": "Author/validate/export Google's DESIGN.md token spec files.",
+  "importe_le": "2026-09-09",
+  "derniere_verif": "2026-09-09",
+  "note": "résumé FR à rédiger ; repris de ~/.second/skills/hermes-design-md ; utilisé dans 2 projets voisins"
+}

@@ -1,0 +1,17 @@
+{
+  "source": "second:Second/packages/core/src/provision/workers.ts#rust-tauri-expert",
+  "sourceType": "second",
+  "licence": null,
+  "langue": "fr",
+  "statut": "non-testé",
+  "runtime": "markdown",
+  "plateformes": [],
+  "tags": [
+    "second-workers"
+  ],
+  "categories": [],
+  "resume_fr": "Expert Rust et Tauri. À utiliser pour le code natif, les commandes Tauri, le bridge TS↔Rust, la sécurité IPC et les performances.",
+  "importe_le": "2026-09-09",
+  "derniere_verif": null,
+  "note": "résumé FR à rédiger ; worker Second (import TypeScript natif)"
+}

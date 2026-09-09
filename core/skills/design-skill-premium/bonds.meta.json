@@ -1,0 +1,28 @@
+{
+  "source": "https://github.com/bergside/awesome-design-skills/tree/main/skills/premium",
+  "sourceType": "github",
+  "licence": "MIT",
+  "langue": "en",
+  "statut": "non-testé",
+  "runtime": "markdown",
+  "plateformes": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "tags": [
+    "design-system",
+    "design-skill",
+    "typeui",
+    "premium",
+    "apple"
+  ],
+  "categories": [
+    "vitrine-premium",
+    "saas-webapp"
+  ],
+  "resume_fr": "Esthétique premium inspirée d'Apple : espacements précis, typographie moderne (Inter), langage visuel raffiné et poli, règles Do/Don't et gates qualité pour un rendu haut de gamme.",
+  "importe_le": "2026-09-08",
+  "derniere_verif": null,
+  "note": "Dossier upstream skills/premium/ (SKILL.md + DESIGN.md, généré par typeui.sh) copié tel quel (commit f631a09). Installation upstream : npx typeui.sh pull premium. Frontmatter name: premium conservé."
+}

@@ -1,0 +1,27 @@
+{
+  "source": "https://github.com/NousResearch/hermes-agent",
+  "sourceType": "github",
+  "licence": "MIT",
+  "langue": "en",
+  "statut": "non-testé",
+  "runtime": "markdown",
+  "plateformes": [
+    "linux",
+    "macos",
+    "windows"
+  ],
+  "tags": [
+    "hermes",
+    "jupyter",
+    "notebook",
+    "repl",
+    "data-science",
+    "exploration",
+    "iterative"
+  ],
+  "categories": [],
+  "resume_fr": "Iterative Python via live Jupyter kernel (hamelnb).",
+  "importe_le": "2026-09-09",
+  "derniere_verif": null,
+  "note": "résumé FR à rédiger ; repris de ~/.second/skills/hermes-jupyter-live-kernel"
+}

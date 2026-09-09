@@ -1,0 +1,17 @@
+{
+  "source": "second:Second/packages/core/src/provision/workers.ts#retrospective-agent",
+  "sourceType": "second",
+  "licence": null,
+  "langue": "fr",
+  "statut": "non-testé",
+  "runtime": "markdown",
+  "plateformes": [],
+  "tags": [
+    "second-workers"
+  ],
+  "categories": [],
+  "resume_fr": "Agent de rétrospective. À utiliser en fin de session ou après une série de tâches pour analyser ce qui a marché/échoué et en tirer des leçons.",
+  "importe_le": "2026-09-09",
+  "derniere_verif": null,
+  "note": "résumé FR à rédiger ; worker Second (import TypeScript natif)"
+}

@@ -1,0 +1,33 @@
+{
+  "source": "https://github.com/NousResearch/hermes-agent",
+  "sourceType": "github",
+  "licence": "MIT",
+  "langue": "en",
+  "statut": "non-testé",
+  "runtime": "python-stdlib",
+  "plateformes": [
+    "linux",
+    "macos",
+    "windows"
+  ],
+  "tags": [
+    "hermes",
+    "maps",
+    "geocoding",
+    "places",
+    "routing",
+    "distance",
+    "directions",
+    "nearby",
+    "location",
+    "openstreetmap",
+    "nominatim",
+    "overpass",
+    "osrm"
+  ],
+  "categories": [],
+  "resume_fr": "Geocode, POIs, routes, timezones via OpenStreetMap/OSRM.",
+  "importe_le": "2026-09-09",
+  "derniere_verif": null,
+  "note": "résumé FR à rédiger ; repris de ~/.second/skills/hermes-maps"
+}

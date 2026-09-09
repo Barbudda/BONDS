@@ -1,0 +1,79 @@
+<!-- bonds:start -->
+# CLAUDE.md — {{PROJECT_NAME}}
+
+> Équipé par BONDS le {{DATE}} — loadout `{{LOADOUT}}`.
+> **Ne pas éditer entre les balises `bonds:start` / `bonds:end`** : ce bloc est régénéré par
+> `/bonds update`. Écrire les règles propres au projet au-dessus ou en dessous du bloc.
+> Ce qui est installé ici (source, hash, date) est tracé dans `bonds-lock.json`.
+
+## Règles d'or (à appliquer systématiquement)
+
+1. **Docs fraîches d'abord** : avant de coder contre une API ou une lib externe, consulte
+   **context7** — la mémoire d'entraînement peut être périmée.
+2. **Comprendre avant de modifier** : `git status` / `git diff` (MCP git) pour voir l'état réel
+   avant toute modification.
+3. **Mémoire des décisions** : consigne les décisions importantes via **memory** ; pour les
+   décisions structurantes, écris un ADR dans `docs/adr/`.
+4. **Vérifier l'UI** : après un changement d'interface, ouvre la page (playwright-cli ou MCP
+   playwright), prends une capture, rejoue le parcours. Jamais de « ça devrait marcher ».
+5. **Raisonnement structuré** : pour une tâche complexe, **sequential-thinking** avant d'agir.
+6. **Agents pour le complexe** : délègue aux agents de `.claude/agents/` (revue sécurité avant un
+   changement sensible, QA avant de déclarer fini).
+7. **Plan bref puis exécution** : grosse modif → plan court (`writing-plans`), validation,
+   puis `executing-plans`. Pas de plan de dix pages.
+8. **Tester puis documenter** : après modification → typecheck + tests, puis mise à jour de la
+   doc concernée (`verification-before-completion`).
+9. **Autonomie sur le réversible** : avance seul quand l'action est réversible. Ne sois pas
+   excessivement prudent ; privilégie la productivité.
+
+## Garde-fous (demander validation avant)
+
+- `rm -rf`, `git reset --hard`, `git clean -fd`, suppression de fichiers importants.
+- `git push`, merge de PR.
+- `drop`, `truncate`, migration ou écriture sur une **base de production**.
+- Tout **achat, paiement, inscription, action juridique**.
+- Publication d'un **secret** : les clés vivent dans `.env` (git-ignoré), jamais dans le code,
+  jamais dans un commit, jamais dans un message.
+- Toute action **irréversible** → confirmer d'abord.
+
+## Méthode machine
+
+- **Petits lots séquentiels** : sur cette machine, les longues rafales d'appels d'outils en
+  parallèle (surtout PowerShell) se télescopent et s'annulent. Faire, vérifier, continuer.
+- **Windows 11 + OneDrive** : pas de dépendance native (node-gyp casse), pas de symlink, chemins
+  Windows toujours entre guillemets. Préférer le Bash tool aux commandes PowerShell.
+- **`npx` uniquement** (pas d'`uvx`, `pipx`, `bun`). Python 3 présent, **stdlib seulement**
+  (pas de `pip`).
+
+## Convention française
+
+- Commentaires **en français**, denses et utiles : ils expliquent le pourquoi, pas le quoi.
+- Messages de commit **en français** : un sujet par commit, corps qui explique la raison.
+- Identifiants de code en anglais (convention de l'écosystème) ; textes d'interface dans la
+  langue du produit.
+
+## Pas-IA (résumé) — checklist complète : `/bonds audit`
+
+Le projet n'est pas « fini » tant qu'un critère **BLOQUANT** échoue, sauf dérogation explicite
+d'Hugo consignée dans `bonds-lock.json` (`derogations`).
+
+- **Visuel** : zéro Lorem Ipsum ; pas de hero à dégradé générique ni de look shadcn par défaut ;
+  un seul point focal par écran ; états vide / erreur / chargement designés.
+- **Texte** : passe `hermes-humanizer` sur tout texte visible ; aucun tic d'IA (FR/EN) de la
+  liste de `scripts/audit.mjs` ; contenu réel, jamais de « Titre ici ».
+- **Code + git** : pas de commentaire signature IA, pas de sur-abstraction, README sans emojis,
+  commits granulaires et crédibles.
+- **Perf / a11y** : LCP < 2,5 s, CLS < 0,1, INP < 200 ms, contraste AA, `prefers-reduced-motion`
+  respecté.
+
+## Arsenal installé
+
+### Skills (`.claude/skills/`)
+{{SKILLS_LIST}}
+
+### Agents (`.claude/agents/`)
+{{AGENTS_LIST}}
+
+### MCP (`.mcp.json`)
+{{MCP_LIST}}
+<!-- bonds:end -->

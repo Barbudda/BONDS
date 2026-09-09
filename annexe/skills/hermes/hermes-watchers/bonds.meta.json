@@ -1,0 +1,27 @@
+{
+  "source": "https://github.com/NousResearch/hermes-agent",
+  "sourceType": "github",
+  "licence": "MIT",
+  "langue": "en",
+  "statut": "incompatible",
+  "runtime": "python-stdlib",
+  "plateformes": [
+    "linux",
+    "macos"
+  ],
+  "tags": [
+    "hermes",
+    "cron",
+    "polling",
+    "rss",
+    "github",
+    "http",
+    "automation",
+    "monitoring"
+  ],
+  "categories": [],
+  "resume_fr": "Poll RSS, JSON APIs, and GitHub with watermark dedup.",
+  "importe_le": "2026-09-09",
+  "derniere_verif": null,
+  "note": "résumé FR à rédiger ; repris de ~/.second/skills/hermes-watchers ; frontmatter platforms = [linux, macos] : Windows exclu"
+}

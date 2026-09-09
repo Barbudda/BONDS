@@ -1,0 +1,19 @@
+{
+  "source": "second:Second/packages/core/src/provision/workers.ts#security-expert",
+  "sourceType": "second",
+  "licence": null,
+  "langue": "fr",
+  "statut": "vérifié",
+  "runtime": "markdown",
+  "plateformes": [],
+  "tags": [
+    "second-workers"
+  ],
+  "categories": [
+    "saas-webapp"
+  ],
+  "resume_fr": "Expert sécurité : authentification, autorisation, secrets, injections, OWASP et revue des surfaces d'attaque.",
+  "importe_le": "2026-09-09",
+  "derniere_verif": "2026-09-09",
+  "note": "worker Second (import TypeScript natif) ; utilisé dans 3 projets voisins"
+}

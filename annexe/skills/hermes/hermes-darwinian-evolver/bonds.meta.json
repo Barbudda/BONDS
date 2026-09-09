@@ -1,0 +1,24 @@
+{
+  "source": "https://github.com/NousResearch/hermes-agent",
+  "sourceType": "github",
+  "licence": "MIT",
+  "langue": "en",
+  "statut": "incompatible",
+  "runtime": "python-stdlib",
+  "plateformes": [
+    "linux",
+    "macos"
+  ],
+  "tags": [
+    "hermes",
+    "evolution",
+    "optimization",
+    "prompt-engineering",
+    "research"
+  ],
+  "categories": [],
+  "resume_fr": "Evolve prompts/regex/SQL/code with Imbue's evolution loop.",
+  "importe_le": "2026-09-09",
+  "derniere_verif": null,
+  "note": "résumé FR à rédiger ; repris de ~/.second/skills/hermes-darwinian-evolver ; frontmatter platforms = [linux, macos] : Windows exclu"
+}

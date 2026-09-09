@@ -1,0 +1,26 @@
+{
+  "source": "https://github.com/NousResearch/hermes-agent",
+  "sourceType": "github",
+  "licence": "MIT",
+  "langue": "en",
+  "statut": "non-testé",
+  "runtime": "markdown",
+  "plateformes": [
+    "linux",
+    "macos",
+    "windows"
+  ],
+  "tags": [
+    "hermes",
+    "GitHub",
+    "Issues",
+    "Project-Management",
+    "Bug-Tracking",
+    "Triage"
+  ],
+  "categories": [],
+  "resume_fr": "Create, triage, label, assign GitHub issues via gh or REST.",
+  "importe_le": "2026-09-09",
+  "derniere_verif": null,
+  "note": "résumé FR à rédiger ; repris de ~/.second/skills/hermes-github-issues"
+}

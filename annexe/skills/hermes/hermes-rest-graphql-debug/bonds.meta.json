@@ -1,0 +1,25 @@
+{
+  "source": "https://github.com/NousResearch/hermes-agent",
+  "sourceType": "github",
+  "licence": "MIT",
+  "langue": "en",
+  "statut": "non-testé",
+  "runtime": "markdown",
+  "plateformes": [],
+  "tags": [
+    "hermes",
+    "api",
+    "rest",
+    "graphql",
+    "http",
+    "debugging",
+    "testing",
+    "curl",
+    "integration"
+  ],
+  "categories": [],
+  "resume_fr": "Debug REST/GraphQL APIs: status codes, auth, schemas, repro.",
+  "importe_le": "2026-09-09",
+  "derniere_verif": null,
+  "note": "résumé FR à rédiger ; repris de ~/.second/skills/hermes-rest-graphql-debug"
+}

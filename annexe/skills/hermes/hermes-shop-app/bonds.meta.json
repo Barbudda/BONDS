@@ -1,0 +1,27 @@
+{
+  "source": "https://github.com/NousResearch/hermes-agent",
+  "sourceType": "github",
+  "licence": "MIT",
+  "langue": "en",
+  "statut": "non-testé",
+  "runtime": "markdown",
+  "plateformes": [
+    "linux",
+    "macos",
+    "windows"
+  ],
+  "tags": [
+    "hermes",
+    "Shopping",
+    "E-commerce",
+    "Shop.app",
+    "Products",
+    "Orders",
+    "Returns"
+  ],
+  "categories": [],
+  "resume_fr": "Shop.app: product search, order tracking, returns, reorder.",
+  "importe_le": "2026-09-09",
+  "derniere_verif": null,
+  "note": "résumé FR à rédiger ; repris de ~/.second/skills/hermes-shop-app ; origine amont : https://shop.app"
+}

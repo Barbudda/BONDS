@@ -1,0 +1,27 @@
+{
+  "source": "https://github.com/NousResearch/hermes-agent",
+  "sourceType": "github",
+  "licence": "MIT",
+  "langue": "en",
+  "statut": "non-testé",
+  "runtime": "markdown",
+  "plateformes": [
+    "linux",
+    "macos",
+    "windows"
+  ],
+  "tags": [
+    "hermes",
+    "debugging",
+    "nodejs",
+    "node-inspect",
+    "cdp",
+    "breakpoints",
+    "ui-tui"
+  ],
+  "categories": [],
+  "resume_fr": "Debug Node.js via --inspect + Chrome DevTools Protocol CLI.",
+  "importe_le": "2026-09-09",
+  "derniere_verif": null,
+  "note": "résumé FR à rédiger ; repris de ~/.second/skills/hermes-node-inspect-debugger"
+}

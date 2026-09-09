@@ -1,0 +1,26 @@
+{
+  "source": "https://github.com/NousResearch/hermes-agent",
+  "sourceType": "github",
+  "licence": "MIT",
+  "langue": "en",
+  "statut": "incompatible",
+  "runtime": "markdown",
+  "plateformes": [
+    "macos",
+    "linux"
+  ],
+  "tags": [
+    "hermes",
+    "Search",
+    "Knowledge-Base",
+    "RAG",
+    "Notes",
+    "MCP",
+    "Local-AI"
+  ],
+  "categories": [],
+  "resume_fr": "Search personal knowledge bases, notes, docs, and meeting transcripts locally using qmd — a hybrid retrieval engine with BM25, vector search, and LLM reranking…",
+  "importe_le": "2026-09-09",
+  "derniere_verif": null,
+  "note": "résumé FR à rédiger ; repris de ~/.second/skills/hermes-qmd ; frontmatter platforms = [macos, linux] : Windows exclu"
+}

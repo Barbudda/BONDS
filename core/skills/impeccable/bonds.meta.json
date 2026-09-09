@@ -1,0 +1,30 @@
+{
+  "source": "https://github.com/pbakaus/impeccable",
+  "sourceType": "github",
+  "licence": "Apache-2.0",
+  "langue": "en",
+  "statut": "non-testé",
+  "runtime": "binaire",
+  "plateformes": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "tags": [
+    "design",
+    "frontend",
+    "audit",
+    "critique",
+    "polish",
+    "hooks",
+    "agents"
+  ],
+  "categories": [
+    "vitrine-premium",
+    "saas-webapp"
+  ],
+  "resume_fr": "Skill /impeccable (Paul Bakaus) : direction artistique et exécution frontend en une commande (shape, audit, critique, polish, animate, colorize, harden, optimize…) avec des agents dédiés et un hook de détection d'anti-patterns design après chaque édition.",
+  "importe_le": "2026-09-08",
+  "derniere_verif": null,
+  "note": "Payload copié depuis .claude/ du dépôt (commit 12ffee0, branche main ; le dossier dist/claude-code/ cité par le README n'existe pas dans le dépôt, .claude/ en est l'équivalent) : SKILL.md v4.2.3 + reference/ + scripts/ (lanceur sh/.cmd, engine 0.1.4) ; agents dans agents/ et manifeste de hooks dans hooks/settings.json. IMPORTANT : un projet doit AUSSI lancer `npx impeccable install` (à la racine du projet, jamais en global) pour installer les hooks dans .claude/settings.local.json et récupérer le binaire engine (téléchargé une fois dans ~/.impeccable/bin/ par le lanceur). Le lanceur Windows impeccable.cmd est annoncé comme non testé sur machine réelle par l'upstream. Après installation : /impeccable init."
+}

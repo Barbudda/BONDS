@@ -1,0 +1,24 @@
+{
+  "source": "https://github.com/NousResearch/hermes-agent",
+  "sourceType": "github",
+  "licence": "MIT",
+  "langue": "en",
+  "statut": "incompatible",
+  "runtime": "markdown",
+  "plateformes": [
+    "linux"
+  ],
+  "tags": [
+    "hermes",
+    "docker",
+    "s6",
+    "supervision",
+    "gateway",
+    "profiles"
+  ],
+  "categories": [],
+  "resume_fr": "Modify, debug, or extend the s6-overlay supervision tree inside the Hermes Agent Docker image — adding new services, debugging profile gateways, understanding…",
+  "importe_le": "2026-09-09",
+  "derniere_verif": null,
+  "note": "résumé FR à rédiger ; repris de ~/.second/skills/hermes-hermes-s6-container-supervision ; frontmatter platforms = [linux] : Windows exclu"
+}

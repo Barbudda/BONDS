@@ -1,0 +1,28 @@
+{
+  "source": "https://github.com/Leonxlnx/taste-skill/tree/main/skills/redesign-skill",
+  "sourceType": "github",
+  "licence": "MIT",
+  "langue": "en",
+  "statut": "non-testé",
+  "runtime": "markdown",
+  "plateformes": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "tags": [
+    "design",
+    "frontend",
+    "taste-skill",
+    "redesign",
+    "audit"
+  ],
+  "categories": [
+    "vitrine-premium",
+    "saas-webapp"
+  ],
+  "resume_fr": "Audite un site ou une app existante, repère les patterns IA génériques et applique des standards de design haut de gamme sans casser les fonctionnalités, quel que soit le framework CSS.",
+  "importe_le": "2026-09-08",
+  "derniere_verif": null,
+  "note": "Dossier upstream skills/redesign-skill/ copié tel quel (commit ccbc156, branche main). Installation upstream : npx skills add https://github.com/Leonxlnx/taste-skill --skill \"redesign-existing-projects\". Le nom de dossier BONDS diffère du dossier upstream ; le frontmatter (name: redesign-existing-projects) est conservé."
+}

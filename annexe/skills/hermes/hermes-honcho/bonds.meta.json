@@ -1,0 +1,28 @@
+{
+  "source": "https://github.com/NousResearch/hermes-agent",
+  "sourceType": "github",
+  "licence": "MIT",
+  "langue": "en",
+  "statut": "non-testé",
+  "runtime": "markdown",
+  "plateformes": [
+    "linux",
+    "macos",
+    "windows"
+  ],
+  "tags": [
+    "hermes",
+    "Honcho",
+    "Memory",
+    "Profiles",
+    "Observation",
+    "Dialectic",
+    "User-Modeling",
+    "Session-Summary"
+  ],
+  "categories": [],
+  "resume_fr": "Configure and use Honcho memory with Hermes -- cross-session user modeling, multi-profile peer isolation, observation config, dialectic reasoning, session summ…",
+  "importe_le": "2026-09-09",
+  "derniere_verif": null,
+  "note": "résumé FR à rédiger ; repris de ~/.second/skills/hermes-honcho ; origine amont : https://docs.honcho.dev"
+}

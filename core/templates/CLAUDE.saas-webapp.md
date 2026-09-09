@@ -1,0 +1,106 @@
+<!-- bonds:start -->
+# CLAUDE.md — {{PROJECT_NAME}}
+
+> Équipé par BONDS le {{DATE}} — loadout `{{LOADOUT}}` (SaaS / web app).
+> **Ne pas éditer entre les balises `bonds:start` / `bonds:end`** : ce bloc est régénéré par
+> `/bonds update`. Écrire les règles propres au projet au-dessus ou en dessous du bloc.
+> Ce qui est installé ici (source, hash, date) est tracé dans `bonds-lock.json`.
+
+## Règles d'or (à appliquer systématiquement)
+
+1. **Docs fraîches d'abord** : avant de coder contre une API ou une lib externe (Next, Supabase,
+   Prisma, Drizzle, Stripe, Clerk…), consulte **context7** — la mémoire d'entraînement peut
+   être périmée.
+2. **Comprendre avant de modifier** : `git status` / `git diff` (MCP git) avant toute modification.
+3. **Mémoire des décisions** : décisions importantes via **memory** ; structurantes (schéma,
+   auth, facturation) → ADR dans `docs/adr/`.
+4. **Vérifier l'UI** : après un changement d'interface, ouvre l'écran (playwright-cli ou MCP
+   playwright), capture, rejoue le parcours utilisateur de bout en bout.
+5. **Raisonnement structuré** : tâche complexe → **sequential-thinking** avant d'agir.
+6. **Agents pour le complexe** : `security-expert` **avant** tout changement auth / secrets /
+   réseau / paiement ; `database-expert` pour un schéma ou une migration ; `api-expert` pour un
+   contrat d'API ; `backend-expert` pour la logique serveur.
+7. **Plan bref puis exécution** : grosse modif → plan court, validation, puis exécution.
+8. **Tester puis documenter** : typecheck + tests (unitaires et parcours), puis doc.
+9. **Autonomie sur le réversible** : avance seul quand l'action est réversible.
+
+## Garde-fous (demander validation avant)
+
+- `rm -rf`, `git reset --hard`, `git clean -fd`, suppression de fichiers importants.
+- `git push`, merge de PR, déploiement en **production**.
+- `drop`, `truncate`, migration ou écriture sur une **base de production** ; toute commande
+  Supabase ou Prisma qui touche autre chose que la base locale ou de preview.
+- Tout **achat, paiement, inscription, action juridique** ; tout appel Stripe hors mode test.
+- Publication d'un **secret** : les clés vivent dans `.env` (git-ignoré) et dans les variables
+  d'environnement Vercel, jamais dans le code, un commit ou un message.
+- Toute action **irréversible** → confirmer d'abord.
+
+## Méthode machine
+
+- **Petits lots séquentiels** : les rafales d'appels parallèles se télescopent sur cette machine.
+- **Windows 11 + OneDrive** : pas de dépendance native, pas de symlink, chemins entre guillemets.
+  Préférer le Bash tool aux commandes PowerShell.
+- **`npx` uniquement** ; Python 3 en **stdlib seulement**, pas de `pip`.
+
+## Convention française
+
+- Commentaires en français, denses et utiles (le pourquoi, pas le quoi).
+- Commits en français : un sujet par commit, corps qui explique la raison.
+- Identifiants de code, noms de tables et de colonnes en anglais ; textes d'interface dans la
+  langue du produit.
+
+## Pipeline design (version SaaS)
+
+1. **Système** : `DESIGN.md` (copié dans `.claude/design-md/`) est le **design system** du
+   produit : tokens, composants, états, densité. Il est tenu à jour à chaque nouvel écran.
+2. **Direction** : `taste-skill` + `react-design-craft` → un mot de ton, palette non
+   conventionnelle, 2 polices, tokens `oklch` dans `@theme`, grille 4 px, hover/focus visibles,
+   `motion/react` (jamais `framer-motion`), pas de composant générique.
+3. **Chaque écran passe Impeccable** : `/impeccable shape` → `craft` → `audit`. Un tableau de
+   bord, un formulaire ou un écran vide méritent le même soin qu'une landing.
+4. **Preuve** : `playwright-cli` captures des états (vide, chargement, erreur, succès) +
+   Lighthouse via `chrome-devtools` sur les pages publiques.
+
+## Règles backend
+
+- `ecc-backend-patterns` pour la structure serveur ; `ecc-frontend-patterns` côté client.
+- **Revue sécurité avant merge** : `ecc-security-review` + agent `security-expert` sur tout ce
+  qui touche auth, sessions, uploads, webhooks, paiements, permissions.
+- **Migrations relues** avant d'être appliquées : réversibles, nommées, jamais générées puis
+  appliquées dans le même souffle sur une base partagée.
+- **Supabase : RLS activé par défaut** sur chaque table, politiques écrites et testées ; la
+  clé `service_role` ne quitte jamais le serveur. `supabase-postgres-best-practices` pour les
+  index et les requêtes.
+- **Aucun secret** dans le code, les tests ou les fixtures ; `.env.example` documente les
+  variables attendues sans valeur.
+- Validation des entrées à la frontière (zod ou équivalent), erreurs typées, logs sans données
+  personnelles.
+
+## Déploiement Vercel
+
+- **Preview d'abord** : chaque branche se déploie en preview ; on vérifie le parcours et
+  Lighthouse dessus, pas en local seulement.
+- **Production sur validation** d'Hugo uniquement, après preview verte et migrations appliquées
+  sur la base cible.
+- Variables d'environnement gérées dans Vercel (par environnement), jamais copiées dans le dépôt.
+
+## Pas-IA (résumé) — checklist complète : `/bonds audit`
+
+Pas « fini » tant qu'un critère **BLOQUANT** échoue, sauf dérogation explicite d'Hugo consignée
+dans `bonds-lock.json` (`derogations`). Visuel : Impeccable `/audit` propre sur chaque écran,
+zéro Lorem, pas de look shadcn par défaut, états vide / erreur / chargement designés. Texte :
+`hermes-humanizer`, aucun tic d'IA. Code + git : pas de commentaire signature IA, pas de
+sur-abstraction, README sans emojis, commits crédibles. Perf / a11y : LCP < 2,5 s, CLS < 0,1,
+INP < 200 ms, contraste AA, `prefers-reduced-motion`.
+
+## Arsenal installé
+
+### Skills (`.claude/skills/`)
+{{SKILLS_LIST}}
+
+### Agents (`.claude/agents/`)
+{{AGENTS_LIST}}
+
+### MCP (`.mcp.json`)
+{{MCP_LIST}}
+<!-- bonds:end -->

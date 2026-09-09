@@ -1,0 +1,19 @@
+{
+  "source": "https://github.com/supabase/agent-skills",
+  "sourceType": "github",
+  "licence": "MIT",
+  "langue": "en",
+  "statut": "non-testé",
+  "runtime": "markdown",
+  "plateformes": [],
+  "tags": [
+    "supabase"
+  ],
+  "categories": [
+    "saas-webapp"
+  ],
+  "resume_fr": "Bonnes pratiques Postgres pour Supabase : index, requêtes, connexions, verrous, RLS, schéma et monitoring.",
+  "importe_le": "2026-09-09",
+  "derniere_verif": null,
+  "note": "skillPath amont : skills/supabase-postgres-best-practices/SKILL.md ; hash skills-lock RankForge : 3639bed1f40b3fbadae79fee631c42c89b2d1f5c30b05d5aa3cca06422a6bbbc"
+}

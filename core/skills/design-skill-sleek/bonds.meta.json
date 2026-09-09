@@ -1,0 +1,28 @@
+{
+  "source": "https://github.com/bergside/awesome-design-skills/tree/main/skills/sleek",
+  "sourceType": "github",
+  "licence": "MIT",
+  "langue": "en",
+  "statut": "non-testé",
+  "runtime": "markdown",
+  "plateformes": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "tags": [
+    "design-system",
+    "design-skill",
+    "typeui",
+    "sleek",
+    "minimal"
+  ],
+  "categories": [
+    "vitrine-premium",
+    "saas-webapp"
+  ],
+  "resume_fr": "Esthétique minimaliste moderne : lignes nettes, palette intentionnelle, interactions subtiles et espacements cohérents, adaptée aux produits SaaS.",
+  "importe_le": "2026-09-08",
+  "derniere_verif": null,
+  "note": "Dossier upstream skills/sleek/ (SKILL.md + DESIGN.md, généré par typeui.sh) copié tel quel (commit f631a09). Installation upstream : npx typeui.sh pull sleek. Frontmatter name: sleek conservé."
+}

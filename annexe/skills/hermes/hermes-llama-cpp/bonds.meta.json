@@ -1,0 +1,32 @@
+{
+  "source": "https://github.com/NousResearch/hermes-agent",
+  "sourceType": "github",
+  "licence": "MIT",
+  "langue": "en",
+  "statut": "non-testé",
+  "runtime": "markdown",
+  "plateformes": [
+    "linux",
+    "macos",
+    "windows"
+  ],
+  "tags": [
+    "hermes",
+    "llama.cpp",
+    "GGUF",
+    "Quantization",
+    "Hugging Face Hub",
+    "CPU Inference",
+    "Apple Silicon",
+    "Edge Deployment",
+    "AMD GPUs",
+    "Intel GPUs",
+    "NVIDIA",
+    "URL-first"
+  ],
+  "categories": [],
+  "resume_fr": "llama.cpp local GGUF inference + HF Hub model discovery.",
+  "importe_le": "2026-09-09",
+  "derniere_verif": null,
+  "note": "résumé FR à rédiger ; repris de ~/.second/skills/hermes-llama-cpp"
+}

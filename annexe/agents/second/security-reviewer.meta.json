@@ -1,0 +1,17 @@
+{
+  "source": "second:Second/.claude/agents/security-reviewer.md",
+  "sourceType": "second",
+  "licence": null,
+  "langue": "fr",
+  "statut": "non-testé",
+  "runtime": "markdown",
+  "plateformes": [],
+  "tags": [
+    "second"
+  ],
+  "categories": [],
+  "resume_fr": "Relecteur sécurité. À utiliser AVANT tout changement sensible (auth, exposition réseau, exécution de commandes, gestion de secrets, surface MCP).",
+  "importe_le": "2026-09-09",
+  "derniere_verif": null,
+  "note": "résumé FR à rédiger"
+}

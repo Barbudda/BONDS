@@ -1,0 +1,28 @@
+{
+  "source": "https://github.com/NousResearch/hermes-agent",
+  "sourceType": "github",
+  "licence": "MIT",
+  "langue": "en",
+  "statut": "non-testé",
+  "runtime": "markdown",
+  "plateformes": [
+    "linux",
+    "macos",
+    "windows"
+  ],
+  "tags": [
+    "hermes",
+    "architecture",
+    "diagrams",
+    "SVG",
+    "HTML",
+    "visualization",
+    "infrastructure",
+    "cloud"
+  ],
+  "categories": [],
+  "resume_fr": "Dark-themed SVG architecture/cloud/infra diagrams as HTML.",
+  "importe_le": "2026-09-09",
+  "derniere_verif": null,
+  "note": "résumé FR à rédiger ; repris de ~/.second/skills/hermes-architecture-diagram"
+}

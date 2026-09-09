@@ -1,0 +1,17 @@
+{
+  "source": "second:Second/.claude/agents/database-engineer.md",
+  "sourceType": "second",
+  "licence": null,
+  "langue": "fr",
+  "statut": "non-testé",
+  "runtime": "markdown",
+  "plateformes": [],
+  "tags": [
+    "second"
+  ],
+  "categories": [],
+  "resume_fr": "Ingénieur base de données. À utiliser pour le schéma SQLite (node:sqlite), les migrations, les requêtes, le stockage des embeddings et la mémoire.",
+  "importe_le": "2026-09-09",
+  "derniere_verif": null,
+  "note": "résumé FR à rédiger"
+}

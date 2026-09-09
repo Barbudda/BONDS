@@ -1,0 +1,24 @@
+{
+  "source": "https://github.com/NousResearch/hermes-agent",
+  "sourceType": "github",
+  "licence": "MIT",
+  "langue": "en",
+  "statut": "non-testé",
+  "runtime": "markdown",
+  "plateformes": [
+    "linux",
+    "macos",
+    "windows"
+  ],
+  "tags": [
+    "hermes",
+    "article-illustration",
+    "creative",
+    "image-generation"
+  ],
+  "categories": [],
+  "resume_fr": "Article illustrations: type × style × palette consistency.",
+  "importe_le": "2026-09-09",
+  "derniere_verif": null,
+  "note": "résumé FR à rédiger ; repris de ~/.second/skills/hermes-baoyu-article-illustrator ; origine amont : https://github.com/JimLiu/baoyu-skills#baoyu-article-illustrator"
+}

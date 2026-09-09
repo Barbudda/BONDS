@@ -1,0 +1,19 @@
+{
+  "source": "https://github.com/obra/superpowers",
+  "sourceType": "github",
+  "licence": null,
+  "langue": "en",
+  "statut": "vérifié",
+  "runtime": "markdown",
+  "plateformes": [],
+  "tags": [
+    "superpowers"
+  ],
+  "categories": [
+    "base"
+  ],
+  "resume_fr": "Cycle rouge-vert-refactor strict : écrire le test qui échoue avant le code, puis nettoyer.",
+  "importe_le": "2026-09-09",
+  "derniere_verif": "2026-09-09",
+  "note": "repris de ~/.second/skills/test-driven-development ; utilisé dans 4 projets voisins"
+}

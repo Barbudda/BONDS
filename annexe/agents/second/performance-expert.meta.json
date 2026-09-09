@@ -1,0 +1,17 @@
+{
+  "source": "second:Second/packages/core/src/provision/workers.ts#performance-expert",
+  "sourceType": "second",
+  "licence": null,
+  "langue": "fr",
+  "statut": "vérifié",
+  "runtime": "markdown",
+  "plateformes": [],
+  "tags": [
+    "second-workers"
+  ],
+  "categories": [],
+  "resume_fr": "Expert performance et optimisation. À utiliser pour le profiling, les bottlenecks, la mémoire, le bundle size et la latence.",
+  "importe_le": "2026-09-09",
+  "derniere_verif": "2026-09-09",
+  "note": "résumé FR à rédiger ; worker Second (import TypeScript natif) ; utilisé dans 2 projets voisins"
+}

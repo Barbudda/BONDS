@@ -1,0 +1,27 @@
+{
+  "source": "https://github.com/bergside/awesome-design-skills/tree/main/skills/editorial",
+  "sourceType": "github",
+  "licence": "MIT",
+  "langue": "en",
+  "statut": "non-testé",
+  "runtime": "markdown",
+  "plateformes": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "tags": [
+    "design-system",
+    "design-skill",
+    "typeui",
+    "editorial",
+    "serif"
+  ],
+  "categories": [
+    "vitrine-premium"
+  ],
+  "resume_fr": "Mise en page éditoriale façon magazine : serif raffinée (Gelasio), grilles structurées sur baseline 8pt, expérience de lecture élégante, avec critères d'accessibilité WCAG 2.2 AA.",
+  "importe_le": "2026-09-08",
+  "derniere_verif": null,
+  "note": "Dossier upstream skills/editorial/ (SKILL.md + DESIGN.md, généré par typeui.sh) copié tel quel (commit f631a09). Installation upstream : npx typeui.sh pull editorial. Frontmatter name: editorial conservé."
+}

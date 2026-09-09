@@ -1,0 +1,28 @@
+{
+  "source": "https://github.com/NousResearch/hermes-agent",
+  "sourceType": "github",
+  "licence": "MIT",
+  "langue": "en",
+  "statut": "non-testé",
+  "runtime": "markdown",
+  "plateformes": [
+    "linux",
+    "macos",
+    "windows"
+  ],
+  "tags": [
+    "hermes",
+    "Notion",
+    "Productivity",
+    "Notes",
+    "Database",
+    "API",
+    "CLI",
+    "Workers"
+  ],
+  "categories": [],
+  "resume_fr": "Notion API + ntn CLI: pages, databases, markdown, Workers.",
+  "importe_le": "2026-09-09",
+  "derniere_verif": null,
+  "note": "résumé FR à rédiger ; repris de ~/.second/skills/hermes-notion ; origine amont : https://developers.notion.com"
+}

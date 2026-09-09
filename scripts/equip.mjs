@@ -1,0 +1,617 @@
+#!/usr/bin/env node
+// scripts/equip.mjs — Équipe un projet depuis BONDS.
+//
+// Analyse la stack du projet (port de `analyze()` de Second), choisit un loadout de `core/loadouts/`,
+// copie les assets de `core/` dans `<projet>/.claude/`, fusionne `.mcp.json`, rend le template
+// `CLAUDE.md` et écrit `bonds-lock.json`.
+//
+// Garde-fous (ADR 0005 de Second, repris tels quels) :
+//   - la cible doit être un vrai projet (.git / package.json / Cargo.toml / pyproject.toml / go.mod) ;
+//   - toutes les écritures sont confinées à .claude/, .mcp.json, CLAUDE.md (bloc balisé), bonds-lock.json ;
+//   - jamais d'écrasement sans --force, jamais de suppression, .mcp.json.bak une seule fois.
+//
+// Usage : node scripts/equip.mjs <projet> [--loadout=<id>] [--dry-run] [--update] [--force] [--yes]
+// Exporte aussi analyze(), chooseLoadout(), resolveLoadout(), loadLoadouts() pour réutilisation.
+
+import { existsSync, statSync, cpSync, copyFileSync } from "node:fs";
+import { join, resolve, basename, dirname, sep } from "node:path";
+import { pathToFileURL } from "node:url";
+import { spawnSync } from "node:child_process";
+import { createInterface } from "node:readline";
+import { P } from "./lib/paths.mjs";
+import { readJson, writeJson, readText, writeText, listFiles, isFile, ensureDir, SKIP_DIRS } from "./lib/fs.mjs";
+import { sha1, hashFile } from "./lib/hash.mjs";
+import { log, parseArgs } from "./lib/log.mjs";
+
+const PROJECT_MARKERS = [".git", "package.json", "Cargo.toml", "pyproject.toml", "go.mod"];
+const AGENTS_CAP = 5;
+const AGENT_TOUJOURS = "design-craft-expert";
+const BLOC_DEBUT = "<!-- bonds:start -->";
+const BLOC_FIN = "<!-- bonds:end -->";
+const SIDECAR_SKILL = "bonds.meta.json";
+const posix = (p) => p.split("\\").join("/");
+const OBSIDIAN_DEFAUT = posix(join(P.desktop, "ObidianVault"));
+
+// ── 1) Analyse du projet (port de Second/packages/core/src/provision/provisioner.ts, l. 48-86) ──
+
+/**
+ * Détecte la stack d'un projet à partir de package.json et de marqueurs de fichiers.
+ * @returns {{ path: string, name: string, kinds: string[], markers: string[], deps: Record<string,string> }}
+ */
+export function analyze(projectPath) {
+  const path = resolve(projectPath);
+  const kinds = new Set();
+  const markers = [];
+  let deps = {};
+  const has = (rel) => existsSync(join(path, rel));
+
+  if (has("package.json")) {
+    markers.push("package.json"); kinds.add("node");
+    let pkg = {};
+    try { pkg = readJson(join(path, "package.json")); } catch { /* package.json illisible : on continue */ }
+    deps = { ...(pkg.dependencies ?? {}), ...(pkg.devDependencies ?? {}) };
+    const dep = (n) => n in deps;
+    if (dep("next")) { kinds.add("next"); kinds.add("frontend"); }
+    if (dep("react") || dep("react-dom")) { kinds.add("react"); kinds.add("frontend"); }
+    if (dep("vue")) { kinds.add("vue"); kinds.add("frontend"); }
+    if (dep("svelte") || dep("@sveltejs/kit")) { kinds.add("svelte"); kinds.add("frontend"); }
+    if (dep("react-native") || dep("expo")) { kinds.add("mobile"); kinds.add("frontend"); }
+    if (dep("@tauri-apps/api") || dep("@tauri-apps/cli")) { kinds.add("tauri"); kinds.add("desktop"); }
+    if (dep("electron")) { kinds.add("desktop"); }
+    if (dep("express") || dep("fastify") || dep("koa") || dep("hono") || dep("@nestjs/core")) { kinds.add("backend"); kinds.add("api"); }
+    if (pkg.workspaces) kinds.add("monorepo");
+  }
+  if (has("Cargo.toml")) { markers.push("Cargo.toml"); kinds.add("rust"); }
+  if (has("src-tauri") || has("src-tauri/Cargo.toml")) { markers.push("src-tauri"); kinds.add("tauri"); kinds.add("desktop"); kinds.add("rust"); }
+  if (has("pyproject.toml") || has("requirements.txt")) { markers.push("python"); kinds.add("python"); kinds.add("backend"); }
+  if (has("go.mod")) { markers.push("go.mod"); kinds.add("go"); kinds.add("backend"); }
+  if (has(".git")) markers.push(".git");
+  // Monorepo apps/ : on inspecte un cran (best-effort).
+  if (has("apps")) { markers.push("apps/"); kinds.add("monorepo"); }
+  // fullstack = front + back
+  if (kinds.has("frontend") && (kinds.has("backend") || kinds.has("api") || kinds.has("rust") || kinds.has("python"))) kinds.add("fullstack");
+  // défaut raisonnable
+  if (kinds.size === 0) kinds.add("backend");
+
+  return { path, name: basename(path), kinds: [...kinds], markers, deps };
+}
+
+// ── 2) Loadouts : lecture, score, héritage ──────────────────────────────────
+
+/** Lit tous les loadouts de core/loadouts/*.json, indexés par id. */
+export function loadLoadouts(dir = P.coreLoadouts) {
+  const files = listFiles(dir, ".json");
+  if (!files.length) {
+    throw new Error(`Aucun loadout dans ${dir}. Attendus : base.json, vitrine-premium.json, saas-webapp.json.`);
+  }
+  const out = {};
+  for (const f of files) {
+    let l;
+    try { l = readJson(join(dir, f)); } catch (e) { throw new Error(`Loadout illisible : ${join(dir, f)} (${e.message})`); }
+    const id = l.id ?? f.replace(/\.json$/i, "");
+    out[id] = { ...l, id };
+  }
+  return out;
+}
+
+/** Score d'un loadout pour un profil : +1 par dépendance, fichier ou kind de `detect` présent. */
+export function scoreLoadout(loadout, profile) {
+  const d = loadout.detect ?? {};
+  let score = 0;
+  const raisons = [];
+  for (const dep of d.deps_any ?? []) if (dep in (profile.deps ?? {})) { score++; raisons.push(`dépendance ${dep}`); }
+  for (const f of d.files_any ?? []) if (existsSync(join(profile.path, f))) { score++; raisons.push(`fichier ${f}`); }
+  for (const k of d.kinds_any ?? []) if (profile.kinds.includes(k)) { score++; raisons.push(`kind ${k}`); }
+  return { score, raisons };
+}
+
+/**
+ * Choisit un loadout : `forced` (--loadout) gagne ; sinon meilleur score ; égalité ou aucun signal → base.
+ * @returns {{ id: string, scores: Record<string,{score:number,raisons:string[]}>, raison: string }}
+ */
+export function chooseLoadout(profile, loadouts, forced = null) {
+  if (forced) {
+    if (!loadouts[forced]) {
+      throw new Error(`Loadout « ${forced} » inconnu. Disponibles : ${Object.keys(loadouts).sort().join(", ")}.`);
+    }
+    return { id: forced, scores: {}, raison: "imposé par --loadout" };
+  }
+  const scores = {};
+  for (const [id, l] of Object.entries(loadouts)) scores[id] = scoreLoadout(l, profile);
+  const max = Math.max(0, ...Object.values(scores).map((s) => s.score));
+  const gagnants = Object.keys(scores).filter((id) => max > 0 && scores[id].score === max).sort();
+  let id, raison;
+  if (gagnants.length === 1) {
+    id = gagnants[0];
+    raison = `meilleur score (${max}) : ${scores[id].raisons.join(", ")}`;
+  } else if (gagnants.length > 1) {
+    // Égalité : `detect.priorite` départage (saas-webapp > vitrine-premium > base) ; sans priorité → base.
+    const prio = (l) => Number(loadouts[l].detect?.priorite ?? -1);
+    const meilleur = [...gagnants].sort((a, b) => prio(b) - prio(a))[0];
+    if (prio(meilleur) > Math.max(...gagnants.filter((g) => g !== meilleur).map(prio))) {
+      id = meilleur;
+      raison = `égalité (${max}) entre ${gagnants.join(" et ")} → ${id} par priorité ; précisez --loadout=<id> si besoin`;
+    } else {
+      id = "base";
+      raison = `égalité (${max}) entre ${gagnants.join(" et ")} → base ; précisez --loadout=<id> si besoin`;
+    }
+  } else {
+    id = "base";
+    raison = "aucun signal de détection → base";
+  }
+  if (!loadouts[id]) throw new Error(`Le loadout « ${id} » est introuvable dans ${P.coreLoadouts}.`);
+  return { id, scores, raison };
+}
+
+/**
+ * Résout la chaîne d'héritage (`herite`) et fusionne : enfant d'abord, puis parent, dédoublonné.
+ * Agents plafonnés à AGENTS_CAP en gardant l'ordre ; `design-craft-expert` survit toujours au plafond.
+ */
+export function resolveLoadout(id, loadouts) {
+  const chain = [];
+  const vus = new Set();
+  let cur = id;
+  while (cur) {
+    if (vus.has(cur)) throw new Error(`Héritage circulaire dans les loadouts : ${[...vus, cur].join(" → ")}`);
+    const l = loadouts[cur];
+    if (!l) throw new Error(`Loadout « ${cur} » introuvable (hérité par « ${chain.at(-1)?.id ?? "?"} »).`);
+    vus.add(cur);
+    chain.push(l);
+    cur = l.herite || null;
+  }
+  const uniq = (arr) => [...new Set(arr.filter(Boolean))];
+  const skills = uniq(chain.flatMap((l) => l.skills ?? []));
+  const agentsTous = uniq(chain.flatMap((l) => l.agents ?? []));
+  let agents = agentsTous.slice(0, AGENTS_CAP);
+  if (agentsTous.includes(AGENT_TOUJOURS) && !agents.includes(AGENT_TOUJOURS)) {
+    agents = [...agentsTous.slice(0, AGENTS_CAP - 1), AGENT_TOUJOURS];
+  }
+  const mcp = uniq(chain.flatMap((l) => l.mcp ?? []));
+  const premier = (k) => chain.find((l) => l[k] !== undefined && l[k] !== null)?.[k];
+  return {
+    id,
+    nom: chain[0].nom ?? id,
+    description_fr: chain[0].description_fr ?? "",
+    chaine: chain.map((l) => l.id),
+    skills,
+    agents,
+    agentsEcartes: agentsTous.filter((a) => !agents.includes(a)),
+    mcp,
+    design_md: !!premier("design_md"),
+    template: premier("template") ?? `CLAUDE.${id}.md`,
+    notes_fr: chain.flatMap((l) => l.notes_fr ?? []),
+  };
+}
+
+// ── 3) Manifeste + catalogue → plan d'installation ──────────────────────────
+
+function lireManifeste() {
+  if (!existsSync(P.manifest)) {
+    throw new Error(`Manifeste introuvable : ${P.manifest}. Lancez « npm run manifest » dans BONDS.`);
+  }
+  const m = readJson(P.manifest);
+  return { manifeste: m, parId: new Map((m.assets ?? []).map((a) => [a.id, a])) };
+}
+
+function lireCatalogue() {
+  if (!existsSync(P.coreMcp)) return { mcpServers: {} };
+  const c = readJson(P.coreMcp);
+  return { mcpServers: c.mcpServers ?? {} };
+}
+
+/** Entrée du catalogue MCP sans la clé « bonds » (ce qui est réellement injecté). */
+const defSansBonds = (def) => Object.fromEntries(Object.entries(def).filter(([k]) => k !== "bonds"));
+
+/**
+ * Construit la liste des assets à installer pour un loadout résolu, avec hash/source/résumé du manifeste.
+ * Échoue (en français) si un asset manque au manifeste ou n'est pas au tier core.
+ */
+export function planifier(loadout, parId, catalogue) {
+  const assets = [];
+  const erreurs = [];
+  const notes = [];
+  const depuisManifeste = (id, type) => {
+    const a = parId.get(id);
+    if (!a) { erreurs.push(`${id} absent du manifeste (asset manquant dans core/ ou manifeste périmé : « npm run manifest »).`); return null; }
+    if (a.tier !== "core") { erreurs.push(`${id} est au tier « ${a.tier} » : seul core/ est injectable (annexe = consultable uniquement).`); return null; }
+    if (a.statut === "incompatible") { erreurs.push(`${id} est marqué « incompatible » : il ne peut pas être injecté.`); return null; }
+    if (a.type !== type) notes.push(`${id} : type ${a.type} dans le manifeste (attendu ${type}).`);
+    return a;
+  };
+
+  for (const name of loadout.skills) {
+    // Un asset « cli » (sidecar type: cli) vit aussi dans core/skills/<name>/SKILL.md : il s'installe comme un skill.
+    const id = !parId.has(`skill:${name}`) && parId.has(`cli:${name}`) ? `cli:${name}` : `skill:${name}`;
+    const a = depuisManifeste(id, id.startsWith("cli:") ? "cli" : "skill");
+    const src = join(P.coreSkills, name);
+    if (!isFile(join(src, "SKILL.md"))) { erreurs.push(`${id} : dossier core/skills/${name}/SKILL.md introuvable.`); continue; }
+    if (!a) continue;
+    assets.push({ id, type: "skill", name, src, cible: `.claude/skills/${name}`, source: a.source ?? null, hash: a.hash, resume_fr: a.resume_fr ?? "", description: a.description ?? "" });
+  }
+  for (const name of loadout.agents) {
+    const id = `agent:${name}`;
+    const a = depuisManifeste(id, "agent");
+    const src = join(P.coreAgents, `${name}.md`);
+    if (!isFile(src)) { erreurs.push(`${id} : fichier core/agents/${name}.md introuvable.`); continue; }
+    if (!a) continue;
+    assets.push({ id, type: "agent", name, src, cible: `.claude/agents/${name}.md`, source: a.source ?? null, hash: a.hash, resume_fr: a.resume_fr ?? "", description: a.description ?? "" });
+  }
+  for (const key of loadout.mcp) {
+    const id = `mcp:${key}`;
+    const def = catalogue.mcpServers[key];
+    if (!def) { erreurs.push(`${id} absent du catalogue core/mcp/servers.json.`); continue; }
+    const statut = def.bonds?.statut ?? "non-testé";
+    if (statut === "incompatible") { notes.push(`${id} ignoré : marqué incompatible dans le catalogue.`); continue; }
+    const a = parId.get(id);
+    if (a && a.tier !== "core") { erreurs.push(`${id} est au tier « ${a.tier} » dans le manifeste.`); continue; }
+    const propre = defSansBonds(def);
+    assets.push({
+      id, type: "mcp", name: key, def: propre, cible: `.mcp.json#${key}`,
+      source: a?.source ?? `core/mcp/servers.json#${key}`,
+      hash: a?.hash ?? sha1(JSON.stringify(propre)),
+      resume_fr: a?.resume_fr ?? def.bonds?.resume_fr ?? "", description: a?.description ?? def.bonds?.note ?? "",
+      secret: def.bonds?.secret ?? [], statut,
+    });
+  }
+  if (loadout.design_md) {
+    const fichiers = listFiles(P.coreDesignMd, ".md").filter((f) => f.toLowerCase() !== "index.md");
+    if (!fichiers.length) notes.push(`design_md demandé mais core/design-md/ est vide : rien à copier.`);
+    for (const f of fichiers) {
+      const slug = f.replace(/\.md$/i, "");
+      const id = `design-md:${slug}`;
+      const src = join(P.coreDesignMd, f);
+      const a = parId.get(id);
+      if (a && a.tier !== "core") continue; // un design-md en annexe n'est pas injecté
+      assets.push({ id, type: "design-md", name: slug, src, cible: `.claude/design-md/${f}`, source: a?.source ?? null, hash: a?.hash ?? hashFile(src), resume_fr: a?.resume_fr ?? "", description: a?.description ?? "" });
+    }
+  }
+  return { assets, erreurs, notes };
+}
+
+// ── 4) Garde-fous cible ─────────────────────────────────────────────────────
+
+function verifierCible(proj) {
+  if (!existsSync(proj) || !statSync(proj).isDirectory()) throw new Error(`Cible invalide (dossier inexistant) : ${proj}`);
+  const meme = (a, b) => (process.platform === "win32" ? a.toLowerCase() === b.toLowerCase() : a === b);
+  if (meme(proj, P.root)) throw new Error(`Refusé : la cible est BONDS lui-même (${proj}).`);
+  if (!PROJECT_MARKERS.some((m) => existsSync(join(proj, m)))) {
+    throw new Error(`Refusé : ${proj} ne ressemble pas à un projet (aucun marqueur ${PROJECT_MARKERS.join(" / ")}).`);
+  }
+}
+
+/** Anti-traversée : tout chemin écrit doit rester sous le projet. */
+function dansProjet(proj, p) {
+  const a = resolve(p);
+  const norm = (s) => (process.platform === "win32" ? s.toLowerCase() : s);
+  if (norm(a) !== norm(proj) && !norm(a).startsWith(norm(proj + sep))) throw new Error(`Hors projet refusé : ${p}`);
+  return a;
+}
+
+// ── 5) Rendu du template et fusion CLAUDE.md ────────────────────────────────
+
+const ligneListe = (a) => `- ${a.name} — ${a.resume_fr || a.description || "(sans résumé)"}`;
+const rendreListe = (assets) => (assets.length ? assets.map(ligneListe).join("\n") : "- (aucun)");
+
+export function rendreTemplate(text, ctx) {
+  return text.replace(/\{\{(PROJECT_NAME|LOADOUT|DATE|SKILLS_LIST|AGENTS_LIST|MCP_LIST)\}\}/g, (_, k) => ctx[k] ?? "");
+}
+
+function extraireBloc(text) {
+  const i = text.indexOf(BLOC_DEBUT);
+  const j = text.indexOf(BLOC_FIN);
+  return i >= 0 && j > i ? text.slice(i, j + BLOC_FIN.length) : null;
+}
+
+/** CLAUDE.md absent → template entier (balisé) ; présent → remplace le bloc balisé, sinon l'ajoute en fin. */
+export function fusionnerClaudeMd(existant, rendu) {
+  const bloc = extraireBloc(rendu) ?? `${BLOC_DEBUT}\n${rendu.trim()}\n${BLOC_FIN}`;
+  if (existant == null) return (extraireBloc(rendu) ? rendu.trim() : bloc) + "\n";
+  const i = existant.indexOf(BLOC_DEBUT);
+  const j = existant.indexOf(BLOC_FIN);
+  if (i >= 0 && j > i) return existant.slice(0, i) + bloc + existant.slice(j + BLOC_FIN.length);
+  return existant.replace(/\s*$/, "\n\n") + bloc + "\n";
+}
+
+// ── 6) Placeholders MCP ─────────────────────────────────────────────────────
+
+export function resoudrePlaceholders(v, ctx) {
+  if (typeof v === "string") return v.replaceAll("{{PROJECT_ROOT}}", ctx.projectRoot).replaceAll("{{OBSIDIAN_VAULT}}", ctx.obsidian);
+  if (Array.isArray(v)) return v.map((x) => resoudrePlaceholders(x, ctx));
+  if (v && typeof v === "object") return Object.fromEntries(Object.entries(v).map(([k, x]) => [k, resoudrePlaceholders(x, ctx)]));
+  return v;
+}
+
+// ── 7) Installation (copies confinées, idempotente) ─────────────────────────
+
+function copierSkill(src, dest, overwrite) {
+  cpSync(src, dest, {
+    recursive: true,
+    force: overwrite,
+    errorOnExist: false,
+    filter: (p) => { const b = p.split(/[\\/]/).pop(); return !SKIP_DIRS.has(b) && b !== SIDECAR_SKILL; },
+  });
+}
+
+/**
+ * Applique le plan. Retourne { ajoutes, ignores, notes } (chaque entrée : { id, cible }).
+ * `dryRun` n'écrit rien ; `force` écrase les copies existantes (jamais de suppression).
+ */
+function installer(proj, assets, { force = false, dryRun = false } = {}) {
+  const res = { ajoutes: [], ignores: [], notes: [] };
+  const tag = dryRun ? "[dry-run] " : "";
+  const claudeDir = dansProjet(proj, join(proj, ".claude"));
+
+  // Skills, agents, design-md : copies
+  for (const a of assets.filter((x) => x.type !== "mcp")) {
+    const dest = dansProjet(proj, join(proj, ...a.cible.split("/")));
+    const existe = existsSync(dest);
+    if (existe && !force) { res.ignores.push({ id: a.id, cible: a.cible, raison: "déjà présent" }); continue; }
+    if (!dryRun) {
+      if (a.type === "skill") { ensureDir(join(claudeDir, "skills")); copierSkill(a.src, dest, force); }
+      else { ensureDir(dirname(dest)); copyFileSync(a.src, dest); }
+    }
+    res.ajoutes.push({ id: a.id, cible: a.cible, raison: existe ? `${tag}écrasé (--force)` : `${tag}copié` });
+  }
+
+  // MCP : fusion dans .mcp.json
+  const mcp = assets.filter((x) => x.type === "mcp");
+  if (mcp.length) {
+    const mcpFile = dansProjet(proj, join(proj, ".mcp.json"));
+    const bakFile = dansProjet(proj, join(proj, ".mcp.json.bak"));
+    let cfg = { mcpServers: {} };
+    let lisible = true;
+    if (existsSync(mcpFile)) {
+      try { cfg = readJson(mcpFile); if (!cfg.mcpServers || typeof cfg.mcpServers !== "object") cfg.mcpServers = {}; }
+      catch { lisible = false; res.notes.push(".mcp.json illisible (JSON invalide) : non modifié, aucun serveur MCP injecté."); }
+    }
+    if (lisible) {
+      const ctx = { projectRoot: posix(proj), obsidian: posix(process.env.OBSIDIAN_VAULT || OBSIDIAN_DEFAUT) };
+      let change = false;
+      for (const a of mcp) {
+        const existe = a.name in cfg.mcpServers;
+        if (existe && !force) { res.ignores.push({ id: a.id, cible: a.cible, raison: "déjà présent" }); continue; }
+        cfg.mcpServers[a.name] = resoudrePlaceholders(a.def, ctx);
+        change = true;
+        res.ajoutes.push({ id: a.id, cible: a.cible, raison: existe ? `${tag}remplacé (--force)` : `${tag}fusionné` });
+        if (a.secret?.length) res.notes.push(`${a.id} attend ${a.secret.map((s) => `\${${s}}`).join(", ")} dans l'environnement (jamais en clair dans .mcp.json).`);
+        if (a.statut === "non-testé") res.notes.push(`${a.id} est « non-testé » : à vérifier à la première session.`);
+      }
+      if (change && !dryRun) {
+        if (existsSync(mcpFile) && !existsSync(bakFile)) { copyFileSync(mcpFile, bakFile); res.notes.push("Sauvegarde .mcp.json.bak créée (une seule fois)."); }
+        writeJson(mcpFile, cfg);
+      }
+    }
+  }
+  return res;
+}
+
+function commitBonds() {
+  try {
+    const r = spawnSync("git", ["-C", P.root, "rev-parse", "HEAD"], { encoding: "utf8" });
+    const sha = (r.stdout ?? "").trim();
+    return r.status === 0 && /^[0-9a-f]{40}$/.test(sha) ? sha : null;
+  } catch { return null; }
+}
+
+/** Écrit/actualise bonds-lock.json (fusion avec l'existant : dérogations et dates conservées). */
+function ecrireLock(proj, loadoutId, assets, ancien, { dryRun }) {
+  const now = new Date().toISOString();
+  const lock = {
+    version: 1,
+    bondsHome: P.root,
+    bondsCommit: commitBonds(),
+    loadout: loadoutId,
+    equipeLe: ancien?.equipeLe ?? now,
+    misAJourLe: now,
+    assets: { ...(ancien?.assets ?? {}) },
+    derogations: ancien?.derogations ?? [],
+  };
+  for (const a of assets) {
+    const prev = lock.assets[a.id];
+    lock.assets[a.id] = {
+      type: a.type,
+      source: a.source,
+      hash: a.hash,
+      cible: a.cible,
+      installeLe: prev && prev.hash === a.hash ? prev.installeLe : now,
+    };
+  }
+  if (!dryRun) writeJson(dansProjet(proj, join(proj, "bonds-lock.json")), lock);
+  return lock;
+}
+
+// ── 8) Affichage ────────────────────────────────────────────────────────────
+
+function afficherProposition(profile, choix, loadout, assets, scores) {
+  log.h("Analyse du projet");
+  console.log(`  Projet   : ${profile.name} (${posix(profile.path)})`);
+  console.log(`  Stack    : ${profile.kinds.join(", ")}`);
+  console.log(`  Marqueurs: ${profile.markers.join(", ") || "(aucun)"}`);
+  if (scores && Object.keys(scores).length) {
+    console.log(`  Scores   : ${Object.entries(scores).map(([id, s]) => `${id}=${s.score}`).join("  ")}`);
+  }
+  log.h(`Loadout proposé : ${loadout.id} — ${loadout.nom}`);
+  console.log(`  Raison   : ${choix.raison}`);
+  if (loadout.chaine.length > 1) console.log(`  Héritage : ${loadout.chaine.join(" → ")}`);
+  if (loadout.description_fr) console.log(`  ${loadout.description_fr}`);
+  const par = (t) => assets.filter((a) => a.type === t);
+  const bloc = (titre, liste) => {
+    console.log(`\n  ${titre} (${liste.length}) :`);
+    for (const a of liste) console.log(`    - ${a.name}${a.resume_fr ? ` — ${a.resume_fr}` : ""}`);
+    if (!liste.length) console.log("    (aucun)");
+  };
+  bloc("Skills", par("skill"));
+  bloc("Agents (plafond 5)", par("agent"));
+  if (loadout.agentsEcartes.length) console.log(`    écartés par le plafond : ${loadout.agentsEcartes.join(", ")}`);
+  bloc("Serveurs MCP", par("mcp"));
+  if (loadout.design_md) console.log(`\n  DESIGN.md de référence : ${par("design-md").length} fichier(s) → .claude/design-md/`);
+  console.log(`  Template : core/templates/${loadout.template} → CLAUDE.md (bloc ${BLOC_DEBUT} … ${BLOC_FIN})`);
+  for (const n of loadout.notes_fr) console.log(`  Note     : ${n}`);
+}
+
+function afficherResultat(res, extras = []) {
+  log.h("Résultat");
+  const ligne = (e) => `    ${e.id.padEnd(36)} → ${e.cible.padEnd(40)} ${e.raison ?? ""}`;
+  console.log(`  Ajoutés (${res.ajoutes.length}) :`);
+  for (const e of res.ajoutes) console.log(ligne(e));
+  if (!res.ajoutes.length) console.log("    (aucun)");
+  console.log(`  Ignorés (${res.ignores.length}) :`);
+  for (const e of res.ignores) console.log(ligne(e));
+  if (!res.ignores.length) console.log("    (aucun)");
+  const notes = [...res.notes, ...extras];
+  console.log(`  Notes (${notes.length}) :`);
+  for (const n of notes) console.log(`    - ${n}`);
+  if (!notes.length) console.log("    (aucune)");
+}
+
+function demander(question) {
+  return new Promise((res) => {
+    const rl = createInterface({ input: process.stdin, output: process.stdout });
+    let fini = false;
+    rl.question(question, (a) => { fini = true; rl.close(); res(a.trim()); });
+    rl.on("close", () => { if (!fini) res(""); });
+  });
+}
+
+function aide() {
+  console.log(`Usage : node scripts/equip.mjs <projet> [options]
+
+Équipe un projet avec un loadout de BONDS (copie des skills/agents/design-md, fusion .mcp.json,
+CLAUDE.md balisé, bonds-lock.json). Rien n'est installé sans confirmation.
+
+Options :
+  --loadout=<id>   Impose le loadout (base | vitrine-premium | saas-webapp) au lieu de la détection
+  --dry-run        Affiche la proposition et ce qui serait écrit, sans rien écrire
+  --yes            Ne demande pas de confirmation (à utiliser après un --dry-run validé)
+  --force          Écrase les copies existantes (jamais de suppression)
+  --update         Compare bonds-lock.json au manifeste : assets modifiés / retirés / nouveaux ;
+                   avec --force applique les changements
+  --help           Cette aide
+
+Garde-fous : la cible doit contenir ${PROJECT_MARKERS.join(", ")} ; écritures confinées à
+.claude/, .mcp.json, CLAUDE.md et bonds-lock.json ; .mcp.json.bak créé une seule fois.`);
+}
+
+// ── 9) Commande principale ──────────────────────────────────────────────────
+
+async function modeUpdate(proj, args) {
+  const lockFile = join(proj, "bonds-lock.json");
+  if (!isFile(lockFile)) throw new Error(`Aucun bonds-lock.json dans ${proj} : lancez d'abord equip sans --update.`);
+  const ancien = readJson(lockFile);
+  const loadouts = loadLoadouts();
+  const loadoutId = args.loadout ?? ancien.loadout;
+  if (!loadouts[loadoutId]) throw new Error(`Loadout « ${loadoutId} » (du lock) introuvable dans core/loadouts/.`);
+  const loadout = resolveLoadout(loadoutId, loadouts);
+  const { parId } = lireManifeste();
+  const catalogue = lireCatalogue();
+  const plan = planifier(loadout, parId, catalogue);
+  for (const e of plan.erreurs) log.warn(e);
+
+  const voulus = new Map(plan.assets.map((a) => [a.id, a]));
+  const modifies = [], retires = [], nouveaux = [], horsLoadout = [];
+  for (const [id, e] of Object.entries(ancien.assets ?? {})) {
+    const m = parId.get(id);
+    // Un MCP absent du manifeste reste « core » tant qu'il figure au catalogue.
+    const encoreCore = m ? m.tier === "core" : id.startsWith("mcp:") && id.slice(4) in catalogue.mcpServers;
+    if (!encoreCore) { retires.push({ id, cible: e.cible }); continue; }
+    const v = voulus.get(id);
+    if (!v) { horsLoadout.push({ id, cible: e.cible }); continue; }
+    if (v.hash !== e.hash) modifies.push(v);
+  }
+  for (const a of plan.assets) if (!(a.id in (ancien.assets ?? {}))) nouveaux.push(a);
+
+  log.h(`Mise à jour : ${posix(proj)} (loadout ${loadoutId})`);
+  const liste = (titre, l, f = (x) => x.id) => {
+    console.log(`  ${titre} (${l.length}) :`);
+    for (const x of l) console.log(`    - ${f(x)}`);
+    if (!l.length) console.log("    (aucun)");
+  };
+  liste("Modifiés dans BONDS depuis l'installation", modifies, (a) => `${a.id} → ${a.cible}`);
+  liste("Nouveaux dans le loadout", nouveaux, (a) => `${a.id} → ${a.cible}`);
+  liste("Retirés du core (copies conservées, jamais supprimées)", retires, (a) => `${a.id} (${a.cible})`);
+  if (horsLoadout.length) liste("Présents dans le lock mais hors loadout actuel (non touchés)", horsLoadout);
+
+  const aFaire = [...modifies, ...nouveaux];
+  if (!aFaire.length) { log.ok("Rien à mettre à jour : le projet est aligné sur BONDS."); return 0; }
+  if (!args.force || args["dry-run"]) {
+    console.log(`\n  ${aFaire.length} changement(s) à appliquer : relancez avec --update --force pour écrire (dry-run : rien n'a été modifié).`);
+    return 0;
+  }
+  const res = installer(proj, aFaire, { force: true, dryRun: false });
+  ecrireLock(proj, loadoutId, plan.assets.filter((a) => a.id in (ancien.assets ?? {}) || aFaire.includes(a)), ancien, { dryRun: false });
+  afficherResultat(res, ["bonds-lock.json actualisé.", "Les serveurs MCP modifiés sont chargés au prochain démarrage de session."]);
+  return 0;
+}
+
+async function main() {
+  const args = parseArgs();
+  if (args.help) { aide(); return 0; }
+  if (!args._[0]) { aide(); throw new Error("Chemin du projet manquant."); }
+  const proj = resolve(args._[0]);
+  const dryRun = !!args["dry-run"];
+  verifierCible(proj);
+
+  if (args.update) return modeUpdate(proj, args);
+
+  const profile = analyze(proj);
+  const loadouts = loadLoadouts();
+  const choix = chooseLoadout(profile, loadouts, args.loadout ?? null);
+  const loadout = resolveLoadout(choix.id, loadouts);
+  const { parId } = lireManifeste();
+  const plan = planifier(loadout, parId, lireCatalogue());
+  if (plan.erreurs.length) {
+    throw new Error(`Le loadout « ${loadout.id} » n'est pas installable :\n  - ${plan.erreurs.join("\n  - ")}`);
+  }
+  afficherProposition(profile, choix, loadout, plan.assets, choix.scores);
+  for (const n of plan.notes) log.warn(n);
+
+  if (dryRun) {
+    log.info("Mode dry-run : rien ne sera écrit.");
+  } else if (!args.yes) {
+    const rep = (await demander("\nInstaller ce loadout dans le projet ? (o/N) ")).toLowerCase();
+    if (!["o", "oui", "y", "yes"].includes(rep)) { log.info("Annulé : rien n'a été écrit (relancez avec --yes après validation)."); return 0; }
+  }
+
+  // Installation
+  const res = installer(proj, plan.assets, { force: !!args.force, dryRun });
+
+  // CLAUDE.md
+  const tplFile = join(P.coreTemplates, loadout.template);
+  const extras = [];
+  if (!isFile(tplFile)) {
+    extras.push(`Template introuvable : core/templates/${loadout.template} — CLAUDE.md non touché.`);
+  } else {
+    const par = (t) => plan.assets.filter((a) => a.type === t);
+    const rendu = rendreTemplate(readText(tplFile), {
+      PROJECT_NAME: profile.name, LOADOUT: loadout.id, DATE: new Date().toISOString().slice(0, 10),
+      SKILLS_LIST: rendreListe(par("skill")), AGENTS_LIST: rendreListe(par("agent")), MCP_LIST: rendreListe(par("mcp")),
+    });
+    const claudeMd = dansProjet(proj, join(proj, "CLAUDE.md"));
+    const existant = isFile(claudeMd) ? readText(claudeMd) : null;
+    const nouveau = fusionnerClaudeMd(existant, rendu);
+    if (existant === nouveau) extras.push("CLAUDE.md : bloc BONDS inchangé.");
+    else {
+      if (!dryRun) writeText(claudeMd, nouveau);
+      extras.push(existant == null ? `${dryRun ? "[dry-run] " : ""}CLAUDE.md créé depuis ${loadout.template}.`
+        : `${dryRun ? "[dry-run] " : ""}CLAUDE.md : bloc ${BLOC_DEBUT} … ${BLOC_FIN} ${existant.includes(BLOC_DEBUT) ? "remplacé" : "ajouté en fin de fichier"}.`);
+    }
+  }
+
+  // Lock
+  const lockFile = join(proj, "bonds-lock.json");
+  const ancien = isFile(lockFile) ? readJson(lockFile) : null;
+  ecrireLock(proj, loadout.id, plan.assets, ancien, { dryRun });
+  extras.push(`${dryRun ? "[dry-run] " : ""}bonds-lock.json ${ancien ? "actualisé" : "créé"} (${plan.assets.length} assets, loadout ${loadout.id}).`);
+  if (res.ajoutes.some((e) => e.id.startsWith("mcp:"))) extras.push("Les serveurs MCP sont chargés au prochain démarrage de session Claude Code.");
+  if (loadout.design_md) extras.push("Pour un site vitrine : partir d'un DESIGN.md de .claude/design-md/ comme graine (taste-skill en amont, Impeccable en aval).");
+
+  afficherResultat(res, extras);
+  if (dryRun) log.ok("Dry-run terminé : aucune écriture.");
+  else log.ok(`Projet équipé : ${posix(proj)}`);
+  return 0;
+}
+
+const estScript = process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1])).href;
+if (estScript) {
+  main().then((code) => process.exit(code ?? 0)).catch((e) => { log.err(e.message); process.exit(1); });
+}

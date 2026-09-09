@@ -1,0 +1,26 @@
+{
+  "source": "https://github.com/NousResearch/hermes-agent",
+  "sourceType": "github",
+  "licence": "MIT",
+  "langue": "en",
+  "statut": "non-testé",
+  "runtime": "markdown",
+  "plateformes": [
+    "linux",
+    "macos",
+    "windows"
+  ],
+  "tags": [
+    "hermes",
+    "Multimodal",
+    "Image Segmentation",
+    "Computer Vision",
+    "SAM",
+    "Zero-Shot"
+  ],
+  "categories": [],
+  "resume_fr": "SAM: zero-shot image segmentation via points, boxes, masks.",
+  "importe_le": "2026-09-09",
+  "derniere_verif": null,
+  "note": "résumé FR à rédiger ; repris de ~/.second/skills/hermes-segment-anything"
+}

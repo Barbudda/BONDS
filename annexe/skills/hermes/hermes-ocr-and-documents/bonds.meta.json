@@ -1,0 +1,27 @@
+{
+  "source": "https://github.com/NousResearch/hermes-agent",
+  "sourceType": "github",
+  "licence": "MIT",
+  "langue": "en",
+  "statut": "non-testé",
+  "runtime": "python-stdlib",
+  "plateformes": [
+    "linux",
+    "macos",
+    "windows"
+  ],
+  "tags": [
+    "hermes",
+    "PDF",
+    "Documents",
+    "Research",
+    "Arxiv",
+    "Text-Extraction",
+    "OCR"
+  ],
+  "categories": [],
+  "resume_fr": "Extract text from PDFs/scans (pymupdf, marker-pdf).",
+  "importe_le": "2026-09-09",
+  "derniere_verif": null,
+  "note": "résumé FR à rédiger ; repris de ~/.second/skills/hermes-ocr-and-documents"
+}

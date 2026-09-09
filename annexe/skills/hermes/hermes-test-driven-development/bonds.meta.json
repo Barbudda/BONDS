@@ -1,0 +1,26 @@
+{
+  "source": "https://github.com/NousResearch/hermes-agent",
+  "sourceType": "github",
+  "licence": "MIT",
+  "langue": "en",
+  "statut": "non-testé",
+  "runtime": "markdown",
+  "plateformes": [
+    "linux",
+    "macos",
+    "windows"
+  ],
+  "tags": [
+    "hermes",
+    "testing",
+    "tdd",
+    "development",
+    "quality",
+    "red-green-refactor"
+  ],
+  "categories": [],
+  "resume_fr": "TDD: enforce RED-GREEN-REFACTOR, tests before code.",
+  "importe_le": "2026-09-09",
+  "derniere_verif": null,
+  "note": "résumé FR à rédiger ; repris de ~/.second/skills/hermes-test-driven-development"
+}

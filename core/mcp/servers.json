@@ -1,0 +1,255 @@
+{
+  "$comment": "Catalogue MCP de BONDS, repris du hub Second (~/.second/mcp/servers.json) le 2026-09-09 puis sanitisé. npx uniquement (pas d'uvx/pipx). Secrets : uniquement des ${VAR} en env, jamais de valeur en clair (doctor échoue sinon) ; la liste bonds.secret indique les variables à définir dans .env. Placeholders de chemin : {{PROJECT_ROOT}} (racine du projet équipé) et {{OBSIDIAN_VAULT}} (env OBSIDIAN_VAULT), résolus par equip. La clé « bonds » (statut, note, secret, categories, resume_fr) est retirée par equip avant fusion dans le .mcp.json du projet.",
+  "mcpServers": {
+    "filesystem": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-filesystem",
+        "{{PROJECT_ROOT}}"
+      ],
+      "bonds": {
+        "statut": "vérifié",
+        "note": "",
+        "secret": [],
+        "categories": [],
+        "resume_fr": "Accès fichiers (lecture/écriture) limité à la racine du projet équipé."
+      }
+    },
+    "memory": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-memory"
+      ],
+      "bonds": {
+        "statut": "vérifié",
+        "note": "",
+        "secret": [],
+        "categories": [
+          "base"
+        ],
+        "resume_fr": "Graphe de connaissances persistant entre sessions (entités, relations, observations)."
+      }
+    },
+    "sequential-thinking": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-sequential-thinking"
+      ],
+      "bonds": {
+        "statut": "vérifié",
+        "note": "",
+        "secret": [],
+        "categories": [
+          "base"
+        ],
+        "resume_fr": "Raisonnement pas à pas structuré pour les problèmes complexes."
+      }
+    },
+    "context7": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@upstash/context7-mcp"
+      ],
+      "bonds": {
+        "statut": "vérifié",
+        "note": "",
+        "secret": [],
+        "categories": [
+          "base"
+        ],
+        "resume_fr": "Documentation à jour des bibliothèques et frameworks, injectée à la demande."
+      }
+    },
+    "playwright": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@playwright/mcp@latest"
+      ],
+      "bonds": {
+        "statut": "vérifié",
+        "note": "",
+        "secret": [],
+        "categories": [
+          "vitrine-premium",
+          "saas-webapp"
+        ],
+        "resume_fr": "Pilotage d'un navigateur (navigation, captures, formulaires) pour tester et vérifier visuellement."
+      }
+    },
+    "chrome-devtools": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "chrome-devtools-mcp@latest"
+      ],
+      "bonds": {
+        "statut": "vérifié",
+        "note": "Ajouté par BONDS (absent du hub Second). Audits Lighthouse et traces de performance sur le site en cours.",
+        "secret": [],
+        "categories": [
+          "vitrine-premium",
+          "saas-webapp"
+        ],
+        "resume_fr": "Chrome DevTools en MCP : audits Lighthouse, traces de performance, réseau, console et captures pour mesurer LCP/CLS/INP."
+      }
+    },
+    "git": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@cyanheads/git-mcp-server"
+      ],
+      "env": {
+        "MCP_GIT_WORKING_DIR": "{{PROJECT_ROOT}}"
+      },
+      "bonds": {
+        "statut": "vérifié",
+        "note": "env MCP_GIT_WORKING_DIR = {{PROJECT_ROOT}} (résolu par equip).",
+        "secret": [],
+        "categories": [
+          "base"
+        ],
+        "resume_fr": "Opérations git (status, diff, log, commit, branches) sur le dépôt du projet."
+      }
+    },
+    "obsidian": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "obsidian-mcp",
+        "{{OBSIDIAN_VAULT}}"
+      ],
+      "bonds": {
+        "statut": "non-testé",
+        "note": "Désactivé dans le hub Second. Note Second : stdio incompatible avec le SDK MCP du daemon sous Windows (Connection closed) — marche en direct, à reprendre",
+        "secret": [],
+        "categories": [],
+        "resume_fr": "Lecture/écriture de notes dans le coffre Obsidian ({{OBSIDIAN_VAULT}})."
+      }
+    },
+    "sqlite": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-server-sqlite-npx",
+        "{{PROJECT_ROOT}}/data.db"
+      ],
+      "bonds": {
+        "statut": "non-testé",
+        "note": "Chemin de base remplacé : {{PROJECT_ROOT}}/data.db (le hub pointait sur second.db de Second). Désactivé dans le hub Second. Note Second : stdio incompatible avec le SDK MCP du daemon sous Windows (Connection closed) — marche en direct, à reprendre",
+        "secret": [],
+        "categories": [],
+        "resume_fr": "Requêtes SQL sur une base SQLite locale du projet ({{PROJECT_ROOT}}/data.db)."
+      }
+    },
+    "docker": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-server-docker"
+      ],
+      "bonds": {
+        "statut": "vérifié",
+        "note": "",
+        "secret": [],
+        "categories": [],
+        "resume_fr": "Gestion de conteneurs et d'images Docker depuis la session."
+      }
+    },
+    "taskmaster-ai": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "task-master-ai"
+      ],
+      "env": {
+        "ANTHROPIC_API_KEY": "${ANTHROPIC_API_KEY}"
+      },
+      "bonds": {
+        "statut": "non-testé",
+        "note": "Paquet instable (Cannot find module) et clé API Anthropic requise ; jamais validé depuis BONDS. Désactivé dans le hub Second. Note Second : paquet instable (Cannot find module) + clé requise",
+        "secret": [
+          "ANTHROPIC_API_KEY"
+        ],
+        "categories": [],
+        "resume_fr": "Gestion de tâches pilotée par IA (nécessite une clé API Anthropic)."
+      }
+    },
+    "figma": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "figma-developer-mcp",
+        "--stdio"
+      ],
+      "env": {
+        "FIGMA_API_KEY": "${FIGMA_API_KEY}"
+      },
+      "bonds": {
+        "statut": "non-testé",
+        "note": "Désactivé dans le hub Second. Note Second : stdio incompatible avec le SDK MCP du daemon sous Windows (Connection closed) — marche en direct, à reprendre",
+        "secret": [
+          "FIGMA_API_KEY"
+        ],
+        "categories": [
+          "vitrine-premium"
+        ],
+        "resume_fr": "Lecture des maquettes Figma (nœuds, styles, tokens) pour les convertir en code."
+      }
+    },
+    "ruflo": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "ruflo@latest",
+        "mcp",
+        "start"
+      ],
+      "bonds": {
+        "statut": "non-testé",
+        "note": "Paquet lourd et mouvant (ruflo@latest) ; connexion MCP instable observée sous Windows ; jamais validé depuis BONDS.",
+        "secret": [],
+        "categories": [],
+        "resume_fr": "Orchestration de swarms d'agents (claude-flow v3) : mémoire, hooks, coordination."
+      }
+    },
+    "n8n-mcp": {
+      "command": "docker",
+      "args": [
+        "run",
+        "-i",
+        "--rm",
+        "--init",
+        "-e",
+        "MCP_MODE=stdio",
+        "ghcr.io/czlonkowski/n8n-mcp:latest"
+      ],
+      "bonds": {
+        "statut": "non-testé",
+        "note": "Nécessite Docker Desktop démarré ; jamais validé depuis BONDS. Désactivé dans le hub Second. Note Second : 525+ nodes n8n (search_nodes, get_node_info, validate_workflow). Docker recommandé : démarrer Docker Desktop puis passer disabled:false. Fallback sans Docker: command npx, args [\"n8n-mcp\"]. Commande « docker » (pas npx) : dépend d'une installation locale.",
+        "secret": [],
+        "categories": [],
+        "resume_fr": "Catalogue et validation de workflows n8n (525+ nœuds), via Docker."
+      }
+    },
+    "hermes": {
+      "command": "hermes",
+      "args": [
+        "mcp",
+        "serve"
+      ],
+      "bonds": {
+        "statut": "non-testé",
+        "note": "Nécessite l'installation locale de Hermes Agent (commande `hermes`, pas npx) ; jamais validé depuis BONDS. Désactivé dans le hub Second. Note Second : Hermes Agent (Nous Research) en MCP stdio (~10 outils : web, navigateur+vision, image, TTS). À installer d'abord (irm https://hermes-agent.nousresearch.com/install.ps1 | iex ; hermes setup). USAGE RECOMMANDÉ : provisionner dans le .mcp.json du PROJET piloté (la session VS Code/Claude Code native gère stdio sans souci). Côté daemon, activer via config.hermes.enabled — mais le client MCP du SDK a des soucis stdio connus sous Windows (Connection closed), comme obsidian/sqlite/figma ci-dessus. Commande « hermes » (pas npx) : dépend d'une installation locale.",
+        "secret": [],
+        "categories": [],
+        "resume_fr": "Hermes Agent (Nous Research) en MCP : web, navigateur avec vision, image, TTS."
+      }
+    }
+  }
+}

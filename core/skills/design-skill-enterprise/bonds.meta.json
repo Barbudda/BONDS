@@ -1,0 +1,28 @@
+{
+  "source": "https://github.com/bergside/awesome-design-skills/tree/main/skills/enterprise",
+  "sourceType": "github",
+  "licence": "MIT",
+  "langue": "en",
+  "statut": "non-testé",
+  "runtime": "markdown",
+  "plateformes": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "tags": [
+    "design-system",
+    "design-skill",
+    "typeui",
+    "enterprise",
+    "dashboard",
+    "dark"
+  ],
+  "categories": [
+    "saas-webapp"
+  ],
+  "resume_fr": "Esthétique dark de plateforme cloud : grilles modulaires, panneaux vitrés et hiérarchie de données forte, pour des dashboards SaaS et outils de productivité.",
+  "importe_le": "2026-09-08",
+  "derniere_verif": null,
+  "note": "Dossier upstream skills/enterprise/ (SKILL.md + DESIGN.md, généré par typeui.sh) copié tel quel (commit f631a09). Installation upstream : npx typeui.sh pull enterprise. Frontmatter name: enterprise conservé."
+}

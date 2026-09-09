@@ -1,0 +1,17 @@
+{
+  "source": "second:Second/.claude/agents/backend-engineer.md",
+  "sourceType": "second",
+  "licence": null,
+  "langue": "fr",
+  "statut": "non-testé",
+  "runtime": "markdown",
+  "plateformes": [],
+  "tags": [
+    "second"
+  ],
+  "categories": [],
+  "resume_fr": "Ingénieur backend. À utiliser pour le daemon (apps/server), le core (packages/core), le protocole WebSocket, l'API Fastify, la persistance node:sqlite, le clie…",
+  "importe_le": "2026-09-09",
+  "derniere_verif": null,
+  "note": "résumé FR à rédiger"
+}

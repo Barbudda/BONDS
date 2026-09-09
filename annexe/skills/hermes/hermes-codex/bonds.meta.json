@@ -1,0 +1,26 @@
+{
+  "source": "https://github.com/NousResearch/hermes-agent",
+  "sourceType": "github",
+  "licence": "MIT",
+  "langue": "en",
+  "statut": "non-testé",
+  "runtime": "markdown",
+  "plateformes": [
+    "linux",
+    "macos",
+    "windows"
+  ],
+  "tags": [
+    "hermes",
+    "Coding-Agent",
+    "Codex",
+    "OpenAI",
+    "Code-Review",
+    "Refactoring"
+  ],
+  "categories": [],
+  "resume_fr": "Delegate coding to OpenAI Codex CLI (features, PRs).",
+  "importe_le": "2026-09-09",
+  "derniere_verif": null,
+  "note": "résumé FR à rédiger ; repris de ~/.second/skills/hermes-codex"
+}

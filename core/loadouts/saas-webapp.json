@@ -1,0 +1,64 @@
+{
+  "$comment": "SaaS / web app (front + backend + base de données) : hérite de base. L'ordre des skills/agents est une priorité : equip fusionne avec le loadout hérité puis plafonne les agents à 5 en gardant les premiers.",
+  "id": "saas-webapp",
+  "nom": "SaaS / web app",
+  "description_fr": "Application web avec compte utilisateur, données et backend : design system tenu par Impeccable, patterns front/back ECC, revue sécurité avant merge, Supabase et Postgres bien tenus, déploiement Vercel en preview d'abord.",
+  "herite": "base",
+  "detect": {
+    "deps_any": [
+      "@supabase/supabase-js",
+      "@supabase/ssr",
+      "prisma",
+      "@prisma/client",
+      "drizzle-orm",
+      "next-auth",
+      "@clerk/nextjs",
+      "stripe"
+    ],
+    "files_any": [
+      "supabase",
+      "prisma",
+      "drizzle.config.ts",
+      "app/api",
+      "src/app/api",
+      "middleware.ts",
+      "src/middleware.ts"
+    ],
+    "kinds_any": [
+      "fullstack",
+      "api",
+      "backend"
+    ],
+    "priorite": 2
+  },
+  "skills": [
+    "taste-skill",
+    "impeccable",
+    "react-design-craft",
+    "ecc-frontend-patterns",
+    "ecc-backend-patterns",
+    "ecc-security-review",
+    "supabase",
+    "supabase-postgres-best-practices",
+    "playwright-cli"
+  ],
+  "agents": [
+    "design-craft-expert",
+    "backend-expert",
+    "api-expert",
+    "database-expert",
+    "security-expert"
+  ],
+  "mcp": [
+    "playwright",
+    "chrome-devtools"
+  ],
+  "design_md": true,
+  "template": "CLAUDE.saas-webapp.md",
+  "notes_fr": [
+    "Agent optionnel hors plafond : code-reviewer (ECC), utile quand le projet a plusieurs contributeurs ou une PR longue à relire. Le demander explicitement à /bonds equip.",
+    "Si un projet est détecté à la fois vitrine-premium et saas-webapp (Next + Supabase + gsap, par exemple), saas-webapp prime : le backend impose plus de contraintes que la vitrine, et les skills de craft y sont déjà.",
+    "Les skills supabase et supabase-postgres-best-practices viennent de RankForge ; ils s'appliquent aussi à un Postgres nu (Neon, Prisma) pour la partie requêtes et index.",
+    "design_md = true : DESIGN.md sert ici de design system (tokens, composants, états), pas de manifeste artistique ; le tenir à jour à chaque nouvel écran."
+  ]
+}

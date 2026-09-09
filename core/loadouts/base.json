@@ -1,0 +1,40 @@
+{
+  "$comment": "Loadout de repli : tout projet web l'obtient quand aucun autre ne correspond. Les deux autres loadouts en héritent. Les noms renvoient aux dossiers plats de core/ et aux clés de core/mcp/servers.json.",
+  "id": "base",
+  "nom": "Socle commun",
+  "description_fr": "Méthode de travail (plans, débogage, TDD, vérification), économie de tokens, texte sans tics d'IA et les quatre MCP de base. S'applique à tout projet web ; les loadouts spécialisés l'étendent.",
+  "herite": null,
+  "detect": {
+    "deps_any": [],
+    "files_any": [],
+    "kinds_any": [],
+    "priorite": 0
+  },
+  "skills": [
+    "writing-plans",
+    "executing-plans",
+    "brainstorming",
+    "systematic-debugging",
+    "test-driven-development",
+    "verification-before-completion",
+    "ecc-coding-standards",
+    "token-economy",
+    "hermes-humanizer"
+  ],
+  "agents": [
+    "qa-test-expert"
+  ],
+  "mcp": [
+    "context7",
+    "sequential-thinking",
+    "memory",
+    "git"
+  ],
+  "design_md": false,
+  "template": "CLAUDE.base.md",
+  "notes_fr": [
+    "Loadout de repli : choisi quand la détection ne trouve ni front créatif ni backend/SaaS.",
+    "hermes-humanizer est le passage obligé du volet « texte » de /bonds audit : tout texte visible y passe avant livraison.",
+    "token-economy vient de Poliguide : CLAUDE.md terse et CODEMAP pour des sessions moins coûteuses."
+  ]
+}

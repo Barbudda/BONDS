@@ -1,0 +1,65 @@
+{
+  "$comment": "Site vitrine premium (niveau Awwwards) : hérite de base. L'ordre des skills/agents est une priorité : equip fusionne avec le loadout hérité puis plafonne les agents à 5 en gardant les premiers.",
+  "id": "vitrine-premium",
+  "nom": "Site vitrine premium",
+  "description_fr": "Site vitrine ou landing à ambition primée : direction artistique en amont (taste-skill, DESIGN.md), craft React, animation et 3D maîtrisées, Impeccable en aval, preuve par captures et Lighthouse.",
+  "herite": "base",
+  "detect": {
+    "deps_any": [
+      "next",
+      "vite",
+      "astro",
+      "gsap",
+      "three",
+      "@react-three/fiber",
+      "lenis",
+      "framer-motion",
+      "motion"
+    ],
+    "files_any": [],
+    "kinds_any": [
+      "frontend"
+    ],
+    "priorite": 1
+  },
+  "skills": [
+    "taste-skill",
+    "impeccable",
+    "react-design-craft",
+    "ui-ux-pro-max",
+    "creative-direction",
+    "luxury-design-system",
+    "immersive-landing-page",
+    "scroll-storytelling",
+    "scroll-cinema",
+    "webgl-hero",
+    "threejs-r3f-scene",
+    "interaction-lab",
+    "image-transformation-lab",
+    "motion-audit",
+    "visual-performance-optimizer",
+    "awwwards-redesign",
+    "img2threejs",
+    "playwright-cli"
+  ],
+  "agents": [
+    "design-craft-expert",
+    "creative-director",
+    "motion-designer",
+    "threejs-engineer",
+    "visual-qa"
+  ],
+  "mcp": [
+    "playwright",
+    "chrome-devtools",
+    "figma"
+  ],
+  "design_md": true,
+  "template": "CLAUDE.vitrine-premium.md",
+  "notes_fr": [
+    "Agents optionnels hors plafond : frontend-architect (architecture front lourde, monorepo, SSR complexe) et performance-engineer (budget perf serré, 3D sur mobile). Les demander explicitement à /bonds equip ; ils remplacent alors les derniers de la liste.",
+    "figma est conditionnel : son entrée du catalogue déclare un secret. Sans la variable d'environnement correspondante, retirer l'entrée de .mcp.json du projet plutôt que d'y coller une valeur.",
+    "img2threejs tourne en Python stdlib : vérifier « python --version » sur la machine avant de s'en servir ; son statut dans le manifeste dit s'il a été testé sous Windows.",
+    "design_md = true : equip copie un DESIGN.md de référence dans .claude/design-md/ ; c'est la graine de la direction artistique, à adapter au projet, jamais à copier tel quel."
+  ]
+}

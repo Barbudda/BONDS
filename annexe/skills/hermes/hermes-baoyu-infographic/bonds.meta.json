@@ -1,0 +1,25 @@
+{
+  "source": "https://github.com/NousResearch/hermes-agent",
+  "sourceType": "github",
+  "licence": "MIT",
+  "langue": "en",
+  "statut": "non-testé",
+  "runtime": "markdown",
+  "plateformes": [
+    "linux",
+    "macos",
+    "windows"
+  ],
+  "tags": [
+    "hermes",
+    "infographic",
+    "visual-summary",
+    "creative",
+    "image-generation"
+  ],
+  "categories": [],
+  "resume_fr": "Infographics: 21 layouts x 21 styles (信息图, 可视化).",
+  "importe_le": "2026-09-09",
+  "derniere_verif": null,
+  "note": "résumé FR à rédiger ; repris de ~/.second/skills/hermes-baoyu-infographic ; origine amont : https://github.com/JimLiu/baoyu-skills#baoyu-infographic"
+}

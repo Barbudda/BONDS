@@ -1,0 +1,29 @@
+{
+  "source": "https://github.com/Leonxlnx/taste-skill/tree/main/skills/taste-skill",
+  "sourceType": "github",
+  "licence": "MIT",
+  "langue": "en",
+  "statut": "non-testé",
+  "runtime": "markdown",
+  "plateformes": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "tags": [
+    "design",
+    "frontend",
+    "taste-skill",
+    "anti-slop",
+    "landing-page",
+    "gsap"
+  ],
+  "categories": [
+    "vitrine-premium",
+    "saas-webapp"
+  ],
+  "resume_fr": "Skill anti-slop (v2 expérimental) pour landing pages, portfolios et refontes : lit le brief, déduit la direction de design via trois curseurs (VARIANCE / MOTION / DENSITY), impose un pré-vol strict et des squelettes GSAP pour livrer des interfaces qui n'ont pas l'air templatées.",
+  "importe_le": "2026-09-08",
+  "derniere_verif": null,
+  "note": "Dossier upstream skills/taste-skill/ copié tel quel (commit ccbc156, branche main). Installation upstream : npx skills add https://github.com/Leonxlnx/taste-skill --skill \"design-taste-frontend\". Le nom de dossier BONDS diffère du dossier upstream ; le frontmatter (name: design-taste-frontend) est conservé."
+}

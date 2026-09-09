@@ -28,6 +28,11 @@
     "fork": false
   },
   "collecteLe": "2026-09-09T09:29:38.232Z",
-  "statut": "nouveau",
-  "score": 5
+  "statut": "admis",
+  "score": 5,
+  "tier": "annexe",
+  "destination": "annexe/skills/autres/icm-ops",
+  "admisLe": "2026-09-09T14:32:22.737Z",
+  "decideLe": "2026-09-09T14:32:22.737Z",
+  "raison": "icm-verifier vaut la lecture et tout est Python stdlib compatible Windows (CRLF géré), mais le pack suppose une architecture ICM que BONDS n'utilise pas : annexe."
 }

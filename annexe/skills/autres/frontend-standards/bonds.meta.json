@@ -1,0 +1,17 @@
+{
+  "source": "https://github.com/uysalsamet/web-standards/tree/HEAD/plugins/frontend-standards/skills/frontend",
+  "sourceType": "github",
+  "licence": "MIT",
+  "langue": "en",
+  "statut": "non-testé",
+  "runtime": "node",
+  "plateformes": [],
+  "tags": [],
+  "categories": [
+    "saas-webapp"
+  ],
+  "resume_fr": "Plugin de normes front contraignantes pour React 19 + Vite + TypeScript + TanStack Query (806 règles en 25 documents, 21 ADR, 5 outils d'audit bash/Node : standards, i18n, taille de bundle, nginx) avec gabarits Docker/nginx et portes CI ; référentiel d'ingénierie consultable pour saas-webapp, sans volet visuel.",
+  "importe_le": "2026-09-09",
+  "derniere_verif": null,
+  "note": "Référentiel React massif et MIT, utile en consultation pour saas-webapp, mais trop volumineux, sans guidance design et Windows non documenté (scripts bash via Git Bash) : annexe."
+}

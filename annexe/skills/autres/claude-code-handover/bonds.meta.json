@@ -1,0 +1,17 @@
+{
+  "source": "https://github.com/ahmad-saab/claude-code-handover",
+  "sourceType": "github",
+  "licence": "MIT",
+  "langue": "en",
+  "statut": "non-testé",
+  "runtime": "python-stdlib",
+  "plateformes": [],
+  "tags": [],
+  "categories": [
+    "base"
+  ],
+  "resume_fr": "Condense les transcripts .jsonl de Claude Code en pack de reprise greppable (timeline, index TSV, sessions allégées de 190 Mo à 3 Mo) pour repartir d'un /clear plutôt qu'un /compact, dans tout projet du loadout base.",
+  "importe_le": "2026-09-09",
+  "derniere_verif": null,
+  "note": "Python stdlib, chemins Windows de ~/.claude/projects gérés, MIT ; complète token-economy sur l'économie de contexte mais reste à vérifier en usage réel (4 commits)."
+}

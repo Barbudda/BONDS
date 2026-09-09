@@ -54,12 +54,43 @@
 1. **Système** : `DESIGN.md` (copié dans `.claude/design-md/`) est le **design system** du
    produit : tokens, composants, états, densité. Il est tenu à jour à chaque nouvel écran.
 2. **Direction** : `taste-skill` + `react-design-craft` → un mot de ton, palette non
-   conventionnelle, 2 polices, tokens `oklch` dans `@theme`, grille 4 px, hover/focus visibles,
-   `motion/react` (jamais `framer-motion`), pas de composant générique.
+   conventionnelle, 2 polices distinctives, tokens `oklch` dans `@theme`, grille 4 px, hover et
+   focus visibles, `motion/react` (jamais `framer-motion`), pas de composant générique.
 3. **Chaque écran passe Impeccable** : `/impeccable shape` → `craft` → `audit`. Un tableau de
    bord, un formulaire ou un écran vide méritent le même soin qu'une landing.
 4. **Preuve** : `playwright-cli` captures des états (vide, chargement, erreur, succès) +
    Lighthouse via `chrome-devtools` sur les pages publiques.
+
+## Règles de craft (priment sur `react-design-craft` en cas de conflit)
+
+- **Polices** : 2 polices distinctives (serif éditoriale + grotesque de caractère) ; Inter, Geist
+  et Space Grotesk exclues par défaut. **Palette** : 1 accent fort + neutres riches sur un fond
+  teinté, jamais blanc pur ; violet-et-noir, néon et pastels basiques exclus par défaut.
+- **Icônes : Phosphor, Tabler ou SVG maison ; lucide seulement si personnalisé et cohérent.**
+- **Pas de décor par défaut** : ni orbes flous, ni grille de points, ni sparkles, ni flèche qui
+  glisse au hover ; ombres douces à une seule direction.
+- **Démonstration réelle du produit** sur la landing (capture ou vidéo de l'app, jamais une
+  illustration abstraite) ; **témoignages réels ou aucun**.
+- **Squelettes de chargement** (`Skeleton`, `animate-pulse`) sur chaque écran de données, avec
+  états vide / erreur / succès dessinés.
+- **CGU et politique de confidentialité réelles, obligatoires** : un SaaS a toujours un
+  formulaire, un outil d'analytique ou un paiement.
+- Sections asymétriques plutôt que trois cartes ou trois tarifs en rang par réflexe.
+
+## Signaux « vibecodé » à éviter
+
+Huit **BLOQUANT**, numérotés comme dans `/bonds audit` (catégorie « Signaux vibecodés ») :
+
+- **#1** dégradé violent dans le hero (`bg-gradient-to-*` entre teintes saturées éloignées).
+- **#4** texte arc-en-ciel (`bg-clip-text` + dégradé à trois teintes ou plus).
+- **#7** emojis dans les textes d'interface ou le README.
+- **#9** tirets cadratins (—) dans les textes d'interface, en français comme en anglais.
+- **#12** faux témoignages (« John Doe », « Sarah K. », blocs cinq étoiles répétés, « CEO at Acme »).
+- **#15** la tournure « ce n'est pas X, c'est Y » / « it's not X, it's Y ».
+- **#26 / #27** CGU ou politique de confidentialité absentes alors qu'un formulaire, une newsletter,
+  un outil d'analytique ou un paiement existe (sans eux : AVERTISSEMENT).
+
+Les 22 autres (AVERTISSEMENT) : skill `signaux-vibecodes` et `/bonds audit`.
 
 ## Règles backend
 
@@ -88,10 +119,10 @@
 
 Pas « fini » tant qu'un critère **BLOQUANT** échoue, sauf dérogation explicite d'Hugo consignée
 dans `bonds-lock.json` (`derogations`). Visuel : Impeccable `/audit` propre sur chaque écran,
-zéro Lorem, pas de look shadcn par défaut, états vide / erreur / chargement designés. Texte :
-`hermes-humanizer`, aucun tic d'IA. Code + git : pas de commentaire signature IA, pas de
-sur-abstraction, README sans emojis, commits crédibles. Perf / a11y : LCP < 2,5 s, CLS < 0,1,
-INP < 200 ms, contraste AA, `prefers-reduced-motion`.
+zéro Lorem, pas de look shadcn par défaut, zéro signal vibecodé bloquant, états vide / erreur /
+chargement designés. Texte : `hermes-humanizer`, aucun tic d'IA. Code + git : pas de commentaire
+signature IA, pas de sur-abstraction, README sans emojis, commits crédibles. Perf / a11y :
+LCP < 2,5 s, CLS < 0,1, INP < 200 ms, contraste AA, `prefers-reduced-motion`.
 
 ## Arsenal installé
 

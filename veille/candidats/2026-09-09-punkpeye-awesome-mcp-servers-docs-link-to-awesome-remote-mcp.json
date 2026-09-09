@@ -15,6 +15,8 @@
     "entryId": "tag:github.com,2008:Grit::Commit/5c2e35ed712c636672a7d69a186f6d791f5cf66d"
   },
   "collecteLe": "2026-09-09T09:29:38.232Z",
-  "statut": "nouveau",
-  "score": 7
+  "statut": "rejeté",
+  "score": 7,
+  "decideLe": "2026-09-09T14:32:23.982Z",
+  "raison": "Commit de documentation d'une liste awesome, non installable."
 }

@@ -1,0 +1,15 @@
+{
+  "source": "https://github.com/xnfinite/icm-ops/tree/HEAD/skills/icm-verifier",
+  "sourceType": "github",
+  "licence": "MIT",
+  "langue": "en",
+  "statut": "non-testé",
+  "runtime": "python-stdlib",
+  "plateformes": [],
+  "tags": [],
+  "categories": [],
+  "resume_fr": "Trois skills d'exploitation d'un espace de travail ICM : icm-ledger consigne les conseils avec leurs falsifieurs puis note les résultats, icm-verifier contrôle les « c'est fait » au point de consommation, icm-maintain fait respecter des budgets de fichiers via un script Python stdlib testé sous Windows ; à consulter surtout pour icm-verifier.",
+  "importe_le": "2026-09-09",
+  "derniere_verif": null,
+  "note": "icm-verifier vaut la lecture et tout est Python stdlib compatible Windows (CRLF géré), mais le pack suppose une architecture ICM que BONDS n'utilise pas : annexe."
+}

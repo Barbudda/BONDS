@@ -27,6 +27,8 @@
     "keyword": "claude-code"
   },
   "collecteLe": "2026-09-09T09:29:38.232Z",
-  "statut": "nouveau",
-  "score": 5
+  "statut": "rejeté",
+  "score": 5,
+  "decideLe": "2026-09-09T14:32:22.753Z",
+  "raison": "Bibliothèque de schéma et de contrat pour outillage d'agents, pas un asset injectable."
 }

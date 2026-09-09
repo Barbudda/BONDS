@@ -38,6 +38,8 @@
     "fork": false
   },
   "collecteLe": "2026-09-09T09:29:38.232Z",
-  "statut": "nouveau",
-  "score": 5
+  "statut": "rejeté",
+  "score": 5,
+  "decideLe": "2026-09-09T14:32:24.294Z",
+  "raison": "Application Python avec uv.lock (pip requis), compte à 0 étoile et licence non précisée, qui refait le Claude Design déjà disponible dans Claude Code (skill design)."
 }

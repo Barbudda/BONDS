@@ -25,6 +25,11 @@
     "fork": false
   },
   "collecteLe": "2026-09-09T09:29:38.232Z",
-  "statut": "nouveau",
-  "score": 5
+  "statut": "admis",
+  "score": 5,
+  "tier": "annexe",
+  "destination": "annexe/skills/autres/arch-lens",
+  "admisLe": "2026-09-09T14:32:22.545Z",
+  "decideLe": "2026-09-09T14:32:22.545Z",
+  "raison": "Diagrammes d'architecture compilés depuis une analyse Markdown, Node 22 sans natif, MIT ; utile pour documenter un SaaS mais v0.1 sans étoiles et dépendant d'archify, donc annexe."
 }

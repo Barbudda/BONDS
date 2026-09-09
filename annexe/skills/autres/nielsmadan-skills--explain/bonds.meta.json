@@ -1,0 +1,15 @@
+{
+  "source": "https://github.com/nielsmadan/skills/tree/HEAD/skills",
+  "sourceType": "github",
+  "licence": "MIT",
+  "langue": "en",
+  "statut": "non-testé",
+  "runtime": "markdown",
+  "plateformes": [],
+  "tags": [],
+  "categories": [],
+  "resume_fr": "45 skills de revue de code (review-architecture, review-comments, review-perf, review-security), planification, tests, git et rédaction (deslop, improve-agent-instructions), générés depuis un dépôt maître, à piocher ponctuellement dans n'importe quel loadout.",
+  "importe_le": "2026-09-09",
+  "derniere_verif": null,
+  "note": "Recouvre largement superpowers et ECC, mais la famille review-* et deslop complètent la checklist code de PAS-IA ; MIT, Markdown, dégradation propre quand les CLI externes manquent, 0 étoile."
+}

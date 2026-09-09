@@ -14,6 +14,8 @@
     "language": "Python"
   },
   "collecteLe": "2026-09-09T09:29:38.232Z",
-  "statut": "nouveau",
-  "score": 9
+  "statut": "rejeté",
+  "score": 9,
+  "decideLe": "2026-09-09T14:32:22.848Z",
+  "raison": "Agent navigateur Python qui exige pip, hors périmètre et déjà couvert par playwright-cli et chrome-devtools."
 }

@@ -14,6 +14,11 @@
     "language": "JavaScript"
   },
   "collecteLe": "2026-09-09T09:29:38.232Z",
-  "statut": "nouveau",
-  "score": 9
+  "statut": "admis",
+  "score": 9,
+  "tier": "annexe",
+  "destination": "annexe/skills/autres/marketing-skills",
+  "admisLe": "2026-09-09T14:32:22.854Z",
+  "decideLe": "2026-09-09T14:32:22.854Z",
+  "raison": "Pack MIT de 60 skills Markdown (copywriting, CRO, pricing, SEO) directement utiles aux pages de vente, installable par npx skills add."
 }

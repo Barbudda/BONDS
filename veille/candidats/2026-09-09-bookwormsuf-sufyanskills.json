@@ -23,6 +23,23 @@
     "fork": false
   },
   "collecteLe": "2026-09-09T09:29:38.232Z",
-  "statut": "nouveau",
-  "score": 5
+  "statut": "admis",
+  "score": 5,
+  "tier": "annexe",
+  "destination": [
+    "annexe/skills/autres/sufyanskills--capture-screenshots",
+    "annexe/skills/autres/sufyanskills--explore-ui",
+    "annexe/skills/autres/sufyanskills--fable-orchestrator",
+    "annexe/skills/autres/sufyanskills--landing-page-prototype",
+    "annexe/skills/autres/sufyanskills--link-pass",
+    "annexe/skills/autres/sufyanskills--mobbin-reference-sweep",
+    "annexe/skills/autres/sufyanskills--research-code",
+    "annexe/skills/autres/sufyanskills--research-counter-bias",
+    "annexe/skills/autres/sufyanskills--research-coverage",
+    "annexe/skills/autres/sufyanskills--research-transcribe",
+    "annexe/skills/autres/sufyanskills--transcript-to-csv"
+  ],
+  "admisLe": "2026-09-09T14:32:24.351Z",
+  "decideLe": "2026-09-09T14:32:24.351Z",
+  "raison": "MIT, Python stdlib, Markdown ; explore-ui, landing-page-prototype et capture-screenshots sont pertinents, mobbin-reference-sweep exige un abonnement Mobbin ; un seul commit, donc annexe."
 }

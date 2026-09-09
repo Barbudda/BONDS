@@ -23,6 +23,11 @@
     "fork": false
   },
   "collecteLe": "2026-09-09T09:29:38.232Z",
-  "statut": "nouveau",
-  "score": 4
+  "statut": "admis",
+  "score": 4,
+  "tier": "annexe",
+  "destination": "annexe/skills/autres/anti-ui-slop",
+  "admisLe": "2026-09-09T14:32:24.371Z",
+  "decideLe": "2026-09-09T14:32:24.371Z",
+  "raison": "Emballé en extension Gemini mais le SKILL.md est agnostique et cite Claude Code, MIT + Apache-2.0, sans dépendance ; contrepoint utile à taste-skill (« travailler depuis le produit »), le MCP payant reste hors jeu."
 }

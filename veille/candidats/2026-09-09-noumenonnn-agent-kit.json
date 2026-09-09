@@ -26,6 +26,8 @@
     "fork": false
   },
   "collecteLe": "2026-09-09T09:29:38.232Z",
-  "statut": "nouveau",
-  "score": 5
+  "statut": "rejeté",
+  "score": 5,
+  "decideLe": "2026-09-09T14:32:22.594Z",
+  "raison": "Kit d'équipement de projet multi-agents (skills, instructions, helpers Node) : doublon fonctionnel de /bonds equip, même s'il est MIT et validé sous Windows."
 }

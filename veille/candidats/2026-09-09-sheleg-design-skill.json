@@ -34,6 +34,12 @@
     "keyword": "agent-skill"
   },
   "collecteLe": "2026-09-09T09:29:38.232Z",
-  "statut": "nouveau",
-  "score": 5
+  "statut": "admis",
+  "score": 5,
+  "tierDemande": "core",
+  "tier": "annexe",
+  "destination": "annexe/skills/autres/sheleg-design",
+  "admisLe": "2026-09-09T14:32:24.115Z",
+  "decideLe": "2026-09-09T14:32:24.115Z",
+  "raison": "Seul asset du lot qui vise explicitement l'anti-générique (« pas trois cartes, un dégradé et un hero qui ne fait rien ») avec une identité forte par pack, publié activement (89 versions npm, 265 commits) sous MIT et sans aucune dépendance ; le core dépasse déjà 40 skills, une entrée doit en faire sortir une."
 }

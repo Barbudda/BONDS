@@ -15,6 +15,8 @@
     "entryId": "tag:github.com,2008:Grit::Commit/b50a772f5542d791a995c5da910f02f372630fdb"
   },
   "collecteLe": "2026-09-09T09:29:38.232Z",
-  "statut": "nouveau",
-  "score": 8
+  "statut": "rejeté",
+  "score": 8,
+  "decideLe": "2026-09-09T14:32:23.955Z",
+  "raison": "Commit de fusion sans contenu, non installable."
 }

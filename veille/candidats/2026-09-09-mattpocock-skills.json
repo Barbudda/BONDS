@@ -14,6 +14,27 @@
     "language": "Shell"
   },
   "collecteLe": "2026-09-09T09:29:38.232Z",
-  "statut": "nouveau",
-  "score": 9
+  "statut": "admis",
+  "score": 9,
+  "tier": "annexe",
+  "destination": [
+    "annexe/skills/autres/matt-pocock-skills--ask-matt",
+    "annexe/skills/autres/matt-pocock-skills--code-review",
+    "annexe/skills/autres/matt-pocock-skills--codebase-design",
+    "annexe/skills/autres/matt-pocock-skills--diagnosing-bugs",
+    "annexe/skills/autres/matt-pocock-skills--domain-modeling",
+    "annexe/skills/autres/matt-pocock-skills--grill-with-docs",
+    "annexe/skills/autres/matt-pocock-skills--implement",
+    "annexe/skills/autres/matt-pocock-skills--improve-codebase-architecture",
+    "annexe/skills/autres/matt-pocock-skills--prototype",
+    "annexe/skills/autres/matt-pocock-skills--research",
+    "annexe/skills/autres/matt-pocock-skills--resolving-merge-conflicts",
+    "annexe/skills/autres/matt-pocock-skills--setup-matt-pocock-skills",
+    "annexe/skills/autres/matt-pocock-skills--tdd",
+    "annexe/skills/autres/matt-pocock-skills--to-spec",
+    "annexe/skills/autres/matt-pocock-skills--to-tickets"
+  ],
+  "admisLe": "2026-09-09T14:32:22.928Z",
+  "decideLe": "2026-09-09T14:32:22.928Z",
+  "raison": "Skills d'ingénierie MIT en Markdown (tdd, code-review, codebase-design, diagnosing-bugs), complémentaires de superpowers, installables par npx skills add."
 }

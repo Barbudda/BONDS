@@ -15,6 +15,8 @@
     "entryId": "tag:github.com,2008:Grit::Commit/7c80c18d8e0fd92e0f59e18d021b3f66428ddd49"
   },
   "collecteLe": "2026-09-09T09:29:38.232Z",
-  "statut": "nouveau",
-  "score": 7
+  "statut": "rejeté",
+  "score": 7,
+  "decideLe": "2026-09-09T14:32:23.983Z",
+  "raison": "MCP de raisonnement temporel et calendaire, hors périmètre web."
 }

@@ -34,6 +34,8 @@
     "fork": false
   },
   "collecteLe": "2026-09-09T09:29:38.232Z",
-  "statut": "nouveau",
-  "score": 5
+  "statut": "rejeté",
+  "score": 5,
+  "decideLe": "2026-09-09T14:32:22.584Z",
+  "raison": "Licence propriétaire interdisant redistribution et repackaging, avec tier Pro à clé : incompatible avec la copie dans les projets ; ecc-security-review couvre déjà le besoin."
 }

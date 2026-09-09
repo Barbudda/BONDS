@@ -39,6 +39,8 @@
     "fork": false
   },
   "collecteLe": "2026-09-09T09:29:38.232Z",
-  "statut": "nouveau",
-  "score": 4
+  "statut": "rejeté",
+  "score": 4,
+  "decideLe": "2026-09-09T14:32:24.379Z",
+  "raison": "Principes SOLID pour moteurs de jeu (Unity, Unreal, Godot), hors périmètre."
 }

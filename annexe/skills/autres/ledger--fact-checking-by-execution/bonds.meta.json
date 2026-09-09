@@ -1,0 +1,17 @@
+{
+  "source": "https://github.com/qbs784/ledger",
+  "sourceType": "github",
+  "licence": "MIT",
+  "langue": "en",
+  "statut": "non-testé",
+  "runtime": "markdown",
+  "plateformes": [],
+  "tags": [],
+  "categories": [
+    "base"
+  ],
+  "resume_fr": "Pack de 17 skills de preuve (receipts, what-counts-as-evidence, proving-the-regression, diagnosing-flakes, proving-code-is-dead, pushing-safely, recording-ui-evidence…) qui empêchent l'agent d'affirmer avoir vérifié ce qu'il n'a pas exécuté, avec évals et rétractations publiées ; renfort consultable de verification-before-completion pour le socle base.",
+  "importe_le": "2026-09-09",
+  "derniere_verif": null,
+  "note": "Discipline de preuve plus fine que verification-before-completion, Markdown avec évals Node optionnelles et dérivé MIT, mais 0 étoile : annexe."
+}

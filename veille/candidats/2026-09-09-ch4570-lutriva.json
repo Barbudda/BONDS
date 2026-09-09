@@ -25,6 +25,19 @@
     "fork": false
   },
   "collecteLe": "2026-09-09T09:29:38.232Z",
-  "statut": "nouveau",
-  "score": 5
+  "statut": "admis",
+  "score": 5,
+  "tier": "annexe",
+  "destination": [
+    "annexe/skills/autres/lutriva--ai-slop-remover",
+    "annexe/skills/autres/lutriva--ui-craft-bundle",
+    "annexe/skills/autres/lutriva--ui-quality-gate",
+    "annexe/skills/autres/lutriva--ui-slop-audit",
+    "annexe/skills/autres/lutriva--ui-visual-refine",
+    "annexe/skills/autres/lutriva--ux-flow-refine",
+    "annexe/skills/autres/lutriva--ux-writing"
+  ],
+  "admisLe": "2026-09-09T14:32:24.047Z",
+  "decideLe": "2026-09-09T14:32:24.047Z",
+  "raison": "Audit anti-slop substantiel (findings observé → impact → preuve → correction) sans dépendance, installeur Python stdlib facultatif, mais dépôt tout neuf à 0 étoile qui recouvre impeccable /audit : à essayer avant toute promotion."
 }

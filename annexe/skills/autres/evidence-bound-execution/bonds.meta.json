@@ -1,0 +1,17 @@
+{
+  "source": "https://github.com/ShiYuPro/evidence-bound-execution",
+  "sourceType": "github",
+  "licence": "MIT",
+  "langue": "en",
+  "statut": "non-testé",
+  "runtime": "python-stdlib",
+  "plateformes": [],
+  "tags": [],
+  "categories": [
+    "base"
+  ],
+  "resume_fr": "Oblige l'agent à relier chaque correction à un livrable et à produire des preuves vérifiables avant d'annoncer la fin d'une tâche ; complément de verification-before-completion pour le loadout base.",
+  "importe_le": "2026-09-09",
+  "derniere_verif": null,
+  "note": "Discipline de preuve avant de déclarer une tâche finie, Python stdlib, MIT ; recoupe verification-before-completion (retenu en core), donc annexe."
+}

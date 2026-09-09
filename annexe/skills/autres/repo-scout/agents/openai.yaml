@@ -1,0 +1,6 @@
+interface:
+  display_name: "Repo Scout — 裝忙 Skills"
+  short_description: "Find evidence-backed engineering work across a repository"
+  default_prompt: "Use $repo-scout to inspect this repository and draft evidence-backed improvements without modifying code or publishing issues."
+policy:
+  allow_implicit_invocation: false

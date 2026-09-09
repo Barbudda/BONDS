@@ -14,6 +14,11 @@
     "language": "HTML"
   },
   "collecteLe": "2026-09-09T09:29:38.232Z",
-  "statut": "nouveau",
-  "score": 8
+  "statut": "admis",
+  "score": 8,
+  "tier": "annexe",
+  "destination": "annexe/skills/autres/diagram-design",
+  "admisLe": "2026-09-09T14:32:23.218Z",
+  "decideLe": "2026-09-09T14:32:23.218Z",
+  "raison": "Skill MIT de 39 types de diagrammes éditoriaux en HTML/SVG, Python stdlib seulement pour l'import draw.io/Mermaid, CI Windows ; complémentaire d'archify."
 }

@@ -15,6 +15,8 @@
     "entryId": "tag:github.com,2008:Grit::Commit/73760dda0e9066194ff63d81cee5ad802df1238f"
   },
   "collecteLe": "2026-09-09T09:29:38.232Z",
-  "statut": "nouveau",
-  "score": 8
+  "statut": "rejeté",
+  "score": 8,
+  "decideLe": "2026-09-09T14:32:23.955Z",
+  "raison": "Dépôt visé (d1vai/d1v) introuvable (404) ; skill de déploiement lié à une plateforme propriétaire."
 }

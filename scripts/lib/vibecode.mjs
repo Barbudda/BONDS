@@ -1,0 +1,220 @@
+// scripts/lib/vibecode.mjs — les 30 signaux « vibecodé » (docs/PAS-IA.md, section dédiée).
+//
+// Détecteurs DÉTERMINISTES (regex, comptages) sur les fichiers texte d'un projet web. Ils ne prouvent
+// rien : ils signalent des défauts de starter que la revue visuelle confirme ou écarte. Sévérités
+// fixées au cadrage : BLOQUANT = {1, 4, 7, 9, 12, 15, 26, 27} (26/27 seulement si le site collecte des
+// données), tout le reste AVERTISSEMENT. Les messages citent le numéro du reel : « [n°22] … ».
+// Le signal 18 (démo réelle du produit) n'a qu'un test grossier ; il reste surtout une revue visuelle.
+
+import { extname, join, relative, basename } from "node:path";
+import { existsSync } from "node:fs";
+
+export const CATEGORIE = "Signaux vibecodés";
+export const BLOQUANTS = new Set([1, 4, 7, 9, 12, 15, 26, 27]);
+export const SIGNAUX = {
+  1: "dégradé violent", 2: "icônes lucide", 3: "fond blanc pur", 4: "texte arc-en-ciel", 5: "ombres portées",
+  6: "trois cartes en rang", 7: "emojis", 8: "verre liquide", 9: "tirets cadratins", 10: "Inter / Geist / Space Grotesk",
+  11: "liseré coloré à gauche", 12: "faux témoignages", 13: "grille bento", 14: "fenêtre de terminal",
+  15: "« ce n'est pas X, c'est Y »", 16: "puces à coche", 17: "trois offres tarifaires", 18: "pas de démo réelle",
+  19: "coins très arrondis partout", 20: "violet et noir", 21: "pas d'écran squelette", 22: "orbes flous",
+  23: "grille de points", 24: "icônes sparkle", 25: "flèches animées", 26: "pas de CGU", 27: "pas de politique de confidentialité",
+  28: "hover animé partout", 29: "couleurs néon", 30: "pastels basiques",
+};
+
+const MAX_PAR_SIGNAL = 10;
+const EXT_PROSE = new Set([".md", ".mdx", ".txt", ".html", ".htm"]);
+const EXT_COMPOSANT = new Set([".tsx", ".jsx", ".vue", ".svelte", ".astro"]);
+const EXT_STYLE = new Set([".css", ".scss", ".sass", ".less"]);
+const EXT_CODE = new Set([".js", ".ts", ".mjs", ".cjs"]);
+const EMOJI = /\p{Emoji_Presentation}|\p{Extended_Pictographic}\uFE0F/u;
+const TEINTES = "(?:purple|violet|fuchsia|pink|rose|indigo|blue|sky|cyan|teal|emerald|green|lime|yellow|amber|orange|red)";
+const COLLECTE = /<form\b|<input[^>]*type=["']email|newsletter|stripe|gtag\(|googletagmanager|plausible|posthog|@vercel\/analytics|umami|matomo|hotjar|mixpanel|segment\.com/i;
+const LITTERAL = /(["'`])((?:(?!\1)[^\\\n]){12,}?)\1/g;
+const TECHNIQUE = /^[\w\-:/[\].%#()\s,]+$/;
+
+/** Texte visible d'une ligne de composant : nœuds JSX (>texte<) et littéraux ≥ 12 caractères hors attributs techniques. */
+function copieDeLigne(l) {
+  const morceaux = [];
+  for (const m of l.matchAll(/>([^<>{}]{3,})</g)) morceaux.push(m[1]);
+  // Ligne de texte JSX nue (entre deux balises sur d'autres lignes) : aucun signe de code, au moins deux mots.
+  const nue = l.trim();
+  if (nue && !/[<>{}=;()`]|^\/\/|^\/\*|^\*|^import\b|^export\b|^const\b|^let\b|^return\b/.test(nue) && /\S+\s+\S+/.test(nue) && /[a-zà-ÿ]/i.test(nue)) morceaux.push(nue);
+  if (!/className=|class=|\bimport\b|\brequire\(|href=|src=|from ["']/.test(l)) {
+    for (const m of l.matchAll(LITTERAL)) {
+      if (!TECHNIQUE.test(m[2]) || /\s[a-zà-ÿ]/i.test(m[2])) morceaux.push(m[2]);
+    }
+  }
+  return morceaux.join(" ");
+}
+
+const NON_X_MAIS_Y = [
+  /\bit['’]?s not (?:a |an |the |about |just )?[^.,;!?]{2,60}[,;.]\s*(?:it['’]?s|that['’]?s)\b/i,
+  /\bce n['’]est pas (?:un |une |le |la |de |du |des )?[^.,;!?]{2,60}[,;.]\s*c['’]est\b/i,
+  /\bnot (?:a |an )?(?:[^.,;!?]{2,40})\.\s*(?:it['’]?s|a|an)\b[^.]{0,60}\b(?:superpower|brain|movement|experience|revolution)\b/i,
+];
+
+export function verifierSignaux(r, proj, fichiers, lireTexte) {
+  const compte = {};
+  const signaler = (n, fichier, ligne, detail) => {
+    compte[n] = (compte[n] ?? 0) + 1;
+    if (compte[n] > MAX_PAR_SIGNAL) return;
+    const msg = `[n°${n}] ${SIGNAUX[n]}${detail ? ` : ${detail}` : ""}`;
+    if (BLOQUANTS.has(n)) r.bloquant(CATEGORIE, fichier, ligne, msg); else r.avert(CATEGORIE, fichier, ligne, msg);
+  };
+  const avertir = (n, fichier, ligne, detail) => {
+    compte[n] = (compte[n] ?? 0) + 1;
+    if (compte[n] <= MAX_PAR_SIGNAL) r.avert(CATEGORIE, fichier, ligne, `[n°${n}] ${SIGNAUX[n]} : ${detail}`);
+  };
+  const seuil = (n, total, seuilMin, tops, unite) => {
+    if (total >= seuilMin) signaler(n, null, null, `${total} ${unite} (seuil ${seuilMin}), surtout ${tops.slice(0, 3).map(([f, c]) => `${f} (${c})`).join(", ")}`);
+  };
+  const parFichier = (obj, f, k = 1) => { obj[f] = (obj[f] ?? 0) + k; };
+  const tops = (obj) => Object.entries(obj).sort((a, b) => b[1] - a[1]);
+  const rel = (f) => relative(proj, f).split("\\").join("/");
+
+  const ombres = {}, coins = {}, hovers = {};
+  const pastels = new Set();
+  let fondSombre = false, accentViolet = false, aDesDonnees = false, aSquelette = false, collecte = false;
+  let aCgu = false, aConfidentialite = false, aMarkup = false, coches = 0;
+  const textes = new Map();
+
+  for (const f of fichiers) {
+    const ext = extname(f).toLowerCase();
+    const prose = EXT_PROSE.has(ext), composant = EXT_COMPOSANT.has(ext), style = EXT_STYLE.has(ext), code = EXT_CODE.has(ext);
+    if (!prose && !composant && !style && !code) continue;
+    const text = lireTexte(f);
+    if (text == null) continue;
+    textes.set(f, text);
+    const chemin = rel(f).toLowerCase();
+    const nom = basename(f).toLowerCase();
+    const readme = /^readme\./.test(nom);
+    if (composant || prose) aMarkup = true;
+    if (/(terms|cgu|cgv|conditions[-_ ]?g|mentions[-_ ]?legales|legal)/i.test(chemin)) aCgu = true;
+    if (/(privacy|confidentialit|rgpd|politique[-_ ]?de[-_ ]?confidentialite)/i.test(chemin)) aConfidentialite = true;
+    if (/href=["'][^"']*(terms|cgu|cgv|conditions|mentions-legales|legal)/i.test(text)) aCgu = true;
+    if (/href=["'][^"']*(privacy|confidentialite|rgpd)/i.test(text)) aConfidentialite = true;
+    if (COLLECTE.test(text)) collecte = true;
+    if (/\bfetch\(|useQuery\(|useSWR\(|supabase\.|prisma\.|getServerSideProps|drizzle/.test(text)) aDesDonnees = true;
+    if (/Skeleton|animate-pulse|skeleton/.test(text)) aSquelette = true;
+    if (composant && /\bbg-(black|zinc-950|neutral-950|gray-950|slate-950|stone-950)\b/.test(text)) fondSombre = true;
+    if (composant && /\b(purple|violet|fuchsia)-(400|500|600)\b/.test(text)) accentViolet = true;
+    if (style && /(background(?:-color)?|--background|--bg)\s*:\s*(#(?:0a0a0a|09090b|000000|000|111)\b)/i.test(text)) fondSombre = true;
+
+    // Vérifications à l'échelle du fichier (une fois par fichier).
+    if (composant || code) {
+      const imp = text.match(/import\s*\{([^}]*)\}\s*from\s*["']lucide-react["']/);
+      if (imp) {
+        const icones = imp[1].split(",").map((s) => s.trim()).filter(Boolean);
+        signaler(2, f, null, `import lucide-react (${icones.slice(0, 6).join(", ")}${icones.length > 6 ? "…" : ""})`);
+        if (icones.some((i) => /^Sparkles?$/.test(i))) signaler(24, f, null, "icône Sparkles importée");
+      }
+      if (/["']next\/font\/google["']/.test(text) && /\b(Inter|Geist|Geist_Mono|Space_Grotesk)\b/.test(text)) signaler(10, f, null, "next/font/google : Inter, Geist ou Space Grotesk");
+      if (/["']geist\/font/.test(text)) signaler(10, f, null, "police Geist importée");
+    }
+    if (/fonts\.googleapis\.com\/css2?\?family=(Inter|Geist|Space\+Grotesk)/i.test(text)) signaler(10, f, null, "Google Fonts : Inter, Geist ou Space Grotesk");
+    if (style && /font-family\s*:[^;]*\b(Inter|Geist|Space Grotesk)\b/i.test(text)) signaler(10, f, null, "font-family Inter, Geist ou Space Grotesk");
+    if (style && /\b(body|html|main)\s*\{[^}]*background(?:-color)?\s*:\s*(#fff\b|#ffffff\b|white\b)/i.test(text)) signaler(3, f, null, "background blanc pur sur body/html/main");
+    if (style && /--background\s*:\s*(#fff\b|#ffffff\b|0 0% 100%|oklch\(1 0 0\)|white)/i.test(text)) signaler(3, f, null, "variable --background blanche pure");
+    if (composant && /<(body|main|html)\b[^>]*\bbg-white\b/.test(text)) signaler(3, f, null, "bg-white sur body/main");
+    if (/\bbento\b/i.test(text) || (composant && /col-span-2/.test(text) && /row-span-2/.test(text))) signaler(13, f, null, "grille bento (col-span-2 + row-span-2 ou « bento »)");
+    if (composant && /\bpricing\b|\btarifs?\b/i.test(text)) {
+      const offres = new Set((text.match(/\b(Starter|Basic|Free|Pro|Premium|Business|Enterprise|Essentiel|Équipe|Entreprise)\b/g) ?? []).map((s) => s.toLowerCase()));
+      if (/grid-cols-3/.test(text) || offres.size >= 3) signaler(17, f, null, `section tarifs à trois offres (${[...offres].slice(0, 3).join(", ") || "grid-cols-3"})`);
+    }
+    if (composant && /testimonial|témoignage|avis client|what our (customers|users|clients) say|ils nous font confiance|trusted by/i.test(text)) {
+      const faux = text.match(/\b(John|Jane) Doe\b|\bSarah K\.|\bAlex M\.|\bJohn Smith\b|\bMarie D\.|\bJean Dupont\b|CEO at (Acme|Company|Startup|Example)|\bAcme (Inc|Corp)\b/i);
+      const etoiles = (text.match(/★{5}|⭐{5}|Array\(5\)\.fill|\[\.\.\.Array\(5\)\]/g) ?? []).length;
+      if (faux) signaler(12, f, null, `nom de remplissage « ${faux[0]} »`);
+      else if (etoiles >= 3) signaler(12, f, null, `${etoiles} blocs cinq étoiles identiques`);
+    }
+    if (composant && /<Terminal\b|terminal-window|\$ (npm (install|i) |npx |pnpm |yarn add )/.test(text)) signaler(14, f, null, "maquette de terminal dans l'interface");
+    if (composant && (text.match(/\bbg-(red|yellow|green)-(400|500)\b[^\n]*\brounded-full\b|\brounded-full\b[^\n]*\bbg-(red|yellow|green)-(400|500)\b/g) ?? []).length >= 3) signaler(14, f, null, "trois pastilles macOS (rouge, jaune, verte)");
+    if (composant && /\b(Sparkles?|SparklesIcon)\b/.test(text) && !/lucide-react/.test(text)) signaler(24, f, null, "composant Sparkle(s)");
+    if (/✨/.test(text)) signaler(24, f, null, "✨ dans le texte");
+    if (/\bneon\b/i.test(text) || /#(?:00ff[0-9a-f]{2}|ff00[0-9a-f]{2}|[0-9a-f]{2}ff00|39ff14|0ff\b|f0f\b)/i.test(text)) signaler(29, f, null, "couleur néon (#00ff…, #ff00…, « neon »)");
+    if (composant && fondSombre && /\btext-(fuchsia|cyan|lime)-(300|400)\b/.test(text)) signaler(29, f, null, "texte fuchsia/cyan/lime sur fond sombre");
+    for (const m of text.matchAll(/\bbg-(blue|pink|green|yellow|purple|indigo|rose|sky|emerald|amber|violet|orange)-(50|100)\b/g)) pastels.add(m[0]);
+
+    // Ligne par ligne.
+    const lignes = text.split("\n");
+    for (let i = 0; i < lignes.length; i++) {
+      const l = lignes[i];
+      const num = i + 1;
+      const contexte = lignes.slice(Math.max(0, i - 40), i).join("\n");
+      const hero = /\bhero\b|<header\b|<section\b/i.test(contexte + l);
+
+      // Texte visible (prose entière ; copie extraite des composants).
+      const copie = prose ? l : composant ? copieDeLigne(l) : "";
+      if (copie) {
+        if (EMOJI.test(copie)) signaler(7, f, num, `${readme ? "README" : "texte visible"} : ${copie.trim().slice(0, 60)}`);
+        if (/—/.test(copie)) signaler(9, f, num, copie.trim().slice(0, 70));
+        if (NON_X_MAIS_Y.some((re) => re.test(copie))) signaler(15, f, num, copie.trim().slice(0, 80));
+        if (/^\s*[-*]?\s*[✓✔✅]/.test(copie) || /<Check(?:Circle|Icon)?\b/.test(l)) coches++;
+      }
+      if (!composant && !style && !prose) continue;
+
+      // Dégradés (1, 4).
+      if (/\bbg-gradient-to-\w+\b/.test(l)) {
+        const from = l.match(new RegExp(`\\bfrom-${TEINTES}-\\d{2,3}\\b`));
+        const to = l.match(new RegExp(`\\bto-${TEINTES}-\\d{2,3}\\b`));
+        const via = /\bvia-\w+-\d{2,3}\b/.test(l);
+        if (/\bbg-clip-text\b/.test(l) && (via || (from && to))) signaler(4, f, num, "bg-clip-text + dégradé multicolore");
+        else if (from && to && from[0].split("-")[1] !== to[0].split("-")[1]) {
+          if (hero) signaler(1, f, num, `${from[0]} → ${to[0]} dans un hero/section`);
+          else avertir(1, f, num, `dégradé saturé hors hero (${from[0]} → ${to[0]}), à justifier`);
+        }
+      }
+      if (style && /linear-gradient\(/.test(l)) {
+        const stops = (l.match(/#[0-9a-f]{3,8}\b|hsl\(|rgb\(|\b(?:purple|violet|magenta|cyan|orange|pink|lime)\b/gi) ?? []).length;
+        if (/background-clip\s*:\s*text/.test(contexte + l) && stops >= 3) signaler(4, f, num, "background-clip: text + dégradé à trois teintes");
+        else if (stops >= 2) avertir(1, f, num, `linear-gradient à ${stops} teintes, dégradé violent probable`);
+      }
+      if (/\bbackdrop-blur(-\w+)?\b/.test(l) && /\bbg-(white|black)\/(5|10|20|30)\b/.test(l)) signaler(8, f, num, "backdrop-blur + fond translucide");
+      if (style && /backdrop-filter\s*:\s*blur/.test(l) && /rgba\(\s*(255|0)\s*,\s*(255|0)\s*,\s*(255|0)\s*,\s*0\.[0-3]/.test(contexte.slice(-300) + l)) signaler(8, f, num, "backdrop-filter blur + fond translucide");
+      if (/\bborder-l-4\b/.test(l) && new RegExp(`\\bborder-${TEINTES}-\\d{2,3}\\b`).test(l)) signaler(11, f, num, "border-l-4 coloré");
+      if (/\brounded-full\b/.test(l) && /\bblur-(2xl|3xl)\b/.test(l)) signaler(22, f, num, "rounded-full + blur-3xl (orbe décoratif)");
+      if (/dot-grid|bg-dot\b|dots?-pattern|bg-\[radial-gradient\(|radial-gradient\([^)]*(circle|#[0-9a-f]{3,8})[^)]*\)\s*[0-9.]+px\s+[0-9.]+px/i.test(l)) signaler(23, f, num, "motif de points");
+      if (/\bArrow(Right|UpRight|LongRight)\b/.test(l) && /group-hover:translate-x/.test(lignes.slice(Math.max(0, i - 2), i + 3).join(" "))) signaler(25, f, num, "ArrowRight + group-hover:translate-x");
+      if (/\bgrid-cols-3\b/.test(l) && /<h[1-3]\b[^>]*>[^<]*(features?|fonctionnalit|why |pourquoi|avantages|services|benefits|ce que|what we)/i.test(contexte)) signaler(6, f, num, "grid-cols-3 sous un titre Fonctionnalités / Pourquoi / Services");
+      const nbOmbres = (l.match(/\bshadow-(lg|xl|2xl)\b/g) ?? []).length + (style && /box-shadow\s*:[^;]*\b\d{2,}px/.test(l) ? 1 : 0);
+      if (nbOmbres) parFichier(ombres, rel(f), nbOmbres);
+      const nbCoins = (l.match(/\brounded-(2xl|3xl)\b/g) ?? []).length + (style && /border-radius\s*:\s*(?:(?:1[6-9]|[2-9]\d)px|(?:[1-9](?:\.\d+)?|\d{2,})rem)/.test(l) ? 1 : 0);
+      if (nbCoins) parFichier(coins, rel(f), nbCoins);
+      const nbHover = (l.match(/\bhover:(?:scale-1\d\d|-translate-y-\d|translate-y-\d|rotate-\d)/g) ?? []).length;
+      if (nbHover) parFichier(hovers, rel(f), nbHover);
+    }
+  }
+
+  // Comptages à l'échelle du projet.
+  const somme = (o) => Object.values(o).reduce((a, b) => a + b, 0);
+  seuil(5, somme(ombres), 6, tops(ombres), "ombres portées larges (shadow-lg/xl/2xl, box-shadow > 10px)");
+  seuil(19, somme(coins), 10, tops(coins), "rounded-2xl/3xl ou border-radius ≥ 16px");
+  seuil(28, somme(hovers), 8, tops(hovers), "hover:scale / translate / rotate");
+  if (coches >= 3) signaler(16, null, null, `${coches} puces à coche (✓ ✔ ✅ ou <Check/>)`);
+  if (pastels.size >= 3) signaler(30, null, null, `${pastels.size} teintes pastel (${[...pastels].slice(0, 4).join(", ")})`);
+  if (fondSombre && accentViolet) signaler(20, null, null, "fond noir/zinc-950 + accents violet/fuchsia");
+  if (aDesDonnees && !aSquelette) signaler(21, null, null, "données chargées (fetch, useQuery, supabase, prisma…) sans Skeleton ni animate-pulse");
+
+  // Hero sans visuel réel (18) : test grossier, la revue visuelle tranche.
+  const heroFile = ["src/app/page.tsx", "app/page.tsx", "src/pages/index.tsx", "pages/index.tsx", "index.html", "src/App.tsx"]
+    .map((p) => join(proj, p)).find((p) => existsSync(p));
+  if (heroFile && textes.has(heroFile)) {
+    const tout = textes.get(heroFile);
+    const tete = tout.split("\n").slice(0, 120).join("\n");
+    if (!/<(img|Image|video|iframe|picture)\b/.test(tete) && /pricing|dashboard|sign ?up|login|essai|inscription/i.test(tout)) {
+      signaler(18, heroFile, null, "hero d'app sans image, vidéo ni capture du produit (à confirmer visuellement)");
+    }
+  }
+
+  // Légal (26, 27) : bloquant seulement si le site collecte des données.
+  if (aMarkup) {
+    const legal = (n, msg) => (collecte ? signaler(n, null, null, msg) : avertir(n, null, null, msg));
+    if (!aCgu) legal(26, collecte ? "formulaire, newsletter, analytique ou paiement détecté sans page ni lien CGU" : "aucune page ni lien CGU (pas de collecte détectée)");
+    if (!aConfidentialite) legal(27, collecte ? "collecte détectée sans page ni lien de politique de confidentialité" : "aucune page ni lien de confidentialité (pas de collecte détectée)");
+  }
+
+  for (const [n, c] of Object.entries(compte)) {
+    if (c > MAX_PAR_SIGNAL) r.avert(CATEGORIE, null, null, `[n°${n}] ${SIGNAUX[n]} : ${c - MAX_PAR_SIGNAL} occurrence(s) de plus non listée(s)`);
+  }
+  return compte;
+}

@@ -15,6 +15,7 @@ import { join, resolve, extname } from "node:path";
 import { spawnSync } from "node:child_process";
 import { readJson } from "./lib/fs.mjs";
 import { log, parseArgs } from "./lib/log.mjs";
+import { verifierSignaux, CATEGORIE as CAT_SIGNAUX } from "./lib/vibecode.mjs";
 
 // ── Listes (les mots interdits vivent ici, pas dans le skill) ───────────────
 
@@ -54,7 +55,7 @@ const EXT_CODE = new Set([".js", ".jsx", ".ts", ".tsx", ".mjs", ".cjs", ".vue", 
 const EXT_STYLE = new Set([".css", ".scss", ".sass", ".less"]);
 const EXT_MARKUP = new Set([".html", ".htm", ".tsx", ".jsx", ".vue", ".svelte", ".astro", ".md", ".mdx"]);
 
-const CATEGORIES = ["Texte de remplissage", "AI-isms", "README", "Historique git", "Signature de code", "Accessibilité", "Mouvement réduit"];
+const CATEGORIES = ["Texte de remplissage", "AI-isms", "README", "Historique git", "Signature de code", "Accessibilité", "Mouvement réduit", CAT_SIGNAUX];
 
 // ── Utilitaires ─────────────────────────────────────────────────────────────
 
@@ -133,7 +134,7 @@ function verifierTexte(r, file, text, ext) {
   });
 }
 
-/** (c) README : densité d'emojis et titres « 🚀 Features ». */
+/** (c) README : présence et sections vides. Les emojis sont traités par le signal n°7 (BLOQUANT). */
 function verifierReadme(r, proj) {
   let readme = null;
   try { readme = readdirSync(proj).find((f) => /^readme\.(md|mdx|txt)$/i.test(f)) ?? null; } catch { /* ignore */ }
@@ -141,11 +142,14 @@ function verifierReadme(r, proj) {
   const file = join(proj, readme);
   const text = lireTexte(file);
   if (text == null) return;
-  const emojis = text.match(EMOJI_RE) ?? [];
-  if (emojis.length > MAX_EMOJIS_README) r.bloquant("README", file, null, `${emojis.length} emojis (maximum ${MAX_EMOJIS_README}) : ${[...new Set(emojis)].slice(0, 10).join(" ")}`);
-  else if (emojis.length > 0) r.avert("README", file, null, `${emojis.length} emoji(s) : un README sobre n'en a pas besoin.`);
-  text.split("\n").forEach((l, i) => {
-    if (EMOJI_TITRE_RE.test(l)) r.avert("README", file, i + 1, `titre avec emoji : ${l.trim().slice(0, 60)}`);
+  const lignes = text.split("\n");
+  lignes.forEach((l, i) => {
+    if (EMOJI_TITRE_RE.test(l)) r.avert("README", file, i + 1, `titre avec emoji : ${l.trim().slice(0, 60)} (voir aussi signal n°7)`);
+    if (/^#{1,6}\s/.test(l)) {
+      const suite = lignes.slice(i + 1).findIndex((x) => x.trim() !== "");
+      const prochain = lignes.slice(i + 1).findIndex((x) => /^#{1,6}\s/.test(x));
+      if (prochain !== -1 && (suite === -1 || suite >= prochain)) r.avert("README", file, i + 1, `section vide : ${l.trim().slice(0, 60)}`);
+    }
   });
 }
 
@@ -267,7 +271,9 @@ function aide() {
   console.log(`Usage : node scripts/audit.mjs <projet> [--json]
 
 Partie déterministe de la checklist pas-IA (docs/PAS-IA.md) : texte de remplissage, AI-isms FR/EN,
-emojis du README, historique git, signatures de code, accessibilité rapide, prefers-reduced-motion.
+README, historique git, signatures de code, accessibilité rapide, prefers-reduced-motion, et les
+30 signaux « vibecodé » (catégorie « Signaux vibecodés », messages [n°X] ; BLOQUANT : 1, 4, 7, 9, 12,
+15, 26, 27 — les deux derniers seulement si le site collecte des données).
 Ne scanne que les fichiers texte ≤ 1 Mo, hors node_modules/.next/dist/build/.git/.claude.
 
 Options :
@@ -297,6 +303,7 @@ function main() {
   verifierReadme(r, proj);
   verifierGit(r, proj);
   verifierMouvement(r, proj, fichiers);
+  verifierSignaux(r, proj, fichiers, lireTexte);
 
   const { bloquants, avertissements, verdict } = bilan(r);
   if (args.json) {

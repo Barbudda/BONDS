@@ -15,6 +15,8 @@
     "entryId": "tag:github.com,2008:Grit::Commit/32d018a0fd1b113a71c9e27866d2889f64cebd6e"
   },
   "collecteLe": "2026-09-09T09:29:38.232Z",
-  "statut": "nouveau",
-  "score": 8
+  "statut": "rejeté",
+  "score": 8,
+  "decideLe": "2026-09-09T14:32:23.956Z",
+  "raison": "Skills ScrapeCreators qui dépendent d'une API payante de scraping de réseaux sociaux, hors périmètre."
 }

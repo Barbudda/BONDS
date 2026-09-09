@@ -1,0 +1,17 @@
+{
+  "source": "https://github.com/Nova-Caelum/no-mistakes/tree/HEAD/skills/assumption-check",
+  "sourceType": "github",
+  "licence": "MIT",
+  "langue": "en",
+  "statut": "non-testé",
+  "runtime": "markdown",
+  "plateformes": [],
+  "tags": [],
+  "categories": [
+    "base"
+  ],
+  "resume_fr": "Trois skills contre le raisonnement sans preuve : assumption-check (valider les prémisses avant une décision d'architecture), sequential-thinking (adossé au MCP du même nom, déjà au catalogue) et verification-before-completion (variante de celui du core) ; assumption-check est la pièce nouvelle pour le socle base.",
+  "importe_le": "2026-09-09",
+  "derniere_verif": null,
+  "note": "assumption-check apporte une étape absente du core ; les deux autres skills doublonnent verification-before-completion et le MCP sequential-thinking, d'où l'annexe en ne retenant que assumption-check."
+}

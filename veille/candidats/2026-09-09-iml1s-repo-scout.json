@@ -31,6 +31,11 @@
     "fork": false
   },
   "collecteLe": "2026-09-09T09:29:38.232Z",
-  "statut": "nouveau",
-  "score": 5
+  "statut": "admis",
+  "score": 5,
+  "tier": "annexe",
+  "destination": "annexe/skills/autres/repo-scout",
+  "admisLe": "2026-09-09T14:32:22.610Z",
+  "decideLe": "2026-09-09T14:32:22.610Z",
+  "raison": "Backlog d'ingénierie étayé par des preuves sur tout un dépôt, Python stdlib, CI Windows validée ; licence GPL-3.0 qui interdit une copie légère dans un projet client, donc annexe seulement."
 }

@@ -24,6 +24,8 @@
     "keyword": "claude-code"
   },
   "collecteLe": "2026-09-09T09:29:38.232Z",
-  "statut": "nouveau",
-  "score": 4
+  "statut": "rejeté",
+  "score": 4,
+  "decideLe": "2026-09-09T14:32:24.381Z",
+  "raison": "Design systems prêts-à-porter d'un produit commercial (galerie accessible sur compte), à rebours de la doctrine pas-IA de BONDS ; seule la détection de dérive de tokens était intéressante."
 }

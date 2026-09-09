@@ -1,0 +1,17 @@
+{
+  "source": "https://github.com/Sirius-Auror/figma-design-system-builder",
+  "sourceType": "github",
+  "licence": "MIT",
+  "langue": "en",
+  "statut": "non-testé",
+  "runtime": "python-stdlib",
+  "plateformes": [],
+  "tags": [],
+  "categories": [
+    "vitrine-premium"
+  ],
+  "resume_fr": "Construit un système de design complet (tokens clair/sombre, atomes, molécules, gabarits de pages, contraste WCAG 2.2 AA calculé en OKLab, icônes Iconify) directement dans un fichier Figma via le MCP figma, script de palette en Python stdlib ; pour les projets vitrine-premium qui partent d'une maquette.",
+  "importe_le": "2026-09-09",
+  "derniere_verif": null,
+  "note": "Amont design sérieux (tokens sémantiques, a11y, reduced-motion) en Python stdlib, tributaire du MCP figma déjà au catalogue en conditionnel ; annexe faute d'usage vérifié."
+}

@@ -1,0 +1,15 @@
+{
+  "source": "https://github.com/Nightdreams-bat/claude-code-kit/tree/HEAD/skills",
+  "sourceType": "github",
+  "licence": "MIT",
+  "langue": "en",
+  "statut": "non-testé",
+  "runtime": "markdown",
+  "plateformes": [],
+  "tags": [],
+  "categories": [],
+  "resume_fr": "Kit personnel Windows-first (PowerShell, WezTerm) de 25 skills, 25 commandes et 7 sous-agents synthétisés depuis des workflows publiés ; scan-before-publish, web-debug, clone-website et claude-checkup sont les pièces à piocher au cas par cas.",
+  "importe_le": "2026-09-09",
+  "derniere_verif": null,
+  "note": "Dérivé de workflows déjà couverts par superpowers et ECC, mais rare kit pensé pour Windows, et le scan des secrets avant publication colle à la checklist code de PAS-IA ; 0 étoile, 4 commits, donc annexe seulement."
+}

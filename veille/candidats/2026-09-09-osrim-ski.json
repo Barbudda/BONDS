@@ -27,6 +27,8 @@
     "fork": false
   },
   "collecteLe": "2026-09-09T09:29:38.232Z",
-  "statut": "nouveau",
-  "score": 5
+  "statut": "rejeté",
+  "score": 5,
+  "decideLe": "2026-09-09T14:32:24.207Z",
+  "raison": "Gestionnaire de skills concurrent de npx skills et de bonds-lock.json, distribué en binaire Bun à installer à la main."
 }

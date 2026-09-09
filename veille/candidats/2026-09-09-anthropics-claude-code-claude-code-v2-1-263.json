@@ -15,6 +15,8 @@
     "entryId": "https://github.com/anthropics/claude-code/releases/tag/v2.1.263"
   },
   "collecteLe": "2026-09-09T09:29:38.232Z",
-  "statut": "nouveau",
-  "score": 7
+  "statut": "rejeté",
+  "score": 7,
+  "decideLe": "2026-09-09T14:32:22.469Z",
+  "raison": "Notes de version de Claude Code (correctifs), article / non installable comme asset."
 }

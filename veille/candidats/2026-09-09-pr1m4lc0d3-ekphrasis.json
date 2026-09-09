@@ -30,6 +30,11 @@
     "fork": false
   },
   "collecteLe": "2026-09-09T09:29:38.232Z",
-  "statut": "nouveau",
-  "score": 5
+  "statut": "admis",
+  "score": 5,
+  "tier": "annexe",
+  "destination": "annexe/skills/autres/ekphrasis",
+  "admisLe": "2026-09-09T14:32:22.584Z",
+  "decideLe": "2026-09-09T14:32:22.584Z",
+  "raison": "Méthode anti-slop pour les prompts d'image, pile dans l'approche pas-IA visuelle, Markdown pur, MIT ; un seul commit et zéro étoile, donc annexe en attendant un vrai test."
 }

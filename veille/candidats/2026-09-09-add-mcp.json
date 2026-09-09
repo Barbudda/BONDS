@@ -39,6 +39,8 @@
     "keyword": "claude-code"
   },
   "collecteLe": "2026-09-09T09:29:38.232Z",
-  "statut": "nouveau",
-  "score": 5
+  "statut": "rejeté",
+  "score": 5,
+  "decideLe": "2026-09-09T14:32:22.741Z",
+  "raison": "Installateur générique de MCP pour une dizaine d'agents (JS pur, Apache-2.0) ; equip.mjs gère déjà .mcp.json dans les projets, pas un asset à ranger."
 }

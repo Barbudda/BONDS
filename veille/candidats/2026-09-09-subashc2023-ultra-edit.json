@@ -29,6 +29,8 @@
     "fork": false
   },
   "collecteLe": "2026-09-09T09:29:38.232Z",
-  "statut": "nouveau",
-  "score": 5
+  "statut": "plus-tard",
+  "score": 5,
+  "decideLe": "2026-09-09T14:32:22.845Z",
+  "raison": "Pas de lancement npx (binaire Rust natif, prébuilts via marketplace) et besoin faible face à l'Edit natif de Claude Code : à voir par Hugo, sinon rejet."
 }

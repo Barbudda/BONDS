@@ -15,6 +15,8 @@
     "entryId": "tag:github.com,2008:Grit::Commit/a82e400d248869dd04a0515ade7b5fc15efab3ce"
   },
   "collecteLe": "2026-09-09T09:29:38.232Z",
-  "statut": "nouveau",
-  "score": 7
+  "statut": "rejeté",
+  "score": 7,
+  "decideLe": "2026-09-09T14:32:22.473Z",
+  "raison": "Commit de fusion d'une liste awesome, article / non installable."
 }

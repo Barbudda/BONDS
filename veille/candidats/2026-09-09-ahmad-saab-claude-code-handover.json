@@ -26,6 +26,11 @@
     "fork": false
   },
   "collecteLe": "2026-09-09T09:29:38.232Z",
-  "statut": "nouveau",
-  "score": 5
+  "statut": "admis",
+  "score": 5,
+  "tier": "annexe",
+  "destination": "annexe/skills/autres/claude-code-handover",
+  "admisLe": "2026-09-09T14:32:24.302Z",
+  "decideLe": "2026-09-09T14:32:24.302Z",
+  "raison": "Python stdlib, chemins Windows de ~/.claude/projects gérés, MIT ; complète token-economy sur l'économie de contexte mais reste à vérifier en usage réel (4 commits)."
 }

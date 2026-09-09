@@ -24,6 +24,11 @@
     "fork": false
   },
   "collecteLe": "2026-09-09T09:29:38.232Z",
-  "statut": "nouveau",
-  "score": 5
+  "statut": "admis",
+  "score": 5,
+  "tier": "annexe",
+  "destination": "annexe/skills/autres/buscar-skills",
+  "admisLe": "2026-09-09T14:32:22.591Z",
+  "decideLe": "2026-09-09T14:32:22.591Z",
+  "raison": "Grille d'audit de skills par lecture du SKILL.md, directement réutilisable pour le triage de la veille BONDS, Markdown pur, MIT ; contenu en espagnol et deux commits, donc annexe."
 }

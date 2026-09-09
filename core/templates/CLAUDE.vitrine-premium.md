@@ -54,29 +54,36 @@ tiennent, prends la moins attendue mais défendable, justifie-la en une phrase, 
 1. **Graine** : un `DESIGN.md` de référence est copié dans `.claude/design-md/` ; sinon
    `taste-skill` seul. La graine s'adapte au projet, elle ne se copie jamais telle quelle.
 2. **Direction** : `taste-skill` (design-taste-frontend) + `creative-direction` → **un mot de ton**,
-   une **palette non conventionnelle** (pas le bleu générique), **2 polices** complémentaires,
+   une **palette non conventionnelle** (pas le bleu générique), **2 polices distinctives**,
    une densité (aérée ou dense, pas les deux). Consigner le résultat dans `DESIGN.md`.
 3. **Exécution / vérification** : `/impeccable shape` (structure) → `craft` (finition) →
    `audit` / `critique` sur chaque page. Un audit rouge se corrige, il ne se commente pas.
 4. **Preuve** : `playwright-cli` captures desktop / tablette / mobile + Lighthouse via
    `chrome-devtools` (`lighthouse_audit`). Les chiffres vont dans la PR ou le message de fin.
 
-## Règles de craft (fusion de `react-design-craft`)
+## Règles de craft (fusion de `react-design-craft` ; en cas de conflit, ce bloc prime)
 
-- **Stance esthétique avant le code** : 2 polices Google complémentaires, 1 accent fort +
-  2-3 neutres riches, un mot de ton tenu dans chaque décision.
+- **Stance esthétique avant le code** : 2 polices distinctives (serif éditoriale + grotesque de
+  caractère ; **Inter, Geist et Space Grotesk exclues par défaut**), 1 accent fort + 2-3 neutres
+  riches sur un **fond teinté ou texturé, jamais blanc pur** ; violet-et-noir, néon et pastels
+  basiques exclus par défaut ; un mot de ton tenu dans chaque décision.
 - **Tokens** dans `@theme` (Tailwind v4) en `oklch` ; aucun hex sauvage dans les composants.
 - **Construire par couches** : structure → typographie → couleur et surface → micro-détails
   (hover, transitions 150-300 ms, arrondis) → animation seulement si elle clarifie.
-- Espacements sur grille : **multiples de 4 px**. Pas de valeur au hasard.
+- Espacements en **multiples de 4 px** ; contraste **≥ 4,5:1** (AA) sur tout texte.
 - Chaque élément interactif a un état **hover et focus visibles** ; ordre de tab logique.
-- Contraste **≥ 4,5:1** (AA) sur tout texte.
 - Animations : `motion/react`, **jamais `framer-motion`** ; GSAP + Lenis pour le scroll ;
   easing sur mesure, jamais `linear` brut ; stagger et ordre d'apparition pensés.
-- `lucide-react` en imports nommés ; `@radix-ui/*` pour les primitives accessibles.
+- **Icônes : Phosphor, Tabler ou SVG maison ; lucide seulement si personnalisé et cohérent.**
+  `@radix-ui/*` pour les primitives accessibles.
+- **Pas de décor par défaut** : ni orbes flous, ni grille de points, ni sparkles, ni flèche qui
+  glisse au hover ; ombres douces à une seule direction, jamais d'ombre portée partout.
+- Sections asymétriques plutôt que trois cartes en rang ; **témoignages réels ou aucun**.
+- **CGU et politique de confidentialité obligatoires** dès qu'un formulaire, une newsletter ou
+  un outil d'analytique existe.
 - **Pas de reset CSS global** (`* { margin: 0 }`) : Tailwind s'en charge.
 - Pas de `style={{ }}` quand une classe suffit ; pas d'animation sur chaque élément (effet de
-  foire) ; pas de dégradé rainbow ni d'ombre portée partout.
+  foire) ; pas de dégradé rainbow.
 - **Pas de Lorem Ipsum** : invente un contenu réel, cohérent avec le brief.
 - Pas de composant générique sans personnalité (card blanche, bouton bleu, hero centré à dégradé).
 - Un seul point focal par écran ; un moment « wow » par page, pas dix.
@@ -84,6 +91,21 @@ tiennent, prends la moins attendue mais défendable, justifie-la en une phrase, 
 - Commentaires seulement quand le pourquoi n'est pas évident.
 - 3D / images : GLB Draco ou meshopt, textures KTX2, images AVIF/WebP, lazy hors viewport,
   **repli mobile** (scène allégée ou image) obligatoire.
+
+## Signaux « vibecodé » à éviter
+
+Huit **BLOQUANT**, numérotés comme dans `/bonds audit` (catégorie « Signaux vibecodés ») :
+
+- **#1** dégradé violent dans le hero (`bg-gradient-to-*` entre teintes saturées éloignées).
+- **#4** texte arc-en-ciel (`bg-clip-text` + dégradé à trois teintes ou plus).
+- **#7** emojis dans les textes d'interface ou le README.
+- **#9** tirets cadratins (—) dans les textes d'interface, en français comme en anglais.
+- **#12** faux témoignages (« John Doe », « Sarah K. », blocs cinq étoiles répétés, « CEO at Acme »).
+- **#15** la tournure « ce n'est pas X, c'est Y » / « it's not X, it's Y ».
+- **#26 / #27** CGU ou politique de confidentialité absentes alors qu'un formulaire, une newsletter,
+  un outil d'analytique ou un paiement existe (sans eux : AVERTISSEMENT).
+
+Les 22 autres (AVERTISSEMENT) : skill `signaux-vibecodes` et `/bonds audit`.
 
 ## Barre perf et accessibilité (bloquante)
 
@@ -100,9 +122,9 @@ tiennent, prends la moins attendue mais défendable, justifie-la en une phrase, 
 
 Pas « fini » tant qu'un critère **BLOQUANT** échoue, sauf dérogation explicite d'Hugo consignée
 dans `bonds-lock.json` (`derogations`). Visuel : Impeccable `/audit` propre, zéro Lorem, pas de
-look par défaut, un point focal, états designés. Texte : `hermes-humanizer`, aucun tic d'IA.
-Code + git : pas de commentaire signature IA, README sans emojis, commits crédibles. Perf / a11y :
-la barre ci-dessus.
+look par défaut, zéro signal vibecodé bloquant, un point focal, états designés. Texte :
+`hermes-humanizer`, aucun tic d'IA. Code + git : pas de commentaire signature IA, README sans
+emojis, commits crédibles. Perf / a11y : la barre ci-dessus.
 
 ## Arsenal installé
 

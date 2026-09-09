@@ -8,40 +8,43 @@
 
 - **[BLOQUANT]** : le projet ne peut pas être déclaré fini tant que le point échoue.
 - **[AVERTISSEMENT]** : signalé dans le rapport, n'empêche pas la livraison.
-- Outils cités : `scripts/audit.mjs` (partie déterministe : grep, README, commits, secrets),
-  Impeccable `/audit` et `/critique` (skill `impeccable`), `playwright-cli` (captures et
-  parcours), `chrome-devtools` (`lighthouse_audit`, trace perf, émulation), `hermes-humanizer`
-  (réécriture du texte), `git log`.
+- Outils cités : `scripts/audit.mjs` (partie déterministe : grep, README, commits, secrets et les
+  détecteurs numérotés des 30 signaux « vibecodé »), Impeccable `/audit` et `/critique` (skill
+  `impeccable`), `playwright-cli` (captures et parcours), `chrome-devtools` (`lighthouse_audit`,
+  trace perf, émulation), `hermes-humanizer` (réécriture du texte), `git log`.
+- « Signal n » renvoie à la table « Les 30 signaux « vibecodé » » plus bas. Le skill core
+  `signaux-vibecodes` la porte dans les projets, avec le pourquoi et les alternatives.
 
 ## Visuel
 
 | Niveau | Critère | Vérification |
 |---|---|---|
 | BLOQUANT | Impeccable `/audit` sans détecteur rouge sur chaque page ou écran | `/impeccable audit` |
-| BLOQUANT | Zéro Lorem Ipsum, zéro « Titre ici », zéro image de remplissage | `scripts/audit.mjs` (grep) |
-| BLOQUANT | Pas de hero à dégradé générique, pas de look shadcn par défaut (card blanche, bouton bleu, icônes emoji) | `/impeccable critique` + captures `playwright-cli` |
+| BLOQUANT | Zéro Lorem Ipsum, zéro « Titre ici », zéro image de remplissage, zéro témoignage inventé (signal 12) | `scripts/audit.mjs` (grep, n° 12) |
+| BLOQUANT | Pas de hero à dégradé violent ni de texte arc-en-ciel (signaux 1, 4), pas de look shadcn par défaut (card blanche, bouton bleu, emojis en guise d'icônes : signal 7) | `/impeccable critique` + captures `playwright-cli` + `audit.mjs` n° 1, 4, 7 |
 | BLOQUANT | Un seul point focal par écran ; on sait où regarder en une seconde | captures desktop / tablette / mobile, revue humaine |
-| BLOQUANT | États vide, chargement, erreur, succès designés (pas « Loading… ») | parcours `playwright-cli` |
-| AVERTISSEMENT | Stance tenue partout : 2 polices, 1 accent, un mot de ton, une densité | `/impeccable audit`, `DESIGN.md` |
+| BLOQUANT | États vide, chargement, erreur, succès designés (pas « Loading… ») ; squelettes de chargement dans une app à données (signal 21) | parcours `playwright-cli` + `audit.mjs` n° 21 |
+| AVERTISSEMENT | Stance tenue partout : 2 polices, 1 accent, un mot de ton, une densité ; aucun défaut de starter gardé sans décision écrite dans `DESIGN.md` (lucide brut, blanc pur, Inter / Geist / Space Grotesk, violet-noir, néon, pastels Tailwind : signaux 2, 3, 10, 20, 29, 30) | `/impeccable audit`, `DESIGN.md`, `audit.mjs` |
+| AVERTISSEMENT | Mise en page et décor choisis, pas hérités du template : trois cartes, bande gauche, bento, trois tarifs, arrondis mous, ombres lourdes, verre dépoli, orbes, trame de points, fausse fenêtre terminal (signaux 5, 6, 8, 11, 13, 14, 17, 19, 22, 23) ; démo réelle du produit dans un hero SaaS (signal 18) | `audit.mjs` détecteurs + revue visuelle des captures |
 | AVERTISSEMENT | Responsive élégant, pas seulement « ça ne casse pas » | captures aux trois formats |
-| AVERTISSEMENT | Hover, curseur, transitions entre sections soignés | revue des captures et du parcours |
+| AVERTISSEMENT | Hover, curseur, transitions entre sections soignés et utiles : pas de `hover:scale` ni de flèche animée sur tout (signaux 25, 28) | revue des captures et du parcours + `audit.mjs` n° 25, 28 |
 
 ## Texte
 
 | Niveau | Critère | Vérification |
 |---|---|---|
 | BLOQUANT | Tout texte visible (UI, pages, README, e-mails) est passé par `hermes-humanizer` | skill `hermes-humanizer` |
-| BLOQUANT | Aucun tic d'IA de la liste FR/EN d'`audit.mjs` (« plongeons », « dans un monde où », « il est important de noter », « en somme », « delve », « seamless », « leverage », « robust », « tapestry », « elevate », « unlock », « game-changer »…) | `scripts/audit.mjs` (grep) |
+| BLOQUANT | Aucun tic d'IA de la liste FR/EN d'`audit.mjs` (« plongeons », « dans un monde où », « il est important de noter », « en somme », « delve », « seamless », « leverage », « robust », « tapestry », « elevate », « unlock », « game-changer »…), ni le motif « ce n'est pas X, c'est Y » / « it's not X, it's Y » (signal 15) | `scripts/audit.mjs` (grep, n° 15) |
+| BLOQUANT | Zéro emoji et zéro tiret cadratin dans le texte visible : interface, titres, boutons, README (signaux 7, 9) | `scripts/audit.mjs` n° 7, 9 |
 | BLOQUANT | Contenu réel et spécifique au projet, pas de phrase valable pour n'importe quel site | relecture |
-| AVERTISSEMENT | Pas de tirets cadratins en rafale, pas de listes de trois systématiques, pas d'emoji dans les titres | `scripts/audit.mjs` + relecture |
-| AVERTISSEMENT | Le ton correspond au mot de direction choisi dans `DESIGN.md` | relecture |
+| AVERTISSEMENT | Pas de listes de trois systématiques ni de listes en coches par réflexe (signal 16) ; le ton correspond au mot de direction choisi dans `DESIGN.md` | relecture + `audit.mjs` n° 16 |
 
 ## Code et historique git
 
 | Niveau | Critère | Vérification |
 |---|---|---|
 | BLOQUANT | Aucun commentaire signature IA (« Generated by », « As an AI », paraphrase de la ligne suivante, bandeaux décoratifs) | `scripts/audit.mjs` (grep) |
-| BLOQUANT | README sans emojis, sans section vide, sans « Features » génériques ; il décrit ce projet-là | `scripts/audit.mjs` |
+| BLOQUANT | README sans emojis (signal 7), sans section vide, sans « Features » génériques ; il décrit ce projet-là | `scripts/audit.mjs` |
 | BLOQUANT | Commits granulaires et crédibles : un sujet par commit, message en français, corps qui explique le pourquoi ; pas de commit fleuve « initial commit » à 200 fichiers après le premier | `git log --oneline`, `git log --stat` |
 | BLOQUANT | Aucun secret dans l'historique ni dans le code ; `.env` git-ignoré, `.env.example` sans valeur | `scripts/audit.mjs` (grep `sk-ant`, `ghp_`, `token`…) |
 | AVERTISSEMENT | Pas de sur-abstraction : helper à un seul usage, interface pour rien, config inutile, couche « au cas où » | relecture, agent `code-reviewer` si installé |
@@ -72,9 +75,54 @@
 |---|---|---|
 | BLOQUANT | Typecheck et tests passent ; les parcours critiques ont un test | `npm run typecheck`, `npm test` |
 | BLOQUANT | `.env` git-ignoré, `.env.example` présent et documenté | `scripts/audit.mjs` |
+| BLOQUANT si formulaire, newsletter, analytics ou paiement ; sinon AVERTISSEMENT | CGU et politique de confidentialité présentes, réelles, rédigées pour ce site et liées depuis le pied de page (signaux 26, 27) | `scripts/audit.mjs` n° 26, 27 + relecture |
 | AVERTISSEMENT | Bloc BONDS de `CLAUDE.md` à jour ; `bonds-lock.json` cohérent avec le manifeste | `/bonds status`, `/bonds update` |
 | AVERTISSEMENT | README et doc reflètent l'état réel (commandes qui marchent, captures récentes) | relecture, exécution des commandes citées |
 | AVERTISSEMENT | Pas de dépendance native, `npx` seulement, rien qui casse sous Windows + OneDrive | `package.json`, `npm run doctor` côté BONDS |
+
+## Les 30 signaux « vibecodé »
+
+Source : reel « 30 reasons your site looks vibecoded » (aj.on.ai, 2026), adopté par Hugo comme
+référence. Un signal **BLOQUANT** n'a pas sa place dans un projet fini. Un signal **AVERTISSEMENT**
+est un défaut de starter : acceptable seulement s'il est délibéré, consigné dans `DESIGN.md` et tenu
+partout. Détection : « audit.mjs n° X » désigne le détecteur du même numéro dans `scripts/audit.mjs`
+(grep déterministe) ; « revue visuelle » = captures `playwright-cli` relues en session ; Impeccable
+`/audit` recoupe les signaux de décor et de palette (1, 3, 5, 8, 19, 22, 23).
+
+| N° | Signal | Sévérité | Détection | Alternative recommandée |
+|---|---|---|---|---|
+| 1 | Dégradé violent dans le hero (`bg-gradient-to-*` entre teintes saturées éloignées, `linear-gradient` à 2 arrêts saturés ou plus dans un hero ou un en-tête de section) | BLOQUANT | audit.mjs n° 1 + Impeccable | fond teinté ou texturé ; au plus un dégradé ton sur ton, presque invisible |
+| 2 | Icônes lucide (`import … from "lucide-react"`) | AVERTISSEMENT | audit.mjs n° 2 | Phosphor, Tabler ou SVG maison ; lucide seulement si trait et taille sont personnalisés et cohérents |
+| 3 | Fond blanc pur (`#fff`, `bg-white` sur `body`, `html` ou `main`) | AVERTISSEMENT | audit.mjs n° 3 | blanc cassé, crème, gris chaud ou froid, ou fond texturé |
+| 4 | Texte arc-en-ciel (`bg-clip-text` + dégradé à 3 teintes ou plus) | BLOQUANT | audit.mjs n° 4 | titre en couleur pleine ; un seul accent fort |
+| 5 | Ombres portées lourdes (`shadow-lg/xl/2xl`, `box-shadow` à grand flou) | AVERTISSEMENT | audit.mjs n° 5 | ombre douce à une seule direction, ou bordure fine |
+| 6 | Trois cartes « Fonctionnalités » alignées (`grid-cols-3` sous un titre Features / Fonctionnalités) | AVERTISSEMENT | audit.mjs n° 6 + revue visuelle | sections asymétriques, une fonctionnalité par section |
+| 7 | Emojis dans l'interface ou le README | BLOQUANT | audit.mjs n° 7 | aucun ; icône SVG cohérente ou rien |
+| 8 | Verre dépoli (`backdrop-blur` + `bg-white/10` ou `bg-black/10`, « glass ») | AVERTISSEMENT | audit.mjs n° 8 | surfaces opaques, hiérarchie par le contraste |
+| 9 | Tirets cadratins (—) dans le texte d'interface, FR ou EN | BLOQUANT | audit.mjs n° 9 | point, deux-points, virgule ; phrases plus courtes |
+| 10 | Polices Inter, Geist ou Space Grotesk (`next/font/google`, `@import` Google Fonts, `font-family`) | AVERTISSEMENT | audit.mjs n° 10 | serif éditoriale + grotesque de caractère, nommées dans `DESIGN.md` |
+| 11 | Bande colorée à gauche (`border-l-4 border-<couleur>`) | AVERTISSEMENT | audit.mjs n° 11 | hiérarchie par l'espacement, la graisse et la taille |
+| 12 | Faux témoignages (« John Doe », « Sarah K. », « CEO at Acme », blocs 5 étoiles répétés) | BLOQUANT | audit.mjs n° 12 + relecture | témoignages réels (nom, entreprise, accord écrit) ou aucun |
+| 13 | Grille bento (« bento » dans les classes ou composants, `col-span-2` / `row-span-2` mélangés) | AVERTISSEMENT | audit.mjs n° 13 | grille éditoriale dont les colonnes suivent le contenu |
+| 14 | Fausse fenêtre de terminal (composant Terminal, `$ npm install` dans l'UI, trois points macOS) | AVERTISSEMENT | audit.mjs n° 14 + revue visuelle | vrai bloc de code coloré, ou capture du vrai terminal |
+| 15 | Motif « ce n'est pas X, c'est Y » / « it's not X, it's Y » | BLOQUANT | audit.mjs n° 15 | dire ce que c'est, directement, avec un fait |
+| 16 | Puces à coches (✓ ✔ ✅, `<Check />` en liste) | AVERTISSEMENT | audit.mjs n° 16 | liste typographique simple (tiret, numéro) ou prose |
+| 17 | Trois tarifs (section Pricing à 3 cartes, Starter / Pro / Enterprise) | AVERTISSEMENT | audit.mjs n° 17 + revue visuelle | une ou deux offres réelles, ou devis expliqué |
+| 18 | Pas de démonstration réelle du produit (hero SaaS sans capture ni vidéo) | AVERTISSEMENT | revue visuelle | capture ou vidéo du vrai produit, à jour |
+| 19 | Arrondis mous partout (`rounded-2xl` / `rounded-3xl`, 10 occurrences ou plus) | AVERTISSEMENT | audit.mjs n° 19 | un rayon unique et petit tenu partout, ou angles vifs |
+| 20 | Palette violet et noir (`bg-black` / `zinc-950` + accents purple / violet) | AVERTISSEMENT | audit.mjs n° 20 + revue visuelle | 1 accent fort, neutres riches |
+| 21 | Pas de squelettes de chargement (aucun composant Skeleton ni `animate-pulse` dans une app à données) | AVERTISSEMENT | audit.mjs n° 21 + parcours `playwright-cli` | squelettes à la forme du contenu, dimensions réservées |
+| 22 | Orbes radiales (divs décoratives `absolute rounded-full blur-3xl`) | AVERTISSEMENT | audit.mjs n° 22 | rien, ou une texture / photo intentionnelle |
+| 23 | Trame de points (`radial-gradient` en motif, « dot-grid », `bg-dot`) | AVERTISSEMENT | audit.mjs n° 23 | rien, ou une trame liée à l'identité (papier, grain) |
+| 24 | Icône étincelles (`Sparkles` de lucide, ✨) | AVERTISSEMENT | audit.mjs n° 24 | nommer la fonction ; pas d'icône « magie » |
+| 25 | Flèches animées (`ArrowRight` + `group-hover:translate-x`) | AVERTISSEMENT | audit.mjs n° 25 | flèche statique ; interaction qui montre un état |
+| 26 | Pas de CGU | BLOQUANT si formulaire, newsletter, analytics ou paiement ; sinon AVERTISSEMENT | audit.mjs n° 26 + relecture | CGU réelles, rédigées pour ce site |
+| 27 | Pas de politique de confidentialité | idem 26 | audit.mjs n° 27 + relecture | politique réelle, adaptée aux traitements du site |
+| 28 | Animations au survol partout (`hover:scale-105`, `hover:-translate-y`, 8 occurrences ou plus) | AVERTISSEMENT | audit.mjs n° 28 | interactions utiles ; hover seulement là où il informe |
+| 29 | Couleurs néon (`#00ff…`, `fuchsia-400` / `cyan-400` sur fond sombre, « neon ») | AVERTISSEMENT | audit.mjs n° 29 + revue visuelle | un accent saturé sur neutres riches, contraste AA |
+| 30 | Pastels de base (cartes `blue-100` / `pink-100` / `green-100` / `yellow-100`) | AVERTISSEMENT | audit.mjs n° 30 + revue visuelle | neutres riches + 1 accent ; pas de teinte Tailwind 100 posée telle quelle |
+
+Bloquants de cette table : 1, 4, 7, 9, 12, 15, et 26-27 dès que le site collecte quoi que ce soit.
 
 ## Verdict
 

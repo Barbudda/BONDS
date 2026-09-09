@@ -26,6 +26,27 @@
     "fork": false
   },
   "collecteLe": "2026-09-09T09:29:38.232Z",
-  "statut": "nouveau",
-  "score": 5
+  "statut": "admis",
+  "score": 5,
+  "tier": "annexe",
+  "destination": [
+    "annexe/skills/autres/nielsmadan-skills--blind-spots",
+    "annexe/skills/autres/nielsmadan-skills--check-agent-logs",
+    "annexe/skills/autres/nielsmadan-skills--code-review",
+    "annexe/skills/autres/nielsmadan-skills--commit",
+    "annexe/skills/autres/nielsmadan-skills--debug-log",
+    "annexe/skills/autres/nielsmadan-skills--deslop",
+    "annexe/skills/autres/nielsmadan-skills--doc",
+    "annexe/skills/autres/nielsmadan-skills--evaluate-tech",
+    "annexe/skills/autres/nielsmadan-skills--explain",
+    "annexe/skills/autres/nielsmadan-skills--guide",
+    "annexe/skills/autres/nielsmadan-skills--hard-fix",
+    "annexe/skills/autres/nielsmadan-skills--huh",
+    "annexe/skills/autres/nielsmadan-skills--ideation",
+    "annexe/skills/autres/nielsmadan-skills--improve-agent-instructions",
+    "annexe/skills/autres/nielsmadan-skills--library-docs"
+  ],
+  "admisLe": "2026-09-09T14:32:24.282Z",
+  "decideLe": "2026-09-09T14:32:24.282Z",
+  "raison": "Recouvre largement superpowers et ECC, mais la famille review-* et deslop complètent la checklist code de PAS-IA ; MIT, Markdown, dégradation propre quand les CLI externes manquent, 0 étoile."
 }

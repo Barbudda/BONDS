@@ -1,0 +1,17 @@
+{
+  "source": "https://github.com/bookwormsuf/sufyanskills/tree/HEAD/sufyanskills/skills",
+  "sourceType": "github",
+  "licence": "MIT",
+  "langue": "en",
+  "statut": "non-testé",
+  "runtime": "markdown",
+  "plateformes": [],
+  "tags": [],
+  "categories": [
+    "vitrine-premium"
+  ],
+  "resume_fr": "Skills de design et de recherche utilisateur : exploration d'UI, prototypes de landing page, captures d'écran via Playwright MCP, balayages de références Mobbin (MCP payant) et codage qualitatif d'entretiens, pour la phase d'exploration d'une vitrine premium.",
+  "importe_le": "2026-09-09",
+  "derniere_verif": null,
+  "note": "MIT, Python stdlib, Markdown ; explore-ui, landing-page-prototype et capture-screenshots sont pertinents, mobbin-reference-sweep exige un abonnement Mobbin ; un seul commit, donc annexe."
+}

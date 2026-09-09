@@ -33,6 +33,8 @@
     "fork": false
   },
   "collecteLe": "2026-09-09T09:29:38.232Z",
-  "statut": "nouveau",
-  "score": 5
+  "statut": "rejeté",
+  "score": 5,
+  "decideLe": "2026-09-09T14:32:22.672Z",
+  "raison": "Orchestration multi-agents par worktrees parallèles et scripts POSIX, à contre-courant de la contrainte machine (petits lots séquentiels) ; superpowers et writing-plans/executing-plans couvrent déjà le flux plan/exécution."
 }

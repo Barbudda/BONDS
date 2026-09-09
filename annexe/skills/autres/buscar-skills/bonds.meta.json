@@ -1,0 +1,15 @@
+{
+  "source": "https://github.com/Yukirave/buscar-skills/tree/HEAD/skills/buscar-skills",
+  "sourceType": "github",
+  "licence": "MIT",
+  "langue": "fr",
+  "statut": "non-testé",
+  "runtime": "markdown",
+  "plateformes": [],
+  "tags": [],
+  "categories": [],
+  "resume_fr": "Audite des skills d'agents en lisant leur SKILL.md (clarté des déclencheurs, substance, ressources, maintenance, adéquation à la stack) plutôt que les étoiles ; grille utile au triage de la veille, contenu en espagnol.",
+  "importe_le": "2026-09-09",
+  "derniere_verif": null,
+  "note": "Grille d'audit de skills par lecture du SKILL.md, directement réutilisable pour le triage de la veille BONDS, Markdown pur, MIT ; contenu en espagnol et deux commits, donc annexe."
+}

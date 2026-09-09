@@ -14,6 +14,18 @@
     "language": "JavaScript"
   },
   "collecteLe": "2026-09-09T09:29:38.232Z",
-  "statut": "nouveau",
-  "score": 7
+  "statut": "admis",
+  "score": 7,
+  "tier": "annexe",
+  "destination": [
+    "annexe/skills/autres/ponytail--ponytail",
+    "annexe/skills/autres/ponytail--ponytail-audit",
+    "annexe/skills/autres/ponytail--ponytail-debt",
+    "annexe/skills/autres/ponytail--ponytail-gain",
+    "annexe/skills/autres/ponytail--ponytail-help",
+    "annexe/skills/autres/ponytail--ponytail-review"
+  ],
+  "admisLe": "2026-09-09T14:32:23.978Z",
+  "decideLe": "2026-09-09T14:32:23.978Z",
+  "raison": "Ruleset MIT (AGENTS.md + skills) qui impose l'échelle YAGNI, réutilisation, stdlib, une ligne, puis implémentation minimale : recoupe directement le critère pas-IA de non sur-abstraction."
 }

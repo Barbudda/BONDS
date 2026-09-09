@@ -1,0 +1,15 @@
+{
+  "source": "https://github.com/emanoeI/spec-agent-skill/tree/HEAD/skill",
+  "sourceType": "github",
+  "licence": "MIT",
+  "langue": "en",
+  "statut": "non-testé",
+  "runtime": "markdown",
+  "plateformes": [],
+  "tags": [],
+  "categories": [],
+  "resume_fr": "Planification Markdown-first qui crée le contexte projet, route chaque demande par les vérifications pertinentes et rédige des prompts d'implémentation avec périmètre, risques, tests et retour arrière ; alternative à writing-plans, non retenue en core.",
+  "importe_le": "2026-09-09",
+  "derniere_verif": null,
+  "note": "Planification structurée (périmètre, risques, tests, retour arrière) en Markdown, MIT, sans natif ; doublon partiel de writing-plans/brainstorming (superpowers, retenus en core), gardé consultable."
+}

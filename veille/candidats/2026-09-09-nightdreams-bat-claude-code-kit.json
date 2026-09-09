@@ -28,6 +28,27 @@
     "fork": false
   },
   "collecteLe": "2026-09-09T09:29:38.232Z",
-  "statut": "nouveau",
-  "score": 5
+  "statut": "admis",
+  "score": 5,
+  "tier": "annexe",
+  "destination": [
+    "annexe/skills/autres/claude-code-kit--analyze-sessions",
+    "annexe/skills/autres/claude-code-kit--anti-sleep",
+    "annexe/skills/autres/claude-code-kit--ask-and-build",
+    "annexe/skills/autres/claude-code-kit--claude-checkup",
+    "annexe/skills/autres/claude-code-kit--clone-website",
+    "annexe/skills/autres/claude-code-kit--content-machine",
+    "annexe/skills/autres/claude-code-kit--context-artifacts",
+    "annexe/skills/autres/claude-code-kit--diagram-maker",
+    "annexe/skills/autres/claude-code-kit--grill-me",
+    "annexe/skills/autres/claude-code-kit--grilling",
+    "annexe/skills/autres/claude-code-kit--hydrate",
+    "annexe/skills/autres/claude-code-kit--level-up",
+    "annexe/skills/autres/claude-code-kit--manager",
+    "annexe/skills/autres/claude-code-kit--no-mistakes",
+    "annexe/skills/autres/claude-code-kit--pdf-craft"
+  ],
+  "admisLe": "2026-09-09T14:32:24.203Z",
+  "decideLe": "2026-09-09T14:32:24.203Z",
+  "raison": "Dérivé de workflows déjà couverts par superpowers et ECC, mais rare kit pensé pour Windows, et le scan des secrets avant publication colle à la checklist code de PAS-IA ; 0 étoile, 4 commits, donc annexe seulement."
 }

@@ -39,6 +39,8 @@
     "keyword": "claude-skill"
   },
   "collecteLe": "2026-09-09T09:29:38.232Z",
-  "statut": "nouveau",
-  "score": 5
+  "statut": "rejeté",
+  "score": 5,
+  "decideLe": "2026-09-09T14:32:24.206Z",
+  "raison": "yt-dlp via pip obligatoire pour les URL (Loom, YouTube) et clé OpenAI ou TwelveLabs pour la transcription ; hors périmètre web et hors contrainte stdlib."
 }

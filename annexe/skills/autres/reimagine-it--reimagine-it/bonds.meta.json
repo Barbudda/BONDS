@@ -1,0 +1,17 @@
+{
+  "source": "https://github.com/Kayforkind/reimagine-it",
+  "sourceType": "github",
+  "licence": "MIT",
+  "langue": "en",
+  "statut": "non-testé",
+  "runtime": "node",
+  "plateformes": [],
+  "tags": [],
+  "categories": [
+    "vitrine-premium"
+  ],
+  "resume_fr": "CLI et skill qui régénèrent une page HTML en composition visuelle dérivée de son contenu réel (typographie, palette OKLCH, mise en page générée), utile comme source d'idées de redesign hors ligne.",
+  "importe_le": "2026-09-09",
+  "derniere_verif": null,
+  "note": "Le dépôt visé (Kayforkind/reimagine-it, MIT, npm, Windows, hors ligne) redessine une page à partir de son contenu réel, ce qui rejoint le critère pas-IA de contenu spécifique ; à consulter pour l'idéation, pas pour livrer son HTML."
+}

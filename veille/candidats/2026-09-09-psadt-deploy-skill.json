@@ -26,6 +26,8 @@
     "keyword": "claude-skill"
   },
   "collecteLe": "2026-09-09T09:29:38.232Z",
-  "statut": "nouveau",
-  "score": 5
+  "statut": "rejeté",
+  "score": 5,
+  "decideLe": "2026-09-09T14:32:22.673Z",
+  "raison": "Hors périmètre : paquets Intune Win32 / PSADT."
 }

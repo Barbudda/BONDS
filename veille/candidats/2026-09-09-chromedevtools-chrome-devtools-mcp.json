@@ -14,6 +14,8 @@
     "language": "TypeScript"
   },
   "collecteLe": "2026-09-09T09:29:38.232Z",
-  "statut": "nouveau",
-  "score": 8
+  "statut": "rejeté",
+  "score": 8,
+  "decideLe": "2026-09-09T14:32:23.219Z",
+  "raison": "déjà dans BONDS (entrée chrome-devtools de core/mcp/servers.json)."
 }

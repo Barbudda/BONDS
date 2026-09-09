@@ -37,6 +37,8 @@
     "fork": false
   },
   "collecteLe": "2026-09-09T09:29:38.232Z",
-  "statut": "nouveau",
-  "score": 5
+  "statut": "plus-tard",
+  "score": 5,
+  "decideLe": "2026-09-09T14:32:22.754Z",
+  "raison": "define-done, planning et session-handoff méritent lecture, mais install.py crée des symlinks et seuls macOS, Linux et WSL sont annoncés : installation à la main par copie, à trancher par Hugo."
 }

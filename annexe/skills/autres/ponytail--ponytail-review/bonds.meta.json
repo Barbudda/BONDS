@@ -1,0 +1,17 @@
+{
+  "source": "https://github.com/DietrichGebert/ponytail",
+  "sourceType": "github",
+  "licence": "MIT",
+  "langue": "en",
+  "statut": "non-testé",
+  "runtime": "markdown",
+  "plateformes": [],
+  "tags": [],
+  "categories": [
+    "base"
+  ],
+  "resume_fr": "Fait écrire à l'agent le code minimal nécessaire (existe-t-il déjà, stdlib, dépendance installée, une ligne) sans jamais rogner sur la validation aux frontières, la sécurité et l'accessibilité.",
+  "importe_le": "2026-09-09",
+  "derniere_verif": null,
+  "note": "Ruleset MIT (AGENTS.md + skills) qui impose l'échelle YAGNI, réutilisation, stdlib, une ligne, puis implémentation minimale : recoupe directement le critère pas-IA de non sur-abstraction."
+}

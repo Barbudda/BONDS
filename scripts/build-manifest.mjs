@@ -13,7 +13,9 @@
 //   core/agents/<nom>.md                        → agent:<nom>
 //   annexe/agents/<pack>/<nom>.md               → agent:<pack>/<nom>
 //   core/design-md/<slug>.md (sauf INDEX.md)    → design-md:<slug>
+//   annexe/design-md/<slug>.md                  → design-md:<slug>   (tier annexe, sidecar <slug>.meta.json)
 //   core/mcp/servers.json (chaque clé)          → mcp:<clé>          (métadonnées dans son bloc "bonds")
+//   annexe/mcp/servers.json (chaque clé)        → mcp:<clé>          (tier annexe, jamais injecté par equip)
 //
 // Le frontmatter (name, description, tools, platforms, license) reste la source de vérité ; le sidecar
 // (bonds.meta.json pour un skill, <id>.meta.json pour un agent ou un design-md) porte le reste, complété
@@ -34,6 +36,10 @@ import { log, parseArgs } from "./lib/log.mjs";
 
 /** Packs reconnus dans annexe/ (un pack = une origine). Un autre nom n'est qu'un avertissement. */
 export const PACKS = ["hermes", "superpowers", "ecc", "ruflo", "second", "autres"];
+
+/** Étage annexe des MCP et des DESIGN.md : consultables, jamais injectés par equip (facultatifs sur disque). */
+export const ANNEXE_MCP = join(P.annexe, "mcp", "servers.json");
+export const ANNEXE_DESIGN_MD = join(P.annexe, "design-md");
 
 /** Fichiers .md qui ne sont jamais des assets. */
 const NON_ASSET_MD = new Set(["INDEX.md", "README.md"]);
@@ -189,13 +195,14 @@ function collectAgentsIn(dir, tier, pack, res) {
   }
 }
 
-function collectDesignMd(res) {
-  for (const sub of listDirs(P.coreDesignMd)) {
-    res.warnings.push(`${rel(join(P.coreDesignMd, sub))} : sous-dossier ignoré (attendu core/design-md/<slug>.md)`);
+/** DESIGN.md à plat dans un dossier (core/design-md ou annexe/design-md) ; même id `design-md:<slug>` aux deux étages. */
+function collectDesignMdIn(dir, tier, res) {
+  for (const sub of listDirs(dir)) {
+    res.warnings.push(`${rel(join(dir, sub))} : sous-dossier ignoré (attendu ${rel(dir)}/<slug>.md)`);
   }
-  for (const f of listFiles(P.coreDesignMd, ".md")) {
+  for (const f of listFiles(dir, ".md")) {
     if (NON_ASSET_MD.has(f)) continue;
-    const file = join(P.coreDesignMd, f);
+    const file = join(dir, f);
     const slug = f.replace(/\.md$/i, "");
     const { fm, invalide } = readFm(file);
     const { meta, erreur } = readSidecar(metaFor(file));
@@ -203,23 +210,28 @@ function collectDesignMd(res) {
     // frontmatter YAML cassé (fréquent en amont, descriptions non citées) est signalé sans bloquer.
     if (invalide) res.warnings.push(`${rel(file)} : frontmatter YAML invalide (fichier amont conservé tel quel), nom = slug`);
     const entry = makeEntry({
-      type: "design-md", tier: "core", idName: slug, fallbackName: slug,
+      type: "design-md", tier, idName: slug, fallbackName: slug,
       path: rel(file), hash: hashPath(file), fm, meta,
     });
     addAsset(res, entry, { erreur });
   }
 }
 
-function collectMcp(res) {
-  if (!isFile(P.coreMcp)) {
-    res.warnings.push(`${rel(P.coreMcp)} absent : aucun serveur MCP dans le manifeste`);
+/**
+ * Catalogue MCP (core/mcp/servers.json ou annexe/mcp/servers.json). Le catalogue core est attendu (son
+ * absence est signalée) ; l'annexe est facultative. Même id `mcp:<clé>` aux deux étages : une clé
+ * présente dans les deux catalogues est un doublon signalé par addAsset.
+ */
+function collectMcpIn(file, tier, res) {
+  if (!isFile(file)) {
+    if (tier === "core") res.warnings.push(`${rel(file)} absent : aucun serveur MCP core dans le manifeste`);
     return;
   }
   let catalogue;
   try {
-    catalogue = readJson(P.coreMcp);
+    catalogue = readJson(file);
   } catch (e) {
-    res.problems.push({ id: "mcp:*", tier: "core", path: rel(P.coreMcp), problemes: [`catalogue illisible (${e.message})`] });
+    res.problems.push({ id: "mcp:*", tier, path: rel(file), problemes: [`catalogue illisible (${e.message})`] });
     return;
   }
   const servers = catalogue?.mcpServers && typeof catalogue.mcpServers === "object" ? catalogue.mcpServers : {};
@@ -236,7 +248,7 @@ function collectMcp(res) {
     if (!meta.runtime) meta.runtime = command === "docker" ? "docker" : command === "npx" || command === "node" ? "node" : "binaire";
     const secret = Array.isArray(bonds.secret) ? bonds.secret.map(String) : Object.keys(conf.env ?? {});
     const entry = makeEntry({
-      type: "mcp", tier: "core", idName: key, fallbackName: key, path: rel(P.coreMcp),
+      type: "mcp", tier, idName: key, fallbackName: key, path: rel(file),
       // Empreinte de la configuration seule (sans le bloc "bonds"), pour qu'un changement de
       // métadonnée ne fasse pas croire à equip/update que le serveur a changé.
       hash: sha1(stableStringify(conf)),
@@ -285,8 +297,10 @@ export function buildManifest() {
     res.warnings.push(`annexe/agents/${f} : agent posé directement sous annexe/agents, ignoré (attendu annexe/agents/<pack>/<nom>.md)`);
   }
 
-  collectDesignMd(res);
-  collectMcp(res);
+  collectDesignMdIn(P.coreDesignMd, "core", res);
+  collectDesignMdIn(ANNEXE_DESIGN_MD, "annexe", res);
+  collectMcpIn(P.coreMcp, "core", res);
+  collectMcpIn(ANNEXE_MCP, "annexe", res);
 
   res.assets.sort(cmpAssets);
   const manifest = {

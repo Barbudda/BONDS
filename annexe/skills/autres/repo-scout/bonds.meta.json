@@ -1,0 +1,15 @@
+{
+  "source": "https://github.com/ImL1s/repo-scout/tree/HEAD/skills/repo-scout",
+  "sourceType": "github",
+  "licence": "GPL-3.0-or-later (versions ≤ 0.1.0 en MIT)",
+  "langue": "en",
+  "statut": "non-testé",
+  "runtime": "python-stdlib",
+  "plateformes": [],
+  "tags": [],
+  "categories": [],
+  "resume_fr": "Dresse un backlog d'ingénierie priorisé et étayé par des preuves (bugs reproduits, risques non vérifiés, améliorations) sur tout un dépôt sans inventer de trouvailles, pour la maintenance d'un SaaS existant.",
+  "importe_le": "2026-09-09",
+  "derniere_verif": null,
+  "note": "Backlog d'ingénierie étayé par des preuves sur tout un dépôt, Python stdlib, CI Windows validée ; licence GPL-3.0 qui interdit une copie légère dans un projet client, donc annexe seulement."
+}

@@ -1,0 +1,17 @@
+{
+  "source": "https://github.com/alimansoor2003/claude-security-audit-skill",
+  "sourceType": "github",
+  "licence": "MIT",
+  "langue": "en",
+  "statut": "non-testé",
+  "runtime": "markdown",
+  "plateformes": [],
+  "tags": [],
+  "categories": [
+    "saas-webapp"
+  ],
+  "resume_fr": "Audit de sécurité en 19 points (dépendances, secrets et .env, authentification, API, entrées et XSS, configuration et en-têtes) tenu dans un seul SKILL.md, scanners externes optionnels ; complément consultable d'ecc-security-review pour saas-webapp.",
+  "importe_le": "2026-09-09",
+  "derniere_verif": null,
+  "note": "Checklist plus large qu'ecc-security-review, Markdown pur et MIT, mais recoupe le core et n'a aucune adoption : annexe."
+}

@@ -1,0 +1,18 @@
+{
+  "source": "https://github.com/heygen-com/hyperframes",
+  "sourceType": "github",
+  "licence": "Apache-2.0",
+  "langue": "en",
+  "statut": "non-testé",
+  "runtime": "binaire",
+  "plateformes": [],
+  "tags": [],
+  "categories": [
+    "vitrine-premium",
+    "saas-webapp"
+  ],
+  "resume_fr": "Transforme du HTML animé en vidéo MP4 déterministe (Chrome headless + ffmpeg) avec des skills de tour de site et de vidéo de lancement, pour montrer un vrai produit plutôt qu'une capture factice.",
+  "importe_le": "2026-09-09",
+  "derniere_verif": null,
+  "note": "Apache-2.0, Node 22+, Windows documenté, 20 skills livrés par npx skills add ; répond au signal 18 (vraie démo produit) mais exige ffmpeg installé à part."
+}

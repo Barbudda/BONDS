@@ -1,0 +1,15 @@
+{
+  "source": "https://github.com/cathrynlavery/diagram-design/tree/HEAD/skills/diagram-design",
+  "sourceType": "github",
+  "licence": "MIT",
+  "langue": "en",
+  "statut": "non-testé",
+  "runtime": "markdown",
+  "plateformes": [],
+  "tags": [],
+  "categories": [],
+  "resume_fr": "Dessine des diagrammes éditoriaux (architecture, flux, séquences, graphiques) en HTML/SVG sobres, un seul accent et sans ombres, et redessine des fichiers draw.io ou Mermaid.",
+  "importe_le": "2026-09-09",
+  "derniere_verif": null,
+  "note": "Skill MIT de 39 types de diagrammes éditoriaux en HTML/SVG, Python stdlib seulement pour l'import draw.io/Mermaid, CI Windows ; complémentaire d'archify."
+}

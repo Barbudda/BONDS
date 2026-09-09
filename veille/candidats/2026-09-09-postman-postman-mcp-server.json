@@ -37,6 +37,11 @@
     "keyword": "mcp-server"
   },
   "collecteLe": "2026-09-09T09:29:38.232Z",
-  "statut": "nouveau",
-  "score": 4
+  "statut": "admis",
+  "score": 4,
+  "tier": "annexe",
+  "destination": "annexe/mcp/servers.json#postman",
+  "admisLe": "2026-09-09T14:32:24.375Z",
+  "decideLe": "2026-09-09T14:32:24.375Z",
+  "raison": "Officiel, Apache-2.0, npx sans build natif et maintenu (v2.9, 204 commits), mais exige une clé Postman (compte gratuit) et n'entre dans aucun loadout tant que Hugo n'utilise pas Postman."
 }

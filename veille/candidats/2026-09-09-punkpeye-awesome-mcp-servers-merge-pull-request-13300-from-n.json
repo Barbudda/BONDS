@@ -15,6 +15,8 @@
     "entryId": "tag:github.com,2008:Grit::Commit/745232c28be2931833a05836cdee1470fb98f490"
   },
   "collecteLe": "2026-09-09T09:29:38.232Z",
-  "statut": "nouveau",
-  "score": 7
+  "statut": "rejeté",
+  "score": 7,
+  "decideLe": "2026-09-09T14:32:22.467Z",
+  "raison": "Pont MCP pour WordPress, hors stack Next/React des projets d'Hugo."
 }

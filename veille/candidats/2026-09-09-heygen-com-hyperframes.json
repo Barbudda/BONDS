@@ -14,6 +14,27 @@
     "language": "TypeScript"
   },
   "collecteLe": "2026-09-09T09:29:38.232Z",
-  "statut": "nouveau",
-  "score": 8
+  "statut": "admis",
+  "score": 8,
+  "tier": "annexe",
+  "destination": [
+    "annexe/skills/autres/hyperframes--embedded-captions",
+    "annexe/skills/autres/hyperframes--faceless-explainer",
+    "annexe/skills/autres/hyperframes--figma",
+    "annexe/skills/autres/hyperframes--general-video",
+    "annexe/skills/autres/hyperframes--hyperframes",
+    "annexe/skills/autres/hyperframes--hyperframes-animation",
+    "annexe/skills/autres/hyperframes--hyperframes-audio",
+    "annexe/skills/autres/hyperframes--hyperframes-cli",
+    "annexe/skills/autres/hyperframes--hyperframes-core",
+    "annexe/skills/autres/hyperframes--hyperframes-creative",
+    "annexe/skills/autres/hyperframes--hyperframes-keyframes",
+    "annexe/skills/autres/hyperframes--hyperframes-registry",
+    "annexe/skills/autres/hyperframes--media-use",
+    "annexe/skills/autres/hyperframes--motion-graphics",
+    "annexe/skills/autres/hyperframes--music-to-video"
+  ],
+  "admisLe": "2026-09-09T14:32:23.878Z",
+  "decideLe": "2026-09-09T14:32:23.878Z",
+  "raison": "Apache-2.0, Node 22+, Windows documenté, 20 skills livrés par npx skills add ; répond au signal 18 (vraie démo produit) mais exige ffmpeg installé à part."
 }

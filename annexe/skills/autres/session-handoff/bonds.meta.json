@@ -1,0 +1,17 @@
+{
+  "source": "https://github.com/farhan1188/claude-code-session-handoff/tree/HEAD/skills/session-handoff",
+  "sourceType": "github",
+  "licence": "MIT",
+  "langue": "en",
+  "statut": "non-testé",
+  "runtime": "markdown",
+  "plateformes": [],
+  "tags": [],
+  "categories": [
+    "base"
+  ],
+  "resume_fr": "Skill qui évalue la santé du contexte puis choisit entre continuer, rembobiner, compacter, vider ou passer la main, et écrit une note de passation que la session suivante retrouve seule via un pointeur .claude/state.conf (hook SessionStart bash optionnel, Git Bash sous Windows) ; méthode de travail pour le socle base.",
+  "importe_le": "2026-09-09",
+  "derniere_verif": null,
+  "note": "Passation de session utile au flux Claude Code, Markdown pur ; le hook est optionnel et BONDS ne livre pas de hooks, donc annexe."
+}

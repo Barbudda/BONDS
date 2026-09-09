@@ -25,6 +25,11 @@
     "fork": false
   },
   "collecteLe": "2026-09-09T09:29:38.232Z",
-  "statut": "nouveau",
-  "score": 5
+  "statut": "admis",
+  "score": 5,
+  "tier": "annexe",
+  "destination": "annexe/skills/autres/no-mistakes",
+  "admisLe": "2026-09-09T14:32:22.752Z",
+  "decideLe": "2026-09-09T14:32:22.752Z",
+  "raison": "assumption-check apporte une étape absente du core ; les deux autres skills doublonnent verification-before-completion et le MCP sequential-thinking, d'où l'annexe en ne retenant que assumption-check."
 }

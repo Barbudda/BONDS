@@ -25,6 +25,11 @@
     "fork": false
   },
   "collecteLe": "2026-09-09T09:29:38.232Z",
-  "statut": "nouveau",
-  "score": 5
+  "statut": "admis",
+  "score": 5,
+  "tier": "annexe",
+  "destination": "annexe/skills/autres/evidence-bound-execution",
+  "admisLe": "2026-09-09T14:32:22.501Z",
+  "decideLe": "2026-09-09T14:32:22.501Z",
+  "raison": "Discipline de preuve avant de déclarer une tâche finie, Python stdlib, MIT ; recoupe verification-before-completion (retenu en core), donc annexe."
 }

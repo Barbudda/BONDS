@@ -39,6 +39,8 @@
     "keyword": "claude-code"
   },
   "collecteLe": "2026-09-09T09:29:38.232Z",
-  "statut": "nouveau",
-  "score": 5
+  "statut": "rejeté",
+  "score": 5,
+  "decideLe": "2026-09-09T14:32:22.617Z",
+  "raison": "CLI d'installation vercel-labs/skills, déjà utilisé par BONDS via npx skills add ; ce n'est pas un asset à ranger."
 }

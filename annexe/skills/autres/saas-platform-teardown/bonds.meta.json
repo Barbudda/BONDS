@@ -1,0 +1,17 @@
+{
+  "source": "https://github.com/ahmedyehya92/saas-platform-teardown-kit/tree/HEAD/saas-platform-teardown",
+  "sourceType": "github",
+  "licence": "MIT",
+  "langue": "en",
+  "statut": "non-testé",
+  "runtime": "markdown",
+  "plateformes": [],
+  "tags": [],
+  "categories": [
+    "saas-webapp"
+  ],
+  "resume_fr": "Transforme l'URL d'un SaaS concurrent en teardown structuré (plateformes, parcours utilisateur, intégrations, signaux de revenu) aux affirmations sourcées et notées en confiance, pour la phase de cadrage d'un projet saas-webapp.",
+  "importe_le": "2026-09-09",
+  "derniere_verif": null,
+  "note": "Utile pour cadrer un SaaS face à ses concurrents, MIT, Markdown pur (8 playbooks + gabarit de rapport) avec Playwright MCP en option ; outil de recherche, pas de production, donc annexe."
+}

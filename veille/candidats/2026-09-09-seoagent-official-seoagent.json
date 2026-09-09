@@ -39,6 +39,8 @@
     "keyword": "claude-skill"
   },
   "collecteLe": "2026-09-09T09:29:38.232Z",
-  "statut": "nouveau",
-  "score": 5
+  "statut": "plus-tard",
+  "score": 5,
+  "decideLe": "2026-09-09T14:32:22.652Z",
+  "raison": "Installable par npx et utilisable sans compte pour l'essentiel, mais il écrit des hooks SessionStart/PostToolUse dans .claude/settings.json et pousse un abonnement : à juger par Hugo avant toute entrée."
 }

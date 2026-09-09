@@ -31,6 +31,8 @@
     "fork": false
   },
   "collecteLe": "2026-09-09T09:29:38.232Z",
-  "statut": "nouveau",
-  "score": 5
+  "statut": "plus-tard",
+  "score": 5,
+  "decideLe": "2026-09-09T14:32:22.747Z",
+  "raison": "Local-first, MIT, maintenu et disponible sous Windows (Scoop/npm), mais installation manuelle (VSIX, tarball) et utilité pour le flux BONDS à jauger par Hugo."
 }

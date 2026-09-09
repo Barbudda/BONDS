@@ -30,6 +30,27 @@
     "fork": false
   },
   "collecteLe": "2026-09-09T09:29:38.232Z",
-  "statut": "nouveau",
-  "score": 5
+  "statut": "admis",
+  "score": 5,
+  "tier": "annexe",
+  "destination": [
+    "annexe/skills/autres/ledger--adapting-to-a-project",
+    "annexe/skills/autres/ledger--curating-decision-records",
+    "annexe/skills/autres/ledger--designing-concurrent-tests",
+    "annexe/skills/autres/ledger--diagnosing-flakes",
+    "annexe/skills/autres/ledger--fact-checking-by-execution",
+    "annexe/skills/autres/ledger--proving-code-is-dead",
+    "annexe/skills/autres/ledger--proving-the-regression",
+    "annexe/skills/autres/ledger--pushing-safely",
+    "annexe/skills/autres/ledger--receipts",
+    "annexe/skills/autres/ledger--recording-ui-evidence",
+    "annexe/skills/autres/ledger--refusing-busywork",
+    "annexe/skills/autres/ledger--reviewing-as-cis-complement",
+    "annexe/skills/autres/ledger--scoping-a-change",
+    "annexe/skills/autres/ledger--trimming-session-vantage",
+    "annexe/skills/autres/ledger--using-ledger"
+  ],
+  "admisLe": "2026-09-09T14:32:22.732Z",
+  "decideLe": "2026-09-09T14:32:22.732Z",
+  "raison": "Discipline de preuve plus fine que verification-before-completion, Markdown avec évals Node optionnelles et dérivé MIT, mais 0 étoile : annexe."
 }

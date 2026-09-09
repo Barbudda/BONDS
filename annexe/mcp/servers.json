@@ -1,0 +1,27 @@
+{
+  "$comment": "Catalogue MCP annexe : consultable, jamais injecté par equip.",
+  "mcpServers": {
+    "postman": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@postman/postman-mcp-server"
+      ],
+      "env": {
+        "POSTMAN_API_KEY": "${POSTMAN_API_KEY}"
+      },
+      "bonds": {
+        "statut": "non-testé",
+        "note": "Officiel, Apache-2.0, npx sans build natif et maintenu (v2.9, 204 commits), mais exige une clé Postman (compte gratuit) et n'entre dans aucun loadout tant que Hugo n'utilise pas Postman.",
+        "secret": [
+          "POSTMAN_API_KEY"
+        ],
+        "categories": [
+          "saas-webapp"
+        ],
+        "resume_fr": "MCP officiel Postman (collections, spécifications, environnements, génération de client API) pour tester et documenter l'API d'une web app depuis la session, loadout saas-webapp.",
+        "importe_le": "2026-09-09"
+      }
+    }
+  }
+}

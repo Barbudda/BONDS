@@ -25,6 +25,8 @@
     "fork": false
   },
   "collecteLe": "2026-09-09T09:29:38.232Z",
-  "statut": "nouveau",
-  "score": 4
+  "statut": "rejeté",
+  "score": 4,
+  "decideLe": "2026-09-09T14:32:24.358Z",
+  "raison": "Windows natif explicitement non supporté (macOS, Linux ou WSL seulement), malgré une idée utile contre les fichiers résiduels."
 }

@@ -1,0 +1,18 @@
+{
+  "source": "https://github.com/coreyhaines31/marketingskills/tree/HEAD/skills/copywriting",
+  "sourceType": "github",
+  "licence": "MIT",
+  "langue": "en",
+  "statut": "non-testé",
+  "runtime": "markdown",
+  "plateformes": [],
+  "tags": [],
+  "categories": [
+    "vitrine-premium",
+    "saas-webapp"
+  ],
+  "resume_fr": "Skills de marketing (copywriting, CRO, tarification, audit SEO, inscription) pour rédiger et optimiser les pages d'un site vitrine ou d'un SaaS.",
+  "importe_le": "2026-09-09",
+  "derniere_verif": null,
+  "note": "Pack MIT de 60 skills Markdown (copywriting, CRO, pricing, SEO) directement utiles aux pages de vente, installable par npx skills add."
+}

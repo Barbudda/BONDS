@@ -1,0 +1,15 @@
+{
+  "source": "https://github.com/tt-a1i/archify/tree/HEAD/archify",
+  "sourceType": "github",
+  "licence": "MIT",
+  "langue": "en",
+  "statut": "non-testé",
+  "runtime": "node",
+  "plateformes": [],
+  "tags": [],
+  "categories": [],
+  "resume_fr": "Génère des diagrammes d'architecture, de séquence et de flux en HTML/SVG autonomes et exportables, pour documenter un projet sans Mermaid.",
+  "importe_le": "2026-09-09",
+  "derniere_verif": null,
+  "note": "Skill MIT Node sans dépendance native qui produit des diagrammes HTML/SVG autonomes, utile pour la doc et les README sans passer par Mermaid."
+}

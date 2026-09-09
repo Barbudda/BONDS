@@ -25,6 +25,11 @@
     "fork": false
   },
   "collecteLe": "2026-09-09T09:29:38.232Z",
-  "statut": "nouveau",
-  "score": 5
+  "statut": "admis",
+  "score": 5,
+  "tier": "annexe",
+  "destination": "annexe/skills/autres/localize-naturally",
+  "admisLe": "2026-09-09T14:32:22.528Z",
+  "decideLe": "2026-09-09T14:32:22.528Z",
+  "raison": "Localisation d'interface avec profil français, validation printf/ICU en Python stdlib (Node facultatif), MIT ; utile aux SaaS multilingues sans être injectable par défaut."
 }

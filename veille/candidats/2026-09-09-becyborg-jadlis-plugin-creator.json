@@ -24,6 +24,8 @@
     "fork": false
   },
   "collecteLe": "2026-09-09T09:29:38.232Z",
-  "statut": "nouveau",
-  "score": 5
+  "statut": "rejeté",
+  "score": 5,
+  "decideLe": "2026-09-09T14:32:22.755Z",
+  "raison": "Méta-outil de fabrication de plugins Claude Code, en russe, sans besoin côté BONDS."
 }

@@ -15,6 +15,8 @@
     "entryId": "tag:github.com,2008:Grit::Commit/de66c1841d8be36d0d1ed4c558bd4944ea28aa82"
   },
   "collecteLe": "2026-09-09T09:29:38.232Z",
-  "statut": "nouveau",
-  "score": 7
+  "statut": "rejeté",
+  "score": 7,
+  "decideLe": "2026-09-09T14:32:23.982Z",
+  "raison": "Dépôt visé (bshea-1/Routed, 19 étoiles) : routeur local de skills redondant avec la sélection native des skills par Claude Code."
 }

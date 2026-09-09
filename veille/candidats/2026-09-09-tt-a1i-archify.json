@@ -14,6 +14,11 @@
     "language": "JavaScript"
   },
   "collecteLe": "2026-09-09T09:29:38.232Z",
-  "statut": "nouveau",
-  "score": 9
+  "statut": "admis",
+  "score": 9,
+  "tier": "annexe",
+  "destination": "annexe/skills/autres/archify",
+  "admisLe": "2026-09-09T14:32:23.053Z",
+  "decideLe": "2026-09-09T14:32:23.053Z",
+  "raison": "Skill MIT Node sans dépendance native qui produit des diagrammes HTML/SVG autonomes, utile pour la doc et les README sans passer par Mermaid."
 }

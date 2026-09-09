@@ -1,0 +1,17 @@
+{
+  "source": "https://github.com/mattpocock/skills/tree/HEAD/skills/engineering",
+  "sourceType": "github",
+  "licence": "MIT",
+  "langue": "en",
+  "statut": "non-testé",
+  "runtime": "markdown",
+  "plateformes": [],
+  "tags": [],
+  "categories": [
+    "base"
+  ],
+  "resume_fr": "Skills d'ingénierie de Matt Pocock (TDD, revue de code à deux axes, conception de modules profonds, diagnostic de bugs, spécification par entretien) pour tout projet TypeScript.",
+  "importe_le": "2026-09-09",
+  "derniere_verif": null,
+  "note": "Skills d'ingénierie MIT en Markdown (tdd, code-review, codebase-design, diagnosing-bugs), complémentaires de superpowers, installables par npx skills add."
+}

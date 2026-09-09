@@ -1,0 +1,15 @@
+{
+  "source": "https://github.com/cognitive-fab/arch-lens/tree/HEAD/skills/archlens",
+  "sourceType": "github",
+  "licence": "MIT",
+  "langue": "en",
+  "statut": "non-testé",
+  "runtime": "node",
+  "plateformes": [],
+  "tags": [],
+  "categories": [],
+  "resume_fr": "Compile des diagrammes d'architecture interactifs et validés à partir d'une analyse rédigée en Markdown, pour documenter l'architecture d'un SaaS ; nécessite le moteur archify (npx skills add tt-a1i/archify).",
+  "importe_le": "2026-09-09",
+  "derniere_verif": null,
+  "note": "Diagrammes d'architecture compilés depuis une analyse Markdown, Node 22 sans natif, MIT ; utile pour documenter un SaaS mais v0.1 sans étoiles et dépendant d'archify, donc annexe."
+}

@@ -48,10 +48,9 @@
 | AVERTISSEMENT | Pas de résidu : `.bak`, `TODO.md` vide, tests `skip`, fichiers générés commités | `git status`, `scripts/audit.mjs` |
 | AVERTISSEMENT | Pas de `Co-Authored-By: Claude` dans les commits | `git log --format=%B` |
 
-> **Note sur `Co-Authored-By`** : Hugo a coché « pas de Co-Authored-By Claude » au cadrage, mais
-> cela contredit le comportement par défaut de Claude Code et n'a pas été confirmé explicitement.
-> Tant que ce n'est pas tranché, le point est rapporté en **AVERTISSEMENT** et n'apparaît pas dans
-> les templates `CLAUDE.md`. S'il est confirmé, il passe BLOQUANT et les templates l'écrivent.
+> **Note sur `Co-Authored-By`** : décision d'Hugo du 2026-09-09 — le trailer `Co-Authored-By: Claude`
+> reste un **AVERTISSEMENT** signalé par `scripts/audit.mjs`, jamais un bloquant, et aucune règle n'est
+> écrite dans les templates `CLAUDE.md` : il tranche au cas par cas, projet par projet.
 
 ## Performance et accessibilité
 

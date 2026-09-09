@@ -80,7 +80,7 @@ Deux temps. Ne saute jamais le second.
      les textes sont réels, pas des remplissages.
    - **Code + git** : plausibilité de l'historique (`git log --oneline -30`) — commits granulaires, sujets
      humains, pas de commit initial géant ; sur-abstraction, commentaires signature. Le trailer
-     `Co-Authored-By: Claude` est un AVERTISSEMENT tant que Hugo n'a pas confirmé la règle.
+     `Co-Authored-By: Claude` est un AVERTISSEMENT, jamais bloquant (décision d'Hugo du 2026-09-09).
    - **Perf / a11y** : Lighthouse via `chrome-devtools` si disponible (LCP < 2,5 s, CLS < 0,1, INP < 200 ms),
      contraste AA, `prefers-reduced-motion`.
 3. Rends un **verdict en français** : tableau catégorie → constat → sévérité, puis la ligne finale.

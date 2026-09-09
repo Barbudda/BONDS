@@ -166,7 +166,7 @@ function verifierGit(r, proj) {
     if (/co-authored-by:.*claude/i.test(`${c.sujet}\n${c.corps}`)) coauteurs++;
     if (c.sujet.length > 72) r.avert("Historique git", null, null, `${c.sha} : sujet de ${c.sujet.length} caractères (> 72) : ${c.sujet.slice(0, 60)}…`);
   }
-  if (coauteurs) r.avert("Historique git", null, null, `${coauteurs} commit(s) sur ${commits.length} portent un trailer « Co-Authored-By: Claude » (règle « pas de Co-Authored-By » à confirmer par Hugo avant de la rendre bloquante).`);
+  if (coauteurs) r.avert("Historique git", null, null, `${coauteurs} commit(s) sur ${commits.length} portent un trailer « Co-Authored-By: Claude » (décision d'Hugo du 2026-09-09 : avertissement, jamais bloquant).`);
   if (nb === 1) {
     const fichiers = (git("show", "--format=", "--name-only", "HEAD").stdout ?? "").split("\n").filter(Boolean).length;
     r.avert("Historique git", null, null, `Un seul commit (${fichiers} fichier(s)) : un historique crédible est granulaire, pas un commit initial géant.`);

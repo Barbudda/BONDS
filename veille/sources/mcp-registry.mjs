@@ -7,7 +7,7 @@ export const label_fr = "Registre MCP officiel (registry.modelcontextprotocol.io
 /** Premier passage limité à 7 jours : le registre reçoit des dizaines de mises à jour par jour. */
 export const firstRunDays = 7;
 /** Espaces de noms du registre à ignorer (fiches auto-générées, hors périmètre). */
-export const BRUIT_REGISTRE = /^(ai.getvda|io.github.getvda)//;
+export const BRUIT_REGISTRE = /^(ai\.getvda|io\.github\.getvda)\//;
 
 const BASE = "https://registry.modelcontextprotocol.io/v0/servers";
 const MAX_PAGES = 10; // 10 × 100 serveurs par passage, largement assez pour une cadence quotidienne

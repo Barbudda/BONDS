@@ -15,9 +15,10 @@
   "collecteLe": "2026-09-09T14:45:42.713Z",
   "statut": "admis",
   "tierDemande": "core",
-  "tier": "annexe",
-  "destination": "annexe/mcp/servers.json#supabase-mcp",
+  "tier": "core",
+  "destination": "core/mcp/servers.json#supabase",
   "admisLe": "2026-09-09T14:46:27.750Z",
   "decideLe": "2026-09-09T14:46:27.750Z",
-  "raison": "Absent du catalogue alors que le loadout saas-webapp repose sur Supabase ; npx pur, secret en variable. (balayage écosystème du 2026-09-09)"
+  "raison": "Absent du catalogue alors que le loadout saas-webapp repose sur Supabase ; npx pur, secret en variable. (balayage écosystème du 2026-09-09)",
+  "promuLe": "2026-09-09"
 }

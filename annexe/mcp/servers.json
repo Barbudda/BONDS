@@ -74,32 +74,6 @@
         "resume_fr": "MCP Figma bidirectionnel sans jeton ni siège Dev Mode, via un plugin Figma local (vitrine).",
         "importe_le": "2026-09-09"
       }
-    },
-    "supabase-mcp": {
-      "command": "npx",
-      "args": [
-        "-y",
-        "@supabase/mcp-server-supabase@latest",
-        "--read-only",
-        "--project-ref=${SUPABASE_PROJECT_REF}"
-      ],
-      "env": {
-        "SUPABASE_ACCESS_TOKEN": "${SUPABASE_ACCESS_TOKEN}",
-        "SUPABASE_PROJECT_REF": "${SUPABASE_PROJECT_REF}"
-      },
-      "bonds": {
-        "statut": "non-testé",
-        "note": "Absent du catalogue alors que le loadout saas-webapp repose sur Supabase ; npx pur, secret en variable. (balayage écosystème du 2026-09-09)",
-        "secret": [
-          "SUPABASE_ACCESS_TOKEN",
-          "SUPABASE_PROJECT_REF"
-        ],
-        "categories": [
-          "saas-webapp"
-        ],
-        "resume_fr": "MCP officiel Supabase (tables, migrations, SQL, docs, logs) en stdio npx avec jeton personnel gratuit (SaaS).",
-        "importe_le": "2026-09-09"
-      }
     }
   }
 }

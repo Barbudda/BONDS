@@ -43,7 +43,8 @@ Dans n'importe quel projet, dans une session Claude Code :
 
 ## Règles
 
-- **Deux étages.** `core/` reste petit (30-40 assets). Un asset entre au core après lecture de son README
+- **Deux étages.** `core/` est le réservoir injectable, sans plafond strict (décision du 2026-09-09) :
+  BONDS y pioche par projet, puis `/skill-doctor` élague. Un asset entre au core après lecture de son README
   et décision explicite ; il passe `vérifié` seulement quand il a tourné dans un vrai projet ici.
 - **Rien ne s'installe tout seul.** La veille propose, je décide.
 - **Aucun secret dans le dépôt.** Les clés vivent dans `.env` (git-ignoré) ; le catalogue MCP n'utilise que `${VAR}`.

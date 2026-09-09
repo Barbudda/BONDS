@@ -15,22 +15,10 @@
   "collecteLe": "2026-09-09T14:45:42.713Z",
   "statut": "admis",
   "tierDemande": "core",
-  "tier": "annexe",
-  "destination": [
-    "annexe/skills/autres/emilkowalski-skills--animate",
-    "annexe/skills/autres/emilkowalski-skills--animate-expo",
-    "annexe/skills/autres/emilkowalski-skills--animation-vocabulary",
-    "annexe/skills/autres/emilkowalski-skills--apple-design",
-    "annexe/skills/autres/emilkowalski-skills--ask-sonner",
-    "annexe/skills/autres/emilkowalski-skills--emil-design-eng",
-    "annexe/skills/autres/emilkowalski-skills--find-animation-opportunities",
-    "annexe/skills/autres/emilkowalski-skills--improve-animations",
-    "annexe/skills/autres/emilkowalski-skills--pick-ui-library",
-    "annexe/skills/autres/emilkowalski-skills--prototype",
-    "annexe/skills/autres/emilkowalski-skills--review-animations",
-    "annexe/skills/autres/emilkowalski-skills--write-swift"
-  ],
+  "tier": "core",
+  "destination": "core/skills/emil-animate, emil-review-animations, emil-animation-vocabulary (le reste en annexe)",
   "admisLe": "2026-09-09T14:45:52.156Z",
   "decideLe": "2026-09-09T14:45:52.156Z",
-  "raison": "Doctrine motion la plus respectée du moment ; à arbitrer avec motion-audit. (balayage écosystème du 2026-09-09)"
+  "raison": "Doctrine motion la plus respectée du moment ; à arbitrer avec motion-audit. (balayage écosystème du 2026-09-09)",
+  "promuLe": "2026-09-09"
 }

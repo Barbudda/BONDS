@@ -5,7 +5,7 @@
 
 ## Ce qu'il faut savoir
 
-- **Deux étages** : `core/` (injectable, 30-40 assets max) et `annexe/` (consultable, jamais injecté
+- **Deux étages** : `core/` (réservoir injectable, sans plafond strict depuis le 2026-09-09) et `annexe/` (consultable, jamais injecté
   automatiquement). Promouvoir un asset = le déplacer et régénérer le manifeste, pas le dupliquer.
 - **`bonds.manifest.json` est généré** par `npm run manifest`. Ne jamais l'éditer à la main. La source de
   vérité est le frontmatter des `SKILL.md` / agents `.md` + le sidecar `bonds.meta.json` (skills) ou

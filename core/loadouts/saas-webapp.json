@@ -41,7 +41,12 @@
     "ecc-security-review",
     "supabase",
     "supabase-postgres-best-practices",
-    "playwright-cli"
+    "playwright-cli",
+    "frontend-design",
+    "seo-aeo-best-practices",
+    "sheleg-design",
+    "emil-animate",
+    "emil-review-animations"
   ],
   "agents": [
     "design-craft-expert",
@@ -52,7 +57,8 @@
   ],
   "mcp": [
     "playwright",
-    "chrome-devtools"
+    "chrome-devtools",
+    "supabase"
   ],
   "design_md": true,
   "template": "CLAUDE.saas-webapp.md",
@@ -60,6 +66,7 @@
     "Agent optionnel hors plafond : code-reviewer (ECC), utile quand le projet a plusieurs contributeurs ou une PR longue à relire. Le demander explicitement à /bonds equip.",
     "Si un projet est détecté à la fois vitrine-premium et saas-webapp (Next + Supabase + gsap, par exemple), saas-webapp prime : le backend impose plus de contraintes que la vitrine, et les skills de craft y sont déjà.",
     "Les skills supabase et supabase-postgres-best-practices viennent de RankForge ; ils s'appliquent aussi à un Postgres nu (Neon, Prisma) pour la partie requêtes et index.",
-    "design_md = true : DESIGN.md sert ici de design system (tokens, composants, états), pas de manifeste artistique ; le tenir à jour à chaque nouvel écran."
+    "design_md = true : DESIGN.md sert ici de design system (tokens, composants, états), pas de manifeste artistique ; le tenir à jour à chaque nouvel écran.",
+    "Le MCP supabase attend SUPABASE_ACCESS_TOKEN (jeton personnel gratuit) et SUPABASE_PROJECT_REF dans l'environnement ; il démarre en lecture seule."
   ]
 }

@@ -15,9 +15,10 @@
   "collecteLe": "2026-09-09T14:42:22.465Z",
   "statut": "admis",
   "tierDemande": "core",
-  "tier": "annexe",
-  "destination": "annexe/skills/autres/frontend-design",
+  "tier": "core",
+  "destination": "core/skills/frontend-design",
   "admisLe": "2026-09-09T14:42:24.038Z",
   "decideLe": "2026-09-09T14:42:24.038Z",
-  "raison": "Trouvaille de la recherche Claude Code du 2026-09-09 (digest docs/veille/2026-09-09-claude-code.md)."
+  "raison": "Trouvaille de la recherche Claude Code du 2026-09-09 (digest docs/veille/2026-09-09-claude-code.md).",
+  "promuLe": "2026-09-09"
 }

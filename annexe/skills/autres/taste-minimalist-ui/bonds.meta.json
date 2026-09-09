@@ -1,0 +1,25 @@
+{
+  "source": "https://github.com/Leonxlnx/taste-skill/tree/main/skills/minimalist-skill",
+  "sourceType": "github",
+  "licence": "MIT",
+  "langue": "en",
+  "statut": "non-testé",
+  "runtime": "markdown",
+  "plateformes": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "tags": [
+    "design",
+    "frontend",
+    "taste-skill",
+    "minimalist",
+    "editorial"
+  ],
+  "categories": [],
+  "resume_fr": "Interfaces éditoriales épurées façon Notion/Linear : palette monochrome chaude, contraste typographique, grilles bento plates, pastels discrets, sans dégradés ni ombres lourdes.",
+  "importe_le": "2026-09-08",
+  "derniere_verif": null,
+  "note": "Dossier upstream skills/minimalist-skill/ copié tel quel (commit ccbc156, branche main). Installation upstream : npx skills add https://github.com/Leonxlnx/taste-skill --skill \"minimalist-ui\". Le nom de dossier BONDS diffère du dossier upstream ; le frontmatter (name: minimalist-ui) est conservé. Rétrogradé en annexe le 2026-09-09 (décision d'Hugo : on garde taste-skill et taste-redesign-existing-projects en core)."
+}

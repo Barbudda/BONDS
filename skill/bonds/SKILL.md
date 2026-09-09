@@ -125,7 +125,7 @@ avec AskUserQuestion, **une question par candidat**, options : `admettre-core` /
   un agent ou un design-md) avec `source`, `sourceType`, `licence`, `langue`, `statut: "non-testé"`,
   `runtime`, `plateformes`, `tags`, `categories`, `resume_fr`, `importe_le`. Passe le candidat en
   `"statut": "admis"` puis lance `npm run manifest` dans BONDS et vérifie qu'il passe. Le core reste
-  petit (30-40 assets) : en cas de doute, annexe.
+  un réservoir de qualité, pas un dépotoir : en cas de doute, annexe.
 - **rejeter** : ajoute `id` et `url` à `<BONDS>/veille/rejets.json`, passe le candidat en
   `"statut": "rejeté"`. Ne supprime aucun fichier.
 - **plus tard** : ne touche à rien.
@@ -140,8 +140,8 @@ Après chaque lot, demande si Hugo veut continuer. Ne clone jamais sans sa répo
    les candidats de veille `nouveau`. Compare les hashes du lock au manifeste et signale s'il y a des
    mises à jour (`update`).
 3. Conseille `/skill-doctor` (Claude Code ≥ 2.1.261) : il montre quels skills chargés ne servent jamais et
-   ce qu'ils coûtent en contexte. Propose de retirer du loadout ceux qui n'ont pas servi (le core vise
-   30-40 assets, pas plus).
+   ce qu'ils coûtent en contexte. Propose de retirer du loadout ceux qui n'ont pas servi (le core est un réservoir
+   sans plafond ; c'est le projet qui doit rester léger).
 
 ## doctor
 

@@ -43,7 +43,7 @@ claire (`base`, `vitrine-premium`, `saas-webapp`). Tout le reste va en **annexe*
 (`hermes`, `superpowers`, `ecc`, `ruflo`, `second`, `autres`). L'annexe est la mémoire de ce qui a
 été évalué : on n'en supprime rien sans demande explicite.
 
-**Taille cible du core : 30 à 40 assets.** Au-delà, chaque entrée doit en faire sortir une
+**Taille du core : pas de plafond strict** (décision d'Hugo du 2026-09-09 : « il faut un maximum de choses, BONDS piochera les plus adaptées pour chaque projet »). Le core est le réservoir ; c'est le projet équipé qui doit rester léger, via `/bonds equip` et `/skill-doctor`. Ancienne règle, gardée comme repère : Au-delà, chaque entrée doit en faire sortir une
 autre. Un core gros n'est pas un core riche : c'est un `CLAUDE.md` que personne ne lit.
 
 ## Statuts

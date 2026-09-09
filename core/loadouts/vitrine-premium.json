@@ -41,7 +41,18 @@
     "visual-performance-optimizer",
     "awwwards-redesign",
     "img2threejs",
-    "playwright-cli"
+    "playwright-cli",
+    "frontend-design",
+    "scroll-craft",
+    "emil-animate",
+    "emil-review-animations",
+    "emil-animation-vocabulary",
+    "gsap-core",
+    "gsap-scrolltrigger",
+    "gsap-react",
+    "gsap-performance",
+    "seo-aeo-best-practices",
+    "sheleg-design"
   ],
   "agents": [
     "design-craft-expert",
@@ -61,6 +72,7 @@
     "Agents optionnels hors plafond : frontend-architect (architecture front lourde, monorepo, SSR complexe) et performance-engineer (budget perf serré, 3D sur mobile). Les demander explicitement à /bonds equip ; ils remplacent alors les derniers de la liste.",
     "figma est conditionnel : son entrée du catalogue déclare un secret. Sans la variable d'environnement correspondante, retirer l'entrée de .mcp.json du projet plutôt que d'y coller une valeur.",
     "img2threejs tourne en Python stdlib : vérifier « python --version » sur la machine avant de s'en servir ; son statut dans le manifeste dit s'il a été testé sous Windows.",
-    "design_md = true : equip copie un DESIGN.md de référence dans .claude/design-md/ ; c'est la graine de la direction artistique, à adapter au projet, jamais à copier tel quel."
+    "design_md = true : equip copie un DESIGN.md de référence dans .claude/design-md/ ; c'est la graine de la direction artistique, à adapter au projet, jamais à copier tel quel.",
+    "Le core est un réservoir (décision du 2026-09-09) : après l'équipement, `/skill-doctor` montre les skills jamais invoqués ; retirer du projet ceux qui ne servent pas."
   ]
 }

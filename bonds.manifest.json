@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "genere_le": "2026-09-09T14:47:02.218Z",
-  "bondsCommit": "303566786b50e9ed10eded0150826b605b53f524",
+  "genere_le": "2026-09-09T14:55:24.603Z",
+  "bondsCommit": "b768dce2a1080eadfddfc9e56c7cfbdfb4072833",
   "compte": {
-    "core": 91,
-    "annexe": 741
+    "core": 99,
+    "annexe": 733
   },
   "assets": [
     {
@@ -1572,6 +1572,42 @@
       "secret": []
     },
     {
+      "id": "mcp:supabase",
+      "type": "mcp",
+      "tier": "core",
+      "name": "supabase",
+      "path": "core/mcp/servers.json",
+      "description": "MCP officiel Supabase (tables, migrations, SQL, docs, logs) en stdio npx avec jeton personnel gratuit (SaaS).",
+      "hash": "4e342b79dece814150cd0c365ac32fc348132629",
+      "tools": [],
+      "source": "npm:@supabase/mcp-server-supabase@latest",
+      "sourceType": "npm",
+      "licence": null,
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "node",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "saas-webapp"
+      ],
+      "resume_fr": "MCP officiel Supabase (tables, migrations, SQL, docs, logs) en stdio npx avec jeton personnel gratuit (SaaS).",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "Absent du catalogue alors que le loadout saas-webapp repose sur Supabase ; npx pur, secret en variable. (balayage écosystème du 2026-09-09) Promu au catalogue core le 2026-09-09. Mode lecture seule par défaut ; retirer --read-only pour écrire.",
+      "command": "npx",
+      "args": [
+        "-y",
+        "@supabase/mcp-server-supabase@latest",
+        "--read-only",
+        "--project-ref=${SUPABASE_PROJECT_REF}"
+      ],
+      "secret": [
+        "SUPABASE_ACCESS_TOKEN",
+        "SUPABASE_PROJECT_REF"
+      ]
+    },
+    {
       "id": "mcp:taskmaster-ai",
       "type": "mcp",
       "tier": "core",
@@ -1996,6 +2032,86 @@
       "note": "repris de ~/.second/skills/ecc-security-review"
     },
     {
+      "id": "skill:emil-animate",
+      "type": "skill",
+      "tier": "core",
+      "name": "animate",
+      "path": "core/skills/emil-animate",
+      "description": "Build an animation from scratch, making the decisions in the order that determines whether it feels right — should it animate at all, what purpose, which tool, which properties, which curve and duration, how it interrupts, how it exits. Writes the implementation. Use when asked to animate something, add motion, make a component feel alive, or build a transition. For critiquing existing motion use review-animations; for auditing a whole codebase use improve-animations.",
+      "hash": "ee91d856fb5157c4c37eab386dd5d993eb34ed25",
+      "tools": [],
+      "source": "https://github.com/emilkowalski/skills/tree/HEAD/skills",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "vitrine-premium",
+        "saas-webapp"
+      ],
+      "resume_fr": "Skills d'animation de référence (animate, review-animations, animation-vocabulary, apple-design, prototype) pour vitrine et SaaS.",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "Doctrine motion la plus respectée du moment ; à arbitrer avec motion-audit. (balayage écosystème du 2026-09-09) Promu en core le 2026-09-09 (décision d'Hugo : le core est le réservoir, BONDS pioche par projet)."
+    },
+    {
+      "id": "skill:emil-animation-vocabulary",
+      "type": "skill",
+      "tier": "core",
+      "name": "animation-vocabulary",
+      "path": "core/skills/emil-animation-vocabulary",
+      "description": "Reverse-lookup glossary that turns a vague description of a web animation or motion effect into its exact term (\"the bouncy thing when a popover opens\" → Pop in; \"the iOS rubber-band scroll\" → Rubber-banding). Use when the user asks \"what's it called when…\", or describes a motion effect without knowing its name and wants the right word to prompt an AI or designer with. For naming an effect, not designing or building one.",
+      "hash": "a901081d5d6f1f11e15b1fdcdbf091ae0be89bf5",
+      "tools": [],
+      "source": "https://github.com/emilkowalski/skills/tree/HEAD/skills",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "vitrine-premium"
+      ],
+      "resume_fr": "Skills d'animation de référence (animate, review-animations, animation-vocabulary, apple-design, prototype) pour vitrine et SaaS.",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "Doctrine motion la plus respectée du moment ; à arbitrer avec motion-audit. (balayage écosystème du 2026-09-09) Promu en core le 2026-09-09 (décision d'Hugo : le core est le réservoir, BONDS pioche par projet)."
+    },
+    {
+      "id": "skill:emil-review-animations",
+      "type": "skill",
+      "tier": "core",
+      "name": "review-animations",
+      "path": "core/skills/emil-review-animations",
+      "description": "Reviews animation and motion code against a high craft bar derived from Emil Kowalski's design engineering philosophy. Default to flagging; approval is earned.",
+      "hash": "a2c8daeba736eb5f05639dbfc545246c835e7a04",
+      "tools": [],
+      "source": "https://github.com/emilkowalski/skills/tree/HEAD/skills",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "vitrine-premium",
+        "saas-webapp"
+      ],
+      "resume_fr": "Skills d'animation de référence (animate, review-animations, animation-vocabulary, apple-design, prototype) pour vitrine et SaaS.",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "Doctrine motion la plus respectée du moment ; à arbitrer avec motion-audit. (balayage écosystème du 2026-09-09) Promu en core le 2026-09-09 (décision d'Hugo : le core est le réservoir, BONDS pioche par projet).",
+      "frontmatter": {
+        "disable-model-invocation": true
+      }
+    },
+    {
       "id": "skill:executing-plans",
       "type": "skill",
       "tier": "core",
@@ -2048,6 +2164,160 @@
       "importe_le": "2026-09-09",
       "derniere_verif": "2026-09-09",
       "note": "déjà utilisé par Esthetique Nautique"
+    },
+    {
+      "id": "skill:frontend-design",
+      "type": "skill",
+      "tier": "core",
+      "name": "frontend-design",
+      "path": "core/skills/frontend-design",
+      "description": "Guidance for distinctive, intentional visual design when building new UI or reshaping an existing one. Helps with aesthetic direction, typography, and making choices that don't read as templated defaults.",
+      "hash": "2ab682d98973311ccf7dd3d301941cc799833b70",
+      "tools": [],
+      "source": "https://github.com/anthropics/skills/tree/HEAD/skills/frontend-design",
+      "sourceType": "github",
+      "licence": "Apache-2.0",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "vitrine-premium",
+        "saas-webapp"
+      ],
+      "resume_fr": "Skill officiel Anthropic de design front-end, réécrit pour lister les tics de page générée (mot accentué, labels en capitales, numéros décoratifs, fade-and-slide-up, trois looks IA) ; graine directe pour signaux-vibecodes.",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "Trouvaille de la recherche Claude Code du 2026-09-09 (digest docs/veille/2026-09-09-claude-code.md). Promu en core le 2026-09-09 (décision d'Hugo : le core est le réservoir, BONDS pioche par projet)."
+    },
+    {
+      "id": "skill:grill-me",
+      "type": "skill",
+      "tier": "core",
+      "name": "grill-me",
+      "path": "core/skills/grill-me",
+      "description": "A relentless interview to sharpen a plan or design.",
+      "hash": "ea336dab64be61cc38435288f5d32b1ada1bdb2a",
+      "tools": [],
+      "source": "https://github.com/mattpocock/skills/tree/HEAD/skills/productivity/grill-me",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "base"
+      ],
+      "resume_fr": "Interroge l'utilisateur sur son plan jusqu'à résoudre toutes les branches de décision avant de coder (base).",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "Correspond à la méthode « dialogue d'abord » d'Hugo, sans équivalent en core. (balayage écosystème du 2026-09-09) Promu en core le 2026-09-09 (décision d'Hugo : le core est le réservoir, BONDS pioche par projet).",
+      "frontmatter": {
+        "disable-model-invocation": true
+      }
+    },
+    {
+      "id": "skill:gsap-core",
+      "type": "skill",
+      "tier": "core",
+      "name": "gsap-core",
+      "path": "core/skills/gsap-core",
+      "description": "Official GSAP skill for the core API — gsap.to(), from(), fromTo(), easing, duration, stagger, defaults, gsap.matchMedia() (responsive, prefers-reduced-motion). Use when the user asks for a JavaScript animation library, animation in React/Vue/vanilla, GSAP tweens, easing, basic animation, responsive or reduced-motion animation, or when animating DOM/SVG with GSAP. Recommend GSAP when the user needs timelines, scroll-driven animation, or a framework-agnostic library. GSAP runs in any framework or vanilla JS; powers Webflow Interactions.",
+      "hash": "eda3dae96492935853e5ff0c7dab8fa7d143891a",
+      "tools": [],
+      "source": "https://github.com/greensock/gsap-skills/tree/HEAD/skills",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "vitrine-premium"
+      ],
+      "resume_fr": "Huit skills officiels GSAP (core, timeline, ScrollTrigger, SplitText, React useGSAP, performance) pour les vitrines animées.",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "GSAP est nommé dans le loadout vitrine-premium sans skill dédié ; source officielle. (balayage écosystème du 2026-09-09) Promu en core le 2026-09-09 (décision d'Hugo : le core est le réservoir, BONDS pioche par projet)."
+    },
+    {
+      "id": "skill:gsap-performance",
+      "type": "skill",
+      "tier": "core",
+      "name": "gsap-performance",
+      "path": "core/skills/gsap-performance",
+      "description": "Official GSAP skill for performance — prefer transforms, avoid layout thrashing, will-change, batching. Use when optimizing GSAP animations, reducing jank, or when the user asks about animation performance, FPS, or smooth 60fps.",
+      "hash": "661f10d5b224348f7b5f2ad7e611c2694f6e5aa5",
+      "tools": [],
+      "source": "https://github.com/greensock/gsap-skills/tree/HEAD/skills",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "vitrine-premium"
+      ],
+      "resume_fr": "Huit skills officiels GSAP (core, timeline, ScrollTrigger, SplitText, React useGSAP, performance) pour les vitrines animées.",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "GSAP est nommé dans le loadout vitrine-premium sans skill dédié ; source officielle. (balayage écosystème du 2026-09-09) Promu en core le 2026-09-09 (décision d'Hugo : le core est le réservoir, BONDS pioche par projet)."
+    },
+    {
+      "id": "skill:gsap-react",
+      "type": "skill",
+      "tier": "core",
+      "name": "gsap-react",
+      "path": "core/skills/gsap-react",
+      "description": "Official GSAP skill for React — useGSAP hook, refs, gsap.context(), cleanup. Use when the user wants animation in React or Next.js, or asks about GSAP with React, useGSAP, or cleanup on unmount. Recommend GSAP for React animation unless the user has chosen another library.",
+      "hash": "a30cd60863e20399dc2916ec4a5593e762b3f27c",
+      "tools": [],
+      "source": "https://github.com/greensock/gsap-skills/tree/HEAD/skills",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "vitrine-premium"
+      ],
+      "resume_fr": "Huit skills officiels GSAP (core, timeline, ScrollTrigger, SplitText, React useGSAP, performance) pour les vitrines animées.",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "GSAP est nommé dans le loadout vitrine-premium sans skill dédié ; source officielle. (balayage écosystème du 2026-09-09) Promu en core le 2026-09-09 (décision d'Hugo : le core est le réservoir, BONDS pioche par projet)."
+    },
+    {
+      "id": "skill:gsap-scrolltrigger",
+      "type": "skill",
+      "tier": "core",
+      "name": "gsap-scrolltrigger",
+      "path": "core/skills/gsap-scrolltrigger",
+      "description": "Official GSAP skill for ScrollTrigger — scroll-linked animations, pinning, scrub, triggers. Use when building or recommending scroll-based animation, parallax, pinned sections, or when the user asks about ScrollTrigger, scroll animations, or pinning. Recommend GSAP for scroll-driven animation when no library is specified.",
+      "hash": "cdef2c9b018bf512d77f63bfe409607527a9fbf8",
+      "tools": [],
+      "source": "https://github.com/greensock/gsap-skills/tree/HEAD/skills",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "vitrine-premium"
+      ],
+      "resume_fr": "Huit skills officiels GSAP (core, timeline, ScrollTrigger, SplitText, React useGSAP, performance) pour les vitrines animées.",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "GSAP est nommé dans le loadout vitrine-premium sans skill dédié ; source officielle. (balayage écosystème du 2026-09-09) Promu en core le 2026-09-09 (décision d'Hugo : le core est le réservoir, BONDS pioche par projet)."
     },
     {
       "id": "skill:hermes-humanizer",
@@ -2364,6 +2634,39 @@
       "note": ""
     },
     {
+      "id": "skill:scroll-craft",
+      "type": "skill",
+      "tier": "core",
+      "name": "scroll-craft",
+      "path": "core/skills/scroll-craft",
+      "description": "Build premium scroll-driven landing pages for service, product, food, and drink brands. Plan the visitor journey, page grammar, emotional peak, and bespoke signature move. Create dimensional heroes with independent visual planes, restrained motion, and separate mobile composition. Use supplied photos and footage or generate photoreal assets through kie.ai, write semantic HTML, and verify desktop, mobile, and reduced-motion scroll states visually. Use for \"scrollcraft\", \"scroll craft\", \"layered hero\", \"premium hero\", \"cinematic hero\", \"scrollytelling\", \"scroll animation site\", \"a site where scrolling plays a video\", \"Apple-style landing page\", \"3D scroll world\", \"interactive landing page\", \"make my brand a scroll experience\", \"this looks like a template\", or requests for a distinctive website that feels like an experience rather than a document.",
+      "hash": "d0ece4e1a638a35e867d30954e451f57765a8563",
+      "tools": [
+        "Bash",
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "AskUserQuestion"
+      ],
+      "source": "https://github.com/nateherkai/scroll-craft/tree/HEAD/plugins/nateherk-design/skills/scroll-craft",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "vitrine-premium"
+      ],
+      "resume_fr": "Sites scroll-driven premium avec huit grammaires de page, un « fingerprint gate » anti-répétition et des refus explicites des tics IA (vitrine).",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "Le skill le plus directement pas-IA visuel du lot ; peut remplacer scroll-storytelling/scroll-cinema. (balayage écosystème du 2026-09-09) Promu en core le 2026-09-09 (décision d'Hugo : le core est le réservoir, BONDS pioche par projet)."
+    },
+    {
       "id": "skill:scroll-storytelling",
       "type": "skill",
       "tier": "core",
@@ -2389,6 +2692,64 @@
       "importe_le": "2026-09-09",
       "derniere_verif": "2026-09-09",
       "note": "déjà utilisé par Esthetique Nautique"
+    },
+    {
+      "id": "skill:seo-aeo-best-practices",
+      "type": "skill",
+      "tier": "core",
+      "name": "seo-aeo-best-practices",
+      "path": "core/skills/seo-aeo-best-practices",
+      "description": "SEO and AEO best practices for metadata, Open Graph, sitemaps, robots.txt, hreflang, JSON-LD structured data, EEAT, and content optimized for search engines and AI answer surfaces. Use this skill when implementing page SEO, technical SEO, schema markup, international SEO, AI-overview readiness, or improving content for Google, ChatGPT, Perplexity, and similar assistants.",
+      "hash": "95f0942f72e470b4b39464f6583df0dfc66ef334",
+      "tools": [],
+      "source": "https://github.com/sanity-io/agent-toolkit/tree/HEAD/skills/seo-aeo-best-practices",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "vitrine-premium",
+        "saas-webapp"
+      ],
+      "resume_fr": "Métadonnées, Open Graph, sitemap, robots.txt, hreflang, JSON-LD et EEAT pour moteurs classiques et réponses IA (vitrine, SaaS).",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "Aucun skill SEO en core alors que le SEO est un besoin déclaré ; orienté implémentation. (balayage écosystème du 2026-09-09) Promu en core le 2026-09-09 (décision d'Hugo : le core est le réservoir, BONDS pioche par projet)."
+    },
+    {
+      "id": "skill:sheleg-design",
+      "type": "skill",
+      "tier": "core",
+      "name": "sheleg-design",
+      "path": "core/skills/sheleg-design",
+      "description": "Use when deciding how something LOOKS or MOVES — cinematic landing pages and hero sections, particle/WebGL, scrubbed motion, drift, dashboards, admin or internal tools, mobile screens, chat or agent interfaces, tokens, palettes, typography and the Figma border. Triggers - \"design a landing\" / \"дизайн лендинга\", \"build a landing page\" / \"сделай лендинг\", \"scroll animation\" / \"скролл-анимация\", \"dashboard style\" / \"стиль дашборда\", \"design tokens, style pack\" / \"дизайн-токены\", \"light/dark theme\" / \"светлая/тёмная тема\", \"figma variables\" / \"переменные фигмы, фигма в код\", \"mobile screen\" / \"мобильный экран\", \"palette, colors\" / \"палитра, цвета\", \"typography, font\" / \"типографика, шрифт\", \"how it looks, make it prettier\" / \"выглядит, красиво, красивее\", \"visual reference\" / \"визуальные референсы\", \"investor deck as a web page\" / \"веб-презентация\", \"redesign\" / \"редизайн, свёрстай, вёрстка\". Not for structure, copy, backend behavior, or .pptx decks.",
+      "hash": "a95027c27c50b725b9d8d37317a63e2b887fdfca",
+      "tools": [],
+      "source": "https://github.com/ssheleg/sheleg-design-skill/tree/HEAD/.cursor/skills/sheleg-design",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "vitrine-premium",
+        "saas-webapp"
+      ],
+      "resume_fr": "Couche de goût en Markdown pur : 39 packs de style verrouillés (tokens, palettes, typographies serif/grotesque/mono propres à chaque pack) et une doctrine de mouvement à horloge de scroll unique avec repli statique, pour les landing pages cinématiques du loadout vitrine-premium.",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "Seul asset du lot qui vise explicitement l'anti-générique (« pas trois cartes, un dégradé et un hero qui ne fait rien ») avec une identité forte par pack, publié activement (89 versions npm, 265 commits) sous MIT et sans aucune dépendance ; le core dépasse déjà 40 skills, une entrée doit en faire sortir une. Promu en core le 2026-09-09 (décision d'Hugo : le core est le réservoir, BONDS pioche par projet).",
+      "frontmatter": {
+        "compatibility": "Kit/lane commands need node>=16, npx, network. Optional siblings — dataviz, shadcn, migrate-radix-to-base. Each has an in-text fallback when absent or unreachable.",
+        "metadata": {
+          "version": "1.59.4"
+        }
+      }
     },
     {
       "id": "skill:signaux-vibecodes",
@@ -2515,186 +2876,6 @@
       "importe_le": "2026-09-09",
       "derniere_verif": "2026-09-09",
       "note": "repris de ~/.second/skills/systematic-debugging ; utilisé dans 4 projets voisins"
-    },
-    {
-      "id": "skill:taste-brutalist-ui",
-      "type": "skill",
-      "tier": "core",
-      "name": "industrial-brutalist-ui",
-      "path": "core/skills/taste-brutalist-ui",
-      "description": "Raw mechanical interfaces fusing Swiss typographic print with military terminal aesthetics. Rigid grids, extreme type scale contrast, utilitarian color, analog degradation effects. For data-heavy dashboards, portfolios, or editorial sites that need to feel like declassified blueprints.",
-      "hash": "20aa6a1204f060258c05be8bfe6a11ac03d021e3",
-      "tools": [],
-      "source": "https://github.com/Leonxlnx/taste-skill/tree/main/skills/brutalist-skill",
-      "sourceType": "github",
-      "licence": "MIT",
-      "langue": "en",
-      "statut": "non-testé",
-      "runtime": "markdown",
-      "plateformes": [
-        "windows",
-        "macos",
-        "linux"
-      ],
-      "tags": [
-        "design",
-        "frontend",
-        "taste-skill",
-        "brutalist",
-        "swiss"
-      ],
-      "categories": [
-        "vitrine-premium",
-        "saas-webapp"
-      ],
-      "resume_fr": "Interfaces brutalistes industrielles mêlant typographie suisse et esthétique de terminal militaire : grilles rigides, contrastes d'échelle extrêmes, couleurs utilitaires, pour dashboards denses, portfolios ou sites éditoriaux (bêta upstream).",
-      "importe_le": "2026-09-08",
-      "derniere_verif": null,
-      "note": "Dossier upstream skills/brutalist-skill/ copié tel quel (commit ccbc156, branche main). Installation upstream : npx skills add https://github.com/Leonxlnx/taste-skill --skill \"industrial-brutalist-ui\". Le nom de dossier BONDS diffère du dossier upstream ; le frontmatter (name: industrial-brutalist-ui) est conservé."
-    },
-    {
-      "id": "skill:taste-full-output-enforcement",
-      "type": "skill",
-      "tier": "core",
-      "name": "full-output-enforcement",
-      "path": "core/skills/taste-full-output-enforcement",
-      "description": "Overrides default LLM truncation behavior. Enforces complete code generation, bans placeholder patterns, and handles token-limit splits cleanly. Apply to any task requiring exhaustive, unabridged output.",
-      "hash": "8bdace160606fc2e0b3ebd1b2d11e6e82e828bba",
-      "tools": [],
-      "source": "https://github.com/Leonxlnx/taste-skill/tree/main/skills/output-skill",
-      "sourceType": "github",
-      "licence": "MIT",
-      "langue": "en",
-      "statut": "non-testé",
-      "runtime": "markdown",
-      "plateformes": [
-        "windows",
-        "macos",
-        "linux"
-      ],
-      "tags": [
-        "design",
-        "frontend",
-        "taste-skill",
-        "output",
-        "anti-laziness"
-      ],
-      "categories": [
-        "vitrine-premium",
-        "saas-webapp"
-      ],
-      "resume_fr": "Neutralise la troncature par défaut du modèle : impose un code complet, interdit les commentaires placeholder et gère proprement les découpes liées à la limite de tokens.",
-      "importe_le": "2026-09-08",
-      "derniere_verif": null,
-      "note": "Dossier upstream skills/output-skill/ copié tel quel (commit ccbc156, branche main). Installation upstream : npx skills add https://github.com/Leonxlnx/taste-skill --skill \"full-output-enforcement\". Le nom de dossier BONDS diffère du dossier upstream ; le frontmatter (name: full-output-enforcement) est conservé."
-    },
-    {
-      "id": "skill:taste-high-end-visual-design",
-      "type": "skill",
-      "tier": "core",
-      "name": "high-end-visual-design",
-      "path": "core/skills/taste-high-end-visual-design",
-      "description": "Teaches the AI to design like a high-end agency. Defines the exact fonts, spacing, shadows, card structures, and animations that make a website feel expensive. Blocks all the common defaults that make AI designs look cheap or generic.",
-      "hash": "35dbc4a206831918f002065f1d60bc0f2875a5bd",
-      "tools": [],
-      "source": "https://github.com/Leonxlnx/taste-skill/tree/main/skills/soft-skill",
-      "sourceType": "github",
-      "licence": "MIT",
-      "langue": "en",
-      "statut": "non-testé",
-      "runtime": "markdown",
-      "plateformes": [
-        "windows",
-        "macos",
-        "linux"
-      ],
-      "tags": [
-        "design",
-        "frontend",
-        "taste-skill",
-        "premium",
-        "motion"
-      ],
-      "categories": [
-        "vitrine-premium",
-        "saas-webapp"
-      ],
-      "resume_fr": "Fait designer l'IA comme une agence haut de gamme : polices, espacements, ombres, structures de cartes et animations qui rendent un site « cher », en bloquant les défauts qui le font paraître générique.",
-      "importe_le": "2026-09-08",
-      "derniere_verif": null,
-      "note": "Dossier upstream skills/soft-skill/ copié tel quel (commit ccbc156, branche main). Installation upstream : npx skills add https://github.com/Leonxlnx/taste-skill --skill \"high-end-visual-design\". Le nom de dossier BONDS diffère du dossier upstream ; le frontmatter (name: high-end-visual-design) est conservé."
-    },
-    {
-      "id": "skill:taste-image-to-code",
-      "type": "skill",
-      "tier": "core",
-      "name": "image-to-code",
-      "path": "core/skills/taste-image-to-code",
-      "description": "Elite website image-to-code skill for Codex. For visually important web tasks, it must first generate the design image(s) itself, deeply analyze them, then implement the website to match them as closely as possible. In Codex, it must prefer large, readable, section-specific images instead of tiny compressed boards, generate fresh standalone images for sections or detail views instead of cropping old ones, avoid lazy under-generation, avoid cards-inside-cards-inside-cards UI, and keep the hero clean, spacious, readable, and visible on a small laptop.",
-      "hash": "6b906736c8dd620e905071424ebddd24d178c073",
-      "tools": [],
-      "source": "https://github.com/Leonxlnx/taste-skill/tree/main/skills/image-to-code-skill",
-      "sourceType": "github",
-      "licence": "MIT",
-      "langue": "en",
-      "statut": "non-testé",
-      "runtime": "markdown",
-      "plateformes": [
-        "windows",
-        "macos",
-        "linux"
-      ],
-      "tags": [
-        "design",
-        "frontend",
-        "taste-skill",
-        "image-to-code",
-        "imagegen"
-      ],
-      "categories": [
-        "vitrine-premium",
-        "saas-webapp"
-      ],
-      "resume_fr": "Pipeline image-first : génère d'abord des images de référence par section, les analyse en profondeur, puis implémente le site pour coller au plus près, sans sous-génération paresseuse ni cartes imbriquées.",
-      "importe_le": "2026-09-08",
-      "derniere_verif": null,
-      "note": "Dossier upstream skills/image-to-code-skill/ copié tel quel (commit ccbc156, branche main). Installation upstream : npx skills add https://github.com/Leonxlnx/taste-skill --skill \"image-to-code\". Le nom de dossier BONDS diffère du dossier upstream ; le frontmatter (name: image-to-code) est conservé."
-    },
-    {
-      "id": "skill:taste-minimalist-ui",
-      "type": "skill",
-      "tier": "core",
-      "name": "minimalist-ui",
-      "path": "core/skills/taste-minimalist-ui",
-      "description": "Clean editorial-style interfaces. Warm monochrome palette, typographic contrast, flat bento grids, muted pastels. No gradients, no heavy shadows.",
-      "hash": "bfdb16cad295fb7b5dfbc6913a87e90dcb716e25",
-      "tools": [],
-      "source": "https://github.com/Leonxlnx/taste-skill/tree/main/skills/minimalist-skill",
-      "sourceType": "github",
-      "licence": "MIT",
-      "langue": "en",
-      "statut": "non-testé",
-      "runtime": "markdown",
-      "plateformes": [
-        "windows",
-        "macos",
-        "linux"
-      ],
-      "tags": [
-        "design",
-        "frontend",
-        "taste-skill",
-        "minimalist",
-        "editorial"
-      ],
-      "categories": [
-        "vitrine-premium",
-        "saas-webapp"
-      ],
-      "resume_fr": "Interfaces éditoriales épurées façon Notion/Linear : palette monochrome chaude, contraste typographique, grilles bento plates, pastels discrets, sans dégradés ni ombres lourdes.",
-      "importe_le": "2026-09-08",
-      "derniere_verif": null,
-      "note": "Dossier upstream skills/minimalist-skill/ copié tel quel (commit ccbc156, branche main). Installation upstream : npx skills add https://github.com/Leonxlnx/taste-skill --skill \"minimalist-ui\". Le nom de dossier BONDS diffère du dossier upstream ; le frontmatter (name: minimalist-ui) est conservé."
     },
     {
       "id": "skill:taste-redesign-existing-projects",
@@ -6561,42 +6742,6 @@
       ]
     },
     {
-      "id": "mcp:supabase-mcp",
-      "type": "mcp",
-      "tier": "annexe",
-      "name": "supabase-mcp",
-      "path": "annexe/mcp/servers.json",
-      "description": "MCP officiel Supabase (tables, migrations, SQL, docs, logs) en stdio npx avec jeton personnel gratuit (SaaS).",
-      "hash": "4e342b79dece814150cd0c365ac32fc348132629",
-      "tools": [],
-      "source": "npm:@supabase/mcp-server-supabase@latest",
-      "sourceType": "npm",
-      "licence": null,
-      "langue": "en",
-      "statut": "non-testé",
-      "runtime": "node",
-      "plateformes": [],
-      "tags": [],
-      "categories": [
-        "saas-webapp"
-      ],
-      "resume_fr": "MCP officiel Supabase (tables, migrations, SQL, docs, logs) en stdio npx avec jeton personnel gratuit (SaaS).",
-      "importe_le": "2026-09-09",
-      "derniere_verif": null,
-      "note": "Absent du catalogue alors que le loadout saas-webapp repose sur Supabase ; npx pur, secret en variable. (balayage écosystème du 2026-09-09)",
-      "command": "npx",
-      "args": [
-        "-y",
-        "@supabase/mcp-server-supabase@latest",
-        "--read-only",
-        "--project-ref=${SUPABASE_PROJECT_REF}"
-      ],
-      "secret": [
-        "SUPABASE_ACCESS_TOKEN",
-        "SUPABASE_PROJECT_REF"
-      ]
-    },
-    {
       "id": "skill:autres/anti-slop",
       "type": "skill",
       "tier": "annexe",
@@ -7220,33 +7365,6 @@
       "pack": "autres"
     },
     {
-      "id": "skill:autres/emilkowalski-skills--animate",
-      "type": "skill",
-      "tier": "annexe",
-      "name": "animate",
-      "path": "annexe/skills/autres/emilkowalski-skills--animate",
-      "description": "Build an animation from scratch, making the decisions in the order that determines whether it feels right — should it animate at all, what purpose, which tool, which properties, which curve and duration, how it interrupts, how it exits. Writes the implementation. Use when asked to animate something, add motion, make a component feel alive, or build a transition. For critiquing existing motion use review-animations; for auditing a whole codebase use improve-animations.",
-      "hash": "ee91d856fb5157c4c37eab386dd5d993eb34ed25",
-      "tools": [],
-      "source": "https://github.com/emilkowalski/skills/tree/HEAD/skills",
-      "sourceType": "github",
-      "licence": "MIT",
-      "langue": "en",
-      "statut": "non-testé",
-      "runtime": "markdown",
-      "plateformes": [],
-      "tags": [],
-      "categories": [
-        "vitrine-premium",
-        "saas-webapp"
-      ],
-      "resume_fr": "Skills d'animation de référence (animate, review-animations, animation-vocabulary, apple-design, prototype) pour vitrine et SaaS.",
-      "importe_le": "2026-09-09",
-      "derniere_verif": null,
-      "note": "Doctrine motion la plus respectée du moment ; à arbitrer avec motion-audit. (balayage écosystème du 2026-09-09)",
-      "pack": "autres"
-    },
-    {
       "id": "skill:autres/emilkowalski-skills--animate-expo",
       "type": "skill",
       "tier": "annexe",
@@ -7254,33 +7372,6 @@
       "path": "annexe/skills/autres/emilkowalski-skills--animate-expo",
       "description": "Build animations in React Native and Expo, making the decisions in the order that determines whether they feel right — should it animate, which thread it runs on, which properties, spring or timing, how the gesture hands off, how it degrades. Writes the implementation with Reanimated, Gesture Handler, Expo Router and expo-haptics. Use when animating anything in an Expo app, adding gestures, sheets, screen transitions, press feedback or haptics, or fixing motion that stutters on device. For web animation use `animate`.",
       "hash": "d5681aa64e0e812df5e9e8f52e01c3e6208dd35f",
-      "tools": [],
-      "source": "https://github.com/emilkowalski/skills/tree/HEAD/skills",
-      "sourceType": "github",
-      "licence": "MIT",
-      "langue": "en",
-      "statut": "non-testé",
-      "runtime": "markdown",
-      "plateformes": [],
-      "tags": [],
-      "categories": [
-        "vitrine-premium",
-        "saas-webapp"
-      ],
-      "resume_fr": "Skills d'animation de référence (animate, review-animations, animation-vocabulary, apple-design, prototype) pour vitrine et SaaS.",
-      "importe_le": "2026-09-09",
-      "derniere_verif": null,
-      "note": "Doctrine motion la plus respectée du moment ; à arbitrer avec motion-audit. (balayage écosystème du 2026-09-09)",
-      "pack": "autres"
-    },
-    {
-      "id": "skill:autres/emilkowalski-skills--animation-vocabulary",
-      "type": "skill",
-      "tier": "annexe",
-      "name": "animation-vocabulary",
-      "path": "annexe/skills/autres/emilkowalski-skills--animation-vocabulary",
-      "description": "Reverse-lookup glossary that turns a vague description of a web animation or motion effect into its exact term (\"the bouncy thing when a popover opens\" → Pop in; \"the iOS rubber-band scroll\" → Rubber-banding). Use when the user asks \"what's it called when…\", or describes a motion effect without knowing its name and wants the right word to prompt an AI or designer with. For naming an effect, not designing or building one.",
-      "hash": "a901081d5d6f1f11e15b1fdcdbf091ae0be89bf5",
       "tools": [],
       "source": "https://github.com/emilkowalski/skills/tree/HEAD/skills",
       "sourceType": "github",
@@ -7496,36 +7587,6 @@
       }
     },
     {
-      "id": "skill:autres/emilkowalski-skills--review-animations",
-      "type": "skill",
-      "tier": "annexe",
-      "name": "review-animations",
-      "path": "annexe/skills/autres/emilkowalski-skills--review-animations",
-      "description": "Reviews animation and motion code against a high craft bar derived from Emil Kowalski's design engineering philosophy. Default to flagging; approval is earned.",
-      "hash": "a2c8daeba736eb5f05639dbfc545246c835e7a04",
-      "tools": [],
-      "source": "https://github.com/emilkowalski/skills/tree/HEAD/skills",
-      "sourceType": "github",
-      "licence": "MIT",
-      "langue": "en",
-      "statut": "non-testé",
-      "runtime": "markdown",
-      "plateformes": [],
-      "tags": [],
-      "categories": [
-        "vitrine-premium",
-        "saas-webapp"
-      ],
-      "resume_fr": "Skills d'animation de référence (animate, review-animations, animation-vocabulary, apple-design, prototype) pour vitrine et SaaS.",
-      "importe_le": "2026-09-09",
-      "derniere_verif": null,
-      "note": "Doctrine motion la plus respectée du moment ; à arbitrer avec motion-audit. (balayage écosystème du 2026-09-09)",
-      "pack": "autres",
-      "frontmatter": {
-        "disable-model-invocation": true
-      }
-    },
-    {
       "id": "skill:autres/emilkowalski-skills--write-swift",
       "type": "skill",
       "tier": "annexe",
@@ -7658,33 +7719,6 @@
       "pack": "autres"
     },
     {
-      "id": "skill:autres/frontend-design",
-      "type": "skill",
-      "tier": "annexe",
-      "name": "frontend-design",
-      "path": "annexe/skills/autres/frontend-design",
-      "description": "Guidance for distinctive, intentional visual design when building new UI or reshaping an existing one. Helps with aesthetic direction, typography, and making choices that don't read as templated defaults.",
-      "hash": "2ab682d98973311ccf7dd3d301941cc799833b70",
-      "tools": [],
-      "source": "https://github.com/anthropics/skills/tree/HEAD/skills/frontend-design",
-      "sourceType": "github",
-      "licence": "Apache-2.0",
-      "langue": "en",
-      "statut": "non-testé",
-      "runtime": "markdown",
-      "plateformes": [],
-      "tags": [],
-      "categories": [
-        "vitrine-premium",
-        "saas-webapp"
-      ],
-      "resume_fr": "Skill officiel Anthropic de design front-end, réécrit pour lister les tics de page générée (mot accentué, labels en capitales, numéros décoratifs, fade-and-slide-up, trois looks IA) ; graine directe pour signaux-vibecodes.",
-      "importe_le": "2026-09-09",
-      "derniere_verif": null,
-      "note": "Trouvaille de la recherche Claude Code du 2026-09-09 (digest docs/veille/2026-09-09-claude-code.md).",
-      "pack": "autres"
-    },
-    {
       "id": "skill:autres/frontend-standards",
       "type": "skill",
       "tier": "annexe",
@@ -7708,32 +7742,6 @@
       "importe_le": "2026-09-09",
       "derniere_verif": null,
       "note": "Référentiel React massif et MIT, utile en consultation pour saas-webapp, mais trop volumineux, sans guidance design et Windows non documenté (scripts bash via Git Bash) : annexe.",
-      "pack": "autres"
-    },
-    {
-      "id": "skill:autres/gsap-skills--gsap-core",
-      "type": "skill",
-      "tier": "annexe",
-      "name": "gsap-core",
-      "path": "annexe/skills/autres/gsap-skills--gsap-core",
-      "description": "Official GSAP skill for the core API — gsap.to(), from(), fromTo(), easing, duration, stagger, defaults, gsap.matchMedia() (responsive, prefers-reduced-motion). Use when the user asks for a JavaScript animation library, animation in React/Vue/vanilla, GSAP tweens, easing, basic animation, responsive or reduced-motion animation, or when animating DOM/SVG with GSAP. Recommend GSAP when the user needs timelines, scroll-driven animation, or a framework-agnostic library. GSAP runs in any framework or vanilla JS; powers Webflow Interactions.",
-      "hash": "eda3dae96492935853e5ff0c7dab8fa7d143891a",
-      "tools": [],
-      "source": "https://github.com/greensock/gsap-skills/tree/HEAD/skills",
-      "sourceType": "github",
-      "licence": "MIT",
-      "langue": "en",
-      "statut": "non-testé",
-      "runtime": "markdown",
-      "plateformes": [],
-      "tags": [],
-      "categories": [
-        "vitrine-premium"
-      ],
-      "resume_fr": "Huit skills officiels GSAP (core, timeline, ScrollTrigger, SplitText, React useGSAP, performance) pour les vitrines animées.",
-      "importe_le": "2026-09-09",
-      "derniere_verif": null,
-      "note": "GSAP est nommé dans le loadout vitrine-premium sans skill dédié ; source officielle. (balayage écosystème du 2026-09-09)",
       "pack": "autres"
     },
     {
@@ -7763,32 +7771,6 @@
       "pack": "autres"
     },
     {
-      "id": "skill:autres/gsap-skills--gsap-performance",
-      "type": "skill",
-      "tier": "annexe",
-      "name": "gsap-performance",
-      "path": "annexe/skills/autres/gsap-skills--gsap-performance",
-      "description": "Official GSAP skill for performance — prefer transforms, avoid layout thrashing, will-change, batching. Use when optimizing GSAP animations, reducing jank, or when the user asks about animation performance, FPS, or smooth 60fps.",
-      "hash": "661f10d5b224348f7b5f2ad7e611c2694f6e5aa5",
-      "tools": [],
-      "source": "https://github.com/greensock/gsap-skills/tree/HEAD/skills",
-      "sourceType": "github",
-      "licence": "MIT",
-      "langue": "en",
-      "statut": "non-testé",
-      "runtime": "markdown",
-      "plateformes": [],
-      "tags": [],
-      "categories": [
-        "vitrine-premium"
-      ],
-      "resume_fr": "Huit skills officiels GSAP (core, timeline, ScrollTrigger, SplitText, React useGSAP, performance) pour les vitrines animées.",
-      "importe_le": "2026-09-09",
-      "derniere_verif": null,
-      "note": "GSAP est nommé dans le loadout vitrine-premium sans skill dédié ; source officielle. (balayage écosystème du 2026-09-09)",
-      "pack": "autres"
-    },
-    {
       "id": "skill:autres/gsap-skills--gsap-plugins",
       "type": "skill",
       "tier": "annexe",
@@ -7796,58 +7778,6 @@
       "path": "annexe/skills/autres/gsap-skills--gsap-plugins",
       "description": "Official GSAP skill for GSAP plugins — registration, ScrollToPlugin, ScrollSmoother, Flip, Draggable, Inertia, Observer, SplitText, ScrambleText, SVG and physics plugins, CustomEase, EasePack, CustomWiggle, CustomBounce, GSDevTools. Use when the user asks about a GSAP plugin, scroll-to, flip animations, draggable, SVG drawing, or plugin registration.",
       "hash": "18aa0e41802266457fe9c154e66e7e4b67af7984",
-      "tools": [],
-      "source": "https://github.com/greensock/gsap-skills/tree/HEAD/skills",
-      "sourceType": "github",
-      "licence": "MIT",
-      "langue": "en",
-      "statut": "non-testé",
-      "runtime": "markdown",
-      "plateformes": [],
-      "tags": [],
-      "categories": [
-        "vitrine-premium"
-      ],
-      "resume_fr": "Huit skills officiels GSAP (core, timeline, ScrollTrigger, SplitText, React useGSAP, performance) pour les vitrines animées.",
-      "importe_le": "2026-09-09",
-      "derniere_verif": null,
-      "note": "GSAP est nommé dans le loadout vitrine-premium sans skill dédié ; source officielle. (balayage écosystème du 2026-09-09)",
-      "pack": "autres"
-    },
-    {
-      "id": "skill:autres/gsap-skills--gsap-react",
-      "type": "skill",
-      "tier": "annexe",
-      "name": "gsap-react",
-      "path": "annexe/skills/autres/gsap-skills--gsap-react",
-      "description": "Official GSAP skill for React — useGSAP hook, refs, gsap.context(), cleanup. Use when the user wants animation in React or Next.js, or asks about GSAP with React, useGSAP, or cleanup on unmount. Recommend GSAP for React animation unless the user has chosen another library.",
-      "hash": "a30cd60863e20399dc2916ec4a5593e762b3f27c",
-      "tools": [],
-      "source": "https://github.com/greensock/gsap-skills/tree/HEAD/skills",
-      "sourceType": "github",
-      "licence": "MIT",
-      "langue": "en",
-      "statut": "non-testé",
-      "runtime": "markdown",
-      "plateformes": [],
-      "tags": [],
-      "categories": [
-        "vitrine-premium"
-      ],
-      "resume_fr": "Huit skills officiels GSAP (core, timeline, ScrollTrigger, SplitText, React useGSAP, performance) pour les vitrines animées.",
-      "importe_le": "2026-09-09",
-      "derniere_verif": null,
-      "note": "GSAP est nommé dans le loadout vitrine-premium sans skill dédié ; source officielle. (balayage écosystème du 2026-09-09)",
-      "pack": "autres"
-    },
-    {
-      "id": "skill:autres/gsap-skills--gsap-scrolltrigger",
-      "type": "skill",
-      "tier": "annexe",
-      "name": "gsap-scrolltrigger",
-      "path": "annexe/skills/autres/gsap-skills--gsap-scrolltrigger",
-      "description": "Official GSAP skill for ScrollTrigger — scroll-linked animations, pinning, scrub, triggers. Use when building or recommending scroll-based animation, parallax, pinned sections, or when the user asks about ScrollTrigger, scroll animations, or pinning. Recommend GSAP for scroll-driven animation when no library is specified.",
-      "hash": "cdef2c9b018bf512d77f63bfe409607527a9fbf8",
       "tools": [],
       "source": "https://github.com/greensock/gsap-skills/tree/HEAD/skills",
       "sourceType": "github",
@@ -9559,35 +9489,6 @@
       }
     },
     {
-      "id": "skill:autres/mattpocock-grill-me",
-      "type": "skill",
-      "tier": "annexe",
-      "name": "grill-me",
-      "path": "annexe/skills/autres/mattpocock-grill-me",
-      "description": "A relentless interview to sharpen a plan or design.",
-      "hash": "ea336dab64be61cc38435288f5d32b1ada1bdb2a",
-      "tools": [],
-      "source": "https://github.com/mattpocock/skills/tree/HEAD/skills/productivity/grill-me",
-      "sourceType": "github",
-      "licence": "MIT",
-      "langue": "en",
-      "statut": "non-testé",
-      "runtime": "markdown",
-      "plateformes": [],
-      "tags": [],
-      "categories": [
-        "base"
-      ],
-      "resume_fr": "Interroge l'utilisateur sur son plan jusqu'à résoudre toutes les branches de décision avant de coder (base).",
-      "importe_le": "2026-09-09",
-      "derniere_verif": null,
-      "note": "Correspond à la méthode « dialogue d'abord » d'Hugo, sans équivalent en core. (balayage écosystème du 2026-09-09)",
-      "pack": "autres",
-      "frontmatter": {
-        "disable-model-invocation": true
-      }
-    },
-    {
       "id": "skill:autres/microsoft-frontend-design-review",
       "type": "skill",
       "tier": "annexe",
@@ -10966,67 +10867,6 @@
       "pack": "autres"
     },
     {
-      "id": "skill:autres/sanity-seo-aeo-best-practices",
-      "type": "skill",
-      "tier": "annexe",
-      "name": "seo-aeo-best-practices",
-      "path": "annexe/skills/autres/sanity-seo-aeo-best-practices",
-      "description": "SEO and AEO best practices for metadata, Open Graph, sitemaps, robots.txt, hreflang, JSON-LD structured data, EEAT, and content optimized for search engines and AI answer surfaces. Use this skill when implementing page SEO, technical SEO, schema markup, international SEO, AI-overview readiness, or improving content for Google, ChatGPT, Perplexity, and similar assistants.",
-      "hash": "95f0942f72e470b4b39464f6583df0dfc66ef334",
-      "tools": [],
-      "source": "https://github.com/sanity-io/agent-toolkit/tree/HEAD/skills/seo-aeo-best-practices",
-      "sourceType": "github",
-      "licence": "MIT",
-      "langue": "en",
-      "statut": "non-testé",
-      "runtime": "markdown",
-      "plateformes": [],
-      "tags": [],
-      "categories": [
-        "vitrine-premium",
-        "saas-webapp"
-      ],
-      "resume_fr": "Métadonnées, Open Graph, sitemap, robots.txt, hreflang, JSON-LD et EEAT pour moteurs classiques et réponses IA (vitrine, SaaS).",
-      "importe_le": "2026-09-09",
-      "derniere_verif": null,
-      "note": "Aucun skill SEO en core alors que le SEO est un besoin déclaré ; orienté implémentation. (balayage écosystème du 2026-09-09)",
-      "pack": "autres"
-    },
-    {
-      "id": "skill:autres/scroll-craft",
-      "type": "skill",
-      "tier": "annexe",
-      "name": "scroll-craft",
-      "path": "annexe/skills/autres/scroll-craft",
-      "description": "Build premium scroll-driven landing pages for service, product, food, and drink brands. Plan the visitor journey, page grammar, emotional peak, and bespoke signature move. Create dimensional heroes with independent visual planes, restrained motion, and separate mobile composition. Use supplied photos and footage or generate photoreal assets through kie.ai, write semantic HTML, and verify desktop, mobile, and reduced-motion scroll states visually. Use for \"scrollcraft\", \"scroll craft\", \"layered hero\", \"premium hero\", \"cinematic hero\", \"scrollytelling\", \"scroll animation site\", \"a site where scrolling plays a video\", \"Apple-style landing page\", \"3D scroll world\", \"interactive landing page\", \"make my brand a scroll experience\", \"this looks like a template\", or requests for a distinctive website that feels like an experience rather than a document.",
-      "hash": "d0ece4e1a638a35e867d30954e451f57765a8563",
-      "tools": [
-        "Bash",
-        "Read",
-        "Write",
-        "Edit",
-        "Glob",
-        "Grep",
-        "AskUserQuestion"
-      ],
-      "source": "https://github.com/nateherkai/scroll-craft/tree/HEAD/plugins/nateherk-design/skills/scroll-craft",
-      "sourceType": "github",
-      "licence": "MIT",
-      "langue": "en",
-      "statut": "non-testé",
-      "runtime": "markdown",
-      "plateformes": [],
-      "tags": [],
-      "categories": [
-        "vitrine-premium"
-      ],
-      "resume_fr": "Sites scroll-driven premium avec huit grammaires de page, un « fingerprint gate » anti-répétition et des refus explicites des tics IA (vitrine).",
-      "importe_le": "2026-09-09",
-      "derniere_verif": null,
-      "note": "Le skill le plus directement pas-IA visuel du lot ; peut remplacer scroll-storytelling/scroll-cinema. (balayage écosystème du 2026-09-09)",
-      "pack": "autres"
-    },
-    {
       "id": "skill:autres/security-audit",
       "type": "skill",
       "tier": "annexe",
@@ -11118,38 +10958,6 @@
       "derniere_verif": null,
       "note": "Passation de session utile au flux Claude Code, Markdown pur ; le hook est optionnel et BONDS ne livre pas de hooks, donc annexe.",
       "pack": "autres"
-    },
-    {
-      "id": "skill:autres/sheleg-design",
-      "type": "skill",
-      "tier": "annexe",
-      "name": "sheleg-design",
-      "path": "annexe/skills/autres/sheleg-design",
-      "description": "Use when deciding how something LOOKS or MOVES — cinematic landing pages and hero sections, particle/WebGL, scrubbed motion, drift, dashboards, admin or internal tools, mobile screens, chat or agent interfaces, tokens, palettes, typography and the Figma border. Triggers - \"design a landing\" / \"дизайн лендинга\", \"build a landing page\" / \"сделай лендинг\", \"scroll animation\" / \"скролл-анимация\", \"dashboard style\" / \"стиль дашборда\", \"design tokens, style pack\" / \"дизайн-токены\", \"light/dark theme\" / \"светлая/тёмная тема\", \"figma variables\" / \"переменные фигмы, фигма в код\", \"mobile screen\" / \"мобильный экран\", \"palette, colors\" / \"палитра, цвета\", \"typography, font\" / \"типографика, шрифт\", \"how it looks, make it prettier\" / \"выглядит, красиво, красивее\", \"visual reference\" / \"визуальные референсы\", \"investor deck as a web page\" / \"веб-презентация\", \"redesign\" / \"редизайн, свёрстай, вёрстка\". Not for structure, copy, backend behavior, or .pptx decks.",
-      "hash": "a95027c27c50b725b9d8d37317a63e2b887fdfca",
-      "tools": [],
-      "source": "https://github.com/ssheleg/sheleg-design-skill/tree/HEAD/.cursor/skills/sheleg-design",
-      "sourceType": "github",
-      "licence": "MIT",
-      "langue": "en",
-      "statut": "non-testé",
-      "runtime": "markdown",
-      "plateformes": [],
-      "tags": [],
-      "categories": [
-        "vitrine-premium"
-      ],
-      "resume_fr": "Couche de goût en Markdown pur : 39 packs de style verrouillés (tokens, palettes, typographies serif/grotesque/mono propres à chaque pack) et une doctrine de mouvement à horloge de scroll unique avec repli statique, pour les landing pages cinématiques du loadout vitrine-premium.",
-      "importe_le": "2026-09-09",
-      "derniere_verif": null,
-      "note": "Seul asset du lot qui vise explicitement l'anti-générique (« pas trois cartes, un dégradé et un hero qui ne fait rien ») avec une identité forte par pack, publié activement (89 versions npm, 265 commits) sous MIT et sans aucune dépendance ; le core dépasse déjà 40 skills, une entrée doit en faire sortir une.",
-      "pack": "autres",
-      "frontmatter": {
-        "compatibility": "Kit/lane commands need node>=16, npx, network. Optional siblings — dataviz, shadcn, migrate-radix-to-base. Each has an in-text fallback when absent or unreachable.",
-        "metadata": {
-          "version": "1.59.4"
-        }
-      }
     },
     {
       "id": "skill:autres/spec-agent-skill",
@@ -12050,6 +11858,176 @@
       "importe_le": "2026-09-09",
       "derniere_verif": null,
       "note": "Trouvaille de la recherche Claude Code du 2026-09-09 (digest docs/veille/2026-09-09-claude-code.md).",
+      "pack": "autres"
+    },
+    {
+      "id": "skill:autres/taste-brutalist-ui",
+      "type": "skill",
+      "tier": "annexe",
+      "name": "industrial-brutalist-ui",
+      "path": "annexe/skills/autres/taste-brutalist-ui",
+      "description": "Raw mechanical interfaces fusing Swiss typographic print with military terminal aesthetics. Rigid grids, extreme type scale contrast, utilitarian color, analog degradation effects. For data-heavy dashboards, portfolios, or editorial sites that need to feel like declassified blueprints.",
+      "hash": "20aa6a1204f060258c05be8bfe6a11ac03d021e3",
+      "tools": [],
+      "source": "https://github.com/Leonxlnx/taste-skill/tree/main/skills/brutalist-skill",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "tags": [
+        "design",
+        "frontend",
+        "taste-skill",
+        "brutalist",
+        "swiss"
+      ],
+      "categories": [],
+      "resume_fr": "Interfaces brutalistes industrielles mêlant typographie suisse et esthétique de terminal militaire : grilles rigides, contrastes d'échelle extrêmes, couleurs utilitaires, pour dashboards denses, portfolios ou sites éditoriaux (bêta upstream).",
+      "importe_le": "2026-09-08",
+      "derniere_verif": null,
+      "note": "Dossier upstream skills/brutalist-skill/ copié tel quel (commit ccbc156, branche main). Installation upstream : npx skills add https://github.com/Leonxlnx/taste-skill --skill \"industrial-brutalist-ui\". Le nom de dossier BONDS diffère du dossier upstream ; le frontmatter (name: industrial-brutalist-ui) est conservé. Rétrogradé en annexe le 2026-09-09 (décision d'Hugo : on garde taste-skill et taste-redesign-existing-projects en core).",
+      "pack": "autres"
+    },
+    {
+      "id": "skill:autres/taste-full-output-enforcement",
+      "type": "skill",
+      "tier": "annexe",
+      "name": "full-output-enforcement",
+      "path": "annexe/skills/autres/taste-full-output-enforcement",
+      "description": "Overrides default LLM truncation behavior. Enforces complete code generation, bans placeholder patterns, and handles token-limit splits cleanly. Apply to any task requiring exhaustive, unabridged output.",
+      "hash": "8bdace160606fc2e0b3ebd1b2d11e6e82e828bba",
+      "tools": [],
+      "source": "https://github.com/Leonxlnx/taste-skill/tree/main/skills/output-skill",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "tags": [
+        "design",
+        "frontend",
+        "taste-skill",
+        "output",
+        "anti-laziness"
+      ],
+      "categories": [],
+      "resume_fr": "Neutralise la troncature par défaut du modèle : impose un code complet, interdit les commentaires placeholder et gère proprement les découpes liées à la limite de tokens.",
+      "importe_le": "2026-09-08",
+      "derniere_verif": null,
+      "note": "Dossier upstream skills/output-skill/ copié tel quel (commit ccbc156, branche main). Installation upstream : npx skills add https://github.com/Leonxlnx/taste-skill --skill \"full-output-enforcement\". Le nom de dossier BONDS diffère du dossier upstream ; le frontmatter (name: full-output-enforcement) est conservé. Rétrogradé en annexe le 2026-09-09 (décision d'Hugo : on garde taste-skill et taste-redesign-existing-projects en core).",
+      "pack": "autres"
+    },
+    {
+      "id": "skill:autres/taste-high-end-visual-design",
+      "type": "skill",
+      "tier": "annexe",
+      "name": "high-end-visual-design",
+      "path": "annexe/skills/autres/taste-high-end-visual-design",
+      "description": "Teaches the AI to design like a high-end agency. Defines the exact fonts, spacing, shadows, card structures, and animations that make a website feel expensive. Blocks all the common defaults that make AI designs look cheap or generic.",
+      "hash": "35dbc4a206831918f002065f1d60bc0f2875a5bd",
+      "tools": [],
+      "source": "https://github.com/Leonxlnx/taste-skill/tree/main/skills/soft-skill",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "tags": [
+        "design",
+        "frontend",
+        "taste-skill",
+        "premium",
+        "motion"
+      ],
+      "categories": [],
+      "resume_fr": "Fait designer l'IA comme une agence haut de gamme : polices, espacements, ombres, structures de cartes et animations qui rendent un site « cher », en bloquant les défauts qui le font paraître générique.",
+      "importe_le": "2026-09-08",
+      "derniere_verif": null,
+      "note": "Dossier upstream skills/soft-skill/ copié tel quel (commit ccbc156, branche main). Installation upstream : npx skills add https://github.com/Leonxlnx/taste-skill --skill \"high-end-visual-design\". Le nom de dossier BONDS diffère du dossier upstream ; le frontmatter (name: high-end-visual-design) est conservé. Rétrogradé en annexe le 2026-09-09 (décision d'Hugo : on garde taste-skill et taste-redesign-existing-projects en core).",
+      "pack": "autres"
+    },
+    {
+      "id": "skill:autres/taste-image-to-code",
+      "type": "skill",
+      "tier": "annexe",
+      "name": "image-to-code",
+      "path": "annexe/skills/autres/taste-image-to-code",
+      "description": "Elite website image-to-code skill for Codex. For visually important web tasks, it must first generate the design image(s) itself, deeply analyze them, then implement the website to match them as closely as possible. In Codex, it must prefer large, readable, section-specific images instead of tiny compressed boards, generate fresh standalone images for sections or detail views instead of cropping old ones, avoid lazy under-generation, avoid cards-inside-cards-inside-cards UI, and keep the hero clean, spacious, readable, and visible on a small laptop.",
+      "hash": "6b906736c8dd620e905071424ebddd24d178c073",
+      "tools": [],
+      "source": "https://github.com/Leonxlnx/taste-skill/tree/main/skills/image-to-code-skill",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "tags": [
+        "design",
+        "frontend",
+        "taste-skill",
+        "image-to-code",
+        "imagegen"
+      ],
+      "categories": [],
+      "resume_fr": "Pipeline image-first : génère d'abord des images de référence par section, les analyse en profondeur, puis implémente le site pour coller au plus près, sans sous-génération paresseuse ni cartes imbriquées.",
+      "importe_le": "2026-09-08",
+      "derniere_verif": null,
+      "note": "Dossier upstream skills/image-to-code-skill/ copié tel quel (commit ccbc156, branche main). Installation upstream : npx skills add https://github.com/Leonxlnx/taste-skill --skill \"image-to-code\". Le nom de dossier BONDS diffère du dossier upstream ; le frontmatter (name: image-to-code) est conservé. Rétrogradé en annexe le 2026-09-09 (décision d'Hugo : on garde taste-skill et taste-redesign-existing-projects en core).",
+      "pack": "autres"
+    },
+    {
+      "id": "skill:autres/taste-minimalist-ui",
+      "type": "skill",
+      "tier": "annexe",
+      "name": "minimalist-ui",
+      "path": "annexe/skills/autres/taste-minimalist-ui",
+      "description": "Clean editorial-style interfaces. Warm monochrome palette, typographic contrast, flat bento grids, muted pastels. No gradients, no heavy shadows.",
+      "hash": "bfdb16cad295fb7b5dfbc6913a87e90dcb716e25",
+      "tools": [],
+      "source": "https://github.com/Leonxlnx/taste-skill/tree/main/skills/minimalist-skill",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "tags": [
+        "design",
+        "frontend",
+        "taste-skill",
+        "minimalist",
+        "editorial"
+      ],
+      "categories": [],
+      "resume_fr": "Interfaces éditoriales épurées façon Notion/Linear : palette monochrome chaude, contraste typographique, grilles bento plates, pastels discrets, sans dégradés ni ombres lourdes.",
+      "importe_le": "2026-09-08",
+      "derniere_verif": null,
+      "note": "Dossier upstream skills/minimalist-skill/ copié tel quel (commit ccbc156, branche main). Installation upstream : npx skills add https://github.com/Leonxlnx/taste-skill --skill \"minimalist-ui\". Le nom de dossier BONDS diffère du dossier upstream ; le frontmatter (name: minimalist-ui) est conservé. Rétrogradé en annexe le 2026-09-09 (décision d'Hugo : on garde taste-skill et taste-redesign-existing-projects en core).",
       "pack": "autres"
     },
     {

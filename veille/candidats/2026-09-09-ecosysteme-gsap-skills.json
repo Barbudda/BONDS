@@ -15,18 +15,10 @@
   "collecteLe": "2026-09-09T14:45:42.713Z",
   "statut": "admis",
   "tierDemande": "core",
-  "tier": "annexe",
-  "destination": [
-    "annexe/skills/autres/gsap-skills--gsap-core",
-    "annexe/skills/autres/gsap-skills--gsap-frameworks",
-    "annexe/skills/autres/gsap-skills--gsap-performance",
-    "annexe/skills/autres/gsap-skills--gsap-plugins",
-    "annexe/skills/autres/gsap-skills--gsap-react",
-    "annexe/skills/autres/gsap-skills--gsap-scrolltrigger",
-    "annexe/skills/autres/gsap-skills--gsap-timeline",
-    "annexe/skills/autres/gsap-skills--gsap-utils"
-  ],
+  "tier": "core",
+  "destination": "core/skills/gsap-core, gsap-scrolltrigger, gsap-react, gsap-performance (le reste en annexe)",
   "admisLe": "2026-09-09T14:45:51.175Z",
   "decideLe": "2026-09-09T14:45:51.175Z",
-  "raison": "GSAP est nommé dans le loadout vitrine-premium sans skill dédié ; source officielle. (balayage écosystème du 2026-09-09)"
+  "raison": "GSAP est nommé dans le loadout vitrine-premium sans skill dédié ; source officielle. (balayage écosystème du 2026-09-09)",
+  "promuLe": "2026-09-09"
 }

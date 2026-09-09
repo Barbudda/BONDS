@@ -21,7 +21,7 @@ import { extname, join, relative } from "node:path";
 
 import { P } from "./lib/paths.mjs";
 import { isFile, listFiles, readJson, walk } from "./lib/fs.mjs";
-import { hashPath } from "./lib/hash.mjs";
+import { hashPath , hashDir } from "./lib/hash.mjs";
 import { log, parseArgs } from "./lib/log.mjs";
 import { buildManifest, compareWithDisk } from "./build-manifest.mjs";
 
@@ -274,6 +274,8 @@ function controleTache() {
 // ---------------------------------------------------------------------------------------------
 
 function controleSkill() {
+  // Le marqueur bonds.home.txt n'existe que côté installé : il ne doit pas faire croire à une différence.
+  const IGNORE_SKILL = { ignore: ["bonds.meta.json", "bonds.home.txt"] };
   const cible = toPosix(P.claudeSkillBonds);
   if (!isFile(join(P.claudeSkillBonds, "SKILL.md"))) {
     avert("skill /bonds", `${cible} absent — lance \`npm run install-skill\``);
@@ -281,7 +283,7 @@ function controleSkill() {
   }
   if (isFile(join(P.skillSrc, "SKILL.md"))) {
     try {
-      if (hashPath(P.skillSrc) !== hashPath(P.claudeSkillBonds)) {
+      if (hashDir(P.skillSrc, IGNORE_SKILL) !== hashDir(P.claudeSkillBonds, IGNORE_SKILL)) {
         avert("skill /bonds", "installé mais différent de skill/bonds — relance `npm run install-skill`");
         return;
       }

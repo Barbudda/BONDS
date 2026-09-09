@@ -1,0 +1,31 @@
+{
+  "id": "1ca33ad14371795d5df2337b8bea52778a835825",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/nielsmadan/skills",
+  "title": "nielsmadan/skills",
+  "author": "nielsmadan",
+  "publishedAt": "2026-09-04T19:29:00.000Z",
+  "stars": 0,
+  "description": "Agent skills for code review, planning, testing, and daily dev workflow",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-skills",
+      "codex",
+      "codex-skill",
+      "codex-skills"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-08T18:43:25Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 5
+}

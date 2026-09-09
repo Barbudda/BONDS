@@ -1,0 +1,31 @@
+{
+  "id": "65ce074351731d8efa8e9216f9931d32d65b693a",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/inite-ai/inite-visibility",
+  "title": "INITE AI Visibility (ai.inite/inite-visibility)",
+  "author": "ai.inite",
+  "publishedAt": "2026-09-06T04:30:58.184Z",
+  "stars": 0,
+  "description": "See how ChatGPT, Claude, Gemini and Perplexity read any website. Scored out of 100.",
+  "raw": {
+    "name": "ai.inite/inite-visibility",
+    "version": "1.1.2",
+    "repository": "https://github.com/inite-ai/inite-visibility",
+    "websiteUrl": "https://inite.ai/en/analyze",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [
+      {
+        "registryType": "npm",
+        "identifier": "@inite/visibility"
+      }
+    ],
+    "status": "active",
+    "updatedAt": "2026-09-06T04:30:58.184227Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": -1
+}

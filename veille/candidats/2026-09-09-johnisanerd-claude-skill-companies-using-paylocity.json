@@ -1,0 +1,30 @@
+{
+  "id": "782593b4a270b6173ef6f428237e6f3043be3809",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/johnisanerd/claude-skill-companies-using-paylocity",
+  "title": "johnisanerd/claude-skill-companies-using-paylocity",
+  "author": "johnisanerd",
+  "publishedAt": "2026-09-08T18:13:25.000Z",
+  "stars": 0,
+  "description": "Claude/agent skill: discover companies hiring on Paylocity (lead-gen/sourcing) via the Apify Paylocity Jobs API. No key, MCP-ready.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "apify",
+      "claude-skills",
+      "lead-generation",
+      "mcp",
+      "paylocity"
+    ],
+    "language": null,
+    "license": null,
+    "pushed_at": "2026-09-08T18:13:28Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 2
+}

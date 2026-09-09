@@ -1,0 +1,36 @@
+{
+  "id": "256df9daad88fe0561e367f37a7ef9fbafdd371f",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/jakegu1/vetagent",
+  "title": "jakegu1/vetagent",
+  "author": "jakegu1",
+  "publishedAt": "2026-09-03T08:55:55.000Z",
+  "stars": 0,
+  "description": "VetAgent — token risk intelligence MCP for AI agents. Cloudflare Worker deployment. Assess token risk (liquidity/honeypot/rug) and return actionable low/medium/high verdict. Remote MCP at https://vetagent.dev/mcp.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "cloudflare-workers",
+      "crypto",
+      "defi",
+      "ethereum",
+      "honeypot-detection",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "solana",
+      "token-safety",
+      "web3"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-09T07:51:49Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 4
+}

@@ -1,0 +1,32 @@
+{
+  "id": "ca4bc44e7268e7fe24ec2797f84487539bbc55d2",
+  "source": "npm",
+  "kind": "skill",
+  "url": "https://www.npmjs.com/package/@narumitw/pi-starship",
+  "title": "@narumitw/pi-starship",
+  "author": "GitHub Actions",
+  "publishedAt": "2026-09-08T12:57:55.067Z",
+  "stars": 0,
+  "description": "Native Starship-style TOML statusline and configuration skill for Pi.",
+  "raw": {
+    "version": "0.55.1",
+    "repository": "https://github.com/narumiruna/pi-extensions",
+    "homepage": "https://github.com/narumiruna/pi-extensions#readme",
+    "license": "MIT",
+    "keywords": [
+      "pi-package",
+      "pi-extension",
+      "pi",
+      "starship",
+      "statusline",
+      "footer",
+      "toml",
+      "agent-skill"
+    ],
+    "downloadsWeekly": 475,
+    "keyword": "agent-skill"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 3
+}

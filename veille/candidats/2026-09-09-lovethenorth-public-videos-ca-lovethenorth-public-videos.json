@@ -1,0 +1,26 @@
+{
+  "id": "aeb5365d32928fb7ea29b02ff43b7652f58f385e",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://lovethenorth.ca/llms.txt",
+  "title": "LoveTheNorth Public Videos (ca.lovethenorth/public-videos)",
+  "author": "ca.lovethenorth",
+  "publishedAt": "2026-09-06T12:59:11.082Z",
+  "stars": 0,
+  "description": "Read-only public LoveTheNorth video discovery; no writes, private data, or model-training access.",
+  "raw": {
+    "name": "ca.lovethenorth/public-videos",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://lovethenorth.ca/llms.txt",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-06T12:59:11.082372Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 2
+}

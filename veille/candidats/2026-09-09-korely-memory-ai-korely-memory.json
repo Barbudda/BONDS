@@ -1,0 +1,26 @@
+{
+  "id": "01c21512010189089bcb925a30b69b2a1bfe4d63",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/verdana86/korely-memory",
+  "title": "Korely Memory (ai.korely/memory)",
+  "author": "ai.korely",
+  "publishedAt": "2026-09-08T08:09:38.869Z",
+  "stars": 0,
+  "description": "Memory for AI agents that knows what is still true. Typed bi-temporal facts, EU-hosted.",
+  "raw": {
+    "name": "ai.korely/memory",
+    "version": "1.0.0",
+    "repository": "https://github.com/verdana86/korely-memory",
+    "websiteUrl": "https://korely.ai/agents",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-08T08:09:38.869247Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 2
+}

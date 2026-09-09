@@ -1,0 +1,26 @@
+{
+  "id": "3ce46d58a96050b48cada8eb516b01fe52629633",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://www.agentcollect.com/docs/mcp",
+  "title": "AgentCollect (com.agentcollect/ar-analyst)",
+  "author": "com.agentcollect",
+  "publishedAt": "2026-09-03T02:55:03.245Z",
+  "stars": 0,
+  "description": "Ask your accounts-receivable portfolio anything. Read-only, scoped to your account.",
+  "raw": {
+    "name": "com.agentcollect/ar-analyst",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://www.agentcollect.com/docs/mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-03T02:55:03.245348Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 2
+}

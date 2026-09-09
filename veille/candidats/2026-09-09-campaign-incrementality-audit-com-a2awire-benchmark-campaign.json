@@ -1,0 +1,26 @@
+{
+  "id": "7834b5de00442e3882f772b768739998056e195b",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/ee324/a2awire",
+  "title": "Campaign Incrementality Audit (com.a2awire/benchmark-campaign-incrementality-audit-v1)",
+  "author": "com.a2awire",
+  "publishedAt": "2026-09-06T03:27:54.344Z",
+  "stars": 0,
+  "description": "Separate observed conversion rates from causal campaign lift and recommend spend only when increment",
+  "raw": {
+    "name": "com.a2awire/benchmark-campaign-incrementality-audit-v1",
+    "version": "1.0.0",
+    "repository": "https://github.com/ee324/a2awire",
+    "websiteUrl": "https://a2awire.com/benchmarks/campaign-incrementality-audit-v1",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-06T03:27:54.344605Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": -1
+}

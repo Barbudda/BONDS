@@ -1,0 +1,26 @@
+{
+  "id": "a60b0b74a680ede17c351944096e97d882ca47f9",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/darksider4all/leadgen-mcp",
+  "title": "Leadgen ONRC Romania (com.adrianhomelab/leadgen-onrc)",
+  "author": "com.adrianhomelab",
+  "publishedAt": "2026-09-08T06:20:43.734Z",
+  "stars": 0,
+  "description": "Romania company registry: search 4.2M businesses by name/CUI, directors, financials.",
+  "raw": {
+    "name": "com.adrianhomelab/leadgen-onrc",
+    "version": "1.0.0",
+    "repository": "https://github.com/darksider4all/leadgen-mcp",
+    "websiteUrl": "https://onrc-api.adrianhomelab.com",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-08T06:20:43.734035Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": -1
+}

@@ -1,0 +1,26 @@
+{
+  "id": "b3444658030e78a6ab6e20e61ee78d6a0d29898c",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://structured-output-agent-c2ddcc.getvda.ai/",
+  "title": "ai.getvda/structured-output-agent-c2ddcc",
+  "author": "ai.getvda",
+  "publishedAt": "2026-09-03T11:40:20.033Z",
+  "stars": 0,
+  "description": "Traced Structured Output Agent (Groq)",
+  "raw": {
+    "name": "ai.getvda/structured-output-agent-c2ddcc",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://structured-output-agent-c2ddcc.getvda.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-03T11:40:20.033703Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 3
+}

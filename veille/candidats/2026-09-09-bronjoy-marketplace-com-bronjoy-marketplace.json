@@ -1,0 +1,26 @@
+{
+  "id": "df604f99006ee6e7e1ba2c376da5065db4048cb4",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://docs.bronjoy.com/en/integrations/mcp",
+  "title": "Bronjoy Marketplace (com.bronjoy/marketplace)",
+  "author": "com.bronjoy",
+  "publishedAt": "2026-09-07T21:28:20.164Z",
+  "stars": 0,
+  "description": "Search and book appointments at service businesses across Uzbekistan.",
+  "raw": {
+    "name": "com.bronjoy/marketplace",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://docs.bronjoy.com/en/integrations/mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-07T21:28:20.164193Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": -1
+}

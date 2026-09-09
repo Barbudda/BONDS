@@ -1,0 +1,26 @@
+{
+  "id": "75505c23edb517fc462762f81b09f07a7296c652",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://backrow.ai/developers",
+  "title": "ai.backrow/backrow",
+  "author": "ai.backrow",
+  "publishedAt": "2026-09-07T10:32:36.205Z",
+  "stars": 0,
+  "description": "Turn any recording or document into notes, flashcards and quizzes your agent can read and act on",
+  "raw": {
+    "name": "ai.backrow/backrow",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://backrow.ai/developers",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-07T10:32:36.205697Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 2
+}

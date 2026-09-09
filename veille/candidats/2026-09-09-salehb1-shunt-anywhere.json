@@ -1,0 +1,42 @@
+{
+  "id": "db170491c97d46c57e1245e5c5a319d769bba79a",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/SalehB1/shunt-anywhere",
+  "title": "SalehB1/shunt-anywhere",
+  "author": "SalehB1",
+  "publishedAt": "2026-09-09T08:06:44.000Z",
+  "stars": 0,
+  "description": "A port of Spotify's shunt plugin that needs no Portal tenant. Hooks block large file reads and delegate them to a cheap worker model on the CLI you already have: Claude Code, Codex or Gemini CLI. ~90% fewer tokens.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-coding-assistant",
+      "anthropic",
+      "claude-code",
+      "claude-code-plugin",
+      "cli",
+      "codex-cli",
+      "context-window",
+      "cost-optimization",
+      "developer-tools",
+      "gemini-cli",
+      "hooks",
+      "llm",
+      "model-routing",
+      "openai-codex",
+      "prompt-engineering",
+      "spotif-portal",
+      "token-optimization"
+    ],
+    "language": "TypeScript",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-09-09T08:19:29Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 4
+}

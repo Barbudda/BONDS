@@ -1,0 +1,26 @@
+{
+  "id": "061967ba6f69bcc545c2de5945743b3c96598a11",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/javierojan/askacharge-mcp",
+  "title": "askacharge.com — EV charging network (com.askacharge/askacharge)",
+  "author": "com.askacharge",
+  "publishedAt": "2026-09-03T09:48:14.178Z",
+  "stars": 0,
+  "description": "Operate a network of EV charge points over OCPP: status, sessions, tariffs, prices, remote commands",
+  "raw": {
+    "name": "com.askacharge/askacharge",
+    "version": "1.0.0",
+    "repository": "https://github.com/javierojan/askacharge-mcp",
+    "websiteUrl": "https://askacharge.com/askacharge/docs.html",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-03T09:48:14.178598Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": -1
+}

@@ -1,0 +1,31 @@
+{
+  "id": "9f552f8532214ecb48caf0397aef3f81291a4770",
+  "source": "npm",
+  "kind": "skill",
+  "url": "https://www.npmjs.com/package/acpx",
+  "title": "acpx",
+  "author": "GitHub Actions",
+  "publishedAt": "2026-09-08T02:55:25.355Z",
+  "stars": 0,
+  "description": "Headless CLI client for the Agent Client Protocol (ACP) — talk to coding agents from the command line",
+  "raw": {
+    "version": "0.15.1",
+    "repository": "https://github.com/openclaw/acpx",
+    "homepage": "https://github.com/openclaw/acpx#readme",
+    "license": "MIT",
+    "keywords": [
+      "acp",
+      "agent-client-protocol",
+      "ai",
+      "claude-code",
+      "cli",
+      "codex",
+      "coding-agent"
+    ],
+    "downloadsWeekly": 859907,
+    "keyword": "claude-code"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 4
+}

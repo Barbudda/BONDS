@@ -1,0 +1,31 @@
+{
+  "id": "a2800abca6a55e98fc31fce88199130fbd6937b3",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/uniskela/adhd-hub",
+  "title": "uniskela/adhd-hub",
+  "author": "uniskela",
+  "publishedAt": "2026-09-08T08:39:37.000Z",
+  "stars": 0,
+  "description": "Self-hosted source of truth for half-finished plans, migrations, and setups for coding agents.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "adhd-friendly",
+      "adhd-tools",
+      "coding-tools",
+      "docker",
+      "mcp",
+      "mcp-server",
+      "planning"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-09T09:09:55Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 2
+}

@@ -1,0 +1,35 @@
+{
+  "id": "0419315bb5d64ced0630d34573ec53ab87ed905f",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/apiguru-app/agent-kit",
+  "title": "Apiguru Amazon Data (app.apiguru/amazon-data)",
+  "author": "app.apiguru",
+  "publishedAt": "2026-09-08T11:18:28.501Z",
+  "stars": 0,
+  "description": "Live Amazon product, review, search, deal, offer/stock and seller data across 20 marketplaces.",
+  "raw": {
+    "name": "app.apiguru/amazon-data",
+    "version": "1.1.22",
+    "repository": "https://github.com/apiguru-app/agent-kit",
+    "websiteUrl": "https://apiguru.app",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [
+      {
+        "registryType": "pypi",
+        "identifier": "apiguru-mcp"
+      },
+      {
+        "registryType": "npm",
+        "identifier": "apiguru-mcp"
+      }
+    ],
+    "status": "active",
+    "updatedAt": "2026-09-08T11:18:28.501009Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": -1
+}

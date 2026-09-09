@@ -1,0 +1,21 @@
+{
+  "id": "3588aa696913c6f7de465eee08f588db23851a2c",
+  "source": "hn",
+  "kind": "inconnu",
+  "url": "https://github.com/AndreaCatalucci/keyclasp",
+  "title": "Show HN: Keyclasp – Let agents use tokens without putting them in prompts",
+  "author": "thecatalucci",
+  "publishedAt": "2026-09-07T21:43:08.000Z",
+  "stars": 1,
+  "description": "Hi HN, I kept running into the same problem: either I’d have the agent give me the command, run it myself with the credentials, and copy-paste the output back, or I’d let the agent run it and keep finding secrets in its output. I looked into alternatives and asked friends, but the only workable appr",
+  "raw": {
+    "objectID": "49603278",
+    "hnUrl": "https://news.ycombinator.com/item?id=49603278",
+    "points": 1,
+    "num_comments": 0,
+    "query": "agent skills"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 3
+}

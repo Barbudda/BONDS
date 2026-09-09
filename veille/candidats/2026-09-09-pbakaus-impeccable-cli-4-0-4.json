@@ -1,0 +1,20 @@
+{
+  "id": "97088bef3d514c6f495f4598d3886702aa016222",
+  "source": "atom-feeds",
+  "kind": "skill",
+  "url": "https://github.com/pbakaus/impeccable/releases/tag/cli-v4.0.4",
+  "title": "pbakaus/impeccable — CLI 4.0.4",
+  "author": "pbakaus",
+  "publishedAt": "2026-09-06T22:43:26.000Z",
+  "stars": 0,
+  "description": "Install and update DeepSeek Harness skills. Use --providers=dsh for project or global installs, including supported custom DSH_HOME locations and Windows paths. A lighter decision picker. System fonts and an inline SVG logo replace external font requests, and the picker adopts the light theme.",
+  "raw": {
+    "repo": "pbakaus/impeccable",
+    "feed": "releases",
+    "feedUrl": "https://github.com/pbakaus/impeccable/releases.atom",
+    "entryId": "tag:github.com,2008:Repository/1097346685/cli-v4.0.4"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 6
+}

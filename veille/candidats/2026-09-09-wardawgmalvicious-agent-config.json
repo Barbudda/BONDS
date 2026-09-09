@@ -1,0 +1,40 @@
+{
+  "id": "828f0289b32d2a116f58b94a008b04e0eaf24d91",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/wardawgmalvicious/agent-config",
+  "title": "wardawgmalvicious/agent-config",
+  "author": "wardawgmalvicious",
+  "publishedAt": "2026-09-08T04:48:31.000Z",
+  "stars": 1,
+  "description": "Personal Claude Code config — skills, subagents, hooks, and rules for Microsoft Fabric and Power BI workflows on Windows. Cherry-pickable, no semver.",
+  "raw": {
+    "topic": "claude-code-skills",
+    "topics": [
+      "agent-skills",
+      "analytics-engineering",
+      "anthropic",
+      "anthropic-claude",
+      "claude",
+      "claude-code",
+      "claude-code-skill",
+      "claude-code-skills",
+      "claude-skill",
+      "claude-skills",
+      "data-engineering",
+      "dotfiles",
+      "fabric",
+      "microsoft",
+      "power-bi",
+      "windows"
+    ],
+    "language": "PowerShell",
+    "license": "MIT",
+    "pushed_at": "2026-09-08T12:01:24Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 5
+}

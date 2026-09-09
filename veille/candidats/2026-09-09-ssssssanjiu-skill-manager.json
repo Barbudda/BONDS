@@ -1,0 +1,33 @@
+{
+  "id": "731c5a4d8ab1370aceaa129136adb0ad85ef7840",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/ssssssanjiu/skill_manager",
+  "title": "ssssssanjiu/skill_manager",
+  "author": "ssssssanjiu",
+  "publishedAt": "2026-09-09T05:15:36.000Z",
+  "stars": 0,
+  "description": "A local web panel for managing Claude Code skills — paste a GitHub URL to install, symlink-hosted with zero copies, plus a daily feed of newly published skills. Zero dependencies.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "anthropic",
+      "claude-code",
+      "claude-skills",
+      "launchd",
+      "macos",
+      "nodejs",
+      "skill-manager",
+      "swiftbar",
+      "zero-dependency"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-09T07:52:52Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 5
+}

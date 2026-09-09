@@ -1,0 +1,26 @@
+{
+  "id": "1627bccc3e03daaa65a29a92103666f70387779e",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/Edwardk91/agentfilings-api",
+  "title": "AgentFilings (com.agentfilings/mcp)",
+  "author": "com.agentfilings",
+  "publishedAt": "2026-09-07T16:10:24.705Z",
+  "stars": 0,
+  "description": "SEC filings, XBRL earnings, Form 4 insiders for ~2,800 US SEC filers. x402 pay-per-call, no signup.",
+  "raw": {
+    "name": "com.agentfilings/mcp",
+    "version": "1.1.0",
+    "repository": "https://github.com/Edwardk91/agentfilings-api",
+    "websiteUrl": "https://api.agentfilings.com",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-07T16:10:24.705485Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 2
+}

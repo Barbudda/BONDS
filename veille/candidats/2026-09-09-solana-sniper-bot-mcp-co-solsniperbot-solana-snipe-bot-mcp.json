@@ -1,0 +1,29 @@
+{
+  "id": "795187a8576d0d505e62bd6f70569d45d7404935",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/solara-sniper-bot/MCP",
+  "title": "Solana Sniper Bot MCP (co.solsniperbot/solana-snipe-bot-mcp)",
+  "author": "co.solsniperbot",
+  "publishedAt": "2026-09-08T06:41:56.374Z",
+  "stars": 0,
+  "description": "Solana trading bot with 328 MCP tools across four modes. Works with Claude, Cursor, Devin.",
+  "raw": {
+    "name": "co.solsniperbot/solana-snipe-bot-mcp",
+    "version": "4.1.0",
+    "repository": "https://github.com/solara-sniper-bot/MCP",
+    "websiteUrl": "https://solsniperbot.co/mcp/",
+    "remotes": [],
+    "packages": [
+      {
+        "registryType": "pypi",
+        "identifier": "solana-snipe-bot-mcp"
+      }
+    ],
+    "status": "active",
+    "updatedAt": "2026-09-08T06:41:56.374321Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 4
+}

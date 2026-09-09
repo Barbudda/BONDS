@@ -1,0 +1,26 @@
+{
+  "id": "902330b0d4a1cc86af66796a45e3d421fe487875",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://rabbitmq-elasticsearch-mysql-stack-generator.getvda.ai/",
+  "title": "ai.getvda/rabbitmq-elasticsearch-mysql-stack-generator",
+  "author": "ai.getvda",
+  "publishedAt": "2026-09-03T11:40:25.762Z",
+  "stars": 0,
+  "description": "RabbitMQ + Elasticsearch + MySQL Stack Generator",
+  "raw": {
+    "name": "ai.getvda/rabbitmq-elasticsearch-mysql-stack-generator",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://rabbitmq-elasticsearch-mysql-stack-generator.getvda.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-03T11:40:25.762203Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": -1
+}

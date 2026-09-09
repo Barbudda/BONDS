@@ -1,0 +1,31 @@
+{
+  "id": "b96273bed7eca040a3e79e78ed567de648bf7783",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/auscahq/ausca",
+  "title": "Ausca (com.ausca/agent-services)",
+  "author": "com.ausca",
+  "publishedAt": "2026-09-07T14:20:14.194Z",
+  "stars": 0,
+  "description": "Pay-per-call APIs and MCP services for agents, no accounts or keys, with verifiable receipts.",
+  "raw": {
+    "name": "com.ausca/agent-services",
+    "version": "1.2.1",
+    "repository": "https://github.com/auscahq/ausca",
+    "websiteUrl": "https://ausca.com",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [
+      {
+        "registryType": "npm",
+        "identifier": "ausca"
+      }
+    ],
+    "status": "active",
+    "updatedAt": "2026-09-07T14:20:14.194141Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 4
+}

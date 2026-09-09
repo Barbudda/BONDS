@@ -1,0 +1,29 @@
+{
+  "id": "c4733fd7b11469aa88d777a3e7bdc663c149a14a",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/beCyborg/jadlis-plugin-creator",
+  "title": "beCyborg/jadlis-plugin-creator",
+  "author": "beCyborg",
+  "publishedAt": "2026-09-07T14:17:12.000Z",
+  "stars": 0,
+  "description": "Собрать, проверить и выпустить плагин по стандарту — плагин plugin-creator для Claude Code",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "ai-agents",
+      "claude-code",
+      "claude-plugin",
+      "plugin-development",
+      "russian"
+    ],
+    "language": "Python",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-09-07T23:05:17Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 5
+}

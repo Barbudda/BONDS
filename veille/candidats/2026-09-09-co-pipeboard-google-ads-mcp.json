@@ -1,0 +1,26 @@
+{
+  "id": "bc032507a0e889cdc3ec4184048a7dbf206b93ce",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://registry.modelcontextprotocol.io/v0/servers/co.pipeboard%2Fgoogle-ads-mcp",
+  "title": "co.pipeboard/google-ads-mcp",
+  "author": "co.pipeboard",
+  "publishedAt": "2026-09-06T13:34:50.667Z",
+  "stars": 0,
+  "description": "Google Ads automation with AI: analyze performance, manage campaigns, optimize bids.",
+  "raw": {
+    "name": "co.pipeboard/google-ads-mcp",
+    "version": "1.0.35",
+    "repository": null,
+    "websiteUrl": null,
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-06T13:34:50.667109Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 2
+}

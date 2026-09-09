@@ -1,0 +1,21 @@
+{
+  "id": "efee3bcbde0e31bec97370401448d99ff03cc601",
+  "source": "hn",
+  "kind": "inconnu",
+  "url": "https://docs.getfraise.dev/",
+  "title": "Show HN: Fraise: a memory database for AI agents",
+  "author": "airejie",
+  "publishedAt": "2026-09-08T11:49:20.000Z",
+  "stars": 1,
+  "description": "Fraise is a memory database for AI agents — a single binary that stores facts as a temporal graph of facts, topics and entities, queried in a small language with two verbs: ``` remember 'acme moved to annual billing' topic:billing entity:acme recall billing entity:acme since:30d top:5 ``` Two verbs",
+  "raw": {
+    "objectID": "49609014",
+    "hnUrl": "https://news.ycombinator.com/item?id=49609014",
+    "points": 1,
+    "num_comments": 0,
+    "query": "claude code"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 2
+}

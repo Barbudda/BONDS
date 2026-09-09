@@ -1,0 +1,20 @@
+{
+  "id": "2abf7d197a07933eb02b1cb2b8cefb46b91e09df",
+  "source": "atom-feeds",
+  "kind": "skill",
+  "url": "https://github.com/pbakaus/impeccable/releases/tag/skill-v4.3.1",
+  "title": "pbakaus/impeccable — Skill 4.3.1",
+  "author": "pbakaus",
+  "publishedAt": "2026-09-09T02:24:39.000Z",
+  "stars": 0,
+  "description": "Useful errors instead of silent exits. Blocked cache writes and failed engine downloads now identify the required engine version, cache location, and recovery steps. Automatic first-use downloads and reuse of the cached engine are preserved. Windows setup stops cleanly. Unwritable download locations",
+  "raw": {
+    "repo": "pbakaus/impeccable",
+    "feed": "releases",
+    "feedUrl": "https://github.com/pbakaus/impeccable/releases.atom",
+    "entryId": "tag:github.com,2008:Repository/1097346685/skill-v4.3.1"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 6
+}

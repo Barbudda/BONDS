@@ -1,0 +1,41 @@
+{
+  "id": "f8a7fd7901812b90f06c30485cac5e9fdf0d8b45",
+  "source": "npm",
+  "kind": "skill",
+  "url": "https://www.npmjs.com/package/paqad-ai",
+  "title": "paqad-ai",
+  "author": "GitHub Actions",
+  "publishedAt": "2026-09-07T18:29:43.437Z",
+  "stars": 0,
+  "description": "Spec-driven development framework — AI agents that think before they type",
+  "raw": {
+    "version": "1.82.1",
+    "repository": "https://github.com/Eliyce/paqad-ai",
+    "homepage": "https://github.com/Eliyce/paqad-ai#readme",
+    "license": "MIT",
+    "keywords": [
+      "ai",
+      "ai-agents",
+      "ai-coding",
+      "claude-code",
+      "cursor",
+      "codex",
+      "gemini-cli",
+      "junie",
+      "antigravity",
+      "github-copilot",
+      "mcp",
+      "rag",
+      "code-generation",
+      "cli",
+      "agent-framework",
+      "spec-driven-development",
+      "developer-tools"
+    ],
+    "downloadsWeekly": 18501,
+    "keyword": "claude-code"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 3
+}

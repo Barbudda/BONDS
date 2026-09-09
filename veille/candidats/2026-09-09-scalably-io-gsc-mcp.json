@@ -1,0 +1,31 @@
+{
+  "id": "31a5061e21628c334fb86bb38c7a9cda93ed84c6",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/scalably-io/gsc-mcp",
+  "title": "scalably-io/gsc-mcp",
+  "author": "scalably-io",
+  "publishedAt": "2026-09-08T15:14:27.000Z",
+  "stars": 0,
+  "description": "Read-only MCP server for Google Search Console: Search Analytics, sitemaps, URL inspection. Runs in production at Scalably.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "claude-code",
+      "codex",
+      "google-search-console",
+      "mcp",
+      "mcp-server",
+      "scalably",
+      "seo"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-09T06:22:24Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 3
+}

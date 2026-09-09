@@ -1,0 +1,21 @@
+{
+  "id": "4a93a311166fb4a7960261fa0c18a49cdf016bf0",
+  "source": "hn",
+  "kind": "inconnu",
+  "url": "https://moadim.io/",
+  "title": "Show HN: Moadim.io – A scheduler for agents",
+  "author": "tupe12334",
+  "publishedAt": "2026-09-04T23:50:29.000Z",
+  "stars": 37,
+  "description": "Why can't we get an agent scheduler that supports all of the following: - git compatible - agent agnostic - 100% open source - os and system-agnostic - multi-runner support - support mcp&#x2F;ui&#x2F;http - unlimited routines&#x2F;crons So I built one, moadim.io is a local Rust daemon you install in",
+  "raw": {
+    "objectID": "49571537",
+    "hnUrl": "https://news.ycombinator.com/item?id=49571537",
+    "points": 37,
+    "num_comments": 18,
+    "query": "claude code"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 3
+}

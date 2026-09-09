@@ -1,0 +1,21 @@
+{
+  "id": "e55e5e4a921f6f6e964d0ab257168d8a39e7ca23",
+  "source": "hn",
+  "kind": "inconnu",
+  "url": "https://github.com/mezmo/aura",
+  "title": "Show HN: Aura – a Rust agent that investigates and fixes production incidents",
+  "author": "jvogt",
+  "publishedAt": "2026-09-02T15:55:14.000Z",
+  "stars": 27,
+  "description": "We run a SaaS that handles petabytes of data. Our SRE team experimented with using claude, openclaw, langchain, etc. within our incident response workflows. We struggled with overflowing context, lethal trifecta vectors, hallucinations, and burned a lot of frontier tokens mostly on easy work. Approv",
+  "raw": {
+    "objectID": "49538195",
+    "hnUrl": "https://news.ycombinator.com/item?id=49538195",
+    "points": 27,
+    "num_comments": 6,
+    "query": "claude skill"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 1
+}

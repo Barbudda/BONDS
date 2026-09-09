@@ -1,0 +1,26 @@
+{
+  "id": "6f8d65120ea16e0aff260999fe1b8195d97d81f2",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://entogo.ca/",
+  "title": "Entogo power-equipment knowledge & tools (ca.entogo/knowledge)",
+  "author": "ca.entogo",
+  "publishedAt": "2026-09-05T07:41:36.166Z",
+  "stars": 0,
+  "description": "Entogo (Canada) transformers, switchgear, BESS, EV charging: catalogue, lead times, EV sizing, RFQ",
+  "raw": {
+    "name": "ca.entogo/knowledge",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://entogo.ca/",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-05T07:41:36.166468Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": -4
+}

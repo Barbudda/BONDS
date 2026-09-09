@@ -1,0 +1,20 @@
+{
+  "id": "6f223637ab3c5e0f924cae3e4a3e5423ccf7c0d6",
+  "source": "atom-feeds",
+  "kind": "cli",
+  "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.261",
+  "title": "anthropics/claude-code — Claude Code v2.1.261",
+  "author": null,
+  "publishedAt": "2026-09-04T19:58:03.000Z",
+  "stars": 0,
+  "description": "• Added an \"Organization policy\" line to /status and claude doctor that says why your organization's policy could not be loaded, such as a proxy not passing the endpoint through • Added bashOutputMaxChars and taskOutputMaxChars settings to raise how much command and background-task output Claude rec",
+  "raw": {
+    "repo": "anthropics/claude-code",
+    "feed": "changelog",
+    "feedUrl": "https://raw.githubusercontent.com/anthropics/claude-code/main/feed.xml",
+    "entryId": "https://github.com/anthropics/claude-code/releases/tag/v2.1.261"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 7
+}

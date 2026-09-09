@@ -1,0 +1,26 @@
+{
+  "id": "452dda9b75964d3aa597bb50f37916d91cac45ca",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://registry.modelcontextprotocol.io/v0/servers/agency.ottobot%2Fbusiness-contact-finder",
+  "title": "Business Contact Finder (agency.ottobot/business-contact-finder)",
+  "author": "agency.ottobot",
+  "publishedAt": "2026-09-07T21:23:32.359Z",
+  "stars": 0,
+  "description": "Check how to contact a business website, and whether that contact path actually works.",
+  "raw": {
+    "name": "agency.ottobot/business-contact-finder",
+    "version": "0.2.0",
+    "repository": "https://github.com/modelcontextprotocol/registry",
+    "websiteUrl": null,
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-07T21:23:32.359958Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": -4
+}

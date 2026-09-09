@@ -1,0 +1,26 @@
+{
+  "id": "bcd5f7de5b47a50f946fd31f2cfbc23111d440fe",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/Yyunozor/ndex-pricing",
+  "title": "NDEX Pricing (app.nd-x/ndex-pricing)",
+  "author": "app.nd-x",
+  "publishedAt": "2026-09-04T23:53:42.805Z",
+  "stars": 0,
+  "description": "Swiss market prices for video games and consoles, with provenance. Read-only, OAuth 2.1.",
+  "raw": {
+    "name": "app.nd-x/ndex-pricing",
+    "version": "0.2.0",
+    "repository": "https://github.com/Yyunozor/ndex-pricing",
+    "websiteUrl": "https://www.nd-x.app/mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-04T23:53:42.805368Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 2
+}

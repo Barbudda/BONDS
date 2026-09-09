@@ -1,0 +1,31 @@
+{
+  "id": "704025708b4e6b778e297fdee61fc524a8e1e66b",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/scalably-io/klaviyo-mcp",
+  "title": "scalably-io/klaviyo-mcp",
+  "author": "scalably-io",
+  "publishedAt": "2026-09-08T19:07:27.000Z",
+  "stars": 0,
+  "description": "Klaviyo MCP server: campaigns, flows, segments, metrics, reports, profiles across many accounts. Runs in production at Scalably.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "claude-code",
+      "codex",
+      "email-marketing",
+      "klaviyo",
+      "mcp",
+      "mcp-server",
+      "scalably"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-09T06:21:47Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 3
+}

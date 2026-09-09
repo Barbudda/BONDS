@@ -1,0 +1,26 @@
+{
+  "id": "508a066136767a992f86c01cd604e3c6fb1cb7e9",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://nginx-redis-stack-generator.getvda.ai/",
+  "title": "ai.getvda/nginx-redis-stack-generator",
+  "author": "ai.getvda",
+  "publishedAt": "2026-09-03T11:40:16.857Z",
+  "stars": 0,
+  "description": "Nginx + Redis Stack Generator",
+  "raw": {
+    "name": "ai.getvda/nginx-redis-stack-generator",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://nginx-redis-stack-generator.getvda.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-03T11:40:16.857559Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": -1
+}

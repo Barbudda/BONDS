@@ -1,0 +1,31 @@
+{
+  "id": "2bc8dbf3edac3085108f088d0bc5cd6e3129f3cb",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/arikon/agents-cursor-subagent-plugin",
+  "title": "arikon/agents-cursor-subagent-plugin",
+  "author": "arikon",
+  "publishedAt": "2026-09-04T10:12:51.000Z",
+  "stars": 1,
+  "description": "Local Codex and Claude Code plugin that delegates to an already authenticated Cursor Agent via ACP. It is not a hosted Cursor MCP service.",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "acp",
+      "claude-plugin",
+      "codex-plugin",
+      "cursor",
+      "mcp",
+      "model-context-protocol",
+      "subagent"
+    ],
+    "language": "JavaScript",
+    "license": null,
+    "pushed_at": "2026-09-08T12:33:48Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 5
+}

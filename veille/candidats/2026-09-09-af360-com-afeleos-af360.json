@@ -1,0 +1,29 @@
+{
+  "id": "5671b3069893fbea72f35d5afd0049b3c063561e",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://afeleos.com/af360",
+  "title": "af360 (com.afeleos/af360)",
+  "author": "com.afeleos",
+  "publishedAt": "2026-09-08T10:18:48.424Z",
+  "stars": 0,
+  "description": "Watches your local projects and sites read-only and names what would be lost.",
+  "raw": {
+    "name": "com.afeleos/af360",
+    "version": "0.1.14",
+    "repository": null,
+    "websiteUrl": "https://afeleos.com/af360",
+    "remotes": [],
+    "packages": [
+      {
+        "registryType": "npm",
+        "identifier": "af360"
+      }
+    ],
+    "status": "active",
+    "updatedAt": "2026-09-08T10:18:48.42476Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": -1
+}

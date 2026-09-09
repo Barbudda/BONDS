@@ -1,0 +1,30 @@
+{
+  "id": "1b96268b551e36215bd111935fcc82f195092e5b",
+  "source": "npm",
+  "kind": "skill",
+  "url": "https://www.npmjs.com/package/@bivy/bivy",
+  "title": "@bivy/bivy",
+  "author": "GitHub Actions",
+  "publishedAt": "2026-09-08T09:46:31.733Z",
+  "stars": 0,
+  "description": "Run coding agents on machines you own. Open-source, self-hostable agent workspace.",
+  "raw": {
+    "version": "0.16.15",
+    "repository": "https://github.com/bivysh/bivy",
+    "homepage": "https://bivy.sh",
+    "license": "AGPL-3.0-only",
+    "keywords": [
+      "ai-agent",
+      "coding-agent",
+      "claude-code",
+      "codex",
+      "self-hosted",
+      "developer-tools"
+    ],
+    "downloadsWeekly": 15818,
+    "keyword": "claude-code"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 4
+}

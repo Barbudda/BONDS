@@ -1,0 +1,30 @@
+{
+  "id": "3c89fca93607e2313b3d7e58202f8931ceac28c1",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/MohammedNihal03/AI-observibility",
+  "title": "MohammedNihal03/AI-observibility",
+  "author": "MohammedNihal03",
+  "publishedAt": "2026-09-03T06:02:00.000Z",
+  "stars": 1,
+  "description": "Local-first behavioral observability for AI coding agents. Reads your Claude Code transcripts and shows whether the agent is improving, stuck, or repeating itself — with the reason behind every score. Nothing leaves your machine.",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "claude",
+      "claude-ai",
+      "claude-code",
+      "claude-plugin",
+      "claude-skills",
+      "llm"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-04T15:03:13Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 5
+}

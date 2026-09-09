@@ -1,0 +1,26 @@
+{
+  "id": "35fa5d136e165e7c3f190761f61366842a7bbf12",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://wasync.app/",
+  "title": "WASync — WhatsApp Platform API (app.wasync/whatsapp)",
+  "author": "app.wasync",
+  "publishedAt": "2026-09-02T12:41:19.919Z",
+  "stars": 0,
+  "description": "WhatsApp for your app or AI agent over OAuth2 — the same connections WASync runs inside your CRM.",
+  "raw": {
+    "name": "app.wasync/whatsapp",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://wasync.app",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-02T12:41:19.91986Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": -1
+}

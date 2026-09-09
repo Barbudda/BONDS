@@ -1,0 +1,26 @@
+{
+  "id": "65608bc981a3ded177cf2cb07d3d9e4145375b91",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://docs.alchemy.com/docs/alchemy-mcp-server",
+  "title": "Alchemy MCP Server (com.alchemy/mcp)",
+  "author": "com.alchemy",
+  "publishedAt": "2026-09-03T19:01:05.911Z",
+  "stars": 0,
+  "description": "Blockchain data across 100+ chains: token prices, NFTs, transfers, simulation, traces, Solana DAS",
+  "raw": {
+    "name": "com.alchemy/mcp",
+    "version": "0.7.0",
+    "repository": null,
+    "websiteUrl": "https://docs.alchemy.com/docs/alchemy-mcp-server",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-03T19:01:05.911565Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 3
+}

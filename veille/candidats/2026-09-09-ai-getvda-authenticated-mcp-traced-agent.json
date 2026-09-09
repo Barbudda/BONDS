@@ -1,0 +1,26 @@
+{
+  "id": "77729f56e79cab9a1dd60f3345c6cfe2c4f313fb",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://authenticated-mcp-traced-agent.getvda.ai/",
+  "title": "ai.getvda/authenticated-mcp-traced-agent",
+  "author": "ai.getvda",
+  "publishedAt": "2026-09-03T11:40:26.633Z",
+  "stars": 0,
+  "description": "Authenticated MCP Traced Agent",
+  "raw": {
+    "name": "ai.getvda/authenticated-mcp-traced-agent",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://authenticated-mcp-traced-agent.getvda.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-03T11:40:26.633689Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 4
+}

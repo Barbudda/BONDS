@@ -1,0 +1,26 @@
+{
+  "id": "a9186f2d6a394ba262a363e88e2f5373df4870a5",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://advisorsai.ai/",
+  "title": "Advisors AI — Route a Store Need to a Service (ai.advisorsai/service-navigator)",
+  "author": "ai.advisorsai",
+  "publishedAt": "2026-09-06T19:06:20.036Z",
+  "stars": 0,
+  "description": "Describe a store's problem: get the matching service, its fixed price, and a request link.",
+  "raw": {
+    "name": "ai.advisorsai/service-navigator",
+    "version": "1.1.0",
+    "repository": null,
+    "websiteUrl": "https://advisorsai.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-06T19:06:20.036379Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": -1
+}

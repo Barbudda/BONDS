@@ -1,0 +1,30 @@
+{
+  "id": "1d6b57e0fe3df77967521de8d66194ca838e73d6",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/duviolin/sdd-kit",
+  "title": "duviolin/sdd-kit",
+  "author": "duviolin",
+  "publishedAt": "2026-09-05T18:36:19.000Z",
+  "stars": 0,
+  "description": "Spec-Driven Development portátil para o Claude Code (plugin): 9 skills sdd-*, templates, guidelines, trava de execução e QA.",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "ai-workflow",
+      "claude",
+      "claude-code",
+      "claude-plugin",
+      "sdd",
+      "spec-driven-development"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-06T13:00:45Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 5
+}

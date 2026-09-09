@@ -1,0 +1,26 @@
+{
+  "id": "8751314879c3373e0b28546836c5c91c7162547d",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://authenticated-mcp-agent-opentelemetry-api.getvda.ai/",
+  "title": "ai.getvda/traced-openai-langchain-agent",
+  "author": "ai.getvda",
+  "publishedAt": "2026-09-03T11:40:36.740Z",
+  "stars": 0,
+  "description": "Traced OpenAI LangChain Agent",
+  "raw": {
+    "name": "ai.getvda/traced-openai-langchain-agent",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://authenticated-mcp-agent-opentelemetry-api.getvda.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-03T11:40:36.740385Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 3
+}

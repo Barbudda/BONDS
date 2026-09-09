@@ -1,0 +1,26 @@
+{
+  "id": "5dfcaf5129dac3f851aa60f4d71d94305a084e8f",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://redis-minio-stack-generator-minio-minio.getvda.ai/",
+  "title": "ai.getvda/minio-and-redis-storage-stack",
+  "author": "ai.getvda",
+  "publishedAt": "2026-09-03T11:40:41.947Z",
+  "stars": 0,
+  "description": "MinIO and Redis Storage Stack",
+  "raw": {
+    "name": "ai.getvda/minio-and-redis-storage-stack",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://redis-minio-stack-generator-minio-minio.getvda.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-03T11:40:41.947615Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": -1
+}

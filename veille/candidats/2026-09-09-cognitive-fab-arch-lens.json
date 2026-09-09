@@ -1,0 +1,30 @@
+{
+  "id": "54a0a601629133425746613f109d003d3b3815be",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/cognitive-fab/arch-lens",
+  "title": "cognitive-fab/arch-lens",
+  "author": "cognitive-fab",
+  "publishedAt": "2026-09-09T03:20:59.000Z",
+  "stars": 0,
+  "description": "Write the architecture analysis; the diagrams compile from it. A Claude Code plugin that turns a codebase or design doc into an evidence-carrying analysis, then compiles validated interactive diagrams from it.",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "architecture",
+      "claude-code",
+      "claude-plugin",
+      "diagrams",
+      "documentation",
+      "software-architecture"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-09T04:09:29Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 5
+}

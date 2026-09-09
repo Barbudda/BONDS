@@ -1,0 +1,31 @@
+{
+  "id": "6e33e941fb775ba9d1489ed7e6d2eddb4220dcd4",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/ShiYuPro/multimodel-chinese-copywriting",
+  "title": "ShiYuPro/multimodel-chinese-copywriting",
+  "author": "ShiYuPro",
+  "publishedAt": "2026-09-09T08:28:27.000Z",
+  "stars": 1,
+  "description": "Draft Chinese copy with Kimi, Doubao or DeepSeek, then verify facts before shipping. A skill for Codex and Claude Code with explicit API configuration and offline dry runs.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "codex",
+      "copywriting",
+      "deepseek",
+      "doubao",
+      "kimi"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-09T08:28:32Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 4
+}

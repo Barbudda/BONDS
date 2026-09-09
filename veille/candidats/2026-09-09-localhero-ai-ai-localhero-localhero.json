@@ -1,0 +1,26 @@
+{
+  "id": "c37eba4d7ad322b14cee64ce86f91189440c9cff",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://localhero.ai/docs/mcp",
+  "title": "Localhero.ai (ai.localhero/localhero)",
+  "author": "ai.localhero",
+  "publishedAt": "2026-09-08T19:28:56.907Z",
+  "stars": 0,
+  "description": "Manage product translations from Claude and ship reviewed changes as GitHub pull requests.",
+  "raw": {
+    "name": "ai.localhero/localhero",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://localhero.ai/docs/mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-08T19:28:56.90727Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": -1
+}

@@ -1,0 +1,26 @@
+{
+  "id": "c195a87ecfb3dae3b1f75a43c603266c5e55f28a",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://postgres-kafka-stack-generator.getvda.ai/",
+  "title": "ai.getvda/postgres-kafka-stack-generator",
+  "author": "ai.getvda",
+  "publishedAt": "2026-09-03T11:40:06.599Z",
+  "stars": 0,
+  "description": "Postgres + Kafka Stack Generator",
+  "raw": {
+    "name": "ai.getvda/postgres-kafka-stack-generator",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://postgres-kafka-stack-generator.getvda.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-03T11:40:06.599373Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": -1
+}

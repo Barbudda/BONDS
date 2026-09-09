@@ -1,0 +1,26 @@
+{
+  "id": "5bcf8a5dc2cc40a66258f3701c124e4871ff90c5",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://maplev.ca/agents.md",
+  "title": "MapleV Tesla Collision Parts (ca.maplev/tesla-collision-parts)",
+  "author": "ca.maplev",
+  "publishedAt": "2026-09-08T13:52:26.047Z",
+  "stars": 0,
+  "description": "Search Tesla Model 3 and Model Y collision parts by OE number. CAD prices, BC delivery, read-only.",
+  "raw": {
+    "name": "ca.maplev/tesla-collision-parts",
+    "version": "1.0.1",
+    "repository": null,
+    "websiteUrl": "https://maplev.ca/agents.md",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-08T13:52:26.047359Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": -1
+}

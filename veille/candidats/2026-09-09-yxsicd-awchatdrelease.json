@@ -1,0 +1,28 @@
+{
+  "id": "03ddff0fc1472779036fa8629b48d4d3374b7946",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/yxsicd/AWChatDRelease",
+  "title": "yxsicd/AWChatDRelease",
+  "author": "yxsicd",
+  "publishedAt": "2026-09-07T13:59:01.000Z",
+  "stars": 0,
+  "description": "Public source-bound AWChatD release artifacts, installer, deployment smoke tests, and provenance.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "awchatd",
+      "mcp",
+      "release-automation"
+    ],
+    "language": "Shell",
+    "license": null,
+    "pushed_at": "2026-09-09T07:41:21Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 2
+}

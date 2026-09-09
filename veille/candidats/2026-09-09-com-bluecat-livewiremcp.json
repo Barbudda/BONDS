@@ -1,0 +1,29 @@
+{
+  "id": "32613a1ee2d6985d8b7e2457741451b21ccf5da4",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://registry.modelcontextprotocol.io/v0/servers/com.bluecat%2Flivewiremcp",
+  "title": "com.bluecat/livewiremcp",
+  "author": "com.bluecat",
+  "publishedAt": "2026-09-02T13:55:32.316Z",
+  "stars": 0,
+  "description": "MCP server for BlueCat LiveWire",
+  "raw": {
+    "name": "com.bluecat/livewiremcp",
+    "version": "26.2",
+    "repository": null,
+    "websiteUrl": null,
+    "remotes": [],
+    "packages": [
+      {
+        "registryType": "oci",
+        "identifier": "quay.io/bluecat/livewiremcp:26.2"
+      }
+    ],
+    "status": "active",
+    "updatedAt": "2026-09-02T13:55:32.316406Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 2
+}

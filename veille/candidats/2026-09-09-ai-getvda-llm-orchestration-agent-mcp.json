@@ -1,0 +1,26 @@
+{
+  "id": "ce90578185a5d0cb8d44b48a300779b9ade2099d",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://llm-orchestration-agent-mcp.getvda.ai/",
+  "title": "ai.getvda/llm-orchestration-agent-mcp",
+  "author": "ai.getvda",
+  "publishedAt": "2026-09-03T11:40:16.400Z",
+  "stars": 0,
+  "description": "LLM Orchestration Agent (Mcp)",
+  "raw": {
+    "name": "ai.getvda/llm-orchestration-agent-mcp",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://llm-orchestration-agent-mcp.getvda.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-03T11:40:16.400531Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 4
+}

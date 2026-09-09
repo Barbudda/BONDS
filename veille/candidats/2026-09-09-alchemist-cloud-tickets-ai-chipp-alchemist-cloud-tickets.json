@@ -1,0 +1,26 @@
+{
+  "id": "b54fb3e3587bdf42edafe73b4c33cd2de9f11a0a",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://chipp.ai/docs/guides/alchemist-mcp-server",
+  "title": "Alchemist Cloud Tickets (ai.chipp/alchemist-cloud-tickets)",
+  "author": "ai.chipp",
+  "publishedAt": "2026-09-02T20:05:59.419Z",
+  "stars": 0,
+  "description": "Dispatch and track Alchemist Cloud tickets, watch deploys, read logs, and query your project DB.",
+  "raw": {
+    "name": "ai.chipp/alchemist-cloud-tickets",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://chipp.ai/docs/guides/alchemist-mcp-server",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-02T20:05:59.419656Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": -1
+}

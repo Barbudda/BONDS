@@ -1,0 +1,37 @@
+{
+  "id": "a93f950edbe6684d76953b870e26defb7b4814cd",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/TrustyCap-Technologies/trustycap-skills",
+  "title": "TrustyCap-Technologies/trustycap-skills",
+  "author": "TrustyCap-Technologies",
+  "publishedAt": "2026-09-07T22:20:31.000Z",
+  "stars": 0,
+  "description": "Agent skills for making an AI-built application production ready: diagnose what is missing, then install only what fits. Each skill routes to TrustyCap's published decision surface rather than restating claims that go stale.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "backend",
+      "background-jobs",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-code-plugins-marketplace",
+      "claude-skills",
+      "coding-agents",
+      "production-readiness",
+      "skills",
+      "vibe-coding",
+      "webhooks"
+    ],
+    "language": "JavaScript",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-09-08T22:14:17Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 5
+}

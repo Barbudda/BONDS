@@ -1,0 +1,26 @@
+{
+  "id": "eb22c8f01280b29247de5434cee22804bd071d9f",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://structured-output-mcp-agent-authlib.getvda.ai/",
+  "title": "ai.getvda/structured-output-mcp-agent-authlib",
+  "author": "ai.getvda",
+  "publishedAt": "2026-09-03T11:40:32.361Z",
+  "stars": 0,
+  "description": "Structured Output MCP Agent (Authlib)",
+  "raw": {
+    "name": "ai.getvda/structured-output-mcp-agent-authlib",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://structured-output-mcp-agent-authlib.getvda.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-03T11:40:32.361979Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 4
+}

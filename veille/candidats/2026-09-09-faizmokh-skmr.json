@@ -1,0 +1,31 @@
+{
+  "id": "f5f3bee504e17e3e044164c300ec13a26b43fbda",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/faizmokh/skmr",
+  "title": "faizmokh/skmr",
+  "author": "faizmokh",
+  "publishedAt": "2026-09-07T10:13:04.000Z",
+  "stars": 0,
+  "description": "CLI and TUI for managing agent skills across Codex, OpenCode, and Pi",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "cli",
+      "codex",
+      "golang",
+      "opencode",
+      "pi",
+      "tui"
+    ],
+    "language": "Go",
+    "license": "MIT",
+    "pushed_at": "2026-09-09T07:28:15Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 4
+}

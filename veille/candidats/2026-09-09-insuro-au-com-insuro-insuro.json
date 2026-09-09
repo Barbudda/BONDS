@@ -1,0 +1,26 @@
+{
+  "id": "728f339220a474409db100b2f0f330c09002b34e",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://insuro.com.au/",
+  "title": "Insuro (au.com.insuro/insuro)",
+  "author": "au.com.insuro",
+  "publishedAt": "2026-09-05T02:27:16.006Z",
+  "stars": 0,
+  "description": "Free insurance vault MCP: OAuth policies, renewals, coverage Q&A, file PDFs. Global; not advice.",
+  "raw": {
+    "name": "au.com.insuro/insuro",
+    "version": "1.3.1",
+    "repository": null,
+    "websiteUrl": "https://insuro.com.au",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-05T02:27:16.00612Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": -1
+}

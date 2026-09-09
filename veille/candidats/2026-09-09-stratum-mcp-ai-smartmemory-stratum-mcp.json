@@ -1,0 +1,29 @@
+{
+  "id": "7a71c0e26a2194467dce32769607467619c1562b",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/smartmemory/stratum",
+  "title": "Stratum MCP (ai.smartmemory/stratum-mcp)",
+  "author": "ai.smartmemory",
+  "publishedAt": "2026-09-06T05:10:14.373Z",
+  "stars": 0,
+  "description": "Structured execution for coding agents: contracts, postconditions, gates, guardrails.",
+  "raw": {
+    "name": "ai.smartmemory/stratum-mcp",
+    "version": "0.4.6",
+    "repository": "https://github.com/smartmemory/stratum",
+    "websiteUrl": null,
+    "remotes": [],
+    "packages": [
+      {
+        "registryType": "npm",
+        "identifier": "@smartmemory/stratum"
+      }
+    ],
+    "status": "active",
+    "updatedAt": "2026-09-06T05:10:14.373927Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 4
+}

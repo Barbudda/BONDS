@@ -1,0 +1,32 @@
+{
+  "id": "0ad4d15c3b5baee68a99d5aa883dd57962182ed6",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/theluckystrike/mcp-timezone",
+  "title": "theluckystrike/mcp-timezone",
+  "author": "theluckystrike",
+  "publishedAt": "2026-09-03T02:29:01.000Z",
+  "stars": 0,
+  "description": "Find meeting slots inside everyone's working hours.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "claude",
+      "cursor",
+      "ics",
+      "mcp",
+      "mcp-server",
+      "meeting-planner",
+      "model-context-protocol",
+      "timezone"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-09T08:50:30Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 2
+}

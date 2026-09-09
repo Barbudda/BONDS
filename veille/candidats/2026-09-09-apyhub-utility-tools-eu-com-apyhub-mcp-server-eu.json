@@ -1,0 +1,26 @@
+{
+  "id": "75adfaa0bcf747576c07045c146c5e98c13d75be",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://registry.modelcontextprotocol.io/v0/servers/com.apyhub%2Fmcp-server-eu",
+  "title": "ApyHub Utility Tools (EU) (com.apyhub/mcp-server-eu)",
+  "author": "com.apyhub",
+  "publishedAt": "2026-09-08T08:03:56.392Z",
+  "stars": 0,
+  "description": "GDPR-compliant ApyHub utility APIs hosted in the EU. Requires an EU-generated ApyHub API key.",
+  "raw": {
+    "name": "com.apyhub/mcp-server-eu",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": null,
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-08T08:03:56.39266Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 2
+}

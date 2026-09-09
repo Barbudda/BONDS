@@ -1,0 +1,26 @@
+{
+  "id": "d6817bb11ee92821ec42a660f06ddc3683a5ec61",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://www.asoskill.com/mcp",
+  "title": "ASO Skill (com.asoskill/aso-skill)",
+  "author": "com.asoskill",
+  "publishedAt": "2026-09-02T10:10:05.920Z",
+  "stars": 0,
+  "description": "Current App Store rankings, keyword metrics, app metadata, and credit balances for AI agents.",
+  "raw": {
+    "name": "com.asoskill/aso-skill",
+    "version": "1.6.2",
+    "repository": null,
+    "websiteUrl": "https://www.asoskill.com/mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-02T10:10:05.920769Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 4
+}

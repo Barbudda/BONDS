@@ -1,0 +1,26 @@
+{
+  "id": "c23d84893c58de29087563db13b54b8c9d303574",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/lead788/apick-mcp",
+  "title": "APICK AI (app.apick/ai)",
+  "author": "app.apick",
+  "publishedAt": "2026-09-04T18:53:25.527Z",
+  "stars": 0,
+  "description": "LLM chat, text tools, image generation, editing and batch image jobs",
+  "raw": {
+    "name": "app.apick/ai",
+    "version": "3.0.0",
+    "repository": "https://github.com/lead788/apick-mcp",
+    "websiteUrl": "https://apick.app/dev_guide/mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-04T18:53:25.527793Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 3
+}

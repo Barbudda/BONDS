@@ -1,0 +1,26 @@
+{
+  "id": "2f9108a3b70b35e4582c6e8b5198ac17fc4898be",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://registry.modelcontextprotocol.io/v0/servers/cn.pianam.mcp%2Fmcp-gateway",
+  "title": "MCP Aggregation Gateway — 22k+ MCP search & call (cn.pianam.mcp/mcp-gateway)",
+  "author": "cn.pianam.mcp",
+  "publishedAt": "2026-09-04T06:21:24.758Z",
+  "stars": 0,
+  "description": "One AI endpoint to search and call 22k+ MCP servers; 50+ hosted tools work instantly, no key.",
+  "raw": {
+    "name": "cn.pianam.mcp/mcp-gateway",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": null,
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-04T06:21:24.758739Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 4
+}

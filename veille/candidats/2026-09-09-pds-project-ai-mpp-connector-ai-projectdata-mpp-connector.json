@@ -1,0 +1,26 @@
+{
+  "id": "733dfe9102a11bf5c9e117091d6ccff84fb437c3",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/projectdata-io/mpp-poweautomate-connector",
+  "title": "PDS Project AI MPP Connector (ai.projectdata/mpp-connector)",
+  "author": "ai.projectdata",
+  "publishedAt": "2026-09-08T08:54:20.442Z",
+  "stars": 0,
+  "description": "Read, analyze, and safely edit Microsoft Project MPP files.",
+  "raw": {
+    "name": "ai.projectdata/mpp-connector",
+    "version": "0.1.0",
+    "repository": "https://github.com/projectdata-io/mpp-poweautomate-connector",
+    "websiteUrl": "https://my.projectdata.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-08T08:54:20.442216Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": -1
+}

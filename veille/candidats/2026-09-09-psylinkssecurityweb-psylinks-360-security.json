@@ -1,0 +1,39 @@
+{
+  "id": "c7d833d7e0b59cc8eea21d3b47429c5cb0ac33f5",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/PsylinksSecurityWeb/PsyLinks-360-Security",
+  "title": "PsylinksSecurityWeb/PsyLinks-360-Security",
+  "author": "PsylinksSecurityWeb",
+  "publishedAt": "2026-09-09T01:58:08.000Z",
+  "stars": 0,
+  "description": "AI security skill for Claude and coding agents: secure-by-default guidance plus a Python scanner for secrets, misconfiguration, injection, dependencies, and AI-agent risks.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "ai-security",
+      "application-security",
+      "claude-code",
+      "claude-skills",
+      "cybersecurity",
+      "developer-tools",
+      "mcp-security",
+      "owasp",
+      "python",
+      "secure-coding",
+      "static-analysis",
+      "vibe-coding",
+      "vulnerability-scanner"
+    ],
+    "language": "Python",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-09-09T04:57:51Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 5
+}

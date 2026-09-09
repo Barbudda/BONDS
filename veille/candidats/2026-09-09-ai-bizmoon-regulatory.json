@@ -1,0 +1,26 @@
+{
+  "id": "7adf32f5fa3c3640426c2d7b9e689e00bcc1ca52",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/uofuonye/bizmoon-plugins",
+  "title": "ai.bizmoon/regulatory",
+  "author": "ai.bizmoon",
+  "publishedAt": "2026-09-05T17:51:19.465Z",
+  "stars": 0,
+  "description": "Live US federal and state regulatory changes and grant programs, every result cited.",
+  "raw": {
+    "name": "ai.bizmoon/regulatory",
+    "version": "1.0.0",
+    "repository": "https://github.com/uofuonye/bizmoon-plugins",
+    "websiteUrl": "https://bizmoon.ai/mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-05T17:51:19.465355Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": -1
+}

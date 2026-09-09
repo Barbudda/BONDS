@@ -1,0 +1,40 @@
+{
+  "id": "cc858943cca907c2873b725b6419ff96b66afeda",
+  "source": "npm",
+  "kind": "mcp",
+  "url": "https://www.npmjs.com/package/@oracle-agent/oracle",
+  "title": "@oracle-agent/oracle",
+  "author": "demigodzx",
+  "publishedAt": "2026-09-08T20:34:40.850Z",
+  "stars": 0,
+  "description": "Oracle: standalone multichain agent control plane with an optional encrypted, loopback-only self-hosted signer.",
+  "raw": {
+    "version": "0.35.44",
+    "repository": "https://github.com/demi-hl/oracle",
+    "homepage": "https://github.com/demi-hl/oracle",
+    "license": "BUSL-1.1",
+    "keywords": [
+      "ai-agent",
+      "multichain",
+      "evm",
+      "self-custody",
+      "defi",
+      "mcp",
+      "mcp-server",
+      "modelcontextprotocol",
+      "claude",
+      "crypto",
+      "solana",
+      "bitcoin",
+      "hyperliquid",
+      "polymarket",
+      "non-custodial",
+      "agent-plugins"
+    ],
+    "downloadsWeekly": 2183,
+    "keyword": "mcp-server"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 3
+}

@@ -1,0 +1,26 @@
+{
+  "id": "728fb3d603e5e91a105144e3608ce1fb498e9eec",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://llm-orchestration-agent-langgraph.getvda.ai/",
+  "title": "ai.getvda/llm-orchestration-agent-langgraph",
+  "author": "ai.getvda",
+  "publishedAt": "2026-09-03T11:40:15.094Z",
+  "stars": 0,
+  "description": "LLM Orchestration Agent (Langgraph)",
+  "raw": {
+    "name": "ai.getvda/llm-orchestration-agent-langgraph",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://llm-orchestration-agent-langgraph.getvda.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-03T11:40:15.094009Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 3
+}

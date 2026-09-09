@@ -1,0 +1,26 @@
+{
+  "id": "ec7686a55543d3433aa163bbecd17b00e8603834",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://registry.modelcontextprotocol.io/v0/servers/com.0xpi.sdsentry%2Fsds-lookup",
+  "title": "SDSentry — SDS Lookup & OSHA HazCom (com.0xpi.sdsentry/sds-lookup)",
+  "author": "com.0xpi.sdsentry",
+  "publishedAt": "2026-09-05T22:42:59.244Z",
+  "stars": 0,
+  "description": "Free safety data sheet (SDS) lookup by product name, plus an OSHA HazCom readiness check.",
+  "raw": {
+    "name": "com.0xpi.sdsentry/sds-lookup",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": null,
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-05T22:42:59.244556Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": -1
+}

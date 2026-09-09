@@ -1,0 +1,26 @@
+{
+  "id": "afdf0298de9fbf106c76ef6a8ebac9d282eed4dd",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://elevai.ch/demos/agentic-commerce",
+  "title": "elevai Commerce Demo (ch.elevai/commerce-demo)",
+  "author": "ch.elevai",
+  "publishedAt": "2026-09-04T06:05:29.159Z",
+  "stars": 0,
+  "description": "Open demo shop: search products, place a 0.05 CHF order, create a PostFinance payment link.",
+  "raw": {
+    "name": "ch.elevai/commerce-demo",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://elevai.ch/demos/agentic-commerce/",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-04T06:05:29.159157Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": -1
+}

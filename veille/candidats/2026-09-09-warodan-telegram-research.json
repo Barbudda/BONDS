@@ -1,0 +1,36 @@
+{
+  "id": "aa2bd834bc778303687f3a73fc8b02ec993b5a33",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/warodan/telegram-research",
+  "title": "warodan/telegram-research",
+  "author": "warodan",
+  "publishedAt": "2026-09-05T06:10:50.000Z",
+  "stars": 2,
+  "description": "Claude Code skill that reads public Telegram: channels without an account, groups with yours",
+  "raw": {
+    "topic": "claude-code-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "anthropic",
+      "claude-code",
+      "claude-code-skills",
+      "claude-skills",
+      "osint",
+      "research",
+      "skills",
+      "telegram",
+      "telethon",
+      "web-scraping"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-05T13:29:43Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 4
+}

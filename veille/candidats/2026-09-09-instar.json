@@ -1,0 +1,39 @@
+{
+  "id": "1f14515bc2e9337656607b862110e06b4d6ba2ff",
+  "source": "npm",
+  "kind": "skill",
+  "url": "https://www.npmjs.com/package/instar",
+  "title": "instar",
+  "author": "jkheadley",
+  "publishedAt": "2026-09-09T00:36:11.042Z",
+  "stars": 0,
+  "description": "Coherence infrastructure for self-evolving AI agents — on the Claude Code or Codex subscription you already have.",
+  "raw": {
+    "version": "1.3.1231",
+    "repository": "https://github.com/JKHeadley/instar",
+    "homepage": "https://instar.sh",
+    "license": "MIT",
+    "keywords": [
+      "instar",
+      "ai-agent",
+      "autonomous-agent",
+      "claude",
+      "claude-code",
+      "agent-framework",
+      "telegram-bot",
+      "job-scheduler",
+      "agent-memory",
+      "agent-identity",
+      "llm",
+      "mcp",
+      "cli",
+      "molt",
+      "lobster"
+    ],
+    "downloadsWeekly": 25730,
+    "keyword": "claude-code"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 4
+}

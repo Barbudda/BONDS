@@ -1,0 +1,30 @@
+{
+  "id": "41f473f41deb6fda207e24133c8ff0a9066a52b0",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/theshyre/plugins",
+  "title": "theshyre/plugins",
+  "author": "theshyre",
+  "publishedAt": "2026-09-04T04:45:26.000Z",
+  "stars": 0,
+  "description": "Plugins for coding agents that work with Shyre: time tracking for agent sessions, the Shyre MCP server, and the log-your-own-time convention. MIT.",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "claude-code",
+      "claude-plugin",
+      "codex",
+      "cursor",
+      "mcp",
+      "time-tracking"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-08T23:50:33Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 5
+}

@@ -1,0 +1,26 @@
+{
+  "id": "e2707422f0ffe881011ca0155398da0ce8ebfac4",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://registry.modelcontextprotocol.io/v0/servers/ai.kaiv%2Fcan-i-use",
+  "title": "ai.kaiv/can-i-use",
+  "author": "ai.kaiv",
+  "publishedAt": "2026-09-04T22:02:04.005Z",
+  "stars": 0,
+  "description": "Browser support for web features, live from caniuse. From which version, and is it safe to ship?",
+  "raw": {
+    "name": "ai.kaiv/can-i-use",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": null,
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-04T22:02:04.005305Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 2
+}

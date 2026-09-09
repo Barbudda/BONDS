@@ -1,0 +1,26 @@
+{
+  "id": "adeb2165e411c746e0c1519b907c47098ce51c9d",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://roughsketch.app/",
+  "title": "RoughSketch (app.roughsketch/roughsketch)",
+  "author": "app.roughsketch",
+  "publishedAt": "2026-09-05T04:30:20.133Z",
+  "stars": 0,
+  "description": "Search, read, preview, create, update, rename, arrange and trash sketches in your Google Drive.",
+  "raw": {
+    "name": "app.roughsketch/roughsketch",
+    "version": "4.1.0",
+    "repository": null,
+    "websiteUrl": "https://roughsketch.app",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-05T04:30:20.133924Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": -1
+}

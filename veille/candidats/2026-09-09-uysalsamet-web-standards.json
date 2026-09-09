@@ -1,0 +1,39 @@
+{
+  "id": "aaa5ac2d78cf187687b2581f660b607afca5dcff",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/uysalsamet/web-standards",
+  "title": "uysalsamet/web-standards",
+  "author": "uysalsamet",
+  "publishedAt": "2026-09-07T13:27:52.000Z",
+  "stars": 0,
+  "description": "Binding engineering standards for React and Go, packaged as Claude Code plugins. 1400 rules, 39 decision records, 12 audit tools.",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "claude-code",
+      "claude-code-plugin",
+      "claude-plugin",
+      "coding-standards",
+      "docker",
+      "engineering-standards",
+      "gin",
+      "golang",
+      "maplibre",
+      "maplibre-gl",
+      "maplibre-gl-js",
+      "nginx",
+      "react",
+      "typescript",
+      "vite"
+    ],
+    "language": "Shell",
+    "license": "MIT",
+    "pushed_at": "2026-09-09T09:08:17Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 5
+}

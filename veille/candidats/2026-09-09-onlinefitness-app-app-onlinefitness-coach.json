@@ -1,0 +1,26 @@
+{
+  "id": "b93c07527711dda512583e128267f81613efb905",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://onlinefitness.app/ai",
+  "title": "OnlineFitness.app (app.onlinefitness/coach)",
+  "author": "app.onlinefitness",
+  "publishedAt": "2026-09-04T18:14:36.139Z",
+  "stars": 0,
+  "description": "Manage fitness coaching clients, workouts, programs, chats and funnels from your assistant.",
+  "raw": {
+    "name": "app.onlinefitness/coach",
+    "version": "0.37.0",
+    "repository": null,
+    "websiteUrl": "https://onlinefitness.app/ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-04T18:14:36.139418Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": -1
+}

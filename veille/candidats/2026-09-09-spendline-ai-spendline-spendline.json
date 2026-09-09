@@ -1,0 +1,26 @@
+{
+  "id": "e0f1246bef0bec4583d929b6dadbf19f579c3e8b",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://www.spendline.ai/",
+  "title": "Spendline (ai.spendline/spendline)",
+  "author": "ai.spendline",
+  "publishedAt": "2026-09-08T06:08:59.763Z",
+  "stars": 0,
+  "description": "Enforce AI budgets before the model call and track cost per customer across 10 providers.",
+  "raw": {
+    "name": "ai.spendline/spendline",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://www.spendline.ai/",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-08T06:08:59.763317Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": -1
+}

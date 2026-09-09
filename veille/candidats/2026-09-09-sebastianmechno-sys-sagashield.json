@@ -1,0 +1,33 @@
+{
+  "id": "f6032dac3368a8beca285f2f6988f83f5d6be9cd",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/sebastianmechno-sys/sagashield",
+  "title": "sebastianmechno-sys/sagashield",
+  "author": "sebastianmechno-sys",
+  "publishedAt": "2026-09-08T20:52:05.000Z",
+  "stars": 0,
+  "description": "ACID transactional Saga runtime, Step-0 security guardrail, and MCP server for autonomous AI agents.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "langchain",
+      "langgraph",
+      "mcp",
+      "mcp-server",
+      "rust",
+      "saga-pattern",
+      "security",
+      "transactions"
+    ],
+    "language": "Rust",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-09-09T07:03:48Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 3
+}

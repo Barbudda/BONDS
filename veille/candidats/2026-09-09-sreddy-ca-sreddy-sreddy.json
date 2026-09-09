@@ -1,0 +1,26 @@
+{
+  "id": "d72a7810e584270f3361a9b53e1f2487f2af2c44",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://sreddy.ca/",
+  "title": "SREDDY (ca.sreddy/sreddy)",
+  "author": "ca.sreddy",
+  "publishedAt": "2026-09-02T22:35:14.513Z",
+  "stars": 0,
+  "description": "Flat-fee Canadian SR&ED claim preparation through the AI you already use. Key issued at sreddy.ca.",
+  "raw": {
+    "name": "ca.sreddy/sreddy",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://sreddy.ca",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-02T22:35:14.513923Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": -1
+}

@@ -1,0 +1,26 @@
+{
+  "id": "f9c720cd2d666b25f837148106dc5deda17b36cf",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/Collabzonex/StyleFlow",
+  "title": "app.melodygenie/melody-genie",
+  "author": "app.melodygenie",
+  "publishedAt": "2026-09-03T09:42:48.932Z",
+  "stars": 0,
+  "description": "Write lyrics in 100+ styles, score them, generate full songs with 4 engines, split stems. OAuth.",
+  "raw": {
+    "name": "app.melodygenie/melody-genie",
+    "version": "1.0.0",
+    "repository": "https://github.com/Collabzonex/StyleFlow",
+    "websiteUrl": null,
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-03T09:42:48.932068Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": -1
+}

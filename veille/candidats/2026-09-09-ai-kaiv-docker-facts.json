@@ -1,0 +1,26 @@
+{
+  "id": "d2b0d24f5a6c591b7bca9eba5fe1a01ade4e93ec",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://registry.modelcontextprotocol.io/v0/servers/ai.kaiv%2Fdocker-facts",
+  "title": "ai.kaiv/docker-facts",
+  "author": "ai.kaiv",
+  "publishedAt": "2026-09-04T22:01:58.888Z",
+  "stars": 0,
+  "description": "Does that Docker tag actually exist? Real tags, sizes and platforms, live from Docker Hub.",
+  "raw": {
+    "name": "ai.kaiv/docker-facts",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": null,
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-04T22:01:58.888927Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": -1
+}

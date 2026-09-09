@@ -1,0 +1,37 @@
+{
+  "id": "6162e036fc81da23f6767aaf47606a0fb9389f52",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/j-256/guildcontrol",
+  "title": "GuildControl MCP (app.lasers.guildcontrol/discord)",
+  "author": "app.lasers.guildcontrol",
+  "publishedAt": "2026-09-03T12:51:22.563Z",
+  "stars": 0,
+  "description": "Safety-first MCP server for Discord with privacy-safe reads, audits, and reviewed administration",
+  "raw": {
+    "name": "app.lasers.guildcontrol/discord",
+    "version": "2.2.0",
+    "repository": "https://github.com/j-256/guildcontrol",
+    "websiteUrl": "https://docs.guildcontrol.lasers.app",
+    "remotes": [],
+    "packages": [
+      {
+        "registryType": "npm",
+        "identifier": "guildctl"
+      },
+      {
+        "registryType": "oci",
+        "identifier": "ghcr.io/j-256/guildcontrol:2.2.0"
+      },
+      {
+        "registryType": "mcpb",
+        "identifier": "https://github.com/j-256/guildcontrol/releases/download/v2.2.0/guildcontrol-2.2.0.mcpb"
+      }
+    ],
+    "status": "active",
+    "updatedAt": "2026-09-03T12:51:22.563929Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 3
+}

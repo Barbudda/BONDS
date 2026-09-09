@@ -1,0 +1,26 @@
+{
+  "id": "55ceb260c94f80d353fd7684d73ac44db6e5ef9e",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/bgokden/reasongraph",
+  "title": "ReasonGraph Cloud memory (ai.primaxiom.memory/reasongraph)",
+  "author": "ai.primaxiom.memory",
+  "publishedAt": "2026-09-07T12:00:44.198Z",
+  "stars": 0,
+  "description": "Graph memory for AI agents: entities, cause-effect links, cross-session recall, time travel.",
+  "raw": {
+    "name": "ai.primaxiom.memory/reasongraph",
+    "version": "0.6.6",
+    "repository": "https://github.com/bgokden/reasongraph",
+    "websiteUrl": "https://memory.primaxiom.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-07T12:00:44.198271Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 2
+}

@@ -1,0 +1,29 @@
+{
+  "id": "ab1beb840f40e4876449dd97249961a4e6f6bb0f",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/cooldk/clize-cli",
+  "title": "Clize (ai.clize/clize)",
+  "author": "ai.clize",
+  "publishedAt": "2026-09-04T20:32:26.981Z",
+  "stars": 0,
+  "description": "Real-world actions for AI coding agents: domains, email, deploys, payments, media, and SEO/GEO.",
+  "raw": {
+    "name": "ai.clize/clize",
+    "version": "0.37.5",
+    "repository": "https://github.com/cooldk/clize-cli",
+    "websiteUrl": "https://clize.ai",
+    "remotes": [],
+    "packages": [
+      {
+        "registryType": "npm",
+        "identifier": "@clize/clize"
+      }
+    ],
+    "status": "active",
+    "updatedAt": "2026-09-04T20:32:26.981617Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 3
+}

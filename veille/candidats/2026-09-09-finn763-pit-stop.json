@@ -1,0 +1,30 @@
+{
+  "id": "23e5b066f05f18431539b74e53828f63de79171d",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Finn763/pit-stop",
+  "title": "Finn763/pit-stop",
+  "author": "Finn763",
+  "publishedAt": "2026-09-06T10:00:32.000Z",
+  "stars": 0,
+  "description": "F1 pit-stop for codebases: one instruction runs load → find → propose → fix → report, with evidence and guardrails.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "claude-code",
+      "code-review",
+      "refactoring",
+      "tech-debt"
+    ],
+    "language": "Shell",
+    "license": "MIT",
+    "pushed_at": "2026-09-09T08:43:47Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 2
+}

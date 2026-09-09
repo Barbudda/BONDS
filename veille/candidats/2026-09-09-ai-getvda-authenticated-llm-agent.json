@@ -1,0 +1,26 @@
+{
+  "id": "c54d28486a75a8dbbf7ae948de77af94e78feace",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://authenticated-llm-agent.getvda.ai/",
+  "title": "ai.getvda/authenticated-llm-agent",
+  "author": "ai.getvda",
+  "publishedAt": "2026-09-03T11:40:01.607Z",
+  "stars": 0,
+  "description": "Authenticated LLM Agent",
+  "raw": {
+    "name": "ai.getvda/authenticated-llm-agent",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://authenticated-llm-agent.getvda.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-03T11:40:01.607032Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 3
+}

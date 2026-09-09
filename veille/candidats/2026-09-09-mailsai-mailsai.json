@@ -1,0 +1,30 @@
+{
+  "id": "98aad92988fb8def5af7a4a27bebf9ca441419ab",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/mailsai/mailsai",
+  "title": "mailsai/mailsai",
+  "author": "mailsai",
+  "publishedAt": "2026-09-08T13:08:55.000Z",
+  "stars": 0,
+  "description": "Email inboxes for AI agents: send, receive and reply through api.mails.ai. SDKs, MCP server, examples.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "email",
+      "email-api",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-09T08:18:13Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 3
+}

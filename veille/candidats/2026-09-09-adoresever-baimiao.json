@@ -1,0 +1,30 @@
+{
+  "id": "ac1b2e203d12ac9bcb2d5589b91d4c155168f1b2",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/adoresever/baimiao",
+  "title": "adoresever/baimiao",
+  "author": "adoresever",
+  "publishedAt": "2026-09-09T04:44:57.000Z",
+  "stars": 0,
+  "description": "把一段中文，改出人写的分寸和文采。",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "claude-skills",
+      "codex-skill",
+      "deepseek-harness",
+      "dsh-skill",
+      "qcodes",
+      "workbuddy"
+    ],
+    "language": "Python",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-09-09T06:46:37Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 2
+}

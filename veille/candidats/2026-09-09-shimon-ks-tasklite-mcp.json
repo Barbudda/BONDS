@@ -1,0 +1,33 @@
+{
+  "id": "60edf4a6f392ebaceb49b8d5214ab7f7f49d5aad",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/shimon-ks/tasklite-mcp",
+  "title": "shimon-ks/tasklite-mcp",
+  "author": "shimon-ks",
+  "publishedAt": "2026-09-05T20:51:10.000Z",
+  "stars": 0,
+  "description": "TaskLite MCP server — build a real backend from Claude, ChatGPT, Gemini, Cursor or VS Code: boards, data, automations, REST API and a ready-made admin",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "backend-as-a-service",
+      "chatgpt",
+      "claude",
+      "gemini",
+      "gemini-cli-extension",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-09T06:18:40Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 3
+}

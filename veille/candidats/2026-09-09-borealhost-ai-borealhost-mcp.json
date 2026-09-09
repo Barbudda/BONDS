@@ -1,0 +1,31 @@
+{
+  "id": "ae3f72e2fe2eabffe082e17244f1a8cca43f6a16",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/alainsvrd/borealhost-mcp",
+  "title": "BorealHost (ai.borealhost/mcp)",
+  "author": "ai.borealhost",
+  "publishedAt": "2026-09-06T20:32:29.563Z",
+  "stars": 0,
+  "description": "Agent-native web hosting — deploy sites, manage DNS, register domains, scale infrastructure",
+  "raw": {
+    "name": "ai.borealhost/mcp",
+    "version": "0.4.2",
+    "repository": "https://github.com/alainsvrd/borealhost-mcp",
+    "websiteUrl": "https://borealhost.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [
+      {
+        "registryType": "pypi",
+        "identifier": "borealhost-mcp"
+      }
+    ],
+    "status": "active",
+    "updatedAt": "2026-09-06T20:32:29.563773Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 3
+}

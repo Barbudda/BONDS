@@ -1,0 +1,26 @@
+{
+  "id": "75f1f9e737b22e67648f7e5f37d41f60612aa2f6",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/helixbox/pubfi-docs",
+  "title": "PubFi MCP (ai.pubfi/mcp)",
+  "author": "ai.pubfi",
+  "publishedAt": "2026-09-08T16:28:37.420Z",
+  "stars": 0,
+  "description": "Use MCP 2026-07-28 discovery or 2025-11-25 initialize to list and execute PubFi routes.",
+  "raw": {
+    "name": "ai.pubfi/mcp",
+    "version": "0.2.23",
+    "repository": "https://github.com/helixbox/pubfi-docs",
+    "websiteUrl": "https://pubfi.ai/agents.md",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-08T16:28:37.420288Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 4
+}

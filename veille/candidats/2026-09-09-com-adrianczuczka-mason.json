@@ -1,0 +1,29 @@
+{
+  "id": "14690c8f121740ce052d76ea5bd47a08e6b033e4",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/adrianczuczka/mason",
+  "title": "com.adrianczuczka/mason",
+  "author": "com.adrianczuczka",
+  "publishedAt": "2026-09-08T17:10:32.786Z",
+  "stars": 0,
+  "description": "Engineering decisions, change impact, documentation audits, and CI evidence for coding assistants.",
+  "raw": {
+    "name": "com.adrianczuczka/mason",
+    "version": "0.16.1",
+    "repository": "https://github.com/adrianczuczka/mason",
+    "websiteUrl": null,
+    "remotes": [],
+    "packages": [
+      {
+        "registryType": "npm",
+        "identifier": "mason-context"
+      }
+    ],
+    "status": "active",
+    "updatedAt": "2026-09-08T17:10:32.786302Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": -1
+}

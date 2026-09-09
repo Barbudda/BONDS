@@ -1,0 +1,24 @@
+{
+  "id": "9b3bb23c89ea8d0a625add8b61498dad0f539d45",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/ankimcp/anki-mcp-server-addon",
+  "title": "AnkiMCP Server (ai.ankimcp/anki-mcp-server-addon)",
+  "author": "ai.ankimcp",
+  "publishedAt": "2026-09-04T16:44:43.882Z",
+  "stars": 0,
+  "description": "Anki addon that exposes your flashcard collection to AI assistants via a local MCP server.",
+  "raw": {
+    "name": "ai.ankimcp/anki-mcp-server-addon",
+    "version": "0.28.0",
+    "repository": "https://github.com/ankimcp/anki-mcp-server-addon",
+    "websiteUrl": "https://ankimcp.ai",
+    "remotes": [],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-04T16:44:43.882669Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 3
+}

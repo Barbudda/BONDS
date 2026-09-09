@@ -1,0 +1,29 @@
+{
+  "id": "2391bff69b94dfb6ce75fcdbdb374cbd262953fd",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://bereviewable.com/agents",
+  "title": "com.bereviewable/reviewable-artifacts",
+  "author": "com.bereviewable",
+  "publishedAt": "2026-09-08T15:51:29.389Z",
+  "stars": 0,
+  "description": "Reviewable workspace discovery and private HTML review creation via stdio MCP.",
+  "raw": {
+    "name": "com.bereviewable/reviewable-artifacts",
+    "version": "0.4.1",
+    "repository": null,
+    "websiteUrl": "https://bereviewable.com/agents",
+    "remotes": [],
+    "packages": [
+      {
+        "registryType": "npm",
+        "identifier": "reviewable-artifacts-mcp"
+      }
+    ],
+    "status": "active",
+    "updatedAt": "2026-09-08T15:51:29.389286Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 2
+}

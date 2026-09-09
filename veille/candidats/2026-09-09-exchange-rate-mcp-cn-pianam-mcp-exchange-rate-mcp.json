@@ -1,0 +1,26 @@
+{
+  "id": "6ed219ed59b9c5248eff28b41ad919f618ba3c05",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/boy-373/exchange-rate-mcp",
+  "title": "Exchange Rate MCP (cn.pianam.mcp/exchange-rate-mcp)",
+  "author": "cn.pianam.mcp",
+  "publishedAt": "2026-09-03T00:22:48.177Z",
+  "stars": 0,
+  "description": "MCP server for live currency exchange rates and conversion, ISO codes and Chinese currency names.",
+  "raw": {
+    "name": "cn.pianam.mcp/exchange-rate-mcp",
+    "version": "1.0.0",
+    "repository": "https://github.com/boy-373/exchange-rate-mcp",
+    "websiteUrl": null,
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-03T00:22:48.177837Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 4
+}

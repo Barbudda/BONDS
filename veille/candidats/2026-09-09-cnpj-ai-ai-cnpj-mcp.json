@@ -1,0 +1,26 @@
+{
+  "id": "992ea79e14ae6f60427eb8e51dca28b2ad8e2a0f",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://mcp.cnpj.ai/",
+  "title": "cnpj.ai (ai.cnpj/mcp)",
+  "author": "ai.cnpj",
+  "publishedAt": "2026-09-07T17:04:49.887Z",
+  "stars": 0,
+  "description": "Empresas, sócios e conexões por CNPJ. Brazilian company data, ownership and corporate networks.",
+  "raw": {
+    "name": "ai.cnpj/mcp",
+    "version": "0.1.1",
+    "repository": null,
+    "websiteUrl": "https://mcp.cnpj.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-07T17:04:49.887737Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 2
+}

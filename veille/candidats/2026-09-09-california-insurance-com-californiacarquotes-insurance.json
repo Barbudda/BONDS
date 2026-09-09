@@ -1,0 +1,26 @@
+{
+  "id": "aca0b307395ecbba2238b82d1e490636eea88aa4",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://registry.modelcontextprotocol.io/v0/servers/com.californiacarquotes%2Finsurance",
+  "title": "California Insurance (com.californiacarquotes/insurance)",
+  "author": "com.californiacarquotes",
+  "publishedAt": "2026-09-04T21:40:59.245Z",
+  "stars": 0,
+  "description": "California's published auto insurance averages. Not a quote; we are not licensed here yet.",
+  "raw": {
+    "name": "com.californiacarquotes/insurance",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": null,
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-04T21:40:59.245022Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": -4
+}

@@ -1,0 +1,32 @@
+{
+  "id": "c4771d5f9dee1bf5ca637d11597363e3a7329119",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/matthull/my-skills",
+  "title": "matthull/my-skills",
+  "author": "matthull",
+  "publishedAt": "2026-09-05T18:52:00.000Z",
+  "stars": 0,
+  "description": "Curated Claude Code skills with plugin architecture",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agentic-workflows",
+      "ai-agents",
+      "claude-code",
+      "claude-skills",
+      "context-engineering",
+      "developer-tools",
+      "llm",
+      "prompt-engineering"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-08T19:40:59Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 5
+}

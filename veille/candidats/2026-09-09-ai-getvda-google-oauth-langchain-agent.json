@@ -1,0 +1,26 @@
+{
+  "id": "dfe18586652d6e7428ede4184c58a86cced77053",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://google-auth-oauthlib-langchain-la-c1a755.getvda.ai/",
+  "title": "ai.getvda/google-oauth-langchain-agent",
+  "author": "ai.getvda",
+  "publishedAt": "2026-09-03T11:40:40.645Z",
+  "stars": 0,
+  "description": "Google OAuth LangChain Agent",
+  "raw": {
+    "name": "ai.getvda/google-oauth-langchain-agent",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://google-auth-oauthlib-langchain-la-c1a755.getvda.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-03T11:40:40.645819Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 3
+}

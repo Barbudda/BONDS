@@ -1,0 +1,29 @@
+{
+  "id": "9b8d9178af21e09e5a0382e622cb6892ba01ff85",
+  "source": "npm",
+  "kind": "skill",
+  "url": "https://www.npmjs.com/package/ccstatusline",
+  "title": "ccstatusline",
+  "author": "GitHub Actions",
+  "publishedAt": "2026-09-03T19:28:46.800Z",
+  "stars": 0,
+  "description": "A customizable status line formatter for Claude Code CLI",
+  "raw": {
+    "version": "2.2.29",
+    "repository": "https://github.com/sirmalloc/ccstatusline",
+    "homepage": "https://github.com/sirmalloc/ccstatusline#readme",
+    "license": "MIT",
+    "keywords": [
+      "claude",
+      "claude-code",
+      "cli",
+      "status-line",
+      "terminal"
+    ],
+    "downloadsWeekly": 20658,
+    "keyword": "claude-code"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 3
+}

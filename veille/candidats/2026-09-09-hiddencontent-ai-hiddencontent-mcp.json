@@ -1,0 +1,35 @@
+{
+  "id": "e66d8bbcaae8fe4559f0a9356ef6e752ac229324",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/AeroSpark-ai/hidden-content-service",
+  "title": "HiddenContent (ai.hiddencontent/mcp)",
+  "author": "ai.hiddencontent",
+  "publishedAt": "2026-09-04T05:25:13.355Z",
+  "stars": 0,
+  "description": "Check a document for hidden text before your agent reads it. PDF, Office, RTF, HTML.",
+  "raw": {
+    "name": "ai.hiddencontent/mcp",
+    "version": "0.4.14",
+    "repository": "https://github.com/AeroSpark-ai/hidden-content-service",
+    "websiteUrl": "https://hiddencontent.ai/start?ref=mcp-registry",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [
+      {
+        "registryType": "npm",
+        "identifier": "@hiddencontent/mcp"
+      },
+      {
+        "registryType": "mcpb",
+        "identifier": "https://github.com/AeroSpark-ai/hiddencontent-mcp/releases/download/v0.4.14/hiddencontent.mcpb"
+      }
+    ],
+    "status": "active",
+    "updatedAt": "2026-09-04T05:25:13.355828Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 3
+}

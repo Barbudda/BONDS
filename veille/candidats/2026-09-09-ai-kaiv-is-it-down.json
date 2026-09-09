@@ -1,0 +1,26 @@
+{
+  "id": "34489b59f5a888facf8e229bc437712af980786f",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://registry.modelcontextprotocol.io/v0/servers/ai.kaiv%2Fis-it-down",
+  "title": "ai.kaiv/is-it-down",
+  "author": "ai.kaiv",
+  "publishedAt": "2026-09-04T22:01:52.647Z",
+  "stars": 0,
+  "description": "Is GitHub, npm, Cloudflare or your AI provider down right now? 20 status pages, one call.",
+  "raw": {
+    "name": "ai.kaiv/is-it-down",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": null,
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-04T22:01:52.647654Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": -1
+}

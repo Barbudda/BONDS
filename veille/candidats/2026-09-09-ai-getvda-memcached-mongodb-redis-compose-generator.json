@@ -1,0 +1,26 @@
+{
+  "id": "ae29b93d59a1075b857b4e556c95ff9ddd0f2710",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://memcached-mongodb-redis-compose-generator.getvda.ai/",
+  "title": "ai.getvda/memcached-mongodb-redis-compose-generator",
+  "author": "ai.getvda",
+  "publishedAt": "2026-09-03T11:40:04.696Z",
+  "stars": 0,
+  "description": "Memcached + MongoDB + Redis Compose Generator",
+  "raw": {
+    "name": "ai.getvda/memcached-mongodb-redis-compose-generator",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://memcached-mongodb-redis-compose-generator.getvda.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-03T11:40:04.696839Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": -1
+}

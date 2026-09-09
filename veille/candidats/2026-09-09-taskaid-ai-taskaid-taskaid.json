@@ -1,0 +1,26 @@
+{
+  "id": "b4f947fa64494b105a8cf500b7c1bee4accc2cab",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://taskaid.ai/",
+  "title": "Taskaid (ai.taskaid/taskaid)",
+  "author": "ai.taskaid",
+  "publishedAt": "2026-09-06T22:40:06.997Z",
+  "stars": 0,
+  "description": "Taskaid is built for you and your agents to get work done together.",
+  "raw": {
+    "name": "ai.taskaid/taskaid",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://taskaid.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-06T22:40:06.997692Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 2
+}

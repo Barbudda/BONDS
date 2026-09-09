@@ -1,0 +1,21 @@
+{
+  "id": "74f353602f10daf48431d91b23d6cb5b644da9f7",
+  "source": "hn",
+  "kind": "inconnu",
+  "url": "https://news.ycombinator.com/item?id=49587379",
+  "title": "Cutting (Claude Code) token spend on dynamic workflows 80%",
+  "author": "gojkoa",
+  "publishedAt": "2026-09-06T15:21:57.000Z",
+  "stars": 3,
+  "description": "Discovered something very interesting by chance a few days ago, and thought it might be interesting for other people running dynamic workflows with claude code. The workflow scripts themselves are javascript. Claude code knows the format and it can make a tool that composes workflows instead of goin",
+  "raw": {
+    "objectID": "49587379",
+    "hnUrl": "https://news.ycombinator.com/item?id=49587379",
+    "points": 3,
+    "num_comments": 2,
+    "query": "claude code"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 3
+}

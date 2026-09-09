@@ -1,0 +1,26 @@
+{
+  "id": "1a56429e9932a8e3514f9141fb069c929344e5ab",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://purrplan.ai/",
+  "title": "ai.purrplan/purrplan",
+  "author": "ai.purrplan",
+  "publishedAt": "2026-09-03T11:58:50.036Z",
+  "stars": 0,
+  "description": "Social media scheduler your AI agent can drive: plan, publish, inbox, analytics on 12+ networks.",
+  "raw": {
+    "name": "ai.purrplan/purrplan",
+    "version": "0.2.0",
+    "repository": null,
+    "websiteUrl": "https://purrplan.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-03T11:58:50.036086Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 2
+}

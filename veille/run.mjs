@@ -17,7 +17,7 @@ import { log, parseArgs } from "../scripts/lib/log.mjs";
 export const USER_AGENT = "BONDS-veille/0.1 (+personal tech watch; contact: hugopoene74@gmail.com)";
 const TIMEOUT_MS = 20_000;       // délai maximal par requête
 const HOST_INTERVAL_MS = 1_000;  // au plus une requête par seconde et par hôte
-const DEFAULT_DAYS = 30;         // fenêtre du premier passage (un collecteur peut exporter `firstRunDays`)
+const DEFAULT_DAYS = 7;          // fenêtre du premier passage (un collecteur peut exporter `firstRunDays`)
 const KINDS = new Set(["skill", "mcp", "agent", "cli", "design", "plugin", "inconnu"]);
 
 const HELP = `Usage : node veille/run.mjs [options]
@@ -31,11 +31,12 @@ Options :
   --since=<ISO>    force la date de départ pour tous les collecteurs (ex. 2026-09-01)
   --limit=<n>      au plus n éléments traités par collecteur (pour tester)
   --dry-run        n'écrit rien (ni candidats, ni state.json, ni seen.json)
+  --rescore        ne collecte rien : recalcule le score de tous les candidats existants
   --verbose        journalise chaque requête HTTP (utile pour vérifier la cadence)
   --help           affiche cette aide
 
 Sans --since, la date de départ est le dernier passage du collecteur (state.json), ou
-« maintenant − 30 jours » au premier passage (14 jours pour github-search).`;
+« maintenant − 7 jours » au premier passage (calibré pour une veille quotidienne).`;
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
@@ -154,11 +155,36 @@ function toIso(v) {
   return Number.isNaN(d.getTime()) ? null : d.toISOString();
 }
 
+// Score déterministe (aucune IA) : sert uniquement à ORDONNER le triage en session, jamais à filtrer.
+// Sources suivies et étoiles pèsent positivement ; les mots-clés du périmètre (web premium, design,
+// outillage Claude Code) aussi ; le bruit métier (CRM, finance, santé…) et l'inconnu sans mot-clé pèsent
+// négativement. Recalculable à tout moment avec `--rescore`.
+const SOURCES_SUIVIES = new Set(["atom-feeds", "awesome-diff", "marketplaces", "github-trending"]);
+const MOTS_UTILES = /\b(design|ui|ux|front-?end|tailwind|next\.?js|react|three\.?js|webgl|gsap|framer|motion|figma|playwright|lighthouse|supabase|vercel|claude[ -]?code|skills?|sub-?agents?|agents?|mcp|plugins?|scrap(?:e|ing|er)|browser|a11y|accessibilit\w*|seo|images?|video|3d|shaders?|animations?|landing|portfolio|awwwards|typograph\w*|prototyp\w*)\b/gi;
+const MOTS_BRUIT = /\b(crm|leads?|contact finder|invoic\w*|payroll|accounting|recruit\w*|real estate|insurance|mortgage|casino|betting|crypto|nft|erp|salesforce|hubspot|zendesk|jira|licen[cs]e changes|contractor|dental|clinic|law firm|legal|pharma|telecom|logistics|warehouse|hotel|restaurant|church|dating)\b/i;
+
+export function scoreItem(it) {
+  let s = 0;
+  const texte = `${it.title ?? ""} ${it.description ?? ""}`;
+  if (SOURCES_SUIVIES.has(it.source)) s += 3;
+  if (it.source === "github-search" || it.source === "github-trending") {
+    if (it.stars >= 100) s += 3; else if (it.stars >= 20) s += 2; else if (it.stars >= 5) s += 1;
+  }
+  if (["skill", "design", "cli", "plugin", "agent"].includes(it.kind)) s += 2;
+  else if (it.kind === "mcp") s += 1;
+  const utiles = (texte.match(MOTS_UTILES) ?? []).length;
+  s += Math.min(3, utiles);
+  if (MOTS_BRUIT.test(texte)) s -= 3;
+  if (it.kind === "inconnu" && utiles === 0) s -= 2;
+  if (it.source === "mcp-registry" && utiles === 0) s -= 2;
+  return s;
+}
+
 function normalizeItem(item, sourceId, collecteLe) {
   const url = normalizeUrl(item?.url);
   if (!url) return null;
   const stars = Number(item.stars);
-  return {
+  const out = {
     id: sha1(url),
     source: sourceId,
     kind: KINDS.has(item.kind) ? item.kind : "inconnu",
@@ -167,11 +193,31 @@ function normalizeItem(item, sourceId, collecteLe) {
     author: item.author ? clip(item.author, 100) : null,
     publishedAt: toIso(item.publishedAt),
     stars: Number.isFinite(stars) ? stars : null,
+    score: 0,
     description: clip(item.description, 500),
     raw: item.raw && typeof item.raw === "object" ? item.raw : {},
     collecteLe,
     statut: "nouveau",
   };
+  out.score = scoreItem(out);
+  return out;
+}
+
+/** `--rescore` : recalcule le score de tous les candidats (après un changement des règles ci-dessus). */
+function rescore() {
+  const files = listFiles(P.veilleCandidats, ".json");
+  let changes = 0;
+  const repartition = {};
+  for (const f of files) {
+    const p = join(P.veilleCandidats, f);
+    const it = readJson(p);
+    const s = scoreItem(it);
+    repartition[s] = (repartition[s] ?? 0) + 1;
+    if (it.score !== s) { it.score = s; writeJson(p, it); changes++; }
+  }
+  const dist = Object.keys(repartition).map(Number).sort((a, b) => b - a).map((k) => `${k}:${repartition[k]}`).join("  ");
+  log.ok(`rescore : ${files.length} candidat(s) relus, ${changes} score(s) mis à jour · répartition ${dist || "(vide)"}`);
+  return 0;
 }
 
 // ---------------------------------------------------------------------------------------------
@@ -205,6 +251,7 @@ function computeSince(forced, colState, col, now) {
 async function main() {
   const args = parseArgs();
   if (args.help) { console.log(HELP); return 0; }
+  if (args.rescore) return rescore();
 
   const dryRun = Boolean(args["dry-run"]);
   const verbose = Boolean(args.verbose);

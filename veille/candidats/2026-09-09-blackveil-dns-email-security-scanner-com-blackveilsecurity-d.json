@@ -1,0 +1,26 @@
+{
+  "id": "998f08039c1dcfd6ce68af8a8aaf95740fab00fa",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/MadaBurns/bv-mcp",
+  "title": "BlackVeil DNS & Email Security Scanner (com.blackveilsecurity/dns)",
+  "author": "com.blackveilsecurity",
+  "publishedAt": "2026-09-09T05:54:41.377Z",
+  "stars": 0,
+  "description": "DNS and email security scanner with 79 MCP tools for SPF, DMARC, DNSSEC, SSL, and brand audits.",
+  "raw": {
+    "name": "com.blackveilsecurity/dns",
+    "version": "3.78.0",
+    "repository": "https://github.com/MadaBurns/bv-mcp",
+    "websiteUrl": "https://www.blackveilsecurity.com/dns",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-09T05:54:41.377197Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 2
+}

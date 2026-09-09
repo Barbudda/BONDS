@@ -1,0 +1,26 @@
+{
+  "id": "cca5fc7f86a35b290969e6efa4c17b359b7f9da0",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/devliegerwout/FlorealSystem",
+  "title": "be.florealholidays/workspace",
+  "author": "be.florealholidays",
+  "publishedAt": "2026-09-06T07:10:10.925Z",
+  "stars": 0,
+  "description": "Floreal Holidays Belgium: live prices and availability; staff sign in for groups, day sheets, tasks.",
+  "raw": {
+    "name": "be.florealholidays/workspace",
+    "version": "0.4.0",
+    "repository": "https://github.com/devliegerwout/FlorealSystem",
+    "websiteUrl": null,
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-06T07:10:10.925318Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": -1
+}

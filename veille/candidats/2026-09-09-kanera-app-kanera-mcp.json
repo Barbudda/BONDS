@@ -1,0 +1,26 @@
+{
+  "id": "9eef55b986158eec57180fc7997814a0a6b4325d",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/happendev/Kanera",
+  "title": "Kanera (app.kanera/mcp)",
+  "author": "app.kanera",
+  "publishedAt": "2026-09-02T16:11:42.783Z",
+  "stars": 0,
+  "description": "Manage Kanera workspaces, boards, cards, checklists, comments, notes, automations, and reports.",
+  "raw": {
+    "name": "app.kanera/mcp",
+    "version": "3.0.0",
+    "repository": "https://github.com/happendev/Kanera",
+    "websiteUrl": null,
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-02T16:11:42.783892Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 2
+}

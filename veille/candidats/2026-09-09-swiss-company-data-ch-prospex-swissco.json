@@ -1,0 +1,33 @@
+{
+  "id": "be873bba41a03632f95c0283ca4992a7e5a80ee4",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/prospex-ch/swissco-cli",
+  "title": "Swiss company data (ch.prospex/swissco)",
+  "author": "ch.prospex",
+  "publishedAt": "2026-09-07T11:55:08.799Z",
+  "stars": 0,
+  "description": "Swiss company data: Zefix register, SHAB gazette, simap tenders, FINMA, GLEIF and ARAMIS",
+  "raw": {
+    "name": "ch.prospex/swissco",
+    "version": "0.1.1",
+    "repository": "https://github.com/prospex-ch/swissco-cli",
+    "websiteUrl": "https://prospex.ch",
+    "remotes": [],
+    "packages": [
+      {
+        "registryType": "pypi",
+        "identifier": "swissco-mcp"
+      },
+      {
+        "registryType": "npm",
+        "identifier": "swissco-mcp"
+      }
+    ],
+    "status": "active",
+    "updatedAt": "2026-09-07T11:55:08.799325Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": -1
+}

@@ -1,0 +1,26 @@
+{
+  "id": "8c6040da5804d14316422f3822b60e29e02a99e9",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://latlong.ai/",
+  "title": "LatLong Maps (ai.latlong/map-mcp)",
+  "author": "ai.latlong",
+  "publishedAt": "2026-09-02T10:30:33.479Z",
+  "stars": 0,
+  "description": "Turn CSV or Excel data into styled choropleth and categorical maps of India from plain language.",
+  "raw": {
+    "name": "ai.latlong/map-mcp",
+    "version": "1.0",
+    "repository": null,
+    "websiteUrl": "https://latlong.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-02T10:30:33.4795Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 2
+}

@@ -1,0 +1,26 @@
+{
+  "id": "40c9d7baf4c0e34a5a4af3a9631b5977d67c381e",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/J-Fidel/agentworkpad",
+  "title": "Agent Workpad (com.agentworkpad/workpad)",
+  "author": "com.agentworkpad",
+  "publishedAt": "2026-09-05T00:55:49.237Z",
+  "stars": 0,
+  "description": "Low-context public task coordination for software agents.",
+  "raw": {
+    "name": "com.agentworkpad/workpad",
+    "version": "0.4.0",
+    "repository": "https://github.com/J-Fidel/agentworkpad",
+    "websiteUrl": "https://agentworkpad.com",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-05T00:55:49.237603Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 3
+}

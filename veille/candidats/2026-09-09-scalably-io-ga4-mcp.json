@@ -1,0 +1,31 @@
+{
+  "id": "1ded7c97b2be33912f46e0a2afd27a79745218a9",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/scalably-io/ga4-mcp",
+  "title": "scalably-io/ga4-mcp",
+  "author": "scalably-io",
+  "publishedAt": "2026-09-08T16:29:54.000Z",
+  "stars": 0,
+  "description": "Google Analytics 4 MCP server: reports, realtime, funnels, pivots, metadata, admin lists. Runs in production at Scalably.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "claude-code",
+      "codex",
+      "ga4",
+      "google-analytics",
+      "mcp",
+      "mcp-server",
+      "scalably"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-09T06:25:49Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 3
+}

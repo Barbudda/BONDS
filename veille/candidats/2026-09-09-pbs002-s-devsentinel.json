@@ -1,0 +1,30 @@
+{
+  "id": "068cf5babcbc67f9ed59c5192512f0b963393568",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/pbs002-s/devsentinel",
+  "title": "pbs002-s/devsentinel",
+  "author": "pbs002-s",
+  "publishedAt": "2026-09-07T11:06:56.000Z",
+  "stars": 0,
+  "description": "Superpowers for Claude Code & Claude Desktop: Semantic impact analysis, headless UI auditor, and atomic checkpoint engine over MCP.",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "claude-code",
+      "claude-code-plugin",
+      "claude-code-skill",
+      "claude-plugin",
+      "deveploment",
+      "mcp"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-09T08:00:47Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 5
+}

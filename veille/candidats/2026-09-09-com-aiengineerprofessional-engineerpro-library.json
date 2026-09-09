@@ -1,0 +1,26 @@
+{
+  "id": "d45e843407987cf6d8c8026d65a556f117b6fb54",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/people-analyst/engineerpro-site",
+  "title": "com.aiengineerprofessional/engineerpro-library",
+  "author": "com.aiengineerprofessional",
+  "publishedAt": "2026-09-08T15:08:29.076Z",
+  "stars": 0,
+  "description": "Read-only EngineerPro engineering library (118 book profiles) and software-engineering tools.",
+  "raw": {
+    "name": "com.aiengineerprofessional/engineerpro-library",
+    "version": "1.0.0",
+    "repository": "https://github.com/people-analyst/engineerpro-site",
+    "websiteUrl": "https://aiengineerprofessional.com",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-08T15:08:29.076502Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": -1
+}

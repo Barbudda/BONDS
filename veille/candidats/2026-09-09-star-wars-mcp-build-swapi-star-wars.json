@@ -1,0 +1,26 @@
+{
+  "id": "8b050bcb6623a5ebd66a70f125d5a8bd9fad525c",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/eldermoraes/swapi.build",
+  "title": "Star Wars MCP (build.swapi/star-wars)",
+  "author": "build.swapi",
+  "publishedAt": "2026-09-07T05:42:40.848Z",
+  "stars": 0,
+  "description": "Star Wars API (SWAPI) as a remote MCP server: films, people, planets, species, starships, vehicles.",
+  "raw": {
+    "name": "build.swapi/star-wars",
+    "version": "2.4.2",
+    "repository": "https://github.com/eldermoraes/swapi.build",
+    "websiteUrl": "https://swapi.build",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-07T05:42:40.848257Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 3
+}

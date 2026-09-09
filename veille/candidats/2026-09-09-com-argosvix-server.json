@@ -1,0 +1,29 @@
+{
+  "id": "272e9c561c2b1cc37c0d2e46016efa6dbc5d2dec",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://registry.modelcontextprotocol.io/v0/servers/com.argosvix%2Fserver",
+  "title": "com.argosvix/server",
+  "author": "com.argosvix",
+  "publishedAt": "2026-09-03T05:50:41.262Z",
+  "stars": 0,
+  "description": "Observability MCP server: query LLM cost/errors/latency & operate alerts/evals from Claude/Cursor",
+  "raw": {
+    "name": "com.argosvix/server",
+    "version": "1.1.2",
+    "repository": null,
+    "websiteUrl": null,
+    "remotes": [],
+    "packages": [
+      {
+        "registryType": "npm",
+        "identifier": "@argosvix/mcp-server"
+      }
+    ],
+    "status": "active",
+    "updatedAt": "2026-09-03T05:50:41.262287Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 2
+}

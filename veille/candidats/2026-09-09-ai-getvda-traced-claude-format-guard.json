@@ -1,0 +1,26 @@
+{
+  "id": "f6a06e2fb60785e53e9ac6fce580b23c5075a365",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://traced-llm-proxy-anthropic.getvda.ai/",
+  "title": "ai.getvda/traced-claude-format-guard",
+  "author": "ai.getvda",
+  "publishedAt": "2026-09-03T11:40:35.436Z",
+  "stars": 0,
+  "description": "Traced Claude Format Guard",
+  "raw": {
+    "name": "ai.getvda/traced-claude-format-guard",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://traced-llm-proxy-anthropic.getvda.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-03T11:40:35.436997Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": -1
+}

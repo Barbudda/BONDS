@@ -1,0 +1,34 @@
+{
+  "id": "4f7a2816f0235f5af1566c1d9a09852bab0e0a15",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/sean-park-funda/korea-ocean-mcp",
+  "title": "sean-park-funda/korea-ocean-mcp",
+  "author": "sean-park-funda",
+  "publishedAt": "2026-09-09T06:30:09.000Z",
+  "stars": 0,
+  "description": "설치 없는 원격 MCP 서버 — 한국 해양 레저 지수(낚시·갯벌·해수욕장·서핑·스쿠버·바다갈라짐)",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "cloudflare-workers",
+      "fishing",
+      "korea",
+      "korean",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "ocean",
+      "opendata",
+      "tide"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-09T06:30:13Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 3
+}

@@ -1,0 +1,26 @@
+{
+  "id": "c547abf650b4b0281608170ac9f8729edc65ce6b",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://registry.modelcontextprotocol.io/v0/servers/app.sallim%2Fkorea-stay",
+  "title": "app.sallim/korea-stay",
+  "author": "app.sallim",
+  "publishedAt": "2026-09-09T00:07:11.168Z",
+  "stars": 0,
+  "description": "Korean lodging: 84,490 stays from 4 government permit ledgers + KTO TourAPI, honest gaps",
+  "raw": {
+    "name": "app.sallim/korea-stay",
+    "version": "0.3.5",
+    "repository": null,
+    "websiteUrl": null,
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-09T00:07:11.16842Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": -1
+}

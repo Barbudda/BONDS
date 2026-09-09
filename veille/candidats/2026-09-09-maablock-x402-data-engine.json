@@ -1,0 +1,33 @@
+{
+  "id": "6a91d5b925895844484ab50f86f66ed2504d91b9",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/MaaBlock/x402-data-engine",
+  "title": "MaaBlock/x402-data-engine",
+  "author": "MaaBlock",
+  "publishedAt": "2026-09-09T08:17:42.000Z",
+  "stars": 0,
+  "description": "Stateless x402 HTTP 402 micro-API on Cloudflare Workers for Web3 security, Aave liquidations, and DEX slippage settling gaslessly in Base & Polygon USDC",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "aave-v3",
+      "agentkit",
+      "base-usdc",
+      "coinbase-cdp",
+      "defi-api",
+      "eip-3009",
+      "mcp-server",
+      "polygon-usdc",
+      "x402"
+    ],
+    "language": "TypeScript",
+    "license": null,
+    "pushed_at": "2026-09-09T08:17:48Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 1
+}

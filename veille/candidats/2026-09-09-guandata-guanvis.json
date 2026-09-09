@@ -1,0 +1,30 @@
+{
+  "id": "e83a43d38352535711777d007af1558dbe57a535",
+  "source": "npm",
+  "kind": "skill",
+  "url": "https://www.npmjs.com/package/@guandata/guanvis",
+  "title": "@guandata/guanvis",
+  "author": "lemon2zhao",
+  "publishedAt": "2026-09-03T02:35:45.928Z",
+  "stars": 0,
+  "description": "观远 BI Card/Page 生成工具 - 通过 JS DSL 创建图表和仪表板",
+  "raw": {
+    "version": "0.1.44",
+    "repository": null,
+    "homepage": null,
+    "license": "SEE LICENSE IN LICENSE",
+    "keywords": [
+      "guandata",
+      "bi",
+      "card",
+      "dashboard",
+      "cli",
+      "agent-skill"
+    ],
+    "downloadsWeekly": 1088,
+    "keyword": "agent-skill"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 2
+}

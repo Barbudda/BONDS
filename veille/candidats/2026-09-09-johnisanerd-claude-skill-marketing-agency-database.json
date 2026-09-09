@@ -1,0 +1,29 @@
+{
+  "id": "0de83ada8082a673caaa9165c849cb19baa58f88",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/johnisanerd/claude-skill-marketing-agency-database",
+  "title": "johnisanerd/claude-skill-marketing-agency-database",
+  "author": "johnisanerd",
+  "publishedAt": "2026-09-08T16:42:37.000Z",
+  "stars": 0,
+  "description": "Claude/agent skill: build a marketing agency database from any Clutch.co directory as JSON, powered by the Clutch.co Agency API on Apify.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "apify",
+      "claude-skills",
+      "clutch",
+      "mcp"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-09-08T16:53:50Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 5
+}

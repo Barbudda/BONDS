@@ -1,0 +1,20 @@
+{
+  "id": "b8e0188ac27b1de7fed0f71e34d46ac6b767c171",
+  "source": "atom-feeds",
+  "kind": "skill",
+  "url": "https://github.com/vercel-labs/skills/releases/tag/v1.5.25",
+  "title": "vercel-labs/skills — v1.5.25",
+  "author": "github-actions[bot]",
+  "publishedAt": "2026-09-08T15:33:58.000Z",
+  "stars": 0,
+  "description": "Changelog fix: fall back when skill snapshots omit files (#2069) AGENTS.md: outdated source files listed (#2063) fix(remove): only offer directories that hold a SKILL.md (#2055) fix: treat Droid as a universal agent to stop duplicate skill definitions (#2012) fix: point Kilo Code at .agents/skills a",
+  "raw": {
+    "repo": "vercel-labs/skills",
+    "feed": "releases",
+    "feedUrl": "https://github.com/vercel-labs/skills/releases.atom",
+    "entryId": "tag:github.com,2008:Repository/1134543109/v1.5.25"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 8
+}

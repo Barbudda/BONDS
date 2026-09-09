@@ -1,0 +1,34 @@
+{
+  "id": "f74a3fa8080b46433c8eb3d99989f3a0f8f874ac",
+  "source": "github-search",
+  "kind": "design",
+  "url": "https://github.com/THRAUR/PlumiRecord",
+  "title": "THRAUR/PlumiRecord",
+  "author": "THRAUR",
+  "publishedAt": "2026-09-07T04:13:36.000Z",
+  "stars": 1,
+  "description": "Record an animated Claude Design page — or any HTML — to a social-ready mp4. Headless Chrome + ffmpeg, no dependencies, macOS/Linux/Windows.",
+  "raw": {
+    "topic": "claude-design",
+    "topics": [
+      "animation",
+      "claude",
+      "claude-design",
+      "cli",
+      "devtools-protocol",
+      "ffmpeg",
+      "headless-chrome",
+      "mp4",
+      "nodejs",
+      "video"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-07T04:19:25Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 3
+}

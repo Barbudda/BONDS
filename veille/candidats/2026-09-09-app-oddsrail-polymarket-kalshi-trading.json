@@ -1,0 +1,29 @@
+{
+  "id": "a0cad55d89b2700c5cc1a132a26983e5ccd89be7",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/hmesutozsoy/oddsrail",
+  "title": "app.oddsrail/polymarket-kalshi-trading",
+  "author": "app.oddsrail",
+  "publishedAt": "2026-09-08T13:53:27.731Z",
+  "stars": 0,
+  "description": "Cross-venue prediction markets for AI agents: Polymarket + Kalshi, costed and attributed",
+  "raw": {
+    "name": "app.oddsrail/polymarket-kalshi-trading",
+    "version": "0.15.0",
+    "repository": "https://github.com/hmesutozsoy/oddsrail",
+    "websiteUrl": null,
+    "remotes": [],
+    "packages": [
+      {
+        "registryType": "pypi",
+        "identifier": "oddsrail"
+      }
+    ],
+    "status": "active",
+    "updatedAt": "2026-09-08T13:53:27.731318Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 2
+}

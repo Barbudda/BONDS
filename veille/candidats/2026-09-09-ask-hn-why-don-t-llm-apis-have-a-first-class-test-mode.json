@@ -1,0 +1,21 @@
+{
+  "id": "b5244301915bc35c79c35bdf5ce855c6cb71cf99",
+  "source": "hn",
+  "kind": "inconnu",
+  "url": "https://news.ycombinator.com/item?id=49556909",
+  "title": "Ask HN: Why don't LLM APIs have a first-class test mode?",
+  "author": "masternoob",
+  "publishedAt": "2026-09-03T20:59:59.000Z",
+  "stars": 1,
+  "description": "Context: At work, we’re getting ready to stress-test a chatbot for scalability. One fairly obvious issue came up: if our load tests exercise the real OpenAI&#x2F;Claude APIs, a scalability test can quickly turn into a token-spending test. Fair enough. We shouldn’t burn real inference just to test wh",
+  "raw": {
+    "objectID": "49556909",
+    "hnUrl": "https://news.ycombinator.com/item?id=49556909",
+    "points": 1,
+    "num_comments": 5,
+    "query": "claude skill"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": -2
+}

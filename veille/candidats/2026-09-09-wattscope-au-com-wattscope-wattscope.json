@@ -1,0 +1,26 @@
+{
+  "id": "ca47125a8ab6b228a6eabd9561cfe47fc689418d",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://www.wattscope.com.au/",
+  "title": "WattScope (au.com.wattscope/wattscope)",
+  "author": "au.com.wattscope",
+  "publishedAt": "2026-09-08T09:20:08.318Z",
+  "stars": 0,
+  "description": "Tracks the estimated carbon footprint of AI model usage, per org and project.",
+  "raw": {
+    "name": "au.com.wattscope/wattscope",
+    "version": "0.1.1",
+    "repository": null,
+    "websiteUrl": "https://www.wattscope.com.au",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-08T09:20:08.31822Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": -1
+}

@@ -1,0 +1,39 @@
+{
+  "id": "3a4ea60a3082a15c52477e79cd88e6ccf87ebd65",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/kire21b/fapony",
+  "title": "kire21b/fapony",
+  "author": "kire21b",
+  "publishedAt": "2026-09-04T11:15:58.000Z",
+  "stars": 0,
+  "description": "Measures what coding agents actually do (tokens, cost, rounds, pass/fail) and verifies their claims — 6 MCP tools, any agent, no loop required.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "automation",
+      "benchmarking",
+      "bun",
+      "claude-code",
+      "cli",
+      "code-review",
+      "developer-tools",
+      "llm",
+      "mcp-server",
+      "multi-agent",
+      "observability",
+      "opencode",
+      "sqlite",
+      "typescript"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-09T07:29:22Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 4
+}

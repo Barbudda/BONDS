@@ -1,0 +1,26 @@
+{
+  "id": "559fc6a8daf69f2d577db97f1535afe24b7529fb",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/boy-373/calendar-mcp",
+  "title": "cn.pianam.mcp/calendar-mcp",
+  "author": "cn.pianam.mcp",
+  "publishedAt": "2026-09-04T22:55:19.198Z",
+  "stars": 0,
+  "description": "China holidays and lunar calendar lookup, solar-to-lunar conversion and yearly schedule.",
+  "raw": {
+    "name": "cn.pianam.mcp/calendar-mcp",
+    "version": "1.0.0",
+    "repository": "https://github.com/boy-373/calendar-mcp",
+    "websiteUrl": null,
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-04T22:55:19.198754Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 3
+}

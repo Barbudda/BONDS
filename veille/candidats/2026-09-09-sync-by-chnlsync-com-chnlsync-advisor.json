@@ -1,0 +1,26 @@
+{
+  "id": "1d12c90d1e9cfb4213f88c46ca0681d3eac92ba5",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://chnlsync.com/",
+  "title": "Sync by CHNLSYNC (com.chnlsync/advisor)",
+  "author": "com.chnlsync",
+  "publishedAt": "2026-09-09T04:51:30.441Z",
+  "stars": 0,
+  "description": "FCC copper retirement lookups and a broker-reviewed IT advisor. No supplier names, no prices.",
+  "raw": {
+    "name": "com.chnlsync/advisor",
+    "version": "0.2.0",
+    "repository": null,
+    "websiteUrl": "https://chnlsync.com",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-09T04:51:30.441064Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": -1
+}

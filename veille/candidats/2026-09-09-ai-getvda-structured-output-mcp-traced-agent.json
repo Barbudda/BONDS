@@ -1,0 +1,26 @@
+{
+  "id": "bc249818d418ed9c2cdf707ec18ec35c2098927e",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://structured-output-mcp-traced-agent.getvda.ai/",
+  "title": "ai.getvda/structured-output-mcp-traced-agent",
+  "author": "ai.getvda",
+  "publishedAt": "2026-09-03T11:40:28.791Z",
+  "stars": 0,
+  "description": "Structured Output MCP Traced Agent",
+  "raw": {
+    "name": "ai.getvda/structured-output-mcp-traced-agent",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://structured-output-mcp-traced-agent.getvda.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-03T11:40:28.791838Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 4
+}

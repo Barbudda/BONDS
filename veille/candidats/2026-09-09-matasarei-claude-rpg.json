@@ -1,0 +1,37 @@
+{
+  "id": "d5e36b112cba0a4f032d79e08a9ecffadf9ace0e",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/matasarei/claude-rpg",
+  "title": "matasarei/claude-rpg",
+  "author": "matasarei",
+  "publishedAt": "2026-09-06T00:28:57.000Z",
+  "stars": 0,
+  "description": "Claude Code plugin that runs development as an RPG: you are the Summoner, Claude is the Daemon. Quests from scrying to a merged pull request, questlines, sidequests, subagent forks, a guard hook, and a pact that keeps the game out of your code.",
+  "raw": {
+    "topic": "claude-code-skills",
+    "topics": [
+      "agent-skills",
+      "agentic-workflow",
+      "ai-agent",
+      "anthropic",
+      "claude",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-code-skills",
+      "developer-tools",
+      "gamification",
+      "pull-requests",
+      "rpg",
+      "subagents"
+    ],
+    "language": "Shell",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-09-07T00:50:07Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 5
+}

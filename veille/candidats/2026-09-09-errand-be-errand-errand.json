@@ -1,0 +1,26 @@
+{
+  "id": "28ca2401cc5892a740246f4a18c48a51248a5a57",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://errand.be/",
+  "title": "Errand (be.errand/errand)",
+  "author": "be.errand",
+  "publishedAt": "2026-09-08T13:12:23.201Z",
+  "stars": 0,
+  "description": "Dispatch nearby humans for real-world tasks with verified photos and quotes before spending.",
+  "raw": {
+    "name": "be.errand/errand",
+    "version": "0.2.0",
+    "repository": null,
+    "websiteUrl": "https://errand.be",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-08T13:12:23.201463Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": -1
+}

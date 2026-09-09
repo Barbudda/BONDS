@@ -1,0 +1,33 @@
+{
+  "id": "c6fdd8ed034be902adc5a5f9909c76dbb90b45e6",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Sirius-Auror/figma-design-system-builder",
+  "title": "Sirius-Auror/figma-design-system-builder",
+  "author": "Sirius-Auror",
+  "publishedAt": "2026-09-08T11:48:13.000Z",
+  "stars": 0,
+  "description": "Agent Skill that turns Claude into a principal design systems designer, building a complete production-grade design system (tokens, atoms, molecules, page templates, WCAG 2.2 AA) inside a Figma file over the Figma MCP connection.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "accessibility",
+      "agent-skills",
+      "claude",
+      "claude-code",
+      "design-system",
+      "design-tokens",
+      "figma",
+      "mcp",
+      "wcag"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-09T07:47:54Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 5
+}

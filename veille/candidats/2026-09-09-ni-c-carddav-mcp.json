@@ -1,0 +1,34 @@
+{
+  "id": "2bdb31046b80eb24f0076833cc655c497ab5cf6c",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/ni-c/carddav-mcp",
+  "title": "ni-c/carddav-mcp",
+  "author": "ni-c",
+  "publishedAt": "2026-09-05T22:53:37.000Z",
+  "stars": 0,
+  "description": "Model Context Protocol (MCP) server for CardDAV address books: contacts, groups and photos",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "address-book",
+      "carddav",
+      "claude",
+      "contacts",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "typescript",
+      "vcard",
+      "webdav"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-09T09:05:56Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 3
+}

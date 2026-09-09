@@ -1,0 +1,26 @@
+{
+  "id": "b8db0ce68261189cd864c0d341d17bfa8f78a098",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/marcoshenriquemaia/bridgeai-plugin",
+  "title": "BridgeAI (br.com.bridgeaibrasil/bridgeai)",
+  "author": "br.com.bridgeaibrasil",
+  "publishedAt": "2026-09-06T01:14:43.251Z",
+  "stars": 0,
+  "description": "Hospedagem no Brasil que o agente opera: cria banco, publica, lê log e diz o custo.",
+  "raw": {
+    "name": "br.com.bridgeaibrasil/bridgeai",
+    "version": "1.0.0",
+    "repository": "https://github.com/marcoshenriquemaia/bridgeai-plugin",
+    "websiteUrl": "https://bridgeaibrasil.com.br",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-06T01:14:43.251949Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": -1
+}

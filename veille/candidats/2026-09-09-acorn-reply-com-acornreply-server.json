@@ -1,0 +1,26 @@
+{
+  "id": "68c76716c5feeedda4d46413fab0c99fd43cf999",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/middlefieldgs/acorn_reply",
+  "title": "Acorn Reply (com.acornreply/server)",
+  "author": "com.acornreply",
+  "publishedAt": "2026-09-09T01:03:51.226Z",
+  "stars": 0,
+  "description": "Read and edit your Acorn Reply knowledge base from any MCP client.",
+  "raw": {
+    "name": "com.acornreply/server",
+    "version": "1.0.1",
+    "repository": "https://github.com/middlefieldgs/acorn_reply",
+    "websiteUrl": "https://acornreply.com",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-09T01:03:51.226394Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 2
+}

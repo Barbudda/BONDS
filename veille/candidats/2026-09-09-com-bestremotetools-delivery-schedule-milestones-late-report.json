@@ -1,0 +1,29 @@
+{
+  "id": "88f86bd8aa5beadfd70b626a0bc9ef5d7b3dc534",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/theluckystrike/mcp-servers",
+  "title": "com.bestremotetools/delivery-schedule-milestones-late-report",
+  "author": "com.bestremotetools",
+  "publishedAt": "2026-09-08T06:03:20.445Z",
+  "stars": 0,
+  "description": "Dated deliverables against a quote or work order. late_report says what has slipped as at any date y",
+  "raw": {
+    "name": "com.bestremotetools/delivery-schedule-milestones-late-report",
+    "version": "0.21.0",
+    "repository": "https://github.com/theluckystrike/mcp-servers",
+    "websiteUrl": "https://mcp.zovo.one/s/delivery-schedule",
+    "remotes": [],
+    "packages": [
+      {
+        "registryType": "mcpb",
+        "identifier": "https://github.com/theluckystrike/mcp-servers/releases/download/v0.21.0/delivery-schedule.mcpb"
+      }
+    ],
+    "status": "active",
+    "updatedAt": "2026-09-08T06:03:20.445035Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": -1
+}

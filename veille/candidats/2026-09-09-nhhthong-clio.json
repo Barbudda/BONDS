@@ -1,0 +1,30 @@
+{
+  "id": "85e9e0c97aecefb82409962a3953099fac86b400",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/nhhthong/clio",
+  "title": "nhhthong/clio",
+  "author": "nhhthong",
+  "publishedAt": "2026-09-08T03:56:51.000Z",
+  "stars": 2,
+  "description": "A standard layout for .claude/",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "anti-hallucination",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-skills",
+      "memory-management",
+      "technical-debt"
+    ],
+    "language": "Shell",
+    "license": "MIT",
+    "pushed_at": "2026-09-09T06:52:01Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 2
+}

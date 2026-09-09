@@ -1,0 +1,21 @@
+{
+  "id": "cf2536002f09fd4bd310e2f2c0173b8ab044235c",
+  "source": "hn",
+  "kind": "inconnu",
+  "url": "https://news.ycombinator.com/item?id=49609821",
+  "title": "Why human syntax breaks LLMs (and how to fix agentic coding)",
+  "author": "aslang",
+  "publishedAt": "2026-09-08T13:04:18.000Z",
+  "stars": 5,
+  "description": "Full technical essay with benchmarks & AST breakdowns: https:&#x2F;&#x2F;aslang.dev&#x2F;blog&#x2F;why-llms-struggle-with-python-and-rust Over the past two years, watching coding agents generate code, we kept noticing an identical failure pattern: models spend 32% to 41% of their inference compute t",
+  "raw": {
+    "objectID": "49609821",
+    "hnUrl": "https://news.ycombinator.com/item?id=49609821",
+    "points": 5,
+    "num_comments": 1,
+    "query": "claude skill"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 1
+}

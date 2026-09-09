@@ -1,0 +1,21 @@
+{
+  "id": "b8c833409d85ec5c4d7bdf63fb7fc77ecc75ee0f",
+  "source": "hn",
+  "kind": "inconnu",
+  "url": "https://context.apimatic.io/",
+  "title": "Show HN: A Context Registry for AI coding agents",
+  "author": "sohaibtariq",
+  "publishedAt": "2026-09-03T16:00:26.000Z",
+  "stars": 9,
+  "description": "Hi HN. We built an API context registry to help coding agents (like Claude Code) generate production-ready API integration code without blowing through token limits. We build a lot of API integrations. In our experience, most coding agents write basic client calls fine, but consistently stumble on d",
+  "raw": {
+    "objectID": "49552209",
+    "hnUrl": "https://news.ycombinator.com/item?id=49552209",
+    "points": 9,
+    "num_comments": 1,
+    "query": "claude skill"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 3
+}

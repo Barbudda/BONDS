@@ -1,0 +1,30 @@
+{
+  "id": "35bdfb3320215dd7ade8eb77dac89e486e2ca205",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/ShiYuPro/project-artifact-cleanup",
+  "title": "ShiYuPro/project-artifact-cleanup",
+  "author": "ShiYuPro",
+  "publishedAt": "2026-09-09T08:28:00.000Z",
+  "stars": 1,
+  "description": "Stop AI-generated scratch files from piling up. A Codex and Claude Code skill with deletion previews, configurable retention, pinning, and recovery before expiry.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "artifact-management",
+      "claude-code",
+      "codex",
+      "developer-tools",
+      "file-cleanup"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-09T08:49:00Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 4
+}

@@ -1,0 +1,26 @@
+{
+  "id": "a1e3ff5f0d29d7a80928a01f227cfc69bff0f0c7",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://cryptography-langchain-core-mcp-07d652.getvda.ai/",
+  "title": "ai.getvda/encrypted-langchain-token-agent",
+  "author": "ai.getvda",
+  "publishedAt": "2026-09-03T11:40:40.223Z",
+  "stars": 0,
+  "description": "Encrypted LangChain Token Agent",
+  "raw": {
+    "name": "ai.getvda/encrypted-langchain-token-agent",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://cryptography-langchain-core-mcp-07d652.getvda.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-03T11:40:40.223573Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 3
+}

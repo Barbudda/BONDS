@@ -1,0 +1,26 @@
+{
+  "id": "89247b629ca34fc84d329425e21df12a0bf62466",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://streamclipping.ai/mcp",
+  "title": "StreamClipping (ai.streamclipping/streamclipping)",
+  "author": "ai.streamclipping",
+  "publishedAt": "2026-09-03T20:28:22.941Z",
+  "stars": 0,
+  "description": "Clip Twitch, YouTube and Kick VODs, rank moments by viral score and schedule posts.",
+  "raw": {
+    "name": "ai.streamclipping/streamclipping",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://streamclipping.ai/mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-03T20:28:22.941344Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": -1
+}

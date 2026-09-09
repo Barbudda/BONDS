@@ -1,0 +1,26 @@
+{
+  "id": "8aa2cd40c2480090dbe533f8c7c972e1684ebd0e",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://intel.velarion.ai/",
+  "title": "Velarion Company Intelligence (ai.velarion/company-intelligence)",
+  "author": "ai.velarion",
+  "publishedAt": "2026-09-04T21:14:51.221Z",
+  "stars": 0,
+  "description": "Cited exec, director and say-on-pay data for ~3,000 US public companies, 12 industries.",
+  "raw": {
+    "name": "ai.velarion/company-intelligence",
+    "version": "0.2.1",
+    "repository": null,
+    "websiteUrl": "https://intel.velarion.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-04T21:14:51.221256Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": -1
+}

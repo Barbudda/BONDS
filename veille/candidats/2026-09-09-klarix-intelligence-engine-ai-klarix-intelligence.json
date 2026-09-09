@@ -1,0 +1,27 @@
+{
+  "id": "47b7d4bd9a3d86690edaa0915409cfa17cfaa5f6",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://klarix.ai/mcp",
+  "title": "Klarix Intelligence Engine (ai.klarix/intelligence)",
+  "author": "ai.klarix",
+  "publishedAt": "2026-09-04T02:22:45.487Z",
+  "stars": 0,
+  "description": "Cited competitive intelligence: prospect scoring, battlecards, SWOT, and tech-stack teardowns.",
+  "raw": {
+    "name": "ai.klarix/intelligence",
+    "version": "0.1.0",
+    "repository": null,
+    "websiteUrl": "https://klarix.ai/mcp",
+    "remotes": [
+      "streamable-http",
+      "sse"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-04T02:22:45.487396Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": -1
+}

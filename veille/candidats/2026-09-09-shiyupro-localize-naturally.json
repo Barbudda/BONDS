@@ -1,0 +1,30 @@
+{
+  "id": "5b6645aad62c0c8dfa797752760fd1739d01b730",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/ShiYuPro/localize-naturally",
+  "title": "ShiYuPro/localize-naturally",
+  "author": "ShiYuPro",
+  "publishedAt": "2026-09-09T08:28:09.000Z",
+  "stars": 1,
+  "description": "A localization skill for Codex and Claude Code: natural UI wording, printf and ICU validation, terminology consistency, and 12 starter locale profiles.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "codex",
+      "i18n",
+      "localization",
+      "translation"
+    ],
+    "language": "Python",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-09-09T08:28:14Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 5
+}

@@ -1,0 +1,26 @@
+{
+  "id": "341ce6d836323c2b487cf92b3d95c95cd54a64c9",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://hvacbuilder.app/",
+  "title": "HVAC Builder (app.hvacbuilder/hvac-builder)",
+  "author": "app.hvacbuilder",
+  "publishedAt": "2026-09-02T11:07:20.074Z",
+  "stars": 0,
+  "description": "Design, solve and simulate HVAC systems from real components, weather years and buildings.",
+  "raw": {
+    "name": "app.hvacbuilder/hvac-builder",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://hvacbuilder.app",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-02T11:07:20.074486Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 2
+}

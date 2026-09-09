@@ -1,0 +1,26 @@
+{
+  "id": "2d2d8fbe067ec720c69b4a0e833f9e1329be8658",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://kafka-minio-redis-stack-generator.getvda.ai/",
+  "title": "ai.getvda/kafka-minio-redis-stack-generator",
+  "author": "ai.getvda",
+  "publishedAt": "2026-09-03T11:40:06.084Z",
+  "stars": 0,
+  "description": "Kafka + MinIO + Redis Stack Generator",
+  "raw": {
+    "name": "ai.getvda/kafka-minio-redis-stack-generator",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://kafka-minio-redis-stack-generator.getvda.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-03T11:40:06.084562Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": -1
+}

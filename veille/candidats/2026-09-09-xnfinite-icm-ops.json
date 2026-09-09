@@ -1,0 +1,33 @@
+{
+  "id": "915159fa9086517ffa6dc429c51d931458c794a0",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/xnfinite/icm-ops",
+  "title": "xnfinite/icm-ops",
+  "author": "xnfinite",
+  "publishedAt": "2026-09-08T05:00:52.000Z",
+  "stars": 0,
+  "description": "Skills that keep an ICM workspace honest, for Claude Code, Codex, and any Agent Skills harness: a ledger that scores the agent's advice with falsifiers and outcomes, a verifier that checks claimed work before it reports done, and a maintenance run with binding file budgets. MIT, no dependencies.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "claude-code",
+      "claude-code-skill",
+      "claude-code-skills",
+      "claude-skills",
+      "codex",
+      "context-engineering",
+      "icm"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-08T23:42:51Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 5
+}

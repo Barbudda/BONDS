@@ -1,0 +1,26 @@
+{
+  "id": "73b9fe2f8af8408fe3fd6ca8fe2c541c913dbc1f",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://registry.modelcontextprotocol.io/v0/servers/com.0xpi.scholar%2Fstudy-tools",
+  "title": "ScholarNet — Study Plan & Thesis Tools (com.0xpi.scholar/study-tools)",
+  "author": "com.0xpi.scholar",
+  "publishedAt": "2026-09-06T02:06:04.426Z",
+  "stars": 0,
+  "description": "Free AI study tools: generate a personalized study plan or essay thesis statements.",
+  "raw": {
+    "name": "com.0xpi.scholar/study-tools",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": null,
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-06T02:06:04.426062Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": -1
+}

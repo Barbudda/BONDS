@@ -1,0 +1,29 @@
+{
+  "id": "b1fe798ac897cedf9b7a082e60b65aaac546bae0",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/metavolve-labs/lbrain-coding-agents",
+  "title": "LBrain (ai.lbrain/lbrain)",
+  "author": "ai.lbrain",
+  "publishedAt": "2026-09-06T00:53:36.957Z",
+  "stars": 0,
+  "description": "Local-first agent memory. Source, date, bind/abstain. Permanent name: lbrain.ai/claim.html",
+  "raw": {
+    "name": "ai.lbrain/lbrain",
+    "version": "0.1.3",
+    "repository": "https://github.com/metavolve-labs/lbrain-coding-agents",
+    "websiteUrl": "https://lbrain.ai",
+    "remotes": [],
+    "packages": [
+      {
+        "registryType": "pypi",
+        "identifier": "lbrain-coding-agents"
+      }
+    ],
+    "status": "active",
+    "updatedAt": "2026-09-06T00:53:36.95789Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 2
+}

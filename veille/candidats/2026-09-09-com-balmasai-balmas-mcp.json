@@ -1,0 +1,29 @@
+{
+  "id": "a4cb5d208b3f57dc4e59b16a23968eca128a479a",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/YaakovTzedek/balmas-mcp",
+  "title": "com.balmasai/balmas-mcp",
+  "author": "com.balmasai",
+  "publishedAt": "2026-09-03T05:55:47.420Z",
+  "stars": 0,
+  "description": "Agents read cleaned copies of your files: PII replaced with local consistent tokens. Read-only.",
+  "raw": {
+    "name": "com.balmasai/balmas-mcp",
+    "version": "0.3.0",
+    "repository": "https://github.com/YaakovTzedek/balmas-mcp",
+    "websiteUrl": null,
+    "remotes": [],
+    "packages": [
+      {
+        "registryType": "npm",
+        "identifier": "balmas-mcp"
+      }
+    ],
+    "status": "active",
+    "updatedAt": "2026-09-03T05:55:47.420868Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 3
+}

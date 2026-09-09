@@ -1,0 +1,32 @@
+{
+  "id": "60292451d170a98568ab9328ab777c475f0ccef4",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/becky-exists/agent-environment-doctor",
+  "title": "becky-exists/agent-environment-doctor",
+  "author": "becky-exists",
+  "publishedAt": "2026-09-08T11:54:31.000Z",
+  "stars": 1,
+  "description": "Diagnoses the gap between configured state and what AI coding agents actually load at runtime. Read only.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "agent-environment",
+      "ai-agents",
+      "ai-coding",
+      "claude-code",
+      "codex",
+      "developer-tools",
+      "diagnostics",
+      "observability"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-09T09:20:18Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 2
+}

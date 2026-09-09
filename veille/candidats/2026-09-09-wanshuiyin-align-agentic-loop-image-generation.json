@@ -1,0 +1,43 @@
+{
+  "id": "ad1efb905f91c4ee2157caa6719b068cc7736bd5",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/wanshuiyin/ALIGN-Agentic-Loop-Image-GeneratioN",
+  "title": "wanshuiyin/ALIGN-Agentic-Loop-Image-GeneratioN",
+  "author": "wanshuiyin",
+  "publishedAt": "2026-09-05T15:23:52.000Z",
+  "stars": 25,
+  "description": "Agentic loop image generation without diffusion or autoregressive image models. Coding agents draw in p5.js, using iterative refinement and adversarial visual review for high-fidelity art and method figures. Skills for Claude Code and Codex.",
+  "raw": {
+    "topic": "claude-code-skills",
+    "topics": [
+      "adversarial-review",
+      "agent-skills",
+      "agentic-loop",
+      "ai-agents",
+      "aris",
+      "claude-code",
+      "claude-code-skills",
+      "codex",
+      "codex-skills",
+      "creative-coding",
+      "cross-model-review",
+      "generative-art",
+      "image-generation",
+      "mcp",
+      "p5js",
+      "procedural-generation",
+      "scientific-figures",
+      "svg",
+      "visual-feedback"
+    ],
+    "language": "HTML",
+    "license": "MIT",
+    "pushed_at": "2026-09-07T09:43:48Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 7
+}

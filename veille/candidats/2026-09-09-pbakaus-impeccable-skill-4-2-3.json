@@ -1,0 +1,20 @@
+{
+  "id": "5e4997f918af51fa0cd7f976592aaa0dfecb0aef",
+  "source": "atom-feeds",
+  "kind": "skill",
+  "url": "https://github.com/pbakaus/impeccable/releases/tag/skill-v4.2.3",
+  "title": "pbakaus/impeccable — Skill 4.2.3",
+  "author": "pbakaus",
+  "publishedAt": "2026-09-08T19:15:53.000Z",
+  "stars": 0,
+  "description": "Design hooks respect each app. In monorepos, post-edit, before-edit, and Stop checks use the target app's DESIGN.md, with repository fallback and no sibling leakage. Thanks to @tylerjryan for the report and proposed approach. Stop findings distinguish existing debt. When a trustworthy edit baseline",
+  "raw": {
+    "repo": "pbakaus/impeccable",
+    "feed": "releases",
+    "feedUrl": "https://github.com/pbakaus/impeccable/releases.atom",
+    "entryId": "tag:github.com,2008:Repository/1097346685/skill-v4.2.3"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 8
+}

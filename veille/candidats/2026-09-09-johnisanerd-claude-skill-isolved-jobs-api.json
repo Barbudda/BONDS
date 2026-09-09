@@ -1,0 +1,30 @@
+{
+  "id": "9c9e7d6450221aa8744eb82f89b0050a97eea8a6",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/johnisanerd/claude-skill-isolved-jobs-api",
+  "title": "johnisanerd/claude-skill-isolved-jobs-api",
+  "author": "johnisanerd",
+  "publishedAt": "2026-09-08T17:01:49.000Z",
+  "stars": 0,
+  "description": "Scrape isolved and ApplicantPro jobs from any isolvedhire.com career site as structured rows, with a real new-or-changed feed from each posting's lastmod and the description as Markdown.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "apify",
+      "claude-skills",
+      "isolved",
+      "isolved-jobs",
+      "mcp"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-09-08T17:01:53Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 4
+}

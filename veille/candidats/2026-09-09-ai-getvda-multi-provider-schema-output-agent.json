@@ -1,0 +1,26 @@
+{
+  "id": "332a22683618fb93bb41f26ef8426faa2f726408",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://instructor-litellm-6af681.getvda.ai/",
+  "title": "ai.getvda/multi-provider-schema-output-agent",
+  "author": "ai.getvda",
+  "publishedAt": "2026-09-03T11:40:34.576Z",
+  "stars": 0,
+  "description": "Multi-Provider Schema Output Agent",
+  "raw": {
+    "name": "ai.getvda/multi-provider-schema-output-agent",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://instructor-litellm-6af681.getvda.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-03T11:40:34.576941Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 3
+}

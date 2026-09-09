@@ -1,0 +1,26 @@
+{
+  "id": "26017a81294f24f9a825f87a6e7612bb979ac91b",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://registry.modelcontextprotocol.io/v0/servers/com.apyhub%2Fmcp-server-us",
+  "title": "ApyHub Utility Tools (US) (com.apyhub/mcp-server-us)",
+  "author": "com.apyhub",
+  "publishedAt": "2026-09-08T08:03:55.141Z",
+  "stars": 0,
+  "description": "1,500+ ApyHub utility APIs served from the US cluster. Requires a US-generated ApyHub API key.",
+  "raw": {
+    "name": "com.apyhub/mcp-server-us",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": null,
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-08T08:03:55.141158Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 2
+}

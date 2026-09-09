@@ -1,0 +1,31 @@
+{
+  "id": "0d669e9b7c44f44d23185b0bb5e1df1b38c604f3",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/RoscoNL/intodns-mcp-server",
+  "title": "IntoDNS.ai DNS & Email Security Scanner (ai.intodns/scanner)",
+  "author": "ai.intodns",
+  "publishedAt": "2026-09-07T08:02:56.257Z",
+  "stars": 0,
+  "description": "DNS and email security: check SPF, DKIM, DMARC, DNSSEC, DANE and build the records. 45 tools.",
+  "raw": {
+    "name": "ai.intodns/scanner",
+    "version": "1.10.3",
+    "repository": "https://github.com/RoscoNL/intodns-mcp-server",
+    "websiteUrl": "https://intodns.ai/mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [
+      {
+        "registryType": "npm",
+        "identifier": "intodns-mcp"
+      }
+    ],
+    "status": "active",
+    "updatedAt": "2026-09-07T08:02:56.257761Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": -1
+}

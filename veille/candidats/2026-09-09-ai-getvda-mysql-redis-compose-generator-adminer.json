@@ -1,0 +1,26 @@
+{
+  "id": "de309aa2e52df9c7f2d012ef9435528e4062b9ae",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://mysql-redis-compose-generator-adminer.getvda.ai/",
+  "title": "ai.getvda/mysql-redis-compose-generator-adminer",
+  "author": "ai.getvda",
+  "publishedAt": "2026-09-03T11:40:03.690Z",
+  "stars": 0,
+  "description": "MySQL + Redis Compose Generator (Adminer)",
+  "raw": {
+    "name": "ai.getvda/mysql-redis-compose-generator-adminer",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://mysql-redis-compose-generator-adminer.getvda.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-03T11:40:03.690133Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": -1
+}

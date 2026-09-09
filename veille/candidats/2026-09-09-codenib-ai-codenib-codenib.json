@@ -1,0 +1,29 @@
+{
+  "id": "bfee840a73748ad9d8f546be82a7b45ce6138dc6",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/sysevol-ai/CodeNib",
+  "title": "CodeNib (ai.codenib/codenib)",
+  "author": "ai.codenib",
+  "publishedAt": "2026-09-03T23:01:59.986Z",
+  "stars": 0,
+  "description": "Source-linked CodeGraph exploration, ranked search, and static navigation for coding agents.",
+  "raw": {
+    "name": "ai.codenib/codenib",
+    "version": "0.2.3",
+    "repository": "https://github.com/sysevol-ai/CodeNib",
+    "websiteUrl": "https://codenib.ai",
+    "remotes": [],
+    "packages": [
+      {
+        "registryType": "pypi",
+        "identifier": "codenib"
+      }
+    ],
+    "status": "active",
+    "updatedAt": "2026-09-03T23:01:59.98609Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 2
+}

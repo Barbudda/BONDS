@@ -1,0 +1,43 @@
+{
+  "id": "5011ab71ceecdc4fa74faeaa17d7fb45056f0adf",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/dziksu/StructSmith",
+  "title": "dziksu/StructSmith",
+  "author": "dziksu",
+  "publishedAt": "2026-09-04T12:32:58.000Z",
+  "stars": 9,
+  "description": "Local-first, MCP-native tool for modelling software architecture. C4-style semantic model, React Flow editor, SQLite, single container — a self-hosted Structurizr alternative your AI client can edit over MCP.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "architecture-as-code",
+      "architecture-diagrams",
+      "architecture-modeling",
+      "bun",
+      "c4-model",
+      "developer-tools",
+      "diagramming",
+      "local-first",
+      "mcp-server",
+      "model-context-protocol",
+      "open-source",
+      "self-hosted",
+      "software-architecture",
+      "sqlite",
+      "structurizr-alternative",
+      "system-design",
+      "typescript",
+      "visual-editor"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-09T09:28:36Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 5
+}

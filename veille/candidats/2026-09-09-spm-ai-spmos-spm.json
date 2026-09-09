@@ -1,0 +1,26 @@
+{
+  "id": "23c4fb10d22c5ee770f950dd5153d27c8a3a80a1",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://spmos.ai/",
+  "title": "SPM (ai.spmos/spm)",
+  "author": "ai.spmos",
+  "publishedAt": "2026-09-04T02:52:13.123Z",
+  "stars": 0,
+  "description": "Agent memory that refuses to guess: evidence-gated recall, exact-source reads, verifiable deletion.",
+  "raw": {
+    "name": "ai.spmos/spm",
+    "version": "3.0.0",
+    "repository": null,
+    "websiteUrl": "https://spmos.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-04T02:52:13.123117Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 2
+}

@@ -1,0 +1,26 @@
+{
+  "id": "d161249d79a387693f50bbb4c14c3e1265c6fbca",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://admit-coach.com/mcp-server",
+  "title": "Admit Coach — College Search & Costs (com.admit-coach/university-data)",
+  "author": "com.admit-coach",
+  "publishedAt": "2026-09-06T03:54:43.917Z",
+  "stars": 0,
+  "description": "Search US colleges and compare historical admissions, costs and aid using public federal data.",
+  "raw": {
+    "name": "com.admit-coach/university-data",
+    "version": "1.1.0",
+    "repository": null,
+    "websiteUrl": "https://admit-coach.com/mcp-server",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-06T03:54:43.91754Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": -1
+}

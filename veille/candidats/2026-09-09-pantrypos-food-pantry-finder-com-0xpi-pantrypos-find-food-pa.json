@@ -1,0 +1,26 @@
+{
+  "id": "52ecfc77ea08419d9179fbd657a47c054389ad4d",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://registry.modelcontextprotocol.io/v0/servers/com.0xpi.pantrypos%2Ffind-food-pantry",
+  "title": "PantryPOS — Food Pantry Finder (com.0xpi.pantrypos/find-food-pantry)",
+  "author": "com.0xpi.pantrypos",
+  "publishedAt": "2026-09-06T02:24:29.764Z",
+  "stars": 0,
+  "description": "Find a food pantry near a US location (ZIP or City, ST) from ~17,000 pantries. Free.",
+  "raw": {
+    "name": "com.0xpi.pantrypos/find-food-pantry",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": null,
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-06T02:24:29.764801Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": -1
+}

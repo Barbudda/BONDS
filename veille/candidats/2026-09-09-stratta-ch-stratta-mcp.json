@@ -1,0 +1,29 @@
+{
+  "id": "30c6a246a5c80c4356320e01e8c454c3cd5bd683",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/hugogebel-boop/stratta-v2",
+  "title": "Stratta (ch.stratta/mcp)",
+  "author": "ch.stratta",
+  "publishedAt": "2026-09-05T13:50:33.602Z",
+  "stars": 0,
+  "description": "Read the SIA and Eurocode norms your bureau licensed, cited to the section and page.",
+  "raw": {
+    "name": "ch.stratta/mcp",
+    "version": "0.12.1",
+    "repository": "https://github.com/hugogebel-boop/stratta-v2",
+    "websiteUrl": "https://stratta.ch",
+    "remotes": [],
+    "packages": [
+      {
+        "registryType": "npm",
+        "identifier": "@stratta/mcp"
+      }
+    ],
+    "status": "active",
+    "updatedAt": "2026-09-05T13:50:33.602277Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 2
+}

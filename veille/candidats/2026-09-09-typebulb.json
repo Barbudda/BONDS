@@ -1,0 +1,35 @@
+{
+  "id": "93bcb0fa219e353cb7be44aecb47cef50b23fed4",
+  "source": "npm",
+  "kind": "skill",
+  "url": "https://www.npmjs.com/package/typebulb",
+  "title": "typebulb",
+  "author": "typebulb",
+  "publishedAt": "2026-09-08T20:05:55.658Z",
+  "stars": 0,
+  "description": "Typebulb CLI to run single-file markdown apps called bulbs, either as standalone web apps or embedded in agent responses.",
+  "raw": {
+    "version": "0.59.6",
+    "repository": "https://github.com/typebulb/typebulb",
+    "homepage": "https://typebulb.com",
+    "license": "MIT",
+    "keywords": [
+      "bulb",
+      "bulbs",
+      "markdown",
+      "single-file",
+      "tsx",
+      "cli",
+      "agent",
+      "coding-agent",
+      "agent-skill",
+      "claude-code",
+      "llm"
+    ],
+    "downloadsWeekly": 743,
+    "keyword": "agent-skill"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 3
+}

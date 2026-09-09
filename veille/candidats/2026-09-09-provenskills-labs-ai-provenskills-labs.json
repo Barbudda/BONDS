@@ -1,0 +1,26 @@
+{
+  "id": "abc497b7e41ef23d3d1149c1ac657de67cbc7916",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://provenskills.ai/",
+  "title": "ProvenSkills Labs (ai.provenskills/labs)",
+  "author": "ai.provenskills",
+  "publishedAt": "2026-09-07T10:07:33.009Z",
+  "stars": 0,
+  "description": "Agent skills from the ProvenSkills Labs store, delivered with updates over one connector.",
+  "raw": {
+    "name": "ai.provenskills/labs",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://provenskills.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-07T10:07:33.009177Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 3
+}

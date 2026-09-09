@@ -1,0 +1,29 @@
+{
+  "id": "93e842935b237b95792d225a77b9f6473a3e7916",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/LiberiFatali/likec4-discover",
+  "title": "LiberiFatali/likec4-discover",
+  "author": "LiberiFatali",
+  "publishedAt": "2026-09-09T09:03:55.000Z",
+  "stars": 0,
+  "description": "Portable Agent Skill: scan TypeScript/JavaScript or Python repos into validated LikeC4 architecture models",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "architecture-as-code",
+      "c4-model",
+      "likec4",
+      "software-architecture"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-09T09:12:13Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 4
+}

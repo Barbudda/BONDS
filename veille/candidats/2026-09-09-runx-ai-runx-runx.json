@@ -1,0 +1,26 @@
+{
+  "id": "89e760d942114dbdacf44b92cdff1ca133c7afed",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/runxhq/runx",
+  "title": "runx (ai.runx/runx)",
+  "author": "ai.runx",
+  "publishedAt": "2026-09-07T04:29:13.690Z",
+  "stars": 0,
+  "description": "The governed runtime for agent skills. Search the catalog and inspect a skill before running it.",
+  "raw": {
+    "name": "ai.runx/runx",
+    "version": "1.0.0",
+    "repository": "https://github.com/runxhq/runx",
+    "websiteUrl": "https://runx.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-07T04:29:13.690099Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 4
+}

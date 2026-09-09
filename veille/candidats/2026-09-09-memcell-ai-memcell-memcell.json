@@ -1,0 +1,32 @@
+{
+  "id": "f769fa56f06a4cd5ecfbfb5dc1e1918750e5c4fc",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/memcell-ai/cli",
+  "title": "MemCell (ai.memcell/memcell)",
+  "author": "ai.memcell",
+  "publishedAt": "2026-09-08T05:32:35.334Z",
+  "stars": 0,
+  "description": "Living memory for AI coding agents: recall before acting, report outcomes so confidence is earned.",
+  "raw": {
+    "name": "ai.memcell/memcell",
+    "version": "0.8.0",
+    "repository": "https://github.com/memcell-ai/cli",
+    "websiteUrl": "https://memcell.ai",
+    "remotes": [
+      "streamable-http",
+      "streamable-http"
+    ],
+    "packages": [
+      {
+        "registryType": "npm",
+        "identifier": "memcell"
+      }
+    ],
+    "status": "active",
+    "updatedAt": "2026-09-08T05:32:35.33401Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 2
+}

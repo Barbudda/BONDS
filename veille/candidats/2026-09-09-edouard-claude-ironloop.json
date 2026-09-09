@@ -1,0 +1,39 @@
+{
+  "id": "f27ffc1f9f5e3f068f5830c5a7766c258a9a780e",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/edouard-claude/ironloop",
+  "title": "edouard-claude/ironloop",
+  "author": "edouard-claude",
+  "publishedAt": "2026-09-08T02:32:45.000Z",
+  "stars": 6,
+  "description": "Verification-first AI-assisted development harness. 5 layers from spec to pentest.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai",
+      "brownfield",
+      "chaos-engineering",
+      "claude-code",
+      "cursor",
+      "greenfield",
+      "pentest",
+      "rust",
+      "simulation",
+      "skills-sh",
+      "software-engineering",
+      "tdd",
+      "verification",
+      "vibe-coding"
+    ],
+    "language": "Shell",
+    "license": "MIT",
+    "pushed_at": "2026-09-09T07:05:43Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 3
+}

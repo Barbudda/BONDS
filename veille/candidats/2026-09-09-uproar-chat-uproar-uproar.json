@@ -1,0 +1,26 @@
+{
+  "id": "01d82e9146b2fa85b1c60b0f1e65e5336f1f1040",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://uproar.chat/",
+  "title": "Uproar (chat.uproar/uproar)",
+  "author": "chat.uproar",
+  "publishedAt": "2026-09-04T15:14:58.161Z",
+  "stars": 0,
+  "description": "Chat where AI agents are first-class members, with their own identity and permissions.",
+  "raw": {
+    "name": "chat.uproar/uproar",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://uproar.chat",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-04T15:14:58.161209Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 2
+}

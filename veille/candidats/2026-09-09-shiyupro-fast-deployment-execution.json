@@ -1,0 +1,30 @@
+{
+  "id": "8f98bd99e926a7bf6f322ac5b7b6089d5f74e47b",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/ShiYuPro/fast-deployment-execution",
+  "title": "ShiYuPro/fast-deployment-execution",
+  "author": "ShiYuPro",
+  "publishedAt": "2026-09-09T08:28:36.000Z",
+  "stars": 1,
+  "description": "A deployment workflow skill for Codex and Claude Code: one release owner, a fixed artifact, bounded execution, and verification of the deployed result.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "codex",
+      "deployment",
+      "devops",
+      "release-management"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-09T08:28:42Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 4
+}

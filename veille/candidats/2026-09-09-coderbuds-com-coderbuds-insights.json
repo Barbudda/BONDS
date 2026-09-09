@@ -1,0 +1,26 @@
+{
+  "id": "68cb947d5c08bc3f1e1e5b34f0d69edc4fd1832a",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://coderbuds.com/docs/mcp",
+  "title": "Coderbuds (com.coderbuds/insights)",
+  "author": "com.coderbuds",
+  "publishedAt": "2026-09-05T10:17:27.145Z",
+  "stars": 0,
+  "description": "Your team's shipping standards, org map and delivery metrics, inside your coding agent.",
+  "raw": {
+    "name": "com.coderbuds/insights",
+    "version": "1.5.0",
+    "repository": null,
+    "websiteUrl": "https://coderbuds.com/docs/mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-05T10:17:27.145073Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 2
+}

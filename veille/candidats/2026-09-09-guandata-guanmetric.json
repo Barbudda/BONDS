@@ -1,0 +1,28 @@
+{
+  "id": "1c4ef4709d2b10129d425e43f21f0387c7dea1fc",
+  "source": "npm",
+  "kind": "skill",
+  "url": "https://www.npmjs.com/package/@guandata/guanmetric",
+  "title": "@guandata/guanmetric",
+  "author": "lemon2zhao",
+  "publishedAt": "2026-09-03T02:38:08.825Z",
+  "stars": 0,
+  "description": "观远 BI 指标写操作工具 - 指标创建编辑删除、指标目录、公共维度、Excel 标准化",
+  "raw": {
+    "version": "0.1.13",
+    "repository": null,
+    "homepage": null,
+    "license": "SEE LICENSE IN LICENSE",
+    "keywords": [
+      "guandata",
+      "metric",
+      "cli",
+      "agent-skill"
+    ],
+    "downloadsWeekly": 838,
+    "keyword": "agent-skill"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 2
+}

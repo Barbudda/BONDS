@@ -1,0 +1,26 @@
+{
+  "id": "25fdd8ff596f373b2700bb4e172aa0bff022fa53",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://registry.modelcontextprotocol.io/v0/servers/co.pipeboard%2Ftiktok-ads-mcp",
+  "title": "co.pipeboard/tiktok-ads-mcp",
+  "author": "co.pipeboard",
+  "publishedAt": "2026-09-07T23:11:04.524Z",
+  "stars": 0,
+  "description": "TikTok Ads automation with AI: analyze performance, manage campaigns, optimize creatives.",
+  "raw": {
+    "name": "co.pipeboard/tiktok-ads-mcp",
+    "version": "1.0.64",
+    "repository": null,
+    "websiteUrl": null,
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-07T23:11:04.52427Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 2
+}

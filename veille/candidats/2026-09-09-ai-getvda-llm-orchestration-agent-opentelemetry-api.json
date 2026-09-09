@@ -1,0 +1,26 @@
+{
+  "id": "0b1f76c57b0d58668bae06c86180a186587ee53c",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://llm-orchestration-agent-opentelemetry-api.getvda.ai/",
+  "title": "ai.getvda/llm-orchestration-agent-opentelemetry-api",
+  "author": "ai.getvda",
+  "publishedAt": "2026-09-03T11:40:27.514Z",
+  "stars": 0,
+  "description": "LLM Orchestration Agent (Opentelemetry Api)",
+  "raw": {
+    "name": "ai.getvda/llm-orchestration-agent-opentelemetry-api",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://llm-orchestration-agent-opentelemetry-api.getvda.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-03T11:40:27.514021Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 3
+}

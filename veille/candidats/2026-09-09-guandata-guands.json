@@ -1,0 +1,29 @@
+{
+  "id": "b65f6c49de500f6c8330563821493b6ca2598849",
+  "source": "npm",
+  "kind": "skill",
+  "url": "https://www.npmjs.com/package/@guandata/guands",
+  "title": "@guandata/guands",
+  "author": "lemon2zhao",
+  "publishedAt": "2026-09-03T02:34:55.269Z",
+  "stars": 0,
+  "description": "观远 BI 数据源/数据集管理工具 - 连接账号、数据集创建/配置/刷新、增量设置、定时更新",
+  "raw": {
+    "version": "0.1.31",
+    "repository": null,
+    "homepage": null,
+    "license": "SEE LICENSE IN LICENSE",
+    "keywords": [
+      "guandata",
+      "datasource",
+      "dataset",
+      "cli",
+      "agent-skill"
+    ],
+    "downloadsWeekly": 913,
+    "keyword": "agent-skill"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 2
+}

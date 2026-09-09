@@ -1,0 +1,29 @@
+{
+  "id": "5defac9b4e5383c440dd4e6bea4731398a0639b8",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/MarkAC007/mcp-server-scf",
+  "title": "app.scfcontrolsplatform/mcp-server-scf",
+  "author": "app.scfcontrolsplatform",
+  "publishedAt": "2026-09-07T10:39:01.149Z",
+  "stars": 0,
+  "description": "MCP server for the SCF Controls Platform — 128 tools for controls, evidence, risk, and TPRM.",
+  "raw": {
+    "name": "app.scfcontrolsplatform/mcp-server-scf",
+    "version": "3.0.0",
+    "repository": "https://github.com/MarkAC007/mcp-server-scf",
+    "websiteUrl": "https://scfcontrolsplatform.com",
+    "remotes": [],
+    "packages": [
+      {
+        "registryType": "npm",
+        "identifier": "mcp-server-scf"
+      }
+    ],
+    "status": "active",
+    "updatedAt": "2026-09-07T10:39:01.149289Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 3
+}

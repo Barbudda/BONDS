@@ -1,0 +1,30 @@
+{
+  "id": "291f2df2d6b16f341776487280bd6433708d0a04",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/sl251/e2b-sandbox-skill",
+  "title": "sl251/e2b-sandbox-skill",
+  "author": "sl251",
+  "publishedAt": "2026-09-09T09:04:48.000Z",
+  "stars": 0,
+  "description": "通用 E2B 云沙箱 Agent Skill：支持状态复用、Python/Shell 执行、文件传输、生命周期管理和 JSON 输出",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "codex",
+      "e2b",
+      "python",
+      "sandbox"
+    ],
+    "language": "Python",
+    "license": "AGPL-3.0",
+    "pushed_at": "2026-09-09T09:10:41Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 5
+}

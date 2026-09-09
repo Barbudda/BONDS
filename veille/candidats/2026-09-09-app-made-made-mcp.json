@@ -1,0 +1,26 @@
+{
+  "id": "d063896e1ddc16fa7e3da82ee2fb2d106e4216c4",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/xekor/made-mcp",
+  "title": "app.made/made-mcp",
+  "author": "app.made",
+  "publishedAt": "2026-09-03T23:36:30.859Z",
+  "stars": 0,
+  "description": "Generate and edit images and video with MADE: model catalog with transparent per-job pricing.",
+  "raw": {
+    "name": "app.made/made-mcp",
+    "version": "0.3.0",
+    "repository": "https://github.com/xekor/made-mcp",
+    "websiteUrl": "https://www.made.app/mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-03T23:36:30.859698Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 4
+}

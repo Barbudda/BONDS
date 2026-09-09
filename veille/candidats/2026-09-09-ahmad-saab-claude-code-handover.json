@@ -1,0 +1,31 @@
+{
+  "id": "c24e0273eb1f28d3088190ba9858304d7c7f362a",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/ahmad-saab/claude-code-handover",
+  "title": "ahmad-saab/claude-code-handover",
+  "author": "ahmad-saab",
+  "publishedAt": "2026-09-03T11:43:01.000Z",
+  "stars": 0,
+  "description": "Turn Claude Code .jsonl session transcripts into a small greppable handover pack, so an agent can /clear instead of /compact and pull back only the history it needs.",
+  "raw": {
+    "topic": "claude-code-skills",
+    "topics": [
+      "ai-agents",
+      "anthropic-claude",
+      "claude-code",
+      "claude-code-skills",
+      "context-management",
+      "developer-tools",
+      "python"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-03T11:50:14Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 5
+}

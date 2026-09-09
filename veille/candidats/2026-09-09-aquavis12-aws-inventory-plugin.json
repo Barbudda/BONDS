@@ -1,0 +1,30 @@
+{
+  "id": "60717676ebdb6b477319fbeef7650e6f72b6c1b5",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/aquavis12/aws-inventory-plugin",
+  "title": "aquavis12/aws-inventory-plugin",
+  "author": "aquavis12",
+  "publishedAt": "2026-09-03T04:24:20.000Z",
+  "stars": 1,
+  "description": "A Claude Code plugin that scans your AWS account and generates a comprehensive infrastructure inventory as a formatted Excel workbook — one sheet per service category.",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "aws",
+      "claude-code-plugin",
+      "claude-plugin",
+      "claude-skills",
+      "inventory-management",
+      "kiro"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-03T04:45:48Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 5
+}

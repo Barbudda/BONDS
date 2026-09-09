@@ -1,0 +1,26 @@
+{
+  "id": "93a3566f80da32d2ba8610112ae1e8e2fadefa5b",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/boy-373/hot-trending-mcp",
+  "title": "China Hot Trending MCP (cn.pianam.mcp/hot-trending-mcp)",
+  "author": "cn.pianam.mcp",
+  "publishedAt": "2026-09-03T00:22:44.354Z",
+  "stars": 0,
+  "description": "MCP server aggregating hot-search boards from 8 Chinese platforms (Weibo, Zhihu, Bilibili, Douyin).",
+  "raw": {
+    "name": "cn.pianam.mcp/hot-trending-mcp",
+    "version": "1.0.0",
+    "repository": "https://github.com/boy-373/hot-trending-mcp",
+    "websiteUrl": null,
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-03T00:22:44.354596Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 4
+}

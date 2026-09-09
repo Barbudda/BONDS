@@ -1,0 +1,31 @@
+{
+  "id": "24028c211ee08130fcfe2fcd9013bff2f35a9983",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/InstantStudioAI/instantclips-mcp",
+  "title": "InstantClips (ai.instantclips/instantclips)",
+  "author": "ai.instantclips",
+  "publishedAt": "2026-09-09T05:44:46.463Z",
+  "stars": 0,
+  "description": "Create branded vertical video ads from ecommerce product URLs or product photos.",
+  "raw": {
+    "name": "ai.instantclips/instantclips",
+    "version": "1.3.0",
+    "repository": "https://github.com/InstantStudioAI/instantclips-mcp",
+    "websiteUrl": "https://instantclips.ai/automate/",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [
+      {
+        "registryType": "npm",
+        "identifier": "instantclips-mcp"
+      }
+    ],
+    "status": "active",
+    "updatedAt": "2026-09-09T05:44:46.463594Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 2
+}

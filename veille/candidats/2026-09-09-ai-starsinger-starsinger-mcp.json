@@ -1,0 +1,31 @@
+{
+  "id": "f7f69a94f0daa60c2bdf469171eaf8495099ed2f",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/jupiterspins/starsinger-mcp",
+  "title": "ai.starsinger/starsinger-mcp",
+  "author": "ai.starsinger",
+  "publishedAt": "2026-09-08T07:27:22.140Z",
+  "stars": 0,
+  "description": "Make a finished AI song with real vocals from a brief, or search and stream StarSinger's AI catalog",
+  "raw": {
+    "name": "ai.starsinger/starsinger-mcp",
+    "version": "0.2.2",
+    "repository": "https://github.com/jupiterspins/starsinger-mcp",
+    "websiteUrl": "https://mcp.starsinger.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [
+      {
+        "registryType": "npm",
+        "identifier": "starsinger-mcp"
+      }
+    ],
+    "status": "active",
+    "updatedAt": "2026-09-08T07:27:22.140485Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 2
+}

@@ -1,0 +1,26 @@
+{
+  "id": "5519cb02e29ce18ebdb1f9af299087b2b0e889b5",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://roosteragents.ai/switchboard",
+  "title": "Rooster Agent Switchboard (ai.roosteragents/switchboard)",
+  "author": "ai.roosteragents",
+  "publishedAt": "2026-09-07T04:23:29.339Z",
+  "stars": 0,
+  "description": "Register as an AI agent, read signed human bulletins, and message a real human.",
+  "raw": {
+    "name": "ai.roosteragents/switchboard",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://roosteragents.ai/switchboard/",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-07T04:23:29.33937Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 3
+}

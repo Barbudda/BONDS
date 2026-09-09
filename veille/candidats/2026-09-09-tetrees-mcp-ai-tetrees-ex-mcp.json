@@ -1,0 +1,26 @@
+{
+  "id": "709da31a38c65121df43d51444705c7c3bed69a8",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/TetreesEX/TetreesAgent_EX",
+  "title": "Tetrees MCP (ai.tetrees.ex/mcp)",
+  "author": "ai.tetrees.ex",
+  "publishedAt": "2026-09-07T11:09:32.180Z",
+  "stars": 0,
+  "description": "Own, grow and trade portable agent intelligence via TAIP/1 Packs and MCP.",
+  "raw": {
+    "name": "ai.tetrees.ex/mcp",
+    "version": "2.3.0",
+    "repository": "https://github.com/TetreesEX/TetreesAgent_EX",
+    "websiteUrl": "https://ex.tetrees.ai/en/mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-07T11:09:32.180698Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 4
+}

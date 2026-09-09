@@ -1,0 +1,26 @@
+{
+  "id": "2dce58bd89d01f80d3d4e24933d675a21f7e0fb5",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://rabbitmq-redis-stack-generator.getvda.ai/",
+  "title": "ai.getvda/rabbitmq-redis-stack-generator",
+  "author": "ai.getvda",
+  "publishedAt": "2026-09-03T11:40:09.782Z",
+  "stars": 0,
+  "description": "RabbitMQ + Redis Stack Generator",
+  "raw": {
+    "name": "ai.getvda/rabbitmq-redis-stack-generator",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://rabbitmq-redis-stack-generator.getvda.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-03T11:40:09.782665Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": -1
+}

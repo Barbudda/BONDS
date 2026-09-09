@@ -1,0 +1,26 @@
+{
+  "id": "07708d09198b9c0019db10649e9efbc319dfa363",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://structured-output-agent-89bcb0.getvda.ai/",
+  "title": "ai.getvda/claude-schema-output-agent",
+  "author": "ai.getvda",
+  "publishedAt": "2026-09-03T11:40:34.147Z",
+  "stars": 0,
+  "description": "Claude Schema Output Agent",
+  "raw": {
+    "name": "ai.getvda/claude-schema-output-agent",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://structured-output-agent-89bcb0.getvda.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-03T11:40:34.147129Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 3
+}

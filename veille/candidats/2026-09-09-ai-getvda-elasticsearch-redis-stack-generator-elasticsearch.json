@@ -1,0 +1,26 @@
+{
+  "id": "df8dd8f15cb1bc4b53108a6480243016a8a9114f",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://elasticsearch-redis-stack-generator-elasticsea-588e3e.getvda.ai/",
+  "title": "ai.getvda/elasticsearch-redis-stack-generator-elasticsearch-elasticsearch",
+  "author": "ai.getvda",
+  "publishedAt": "2026-09-03T11:40:20.926Z",
+  "stars": 0,
+  "description": "Elasticsearch + Redis Stack Generator (Official Image)",
+  "raw": {
+    "name": "ai.getvda/elasticsearch-redis-stack-generator-elasticsearch-elasticsearch",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://elasticsearch-redis-stack-generator-elasticsea-588e3e.getvda.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-03T11:40:20.926819Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 2
+}

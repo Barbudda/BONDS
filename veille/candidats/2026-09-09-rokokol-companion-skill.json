@@ -1,0 +1,43 @@
+{
+  "id": "579691c398089b08d24662916cec1a02f3d735ca",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/rokokol/companion-skill",
+  "title": "rokokol/companion-skill",
+  "author": "rokokol",
+  "publishedAt": "2026-09-08T20:36:54.000Z",
+  "stars": 0,
+  "description": "Who we are, as opposed to what to do: a template for keeping an assistant's persona and dossiers out of the always-loaded rules",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-assistant",
+      "ai-companion",
+      "anthropic",
+      "bash",
+      "character",
+      "claude",
+      "claude-code",
+      "claude-skills",
+      "context-engineering",
+      "memory",
+      "persona",
+      "personalization",
+      "prompt-engineering",
+      "skill",
+      "skill-md",
+      "skills",
+      "skills-sh",
+      "template"
+    ],
+    "language": "Shell",
+    "license": "MIT",
+    "pushed_at": "2026-09-08T21:01:06Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 3
+}

@@ -1,0 +1,28 @@
+{
+  "id": "d63a5bde9fbfd4661ad5e8dc5cb7e0af7e3abde4",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/monta-app/claude-plugin-monta",
+  "title": "monta-app/claude-plugin-monta",
+  "author": "monta-app",
+  "publishedAt": "2026-09-07T11:53:50.000Z",
+  "stars": 0,
+  "description": "Monta plugin for Claude Code and Cowork: operate EV charging infrastructure through the Monta API",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "claude-plugin",
+      "ev-charging",
+      "mcp",
+      "monta"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-09-08T07:19:52Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 5
+}

@@ -1,0 +1,31 @@
+{
+  "id": "90ed71c6718187ae23a3910fd5907de45c2789b9",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://makerportal.ai/lab",
+  "title": "MakerPortal compute (ai.makerportal/compute)",
+  "author": "ai.makerportal",
+  "publishedAt": "2026-09-04T23:30:52.499Z",
+  "stars": 0,
+  "description": "Deterministic engineering solvers: biquad filter design, room eigenmodes, LLM VRAM fit.",
+  "raw": {
+    "name": "ai.makerportal/compute",
+    "version": "0.1.1",
+    "repository": null,
+    "websiteUrl": "https://makerportal.ai/lab",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [
+      {
+        "registryType": "npm",
+        "identifier": "@makerportal/mcp"
+      }
+    ],
+    "status": "active",
+    "updatedAt": "2026-09-04T23:30:52.499931Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 2
+}

@@ -1,0 +1,31 @@
+{
+  "id": "4fe856c06ae83581d5213072fb066daae80f5ddc",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/isshiki-works/exploratory-math-research",
+  "title": "isshiki-works/exploratory-math-research",
+  "author": "isshiki-works",
+  "publishedAt": "2026-09-09T01:18:23.000Z",
+  "stars": 1,
+  "description": "Experimental agent skill for open mathematical research: preserve goals, reconsider constraints, and reduce premature abandonment, goal drift, and handoff loss. 中文 / English / 日本語.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "claude-skills",
+      "codex",
+      "mathematics",
+      "open-problems",
+      "prompt-engineering",
+      "research"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-09-09T02:01:32Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 4
+}

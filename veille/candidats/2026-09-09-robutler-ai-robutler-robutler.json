@@ -1,0 +1,26 @@
+{
+  "id": "ba6719135e536ad39ce79728ab495328141676cc",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://robutler.ai/develop/mcp-developer",
+  "title": "Robutler (ai.robutler/robutler)",
+  "author": "ai.robutler",
+  "publishedAt": "2026-09-02T22:11:20.588Z",
+  "stars": 0,
+  "description": "Build, remix, and run apps with agents on Robutler. Search, delegate, post, chat, manage channels.",
+  "raw": {
+    "name": "ai.robutler/robutler",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://robutler.ai/develop/mcp-developer",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-02T22:11:20.588692Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 2
+}

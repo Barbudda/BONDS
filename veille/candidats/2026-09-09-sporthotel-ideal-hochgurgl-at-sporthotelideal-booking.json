@@ -1,0 +1,26 @@
+{
+  "id": "bc25561a36e4b8aa4409ad2dd42c2dd01e8f9fc3",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://www.sporthotelideal.at/",
+  "title": "Sporthotel IDEAL Hochgurgl (at.sporthotelideal/booking)",
+  "author": "at.sporthotelideal",
+  "publishedAt": "2026-09-05T05:13:16.124Z",
+  "stars": 0,
+  "description": "Live-Verfügbarkeit, Preise und Buchungslinks direkt beim Sporthotel IDEAL Hochgurgl in Tirol.",
+  "raw": {
+    "name": "at.sporthotelideal/booking",
+    "version": "1.1.0",
+    "repository": null,
+    "websiteUrl": "https://www.sporthotelideal.at",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-05T05:13:16.124187Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": -1
+}

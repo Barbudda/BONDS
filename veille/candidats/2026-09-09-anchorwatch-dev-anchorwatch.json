@@ -1,0 +1,31 @@
+{
+  "id": "95f439e9a30ed3e29e9ed76c0f0b3796acd1203a",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/anchorwatch-dev/anchorwatch",
+  "title": "anchorwatch-dev/anchorwatch",
+  "author": "anchorwatch-dev",
+  "publishedAt": "2026-09-06T20:37:52.000Z",
+  "stars": 0,
+  "description": "Guardrails for Claude Code: blocks destructive commands, protects secrets, scans for leaked credentials.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "ai-agents",
+      "claude-code",
+      "claude-code-plugin",
+      "developer-tools",
+      "guardrails",
+      "hooks",
+      "security"
+    ],
+    "language": "Shell",
+    "license": "MIT",
+    "pushed_at": "2026-09-09T09:02:02Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 1
+}

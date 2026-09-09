@@ -10,7 +10,7 @@
 export const id = "github-search";
 export const label_fr = "GitHub — dépôts récents par topic (API publique)";
 /** Premier passage plafonné à 14 jours : au-delà, la recherche renvoie trop de bruit. */
-export const firstRunDays = 14;
+export const firstRunDays = 7;
 
 /** topic GitHub -> kind BONDS */
 export const TOPICS = {

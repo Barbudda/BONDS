@@ -1,0 +1,26 @@
+{
+  "id": "cf736a90f20d504502e3d43323803f0ada9d6c14",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/boy-373/ip-location-mcp",
+  "title": "IP Location MCP (cn.pianam.mcp/ip-location-mcp)",
+  "author": "cn.pianam.mcp",
+  "publishedAt": "2026-09-03T00:22:49.353Z",
+  "stars": 0,
+  "description": "MCP server for IPv4 geolocation with Chinese output: country/region/city, ISP and ASN.",
+  "raw": {
+    "name": "cn.pianam.mcp/ip-location-mcp",
+    "version": "1.0.0",
+    "repository": "https://github.com/boy-373/ip-location-mcp",
+    "websiteUrl": null,
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-03T00:22:49.353111Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 4
+}

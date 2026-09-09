@@ -1,0 +1,26 @@
+{
+  "id": "050facb13b725282a7f9d9778f71ae4cf3d9bc69",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/mikepiechota/pandough",
+  "title": "Pandough (app.pandough/mcp)",
+  "author": "app.pandough",
+  "publishedAt": "2026-09-03T04:46:04.190Z",
+  "stars": 0,
+  "description": "Flour-first dough plans: yeast, hydration, schedule from flour you own. No API key for plan tools.",
+  "raw": {
+    "name": "app.pandough/mcp",
+    "version": "1.0.0",
+    "repository": "https://github.com/mikepiechota/pandough",
+    "websiteUrl": "https://pandough.app/connect",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-03T04:46:04.190139Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 2
+}

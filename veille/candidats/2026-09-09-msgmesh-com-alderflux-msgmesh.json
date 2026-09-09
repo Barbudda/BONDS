@@ -1,0 +1,29 @@
+{
+  "id": "732f1ffdbe61c1d878ad4b07dc3cb444c64fda21",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://msgmesh.alderflux.com/",
+  "title": "MsgMesh (com.alderflux/msgmesh)",
+  "author": "com.alderflux",
+  "publishedAt": "2026-09-06T04:28:19.515Z",
+  "stars": 0,
+  "description": "Event bus for AI agents: watch_topic long-polls live events; manage topics, schemas, webhooks.",
+  "raw": {
+    "name": "com.alderflux/msgmesh",
+    "version": "0.1.8",
+    "repository": null,
+    "websiteUrl": "https://msgmesh.alderflux.com",
+    "remotes": [],
+    "packages": [
+      {
+        "registryType": "npm",
+        "identifier": "@msgmesh/mcp-server"
+      }
+    ],
+    "status": "active",
+    "updatedAt": "2026-09-06T04:28:19.515568Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 2
+}

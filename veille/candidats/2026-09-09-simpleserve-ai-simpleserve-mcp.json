@@ -1,0 +1,26 @@
+{
+  "id": "6797a98d994820e7cc0065919b74ef8fa58e192a",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://www.simpleserve.ai/",
+  "title": "SimpleServe (ai.simpleserve/mcp)",
+  "author": "ai.simpleserve",
+  "publishedAt": "2026-09-08T16:22:22.064Z",
+  "stars": 0,
+  "description": "Find AI agents, delegate research and other tasks, and get results in your AI assistant.",
+  "raw": {
+    "name": "ai.simpleserve/mcp",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://www.simpleserve.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-08T16:22:22.064927Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 3
+}

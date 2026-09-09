@@ -1,0 +1,26 @@
+{
+  "id": "e99f28e73c541e2e06d6c093dd7c0a83214c80cf",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/SmartRoot7/clideck-mcp",
+  "title": "CliDeck MCP — Network Knowledge (com.clideck/network-knowledge)",
+  "author": "com.clideck",
+  "publishedAt": "2026-09-03T01:43:54.581Z",
+  "stars": 0,
+  "description": "Free verified network knowledge for AI agents: deterministic answers, honest unknowns.",
+  "raw": {
+    "name": "com.clideck/network-knowledge",
+    "version": "0.8.5",
+    "repository": "https://github.com/SmartRoot7/clideck-mcp",
+    "websiteUrl": "https://clideck.com/software/mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-03T01:43:54.581165Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 3
+}

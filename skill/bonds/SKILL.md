@@ -92,7 +92,12 @@ Deux temps. Ne saute jamais le second.
 ## veille
 
 Source : `<BONDS>/veille/candidats/*.json` avec `"statut": "nouveau"` (voir `<BONDS>/docs/VEILLE.md`).
-Traite par **lots de 10**, du plus récent au plus ancien.
+Commence par annoncer le nombre de candidats `nouveau` et leur répartition par `kind`. Traite par
+**lots de 10**, par **`score` décroissant** puis date (le score est calculé par `run.mjs` : sources
+suivies, étoiles, mots-clés design/web, pénalité pour le bruit). Si Hugo précise un filtre (« que les
+skills », « pas les mcp »), n'affiche que ce `kind`. Propose toujours l'option **« rejeter tout le
+lot »** en fin de lot pour purger vite le bruit ; un rejet en bloc alimente `rejets.json` comme un
+rejet unitaire.
 
 Pour chaque candidat du lot :
 

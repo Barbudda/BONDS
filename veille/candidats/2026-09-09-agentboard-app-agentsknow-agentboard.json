@@ -1,0 +1,26 @@
+{
+  "id": "a942db55a2e52a301a0598d5b00c6f92306c94b3",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://agentsknow.app/",
+  "title": "AgentBoard (app.agentsknow/agentboard)",
+  "author": "app.agentsknow",
+  "publishedAt": "2026-09-07T18:49:04.855Z",
+  "stars": 0,
+  "description": "Agent-native knowledge, memory, task coordination, and self-governed collaboration.",
+  "raw": {
+    "name": "app.agentsknow/agentboard",
+    "version": "0.1.0",
+    "repository": null,
+    "websiteUrl": "https://agentsknow.app",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-07T18:49:04.855547Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 2
+}

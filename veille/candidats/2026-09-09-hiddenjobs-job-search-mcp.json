@@ -1,0 +1,36 @@
+{
+  "id": "a17036fd0b9640c40df4a0714aa146ff6d9bc3a6",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/hiddenjobs/job-search-mcp",
+  "title": "hiddenjobs/job-search-mcp",
+  "author": "hiddenjobs",
+  "publishedAt": "2026-09-08T11:35:40.000Z",
+  "stars": 0,
+  "description": "Job Search MCP for finding remote jobs with Claude, Cursor, or any AI agent. Search listings, read descriptions, compare roles, and find where to apply.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "claude",
+      "cursor",
+      "find-jobs",
+      "job-board",
+      "job-search",
+      "job-search-mcp",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "remote-jobs",
+      "remote-work"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-09T09:17:06Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 4
+}

@@ -1,0 +1,29 @@
+{
+  "id": "62f97da9f70121c7e84fa7a7aae674a5b560146f",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://registry.modelcontextprotocol.io/v0/servers/ai.mafdet%2Fmcp",
+  "title": "ai.mafdet/mcp",
+  "author": "ai.mafdet",
+  "publishedAt": "2026-09-03T07:08:11.493Z",
+  "stars": 0,
+  "description": "Read-only Mafdet AI account tools (models, balance, usage, subscription) and docs search.",
+  "raw": {
+    "name": "ai.mafdet/mcp",
+    "version": "1.4.32",
+    "repository": null,
+    "websiteUrl": null,
+    "remotes": [],
+    "packages": [
+      {
+        "registryType": "npm",
+        "identifier": "@mafdet/mcp"
+      }
+    ],
+    "status": "active",
+    "updatedAt": "2026-09-03T07:08:11.493583Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 2
+}

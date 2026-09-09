@@ -1,0 +1,29 @@
+{
+  "id": "b72a1055bba87a79759fca4956096c50ea9c853e",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Yukirave/buscar-skills",
+  "title": "Yukirave/buscar-skills",
+  "author": "Yukirave",
+  "publishedAt": "2026-09-08T23:45:19.000Z",
+  "stars": 0,
+  "description": "Agent skill that audits other agent skills by reading their SKILL.md instead of trusting star counts or top-skills rankings. Skill content in Spanish.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "claude-code",
+      "claude-skills",
+      "skill-discovery"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-09-09T01:31:39Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 5
+}

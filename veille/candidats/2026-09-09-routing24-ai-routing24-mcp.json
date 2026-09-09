@@ -1,0 +1,26 @@
+{
+  "id": "9672b9295dd31c11ce4e20fda9f4d4ae0ccdf8f8",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://routing24.com/",
+  "title": "Routing24 (ai.routing24/mcp)",
+  "author": "ai.routing24",
+  "publishedAt": "2026-09-02T10:28:39.074Z",
+  "stars": 0,
+  "description": "Route optimization for delivery fleets: plan, edit, and re-optimize multi-stop routes by prompt.",
+  "raw": {
+    "name": "ai.routing24/mcp",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://routing24.com",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-02T10:28:39.07489Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 2
+}

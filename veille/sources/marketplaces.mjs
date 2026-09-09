@@ -1,7 +1,7 @@
 // Collecteur : marketplaces de plugins Claude Code (fichier .claude-plugin/marketplace.json brut sur
 // GitHub, sans clé). On compare la liste des noms de plugins à celle mémorisée dans state.plugins ;
-// les nouveaux deviennent des candidats de kind « plugin ». Au premier passage, tous les plugins
-// sont proposés (quelques dizaines, sélection de qualité).
+// les nouveaux deviennent des candidats de kind « plugin ». Au premier passage, la base est
+// mémorisée sans rien émettre (des milliers de plugins) ; seuls les ajouts suivants sont proposés.
 
 export const id = "marketplaces";
 export const label_fr = "Marketplaces Claude Code (officielle + communautaire)";
@@ -59,6 +59,13 @@ export async function collect(ctx) {
       continue;
     }
     const plugins = Array.isArray(data.plugins) ? data.plugins : [];
+    // Premier passage : on mémorise la base sans rien proposer (la marketplace officielle compte
+    // plus de 2 500 plugins ; les proposer d'un coup noierait le triage). Seuls les ajouts suivants comptent.
+    if (!(repo in state.plugins)) {
+      state.plugins[repo] = plugins.map((p) => p?.name).filter(Boolean).sort();
+      log.info(`marketplaces : ${repo} — base initialisée (${state.plugins[repo].length} plugins), aucun candidat émis`);
+      continue;
+    }
     const previous = new Set(state.plugins[repo] ?? []);
     const renames = data.renames && typeof data.renames === "object" ? data.renames : {};
     const renamedFrom = new Map(Object.entries(renames).map(([oldName, newName]) => [newName, oldName]));

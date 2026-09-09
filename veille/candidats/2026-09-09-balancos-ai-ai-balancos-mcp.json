@@ -1,0 +1,26 @@
+{
+  "id": "486decf02ff3747855823973d159745701a60cd9",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://balancos.ai/mcp",
+  "title": "Balanços.AI (ai.balancos/mcp)",
+  "author": "ai.balancos",
+  "publishedAt": "2026-09-06T22:46:50.232Z",
+  "stars": 0,
+  "description": "Balanços e DRE de empresas brasileiras por CNPJ. Brazilian company financial statements.",
+  "raw": {
+    "name": "ai.balancos/mcp",
+    "version": "0.1.0",
+    "repository": null,
+    "websiteUrl": "https://balancos.ai/mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-06T22:46:50.23247Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 2
+}

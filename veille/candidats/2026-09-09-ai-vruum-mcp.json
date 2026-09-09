@@ -1,0 +1,31 @@
+{
+  "id": "5fbb569b0a9fc64c91d45d88586800c531a2a024",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/vruum-gtm/mcp",
+  "title": "ai.vruum/mcp",
+  "author": "ai.vruum",
+  "publishedAt": "2026-09-07T16:14:46.478Z",
+  "stars": 0,
+  "description": "Vruum AI revenue platform — outbound, deals, pipeline & CRM automation over one MCP.",
+  "raw": {
+    "name": "ai.vruum/mcp",
+    "version": "0.4.0",
+    "repository": "https://github.com/vruum-gtm/mcp",
+    "websiteUrl": null,
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [
+      {
+        "registryType": "npm",
+        "identifier": "@vruum/mcp"
+      }
+    ],
+    "status": "active",
+    "updatedAt": "2026-09-07T16:14:46.478999Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 0
+}

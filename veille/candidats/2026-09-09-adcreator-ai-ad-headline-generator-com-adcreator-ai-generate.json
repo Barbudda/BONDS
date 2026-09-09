@@ -1,0 +1,26 @@
+{
+  "id": "b80e1a14d159fae04359b0ab1990f30812643e47",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://registry.modelcontextprotocol.io/v0/servers/com.adcreator-ai%2Fgenerate-ad-headlines",
+  "title": "AdCreator AI Ad Headline Generator (com.adcreator-ai/generate-ad-headlines)",
+  "author": "com.adcreator-ai",
+  "publishedAt": "2026-09-05T22:23:27.275Z",
+  "stars": 0,
+  "description": "Generate 10 conversion-focused ad headlines for a Shopify/e-commerce product. Free, no signup.",
+  "raw": {
+    "name": "com.adcreator-ai/generate-ad-headlines",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": null,
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-05T22:23:27.275484Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": -1
+}

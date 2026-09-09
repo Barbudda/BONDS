@@ -1,0 +1,29 @@
+{
+  "id": "6795ff22aa99464f5f143ffe5d6cd121ec0524a4",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/ankimcp/anki-mcp-server",
+  "title": "Anki MCP Server (ai.ankimcp/anki-mcp-server)",
+  "author": "ai.ankimcp",
+  "publishedAt": "2026-09-04T16:01:36.144Z",
+  "stars": 0,
+  "description": "MCP server for Anki flashcards: adaptive review, notes, media, and deck management via AnkiConnect.",
+  "raw": {
+    "name": "ai.ankimcp/anki-mcp-server",
+    "version": "0.25.0",
+    "repository": "https://github.com/ankimcp/anki-mcp-server",
+    "websiteUrl": "https://ankimcp.ai",
+    "remotes": [],
+    "packages": [
+      {
+        "registryType": "npm",
+        "identifier": "@ankimcp/anki-mcp-server"
+      }
+    ],
+    "status": "active",
+    "updatedAt": "2026-09-04T16:01:36.144905Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 4
+}

@@ -1,0 +1,42 @@
+{
+  "id": "33e490fe18730809f2e3fbf3d573908980ce5583",
+  "source": "npm",
+  "kind": "mcp",
+  "url": "https://www.npmjs.com/package/@postman/postman-mcp-server",
+  "title": "@postman/postman-mcp-server",
+  "author": "GitHub Actions",
+  "publishedAt": "2026-09-09T07:33:02.779Z",
+  "stars": 0,
+  "description": "Postman MCP Server — connect AI agents (Claude Code, Cursor, VS Code Copilot, Gemini CLI) to your Postman collections, specifications, and environments via Model Context Protocol (MCP)",
+  "raw": {
+    "version": "2.12.3",
+    "repository": "https://github.com/postmanlabs/postman-mcp-server",
+    "homepage": "https://www.postman.com/product/mcp-server/",
+    "license": "Apache-2.0",
+    "keywords": [
+      "mcp",
+      "model-context-protocol",
+      "mcp-server",
+      "postman",
+      "api",
+      "api-testing",
+      "ai",
+      "llm",
+      "tools",
+      "claude",
+      "cursor",
+      "vscode",
+      "copilot",
+      "gemini",
+      "agent",
+      "openai",
+      "collections",
+      "rest-api"
+    ],
+    "downloadsWeekly": 3622,
+    "keyword": "mcp-server"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 4
+}

@@ -1,0 +1,37 @@
+{
+  "id": "79b2c8a9245b9a1011703f96a32f1f9a623060b0",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/vecai-dev/skills",
+  "title": "vecai-dev/skills",
+  "author": "vecai-dev",
+  "publishedAt": "2026-09-08T09:14:02.000Z",
+  "stars": 0,
+  "description": "Agent Skills for VisionEngine — zero-dependency Python CLI for image, TTS, voice cloning, subtitles, video, digital human and Remotion rendering. 视擎科技媒体 AI 技能包：图片、语音、字幕、视频、数字人、Remotion 渲染。",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-video",
+      "audio",
+      "claude-code",
+      "claude-skills",
+      "cloud",
+      "digital-humanities",
+      "image",
+      "python-cli",
+      "remotion",
+      "text-to-speech",
+      "video",
+      "voice-cloning"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-09T03:16:04Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 5
+}

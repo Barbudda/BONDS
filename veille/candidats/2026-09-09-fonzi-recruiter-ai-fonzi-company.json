@@ -1,0 +1,26 @@
+{
+  "id": "ad5a50bef51b1b47b946f42c4131031ad8ae8c2a",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://recruiting.fonzi.ai/",
+  "title": "Fonzi Recruiter (ai.fonzi/company)",
+  "author": "ai.fonzi",
+  "publishedAt": "2026-09-08T17:41:16.039Z",
+  "stars": 0,
+  "description": "Manage your Company Profile, Jobs, Candidates, Interview Requests, Matches, and Company Team.",
+  "raw": {
+    "name": "ai.fonzi/company",
+    "version": "0.2.3",
+    "repository": null,
+    "websiteUrl": "https://recruiting.fonzi.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-08T17:41:16.039973Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": -4
+}

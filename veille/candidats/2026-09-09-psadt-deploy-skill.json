@@ -1,0 +1,31 @@
+{
+  "id": "4816138a48308853286656387ee426acad3ddad8",
+  "source": "npm",
+  "kind": "skill",
+  "url": "https://www.npmjs.com/package/psadt-deploy-skill",
+  "title": "psadt-deploy-skill",
+  "author": "pt1987",
+  "publishedAt": "2026-09-08T09:17:57.981Z",
+  "stars": 0,
+  "description": "Installer for the psadt-deploy Claude Code skill: build, test and deploy PSADT v4.x Intune Win32 packages.",
+  "raw": {
+    "version": "0.26.7",
+    "repository": "https://github.com/pt1987/claude-code-psadt-skill",
+    "homepage": "https://github.com/pt1987/claude-code-psadt-skill#readme",
+    "license": "MIT",
+    "keywords": [
+      "psadt",
+      "psappdeploytoolkit",
+      "intune",
+      "win32",
+      "claude-code",
+      "claude-skill",
+      "packaging"
+    ],
+    "downloadsWeekly": 991,
+    "keyword": "claude-skill"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 5
+}

@@ -1,0 +1,26 @@
+{
+  "id": "7fc900efc2b64b1ce99a9e53d99610e1bb7e21d7",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://postgres-prometheus-stack-generator.getvda.ai/",
+  "title": "ai.getvda/postgres-prometheus-stack-generator",
+  "author": "ai.getvda",
+  "publishedAt": "2026-09-03T11:40:07.058Z",
+  "stars": 0,
+  "description": "Postgres + Prometheus Stack Generator",
+  "raw": {
+    "name": "ai.getvda/postgres-prometheus-stack-generator",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://postgres-prometheus-stack-generator.getvda.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-03T11:40:07.058766Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": -1
+}

@@ -1,0 +1,26 @@
+{
+  "id": "6347cf613903526e40ce21e77fb43c5c3e94d4af",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://namerimidom.bg/",
+  "title": "НамериМиДом.bg (bg.namerimidom/namerimidom)",
+  "author": "bg.namerimidom",
+  "publishedAt": "2026-09-03T05:51:22.411Z",
+  "stars": 0,
+  "description": "Search homes for sale and rent in Bulgaria; get price stats and alerts for new matches.",
+  "raw": {
+    "name": "bg.namerimidom/namerimidom",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://namerimidom.bg",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-03T05:51:22.411328Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": -1
+}

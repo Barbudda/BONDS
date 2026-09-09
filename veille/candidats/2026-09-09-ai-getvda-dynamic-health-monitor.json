@@ -1,0 +1,26 @@
+{
+  "id": "bd7d09afbddda2c98657d7714005b713b84f111a",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://health.getvda.ai/",
+  "title": "ai.getvda/dynamic-health-monitor",
+  "author": "ai.getvda",
+  "publishedAt": "2026-09-03T11:39:08.723Z",
+  "stars": 0,
+  "description": "Give it one seed; it finds every service and checks HTTP, TCP, SSL and DNS.",
+  "raw": {
+    "name": "ai.getvda/dynamic-health-monitor",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://health.getvda.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-03T11:39:08.723173Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": -1
+}

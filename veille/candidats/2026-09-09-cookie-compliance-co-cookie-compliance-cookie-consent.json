@@ -1,0 +1,26 @@
+{
+  "id": "a14910df8b3160a71f79d69f4c9409b3ba928d45",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://cookie-compliance.co/mcp",
+  "title": "Cookie Compliance (co.cookie-compliance/cookie-consent)",
+  "author": "co.cookie-compliance",
+  "publishedAt": "2026-09-08T17:13:41.715Z",
+  "stars": 0,
+  "description": "Add a cookie consent banner that blocks trackers before consent and records proof of consent.",
+  "raw": {
+    "name": "co.cookie-compliance/cookie-consent",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://cookie-compliance.co/mcp/",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-08T17:13:41.715632Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": -1
+}

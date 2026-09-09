@@ -1,0 +1,26 @@
+{
+  "id": "506cae22194f623400c9d776da55e4fa14bf7ae8",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://postgres-grafana-stack-generator.getvda.ai/",
+  "title": "ai.getvda/postgres-grafana-stack-generator",
+  "author": "ai.getvda",
+  "publishedAt": "2026-09-03T11:40:10.235Z",
+  "stars": 0,
+  "description": "Postgres + Grafana Stack Generator",
+  "raw": {
+    "name": "ai.getvda/postgres-grafana-stack-generator",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://postgres-grafana-stack-generator.getvda.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-03T11:40:10.23512Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": -1
+}

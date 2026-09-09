@@ -1,0 +1,26 @@
+{
+  "id": "7b76a8456f9efcd6e92b0382fc7059af9fe919a3",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://talent.fonzi.ai/",
+  "title": "Fonzi Talent (ai.fonzi/talent)",
+  "author": "ai.fonzi",
+  "publishedAt": "2026-09-08T17:41:16.462Z",
+  "stars": 0,
+  "description": "Apply to Fonzi, manage your profile and resume, browse Companies, and answer Interview Requests.",
+  "raw": {
+    "name": "ai.fonzi/talent",
+    "version": "0.2.3",
+    "repository": null,
+    "websiteUrl": "https://talent.fonzi.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-08T17:41:16.462897Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": -1
+}

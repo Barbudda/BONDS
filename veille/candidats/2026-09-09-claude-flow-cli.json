@@ -1,0 +1,42 @@
+{
+  "id": "b67989f264cd21b6a919c9337f96d555bf20de1d",
+  "source": "npm",
+  "kind": "skill",
+  "url": "https://www.npmjs.com/package/@claude-flow/cli",
+  "title": "@claude-flow/cli",
+  "author": "ruvnet",
+  "publishedAt": "2026-09-08T16:59:15.254Z",
+  "stars": 0,
+  "description": "Ruflo CLI - Enterprise AI agent orchestration with 60+ specialized agents, swarm coordination, MCP server, self-learning hooks, and vector memory for Claude Code",
+  "raw": {
+    "version": "3.39.0",
+    "repository": "https://github.com/ruvnet/claude-flow",
+    "homepage": "https://github.com/ruvnet/claude-flow#readme",
+    "license": "MIT",
+    "keywords": [
+      "claude",
+      "claude-code",
+      "anthropic",
+      "ai-agents",
+      "multi-agent",
+      "swarm",
+      "mcp",
+      "model-context-protocol",
+      "llm",
+      "cli",
+      "orchestration",
+      "automation",
+      "developer-tools",
+      "coding-assistant",
+      "vector-database",
+      "embeddings",
+      "self-learning",
+      "enterprise"
+    ],
+    "downloadsWeekly": 28578,
+    "keyword": "claude-code"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 5
+}

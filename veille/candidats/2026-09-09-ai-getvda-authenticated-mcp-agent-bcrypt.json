@@ -1,0 +1,26 @@
+{
+  "id": "adb10e1534fa3f24d58c51333c3e601057a9771d",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://authenticated-mcp-agent-bcrypt.getvda.ai/",
+  "title": "ai.getvda/authenticated-mcp-agent-bcrypt",
+  "author": "ai.getvda",
+  "publishedAt": "2026-09-03T11:40:30.125Z",
+  "stars": 0,
+  "description": "Authenticated MCP Agent (Bcrypt)",
+  "raw": {
+    "name": "ai.getvda/authenticated-mcp-agent-bcrypt",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://authenticated-mcp-agent-bcrypt.getvda.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-03T11:40:30.125771Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 4
+}

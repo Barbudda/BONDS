@@ -1,0 +1,26 @@
+{
+  "id": "61e854c656faa2b35a798e994531e11fa38a9f5a",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/get-engram/engram",
+  "title": "Engram (app.getengram/engram)",
+  "author": "app.getengram",
+  "publishedAt": "2026-09-08T05:44:22.587Z",
+  "stars": 0,
+  "description": "Persistent, verbatim, searchable memory for AI assistants — one memory across every MCP client.",
+  "raw": {
+    "name": "app.getengram/engram",
+    "version": "0.1.0",
+    "repository": "https://github.com/get-engram/engram",
+    "websiteUrl": "https://getengram.app",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-08T05:44:22.587701Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 2
+}

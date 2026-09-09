@@ -1,0 +1,41 @@
+{
+  "id": "c921b834b49bd5d428cc7df8479da25e3dc5df9a",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/why20261/douyin-creator-profile",
+  "title": "why20261/douyin-creator-profile",
+  "author": "why20261",
+  "publishedAt": "2026-09-08T06:08:02.000Z",
+  "stars": 0,
+  "description": "用于抖音达人数据、抖音达人信息、账号资料查询。关键词：抖音、抖音达人、抖音博主、竞品分析。支持四大能力： (1) 关键词搜索视频/图文，可按点赞数、发布时间、时长、内容类型筛选排序； (2) 实时热榜查询，获取抖音热搜词条与热度数据； (3) 博主作品抓取，按主页链接或 sec_uid 获取公开作品列表； (4) 视频评论分析，按视频链接或 aweme_id 获取评论内容与互动数据。",
+  "raw": {
+    "topic": "claude-code-skills",
+    "topics": [
+      "claude-code-skill",
+      "claude-code-skills",
+      "claude-skills",
+      "codex-skill",
+      "codex-skills",
+      "cursor-skill",
+      "cursor-skills",
+      "douyin",
+      "douyin-api",
+      "douyin-skill",
+      "hermes-skill",
+      "hermes-skills",
+      "openclaw-skill",
+      "openclaw-skills",
+      "qoder-skill",
+      "workbuddy-skill",
+      "workbuddy-skills"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-08T06:08:51Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 2
+}

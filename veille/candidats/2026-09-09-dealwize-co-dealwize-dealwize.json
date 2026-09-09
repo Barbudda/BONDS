@@ -1,0 +1,27 @@
+{
+  "id": "31c30cce8c0270bb6de5fee870e2e97d56a63c8e",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://dealwize.co/mcp",
+  "title": "Dealwize (co.dealwize/dealwize)",
+  "author": "co.dealwize",
+  "publishedAt": "2026-09-04T17:03:21.573Z",
+  "stars": 0,
+  "description": "Analyse B2B sales deals, uncover risks, stakeholders, next steps, and winning actions.",
+  "raw": {
+    "name": "co.dealwize/dealwize",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://dealwize.co/mcp",
+    "remotes": [
+      "streamable-http",
+      "sse"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-04T17:03:21.573984Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": -1
+}

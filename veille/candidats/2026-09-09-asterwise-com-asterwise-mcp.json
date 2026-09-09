@@ -1,0 +1,26 @@
+{
+  "id": "43e069d678a863bbf3309f13b28f8cce1725f1cc",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/asterwise/asterwise-mcp",
+  "title": "Asterwise (com.asterwise/mcp)",
+  "author": "com.asterwise",
+  "publishedAt": "2026-09-04T17:29:45.804Z",
+  "stars": 0,
+  "description": "Vedic and Western astrology for AI agents: charts, dasha, matchmaking, panchanga, numerology, tarot.",
+  "raw": {
+    "name": "com.asterwise/mcp",
+    "version": "1.0.1",
+    "repository": "https://github.com/asterwise/asterwise-mcp",
+    "websiteUrl": "https://asterwise.com",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-04T17:29:45.80463Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 3
+}

@@ -1,0 +1,34 @@
+{
+  "id": "e51d438c13cbd90738241e78780d697c414a8335",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/lvlrSajjad/simframe",
+  "title": "lvlrSajjad/simframe",
+  "author": "lvlrSajjad",
+  "publishedAt": "2026-09-07T15:49:53.000Z",
+  "stars": 0,
+  "description": "Always-warm iOS Simulator frames for coding agents — read the screen in ~20ms instead of waiting on a screenshot. MCP server + CLI.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "claude-code",
+      "developer-tools",
+      "ios",
+      "ios-simulator",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "simctl",
+      "xcode"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-09T09:21:07Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 3
+}

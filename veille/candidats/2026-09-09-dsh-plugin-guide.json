@@ -1,0 +1,34 @@
+{
+  "id": "9cd9ee82747c73c0299b1de858b849f994899ad9",
+  "source": "npm",
+  "kind": "skill",
+  "url": "https://www.npmjs.com/package/dsh-plugin-guide",
+  "title": "dsh-plugin-guide",
+  "author": "perrylink",
+  "publishedAt": "2026-09-07T13:27:46.466Z",
+  "stars": 0,
+  "description": "The dsh-plugin-guide knowledge base plus the dsh-plugin-dev CLI toolchain: official docs, Cordis primer, community deep-dives, and battle-tested pitfalls registered as an on-demand agent skill, with a scaffolder, static checker, and pack verifier for buil",
+  "raw": {
+    "version": "0.3.6",
+    "repository": "https://github.com/PerryLink/dsh-plugin-guide",
+    "homepage": "https://github.com/PerryLink/dsh-plugin-guide#readme",
+    "license": "Apache-2.0",
+    "keywords": [
+      "dsh",
+      "deepseek-harness",
+      "dsh-plugin",
+      "cordis",
+      "agent-skill",
+      "plugin-development",
+      "knowledge-base",
+      "cli",
+      "scaffold",
+      "checker"
+    ],
+    "downloadsWeekly": 915,
+    "keyword": "agent-skill"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 5
+}

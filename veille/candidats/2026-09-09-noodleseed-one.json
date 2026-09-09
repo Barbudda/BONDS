@@ -1,0 +1,34 @@
+{
+  "id": "66a2a44579d0f77dfa2f1e0173ef551a51f9288a",
+  "source": "npm",
+  "kind": "mcp",
+  "url": "https://www.npmjs.com/package/@noodleseed/one",
+  "title": "@noodleseed/one",
+  "author": "GitHub Actions",
+  "publishedAt": "2026-09-08T22:52:15.727Z",
+  "stars": 0,
+  "description": "Noodle CLI by Noodle Seed — author, run, and deploy declarative MCP servers. Embedding the assistant in your own web app is @noodleseed/assistant.",
+  "raw": {
+    "version": "0.164.0",
+    "repository": "https://github.com/NoodleSeed-com/noodle-core",
+    "homepage": "https://docs.noodleseed.dev/docs/quickstart",
+    "license": "Apache-2.0",
+    "keywords": [
+      "noodle-seed",
+      "mcp",
+      "model-context-protocol",
+      "agent-connectivity",
+      "headless-software",
+      "mcp-server",
+      "mcp-apps",
+      "ai-agents",
+      "typescript",
+      "cli"
+    ],
+    "downloadsWeekly": 3488,
+    "keyword": "mcp-server"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 2
+}

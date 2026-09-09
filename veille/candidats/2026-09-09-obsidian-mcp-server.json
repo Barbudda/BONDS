@@ -1,0 +1,36 @@
+{
+  "id": "b3874e4c4e6c767a011182624faa05a9c788e263",
+  "source": "npm",
+  "kind": "mcp",
+  "url": "https://www.npmjs.com/package/obsidian-mcp-server",
+  "title": "obsidian-mcp-server",
+  "author": "cyanheads",
+  "publishedAt": "2026-09-04T09:50:27.004Z",
+  "stars": 0,
+  "description": "Read, write, search, and surgically edit Obsidian vault notes, tags, and frontmatter via MCP. STDIO or Streamable HTTP.",
+  "raw": {
+    "version": "3.5.1",
+    "repository": "https://github.com/cyanheads/obsidian-mcp-server",
+    "homepage": "https://github.com/cyanheads/obsidian-mcp-server#readme",
+    "license": "Apache-2.0",
+    "keywords": [
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "stdio",
+      "streamable-http",
+      "obsidian",
+      "obsidian-vault",
+      "knowledge-base",
+      "note-taking",
+      "ai-tools",
+      "typescript",
+      "bun"
+    ],
+    "downloadsWeekly": 5784,
+    "keyword": "mcp-server"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 3
+}

@@ -1,0 +1,26 @@
+{
+  "id": "80384f0ebf27b1ae3c9f2d8cbd1c4f68da949b12",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://goaichat.app/mcp-tools",
+  "title": "GO AI Tools (app.goaichat/tools)",
+  "author": "app.goaichat",
+  "publishedAt": "2026-09-08T11:28:03.401Z",
+  "stars": 0,
+  "description": "31 no-AI tools: image conversion and EXIF stripping, App Store assets, colour maths. No API key.",
+  "raw": {
+    "name": "app.goaichat/tools",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://goaichat.app/mcp-tools",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-08T11:28:03.40101Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 2
+}

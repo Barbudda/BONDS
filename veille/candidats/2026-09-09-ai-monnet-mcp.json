@@ -1,0 +1,29 @@
+{
+  "id": "bcfd32ad05b7d2a0bb6fa60f1cd792c175bda63b",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/GregoireCasoetto/monnet-mcp",
+  "title": "ai.monnet/mcp",
+  "author": "ai.monnet",
+  "publishedAt": "2026-09-03T11:42:22.725Z",
+  "stars": 0,
+  "description": "MCP server for Monnet — motions, plans, files, approvals, and the team's company brain.",
+  "raw": {
+    "name": "ai.monnet/mcp",
+    "version": "0.7.1",
+    "repository": "https://github.com/GregoireCasoetto/monnet-mcp",
+    "websiteUrl": "https://www.monnet.ai",
+    "remotes": [],
+    "packages": [
+      {
+        "registryType": "npm",
+        "identifier": "@monnet/mcp"
+      }
+    ],
+    "status": "active",
+    "updatedAt": "2026-09-03T11:42:22.725932Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 3
+}

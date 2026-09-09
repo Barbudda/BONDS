@@ -1,0 +1,38 @@
+{
+  "id": "797a1a5d1f62a36acf44513a61f1f65bf723bfbf",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/bjcoombs/excalidraw-room-mcp",
+  "title": "bjcoombs/excalidraw-room-mcp",
+  "author": "bjcoombs",
+  "publishedAt": "2026-09-08T13:09:39.000Z",
+  "stars": 0,
+  "description": "MCP server that joins a live Excalidraw collaboration room so an AI agent can read and write the drawing",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "claude",
+      "claude-code",
+      "diagrams",
+      "excalidraw",
+      "excalidraw-room",
+      "live-collaboration",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "nodejs",
+      "socket-io",
+      "typescript",
+      "whiteboard"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-09T09:23:32Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 4
+}

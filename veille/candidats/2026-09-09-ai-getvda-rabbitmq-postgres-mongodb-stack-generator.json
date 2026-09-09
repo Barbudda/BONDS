@@ -1,0 +1,26 @@
+{
+  "id": "d5a5fdb112b5111ee2c944be4fcb23bdce11deb3",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://rabbitmq-postgres-mongodb-stack-generator.getvda.ai/",
+  "title": "ai.getvda/rabbitmq-postgres-mongodb-stack-generator",
+  "author": "ai.getvda",
+  "publishedAt": "2026-09-03T11:40:22.807Z",
+  "stars": 0,
+  "description": "RabbitMQ + Postgres + MongoDB Stack Generator",
+  "raw": {
+    "name": "ai.getvda/rabbitmq-postgres-mongodb-stack-generator",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://rabbitmq-postgres-mongodb-stack-generator.getvda.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-03T11:40:22.807155Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": -1
+}

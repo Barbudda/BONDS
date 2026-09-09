@@ -1,0 +1,31 @@
+{
+  "id": "2aed79da712f981dbad11a3efa3c23d48d070f1b",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://attrove.com/docs/mcp",
+  "title": "Attrove (com.attrove/mcp)",
+  "author": "com.attrove",
+  "publishedAt": "2026-09-03T02:37:41.593Z",
+  "stars": 0,
+  "description": "Catch conversations going quiet — watch outcomes and search Gmail, Slack, and meetings. One MCP.",
+  "raw": {
+    "name": "com.attrove/mcp",
+    "version": "0.6.0",
+    "repository": null,
+    "websiteUrl": "https://attrove.com/docs/mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [
+      {
+        "registryType": "npm",
+        "identifier": "@attrove/mcp"
+      }
+    ],
+    "status": "active",
+    "updatedAt": "2026-09-03T02:37:41.5935Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 3
+}

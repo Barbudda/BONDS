@@ -1,0 +1,36 @@
+{
+  "id": "f4544bdcfb5e5fcf28afc5088a3b848880b7be5b",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/wuaishare/sharextract",
+  "title": "wuaishare/sharextract",
+  "author": "wuaishare",
+  "publishedAt": "2026-09-06T03:53:42.000Z",
+  "stars": 0,
+  "description": "ShareXtract · 公开分享内容提取 / Protocol-first public share extractor · AI 对话、社交内容、媒体与开放网页 / AI chats, social posts, media & open web · Agent Skill",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "atproto",
+      "claude-code-skill",
+      "claude-skills",
+      "content-extraction",
+      "llm",
+      "mcp",
+      "oembed",
+      "open-source",
+      "python",
+      "share-links",
+      "web-content"
+    ],
+    "language": "Python",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-09-09T08:59:23Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 4
+}

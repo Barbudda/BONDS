@@ -1,0 +1,31 @@
+{
+  "id": "aa33328141182756bfd968e62743cc35d13612ee",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/beCyborg/jadlis-science-research",
+  "title": "beCyborg/jadlis-science-research",
+  "author": "beCyborg",
+  "publishedAt": "2026-09-07T13:56:24.000Z",
+  "stars": 0,
+  "description": "Что реально доказано наукой и не отозвано ли — плагин science-research для Claude Code",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "ai-agents",
+      "claude-code",
+      "claude-plugin",
+      "literature-review",
+      "openalex",
+      "pubmed",
+      "russian"
+    ],
+    "language": "Python",
+    "license": null,
+    "pushed_at": "2026-09-07T21:52:17Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 3
+}

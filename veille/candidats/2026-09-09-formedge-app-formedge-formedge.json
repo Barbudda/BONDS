@@ -1,0 +1,26 @@
+{
+  "id": "1869e1b3d24c3fea95ea7f377c1e7b332a09230a",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://formedge.app/developers",
+  "title": "FormEdge (app.formedge/formedge)",
+  "author": "app.formedge",
+  "publishedAt": "2026-09-04T01:56:32.668Z",
+  "stars": 0,
+  "description": "Create, edit, preview and publish FormEdge forms and landing pages, and review submissions.",
+  "raw": {
+    "name": "app.formedge/formedge",
+    "version": "0.1.0",
+    "repository": null,
+    "websiteUrl": "https://formedge.app/developers",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-04T01:56:32.668878Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 2
+}

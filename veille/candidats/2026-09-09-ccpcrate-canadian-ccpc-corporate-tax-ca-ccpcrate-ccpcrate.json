@@ -1,0 +1,26 @@
+{
+  "id": "ddde12fecbf2f620785fd51347acdabde783cc64",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/polud/ccpcrate",
+  "title": "ccpcrate — Canadian CCPC corporate tax (ca.ccpcrate/ccpcrate)",
+  "author": "ca.ccpcrate",
+  "publishedAt": "2026-09-07T23:30:04.150Z",
+  "stars": 0,
+  "description": "Deterministic Canadian CCPC rate stack: small business deduction and grinds, Part IV, RDTOH.",
+  "raw": {
+    "name": "ca.ccpcrate/ccpcrate",
+    "version": "0.1.0",
+    "repository": "https://github.com/polud/ccpcrate",
+    "websiteUrl": "https://ccpcrate.ca",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-07T23:30:04.150128Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": -1
+}

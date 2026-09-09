@@ -1,0 +1,26 @@
+{
+  "id": "8c59e3e97ad7b92efd9e31706230bd774705e1cf",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/Novence-ai/mcp",
+  "title": "Novence (ai.novence/mcp)",
+  "author": "ai.novence",
+  "publishedAt": "2026-09-05T08:49:11.856Z",
+  "stars": 0,
+  "description": "Hosted MCP for creating, checking, deploying, and hosting static sites for AI agents.",
+  "raw": {
+    "name": "ai.novence/mcp",
+    "version": "0.1.3",
+    "repository": "https://github.com/Novence-ai/mcp",
+    "websiteUrl": "https://novence.ai/mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-05T08:49:11.856911Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 4
+}

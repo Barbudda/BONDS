@@ -1,0 +1,26 @@
+{
+  "id": "02b6fcda4f40e1b4780b04935ad45eb5facf605d",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://letx.app/mcp",
+  "title": "LetX (app.letx/letx)",
+  "author": "app.letx",
+  "publishedAt": "2026-09-07T10:07:10.501Z",
+  "stars": 0,
+  "description": "Collaborative LaTeX editor: search 1,019 templates, edit projects, and compile them to PDF.",
+  "raw": {
+    "name": "app.letx/letx",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://letx.app/mcp/",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-07T10:07:10.501727Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": -1
+}

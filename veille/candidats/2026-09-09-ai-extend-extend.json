@@ -1,0 +1,26 @@
+{
+  "id": "f01292b1b110e703e7db7851af1058878e2c94de",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/extend-hq/extend-agent-plugin",
+  "title": "ai.extend/extend",
+  "author": "ai.extend",
+  "publishedAt": "2026-09-03T14:29:06.827Z",
+  "stars": 0,
+  "description": "Turn documents into structured data: parse, extract, classify, split, and fill PDF forms.",
+  "raw": {
+    "name": "ai.extend/extend",
+    "version": "1.0.0",
+    "repository": "https://github.com/extend-hq/extend-agent-plugin",
+    "websiteUrl": "https://docs.extend.ai/mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-03T14:29:06.827609Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": -1
+}

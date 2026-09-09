@@ -1,0 +1,26 @@
+{
+  "id": "a92c021f89f1f9f51ca518d3a53100937784e20a",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://atlas.rakuda.co/developers",
+  "title": "RAKUDA Atlas (co.rakuda.atlas/atlas)",
+  "author": "co.rakuda.atlas",
+  "publishedAt": "2026-09-08T12:33:18.936Z",
+  "stars": 0,
+  "description": "Search Japanese companies, departments and hiring signals; export CSV/XLSX with authentication.",
+  "raw": {
+    "name": "co.rakuda.atlas/atlas",
+    "version": "0.6.0",
+    "repository": null,
+    "websiteUrl": "https://atlas.rakuda.co/developers",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-08T12:33:18.936658Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": -1
+}

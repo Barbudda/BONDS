@@ -1,0 +1,27 @@
+{
+  "id": "60ed4b36578b72d5e703048d041c1dca0137d25f",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://astranl.com/agent-hands",
+  "title": "AstraNL (com.astranl/mcp)",
+  "author": "com.astranl",
+  "publishedAt": "2026-09-09T04:49:36.150Z",
+  "stars": 0,
+  "description": "Verified local hands for AI agents: physical errands, funds held until agreed proof.",
+  "raw": {
+    "name": "com.astranl/mcp",
+    "version": "1.35.79",
+    "repository": null,
+    "websiteUrl": "https://astranl.com/agent-hands/",
+    "remotes": [
+      "streamable-http",
+      "sse"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-09T04:49:36.150089Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 3
+}

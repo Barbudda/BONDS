@@ -1,0 +1,26 @@
+{
+  "id": "452408ef863f7f0c7abb16023f0048563ccece85",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/the-basilisk-ai/squad-mcp",
+  "title": "Squad (ai.meetsquad/squad)",
+  "author": "ai.meetsquad",
+  "publishedAt": "2026-09-02T20:13:33.245Z",
+  "stars": 0,
+  "description": "Decision intelligence for product teams. Turn scattered feedback into signal you can act on.",
+  "raw": {
+    "name": "ai.meetsquad/squad",
+    "version": "4.1.4",
+    "repository": "https://github.com/the-basilisk-ai/squad-mcp",
+    "websiteUrl": null,
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-02T20:13:33.245125Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": -1
+}

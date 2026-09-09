@@ -1,0 +1,26 @@
+{
+  "id": "9218a9ef23108b70868bc8fc18ab491dff0a62e5",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://api-ninjas.com/mcp",
+  "title": "API Ninjas (com.api-ninjas/mcp)",
+  "author": "com.api-ninjas",
+  "publishedAt": "2026-09-05T19:30:38.246Z",
+  "stars": 0,
+  "description": "140+ data APIs for agents: finance, banking validation, geo, weather, text. One API key.",
+  "raw": {
+    "name": "com.api-ninjas/mcp",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://api-ninjas.com/mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-05T19:30:38.246443Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 3
+}

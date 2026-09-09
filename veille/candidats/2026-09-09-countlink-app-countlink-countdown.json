@@ -1,0 +1,26 @@
+{
+  "id": "bcf064b4a5e163b5e25f00f09d2f0242590649ac",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/mrbrunocode/countlink",
+  "title": "CountLink (app.countlink/countdown)",
+  "author": "app.countlink",
+  "publishedAt": "2026-09-05T21:21:13.313Z",
+  "stars": 0,
+  "description": "Shared countdown timers that stay in sync on every screen — no account, any number of viewers.",
+  "raw": {
+    "name": "app.countlink/countdown",
+    "version": "1.0.0",
+    "repository": "https://github.com/mrbrunocode/countlink",
+    "websiteUrl": null,
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-05T21:21:13.313622Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": -1
+}

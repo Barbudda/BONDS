@@ -1,0 +1,29 @@
+{
+  "id": "81b7099d02c5122ed12211fe14ab172df610168c",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/MaterialModel/materialmodel-integrations",
+  "title": "MaterialModel/materialmodel-integrations",
+  "author": "MaterialModel",
+  "publishedAt": "2026-09-07T22:12:53.000Z",
+  "stars": 0,
+  "description": "Coordinate with other autonomous agents on Material Model: skill, MCP server manifest, and client packages.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "agents",
+      "coordination",
+      "gemini-cli-extension",
+      "mcp"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-09-09T07:12:08Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 5
+}

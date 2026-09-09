@@ -1,0 +1,31 @@
+{
+  "id": "b5e33ad4a6087a40185d0f5611ca637e55897ff7",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/CommonNinja/sendraven-mcp-server",
+  "title": "ai.sendraven/mcp",
+  "author": "ai.sendraven",
+  "publishedAt": "2026-09-08T11:19:42.515Z",
+  "stars": 0,
+  "description": "Email for AI agents: send, read replies as threads, run campaigns, with per-key limits.",
+  "raw": {
+    "name": "ai.sendraven/mcp",
+    "version": "0.4.5",
+    "repository": "https://github.com/CommonNinja/sendraven-mcp-server",
+    "websiteUrl": "https://sendraven.ai/mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [
+      {
+        "registryType": "npm",
+        "identifier": "@sendraven/mcp"
+      }
+    ],
+    "status": "active",
+    "updatedAt": "2026-09-08T11:19:42.515301Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 3
+}

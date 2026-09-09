@@ -1,0 +1,26 @@
+{
+  "id": "f0b586d5e6fbeae26e3224b2c8555da7e971f70e",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/woven-record-media/weftly-monorepo",
+  "title": "Weftly (ai.weftly/weftly)",
+  "author": "ai.weftly",
+  "publishedAt": "2026-09-05T16:45:30.749Z",
+  "stars": 0,
+  "description": "Find & cut horizontal and vertical video clips (Shorts/Reels), transcribe & summarize. Pay per job.",
+  "raw": {
+    "name": "ai.weftly/weftly",
+    "version": "0.30.10",
+    "repository": "https://github.com/woven-record-media/weftly-monorepo",
+    "websiteUrl": "https://weftly.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-05T16:45:30.749857Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 2
+}

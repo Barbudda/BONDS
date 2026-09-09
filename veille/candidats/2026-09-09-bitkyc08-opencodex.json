@@ -1,0 +1,41 @@
+{
+  "id": "492b248c7daa3ad336b227d1c924541467acf455",
+  "source": "npm",
+  "kind": "skill",
+  "url": "https://www.npmjs.com/package/@bitkyc08/opencodex",
+  "title": "@bitkyc08/opencodex",
+  "author": "GitHub Actions",
+  "publishedAt": "2026-09-08T10:33:14.888Z",
+  "stars": 0,
+  "description": "Universal provider proxy for OpenAI Codex & Claude Code — use any LLM with Codex CLI/App/SDK and Claude Code",
+  "raw": {
+    "version": "2.48.0",
+    "repository": "https://github.com/lidge-jun/opencodex",
+    "homepage": "https://lidge-jun.github.io/opencodex/",
+    "license": "MIT",
+    "keywords": [
+      "codex",
+      "openai",
+      "proxy",
+      "llm",
+      "ollama",
+      "anthropic",
+      "responses-api",
+      "claude-code",
+      "claude",
+      "codex-cli",
+      "gemini",
+      "grok",
+      "deepseek",
+      "chatgpt",
+      "llm-proxy",
+      "ai-gateway",
+      "openrouter"
+    ],
+    "downloadsWeekly": 18325,
+    "keyword": "claude-code"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 4
+}

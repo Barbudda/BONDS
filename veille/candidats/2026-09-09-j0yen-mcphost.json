@@ -1,0 +1,35 @@
+{
+  "id": "f770b3cc8efa638726e2fd52ea3bd1a42317a969",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/j0yen/mcphost",
+  "title": "j0yen/mcphost",
+  "author": "j0yen",
+  "publishedAt": "2026-09-03T05:38:28.000Z",
+  "stars": 0,
+  "description": "Hosted MCP runtime where the agent is the operator: sign up by tool call, publish your own tools.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "agent-tools",
+      "agents",
+      "ai-agents",
+      "mcp",
+      "mcp-host",
+      "mcp-server",
+      "model-context-protocol",
+      "rust",
+      "streamable-http",
+      "tool-hosting",
+      "tool-runtime"
+    ],
+    "language": "Rust",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-09-09T08:23:29Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 3
+}

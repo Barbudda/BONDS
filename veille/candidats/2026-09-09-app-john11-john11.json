@@ -1,0 +1,26 @@
+{
+  "id": "7d275210502455ac750be4ae6ac1cbae83a2ff31",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://john11.app/",
+  "title": "app.john11/john11",
+  "author": "app.john11",
+  "publishedAt": "2026-09-04T21:49:16.457Z",
+  "stars": 0,
+  "description": "The Bible as a graph: read a verse, follow its recorded connections between passages.",
+  "raw": {
+    "name": "app.john11/john11",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://john11.app",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-04T21:49:16.457313Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": -1
+}

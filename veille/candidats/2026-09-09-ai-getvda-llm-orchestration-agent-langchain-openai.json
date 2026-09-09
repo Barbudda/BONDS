@@ -1,0 +1,26 @@
+{
+  "id": "4225a7f29c5ef5ad2fde8c49d556a7520e2dfa39",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://llm-orchestration-agent-langchain-openai.getvda.ai/",
+  "title": "ai.getvda/llm-orchestration-agent-langchain-openai",
+  "author": "ai.getvda",
+  "publishedAt": "2026-09-03T11:40:14.234Z",
+  "stars": 0,
+  "description": "LLM Orchestration Agent (Langchain Openai)",
+  "raw": {
+    "name": "ai.getvda/llm-orchestration-agent-langchain-openai",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://llm-orchestration-agent-langchain-openai.getvda.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-03T11:40:14.234455Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 3
+}

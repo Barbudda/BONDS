@@ -1,0 +1,26 @@
+{
+  "id": "f741659bf8dd30947d26dd470847d63ea569b88c",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/persistmcp/aim",
+  "title": "AIm Workout Journal (com.aim-journal/aim)",
+  "author": "com.aim-journal",
+  "publishedAt": "2026-09-06T09:20:16.149Z",
+  "stars": 0,
+  "description": "Chat forgets your workouts. AIm remembers them for Claude and ChatGPT: sets, weights, 1RM, volume.",
+  "raw": {
+    "name": "com.aim-journal/aim",
+    "version": "1.2.0",
+    "repository": "https://github.com/persistmcp/aim",
+    "websiteUrl": "https://aim-journal.com/guides/en/connect-workout-tracker-mcp/",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-06T09:20:16.149712Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": -1
+}

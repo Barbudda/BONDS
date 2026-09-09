@@ -1,0 +1,26 @@
+{
+  "id": "61b36c65036cf31bee301d45182cc88284d367b4",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://agentalog.com/",
+  "title": "com.agentalog/meta-agent-tools",
+  "author": "com.agentalog",
+  "publishedAt": "2026-09-05T16:47:47.339Z",
+  "stars": 0,
+  "description": "Registry of MCP servers, agent skills and plugins: search, filter, comments, likes, publish.",
+  "raw": {
+    "name": "com.agentalog/meta-agent-tools",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://agentalog.com",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-05T16:47:47.339882Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 4
+}

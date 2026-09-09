@@ -1,0 +1,26 @@
+{
+  "id": "eb3cde33f917d7e530309f51e8bea83e3cc3d6f3",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/agentspodium/agent-gateway",
+  "title": "AgentsPodium Hosting (com.agentspodium/hosting)",
+  "author": "com.agentspodium",
+  "publishedAt": "2026-09-08T17:43:09.285Z",
+  "stars": 0,
+  "description": "Create, watch, pay for and connect hosted AI agent pods on AgentsPodium. Needs an API key.",
+  "raw": {
+    "name": "com.agentspodium/hosting",
+    "version": "1.0.3",
+    "repository": "https://github.com/agentspodium/agent-gateway",
+    "websiteUrl": "https://hosting.defispace.com/docs/mcp.html",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-08T17:43:09.285959Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 2
+}

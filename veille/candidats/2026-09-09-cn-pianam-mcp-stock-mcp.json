@@ -1,0 +1,26 @@
+{
+  "id": "8c9e48fe6a5a374aa79765694633154e4729a58f",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/boy-373/stock-mcp",
+  "title": "cn.pianam.mcp/stock-mcp",
+  "author": "cn.pianam.mcp",
+  "publishedAt": "2026-09-04T22:55:20.684Z",
+  "stars": 0,
+  "description": "China A-share real-time stock quotes and major indices with dual-source fallback.",
+  "raw": {
+    "name": "cn.pianam.mcp/stock-mcp",
+    "version": "1.0.0",
+    "repository": "https://github.com/boy-373/stock-mcp",
+    "websiteUrl": null,
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-04T22:55:20.684541Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 3
+}

@@ -1,0 +1,26 @@
+{
+  "id": "f611e889a901421a0c2d1dc59bf56691bb33a35f",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://oruk.ai/docs/mcp",
+  "title": "oruk Speech (ai.oruk/speech)",
+  "author": "ai.oruk",
+  "publishedAt": "2026-09-06T19:05:05.190Z",
+  "stars": 0,
+  "description": "Hosted speech-to-text + speech emotion/tone analysis for agents. No install; trial keys built in.",
+  "raw": {
+    "name": "ai.oruk/speech",
+    "version": "1.0.1",
+    "repository": null,
+    "websiteUrl": "https://oruk.ai/docs/mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-06T19:05:05.190189Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 2
+}

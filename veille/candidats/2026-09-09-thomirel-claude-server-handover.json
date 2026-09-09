@@ -1,0 +1,30 @@
+{
+  "id": "16f26832a6ac94371361fd7739b83fdc7145f535",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/ThomirEL/claude-server-handover",
+  "title": "ThomirEL/claude-server-handover",
+  "author": "ThomirEL",
+  "publishedAt": "2026-09-09T08:05:34.000Z",
+  "stars": 0,
+  "description": "Hand a Claude Code session to a home server over Tailscale, let it work, pull the work and the conversation back. Three Claude Code skills.",
+  "raw": {
+    "topic": "claude-code-skills",
+    "topics": [
+      "claude-code",
+      "claude-code-skills",
+      "homelab",
+      "rsync",
+      "tailscale",
+      "tmux"
+    ],
+    "language": "Shell",
+    "license": "MIT",
+    "pushed_at": "2026-09-09T08:11:09Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 5
+}

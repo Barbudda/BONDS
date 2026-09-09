@@ -1,0 +1,26 @@
+{
+  "id": "f34e13862d9ea165a6e8779396daaa2625ed2001",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/tommyil/gemina-mcp",
+  "title": "Gemina (co.gemina/gemina)",
+  "author": "co.gemina",
+  "publishedAt": "2026-09-06T21:07:33.321Z",
+  "stars": 0,
+  "description": "Extract, search and tag any document: invoices, receipts, contracts, templates. OAuth or API key.",
+  "raw": {
+    "name": "co.gemina/gemina",
+    "version": "2.1.0",
+    "repository": "https://github.com/tommyil/gemina-mcp",
+    "websiteUrl": "https://www.gemina.co/product/agents",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-06T21:07:33.321609Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": -4
+}

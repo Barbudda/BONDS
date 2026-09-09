@@ -1,0 +1,26 @@
+{
+  "id": "7c48f423aadc05286e0e2305a7eef011d3ab5760",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/chibitek/mochii-mcp-server",
+  "title": "Mochii work graph (com.chibitek/mochii)",
+  "author": "com.chibitek",
+  "publishedAt": "2026-09-06T16:43:15.694Z",
+  "stars": 0,
+  "description": "Mochii work graph: projects, tasks, meetings. Stiki OAuth. Not Nexus memory.",
+  "raw": {
+    "name": "com.chibitek/mochii",
+    "version": "2.4.2",
+    "repository": "https://github.com/chibitek/mochii-mcp-server",
+    "websiteUrl": "https://mochii-mcp.chibitek.com",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-06T16:43:15.694152Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": -1
+}

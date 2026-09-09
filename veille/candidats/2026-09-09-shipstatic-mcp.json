@@ -1,0 +1,39 @@
+{
+  "id": "1298f63e9dbc3a3596e3020f71f34faf4b1a6b7c",
+  "source": "npm",
+  "kind": "mcp",
+  "url": "https://www.npmjs.com/package/@shipstatic/mcp",
+  "title": "@shipstatic/mcp",
+  "author": "GitHub Actions",
+  "publishedAt": "2026-09-07T19:03:28.947Z",
+  "stars": 0,
+  "description": "Deploy static websites, landing pages, and prototypes instantly from AI agents. Start with the hosted endpoint at mcp.shipstatic.com (no install, no signup, no API key), or install this package to deploy folders from your own machine. The same fifteen too",
+  "raw": {
+    "version": "1.10.2",
+    "repository": "https://github.com/shipstatic/mcp",
+    "homepage": "https://shipstatic.com",
+    "license": "MIT",
+    "keywords": [
+      "ai",
+      "claude",
+      "deploy",
+      "hosting",
+      "llm",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "ship",
+      "static-hosting",
+      "static-site",
+      "typescript",
+      "vibe-coding",
+      "web-hosting",
+      "website"
+    ],
+    "downloadsWeekly": 1666,
+    "keyword": "mcp-server"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 4
+}

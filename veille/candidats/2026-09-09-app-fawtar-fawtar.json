@@ -1,0 +1,26 @@
+{
+  "id": "51a0c0c35145820570ca1ea5affd243b3d962828",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://fawtar.app/mcp",
+  "title": "app.fawtar/fawtar",
+  "author": "app.fawtar",
+  "publishedAt": "2026-09-06T23:24:10.200Z",
+  "stars": 0,
+  "description": "ZATCA-compliant Saudi invoicing and accounting: invoices, receivables, VAT, ledger, payroll.",
+  "raw": {
+    "name": "app.fawtar/fawtar",
+    "version": "1.1.0",
+    "repository": null,
+    "websiteUrl": "https://fawtar.app/mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-06T23:24:10.200248Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": -4
+}

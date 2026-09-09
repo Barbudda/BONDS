@@ -1,0 +1,30 @@
+{
+  "id": "1176531e58035a6b8e7b66fb0223036b1cb3b709",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/Nova-Caelum/no-mistakes",
+  "title": "Nova-Caelum/no-mistakes",
+  "author": "Nova-Caelum",
+  "publishedAt": "2026-09-07T20:09:11.000Z",
+  "stars": 0,
+  "description": "Three Claude Code skills that stop an agent substituting reasoning for evidence.",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "agents",
+      "anti-hallucination",
+      "claude-code",
+      "claude-plugin",
+      "claude-skills",
+      "verification"
+    ],
+    "language": null,
+    "license": "NOASSERTION",
+    "pushed_at": "2026-09-07T21:10:30Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 5
+}

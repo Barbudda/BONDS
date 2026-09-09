@@ -1,0 +1,26 @@
+{
+  "id": "a6d5320052aed468c37f3af0056d3525f668dfc1",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://actuato.com/connect-assistant",
+  "title": "com.actuato/actuator",
+  "author": "com.actuato",
+  "publishedAt": "2026-09-07T04:38:16.079Z",
+  "stars": 0,
+  "description": "Hire vetted local people for real-world jobs: post, rank, hire, pay in escrow, verify with photos.",
+  "raw": {
+    "name": "com.actuato/actuator",
+    "version": "0.1.0",
+    "repository": null,
+    "websiteUrl": "https://actuato.com/connect-assistant",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-07T04:38:16.079516Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": -1
+}

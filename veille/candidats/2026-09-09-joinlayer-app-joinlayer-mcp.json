@@ -1,0 +1,26 @@
+{
+  "id": "6e4d5b5785447a23ffaa3954ccb7c4e5bb3787f6",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/joinlayer/agent-toolkit",
+  "title": "JoinLayer (app.joinlayer/mcp)",
+  "author": "app.joinlayer",
+  "publishedAt": "2026-09-02T15:26:42.377Z",
+  "stars": 0,
+  "description": "Operate secure JoinLayer data pipelines through delegated OAuth.",
+  "raw": {
+    "name": "app.joinlayer/mcp",
+    "version": "0.1.2",
+    "repository": "https://github.com/joinlayer/agent-toolkit",
+    "websiteUrl": "https://joinlayer.app",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-02T15:26:42.377918Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 2
+}

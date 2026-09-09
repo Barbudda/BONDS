@@ -1,0 +1,29 @@
+{
+  "id": "f87b32e99a255bf1883aee5c260e1f7e2a06cd0e",
+  "source": "npm",
+  "kind": "skill",
+  "url": "https://www.npmjs.com/package/greptile",
+  "title": "greptile",
+  "author": "arian81",
+  "publishedAt": "2026-09-04T22:48:04.754Z",
+  "stars": 0,
+  "description": "Greptile code review from your terminal",
+  "raw": {
+    "version": "3.5.2",
+    "repository": "https://github.com/greptileai/cli",
+    "homepage": "https://greptile.com",
+    "license": "MIT",
+    "keywords": [
+      "greptile",
+      "code-review",
+      "cli",
+      "claude-code",
+      "codex"
+    ],
+    "downloadsWeekly": 14280,
+    "keyword": "claude-code"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 2
+}

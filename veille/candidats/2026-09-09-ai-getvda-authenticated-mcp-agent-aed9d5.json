@@ -1,0 +1,26 @@
+{
+  "id": "690f493f11a9021246667da31024c683783bdcdc",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://authenticated-mcp-agent-aed9d5.getvda.ai/",
+  "title": "ai.getvda/authenticated-mcp-agent-aed9d5",
+  "author": "ai.getvda",
+  "publishedAt": "2026-09-03T11:40:27.931Z",
+  "stars": 0,
+  "description": "Authenticated MCP Agent",
+  "raw": {
+    "name": "ai.getvda/authenticated-mcp-agent-aed9d5",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://authenticated-mcp-agent-aed9d5.getvda.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-03T11:40:27.931856Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 4
+}

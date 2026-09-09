@@ -1,0 +1,26 @@
+{
+  "id": "226faefdc8727b6fd8d3bf84ed19378bb8092645",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/mailtea-app/mailtea-agent-plugin",
+  "title": "Mailtea (app.mailtea/mailtea)",
+  "author": "app.mailtea",
+  "publishedAt": "2026-09-07T00:25:45.523Z",
+  "stars": 0,
+  "description": "Send email and newsletters with Mailtea over MCP, plus skills for email and website design.",
+  "raw": {
+    "name": "app.mailtea/mailtea",
+    "version": "0.3.0",
+    "repository": "https://github.com/mailtea-app/mailtea-agent-plugin",
+    "websiteUrl": "https://mailtea.app",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-07T00:25:45.523728Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 4
+}

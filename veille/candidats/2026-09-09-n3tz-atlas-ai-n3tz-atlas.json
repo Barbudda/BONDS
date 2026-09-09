@@ -1,0 +1,26 @@
+{
+  "id": "9fdeccf26d969891ba3b0b122d619e968576131c",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://n3tz.ai/atlas",
+  "title": "n3tz Atlas (ai.n3tz/atlas)",
+  "author": "ai.n3tz",
+  "publishedAt": "2026-09-03T22:15:08.732Z",
+  "stars": 0,
+  "description": "Governed company knowledge over MCP. Access by contract for authorized tenants.",
+  "raw": {
+    "name": "ai.n3tz/atlas",
+    "version": "0.1.1",
+    "repository": null,
+    "websiteUrl": "https://n3tz.ai/atlas/",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-03T22:15:08.732612Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 2
+}

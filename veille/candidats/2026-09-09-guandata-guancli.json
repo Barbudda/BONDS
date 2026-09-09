@@ -1,0 +1,29 @@
+{
+  "id": "90f0bd9065a35c29760f2dd3dacafb7c00e75258",
+  "source": "npm",
+  "kind": "skill",
+  "url": "https://www.npmjs.com/package/@guandata/guancli",
+  "title": "@guandata/guancli",
+  "author": "lemon2zhao",
+  "publishedAt": "2026-09-03T02:33:14.873Z",
+  "stars": 0,
+  "description": "观远 BI 命令行工具 - 通过 API 操作 ETL、数据集、页面、表单等资源，并提供 ChatBI 问数/洞察能力",
+  "raw": {
+    "version": "1.0.56",
+    "repository": null,
+    "homepage": null,
+    "license": "SEE LICENSE IN LICENSE",
+    "keywords": [
+      "guandata",
+      "bi",
+      "cli",
+      "etl",
+      "agent-skill"
+    ],
+    "downloadsWeekly": 1433,
+    "keyword": "agent-skill"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 2
+}

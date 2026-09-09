@@ -1,0 +1,30 @@
+{
+  "id": "3ac67d7dff15cccdae9dfa3fce9f9d79808ee671",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/lin113311221/savault-skills",
+  "title": "lin113311221/savault-skills",
+  "author": "lin113311221",
+  "publishedAt": "2026-09-09T02:30:10.000Z",
+  "stars": 0,
+  "description": "Sync Xiaohongshu and Bilibili collections to Notion with the local Savault CLI",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "bilibili",
+      "claude-code-skill",
+      "claude-skills",
+      "notion",
+      "xiaohongshu"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-09T02:32:29Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 3
+}

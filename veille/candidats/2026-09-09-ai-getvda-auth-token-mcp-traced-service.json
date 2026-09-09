@@ -1,0 +1,26 @@
+{
+  "id": "b9ad3d7810c223d0a3d8998fc035343719156aa2",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://auth-token-mcp-traced-service.getvda.ai/",
+  "title": "ai.getvda/auth-token-mcp-traced-service",
+  "author": "ai.getvda",
+  "publishedAt": "2026-09-03T11:40:30.571Z",
+  "stars": 0,
+  "description": "Auth Token MCP Traced Service",
+  "raw": {
+    "name": "ai.getvda/auth-token-mcp-traced-service",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://auth-token-mcp-traced-service.getvda.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-03T11:40:30.571823Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 3
+}

@@ -1,0 +1,41 @@
+{
+  "id": "bc278ff1ecdee709bd1b867a7deac525190da70f",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/baggybin/ask-fable",
+  "title": "baggybin/ask-fable",
+  "author": "baggybin",
+  "publishedAt": "2026-09-07T11:45:23.000Z",
+  "stars": 0,
+  "description": "Portable MCP reasoning server for coding agents — Claude Code, OpenCode, Kimi Code, Grok, Cursor, Codex, and any MCP client. Fable, Opus 5, and multi-model councils.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "agent-tools",
+      "ai-agents",
+      "anthropic",
+      "claude",
+      "claude-code",
+      "claude-fable",
+      "coding-agents",
+      "cursor",
+      "grok",
+      "kimi-code",
+      "llm",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "multi-agent",
+      "opencode",
+      "reasoning"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-09T08:08:39Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 4
+}

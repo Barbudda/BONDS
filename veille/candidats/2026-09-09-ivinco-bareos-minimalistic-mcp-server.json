@@ -1,0 +1,33 @@
+{
+  "id": "aee8db42666475482712e14b50c634b626a5c267",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/Ivinco/bareos-minimalistic-mcp-server",
+  "title": "Ivinco/bareos-minimalistic-mcp-server",
+  "author": "Ivinco",
+  "publishedAt": "2026-09-09T06:38:37.000Z",
+  "stars": 0,
+  "description": "Minimalistic MCP server for Bareos — a single-file Python script talking directly to the Director's native JSON API (no bconsole subprocess, no compiled binary).",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "backup",
+      "bareos",
+      "claude",
+      "llm-tools",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "python"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-09T06:59:41Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 3
+}

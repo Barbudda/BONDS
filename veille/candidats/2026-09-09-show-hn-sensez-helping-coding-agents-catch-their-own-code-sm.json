@@ -1,0 +1,21 @@
+{
+  "id": "6db33e368547a3fb4ea084933a888708a0cdc75f",
+  "source": "hn",
+  "kind": "inconnu",
+  "url": "https://github.com/popov95s/sensez",
+  "title": "Show HN: Sensez – helping coding agents catch their own code smells",
+  "author": "popov95s",
+  "publishedAt": "2026-09-02T14:29:54.000Z",
+  "stars": 2,
+  "description": "Hi HN — I’ve been frustrated by how many code smells coding agents produce - no matter how many instructions I put in the AGENTS.md, even the most capable models still reach for dict[str, Any], add multiple boolean flags to functions or hide logic in a heavy nested function that I can't easily unit",
+  "raw": {
+    "objectID": "49536840",
+    "hnUrl": "https://news.ycombinator.com/item?id=49536840",
+    "points": 2,
+    "num_comments": 0,
+    "query": "agent skills"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 3
+}

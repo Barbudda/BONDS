@@ -1,0 +1,42 @@
+{
+  "id": "5733470288152eb45b53e71c486d48da5367b1bc",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/opascope/skills",
+  "title": "opascope/skills",
+  "author": "opascope",
+  "publishedAt": "2026-09-07T16:52:33.000Z",
+  "stars": 0,
+  "description": "Work-process skills for Claude Code and Codex CLI. Each skill states one promise and ships the checks that would catch it breaking that promise.",
+  "raw": {
+    "topic": "claude-code-skills",
+    "topics": [
+      "agent-loop",
+      "agent-skills",
+      "agentic-workflows",
+      "ai-agents",
+      "anthropic",
+      "claude",
+      "claude-code",
+      "claude-code-skills",
+      "claude-skills",
+      "cli",
+      "codex",
+      "codex-cli",
+      "developer-tools",
+      "llm-tools",
+      "prompt-engineering",
+      "python",
+      "session-handoff",
+      "task-planning"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-08T13:32:02Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 5
+}

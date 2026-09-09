@@ -1,0 +1,29 @@
+{
+  "id": "752f03b3ccc8c46ee789ac39fe72ae7248e97052",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/firelock-ai/kin",
+  "title": "Kin (ai.kinlab/kin)",
+  "author": "ai.kinlab",
+  "publishedAt": "2026-09-08T08:13:30.133Z",
+  "stars": 0,
+  "description": "The system of record for AI-written software.",
+  "raw": {
+    "name": "ai.kinlab/kin",
+    "version": "0.7.5",
+    "repository": "https://github.com/firelock-ai/kin",
+    "websiteUrl": "https://kinlab.ai",
+    "remotes": [],
+    "packages": [
+      {
+        "registryType": "npm",
+        "identifier": "@kinlab/kin-mcp"
+      }
+    ],
+    "status": "active",
+    "updatedAt": "2026-09-08T08:13:30.133976Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": -1
+}

@@ -1,0 +1,35 @@
+{
+  "id": "86c7cc46cb028f1976a5e5bbe00f88573c5b97cc",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/ni-c/caldav-mcp",
+  "title": "ni-c/caldav-mcp",
+  "author": "ni-c",
+  "publishedAt": "2026-09-05T10:29:08.000Z",
+  "stars": 0,
+  "description": "MCP server for CalDAV calendars: events, tasks and journals over the open standard",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai",
+      "caldav",
+      "calendar",
+      "icalendar",
+      "llm",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "selfhosted",
+      "typescript",
+      "webdav"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-09T09:05:48Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 3
+}

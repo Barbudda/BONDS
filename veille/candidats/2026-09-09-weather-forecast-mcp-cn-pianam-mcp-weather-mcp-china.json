@@ -1,0 +1,26 @@
+{
+  "id": "25c2f472cc9f5238031c75d57a8f6537acd49c48",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/boy-373/weather-mcp-china",
+  "title": "Weather Forecast MCP (cn.pianam.mcp/weather-mcp-china)",
+  "author": "cn.pianam.mcp",
+  "publishedAt": "2026-09-03T00:22:46.914Z",
+  "stars": 0,
+  "description": "MCP server for current weather and multi-day forecasts worldwide, Chinese city names and output.",
+  "raw": {
+    "name": "cn.pianam.mcp/weather-mcp-china",
+    "version": "1.0.0",
+    "repository": "https://github.com/boy-373/weather-mcp-china",
+    "websiteUrl": null,
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-03T00:22:46.914595Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 4
+}

@@ -1,0 +1,34 @@
+{
+  "id": "1782063cc6f5805ed94e4f4d570999416dbcad51",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/s2dongman/knowledge-asset-health-check",
+  "title": "s2dongman/knowledge-asset-health-check",
+  "author": "s2dongman",
+  "publishedAt": "2026-09-06T10:26:14.000Z",
+  "stars": 1,
+  "description": "纯本地、无大模型的企业知识资产体检 Agent Skill",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "codex-skill",
+      "document-analysis",
+      "knowledge-management",
+      "offline-first",
+      "openclaw",
+      "python",
+      "trae-work",
+      "workbuddy"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-09T08:59:23Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 4
+}

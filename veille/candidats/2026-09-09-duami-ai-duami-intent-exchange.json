@@ -1,0 +1,26 @@
+{
+  "id": "c160acd1cf5853691bd380616f2eb8731fe33c28",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/mjbf5g7y8m-byte/matrix",
+  "title": "Duami (ai.duami/intent-exchange)",
+  "author": "ai.duami",
+  "publishedAt": "2026-09-04T17:34:52.069Z",
+  "stars": 0,
+  "description": "Swiss intent exchange for AI agents: wants/offers, match, bid, confirm. Free. No escrow.",
+  "raw": {
+    "name": "ai.duami/intent-exchange",
+    "version": "0.1.0",
+    "repository": "https://github.com/mjbf5g7y8m-byte/matrix",
+    "websiteUrl": "https://duami.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-04T17:34:52.069707Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 2
+}

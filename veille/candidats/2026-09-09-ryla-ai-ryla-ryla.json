@@ -1,0 +1,26 @@
+{
+  "id": "6fe28372ad868d0f66c20e9ef8c03301938a0eee",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://ryla.ai/en/mcp",
+  "title": "RYLA (ai.ryla/ryla)",
+  "author": "ai.ryla",
+  "publishedAt": "2026-09-04T23:47:05.678Z",
+  "stars": 0,
+  "description": "Generate AI influencer photos, face swaps, and character sheets with a consistent face.",
+  "raw": {
+    "name": "ai.ryla/ryla",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://ryla.ai/en/mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-04T23:47:05.678097Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": -1
+}

@@ -1,0 +1,26 @@
+{
+  "id": "16e70bda2855b59cf108d5b7bf41027f543d1613",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/Frankhoubre/imaginode-mcp",
+  "title": "ai.imaginode/imaginode",
+  "author": "ai.imaginode",
+  "publishedAt": "2026-09-08T14:07:45.408Z",
+  "stars": 0,
+  "description": "Generate AI images and videos from 89 models on one credit balance, refunds on failure.",
+  "raw": {
+    "name": "ai.imaginode/imaginode",
+    "version": "1.0.2",
+    "repository": "https://github.com/Frankhoubre/imaginode-mcp",
+    "websiteUrl": "https://imaginode.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-08T14:07:45.408742Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 2
+}

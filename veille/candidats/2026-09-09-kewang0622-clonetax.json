@@ -1,0 +1,32 @@
+{
+  "id": "ee70b030651e2794f05667c9ca5139a42c697287",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/KeWang0622/clonetax",
+  "title": "KeWang0622/clonetax",
+  "author": "KeWang0622",
+  "publishedAt": "2026-09-09T01:02:52.000Z",
+  "stars": 0,
+  "description": "Your coding agent doesn't fix Rust borrow errors, it clones until they go away. Six failing programs, real rustc output, and an agent skill derived from what the compiler actually says.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-coding",
+      "borrow-checker",
+      "claude-code",
+      "codex",
+      "cursor",
+      "rust",
+      "rustc"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-09T08:06:46Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 5
+}

@@ -1,0 +1,26 @@
+{
+  "id": "76a6ee2408956dd7ec34d3c2d89a8accd62dab73",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://authenticated-multi-llm-agent.getvda.ai/",
+  "title": "ai.getvda/authenticated-multi-llm-agent",
+  "author": "ai.getvda",
+  "publishedAt": "2026-09-03T11:40:00.436Z",
+  "stars": 0,
+  "description": "Authenticated Multi-LLM Agent",
+  "raw": {
+    "name": "ai.getvda/authenticated-multi-llm-agent",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://authenticated-multi-llm-agent.getvda.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-03T11:40:00.436425Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 3
+}

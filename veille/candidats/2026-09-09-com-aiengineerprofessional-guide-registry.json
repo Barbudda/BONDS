@@ -1,0 +1,26 @@
+{
+  "id": "8a8816f936dba15c1f495a19cae37f0f6a65c173",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/people-analyst/bicycle-guide",
+  "title": "com.aiengineerprofessional/guide-registry",
+  "author": "com.aiengineerprofessional",
+  "publishedAt": "2026-09-08T16:02:00.061Z",
+  "stars": 0,
+  "description": "Read-only Bicycle Guide registry: published guides, homes, taxonomy, capability spine. No auth.",
+  "raw": {
+    "name": "com.aiengineerprofessional/guide-registry",
+    "version": "1.0.0",
+    "repository": "https://github.com/people-analyst/bicycle-guide",
+    "websiteUrl": "https://aiengineerprofessional.com",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-08T16:02:00.06166Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": -1
+}

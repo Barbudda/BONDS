@@ -1,0 +1,31 @@
+{
+  "id": "b18e0339deef528f0efa4ca98f368cbadbabce45",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/srivardhan113/SRIFT-Open_Source",
+  "title": "SRIFT (app.srift/srift)",
+  "author": "app.srift",
+  "publishedAt": "2026-09-08T17:31:24.619Z",
+  "stars": 0,
+  "description": "Secure P2P file transfer and encrypted chat for AI agents. No accounts, no API keys.",
+  "raw": {
+    "name": "app.srift/srift",
+    "version": "2.2.15",
+    "repository": "https://github.com/srivardhan113/SRIFT-Open_Source",
+    "websiteUrl": "https://srift.app",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [
+      {
+        "registryType": "npm",
+        "identifier": "srift-transfer"
+      }
+    ],
+    "status": "active",
+    "updatedAt": "2026-09-08T17:31:24.619055Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 2
+}

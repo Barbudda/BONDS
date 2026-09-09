@@ -1,0 +1,32 @@
+{
+  "id": "3c045608af905746e92b53414b6fda3c1194e9bb",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/CordilleraSarl/clearotron",
+  "title": "CordilleraSarl/clearotron",
+  "author": "CordilleraSarl",
+  "publishedAt": "2026-09-04T18:49:44.000Z",
+  "stars": 0,
+  "description": "Trademark clearance engine. Searches the registers and the open web, rates the conflicts, and delivers a written report with the record behind every finding.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "brand-protection",
+      "intellectual-property",
+      "legal-tech",
+      "mcp-server",
+      "nodejs",
+      "trademark",
+      "trademark-clearance",
+      "trademark-search"
+    ],
+    "language": "JavaScript",
+    "license": "AGPL-3.0",
+    "pushed_at": "2026-09-09T08:48:12Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 1
+}

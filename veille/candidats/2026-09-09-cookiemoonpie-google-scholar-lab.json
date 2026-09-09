@@ -1,0 +1,27 @@
+{
+  "id": "5cf62c60d4f9989ee2c6e4e5c9cc44d107a07619",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/CookieMoonPie/google-scholar-lab",
+  "title": "CookieMoonPie/google-scholar-lab",
+  "author": "CookieMoonPie",
+  "publishedAt": "2026-09-09T01:46:00.000Z",
+  "stars": 0,
+  "description": "Claude Code skill for literature research: turn a research question into a ranked literature table — keyword extraction → Google Scholar search (CDP) → auto-annotation → xlsx export.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "claude-skills",
+      "google-scholar",
+      "google-scholar-search"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-09T02:55:20Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 4
+}

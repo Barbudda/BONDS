@@ -1,0 +1,35 @@
+{
+  "id": "748ff7e776c7b7b621c2564072fea3c58cace319",
+  "source": "npm",
+  "kind": "skill",
+  "url": "https://www.npmjs.com/package/claude-mem",
+  "title": "claude-mem",
+  "author": "thedotmack",
+  "publishedAt": "2026-09-05T05:23:13.461Z",
+  "stars": 0,
+  "description": "Memory compression system for Claude Code - persist context across sessions",
+  "raw": {
+    "version": "13.24.1",
+    "repository": "https://github.com/thedotmack/claude-mem",
+    "homepage": "https://github.com/thedotmack/claude-mem#readme",
+    "license": "Apache-2.0",
+    "keywords": [
+      "claude",
+      "claude-code",
+      "claude-agent-sdk",
+      "mcp",
+      "plugin",
+      "memory",
+      "compression",
+      "knowledge-graph",
+      "transcript",
+      "typescript",
+      "nodejs"
+    ],
+    "downloadsWeekly": 18841,
+    "keyword": "claude-code"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 3
+}

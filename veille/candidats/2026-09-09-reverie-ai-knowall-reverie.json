@@ -1,0 +1,29 @@
+{
+  "id": "38d4d678bfe9b8570ed814f720392116e8881613",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/knowall-ai/mcp-reverie",
+  "title": "Reverie (ai.knowall/reverie)",
+  "author": "ai.knowall",
+  "publishedAt": "2026-09-06T21:18:41.427Z",
+  "stars": 0,
+  "description": "Graph memory that dreams: Neo4j knowledge-graph memory for AI agents with hybrid search",
+  "raw": {
+    "name": "ai.knowall/reverie",
+    "version": "0.5.2",
+    "repository": "https://github.com/knowall-ai/mcp-reverie",
+    "websiteUrl": "https://github.com/knowall-ai/mcp-reverie#readme",
+    "remotes": [],
+    "packages": [
+      {
+        "registryType": "npm",
+        "identifier": "@knowall-ai/reverie"
+      }
+    ],
+    "status": "active",
+    "updatedAt": "2026-09-06T21:18:41.427394Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 2
+}

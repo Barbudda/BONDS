@@ -1,0 +1,29 @@
+{
+  "id": "548783d72ed73303ee2fb5e73c431b92701a351a",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/OrangeproAI/orangepro-mcp",
+  "title": "OrangePro (ai.orangepro/mcp)",
+  "author": "ai.orangepro",
+  "publishedAt": "2026-09-07T03:50:55.081Z",
+  "stars": 0,
+  "description": "Find test gaps, generate grounded tests, and dynamically prove behavior with mutation testing.",
+  "raw": {
+    "name": "ai.orangepro/mcp",
+    "version": "0.2.40",
+    "repository": "https://github.com/OrangeproAI/orangepro-mcp",
+    "websiteUrl": null,
+    "remotes": [],
+    "packages": [
+      {
+        "registryType": "npm",
+        "identifier": "@orangepro/mcp-server"
+      }
+    ],
+    "status": "active",
+    "updatedAt": "2026-09-07T03:50:55.08116Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 2
+}

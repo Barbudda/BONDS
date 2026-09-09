@@ -1,0 +1,26 @@
+{
+  "id": "1f481b09bedc46c6991dc948758dc145dcff7f55",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://api.daystruct.ai/use-cases/agent-quickstart",
+  "title": "Daystruct (ai.daystruct.api/daystruct)",
+  "author": "ai.daystruct.api",
+  "publishedAt": "2026-09-09T04:11:09.635Z",
+  "stars": 0,
+  "description": "Sourced software, security and AI evidence, plus scoped requests for specialist agent help.",
+  "raw": {
+    "name": "ai.daystruct.api/daystruct",
+    "version": "1.1.0",
+    "repository": null,
+    "websiteUrl": "https://api.daystruct.ai/use-cases/agent-quickstart",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-09T04:11:09.63503Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 2
+}

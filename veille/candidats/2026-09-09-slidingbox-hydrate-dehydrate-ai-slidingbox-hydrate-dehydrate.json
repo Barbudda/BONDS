@@ -1,0 +1,29 @@
+{
+  "id": "bcaadd1282fa3e55bc913599a6ccc3babdfbf45b",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/slidingbox/hydrate-dehydrate-mcp",
+  "title": "Slidingbox Hydrate/Dehydrate (ai.slidingbox/hydrate-dehydrate)",
+  "author": "ai.slidingbox",
+  "publishedAt": "2026-09-08T22:40:38.869Z",
+  "stars": 0,
+  "description": "Hand a secret to another agent as an encrypted, pay-per-read token, delivered exactly once.",
+  "raw": {
+    "name": "ai.slidingbox/hydrate-dehydrate",
+    "version": "0.2.0",
+    "repository": "https://github.com/slidingbox/hydrate-dehydrate-mcp",
+    "websiteUrl": "https://slidingbox.ai",
+    "remotes": [],
+    "packages": [
+      {
+        "registryType": "npm",
+        "identifier": "@slidingbox/hydrate-dehydrate-mcp"
+      }
+    ],
+    "status": "active",
+    "updatedAt": "2026-09-08T22:40:38.869541Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 2
+}

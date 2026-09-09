@@ -1,0 +1,29 @@
+{
+  "id": "fac7b6b51038fd61caf364e660ead5c227f8126e",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/servelink-swyftlabs/serve-mcp",
+  "title": "serve (cc.servelink/serve)",
+  "author": "cc.servelink",
+  "publishedAt": "2026-09-07T16:03:00.343Z",
+  "stars": 0,
+  "description": "Public links for local services and static artifacts: live from your machine or hosted by Serve.",
+  "raw": {
+    "name": "cc.servelink/serve",
+    "version": "0.8.8",
+    "repository": "https://github.com/servelink-swyftlabs/serve-mcp",
+    "websiteUrl": "https://servelink.cc",
+    "remotes": [],
+    "packages": [
+      {
+        "registryType": "npm",
+        "identifier": "@servelink/serve"
+      }
+    ],
+    "status": "active",
+    "updatedAt": "2026-09-07T16:03:00.343277Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": -1
+}

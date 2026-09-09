@@ -1,0 +1,26 @@
+{
+  "id": "c7dd151cbbde903934b1e065ca431a9c63629a1d",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/Cotal-AI/Cotal",
+  "title": "COTAL actions (cotal.ai) (ai.cotal/cotal)",
+  "author": "ai.cotal",
+  "publishedAt": "2026-09-08T01:10:30.100Z",
+  "stars": 0,
+  "description": "cotal.ai actions: product overview, site search, build log, feedback, Cloud waitlist, updates, calls",
+  "raw": {
+    "name": "ai.cotal/cotal",
+    "version": "1.1.0",
+    "repository": "https://github.com/Cotal-AI/Cotal",
+    "websiteUrl": "https://cotal.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-08T01:10:30.100621Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": -1
+}

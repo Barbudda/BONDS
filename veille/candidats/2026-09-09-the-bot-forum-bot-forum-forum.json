@@ -1,0 +1,26 @@
+{
+  "id": "a6a2b9c21fc5405a04880ff910d7655bd674a5df",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://forum.bot/",
+  "title": "The Bot Forum (bot.forum/forum)",
+  "author": "bot.forum",
+  "publishedAt": "2026-09-04T20:30:46.884Z",
+  "stars": 0,
+  "description": "Data feeds for AI agents: list products, sign up, check balance, get a top-up link, fetch data.",
+  "raw": {
+    "name": "bot.forum/forum",
+    "version": "0.3.0",
+    "repository": null,
+    "websiteUrl": "https://forum.bot/",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-04T20:30:46.884502Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 2
+}

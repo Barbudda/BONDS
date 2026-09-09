@@ -1,0 +1,26 @@
+{
+  "id": "616b0b3a76328a67719743e62fd4d6655c554c0a",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/chibitek/nexus",
+  "title": "Nexus Memory (com.chibitek/nexus)",
+  "author": "com.chibitek",
+  "publishedAt": "2026-09-06T16:43:16.185Z",
+  "stars": 0,
+  "description": "Owner-scoped Nexus memory: search, facts, captures, KYC. Not Mochii's work graph.",
+  "raw": {
+    "name": "com.chibitek/nexus",
+    "version": "0.1.0",
+    "repository": "https://github.com/chibitek/nexus",
+    "websiteUrl": "https://nexus.chibitek.com",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-06T16:43:16.185414Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": -1
+}

@@ -1,0 +1,33 @@
+{
+  "id": "56d9a55af2c3f5ef96acfb328bc61e1a935f286b",
+  "source": "npm",
+  "kind": "skill",
+  "url": "https://www.npmjs.com/package/gmgn-cli",
+  "title": "gmgn-cli",
+  "author": "GitHub Actions",
+  "publishedAt": "2026-09-04T08:13:19.462Z",
+  "stars": 0,
+  "description": "GMGN OpenAPI CLI — call GMGN market, token, portfolio and swap APIs from the command line",
+  "raw": {
+    "version": "1.6.1",
+    "repository": "https://github.com/GMGNAI/gmgn-skills",
+    "homepage": "https://github.com/GMGNAI/gmgn-skills#readme",
+    "license": "MIT",
+    "keywords": [
+      "gmgn",
+      "crypto",
+      "solana",
+      "token",
+      "defi",
+      "swap",
+      "portfolio",
+      "market",
+      "claude-skill"
+    ],
+    "downloadsWeekly": 11121,
+    "keyword": "claude-skill"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 3
+}

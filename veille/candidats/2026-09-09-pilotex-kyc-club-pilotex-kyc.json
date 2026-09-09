@@ -1,0 +1,26 @@
+{
+  "id": "4b19e52d5266ca3c21a2741f591fd2bbe5c2602d",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://pilotex.club/",
+  "title": "Pilotex KYC (club.pilotex/kyc)",
+  "author": "club.pilotex",
+  "publishedAt": "2026-09-08T14:11:53.320Z",
+  "stars": 0,
+  "description": "KYC verification on autopilot for Bybit, MEXC and Bitget. 150 countries, pay per result.",
+  "raw": {
+    "name": "club.pilotex/kyc",
+    "version": "1.0.2",
+    "repository": null,
+    "websiteUrl": "https://pilotex.club",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-08T14:11:53.320854Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": -1
+}

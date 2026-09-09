@@ -1,0 +1,26 @@
+{
+  "id": "83104c47e9a8c8a6558e0569087ce7c4e7272cc8",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://llm-orchestration-traced-agent.getvda.ai/",
+  "title": "ai.getvda/llm-orchestration-traced-agent",
+  "author": "ai.getvda",
+  "publishedAt": "2026-09-03T11:40:04.208Z",
+  "stars": 0,
+  "description": "LLM Orchestration Traced Agent",
+  "raw": {
+    "name": "ai.getvda/llm-orchestration-traced-agent",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://llm-orchestration-traced-agent.getvda.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-03T11:40:04.208635Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 3
+}

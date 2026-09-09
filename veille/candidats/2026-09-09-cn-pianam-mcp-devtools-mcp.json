@@ -1,0 +1,26 @@
+{
+  "id": "3604c9e4b33485fe8552520281d214128ac11071",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/boy-373/devtools-mcp",
+  "title": "cn.pianam.mcp/devtools-mcp",
+  "author": "cn.pianam.mcp",
+  "publishedAt": "2026-09-05T03:43:23.033Z",
+  "stars": 0,
+  "description": "Developer toolkit: UUID, timestamp, unit conversion, JSON tools, and QR code (SVG). Free.",
+  "raw": {
+    "name": "cn.pianam.mcp/devtools-mcp",
+    "version": "1.0.0",
+    "repository": "https://github.com/boy-373/devtools-mcp",
+    "websiteUrl": null,
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-05T03:43:23.033536Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 3
+}

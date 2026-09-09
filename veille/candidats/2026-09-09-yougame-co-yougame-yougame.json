@@ -1,0 +1,26 @@
+{
+  "id": "57c0cf1750051d9ab2f43d71454dac35807cf3bb",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://yougame.co/plugin",
+  "title": "YouGame (co.yougame/yougame)",
+  "author": "co.yougame",
+  "publishedAt": "2026-09-05T18:19:42.686Z",
+  "stars": 0,
+  "description": "Publish a browser game on YouGame: the build rules, the leaderboard SDK, pre-upload checks.",
+  "raw": {
+    "name": "co.yougame/yougame",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://yougame.co/plugin",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-05T18:19:42.686843Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 2
+}

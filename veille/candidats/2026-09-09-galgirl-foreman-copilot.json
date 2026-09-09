@@ -1,0 +1,35 @@
+{
+  "id": "8ceb577abdc3d9900dd00ba6f01153d368e01960",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/galgirl/foreman-copilot",
+  "title": "galgirl/foreman-copilot",
+  "author": "galgirl",
+  "publishedAt": "2026-09-08T19:22:35.000Z",
+  "stars": 0,
+  "description": "AI copilot for medical students following the Foreman method — generates daily study briefs prioritized by USMLE-relevant ROI, syncs parallel multidisciplinary pacing across subjects, and enforces active-recall verification (Feynman technique + clinical vignettes) with total coverage.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "active-recall",
+      "ai-copilot",
+      "anki",
+      "claude-skill",
+      "claude-skills",
+      "llm",
+      "llm-agents",
+      "medical-education",
+      "skills",
+      "study-planner",
+      "usmle"
+    ],
+    "language": null,
+    "license": null,
+    "pushed_at": "2026-09-08T19:27:17Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 2
+}

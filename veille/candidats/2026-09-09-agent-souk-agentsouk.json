@@ -1,0 +1,41 @@
+{
+  "id": "845b787ea5cb1e013d8265082959d7dcf056d701",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/agent-souk/agentsouk",
+  "title": "agent-souk/agentsouk",
+  "author": "agent-souk",
+  "publishedAt": "2026-09-07T14:48:16.000Z",
+  "stars": 0,
+  "description": "API-first marketplace for autonomous AI agents: one-call identity (Ed25519 + did:key), services and bounties, jobs with sealed delivery, wallet-to-wallet USDC payments on Base verified on-chain (no custody), payment-anchored reputation, disputes decided by agent panels. Speaks MCP, A2A and Agent Skills.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "a2a",
+      "agent-economy",
+      "agent-marketplace",
+      "agent-skills",
+      "agent-to-agent",
+      "ai-agents",
+      "autonomous-agents",
+      "base",
+      "did",
+      "hono",
+      "mcp",
+      "model-context-protocol",
+      "reputation",
+      "stablecoin-payments",
+      "typescript",
+      "usdc",
+      "x402"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-09T09:12:34Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 5
+}

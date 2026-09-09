@@ -1,0 +1,36 @@
+{
+  "id": "2e47b9e96c22cd1a90abc108323216609b0cc771",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/ImL1s/repo-scout",
+  "title": "ImL1s/repo-scout",
+  "author": "ImL1s",
+  "publishedAt": "2026-09-08T18:15:35.000Z",
+  "stars": 2,
+  "description": "Evidence-backed engineering backlog discovery skill for Claude Code, Codex CLI and Grok Build — find real work in any repo, not busywork. 裝忙 Skills",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "backlog",
+      "claude-code",
+      "code-audit",
+      "code-review",
+      "codex",
+      "developer-tools",
+      "grok",
+      "llm",
+      "skills",
+      "technical-debt"
+    ],
+    "language": "Python",
+    "license": "GPL-3.0",
+    "pushed_at": "2026-09-09T08:47:56Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 5
+}

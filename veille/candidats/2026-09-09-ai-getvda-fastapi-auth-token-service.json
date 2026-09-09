@@ -1,0 +1,26 @@
+{
+  "id": "772fc1026c9bd173d9ea7c880bd4966b38f8dd10",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://fastapi-auth-token-service.getvda.ai/",
+  "title": "ai.getvda/fastapi-auth-token-service",
+  "author": "ai.getvda",
+  "publishedAt": "2026-09-03T11:40:27.077Z",
+  "stars": 0,
+  "description": "FastAPI Auth Token Service",
+  "raw": {
+    "name": "ai.getvda/fastapi-auth-token-service",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://fastapi-auth-token-service.getvda.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-03T11:40:27.077652Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": -1
+}

@@ -1,0 +1,26 @@
+{
+  "id": "82a5797255f6f899dbeb37b5758a46fec366dd99",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://waapi.app/mcp",
+  "title": "WaAPI (app.waapi/waapi)",
+  "author": "app.waapi",
+  "publishedAt": "2026-09-04T07:46:46.574Z",
+  "stars": 0,
+  "description": "Messaging tools for AI agents: send messages, manage chats, groups and channels.",
+  "raw": {
+    "name": "app.waapi/waapi",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://waapi.app/mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-04T07:46:46.574733Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 2
+}

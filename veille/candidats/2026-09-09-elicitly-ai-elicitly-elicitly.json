@@ -1,0 +1,29 @@
+{
+  "id": "3ce924d3009df750d1031335858ae2e99f3918b6",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/elicitly/elicitly",
+  "title": "Elicitly (ai.elicitly/elicitly)",
+  "author": "ai.elicitly",
+  "publishedAt": "2026-09-07T20:03:55.192Z",
+  "stars": 0,
+  "description": "Human-in-the-loop for AI agents over MCP elicitation: confirm/form dialogs plus a capability doctor",
+  "raw": {
+    "name": "ai.elicitly/elicitly",
+    "version": "0.7.2",
+    "repository": "https://github.com/elicitly/elicitly",
+    "websiteUrl": "https://www.elicitly.ai",
+    "remotes": [],
+    "packages": [
+      {
+        "registryType": "npm",
+        "identifier": "elicitly"
+      }
+    ],
+    "status": "active",
+    "updatedAt": "2026-09-07T20:03:55.192277Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 3
+}

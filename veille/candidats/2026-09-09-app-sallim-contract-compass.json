@@ -1,0 +1,26 @@
+{
+  "id": "3b0ccc5b8c44d68a710fcb4e530cfaaf60f81c6b",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/sallim-app/contract-compass",
+  "title": "app.sallim/contract-compass",
+  "author": "app.sallim",
+  "publishedAt": "2026-09-07T22:16:25.829Z",
+  "stars": 0,
+  "description": "Korean public procurement law: rule-engine rulings, statutes search, live court precedents",
+  "raw": {
+    "name": "app.sallim/contract-compass",
+    "version": "1.28.1",
+    "repository": "https://github.com/sallim-app/contract-compass",
+    "websiteUrl": "https://contract.sallim.app",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-07T22:16:25.829184Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": -1
+}

@@ -1,0 +1,26 @@
+{
+  "id": "1fa1fb1c2d0330ab1652d2ae82dce2d77ea863f0",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://perlucem.ai/",
+  "title": "Perlucem TBPI — Bank Performance Intelligence (ai.perlucem/tbpi)",
+  "author": "ai.perlucem",
+  "publishedAt": "2026-09-02T20:26:44.881Z",
+  "stars": 0,
+  "description": "Bank-scoped TBPI analytics for community bank executives. Perlucem account required.",
+  "raw": {
+    "name": "ai.perlucem/tbpi",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://perlucem.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-02T20:26:44.881152Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": -1
+}

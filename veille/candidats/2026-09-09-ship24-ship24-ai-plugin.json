@@ -1,0 +1,33 @@
+{
+  "id": "88aee03d8b69b56717ee97223a575687de18edf4",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/ship24/ship24-ai-plugin",
+  "title": "ship24/ship24-ai-plugin",
+  "author": "ship24",
+  "publishedAt": "2026-09-09T07:29:06.000Z",
+  "stars": 0,
+  "description": "Ship24 plugin for AI coding agents: skills, integration reviewer and Tracking MCP server for Claude Code, Cursor, Codex, Copilot and Gemini CLI.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code-plugin",
+      "codex-plugin",
+      "cursor-plugin",
+      "gemini-cli-extension",
+      "mcp",
+      "ship24",
+      "shipment-tracking",
+      "tracking-api"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-09T08:26:04Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 5
+}

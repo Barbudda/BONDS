@@ -1,0 +1,26 @@
+{
+  "id": "93b66706a056282977135a9401175520fb6b7609",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://www.carpedia.com.br/mcp",
+  "title": "Carpedia (br.com.carpedia/carpedia)",
+  "author": "br.com.carpedia",
+  "publishedAt": "2026-09-07T13:25:51.038Z",
+  "stars": 0,
+  "description": "Catálogo de veículos do Brasil: preço FIPE com histórico, ficha técnica, custo de uso e vendas.",
+  "raw": {
+    "name": "br.com.carpedia/carpedia",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://www.carpedia.com.br/mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-07T13:25:51.038026Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": -1
+}

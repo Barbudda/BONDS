@@ -1,0 +1,26 @@
+{
+  "id": "721846c9cc79f01d8aae73a1f3a87acfead1f88b",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/sallim-app/korea-realty",
+  "title": "app.sallim/korea-realty",
+  "author": "app.sallim",
+  "publishedAt": "2026-09-09T04:09:57.295Z",
+  "stars": 0,
+  "description": "Korean real estate: court auctions, 10M+ MOLIT records, subscription notice facts, loan/DSR rules",
+  "raw": {
+    "name": "app.sallim/korea-realty",
+    "version": "0.82.13",
+    "repository": "https://github.com/sallim-app/korea-realty",
+    "websiteUrl": "https://realty.sallim.app/mcp/pricing",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-09T04:09:57.295661Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": -4
+}

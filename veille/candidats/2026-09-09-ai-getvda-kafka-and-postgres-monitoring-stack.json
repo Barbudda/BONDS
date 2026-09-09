@@ -1,0 +1,26 @@
+{
+  "id": "8654d9e6e51d253d2cc0b9ea38e0e571b74bc265",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://postgres-prometheus-kafka-stack-generator.getvda.ai/",
+  "title": "ai.getvda/kafka-and-postgres-monitoring-stack",
+  "author": "ai.getvda",
+  "publishedAt": "2026-09-03T11:40:41.510Z",
+  "stars": 0,
+  "description": "Kafka and Postgres Monitoring Stack",
+  "raw": {
+    "name": "ai.getvda/kafka-and-postgres-monitoring-stack",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://postgres-prometheus-kafka-stack-generator.getvda.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-03T11:40:41.510625Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": -1
+}

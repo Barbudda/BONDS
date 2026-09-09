@@ -1,0 +1,33 @@
+{
+  "id": "f559b71c945148f2f466f476b24e59313332d406",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/vamsi0206/Codebase-health-agent-MCP-",
+  "title": "vamsi0206/Codebase-health-agent-MCP-",
+  "author": "vamsi0206",
+  "publishedAt": "2026-09-09T05:16:56.000Z",
+  "stars": 1,
+  "description": "A multi-agent AI system that audits any codebase and generates a styled health report (PDF). Built with LangGraph, MCP, and Gemini — three specialized agents scan structure, review code, and write the report.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "code-analysis",
+      "developer-tools",
+      "langgraph",
+      "llm-tools",
+      "mcp-server",
+      "multi-agent",
+      "static-analysis",
+      "tool-calling"
+    ],
+    "language": "Python",
+    "license": null,
+    "pushed_at": "2026-09-09T07:00:12Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 4
+}

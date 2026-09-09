@@ -1,0 +1,26 @@
+{
+  "id": "684d5b4347463f0583eb991b204b860243350e42",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://www.akkrudata.ai/",
+  "title": "AkkruData (ai.akkrudata/akkrudata)",
+  "author": "ai.akkrudata",
+  "publishedAt": "2026-09-08T20:43:00.297Z",
+  "stars": 0,
+  "description": "SEC filings, financial statements, metrics, insider and institutional holdings as structured data",
+  "raw": {
+    "name": "ai.akkrudata/akkrudata",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://www.akkrudata.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-08T20:43:00.297171Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": -1
+}

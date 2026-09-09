@@ -1,0 +1,26 @@
+{
+  "id": "e8211ff944d4ab0caee95e6e8864cd28b17b123d",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://llm-observability-orchestration.getvda.ai/",
+  "title": "ai.getvda/llm-observability-orchestration",
+  "author": "ai.getvda",
+  "publishedAt": "2026-09-03T11:40:00.949Z",
+  "stars": 0,
+  "description": "LLM Observability & Orchestration Agent",
+  "raw": {
+    "name": "ai.getvda/llm-observability-orchestration",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://llm-observability-orchestration.getvda.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-03T11:40:00.949358Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 2
+}

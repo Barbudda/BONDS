@@ -1,0 +1,33 @@
+{
+  "id": "5dc3060366ff83267ac7adc0f1cecdc4712f0b21",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/emanoeI/spec-agent-skill",
+  "title": "emanoeI/spec-agent-skill",
+  "author": "emanoeI",
+  "publishedAt": "2026-09-09T03:09:25.000Z",
+  "stars": 0,
+  "description": "Spec is a Markdown-first planning skill for coding agents. It creates project context, routes each request through the relevant checks, and writes implementation prompts with scope, risks, tests, and rollback notes.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "ai",
+      "ai-agent",
+      "ai-safety",
+      "claude",
+      "claude-skills",
+      "enginering",
+      "enginering-software",
+      "skills",
+      "vibecoding"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-09T04:45:17Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 5
+}

@@ -1,0 +1,31 @@
+{
+  "id": "970b1a82796faa79581112907765182126703f65",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/scalably-io/google-ads-mcp",
+  "title": "scalably-io/google-ads-mcp",
+  "author": "scalably-io",
+  "publishedAt": "2026-09-09T04:33:54.000Z",
+  "stars": 0,
+  "description": "Google Ads MCP server: GAQL queries, resources, recommendations, keyword ideas and forecasts, change history. Runs in production at Scalably.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "claude-code",
+      "codex",
+      "google-ads",
+      "mcp",
+      "mcp-server",
+      "ppc",
+      "scalably"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-09T06:25:52Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 3
+}

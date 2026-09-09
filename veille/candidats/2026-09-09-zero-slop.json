@@ -1,0 +1,43 @@
+{
+  "id": "2d67e92d1d006e3fba4040da9d3986636fd3c578",
+  "source": "npm",
+  "kind": "skill",
+  "url": "https://www.npmjs.com/package/zero-slop",
+  "title": "zero-slop",
+  "author": "GitHub Actions",
+  "publishedAt": "2026-09-08T23:47:43.027Z",
+  "stars": 0,
+  "description": "An editing skill, offline writing checks, and a CLI for the hosted Zero Slop MCP pipeline. Find stock AI phrasing, rewrite, and check source details.",
+  "raw": {
+    "version": "2.11.5",
+    "repository": "https://github.com/manavmishra/ZeroSlop",
+    "homepage": "https://zero-slop.ai",
+    "license": "MIT",
+    "keywords": [
+      "agent-skill",
+      "agent-skills",
+      "skills",
+      "claude-code",
+      "claude-skill",
+      "codex",
+      "cursor",
+      "ai-slop",
+      "de-slop",
+      "humanizer",
+      "humanize-ai-text",
+      "prose-linter",
+      "ai-writing",
+      "writing-tools",
+      "editing",
+      "cli",
+      "mcp",
+      "rest-api",
+      "prose"
+    ],
+    "downloadsWeekly": 1608,
+    "keyword": "claude-skill"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 4
+}

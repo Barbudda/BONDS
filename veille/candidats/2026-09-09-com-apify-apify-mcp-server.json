@@ -1,0 +1,26 @@
+{
+  "id": "e9483d71071ea549e23f509869aeea6689cfef21",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/apify/apify-mcp-server",
+  "title": "com.apify/apify-mcp-server",
+  "author": "com.apify",
+  "publishedAt": "2026-09-09T07:38:09.202Z",
+  "stars": 0,
+  "description": "Extract data from any website with thousands of scrapers, crawlers, and automations on Apify Store ⚡",
+  "raw": {
+    "name": "com.apify/apify-mcp-server",
+    "version": "0.15.5",
+    "repository": "https://github.com/apify/apify-mcp-server",
+    "websiteUrl": null,
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-09T07:38:09.202951Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 2
+}

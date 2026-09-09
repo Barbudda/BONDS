@@ -1,0 +1,21 @@
+{
+  "id": "0a3f6ba3e309ff775be647f35771f7520f5fe688",
+  "source": "hn",
+  "kind": "inconnu",
+  "url": "https://github.com/crackanimad0r/MesaOS",
+  "title": "Show HN: MesaOS – An operating system written from scratch in Rust",
+  "author": "crackanimador",
+  "publishedAt": "2026-09-03T17:56:50.000Z",
+  "stars": 4,
+  "description": "Hello! I'm a student from Spain and I'm the creator of MesaOS, an open-source operating system written from scratch in Rust for x86_64. I've been working on it mostly by myself. MesaOS currently has: A hybrid kernel Preemptive multitasking A Linux driver shim with 400+ exported kernel symbols (still",
+  "raw": {
+    "objectID": "49553980",
+    "hnUrl": "https://news.ycombinator.com/item?id=49553980",
+    "points": 4,
+    "num_comments": 13,
+    "query": "design skill"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": -2
+}

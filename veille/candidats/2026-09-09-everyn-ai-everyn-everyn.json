@@ -1,0 +1,26 @@
+{
+  "id": "f3e50b5f6537fb9dc36fd3da7f36c8fa2907176d",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://www.everyn.ai/",
+  "title": "Everyn (ai.everyn/everyn)",
+  "author": "ai.everyn",
+  "publishedAt": "2026-09-03T02:43:39.718Z",
+  "stars": 0,
+  "description": "Use Everyn's hosted MCP server to turn datasets into reviewed, exportable results.",
+  "raw": {
+    "name": "ai.everyn/everyn",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://www.everyn.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-03T02:43:39.718728Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 2
+}

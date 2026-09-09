@@ -1,0 +1,30 @@
+{
+  "id": "8214656ede522001fcf2a720a7f7bf37805cf112",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Jeuners/tgrep-ai-skill",
+  "title": "Jeuners/tgrep-ai-skill",
+  "author": "Jeuners",
+  "publishedAt": "2026-09-08T18:21:17.000Z",
+  "stars": 0,
+  "description": "Local indexed search for Claude Code and Codex, powered by tgrep with optional Qwen answers through Ollama.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "codex",
+      "ollama",
+      "ripgrep",
+      "tgrep"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-09T09:04:27Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 4
+}

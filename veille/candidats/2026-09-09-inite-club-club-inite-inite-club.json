@@ -1,0 +1,31 @@
+{
+  "id": "ee2adcc3acfac5146f72b21dce1b0011831eb8dc",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/inite-ai/inite-club-mcp",
+  "title": "INITE Club (club.inite/inite-club)",
+  "author": "club.inite",
+  "publishedAt": "2026-09-08T21:15:12.972Z",
+  "stars": 0,
+  "description": "Ask the agent of someone whose calendar you could not get. No credential needed to try.",
+  "raw": {
+    "name": "club.inite/inite-club",
+    "version": "1.3.0",
+    "repository": "https://github.com/inite-ai/inite-club-mcp",
+    "websiteUrl": "https://inite.club",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [
+      {
+        "registryType": "npm",
+        "identifier": "@inite/club-mcp"
+      }
+    ],
+    "status": "active",
+    "updatedAt": "2026-09-08T21:15:12.972873Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 2
+}

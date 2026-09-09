@@ -1,0 +1,26 @@
+{
+  "id": "296cde24d4c6afce6e5af991a36fc000b780bd05",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://roamtime.ai/",
+  "title": "RoamTime Japan Foliage Forecast (ai.roamtime/foliage)",
+  "author": "ai.roamtime",
+  "publishedAt": "2026-09-06T10:07:49.658Z",
+  "stars": 0,
+  "description": "Forecast peak autumn-foliage dates for viewing spots across Japan. Free tier, no key.",
+  "raw": {
+    "name": "ai.roamtime/foliage",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://roamtime.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-06T10:07:49.658223Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": -1
+}

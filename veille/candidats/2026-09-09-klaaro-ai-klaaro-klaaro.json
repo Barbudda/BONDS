@@ -1,0 +1,26 @@
+{
+  "id": "fb3ba540b214134f2c0552b28b179dea5f170760",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://klaaro.ai/docs/mcp",
+  "title": "Klaaro (ai.klaaro/klaaro)",
+  "author": "ai.klaaro",
+  "publishedAt": "2026-09-03T12:15:42.015Z",
+  "stars": 0,
+  "description": "Query Klaaro datasets, documents, and extracted records from any agent.",
+  "raw": {
+    "name": "ai.klaaro/klaaro",
+    "version": "0.15.1",
+    "repository": null,
+    "websiteUrl": "https://klaaro.ai/docs/mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-03T12:15:42.015674Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 2
+}

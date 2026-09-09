@@ -1,0 +1,26 @@
+{
+  "id": "69b883c83e5ff315dc84b4873b5e87fb802a49c5",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://augenix.ai/mcp",
+  "title": "Augenix (ai.augenix/build)",
+  "author": "ai.augenix",
+  "publishedAt": "2026-09-03T15:42:22.743Z",
+  "stars": 0,
+  "description": "Free preview websites for local trades, then Stripe Checkout for $29/mo hosting.",
+  "raw": {
+    "name": "ai.augenix/build",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://augenix.ai/mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-03T15:42:22.743962Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": -1
+}

@@ -1,0 +1,31 @@
+{
+  "id": "b7d7116d5b4ab4a9818f13bd51e3e85a7060af50",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://aave.com/",
+  "title": "Aave MCP (com.aave/mcp)",
+  "author": "com.aave",
+  "publishedAt": "2026-09-02T16:25:39.735Z",
+  "stars": 0,
+  "description": "Official Aave MCP for V3 and V4 markets, positions, governance, and transaction preparation.",
+  "raw": {
+    "name": "com.aave/mcp",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://aave.com",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [
+      {
+        "registryType": "npm",
+        "identifier": "@aave/mcp"
+      }
+    ],
+    "status": "active",
+    "updatedAt": "2026-09-02T16:25:39.735121Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 4
+}

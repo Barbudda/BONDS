@@ -1,0 +1,27 @@
+{
+  "id": "ddbc353b1337cbb2c5cc6b539f99dca571f5ba01",
+  "source": "npm",
+  "kind": "skill",
+  "url": "https://www.npmjs.com/package/@ai-sdk/harness-claude-code",
+  "title": "@ai-sdk/harness-claude-code",
+  "author": "GitHub Actions",
+  "publishedAt": "2026-09-08T20:15:58.087Z",
+  "stars": 0,
+  "description": "`HarnessV1` adapter backed by [`@anthropic-ai/claude-agent-sdk`](https://www.npmjs.com/package/@anthropic-ai/claude-agent-sdk), which drives the `claude` CLI. The adapter ships a bridge process that runs inside a sandbox and talks to the host over a WebSo",
+  "raw": {
+    "version": "1.0.108",
+    "repository": "https://github.com/vercel/ai",
+    "homepage": "https://ai-sdk.dev/docs",
+    "license": "Apache-2.0",
+    "keywords": [
+      "ai",
+      "harness",
+      "claude-code"
+    ],
+    "downloadsWeekly": 52390,
+    "keyword": "claude-code"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 5
+}

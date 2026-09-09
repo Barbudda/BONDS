@@ -1,0 +1,26 @@
+{
+  "id": "84384b6ccc69dadc5cfa45def60f324348360383",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://aginera.ai/agents",
+  "title": "Aginera (ai.aginera/preconstruction)",
+  "author": "ai.aginera",
+  "publishedAt": "2026-09-03T22:59:05.289Z",
+  "stars": 0,
+  "description": "Turn construction drawings into takeoffs, measured routes, schedules and estimates.",
+  "raw": {
+    "name": "ai.aginera/preconstruction",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://aginera.ai/agents",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-03T22:59:05.289477Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": -1
+}

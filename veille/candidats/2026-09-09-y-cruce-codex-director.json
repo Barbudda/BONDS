@@ -1,0 +1,33 @@
+{
+  "id": "1e346945121cfc4a8a6108b503f55141c66eaad7",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/y-cruce/codex-director",
+  "title": "y-cruce/codex-director",
+  "author": "y-cruce",
+  "publishedAt": "2026-09-03T02:09:18.000Z",
+  "stars": 1,
+  "description": "Claude Code directs, Codex executes. A skill plus a forwarding agent that hand code reading, debugging, implementation and review to Codex, one persistent Codex thread per problem, so Claude spends its context on judgment instead of on reading files.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "agents",
+      "anthropic",
+      "claude",
+      "claude-code",
+      "codex",
+      "developer-tools",
+      "gpt",
+      "llm-agents",
+      "openai"
+    ],
+    "language": "Shell",
+    "license": "MIT",
+    "pushed_at": "2026-09-09T08:58:35Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 3
+}

@@ -1,0 +1,31 @@
+{
+  "id": "3f043b75a01c7cb8a6331c8937383ce109aef190",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/NishikantaRay/Attic",
+  "title": "NishikantaRay/Attic",
+  "author": "NishikantaRay",
+  "publishedAt": "2026-09-04T06:08:23.000Z",
+  "stars": 4,
+  "description": "Your agent re-reads the same files after every /compact. Attic writes findings to .attic/ so it doesn't.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "ai",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-skills",
+      "codex",
+      "codex-skill",
+      "skills"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-08T16:00:38Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 3
+}

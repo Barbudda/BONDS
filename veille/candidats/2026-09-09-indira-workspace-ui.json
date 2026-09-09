@@ -1,0 +1,30 @@
+{
+  "id": "9be93796e84d601f4734f907008be8d156b0bf3a",
+  "source": "npm",
+  "kind": "skill",
+  "url": "https://www.npmjs.com/package/indira-workspace-ui",
+  "title": "indira-workspace-ui",
+  "author": "indira_ivf_npm",
+  "publishedAt": "2026-09-09T05:45:25.066Z",
+  "stars": 0,
+  "description": "Indira Workspace UI — the component library specified in docs/design-system.md, plus Vault UI (docs/design-system-vault.md, a second dark/serious-data composition) and a CLI to install the indira-ui and indira-api Claude Code skills",
+  "raw": {
+    "version": "0.3.1",
+    "repository": null,
+    "homepage": null,
+    "license": "UNLICENSED",
+    "keywords": [
+      "react",
+      "component-library",
+      "design-system",
+      "tailwindcss",
+      "claude-code",
+      "claude-skill"
+    ],
+    "downloadsWeekly": 422,
+    "keyword": "claude-skill"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 5
+}

@@ -1,0 +1,38 @@
+{
+  "id": "04bc3b12c53973af09975790d0b49ded2197e25f",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/elias-khalil-eng/khalil-zero-cost-stack",
+  "title": "elias-khalil-eng/khalil-zero-cost-stack",
+  "author": "elias-khalil-eng",
+  "publishedAt": "2026-09-09T08:41:26.000Z",
+  "stars": 0,
+  "description": "Claude Code skill for building internal ops apps at $0/month: React SPA + one serverless function + a spreadsheet as the database",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "claude-code",
+      "claude-skill",
+      "google-sheets",
+      "internal-tools",
+      "jamstack",
+      "netlify",
+      "netlify-functions",
+      "no-database",
+      "react",
+      "serverless",
+      "spreadsheet-database",
+      "typescript"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-09T08:49:26Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 5
+}

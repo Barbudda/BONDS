@@ -1,0 +1,26 @@
+{
+  "id": "8f1b25d88ce5bb2e5051fb592003b7cd9f7d6b7f",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://auth-token-mcp-service.getvda.ai/",
+  "title": "ai.getvda/auth-token-mcp-service",
+  "author": "ai.getvda",
+  "publishedAt": "2026-09-03T11:40:11.117Z",
+  "stars": 0,
+  "description": "Auth Token MCP Service",
+  "raw": {
+    "name": "ai.getvda/auth-token-mcp-service",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://auth-token-mcp-service.getvda.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-03T11:40:11.117082Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 3
+}

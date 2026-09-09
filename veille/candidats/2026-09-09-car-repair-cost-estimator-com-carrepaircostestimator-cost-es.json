@@ -1,0 +1,26 @@
+{
+  "id": "fe67f161c3bb4c8e927fc064163832986a8520cf",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/maximmaximovwork2018-gif/carrepaircostestimator-mcp",
+  "title": "Car Repair Cost Estimator (com.carrepaircostestimator/cost-estimator)",
+  "author": "com.carrepaircostestimator",
+  "publishedAt": "2026-09-02T14:08:15.197Z",
+  "stars": 0,
+  "description": "Car repair cost estimates by make, model and repair type. 31 cost guides, VIN decode. Free.",
+  "raw": {
+    "name": "com.carrepaircostestimator/cost-estimator",
+    "version": "1.0.0",
+    "repository": "https://github.com/maximmaximovwork2018-gif/carrepaircostestimator-mcp",
+    "websiteUrl": "https://carrepaircostestimator.com",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-02T14:08:15.197695Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": -1
+}

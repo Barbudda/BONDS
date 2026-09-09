@@ -1,0 +1,26 @@
+{
+  "id": "6a86126855710c2a7bc81624712fc2a711df461c",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/anyway-possible/public-api",
+  "title": "Anyway Possible Agent Utilities (com.anywaypossible/agent-utilities)",
+  "author": "com.anywaypossible",
+  "publishedAt": "2026-09-08T01:13:36.541Z",
+  "stars": 0,
+  "description": "A free tool recommender plus eight x402 tools for payments, merchants, wallets, and web evidence.",
+  "raw": {
+    "name": "com.anywaypossible/agent-utilities",
+    "version": "1.3.0",
+    "repository": "https://github.com/anyway-possible/public-api",
+    "websiteUrl": "https://anywaypossible.com",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-08T01:13:36.54125Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 3
+}

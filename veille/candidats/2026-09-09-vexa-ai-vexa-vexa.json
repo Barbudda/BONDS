@@ -1,0 +1,26 @@
+{
+  "id": "69a68513938d4b060e30b7e946e3277cac98f59d",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/Vexa-ai/vexa",
+  "title": "Vexa (ai.vexa/vexa)",
+  "author": "ai.vexa",
+  "publishedAt": "2026-09-06T19:12:30.322Z",
+  "stars": 0,
+  "description": "Meeting bot and transcripts for Google Meet, Teams and Zoom. Live or after, speakers labelled.",
+  "raw": {
+    "name": "ai.vexa/vexa",
+    "version": "0.12.27",
+    "repository": "https://github.com/Vexa-ai/vexa",
+    "websiteUrl": "https://docs.vexa.ai/vexa-mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-06T19:12:30.322855Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": -1
+}

@@ -1,0 +1,26 @@
+{
+  "id": "0dcd53d20bb80a589254e2c9e4e6ede2461eb5ab",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://registry.modelcontextprotocol.io/v0/servers/ai.izap%2Fwhatsapp",
+  "title": "ai.izap/whatsapp",
+  "author": "ai.izap",
+  "publishedAt": "2026-09-06T17:15:23.782Z",
+  "stars": 0,
+  "description": "WhatsApp assistants, messaging, broadcasts, and analytics for your iZap account, over OAuth.",
+  "raw": {
+    "name": "ai.izap/whatsapp",
+    "version": "1.16.0",
+    "repository": null,
+    "websiteUrl": null,
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-06T17:15:23.782219Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": -1
+}

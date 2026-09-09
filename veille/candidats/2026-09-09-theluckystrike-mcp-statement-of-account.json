@@ -1,0 +1,33 @@
+{
+  "id": "c137d4a2b6d3477cdc15d01453eafe7b1a7a837f",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/theluckystrike/mcp-statement-of-account",
+  "title": "theluckystrike/mcp-statement-of-account",
+  "author": "theluckystrike",
+  "publishedAt": "2026-09-05T17:10:18.000Z",
+  "stars": 0,
+  "description": "The one document that answers what a client actually owes you, aged as at any date, with the chaser drafted.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "accounts-receivable",
+      "aging",
+      "claude",
+      "cursor",
+      "dunning",
+      "invoicing",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-09T06:54:46Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 2
+}

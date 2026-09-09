@@ -1,0 +1,29 @@
+{
+  "id": "5292f547f59021cd5799f44b886860436f4d0930",
+  "source": "npm",
+  "kind": "skill",
+  "url": "https://www.npmjs.com/package/@codyswann/lisa",
+  "title": "@codyswann/lisa",
+  "author": "GitHub Actions",
+  "publishedAt": "2026-09-09T07:36:52.571Z",
+  "stars": 0,
+  "description": "Claude Code governance framework that applies guardrails, guidance, and automated enforcement to projects",
+  "raw": {
+    "version": "4.54.13",
+    "repository": "https://github.com/CodySwannGT/lisa",
+    "homepage": "https://github.com/CodySwannGT/lisa#readme",
+    "license": "MIT",
+    "keywords": [
+      "claude",
+      "claude-code",
+      "governance",
+      "linting",
+      "configuration"
+    ],
+    "downloadsWeekly": 76112,
+    "keyword": "claude-code"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 3
+}

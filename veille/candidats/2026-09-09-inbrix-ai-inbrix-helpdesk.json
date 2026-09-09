@@ -1,0 +1,26 @@
+{
+  "id": "39d97af597c47898ecbb3942fc8fa82434b771e2",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://www.inbrix.ai/en",
+  "title": "inbrix (ai.inbrix/helpdesk)",
+  "author": "ai.inbrix",
+  "publishedAt": "2026-09-02T14:30:56.896Z",
+  "stars": 0,
+  "description": "AI-native helpdesk hosted in Germany: tickets, replies, KPIs and knowledge base over MCP.",
+  "raw": {
+    "name": "ai.inbrix/helpdesk",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://www.inbrix.ai/en",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-02T14:30:56.896483Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 2
+}

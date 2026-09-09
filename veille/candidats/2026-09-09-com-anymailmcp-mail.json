@@ -1,0 +1,26 @@
+{
+  "id": "f14b270d85e05c6f87dd9f285a598e83ed5b51cd",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://anymailmcp.com/",
+  "title": "com.anymailmcp/mail",
+  "author": "com.anymailmcp",
+  "publishedAt": "2026-09-04T20:55:12.873Z",
+  "stars": 0,
+  "description": "Read, send, organize, watch email on any IMAP mailbox: Gmail, iCloud, OVH, Zoho, Fastmail + CalDAV.",
+  "raw": {
+    "name": "com.anymailmcp/mail",
+    "version": "1.43.2",
+    "repository": null,
+    "websiteUrl": "https://anymailmcp.com",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-04T20:55:12.873972Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": -1
+}

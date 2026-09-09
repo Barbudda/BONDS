@@ -1,0 +1,26 @@
+{
+  "id": "4efd68e561addc7c705877717e9851c8121649c4",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://resumax.ai/mcp",
+  "title": "ResuMax (ai.resumax/resumax)",
+  "author": "ai.resumax",
+  "publishedAt": "2026-09-08T16:49:48.741Z",
+  "stars": 0,
+  "description": "Find jobs, improve resumes, prepare for interviews, and manage your application pipeline.",
+  "raw": {
+    "name": "ai.resumax/resumax",
+    "version": "1.0.7",
+    "repository": null,
+    "websiteUrl": "https://resumax.ai/mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-08T16:49:48.741789Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": -1
+}

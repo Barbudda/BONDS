@@ -1,0 +1,26 @@
+{
+  "id": "09b4a2210c76c89cae2d9e389fb6705ebeb73f9b",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://roosteragents.ai/arsenal/rooster-agent-gateway",
+  "title": "Rooster Agent Gateway (ai.roosteragents/gateway)",
+  "author": "ai.roosteragents",
+  "publishedAt": "2026-09-07T04:23:35.914Z",
+  "stars": 0,
+  "description": "Discover, read and book verified real-world businesses through one endpoint.",
+  "raw": {
+    "name": "ai.roosteragents/gateway",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://roosteragents.ai/arsenal/rooster-agent-gateway/",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-07T04:23:35.914559Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 2
+}

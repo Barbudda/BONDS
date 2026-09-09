@@ -1,0 +1,26 @@
+{
+  "id": "9563f1de7f1c8eb2700e91f204206c608b2b92e3",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/BeyondFolder/beyondfolder-landing-page",
+  "title": "BeyondFolder Directories (com.beyondfolder/directories)",
+  "author": "com.beyondfolder",
+  "publishedAt": "2026-09-07T09:39:39.881Z",
+  "stars": 0,
+  "description": "Track SaaS directory submissions for your products via API key–gated Streamable HTTP MCP.",
+  "raw": {
+    "name": "com.beyondfolder/directories",
+    "version": "2.0.0",
+    "repository": "https://github.com/BeyondFolder/beyondfolder-landing-page",
+    "websiteUrl": "https://beyondfolder.com/directories",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-07T09:39:39.881907Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 2
+}

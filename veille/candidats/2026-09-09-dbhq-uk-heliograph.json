@@ -1,0 +1,36 @@
+{
+  "id": "ec1b8b1a7202fc06f2f3f2883df604151e133935",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/dbhq-uk/heliograph",
+  "title": "dbhq-uk/heliograph",
+  "author": "dbhq-uk",
+  "publishedAt": "2026-09-06T17:09:55.000Z",
+  "stars": 0,
+  "description": "Remote, captured, auditable execution on a machine you cannot log into. Control CLI, relay and transports around the heliograph method.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "air-gapped",
+      "claude",
+      "claude-code",
+      "cli",
+      "devops",
+      "golang",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "remote-execution",
+      "sysadmin"
+    ],
+    "language": "Shell",
+    "license": "MIT",
+    "pushed_at": "2026-09-09T07:58:54Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 1
+}

@@ -1,0 +1,26 @@
+{
+  "id": "28c4014dfaa8ee32a125c2bd5a018e5906256124",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://makeaivideo.ai/docs/mcp",
+  "title": "MakeAIVideo (ai.makeaivideo/video-generator)",
+  "author": "ai.makeaivideo",
+  "publishedAt": "2026-09-04T13:43:35.480Z",
+  "stars": 0,
+  "description": "Generate finished AI videos from a brief or a script, with voiceover, scenes and captions.",
+  "raw": {
+    "name": "ai.makeaivideo/video-generator",
+    "version": "1.2.0",
+    "repository": null,
+    "websiteUrl": "https://makeaivideo.ai/docs/mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-04T13:43:35.480279Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 2
+}

@@ -1,0 +1,32 @@
+{
+  "id": "21a645b86f64d3d719986ebcfc637bc4d5cc2a61",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/flc1125/mote",
+  "title": "flc1125/mote",
+  "author": "flc1125",
+  "publishedAt": "2026-09-03T06:17:26.000Z",
+  "stars": 2,
+  "description": "Markdown in, URL out. Publish Markdown as immutable, shareable web pages with CLI, MCP, and agent skills.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "cli",
+      "cloudflare-workers",
+      "immutable",
+      "markdown",
+      "mcp",
+      "mcp-server",
+      "r2",
+      "skill"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-09T06:49:14Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 4
+}

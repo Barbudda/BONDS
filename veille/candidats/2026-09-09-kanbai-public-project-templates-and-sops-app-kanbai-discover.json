@@ -1,0 +1,26 @@
+{
+  "id": "b06cc9926b450a9b71157dca96f5f98f28de4f3c",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://kanbai.app/",
+  "title": "Kanbai — public project templates and SOPs (app.kanbai/discovery)",
+  "author": "app.kanbai",
+  "publishedAt": "2026-09-08T16:08:31.425Z",
+  "stars": 0,
+  "description": "Read-only access to Kanbai's public project templates and SOPs. Public, no authentication.",
+  "raw": {
+    "name": "app.kanbai/discovery",
+    "version": "0.1.0",
+    "repository": null,
+    "websiteUrl": "https://kanbai.app",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-08T16:08:31.42571Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": -1
+}

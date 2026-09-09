@@ -1,0 +1,26 @@
+{
+  "id": "63447916b13f961809b716abc07bea8d36789ea0",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://avva.chat/",
+  "title": "chat.avva/catalog",
+  "author": "chat.avva",
+  "publishedAt": "2026-09-03T20:23:52.812Z",
+  "stars": 0,
+  "description": "Search Avva for an expert, then connect their model - judgment from real past decisions.",
+  "raw": {
+    "name": "chat.avva/catalog",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://avva.chat",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-03T20:23:52.812856Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": -1
+}

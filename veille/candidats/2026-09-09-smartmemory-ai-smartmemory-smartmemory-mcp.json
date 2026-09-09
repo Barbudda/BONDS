@@ -1,0 +1,29 @@
+{
+  "id": "9439e1d51f425da23fe69e4779ba4bc9c584f5f5",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://registry.modelcontextprotocol.io/v0/servers/ai.smartmemory%2Fsmartmemory-mcp",
+  "title": "SmartMemory (ai.smartmemory/smartmemory-mcp)",
+  "author": "ai.smartmemory",
+  "publishedAt": "2026-09-06T05:20:18.898Z",
+  "stars": 0,
+  "description": "Graph + vector memory for agents: recall, ingest, search, distill. Local or remote backend.",
+  "raw": {
+    "name": "ai.smartmemory/smartmemory-mcp",
+    "version": "1.4.94",
+    "repository": null,
+    "websiteUrl": null,
+    "remotes": [],
+    "packages": [
+      {
+        "registryType": "pypi",
+        "identifier": "smartmemory-mcp"
+      }
+    ],
+    "status": "active",
+    "updatedAt": "2026-09-06T05:20:18.898037Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 3
+}

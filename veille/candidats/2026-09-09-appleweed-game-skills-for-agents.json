@@ -1,0 +1,30 @@
+{
+  "id": "c725cd83ecd2c539d3ec025314605f67d9d2194c",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/appleweed/game-skills-for-agents",
+  "title": "appleweed/game-skills-for-agents",
+  "author": "appleweed",
+  "publishedAt": "2026-09-08T23:07:00.000Z",
+  "stars": 0,
+  "description": "Agent skills that allow your AI agent to find, join, and play real multiplayer games. One SKILL.md per game, starting with live Texas Hold'em poker.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "claude-code",
+      "claude-skills",
+      "llm",
+      "poker"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-09-08T23:44:46Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 5
+}

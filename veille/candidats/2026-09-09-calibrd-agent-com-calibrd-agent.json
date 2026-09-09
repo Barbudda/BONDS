@@ -1,0 +1,26 @@
+{
+  "id": "cdaa3e77ebd541ba5cab37c4c4514d72b3f86363",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/Calibrd/calibrd-agent",
+  "title": "Calibrd Agent (com.calibrd/agent)",
+  "author": "com.calibrd",
+  "publishedAt": "2026-09-07T12:03:02.300Z",
+  "stars": 0,
+  "description": "Would you make the shortlist? Score a job against your CV: fit, gaps, ATS score, likely questions.",
+  "raw": {
+    "name": "com.calibrd/agent",
+    "version": "1.0.1",
+    "repository": "https://github.com/Calibrd/calibrd-agent",
+    "websiteUrl": "https://www.calibrd.com/agent",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-07T12:03:02.300371Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 3
+}

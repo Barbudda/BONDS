@@ -1,0 +1,35 @@
+{
+  "id": "6b5ac07d5eb8c5f8314cb8f67a48501573c9878d",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/ljx-chase/research-field-onboarding",
+  "title": "ljx-chase/research-field-onboarding",
+  "author": "ljx-chase",
+  "publishedAt": "2026-09-06T13:53:38.000Z",
+  "stars": 12,
+  "description": "A reusable research-onboarding skill for **Claude, ChatGPT, Codex, and other instruction-following agents**.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "academic-research",
+      "agent-skill",
+      "agent-skills",
+      "chatgpt-skills",
+      "claude-code-skill",
+      "claude-skills",
+      "codex-skill",
+      "education",
+      "literature-review",
+      "research",
+      "research-tool"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-09T06:46:41Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 5
+}

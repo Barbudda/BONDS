@@ -1,0 +1,26 @@
+{
+  "id": "6b374c09b97b42c2f3255897604c20e6f9d4bbca",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/messagebird/bird-ai",
+  "title": "Bird (com.bird/mcp)",
+  "author": "com.bird",
+  "publishedAt": "2026-09-09T07:38:28.914Z",
+  "stars": 0,
+  "description": "Send and receive across email, SMS, WhatsApp, and voice. One API, one contract.",
+  "raw": {
+    "name": "com.bird/mcp",
+    "version": "0.73.0",
+    "repository": "https://github.com/messagebird/bird-ai",
+    "websiteUrl": "https://bird.com/docs/ai/mcp-server",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-09T07:38:28.914108Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 2
+}

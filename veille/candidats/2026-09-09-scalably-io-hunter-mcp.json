@@ -1,0 +1,31 @@
+{
+  "id": "9ff27248e3c84d634f6bbdb3f3f634c21bd4b0ec",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/scalably-io/hunter-mcp",
+  "title": "scalably-io/hunter-mcp",
+  "author": "scalably-io",
+  "publishedAt": "2026-09-08T16:34:20.000Z",
+  "stars": 0,
+  "description": "Hunter.io MCP server: domain search, email finder and verifier, enrichment, discovery, leads. Runs in production at Scalably.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "claude-code",
+      "codex",
+      "hunter-io",
+      "lead-generation",
+      "mcp",
+      "mcp-server",
+      "scalably"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-09T06:21:45Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 0
+}

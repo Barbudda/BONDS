@@ -1,0 +1,26 @@
+{
+  "id": "c7db00a739aa1f572e41aea53dac83f71093c590",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/boy-373/fuel-mcp",
+  "title": "cn.pianam.mcp/fuel-mcp",
+  "author": "cn.pianam.mcp",
+  "publishedAt": "2026-09-04T22:55:21.984Z",
+  "stars": 0,
+  "description": "China fuel prices: gasoline and diesel across all 31 provinces with adjustment forecast.",
+  "raw": {
+    "name": "cn.pianam.mcp/fuel-mcp",
+    "version": "1.0.0",
+    "repository": "https://github.com/boy-373/fuel-mcp",
+    "websiteUrl": null,
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-04T22:55:21.984519Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 3
+}

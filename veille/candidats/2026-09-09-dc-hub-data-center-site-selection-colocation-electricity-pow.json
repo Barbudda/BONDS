@@ -1,0 +1,26 @@
+{
+  "id": "65d8d1afbd36c588f339013c39383feff698ef5c",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/azmartone67/dchub-mcp-server",
+  "title": "DC Hub — Data Center Site Selection & Colocation: Electricity, Power Grid, Gas, Fiber (cloud.dchub/mcp-server)",
+  "author": "cloud.dchub",
+  "publishedAt": "2026-09-09T04:19:27.198Z",
+  "stars": 0,
+  "description": "Live power, energy, grid, gas, fiber & data-center site-selection infrastructure — query and cite.",
+  "raw": {
+    "name": "cloud.dchub/mcp-server",
+    "version": "2.12.10",
+    "repository": "https://github.com/azmartone67/dchub-mcp-server",
+    "websiteUrl": "https://dchub.cloud",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-09T04:19:27.19872Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 2
+}

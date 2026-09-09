@@ -1,0 +1,34 @@
+{
+  "id": "fad461c86df6237f111c1d72f1d8bc1bc671dd99",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/omnislash157/graphyos",
+  "title": "omnislash157/graphyos",
+  "author": "omnislash157",
+  "publishedAt": "2026-09-06T11:44:32.000Z",
+  "stars": 0,
+  "description": "Compile any codebase into a walkable substrate: Python, TypeScript and JavaScript minted onto one vocabulary, resolved through the code's own scope, walked by a query never a load",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "claude-code",
+      "code-graph",
+      "codebase-analysis",
+      "dependency-graph",
+      "mcp",
+      "mcp-server",
+      "python",
+      "static-analysis",
+      "tree-sitter",
+      "typescript"
+    ],
+    "language": "Python",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-09-09T09:25:17Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 1
+}

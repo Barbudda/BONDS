@@ -1,0 +1,35 @@
+{
+  "id": "298628959a1cb9ea3e683513ba62e61045749edb",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/bowmark-ai/skill",
+  "title": "Bowmark (ai.bowmark/bowmark)",
+  "author": "ai.bowmark",
+  "publishedAt": "2026-09-09T07:12:37.231Z",
+  "stars": 0,
+  "description": "Do things on live websites: prices, availability, quotes, bookings, anything behind a form or login.",
+  "raw": {
+    "name": "ai.bowmark/bowmark",
+    "version": "8.104.0",
+    "repository": "https://github.com/bowmark-ai/skill",
+    "websiteUrl": "https://bowmark.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [
+      {
+        "registryType": "pypi",
+        "identifier": "bowmark-mcp"
+      },
+      {
+        "registryType": "npm",
+        "identifier": "@bowmark/mcp"
+      }
+    ],
+    "status": "active",
+    "updatedAt": "2026-09-09T07:12:37.231858Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": -1
+}

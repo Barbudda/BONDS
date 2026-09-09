@@ -1,0 +1,29 @@
+{
+  "id": "45fa9b22f8e8a4e428c00c4a59b8feb1de2276d3",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://www.shiplight.ai/",
+  "title": "Shiplight (ai.shiplight/shiplight)",
+  "author": "ai.shiplight",
+  "publishedAt": "2026-09-06T20:01:57.641Z",
+  "stars": 0,
+  "description": "An MCP server that provides browser automation",
+  "raw": {
+    "name": "ai.shiplight/shiplight",
+    "version": "0.2.2",
+    "repository": null,
+    "websiteUrl": "https://www.shiplight.ai",
+    "remotes": [],
+    "packages": [
+      {
+        "registryType": "npm",
+        "identifier": "@shiplightai/mcp"
+      }
+    ],
+    "status": "active",
+    "updatedAt": "2026-09-06T20:01:57.641433Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 3
+}

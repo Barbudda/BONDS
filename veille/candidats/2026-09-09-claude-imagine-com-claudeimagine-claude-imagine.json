@@ -1,0 +1,26 @@
+{
+  "id": "f8d132d7122249ff7b19dc2d504cba92c28786fb",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://claudeimagine.com/mcp",
+  "title": "Claude Imagine (com.claudeimagine/claude-imagine)",
+  "author": "com.claudeimagine",
+  "publishedAt": "2026-09-02T10:04:32.000Z",
+  "stars": 0,
+  "description": "Generate AI images and videos from any compatible MCP client.",
+  "raw": {
+    "name": "com.claudeimagine/claude-imagine",
+    "version": "1.1.0",
+    "repository": null,
+    "websiteUrl": "https://claudeimagine.com/mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-02T10:04:32.000711Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 3
+}

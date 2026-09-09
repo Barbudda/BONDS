@@ -1,0 +1,26 @@
+{
+  "id": "de0f757b0635fdee01154eff2910e636deeb5102",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://pocket.hologallery.app/",
+  "title": "Pokemon TCG Pocket Catalog (app.hologallery.pocket/pokemon-tcg-pocket-catalog)",
+  "author": "app.hologallery.pocket",
+  "publishedAt": "2026-09-04T02:45:05.229Z",
+  "stars": 0,
+  "description": "Look up Pokemon TCG Pocket cards, sets, packs, and evaluate decks with battle simulations.",
+  "raw": {
+    "name": "app.hologallery.pocket/pokemon-tcg-pocket-catalog",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://pocket.hologallery.app",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-04T02:45:05.229644Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": -1
+}

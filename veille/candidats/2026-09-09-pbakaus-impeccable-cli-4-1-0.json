@@ -1,0 +1,20 @@
+{
+  "id": "38bc5dc0ee9839cbc426dea8d01ddc87439240a0",
+  "source": "atom-feeds",
+  "kind": "skill",
+  "url": "https://github.com/pbakaus/impeccable/releases/tag/cli-v4.1.0",
+  "title": "pbakaus/impeccable — CLI 4.1.0",
+  "author": "pbakaus",
+  "publishedAt": "2026-09-08T23:28:55.000Z",
+  "stars": 0,
+  "description": "Choose the model and background. generate-image defaults to GPT Image 2.5 Flare and adds --model and --background transparent|opaque|auto for generation and reference edits. Reusable PNG assets. Transparency survives prompt embedding, background choices are recorded alongside the image, and output p",
+  "raw": {
+    "repo": "pbakaus/impeccable",
+    "feed": "releases",
+    "feedUrl": "https://github.com/pbakaus/impeccable/releases.atom",
+    "entryId": "tag:github.com,2008:Repository/1097346685/cli-v4.1.0"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 8
+}

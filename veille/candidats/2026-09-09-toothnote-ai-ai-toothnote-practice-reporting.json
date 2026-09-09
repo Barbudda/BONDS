@@ -1,0 +1,26 @@
+{
+  "id": "4e67d3fc8c064b4b9449e1bc3b78d6db9e9dce32",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://app.toothnote.ai/mcp",
+  "title": "ToothNote.ai (ai.toothnote/practice-reporting)",
+  "author": "ai.toothnote",
+  "publishedAt": "2026-09-06T22:16:48.750Z",
+  "stars": 0,
+  "description": "Read-only dental practice aggregates: patients seen, procedure mix, and letter activity.",
+  "raw": {
+    "name": "ai.toothnote/practice-reporting",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://app.toothnote.ai/mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-06T22:16:48.750168Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": -4
+}

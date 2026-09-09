@@ -1,0 +1,41 @@
+{
+  "id": "44b470c643c97ad33cec03da178b8bb86d0b42ee",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/YourBestDeveloper/hangul-corruption-guard",
+  "title": "YourBestDeveloper/hangul-corruption-guard",
+  "author": "YourBestDeveloper",
+  "publishedAt": "2026-09-09T07:01:24.000Z",
+  "stars": 0,
+  "description": "한글 깨짐(Hangul corruption) 방지 훅 — LLM이 tool call 파라미터에 한글을 잘못 써서 「추천」이 「추첸」이 되는 문제를 저장 직전에 차단합니다. 인코딩·폰트 깨짐(mojibake)과 다른 문제. Claude Code · Cursor · Codex / Notion · Jira · Confluence",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "ai-agents",
+      "claude-code",
+      "claude-code-hooks",
+      "claude-code-plugin",
+      "codex",
+      "confluence",
+      "cursor",
+      "hangul",
+      "hangul-corruption",
+      "jira",
+      "korean",
+      "korean-text-processing",
+      "llm",
+      "mcp",
+      "mojibake",
+      "pretooluse",
+      "unicode-escape"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-09T09:20:19Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": -2
+}

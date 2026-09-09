@@ -1,0 +1,26 @@
+{
+  "id": "528cdba6ae31f15c0d87a665422a440782e55f59",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/plori-ai/plori",
+  "title": "ai.plori/plori",
+  "author": "ai.plori",
+  "publishedAt": "2026-09-08T20:21:56.963Z",
+  "stars": 0,
+  "description": "Create and drive plori cloud agents and workflows over MCP; each agent has its own environment.",
+  "raw": {
+    "name": "ai.plori/plori",
+    "version": "0.13.0",
+    "repository": "https://github.com/plori-ai/plori",
+    "websiteUrl": "https://plori.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-08T20:21:56.963895Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 4
+}

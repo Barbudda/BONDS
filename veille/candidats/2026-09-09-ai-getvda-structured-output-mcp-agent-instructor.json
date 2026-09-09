@@ -1,0 +1,26 @@
+{
+  "id": "1ba7cd4c77da92ec761d47fd9be2454836cb6278",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://structured-output-mcp-agent-instructor.getvda.ai/",
+  "title": "ai.getvda/structured-output-mcp-agent-instructor",
+  "author": "ai.getvda",
+  "publishedAt": "2026-09-03T11:40:24.385Z",
+  "stars": 0,
+  "description": "Structured Output MCP Agent (Instructor)",
+  "raw": {
+    "name": "ai.getvda/structured-output-mcp-agent-instructor",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://structured-output-mcp-agent-instructor.getvda.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-03T11:40:24.385658Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 4
+}

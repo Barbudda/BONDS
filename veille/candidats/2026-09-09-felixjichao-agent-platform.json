@@ -1,0 +1,35 @@
+{
+  "id": "f93b7ae66ac19f08d1f91537e08dea1df62223fa",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/felixjichao/agent-platform",
+  "title": "felixjichao/agent-platform",
+  "author": "felixjichao",
+  "publishedAt": "2026-09-09T07:56:47.000Z",
+  "stars": 1,
+  "description": "Agent Platform 架构研究与工程实践：从 Agent Loop、Harness、Context Engineering 到 Multi-Agent、Eval、Tools 与安全治理的持续演进。",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent",
+      "agent-architecture",
+      "agent-evaluation",
+      "agent-harness",
+      "agent-platform",
+      "agent-runtime",
+      "agent-skills",
+      "ai-agents",
+      "context-engineering",
+      "llm",
+      "multi-agent"
+    ],
+    "language": "TypeScript",
+    "license": null,
+    "pushed_at": "2026-09-09T09:15:19Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 5
+}

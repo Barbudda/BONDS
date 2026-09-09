@@ -1,0 +1,29 @@
+{
+  "id": "e9d033b6f196282de7fb79c2aa5c28fca886b4c5",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/Drumworks/ssid-mcp",
+  "title": "ai.ssid/ssid-mcp",
+  "author": "ai.ssid",
+  "publishedAt": "2026-09-04T20:42:17.822Z",
+  "stars": 0,
+  "description": "Manufacturer-cited router default logins and compliance check, plus MAC/OUI vendor lookup. Free.",
+  "raw": {
+    "name": "ai.ssid/ssid-mcp",
+    "version": "0.3.0",
+    "repository": "https://github.com/Drumworks/ssid-mcp",
+    "websiteUrl": null,
+    "remotes": [],
+    "packages": [
+      {
+        "registryType": "npm",
+        "identifier": "ssid-mcp"
+      }
+    ],
+    "status": "active",
+    "updatedAt": "2026-09-04T20:42:17.822481Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 2
+}

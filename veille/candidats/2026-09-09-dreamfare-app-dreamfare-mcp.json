@@ -1,0 +1,26 @@
+{
+  "id": "05dd544ecc484c3a4b686ba1dd7d994c3490f3a6",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://dreamfare.app/mcp",
+  "title": "Dreamfare (app.dreamfare/mcp)",
+  "author": "app.dreamfare",
+  "publishedAt": "2026-09-07T21:47:45.583Z",
+  "stars": 0,
+  "description": "Travel tools for AI agents: plan and edit real trips, search stays and tours, import travel videos.",
+  "raw": {
+    "name": "app.dreamfare/mcp",
+    "version": "1.0.1",
+    "repository": null,
+    "websiteUrl": "https://dreamfare.app/mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-07T21:47:45.583028Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 3
+}

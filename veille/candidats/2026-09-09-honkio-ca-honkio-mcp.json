@@ -1,0 +1,31 @@
+{
+  "id": "b49bd9c7c0ae440c147fac268b2c65e3d7ffef9c",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/jeffcaldwellca/honkio",
+  "title": "HonkIO (ca.honkio/mcp)",
+  "author": "ca.honkio",
+  "publishedAt": "2026-09-05T22:06:08.607Z",
+  "stars": 0,
+  "description": "Canadian SMS API for AI agents: send SMS, verify phones, buy numbers and handle CASL consent.",
+  "raw": {
+    "name": "ca.honkio/mcp",
+    "version": "1.5.0",
+    "repository": "https://github.com/jeffcaldwellca/honkio",
+    "websiteUrl": "https://honkio.ca/docs#mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [
+      {
+        "registryType": "npm",
+        "identifier": "@honkio/mcp"
+      }
+    ],
+    "status": "active",
+    "updatedAt": "2026-09-05T22:06:08.607865Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 3
+}

@@ -1,0 +1,26 @@
+{
+  "id": "b3290f4d6282539ab4e5b960318cb32f772b0c3c",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/paymentsai/pai-managed",
+  "title": "ai.payments.managed/payments-ai-mcp",
+  "author": "ai.payments.managed",
+  "publishedAt": "2026-09-04T11:54:14.386Z",
+  "stars": 0,
+  "description": "Launch products and branded checkouts on Payments AI, the Merchant of Record for AI-built apps.",
+  "raw": {
+    "name": "ai.payments.managed/payments-ai-mcp",
+    "version": "1.6.0",
+    "repository": "https://github.com/paymentsai/pai-managed",
+    "websiteUrl": null,
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-04T11:54:14.386696Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 2
+}

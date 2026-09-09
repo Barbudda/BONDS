@@ -1,0 +1,21 @@
+{
+  "id": "85d57520f57e0dd9734221338d9f0c4efe0bf38f",
+  "source": "hn",
+  "kind": "inconnu",
+  "url": "https://github.com/nafeeur/MaskShift",
+  "title": "Show HN: MaskShift – a maximalist coding agent with zero NPM dependencies",
+  "author": "Nafeeur",
+  "publishedAt": "2026-09-06T21:39:11.000Z",
+  "stars": 1,
+  "description": "MaskShift is a local-first coding agent harness. Features: - Works with models that have no tool-calling API. Tool schemas are rendered into the system prompt and the model calls them by writing a block in its reply, parsed back into a normal tool call. - No npm runtime dependencies. Daemon are Node",
+  "raw": {
+    "objectID": "49591238",
+    "hnUrl": "https://news.ycombinator.com/item?id=49591238",
+    "points": 1,
+    "num_comments": 0,
+    "query": "claude skill"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 2
+}

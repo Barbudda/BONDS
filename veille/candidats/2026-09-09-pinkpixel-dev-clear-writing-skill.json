@@ -1,0 +1,37 @@
+{
+  "id": "1794bc01fe0fb0ceef12c3bbab85fb445393ba0c",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/pinkpixel-dev/clear-writing-skill",
+  "title": "pinkpixel-dev/clear-writing-skill",
+  "author": "pinkpixel-dev",
+  "publishedAt": "2026-09-08T20:54:00.000Z",
+  "stars": 1,
+  "description": "Clear technical documentation and human prose. Combines ASD-STE100 Simplified Technical English with an anti-AI pattern audit.",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "agent-skills",
+      "ai-writing",
+      "asd-ste100",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-plugin",
+      "de-slop",
+      "documentation",
+      "editing",
+      "plain-language",
+      "simplified-technical-english",
+      "style-guide",
+      "technical-writing"
+    ],
+    "language": null,
+    "license": "Apache-2.0",
+    "pushed_at": "2026-09-08T22:49:52Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 3
+}

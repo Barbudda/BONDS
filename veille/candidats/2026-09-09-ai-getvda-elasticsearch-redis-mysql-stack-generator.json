@@ -1,0 +1,26 @@
+{
+  "id": "569def19e4124138bc411fed1710d4c36e311dd5",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://elasticsearch-redis-mysql-stack-generator.getvda.ai/",
+  "title": "ai.getvda/elasticsearch-redis-mysql-stack-generator",
+  "author": "ai.getvda",
+  "publishedAt": "2026-09-03T11:40:17.288Z",
+  "stars": 0,
+  "description": "Elasticsearch + Redis + MySQL Stack Generator",
+  "raw": {
+    "name": "ai.getvda/elasticsearch-redis-mysql-stack-generator",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://elasticsearch-redis-mysql-stack-generator.getvda.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-03T11:40:17.288243Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": -1
+}

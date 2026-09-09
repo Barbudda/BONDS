@@ -1,0 +1,29 @@
+{
+  "id": "5a353329b418aec19b68027b7b8439d644d5b1c7",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/pezhik/skilltotal",
+  "title": "SkillTotal (ai.skilltotal/skilltotal)",
+  "author": "ai.skilltotal",
+  "publishedAt": "2026-09-06T19:14:31.923Z",
+  "stars": 0,
+  "description": "Deterministic security scan of MCP servers, agent skills and npm/PyPI packages. Runs locally.",
+  "raw": {
+    "name": "ai.skilltotal/skilltotal",
+    "version": "0.43.1",
+    "repository": "https://github.com/pezhik/skilltotal",
+    "websiteUrl": "https://www.skilltotal.ai",
+    "remotes": [],
+    "packages": [
+      {
+        "registryType": "pypi",
+        "identifier": "skilltotal"
+      }
+    ],
+    "status": "active",
+    "updatedAt": "2026-09-06T19:14:31.923987Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 4
+}

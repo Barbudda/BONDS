@@ -1,0 +1,29 @@
+{
+  "id": "c1dbb072c5b68883140459ffec2c0528567fc6f0",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/Niedvin/Shutuk",
+  "title": "Niedvin/Shutuk",
+  "author": "Niedvin",
+  "publishedAt": "2026-09-05T19:44:27.000Z",
+  "stars": 1,
+  "description": "Два плагіни, що ріжуть зайвий текст ШІ-агента: Shut — балачки в чаті (економія токенів), CCShut — коментарі в коді (проти context rot). Відповіді українською.",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "ai-agents",
+      "claude-code",
+      "claude-plugin",
+      "codex",
+      "developer-tools"
+    ],
+    "language": "PowerShell",
+    "license": "MIT",
+    "pushed_at": "2026-09-05T23:11:54Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 2
+}

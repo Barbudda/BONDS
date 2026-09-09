@@ -1,0 +1,40 @@
+{
+  "id": "981713c75539e0040ee237bdc3d89b6f09edccaa",
+  "source": "npm",
+  "kind": "mcp",
+  "url": "https://www.npmjs.com/package/@cyanheads/mcp-ts-core",
+  "title": "@cyanheads/mcp-ts-core",
+  "author": "cyanheads",
+  "publishedAt": "2026-09-08T11:01:02.541Z",
+  "stars": 0,
+  "description": "Agent-native TypeScript framework for MCP servers. Includes runtime infrastructure and agent skills for building, testing, and shipping servers.",
+  "raw": {
+    "version": "0.12.7",
+    "repository": "https://github.com/cyanheads/mcp-ts-core",
+    "homepage": "https://github.com/cyanheads/mcp-ts-core#readme",
+    "license": "Apache-2.0",
+    "keywords": [
+      "agent",
+      "agent-native",
+      "ai",
+      "ai-agent",
+      "bun",
+      "cloudflare-workers",
+      "declarative",
+      "framework",
+      "mcp",
+      "mcp-server",
+      "mcp-framework",
+      "model-context-protocol",
+      "observability",
+      "opentelemetry",
+      "tools",
+      "typescript"
+    ],
+    "downloadsWeekly": 12786,
+    "keyword": "mcp-server"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 4
+}

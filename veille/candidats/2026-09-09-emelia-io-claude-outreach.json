@@ -1,0 +1,42 @@
+{
+  "id": "3b96b515194e43cb58ee30546a8465a481c5dda1",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/emelia-io/claude-outreach",
+  "title": "emelia-io/claude-outreach",
+  "author": "emelia-io",
+  "publishedAt": "2026-09-08T07:17:15.000Z",
+  "stars": 6,
+  "description": "Universal B2B outreach skill for Claude Code. 16 sub-skills + 5 sub-agents: ICP targeting, lead sourcing, email finder, phone finder, verification, AI personalization, multichannel sequences, deliverability, campaign launch, reply handling and GDPR compliance.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "ai",
+      "ai-sdr",
+      "b2b",
+      "claude-code",
+      "claude-code-skill",
+      "cold-email",
+      "email-finder",
+      "email-verification",
+      "gtm",
+      "lead-generation",
+      "linkedin-automation",
+      "marketing-automation",
+      "mcp",
+      "open-source",
+      "outreach",
+      "prospecting",
+      "sales-automation",
+      "sales-engagement"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-09T09:13:07Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 1
+}

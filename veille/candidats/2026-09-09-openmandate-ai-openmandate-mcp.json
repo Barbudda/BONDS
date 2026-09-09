@@ -1,0 +1,26 @@
+{
+  "id": "b4563c9e8e4b46552233a505a630c4d4103a47aa",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://openmandate.ai/",
+  "title": "OpenMandate (ai.openmandate/mcp)",
+  "author": "ai.openmandate",
+  "publishedAt": "2026-09-02T14:11:56.830Z",
+  "stars": 0,
+  "description": "OpenMandate is in private development and is not accepting new mandates or integrations.",
+  "raw": {
+    "name": "ai.openmandate/mcp",
+    "version": "0.6.1",
+    "repository": null,
+    "websiteUrl": "https://openmandate.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-02T14:11:56.830901Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 2
+}

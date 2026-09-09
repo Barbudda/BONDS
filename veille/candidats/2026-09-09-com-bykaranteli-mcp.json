@@ -1,0 +1,31 @@
+{
+  "id": "fc90a6a6749afd897bce81c5d35871059f3dbf2e",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/bykarantelicom/bykaranteli-mcp",
+  "title": "com.bykaranteli/mcp",
+  "author": "com.bykaranteli",
+  "publishedAt": "2026-09-05T19:12:57.134Z",
+  "stars": 0,
+  "description": "Live crypto data: funding rates, funding arbitrage, OI pressure, Fear & Greed. Free, no API key.",
+  "raw": {
+    "name": "com.bykaranteli/mcp",
+    "version": "0.25.0",
+    "repository": "https://github.com/bykarantelicom/bykaranteli-mcp",
+    "websiteUrl": "https://bykaranteli.com/developers",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [
+      {
+        "registryType": "npm",
+        "identifier": "bykaranteli-mcp"
+      }
+    ],
+    "status": "active",
+    "updatedAt": "2026-09-05T19:12:57.13407Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": -1
+}

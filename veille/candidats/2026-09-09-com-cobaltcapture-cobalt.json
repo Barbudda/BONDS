@@ -1,0 +1,26 @@
+{
+  "id": "fbe7d2cfef3941867f77acb3461f2168d4d36fab",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://cobaltcapture.com/developers",
+  "title": "com.cobaltcapture/cobalt",
+  "author": "com.cobaltcapture",
+  "publishedAt": "2026-09-03T20:20:52.890Z",
+  "stars": 0,
+  "description": "UX-review and product-feedback MCP: annotated screenshots and reviews your AI agent can act on.",
+  "raw": {
+    "name": "com.cobaltcapture/cobalt",
+    "version": "1.16.0",
+    "repository": null,
+    "websiteUrl": "https://cobaltcapture.com/developers",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-03T20:20:52.890434Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 4
+}

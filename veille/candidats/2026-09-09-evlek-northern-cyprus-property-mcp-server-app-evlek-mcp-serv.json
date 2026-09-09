@@ -1,0 +1,26 @@
+{
+  "id": "bf56774b2db8129dc9cd807c8af8ef44133ad78e",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/Evlek/evlek-mcp",
+  "title": "Evlek — Northern Cyprus Property MCP Server (app.evlek/mcp-server)",
+  "author": "app.evlek",
+  "publishedAt": "2026-09-08T21:18:33.799Z",
+  "stars": 0,
+  "description": "Live Northern Cyprus (KKTC/TRNC) property listings and asking-price data. Read-only, 12 tools.",
+  "raw": {
+    "name": "app.evlek/mcp-server",
+    "version": "2.1.0",
+    "repository": "https://github.com/Evlek/evlek-mcp",
+    "websiteUrl": "https://evlek.app/mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-08T21:18:33.799354Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 3
+}

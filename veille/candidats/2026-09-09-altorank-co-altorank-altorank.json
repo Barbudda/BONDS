@@ -1,0 +1,26 @@
+{
+  "id": "672a84ce3f608cdcf479dd7b093809db78482a0b",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/AltoRank/altorank",
+  "title": "AltoRank (co.altorank/altorank)",
+  "author": "co.altorank",
+  "publishedAt": "2026-09-07T19:13:42.132Z",
+  "stars": 0,
+  "description": "Readiness audits, Search Console, keyword research, and SEO drafts into a review queue.",
+  "raw": {
+    "name": "co.altorank/altorank",
+    "version": "0.3.0",
+    "repository": "https://github.com/AltoRank/altorank",
+    "websiteUrl": "https://altorank.co/docs/mcp/",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-07T19:13:42.13221Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 2
+}

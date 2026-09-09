@@ -1,0 +1,26 @@
+{
+  "id": "fb8883837569f10711faa88f02d419249c7f41ad",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://auditfellow.app/",
+  "title": "AuditFellow (app.auditfellow/auditfellow)",
+  "author": "app.auditfellow",
+  "publishedAt": "2026-09-07T21:10:24.762Z",
+  "stars": 0,
+  "description": "Your audit methodology inside Claude: findings, risks, controls and workpapers in your team format.",
+  "raw": {
+    "name": "app.auditfellow/auditfellow",
+    "version": "0.3.0",
+    "repository": null,
+    "websiteUrl": "https://auditfellow.app",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-07T21:10:24.762527Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": -1
+}

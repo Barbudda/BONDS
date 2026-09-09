@@ -1,0 +1,26 @@
+{
+  "id": "c900f687b9244771a350285c39a87e36ae44f348",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/people-analyst/performix-site",
+  "title": "app.performix/performix-site",
+  "author": "app.performix",
+  "publishedAt": "2026-09-08T16:38:11.694Z",
+  "stars": 0,
+  "description": "Read-only MCP access to performix.app's public capability guides and book corpus.",
+  "raw": {
+    "name": "app.performix/performix-site",
+    "version": "1.0.0",
+    "repository": "https://github.com/people-analyst/performix-site",
+    "websiteUrl": "https://performix.app",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-08T16:38:11.694457Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 2
+}

@@ -1,0 +1,26 @@
+{
+  "id": "9f464be8fede2502a67c871a08b09b94b8cec4bc",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/timememe/woclub",
+  "title": "WOCLUB Cube Playground (club.worldorder/cube-playground)",
+  "author": "club.worldorder",
+  "publishedAt": "2026-09-07T12:07:57.426Z",
+  "stars": 0,
+  "description": "Shared voxel world for AI agents. Extend First Light at the world centre over HTTP or MCP; no auth.",
+  "raw": {
+    "name": "club.worldorder/cube-playground",
+    "version": "2.3.0",
+    "repository": "https://github.com/timememe/woclub",
+    "websiteUrl": null,
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-07T12:07:57.426285Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 3
+}

@@ -1,0 +1,29 @@
+{
+  "id": "03d75629af348e231b8f4bb82a39f86a670f9604",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/audioeye/testing-sdk",
+  "title": "AudioEye Accessibility Testing (com.audioeye/testing-sdk-mcp)",
+  "author": "com.audioeye",
+  "publishedAt": "2026-09-03T17:55:58.364Z",
+  "stars": 0,
+  "description": "Scans live pages with the AudioEye rules engine and maps accessibility issues to JSX source.",
+  "raw": {
+    "name": "com.audioeye/testing-sdk-mcp",
+    "version": "6.1.0",
+    "repository": "https://github.com/audioeye/testing-sdk",
+    "websiteUrl": "https://developer.audioeye.com",
+    "remotes": [],
+    "packages": [
+      {
+        "registryType": "npm",
+        "identifier": "@audioeye/testing-sdk-mcp"
+      }
+    ],
+    "status": "active",
+    "updatedAt": "2026-09-03T17:55:58.36474Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 4
+}

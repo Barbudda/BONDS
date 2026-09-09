@@ -1,0 +1,38 @@
+{
+  "id": "699b0e489e1c9b27061003914e27e42aee6c1a52",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/CyberTycoon/vibe-to-ship",
+  "title": "CyberTycoon/vibe-to-ship",
+  "author": "CyberTycoon",
+  "publishedAt": "2026-09-08T10:09:58.000Z",
+  "stars": 1,
+  "description": "Productionized graph engineering for everyday vibe coders — a drop-in agent skill (Claude Code + opencode) that designs how a hundred jobs get done, then verifies they shipped. Optional OpenLotus memory superpower.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "automation",
+      "claude-code",
+      "claude-skill",
+      "code-quality",
+      "code-review",
+      "codex",
+      "cursor",
+      "developer-tools",
+      "graph-engineering",
+      "mcp",
+      "opencode",
+      "openlotus",
+      "vibe-coding"
+    ],
+    "language": "Shell",
+    "license": "MIT",
+    "pushed_at": "2026-09-09T08:34:16Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 5
+}

@@ -1,0 +1,30 @@
+{
+  "id": "8cbeafaea89f19832a8d9f5867e65363b090855e",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/johnisanerd/claude-skill-companies-using-isolved",
+  "title": "johnisanerd/claude-skill-companies-using-isolved",
+  "author": "johnisanerd",
+  "publishedAt": "2026-09-08T17:02:11.000Z",
+  "stars": 0,
+  "description": "Find companies that use isolved and check whether an employer has an isolved job board, as a live directory of tenants with open-jobs counts, built from isolved's public sitemap index.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "apify",
+      "claude-skills",
+      "isolved",
+      "isolved-customers",
+      "mcp"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-09-08T17:02:15Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 3
+}

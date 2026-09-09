@@ -1,0 +1,26 @@
+{
+  "id": "9d418496609a8fae35bd01e0266f02e1b72567ea",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://parksopen.ca/agents",
+  "title": "Parks Open (ca.parksopen/parksopen)",
+  "author": "ca.parksopen",
+  "publishedAt": "2026-09-06T22:36:02.685Z",
+  "stars": 0,
+  "description": "Live BC Parks campsite availability: search sites, open parks, calendars, weather, booking links.",
+  "raw": {
+    "name": "ca.parksopen/parksopen",
+    "version": "0.1.0",
+    "repository": null,
+    "websiteUrl": "https://parksopen.ca/agents",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-06T22:36:02.685306Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": -1
+}

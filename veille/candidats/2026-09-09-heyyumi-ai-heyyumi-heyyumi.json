@@ -1,0 +1,26 @@
+{
+  "id": "64fd994236d59e9a9794a36d817f0fd7ddded8cd",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/hmp-dev/heyyumi-mcp",
+  "title": "HeyYumi (ai.heyyumi/heyyumi)",
+  "author": "ai.heyyumi",
+  "publishedAt": "2026-09-02T23:25:14.580Z",
+  "stars": 0,
+  "description": "Ground your AI in verified Korean venue data: search & book across Seoul, Gyeonggi, Busan, Jeju.",
+  "raw": {
+    "name": "ai.heyyumi/heyyumi",
+    "version": "1.0.3",
+    "repository": "https://github.com/hmp-dev/heyyumi-mcp",
+    "websiteUrl": "https://heyyumi.ai/mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-02T23:25:14.580275Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": -1
+}

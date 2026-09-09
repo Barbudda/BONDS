@@ -1,0 +1,26 @@
+{
+  "id": "1686dc4eac43f69fd321a9db8f458caf2bbbe88b",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://bespree.com/integrations/ai-assistants",
+  "title": "Bespree Resumes (com.bespree/resumes)",
+  "author": "com.bespree",
+  "publishedAt": "2026-09-08T18:14:16.229Z",
+  "stars": 0,
+  "description": "Create and edit saved resumes, make tailored or translated copies, and export PDF or Word.",
+  "raw": {
+    "name": "com.bespree/resumes",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://bespree.com/integrations/ai-assistants",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-08T18:14:16.229261Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": -1
+}

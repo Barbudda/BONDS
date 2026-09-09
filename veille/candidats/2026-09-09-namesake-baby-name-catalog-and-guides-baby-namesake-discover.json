@@ -1,0 +1,26 @@
+{
+  "id": "a8b90667fe5c6a677a47b2a38618c4139d50649a",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://namesake.baby/",
+  "title": "Namesake — baby name catalog and guides (baby.namesake/discovery)",
+  "author": "baby.namesake",
+  "publishedAt": "2026-09-08T22:54:47.542Z",
+  "stars": 0,
+  "description": "Read-only access to Namesake's baby name catalog: meaning, origin, pronunciation, popularity trend.",
+  "raw": {
+    "name": "baby.namesake/discovery",
+    "version": "1.0.1",
+    "repository": null,
+    "websiteUrl": "https://namesake.baby",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-08T22:54:47.542192Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": -1
+}

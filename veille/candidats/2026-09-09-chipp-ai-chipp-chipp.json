@@ -1,0 +1,26 @@
+{
+  "id": "fdde4ea2390de0743a42b6901e53563767856f78",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://chipp.ai/docs/guides/mcp",
+  "title": "Chipp (ai.chipp/chipp)",
+  "author": "ai.chipp",
+  "publishedAt": "2026-09-02T20:05:59.198Z",
+  "stars": 0,
+  "description": "Build and manage Chipp AI apps: prompts, knowledge, custom actions, and chat with your apps.",
+  "raw": {
+    "name": "ai.chipp/chipp",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://chipp.ai/docs/guides/mcp/",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-02T20:05:59.198909Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": -1
+}

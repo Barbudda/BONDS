@@ -1,0 +1,41 @@
+{
+  "id": "4a74d9fd3876da45ad355f5f93fdcfbb7864eea3",
+  "source": "npm",
+  "kind": "mcp",
+  "url": "https://www.npmjs.com/package/@zereight/mcp-gitlab",
+  "title": "@zereight/mcp-gitlab",
+  "author": "GitHub Actions",
+  "publishedAt": "2026-09-06T15:35:43.922Z",
+  "stars": 0,
+  "description": "GitLab MCP server for projects, merge requests, issues, pipelines, wiki, releases, and more",
+  "raw": {
+    "version": "2.1.60",
+    "repository": "https://github.com/zereight/gitlab-mcp",
+    "homepage": "https://github.com/zereight/gitlab-mcp#readme",
+    "license": "MIT",
+    "keywords": [
+      "gitlab",
+      "gitlab-mcp",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "gitlab-api",
+      "claude",
+      "cursor",
+      "vscode",
+      "copilot",
+      "ai-agent",
+      "merge-requests",
+      "pipelines",
+      "oauth",
+      "stdio",
+      "sse",
+      "streamable-http"
+    ],
+    "downloadsWeekly": 123899,
+    "keyword": "mcp-server"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 3
+}

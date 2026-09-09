@@ -1,0 +1,39 @@
+{
+  "id": "bc1f6b3d8a4ee35f002c235ebabf762a8d4b2c78",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/farhan1188/claude-code-session-handoff",
+  "title": "farhan1188/claude-code-session-handoff",
+  "author": "farhan1188",
+  "publishedAt": "2026-09-08T13:13:20.000Z",
+  "stars": 0,
+  "description": "Claude Code skill + SessionStart hook: decide between compacting, clearing and handing off, then write a handoff the next session finds by itself.",
+  "raw": {
+    "topic": "claude-code-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "anthropic",
+      "claude",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-code-skills",
+      "claude-skills",
+      "context-management",
+      "developer-tools",
+      "handoff",
+      "llm",
+      "prompt-engineering",
+      "session-management",
+      "skills"
+    ],
+    "language": "Shell",
+    "license": "MIT",
+    "pushed_at": "2026-09-08T13:26:34Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 5
+}

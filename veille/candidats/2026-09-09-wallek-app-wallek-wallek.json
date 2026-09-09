@@ -1,0 +1,26 @@
+{
+  "id": "5507812f6b2a85e2a2d27c184ee9e2461b17dd16",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://wallek.app/",
+  "title": "WalleK (app.wallek/wallek)",
+  "author": "app.wallek",
+  "publishedAt": "2026-09-07T00:19:19.814Z",
+  "stars": 0,
+  "description": "Personal finance ledger: log expenses, track bills and cards, import statements.",
+  "raw": {
+    "name": "app.wallek/wallek",
+    "version": "1.1.0",
+    "repository": null,
+    "websiteUrl": "https://wallek.app",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-07T00:19:19.814076Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": -1
+}

@@ -1,0 +1,26 @@
+{
+  "id": "4c0dce9f7ad93b459fd977a5454db249f0c4b1f1",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://llm-orchestration-agent-langsmith.getvda.ai/",
+  "title": "ai.getvda/llm-orchestration-agent-langsmith",
+  "author": "ai.getvda",
+  "publishedAt": "2026-09-03T11:40:14.668Z",
+  "stars": 0,
+  "description": "LLM Orchestration Agent (Langsmith)",
+  "raw": {
+    "name": "ai.getvda/llm-orchestration-agent-langsmith",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://llm-orchestration-agent-langsmith.getvda.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-03T11:40:14.66881Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 3
+}

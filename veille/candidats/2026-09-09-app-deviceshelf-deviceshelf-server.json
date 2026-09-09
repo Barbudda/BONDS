@@ -1,0 +1,29 @@
+{
+  "id": "3beba9db7956fc0c33a70bfa12cc1e7c032705df",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://deviceshelf.app/server",
+  "title": "app.deviceshelf/deviceshelf-server",
+  "author": "app.deviceshelf",
+  "publishedAt": "2026-09-08T20:26:04.917Z",
+  "stars": 0,
+  "description": "Query and troubleshoot your local network in plain language: 37 tools, strictly local, no cloud.",
+  "raw": {
+    "name": "app.deviceshelf/deviceshelf-server",
+    "version": "1.9.25",
+    "repository": null,
+    "websiteUrl": "https://deviceshelf.app/server",
+    "remotes": [],
+    "packages": [
+      {
+        "registryType": "oci",
+        "identifier": "ghcr.io/wealthwallet/deviceshelf-server:1.9.25"
+      }
+    ],
+    "status": "active",
+    "updatedAt": "2026-09-08T20:26:04.917947Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": -1
+}

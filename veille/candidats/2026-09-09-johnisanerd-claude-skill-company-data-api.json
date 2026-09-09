@@ -1,0 +1,29 @@
+{
+  "id": "9f63344eff873e8450d71936df7c785720afdb77",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/johnisanerd/claude-skill-company-data-api",
+  "title": "johnisanerd/claude-skill-company-data-api",
+  "author": "johnisanerd",
+  "publishedAt": "2026-09-08T16:42:22.000Z",
+  "stars": 0,
+  "description": "Claude/agent skill: pull structured B2B company data from Clutch.co as JSON, powered by the Clutch.co Agency API on Apify.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "apify",
+      "claude-skills",
+      "clutch",
+      "mcp"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-09-08T16:53:48Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 5
+}

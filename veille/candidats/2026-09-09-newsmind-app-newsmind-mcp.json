@@ -1,0 +1,26 @@
+{
+  "id": "90a67bedd9c09e1673073a90c8cdcf1f587757ba",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://newsmind.app/?utm_source=mcp-registry",
+  "title": "Newsmind (app.newsmind/mcp)",
+  "author": "app.newsmind",
+  "publishedAt": "2026-09-08T23:39:18.624Z",
+  "stars": 0,
+  "description": "Read, search and track your RSS feeds: semantic search, story clustering, watches, OPML import.",
+  "raw": {
+    "name": "app.newsmind/mcp",
+    "version": "1.173.0",
+    "repository": null,
+    "websiteUrl": "https://newsmind.app/?utm_source=mcp-registry",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-08T23:39:18.624068Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 2
+}

@@ -1,0 +1,33 @@
+{
+  "id": "99bd4a8bdf20df54d13c13e0964d6b439533d8e8",
+  "source": "npm",
+  "kind": "skill",
+  "url": "https://www.npmjs.com/package/workticket",
+  "title": "workticket",
+  "author": "softjuanm",
+  "publishedAt": "2026-09-02T15:37:00.854Z",
+  "stars": 0,
+  "description": "Claude Code skill that drives the full development cycle from ticket to draft PR, with a zero-dependency installer.",
+  "raw": {
+    "version": "1.4.0",
+    "repository": "https://github.com/MagellanTV/workticket",
+    "homepage": "https://github.com/MagellanTV/workticket#readme",
+    "license": "MIT",
+    "keywords": [
+      "claude",
+      "claude-code",
+      "claude-skill",
+      "skill",
+      "workflow",
+      "developer-tools",
+      "jira",
+      "pull-request",
+      "code-review"
+    ],
+    "downloadsWeekly": 73,
+    "keyword": "claude-skill"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 4
+}

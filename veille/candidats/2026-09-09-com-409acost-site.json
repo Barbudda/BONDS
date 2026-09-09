@@ -1,0 +1,26 @@
+{
+  "id": "04aabd6abe0084f74dc644d2332f45a3ed3d75bd",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/joeetdev/venture-estate",
+  "title": "com.409acost/site",
+  "author": "com.409acost",
+  "publishedAt": "2026-09-06T20:38:13.273Z",
+  "stars": 0,
+  "description": "409A Cost: the site's own MCP server — calculator, enquiry (enquiry = a human handoff, not a...",
+  "raw": {
+    "name": "com.409acost/site",
+    "version": "1.0.0",
+    "repository": "https://github.com/joeetdev/venture-estate",
+    "websiteUrl": "https://409acost.com",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-06T20:38:13.273759Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 2
+}

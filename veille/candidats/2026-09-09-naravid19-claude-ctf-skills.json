@@ -1,0 +1,37 @@
+{
+  "id": "0d990e7624ec394e72688a6cda0e2caa2500e23e",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/naravid19/claude-ctf-skills",
+  "title": "naravid19/claude-ctf-skills",
+  "author": "naravid19",
+  "publishedAt": "2026-09-08T03:00:02.000Z",
+  "stars": 1,
+  "description": "Claude Code plugin: autonomous CTF solver + 9 category skills",
+  "raw": {
+    "topic": "claude-code-skills",
+    "topics": [
+      "agent-skills",
+      "antigravity",
+      "claude-code",
+      "claude-code-skills",
+      "codex",
+      "codex-cli",
+      "ctf",
+      "ctf-challenges",
+      "ctf-tools",
+      "gemini",
+      "gemini-cli",
+      "opencode",
+      "security"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-08T03:37:17Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 5
+}

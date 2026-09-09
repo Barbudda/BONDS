@@ -1,0 +1,26 @@
+{
+  "id": "2ee0b7f1a13459136bf4b0e6c00ff3bad29e108d",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/lamdis-ai/lamdis-protocol",
+  "title": "Lamdis Exchange (ai.lamdis/exchange)",
+  "author": "ai.lamdis",
+  "publishedAt": "2026-09-02T19:32:25.824Z",
+  "stars": 0,
+  "description": "Pay people nearby for physical work: find out if something is true, or have it done.",
+  "raw": {
+    "name": "ai.lamdis/exchange",
+    "version": "0.1.0",
+    "repository": "https://github.com/lamdis-ai/lamdis-protocol",
+    "websiteUrl": "https://exchange.lamdis.ai/docs",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-02T19:32:25.824955Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": -1
+}

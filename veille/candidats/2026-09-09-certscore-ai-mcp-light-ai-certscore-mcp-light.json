@@ -1,0 +1,26 @@
+{
+  "id": "9144253eca89d1ab76369b124a7fcb9be5eb59a8",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/ergoveritas1-alt/certscore.ai",
+  "title": "CertScore.ai MCP Light (ai.certscore/mcp-light)",
+  "author": "ai.certscore",
+  "publishedAt": "2026-09-03T23:21:53.978Z",
+  "stars": 0,
+  "description": "Free website privacy scanner for pre-consent cookies, trackers, consent, policy, and HTTPS/TLS.",
+  "raw": {
+    "name": "ai.certscore/mcp-light",
+    "version": "0.2.19",
+    "repository": "https://github.com/ergoveritas1-alt/certscore.ai",
+    "websiteUrl": "https://certscore.ai/mcp/light",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-03T23:21:53.978305Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 3
+}

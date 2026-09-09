@@ -1,0 +1,26 @@
+{
+  "id": "b95026c79c1a2c1f257327d831e1fbfd559094d3",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/808bits/fips-mcp",
+  "title": "FIPS 140 certificate tracker (com.808bits/fips-cmvp)",
+  "author": "com.808bits",
+  "publishedAt": "2026-09-03T23:11:27.126Z",
+  "stars": 0,
+  "description": "Every NIST FIPS 140 certificate, plus the modules-in-process queue NIST publishes only as a page.",
+  "raw": {
+    "name": "com.808bits/fips-cmvp",
+    "version": "0.1.0",
+    "repository": "https://github.com/808bits/fips-mcp",
+    "websiteUrl": "https://808bits.com/fips/mcp/",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-03T23:11:27.126329Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": -1
+}

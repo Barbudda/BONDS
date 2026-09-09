@@ -1,0 +1,31 @@
+{
+  "id": "2f17f12d365f4b567380dc38264cb98f5b93e56b",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/scalably-io/figma-mcp",
+  "title": "scalably-io/figma-mcp",
+  "author": "scalably-io",
+  "publishedAt": "2026-09-08T19:13:59.000Z",
+  "stars": 0,
+  "description": "Figma MCP server: list frames in a file and fetch one frame's JSON and image safely. Runs in production at Scalably.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "claude-code",
+      "codex",
+      "design",
+      "figma",
+      "mcp",
+      "mcp-server",
+      "scalably"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-09T07:37:00Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 4
+}

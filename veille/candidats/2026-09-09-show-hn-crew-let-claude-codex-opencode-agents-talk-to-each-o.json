@@ -1,0 +1,21 @@
+{
+  "id": "016630ddf1b57652863c8efbb052faf69446040f",
+  "source": "hn",
+  "kind": "inconnu",
+  "url": "https://github.com/0xmmo/crew",
+  "title": "Show HN: Crew — Let Claude/Codex/OpenCode agents talk to each other",
+  "author": "mmoustafa",
+  "publishedAt": "2026-09-07T07:44:32.000Z",
+  "stars": 2,
+  "description": "crew hooks into your favorite CLI agent and injects a brief context of every other running agent (status, goal, recap, last few transcript entries). It also gives agents an interface to message each other, landing messages in another agent's context even mid-work. Since starting to use crew I've dis",
+  "raw": {
+    "objectID": "49595212",
+    "hnUrl": "https://news.ycombinator.com/item?id=49595212",
+    "points": 2,
+    "num_comments": 3,
+    "query": "claude skill"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 3
+}

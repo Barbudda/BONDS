@@ -1,0 +1,39 @@
+{
+  "id": "907c2e9165a825a8a286f77f88b381513007a4e1",
+  "source": "npm",
+  "kind": "mcp",
+  "url": "https://www.npmjs.com/package/@remem-ai/remem",
+  "title": "@remem-ai/remem",
+  "author": "lifcc",
+  "publishedAt": "2026-09-08T15:50:44.798Z",
+  "stars": 0,
+  "description": "Local-first coding agent memory for Claude Code and OpenAI Codex",
+  "raw": {
+    "version": "0.6.93",
+    "repository": "https://github.com/majiayu000/remem",
+    "homepage": "https://majiayu000.github.io/remem/",
+    "license": "MIT",
+    "keywords": [
+      "claude-code",
+      "codex",
+      "codex-cli",
+      "claude-code-memory",
+      "codex-memory",
+      "openai-codex",
+      "memory",
+      "agent-memory",
+      "coding-agent-memory",
+      "persistent-memory",
+      "mcp",
+      "mcp-server",
+      "coding-agent",
+      "rust-cli",
+      "developer-tools"
+    ],
+    "downloadsWeekly": 2101,
+    "keyword": "mcp-server"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 3
+}

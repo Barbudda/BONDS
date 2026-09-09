@@ -1,0 +1,26 @@
+{
+  "id": "e54fe27e030ce47af6fc88ec54ef8ff78f6fb257",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://www.greatarrow.ai/",
+  "title": "Great Arrow (ai.greatarrow/great-arrow)",
+  "author": "ai.greatarrow",
+  "publishedAt": "2026-09-04T05:42:22.334Z",
+  "stars": 0,
+  "description": "Shared memory and actions for Claude, Kiro, OpenAI, Cursor, and other MCP-compatible AI clients.",
+  "raw": {
+    "name": "ai.greatarrow/great-arrow",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://www.greatarrow.ai/",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-04T05:42:22.334724Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 2
+}

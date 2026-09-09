@@ -1,0 +1,29 @@
+{
+  "id": "195785e8784d0de911a7bfc27530e4f090644a2a",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/theluckystrike/mcp-office-suite",
+  "title": "com.bestremotetools/office-suite-all-servers-one-install",
+  "author": "com.bestremotetools",
+  "publishedAt": "2026-09-09T06:41:06.649Z",
+  "stars": 0,
+  "description": "One install that runs every sibling MCP server as a child process and merges their tools behind one",
+  "raw": {
+    "name": "com.bestremotetools/office-suite-all-servers-one-install",
+    "version": "0.21.0",
+    "repository": "https://github.com/theluckystrike/mcp-office-suite",
+    "websiteUrl": "https://mcp.zovo.one/s/office-suite",
+    "remotes": [],
+    "packages": [
+      {
+        "registryType": "mcpb",
+        "identifier": "https://github.com/theluckystrike/mcp-servers/releases/download/v0.21.0/office-suite.mcpb"
+      }
+    ],
+    "status": "active",
+    "updatedAt": "2026-09-09T06:41:06.649027Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 2
+}

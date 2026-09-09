@@ -1,0 +1,29 @@
+{
+  "id": "d3baba18b11695efc56fbc6a77fb1e97d5504228",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/krovacloud/krova-node",
+  "title": "cloud.krova/mcp",
+  "author": "cloud.krova",
+  "publishedAt": "2026-09-07T15:14:23.794Z",
+  "stars": 0,
+  "description": "Provision and manage Krova Cloud Cubes — Firecracker microVMs with root access and no public IP.",
+  "raw": {
+    "name": "cloud.krova/mcp",
+    "version": "0.3.12",
+    "repository": "https://github.com/krovacloud/krova-node",
+    "websiteUrl": "https://krova.cloud/docs/mcp",
+    "remotes": [],
+    "packages": [
+      {
+        "registryType": "npm",
+        "identifier": "@krovacloud/mcp"
+      }
+    ],
+    "status": "active",
+    "updatedAt": "2026-09-07T15:14:23.79496Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 2
+}

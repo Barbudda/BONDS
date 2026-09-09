@@ -1,0 +1,27 @@
+{
+  "id": "4b0ee07cbc2fb5df5f82732004aa794ecd3d403f",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://vetaid.ai/",
+  "title": "VetAid — VA Claim Intelligence (ai.vetaid/vetaid)",
+  "author": "ai.vetaid",
+  "publishedAt": "2026-09-02T22:52:56.152Z",
+  "stars": 0,
+  "description": "Real Board of Veterans' Appeals outcome data for VA disability claims. No key needed.",
+  "raw": {
+    "name": "ai.vetaid/vetaid",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://vetaid.ai",
+    "remotes": [
+      "streamable-http",
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-02T22:52:56.152703Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": -1
+}

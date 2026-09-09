@@ -1,0 +1,26 @@
+{
+  "id": "ed8d926cb8fa7ac591a4365d400c5b6ca57611c2",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://witwiki.app/",
+  "title": "WitWiki (app.witwiki/witwiki)",
+  "author": "app.witwiki",
+  "publishedAt": "2026-09-06T23:11:00.180Z",
+  "stars": 0,
+  "description": "A shared team wiki your coding agents read and write — across every repo and every MCP client.",
+  "raw": {
+    "name": "app.witwiki/witwiki",
+    "version": "0.5.0",
+    "repository": null,
+    "websiteUrl": "https://witwiki.app",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-06T23:11:00.180074Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 3
+}

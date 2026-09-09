@@ -1,0 +1,34 @@
+{
+  "id": "f244a14745f86ade005fc9782a36e0ad5253fe4d",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/syrian963/django-chainsaw-mcp",
+  "title": "syrian963/django-chainsaw-mcp",
+  "author": "syrian963",
+  "publishedAt": "2026-09-04T08:13:42.000Z",
+  "stars": 0,
+  "description": "Finds what will hurt in a Django project - cascade impact, N+1 queries, unsafe migrations, unscoped tenant reads - as an MCP server and a CLI. Tested against 18 public projects.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "claude",
+      "code-quality",
+      "database-migrations",
+      "developer-tools",
+      "django",
+      "django-orm",
+      "mcp",
+      "mcp-server",
+      "n-plus-one",
+      "static-analysis"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-09T09:28:55Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 3
+}

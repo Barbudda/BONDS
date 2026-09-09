@@ -1,0 +1,41 @@
+{
+  "id": "29532582006480570e67c398b94ea6fff50d2933",
+  "source": "npm",
+  "kind": "skill",
+  "url": "https://www.npmjs.com/package/ruflo",
+  "title": "ruflo",
+  "author": "ruvnet",
+  "publishedAt": "2026-09-08T16:52:33.029Z",
+  "stars": 0,
+  "description": "Ruflo - Enterprise AI agent orchestration platform. Deploy 60+ specialized agents in coordinated swarms with self-learning, fault-tolerant consensus, vector memory, and MCP integration",
+  "raw": {
+    "version": "3.39.0",
+    "repository": "https://github.com/ruvnet/claude-flow",
+    "homepage": "https://github.com/ruvnet/claude-flow#readme",
+    "license": "MIT",
+    "keywords": [
+      "ruflo",
+      "claude-flow",
+      "claude",
+      "claude-code",
+      "anthropic",
+      "ai",
+      "ai-agents",
+      "multi-agent",
+      "agent-orchestration",
+      "swarm-intelligence",
+      "swarm",
+      "mcp",
+      "model-context-protocol",
+      "cli",
+      "developer-tools",
+      "enterprise",
+      "self-learning"
+    ],
+    "downloadsWeekly": 28694,
+    "keyword": "claude-code"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 5
+}

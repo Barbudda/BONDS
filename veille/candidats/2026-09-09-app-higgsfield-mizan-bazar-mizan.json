@@ -1,0 +1,26 @@
+{
+  "id": "e7858983e0929ab269fdce02a44287860375b3eb",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://mizan-bazar.higgsfield.app/",
+  "title": "app.higgsfield.mizan-bazar/mizan",
+  "author": "app.higgsfield.mizan-bazar",
+  "publishedAt": "2026-09-08T10:32:03.098Z",
+  "stars": 0,
+  "description": "Check an x402 endpoint before your agent pays it: avoid / caution / ok, proven on-chain.",
+  "raw": {
+    "name": "app.higgsfield.mizan-bazar/mizan",
+    "version": "0.2.0",
+    "repository": null,
+    "websiteUrl": "https://mizan-bazar.higgsfield.app",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-08T10:32:03.098042Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 2
+}

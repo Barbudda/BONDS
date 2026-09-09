@@ -1,0 +1,29 @@
+{
+  "id": "30a72510f2e21ed90d10c218020b01509d6587b3",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://registry.modelcontextprotocol.io/v0/servers/cloud.factry.portal%2Fhistorian-mcp-server",
+  "title": "Factry Historian MCP (cloud.factry.portal/historian-mcp-server)",
+  "author": "cloud.factry.portal",
+  "publishedAt": "2026-09-08T08:14:19.207Z",
+  "stars": 0,
+  "description": "MCP server for querying Factry Historian.",
+  "raw": {
+    "name": "cloud.factry.portal/historian-mcp-server",
+    "version": "0.0.6",
+    "repository": null,
+    "websiteUrl": null,
+    "remotes": [],
+    "packages": [
+      {
+        "registryType": "oci",
+        "identifier": "docker.io/factry/mcp-server:0.0.6"
+      }
+    ],
+    "status": "active",
+    "updatedAt": "2026-09-08T08:14:19.207112Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 4
+}

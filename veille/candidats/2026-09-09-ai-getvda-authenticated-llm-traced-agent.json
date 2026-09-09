@@ -1,0 +1,26 @@
+{
+  "id": "0b915e786cf2e2e2a127bec901750e579b102a27",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://authenticated-llm-traced-agent.getvda.ai/",
+  "title": "ai.getvda/authenticated-llm-traced-agent",
+  "author": "ai.getvda",
+  "publishedAt": "2026-09-03T11:40:02.746Z",
+  "stars": 0,
+  "description": "Authenticated LLM Traced Agent",
+  "raw": {
+    "name": "ai.getvda/authenticated-llm-traced-agent",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://authenticated-llm-traced-agent.getvda.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-03T11:40:02.746257Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 3
+}

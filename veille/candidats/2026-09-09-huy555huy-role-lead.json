@@ -1,0 +1,32 @@
+{
+  "id": "92ade1f85321f6fb0ad5d0cdbcf63c6182babea5",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/huy555huy/role-lead",
+  "title": "huy555huy/role-lead",
+  "author": "huy555huy",
+  "publishedAt": "2026-09-09T09:00:39.000Z",
+  "stars": 1,
+  "description": "Professional roleplay & subagent orchestration skill. 入行：当前主模型进入职业角色，指挥子智能体实际探索、编码和验证。Model-agnostic.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-orchestration",
+      "agent-skills",
+      "ai-agents",
+      "codex",
+      "multi-agent",
+      "persona",
+      "roleplay",
+      "subagents"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-09T09:10:46Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 1
+}

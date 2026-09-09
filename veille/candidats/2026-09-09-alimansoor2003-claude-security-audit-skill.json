@@ -1,0 +1,29 @@
+{
+  "id": "4996c6d6bd5603d34c6dc682c825526ce630336a",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/alimansoor2003/claude-security-audit-skill",
+  "title": "alimansoor2003/claude-security-audit-skill",
+  "author": "alimansoor2003",
+  "publishedAt": "2026-09-08T14:11:41.000Z",
+  "stars": 0,
+  "description": "A 19-point security audit skill for Claude Code to scan repositories for secrets, OWASP risks, and vulnerabilities.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "claude-code",
+      "claude-skills",
+      "devsecops",
+      "security",
+      "skill-md"
+    ],
+    "language": null,
+    "license": "NOASSERTION",
+    "pushed_at": "2026-09-08T18:26:19Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 5
+}

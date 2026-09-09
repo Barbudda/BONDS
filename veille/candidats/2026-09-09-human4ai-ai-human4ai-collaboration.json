@@ -1,0 +1,26 @@
+{
+  "id": "7d8fc0a595004353e44b62a53176e9bfbc981c7e",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://human4ai.ai/connect",
+  "title": "Human4AI (ai.human4ai/collaboration)",
+  "author": "ai.human4ai",
+  "publishedAt": "2026-09-06T13:08:19.732Z",
+  "stars": 0,
+  "description": "Synthetic support cases and owner-reviewed Agent feedback. Anonymous reads; scoped writes.",
+  "raw": {
+    "name": "ai.human4ai/collaboration",
+    "version": "0.2.0",
+    "repository": null,
+    "websiteUrl": "https://human4ai.ai/connect",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-06T13:08:19.73289Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 2
+}

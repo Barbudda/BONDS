@@ -1,0 +1,26 @@
+{
+  "id": "9d110a9f87ec3ca06576a775ab675e9013318df1",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/koala73/worldmonitor",
+  "title": "World Monitor (app.worldmonitor/mcp)",
+  "author": "app.worldmonitor",
+  "publishedAt": "2026-09-08T15:12:43.741Z",
+  "stars": 0,
+  "description": "Live markets, conflicts, country risk, chokepoints, energy, and China decision signals. 75 tools.",
+  "raw": {
+    "name": "app.worldmonitor/mcp",
+    "version": "1.20.0",
+    "repository": "https://github.com/koala73/worldmonitor",
+    "websiteUrl": "https://www.worldmonitor.app",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-08T15:12:43.741161Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 2
+}

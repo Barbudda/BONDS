@@ -1,0 +1,26 @@
+{
+  "id": "3154e40444d805ca252f4e5a89d31f1473d5c293",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://traced-llm-proxy.getvda.ai/",
+  "title": "ai.getvda/traced-llm-proxy",
+  "author": "ai.getvda",
+  "publishedAt": "2026-09-03T11:39:59.943Z",
+  "stars": 0,
+  "description": "Traced LLM Proxy",
+  "raw": {
+    "name": "ai.getvda/traced-llm-proxy",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://traced-llm-proxy.getvda.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-03T11:39:59.943678Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": -1
+}

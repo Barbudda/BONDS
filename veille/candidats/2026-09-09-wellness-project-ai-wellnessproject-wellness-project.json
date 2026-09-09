@@ -1,0 +1,26 @@
+{
+  "id": "ad118b206b3b9ff4acabb6359f9e4e20896393de",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/turnnoblindeye/wellness-project-mcp",
+  "title": "Wellness Project (ai.wellnessproject/wellness-project)",
+  "author": "ai.wellnessproject",
+  "publishedAt": "2026-09-07T15:38:42.717Z",
+  "stars": 0,
+  "description": "Connect your health, fitness, nutrition, sleep, and wearable data to your AI assistant.",
+  "raw": {
+    "name": "ai.wellnessproject/wellness-project",
+    "version": "1.2.1",
+    "repository": "https://github.com/turnnoblindeye/wellness-project-mcp",
+    "websiteUrl": "https://wellnessproject.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-07T15:38:42.717777Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": -1
+}

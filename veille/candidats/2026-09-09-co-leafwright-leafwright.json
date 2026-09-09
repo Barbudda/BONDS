@@ -1,0 +1,31 @@
+{
+  "id": "63c57a713750fa0814cc9c3a8bf2dec70e2e13ad",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/Tactic-Systems/leafwright",
+  "title": "co.leafwright/leafwright",
+  "author": "co.leafwright",
+  "publishedAt": "2026-09-08T04:10:08.087Z",
+  "stars": 0,
+  "description": "Render HTML, URLs, and templates to PDF. AI drafts templates and fixes them from logs.",
+  "raw": {
+    "name": "co.leafwright/leafwright",
+    "version": "0.2.4",
+    "repository": "https://github.com/Tactic-Systems/leafwright",
+    "websiteUrl": "https://leafwright.co",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [
+      {
+        "registryType": "npm",
+        "identifier": "@leafwright/mcp"
+      }
+    ],
+    "status": "active",
+    "updatedAt": "2026-09-08T04:10:08.087908Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": -1
+}

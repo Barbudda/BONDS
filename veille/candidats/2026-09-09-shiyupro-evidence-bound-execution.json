@@ -1,0 +1,30 @@
+{
+  "id": "fa6090a17a6fa57cf3ba97657acf5d04088409ed",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/ShiYuPro/evidence-bound-execution",
+  "title": "ShiYuPro/evidence-bound-execution",
+  "author": "ShiYuPro",
+  "publishedAt": "2026-09-09T08:28:18.000Z",
+  "stars": 1,
+  "description": "Keep AI agents accountable to actual requirements. A Codex and Claude Code skill for mapping corrections to deliverables and checking evidence before claiming completion.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "claude-code",
+      "codex",
+      "quality-assurance",
+      "verification"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-09T08:28:23Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 5
+}

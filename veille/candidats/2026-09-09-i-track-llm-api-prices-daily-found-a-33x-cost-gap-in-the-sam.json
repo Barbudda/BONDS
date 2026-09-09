@@ -1,0 +1,21 @@
+{
+  "id": "b8385394b27b92d20f304fe5dab97c878d4bf1a0",
+  "source": "hn",
+  "kind": "inconnu",
+  "url": "https://news.ycombinator.com/item?id=49586810",
+  "title": "I track LLM API prices daily, found a 33x cost gap in the same model",
+  "author": "costpertoken",
+  "publishedAt": "2026-09-06T14:23:53.000Z",
+  "stars": 2,
+  "description": "I kept finding LLM pricing comparison posts that were already stale, so I built a scraper that snapshots the full OpenRouter catalog (425 models, 58 providers) every day and diffs it against the previous day. It's been running unattended for about a week now: https:&#x2F;&#x2F;costpertoken.dev One t",
+  "raw": {
+    "objectID": "49586810",
+    "hnUrl": "https://news.ycombinator.com/item?id=49586810",
+    "points": 2,
+    "num_comments": 0,
+    "query": "claude code"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 1
+}

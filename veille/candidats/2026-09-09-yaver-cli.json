@@ -1,0 +1,37 @@
+{
+  "id": "ae9830d30689bd17590182e5f130c3d3b74b0616",
+  "source": "npm",
+  "kind": "mcp",
+  "url": "https://www.npmjs.com/package/yaver-cli",
+  "title": "yaver-cli",
+  "author": "kivanccakmak",
+  "publishedAt": "2026-09-08T12:27:38.496Z",
+  "stars": 0,
+  "description": "Unified npm bootstrap for the Yaver agent, SDK injection, and local-first developer runtime",
+  "raw": {
+    "version": "1.99.460",
+    "repository": "https://github.com/yaver-io/yaver.io",
+    "homepage": "https://yaver.io",
+    "license": "Apache-2.0",
+    "keywords": [
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "claude-code",
+      "codex",
+      "ai-agent",
+      "developer-tools",
+      "local-first",
+      "react-native",
+      "testing",
+      "mobile",
+      "yaver",
+      "expo-go-alternative"
+    ],
+    "downloadsWeekly": 5140,
+    "keyword": "mcp-server"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 2
+}

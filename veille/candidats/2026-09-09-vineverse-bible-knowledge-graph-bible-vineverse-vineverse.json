@@ -1,0 +1,26 @@
+{
+  "id": "18cbe95b8e96acf2d0f7804f0d62db659e08b8c1",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://vineverse.bible/mcp",
+  "title": "VineVerse — Bible Knowledge Graph (bible.vineverse/vineverse)",
+  "author": "bible.vineverse",
+  "publishedAt": "2026-09-05T14:02:12.767Z",
+  "stars": 0,
+  "description": "Bible knowledge graph: 31,102 verses, 341,289 cross references, people, places, themes.",
+  "raw": {
+    "name": "bible.vineverse/vineverse",
+    "version": "1.6.0",
+    "repository": null,
+    "websiteUrl": "https://vineverse.bible/mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-05T14:02:12.767525Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": -1
+}

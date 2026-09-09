@@ -1,0 +1,29 @@
+{
+  "id": "3011d9d4ddc7b8b6d9e6fdecc1afaa9745e07edc",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://registry.modelcontextprotocol.io/v0/servers/ai.smartmemory%2Fcompose-mcp",
+  "title": "Compose MCP (ai.smartmemory/compose-mcp)",
+  "author": "ai.smartmemory",
+  "publishedAt": "2026-09-06T05:21:47.416Z",
+  "stars": 0,
+  "description": "Typed feature management for compose projects: roadmap, changelog, artifacts, journal.",
+  "raw": {
+    "name": "ai.smartmemory/compose-mcp",
+    "version": "0.4.1",
+    "repository": null,
+    "websiteUrl": null,
+    "remotes": [],
+    "packages": [
+      {
+        "registryType": "npm",
+        "identifier": "@smartmemory/compose-mcp"
+      }
+    ],
+    "status": "active",
+    "updatedAt": "2026-09-06T05:21:47.416011Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 3
+}

@@ -1,0 +1,36 @@
+{
+  "id": "0208104960262c3dc25a6266d2402ce4eeddea17",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/shaheer-00/switchXprovider",
+  "title": "shaheer-00/switchXprovider",
+  "author": "shaheer-00",
+  "publishedAt": "2026-09-05T14:32:32.000Z",
+  "stars": 5,
+  "description": "Local multi-provider proxy for Claude Code — automatic failover, priority routing, auto-recovery, usage analytics, and a provider catalog",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "anthropic",
+      "api-gateway",
+      "claude-code",
+      "claude-plugin",
+      "dashboard",
+      "failover",
+      "llm",
+      "load-balancer",
+      "nodejs",
+      "proxy",
+      "router",
+      "zero-dependencies"
+    ],
+    "language": "HTML",
+    "license": "MIT",
+    "pushed_at": "2026-09-09T00:57:49Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 4
+}

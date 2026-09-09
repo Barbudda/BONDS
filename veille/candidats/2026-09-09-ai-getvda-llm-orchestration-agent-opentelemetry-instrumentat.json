@@ -1,0 +1,26 @@
+{
+  "id": "c05c8e64510785b004948ee1c043baec22851102",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://llm-orchestration-agent-opentelemetry-instrume-a529e4.getvda.ai/",
+  "title": "ai.getvda/llm-orchestration-agent-opentelemetry-instrumentation-fastapi",
+  "author": "ai.getvda",
+  "publishedAt": "2026-09-03T11:40:31.900Z",
+  "stars": 0,
+  "description": "LLM Orchestration Agent (Opentelemetry Instrumentation Fastapi)",
+  "raw": {
+    "name": "ai.getvda/llm-orchestration-agent-opentelemetry-instrumentation-fastapi",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://llm-orchestration-agent-opentelemetry-instrume-a529e4.getvda.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-03T11:40:31.90037Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 3
+}

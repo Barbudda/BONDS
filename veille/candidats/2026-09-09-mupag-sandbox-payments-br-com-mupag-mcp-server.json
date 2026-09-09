@@ -1,0 +1,29 @@
+{
+  "id": "0af3db91fe2825783fbfc67b62ba931bee0f31d9",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://docs.mupag.com.br/docs/tools/ai-integration",
+  "title": "MuPag Sandbox Payments (br.com.mupag/mcp-server)",
+  "author": "br.com.mupag",
+  "publishedAt": "2026-09-04T15:42:39.007Z",
+  "stars": 0,
+  "description": "Sandbox-only MuPag MCP server for approved payments, subscriptions, refunds, and reconciliation.",
+  "raw": {
+    "name": "br.com.mupag/mcp-server",
+    "version": "0.1.0",
+    "repository": null,
+    "websiteUrl": "https://docs.mupag.com.br/docs/tools/ai-integration",
+    "remotes": [],
+    "packages": [
+      {
+        "registryType": "npm",
+        "identifier": "@mupag/mcp-server"
+      }
+    ],
+    "status": "active",
+    "updatedAt": "2026-09-04T15:42:39.007362Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 3
+}

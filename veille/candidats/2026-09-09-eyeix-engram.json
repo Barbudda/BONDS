@@ -1,0 +1,34 @@
+{
+  "id": "af9effc1ce909cd6d4b24400fd1e48eced39dfd4",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/eyeix/engram",
+  "title": "eyeix/engram",
+  "author": "eyeix",
+  "publishedAt": "2026-09-08T09:31:44.000Z",
+  "stars": 0,
+  "description": "Claude Code 全局自进化记忆插件:有界记忆 + Stop 后台自动巩固,不是记得多,而是记下的都值得。",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "agent-memory",
+      "ai-agents",
+      "claude-code",
+      "claude-plugin",
+      "context-engineering",
+      "llm",
+      "memory",
+      "persistent-memory",
+      "plugin",
+      "self-improving"
+    ],
+    "language": "JavaScript",
+    "license": null,
+    "pushed_at": "2026-09-09T02:13:59Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 3
+}

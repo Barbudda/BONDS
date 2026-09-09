@@ -1,0 +1,26 @@
+{
+  "id": "0dc1c35f265c036298f78cf246bddb54e9502295",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://registry.modelcontextprotocol.io/v0/servers/ai.draconic%2Fmarket-intelligence",
+  "title": "Draconic Market Intelligence (ai.draconic/market-intelligence)",
+  "author": "ai.draconic",
+  "publishedAt": "2026-09-02T19:15:52.265Z",
+  "stars": 0,
+  "description": "Live multi-signal market intelligence for supported instruments. Analysis only.",
+  "raw": {
+    "name": "ai.draconic/market-intelligence",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": null,
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-02T19:15:52.265035Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": -1
+}

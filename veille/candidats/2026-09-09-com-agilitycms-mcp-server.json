@@ -1,0 +1,26 @@
+{
+  "id": "9f8d043614fc80967c6bfb88177f21bee961340a",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/agility/mcp-server",
+  "title": "com.agilitycms/mcp-server",
+  "author": "com.agilitycms",
+  "publishedAt": "2026-09-08T16:33:30.676Z",
+  "stars": 0,
+  "description": "An MCP server that provides access to Agility CMS. See https://mcp.agilitycms.com for more details.",
+  "raw": {
+    "name": "com.agilitycms/mcp-server",
+    "version": "2.5.0",
+    "repository": "https://github.com/agility/mcp-server",
+    "websiteUrl": null,
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-08T16:33:30.676195Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 4
+}

@@ -1,0 +1,41 @@
+{
+  "id": "b7550cc6660b08ff219667c8691eb0a030f47af2",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/AN0099/toothpaste-kit",
+  "title": "AN0099/toothpaste-kit",
+  "author": "AN0099",
+  "publishedAt": "2026-09-04T04:42:07.000Z",
+  "stars": 1,
+  "description": "This is a set of documentation both for the user and the agent; an information corpus, a skill library, and agent relay protocol for working with multiple agents.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "accessibility",
+      "agent-memory",
+      "agent-orchestration",
+      "agent-skills",
+      "agentic-ai",
+      "ai-agents",
+      "anthropic",
+      "claude",
+      "claude-code",
+      "claude-skills",
+      "context-engineering",
+      "developer-tools",
+      "human-in-the-loop",
+      "llm",
+      "multi-agent-systems",
+      "prompt-engineering",
+      "technical-documentation"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-08T21:22:58Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 5
+}

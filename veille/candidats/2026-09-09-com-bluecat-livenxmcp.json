@@ -1,0 +1,29 @@
+{
+  "id": "061f48031a410e8ce8bd185bb3575a33faa5081a",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://registry.modelcontextprotocol.io/v0/servers/com.bluecat%2Flivenxmcp",
+  "title": "com.bluecat/livenxmcp",
+  "author": "com.bluecat",
+  "publishedAt": "2026-09-02T13:54:27.559Z",
+  "stars": 0,
+  "description": "MCP server for LiveAction LiveNX",
+  "raw": {
+    "name": "com.bluecat/livenxmcp",
+    "version": "26.2",
+    "repository": null,
+    "websiteUrl": null,
+    "remotes": [],
+    "packages": [
+      {
+        "registryType": "oci",
+        "identifier": "quay.io/bluecat/livenxmcp:26.2"
+      }
+    ],
+    "status": "active",
+    "updatedAt": "2026-09-02T13:54:27.559629Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 2
+}

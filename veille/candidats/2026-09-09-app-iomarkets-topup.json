@@ -1,0 +1,26 @@
+{
+  "id": "52aed922c8242e33443d792ef9b70d52aa237878",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://iomarkets.app/",
+  "title": "app.iomarkets/topup",
+  "author": "app.iomarkets",
+  "publishedAt": "2026-09-02T20:40:39.645Z",
+  "stars": 0,
+  "description": "Travel eSIMs for 197 destinations and airtime top-ups in 150+ countries, paid in USDC via x402",
+  "raw": {
+    "name": "app.iomarkets/topup",
+    "version": "0.2.5",
+    "repository": null,
+    "websiteUrl": "https://iomarkets.app",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-02T20:40:39.645288Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": -1
+}

@@ -1,0 +1,26 @@
+{
+  "id": "c1e3ecf80a2923a02f197ae772750ed51068cc00",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/jaybro2042-alt/liminality-mcp",
+  "title": "Liminality (ai.physea/liminality)",
+  "author": "ai.physea",
+  "publishedAt": "2026-09-05T06:26:15.463Z",
+  "stars": 0,
+  "description": "Breaks a hard question or decision into checkable sub-questions, grounds each to a real tool.",
+  "raw": {
+    "name": "ai.physea/liminality",
+    "version": "1.0.5",
+    "repository": "https://github.com/jaybro2042-alt/liminality-mcp",
+    "websiteUrl": "https://physea.ai/mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-05T06:26:15.463919Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": -1
+}

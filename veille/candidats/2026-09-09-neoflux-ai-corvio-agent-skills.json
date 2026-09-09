@@ -1,0 +1,29 @@
+{
+  "id": "512654b1aba64b3007e923f5907bbb9ec7873e2e",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/NeoFlux-AI/corvio-agent-skills",
+  "title": "NeoFlux-AI/corvio-agent-skills",
+  "author": "NeoFlux-AI",
+  "publishedAt": "2026-09-08T10:40:00.000Z",
+  "stars": 0,
+  "description": "Official Corvio Agent Skills and OAuth remote MCP plugin for Claude, Codex, and compatible agent hosts.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude",
+      "codex",
+      "mcp",
+      "productivity"
+    ],
+    "language": "Shell",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-09-09T08:19:08Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 5
+}

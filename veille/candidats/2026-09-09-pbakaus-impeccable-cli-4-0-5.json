@@ -1,0 +1,20 @@
+{
+  "id": "2017f247811df55ffbb3b5baadfd301cad87f772",
+  "source": "atom-feeds",
+  "kind": "skill",
+  "url": "https://github.com/pbakaus/impeccable/releases/tag/cli-v4.0.5",
+  "title": "pbakaus/impeccable — CLI 4.0.5",
+  "author": "pbakaus",
+  "publishedAt": "2026-09-08T19:15:23.000Z",
+  "stars": 0,
+  "description": "Windows updates can prompt normally. Interactive confirmations use line input instead of unsupported raw terminal mode, without automatically accepting the update. HTTPS works with managed certificates. Engine requests trust the operating system's certificate store, including organization-installed",
+  "raw": {
+    "repo": "pbakaus/impeccable",
+    "feed": "releases",
+    "feedUrl": "https://github.com/pbakaus/impeccable/releases.atom",
+    "entryId": "tag:github.com,2008:Repository/1097346685/cli-v4.0.5"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 5
+}

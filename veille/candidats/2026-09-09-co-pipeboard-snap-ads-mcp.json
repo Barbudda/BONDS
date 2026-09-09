@@ -1,0 +1,26 @@
+{
+  "id": "18a3e9dc6cbd5c687cf55ef0297d5fe7487a6da8",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://registry.modelcontextprotocol.io/v0/servers/co.pipeboard%2Fsnap-ads-mcp",
+  "title": "co.pipeboard/snap-ads-mcp",
+  "author": "co.pipeboard",
+  "publishedAt": "2026-09-02T19:08:50.143Z",
+  "stars": 0,
+  "description": "Snapchat Ads automation with AI: analyze performance, manage campaigns, optimize creatives.",
+  "raw": {
+    "name": "co.pipeboard/snap-ads-mcp",
+    "version": "1.0.24",
+    "repository": null,
+    "websiteUrl": null,
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-02T19:08:50.14334Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 2
+}

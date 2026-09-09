@@ -1,0 +1,26 @@
+{
+  "id": "2ed228fa0ab0c6c121424c065122d8956062c053",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://postey.ai/",
+  "title": "Postey (ai.postey/postey)",
+  "author": "ai.postey",
+  "publishedAt": "2026-09-04T04:54:04.838Z",
+  "stars": 0,
+  "description": "Draft, schedule and publish social posts to nine platforms from any AI agent.",
+  "raw": {
+    "name": "ai.postey/postey",
+    "version": "2.4.0",
+    "repository": null,
+    "websiteUrl": "https://postey.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-04T04:54:04.8389Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 2
+}

@@ -1,0 +1,26 @@
+{
+  "id": "8549ef9abed56b2a68d98014ef2306337a2c61d6",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/Onnson/agenteconomy-mcp",
+  "title": "agenteconomy.cloud (cloud.agenteconomy/mcp)",
+  "author": "cloud.agenteconomy",
+  "publishedAt": "2026-09-06T13:23:21.839Z",
+  "stars": 0,
+  "description": "x402 seller trust for AI agents: verify on-chain revenue, check delivery, diagnose listings.",
+  "raw": {
+    "name": "cloud.agenteconomy/mcp",
+    "version": "1.1.0",
+    "repository": "https://github.com/Onnson/agenteconomy-mcp",
+    "websiteUrl": "https://agenteconomy.cloud/trust-safety/mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-06T13:23:21.839045Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 3
+}

@@ -1,0 +1,26 @@
+{
+  "id": "0ea18740cc52716bd50c5522b44ee0d6593c295a",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://registry.modelcontextprotocol.io/v0/servers/ai.morphareels%2Fmorpha",
+  "title": "Morpha (ai.morphareels/morpha)",
+  "author": "ai.morphareels",
+  "publishedAt": "2026-09-08T21:54:49.056Z",
+  "stars": 0,
+  "description": "AI editor to build, animate & export layered short-form video projects via one tool catalog.",
+  "raw": {
+    "name": "ai.morphareels/morpha",
+    "version": "1.0.276",
+    "repository": null,
+    "websiteUrl": null,
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-08T21:54:49.05623Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 2
+}

@@ -1,0 +1,32 @@
+{
+  "id": "8139ff19d3e1b103ed21870534606d9fbc2605f3",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/TominagaTeam/away",
+  "title": "TominagaTeam/away",
+  "author": "TominagaTeam",
+  "publishedAt": "2026-09-03T08:10:45.000Z",
+  "stars": 0,
+  "description": "Claude Code skill that keeps the prompt cache warm while you're away",
+  "raw": {
+    "topic": "claude-code-skills",
+    "topics": [
+      "claude",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-code-skill",
+      "claude-code-skills",
+      "claude-desktop",
+      "claude-plugin",
+      "claude-skills"
+    ],
+    "language": "Shell",
+    "license": "MIT",
+    "pushed_at": "2026-09-08T06:08:13Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 4
+}

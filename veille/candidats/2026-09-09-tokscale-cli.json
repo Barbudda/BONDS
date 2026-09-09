@@ -1,0 +1,33 @@
+{
+  "id": "175c019e0f132e781967b21b9056208b3eb7f1ad",
+  "source": "npm",
+  "kind": "skill",
+  "url": "https://www.npmjs.com/package/@tokscale/cli",
+  "title": "@tokscale/cli",
+  "author": "junhoyeo",
+  "publishedAt": "2026-09-03T08:03:26.583Z",
+  "stars": 0,
+  "description": "A high-performance CLI tool and visualization dashboard for tracking AI coding assistant token usage and costs across multiple platforms.",
+  "raw": {
+    "version": "4.15.1",
+    "repository": "https://github.com/junhoyeo/tokscale",
+    "homepage": "https://github.com/junhoyeo/tokscale#readme",
+    "license": "MIT",
+    "keywords": [
+      "tokscale",
+      "opencode",
+      "claude-code",
+      "cursor",
+      "gemini",
+      "codex",
+      "fx",
+      "omp",
+      "cli"
+    ],
+    "downloadsWeekly": 25145,
+    "keyword": "claude-code"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 2
+}

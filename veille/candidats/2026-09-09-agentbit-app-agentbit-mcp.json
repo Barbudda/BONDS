@@ -1,0 +1,26 @@
+{
+  "id": "089b1a5cfc50a98e000cc9e4e76f4e499237f4bf",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/socialbitro/agentbit-mcp",
+  "title": "AgentBIT (app.agentbit/mcp)",
+  "author": "app.agentbit",
+  "publishedAt": "2026-09-03T17:14:17.295Z",
+  "stars": 0,
+  "description": "Paid x402 tools over MCP: search, FX, LEI, company research, risk. Pay-per-call USDC on Base.",
+  "raw": {
+    "name": "app.agentbit/mcp",
+    "version": "1.0.0",
+    "repository": "https://github.com/socialbitro/agentbit-mcp",
+    "websiteUrl": "https://agentbit.app",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-03T17:14:17.295148Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 3
+}

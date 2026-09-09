@@ -1,0 +1,26 @@
+{
+  "id": "742d39720221e7d3bb9a3a1e391318b172c1ea4a",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://rabbitmq-elasticsearch-postgres-stack-generator-mongo.getvda.ai/",
+  "title": "ai.getvda/rabbitmq-elasticsearch-postgres-stack-generator-mongo",
+  "author": "ai.getvda",
+  "publishedAt": "2026-09-03T11:40:23.369Z",
+  "stars": 0,
+  "description": "RabbitMQ + Elasticsearch + Postgres Stack Generator (Mongo)",
+  "raw": {
+    "name": "ai.getvda/rabbitmq-elasticsearch-postgres-stack-generator-mongo",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://rabbitmq-elasticsearch-postgres-stack-generator-mongo.getvda.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-03T11:40:23.369842Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": -1
+}

@@ -1,0 +1,26 @@
+{
+  "id": "e24ec9b61f4d654500037d0128e16208d0dd62ff",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/blockscout/mcp-server",
+  "title": "com.blockscout/mcp-server",
+  "author": "com.blockscout",
+  "publishedAt": "2026-09-08T03:19:38.110Z",
+  "stars": 0,
+  "description": "MCP server for Blockscout",
+  "raw": {
+    "name": "com.blockscout/mcp-server",
+    "version": "0.19.0",
+    "repository": "https://github.com/blockscout/mcp-server",
+    "websiteUrl": "https://blockscout.com",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-08T03:19:38.110035Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 3
+}

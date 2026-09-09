@@ -1,0 +1,26 @@
+{
+  "id": "e6b1b21368ed6d7e926af555906beab806307e00",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://registry.modelcontextprotocol.io/v0/servers/co.kuickr%2Fkuickr",
+  "title": "co.kuickr/kuickr",
+  "author": "co.kuickr",
+  "publishedAt": "2026-09-09T07:10:49.965Z",
+  "stars": 0,
+  "description": "Host an agent's pages at clean, permanent URLs. Publish, organize, edit, search and re-find docs.",
+  "raw": {
+    "name": "co.kuickr/kuickr",
+    "version": "0.1.19",
+    "repository": null,
+    "websiteUrl": null,
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-09T07:10:49.965723Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 2
+}

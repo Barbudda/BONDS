@@ -1,0 +1,26 @@
+{
+  "id": "3329f1009b2483316ebb9403cd6c05a0f3d0b059",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://jettracker.com.br/desenvolvedores",
+  "title": "Jet Tracker (br.com.jettracker/jet-tracker)",
+  "author": "br.com.jettracker",
+  "publishedAt": "2026-09-03T15:21:17.323Z",
+  "stars": 0,
+  "description": "Brazilian business aviation: registry, real owner, flights, market, cost. Plus FAA and GAMA.",
+  "raw": {
+    "name": "br.com.jettracker/jet-tracker",
+    "version": "0.3.1",
+    "repository": null,
+    "websiteUrl": "https://jettracker.com.br/desenvolvedores",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-03T15:21:17.323299Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": -1
+}

@@ -1,0 +1,26 @@
+{
+  "id": "d97f94a1cc5cdcfa1da692ba4a5b5c03d3698b6d",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://authenticated-llm-agent-bcrypt.getvda.ai/",
+  "title": "ai.getvda/authenticated-llm-agent-bcrypt",
+  "author": "ai.getvda",
+  "publishedAt": "2026-09-03T11:40:12.021Z",
+  "stars": 0,
+  "description": "Authenticated LLM Agent (Bcrypt)",
+  "raw": {
+    "name": "ai.getvda/authenticated-llm-agent-bcrypt",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://authenticated-llm-agent-bcrypt.getvda.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-03T11:40:12.021444Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 3
+}

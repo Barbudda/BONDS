@@ -1,0 +1,26 @@
+{
+  "id": "b7514e141e9206596d003feffbb07dd1a4ef3eb9",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://caribooks.com/",
+  "title": "Caribooks (QuickBooks Online) (com.caribooks/quickbooks)",
+  "author": "com.caribooks",
+  "publishedAt": "2026-09-06T23:44:03.669Z",
+  "stars": 0,
+  "description": "QuickBooks Online in Claude and ChatGPT: 221 tools, full ledger, multi-company, Canada + US, FR/EN.",
+  "raw": {
+    "name": "com.caribooks/quickbooks",
+    "version": "1.4.0",
+    "repository": null,
+    "websiteUrl": "https://caribooks.com",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-06T23:44:03.669182Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": -1
+}

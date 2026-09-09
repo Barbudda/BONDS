@@ -1,0 +1,26 @@
+{
+  "id": "14762cfaed41b93496dc3bcb25722954ee5e6d47",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/CreatorDB/creatordb-mcp-server",
+  "title": "CreatorDB (app.creatordb/mcp)",
+  "author": "app.creatordb",
+  "publishedAt": "2026-09-07T05:55:44.851Z",
+  "stars": 0,
+  "description": "Creator discovery & analytics across YouTube, Instagram, TikTok (30M+) + brand/sponsor intel.",
+  "raw": {
+    "name": "app.creatordb/mcp",
+    "version": "1.6.2",
+    "repository": "https://github.com/CreatorDB/creatordb-mcp-server",
+    "websiteUrl": "https://mcp.creatordb.app",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-07T05:55:44.851914Z"
+  },
+  "collecteLe": "2026-09-09T09:29:38.232Z",
+  "statut": "nouveau",
+  "score": 2
+}

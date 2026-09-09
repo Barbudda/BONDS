@@ -33,6 +33,9 @@ export const REPOS = [
   { repo: "NousResearch/hermes-agent", kind: "agent" },
 ];
 
+/** Sujets de commit sans intérêt pour la veille (fusions, maintenance, mise à jour de README). */
+export const BRUIT_COMMIT = /^(merge (branch|pull request|remote)|chore[:(]|ci[:(]|build[:(]|docs?: update readme|update readme|bump |release v?\d|\[skip ci\])/i;
+
 const parser = new Parser({ customFields: { item: ["updated", "published"] } });
 
 /** Flux à lire pour une entrée de REPOS. */
@@ -74,6 +77,8 @@ export async function collect(ctx) {
         if (Number.isFinite(t) && t <= since) continue;
         seen.add(url);
         const title = String(it.title ?? "").replace(/\s+/g, " ").trim();
+        // Commits de fusion ou de maintenance : jamais installables, ils ont pollué les premiers lots de tri.
+        if (feed.type === "commits" && BRUIT_COMMIT.test(title)) continue;
         items.push({
           url,
           title: `${entry.repo} — ${title || feed.type}`,

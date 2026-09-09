@@ -15,6 +15,8 @@
     "entryId": "tag:github.com,2008:Grit::Commit/3a63e17e0d388ad83a8fd523881202fe1f53e184"
   },
   "collecteLe": "2026-09-09T09:29:38.232Z",
-  "statut": "nouveau",
-  "score": 4
+  "statut": "rejeté",
+  "score": 4,
+  "decideLe": "2026-09-09T15:20:57.679Z",
+  "raison": "Commit de maintenance automatique d'une liste awesome (ticker/SVG), pas un asset."
 }

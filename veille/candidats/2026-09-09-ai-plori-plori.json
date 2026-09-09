@@ -21,6 +21,8 @@
     "updatedAt": "2026-09-08T20:21:56.963895Z"
   },
   "collecteLe": "2026-09-09T09:29:38.232Z",
-  "statut": "nouveau",
-  "score": 4
+  "statut": "rejeté",
+  "score": 4,
+  "decideLe": "2026-09-09T15:20:57.619Z",
+  "raison": "Pilotage d'agents cloud propriétaires (service plori) : hors périmètre, dépend d'un service tiers."
 }

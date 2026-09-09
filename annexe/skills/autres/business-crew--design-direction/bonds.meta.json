@@ -1,0 +1,18 @@
+{
+  "source": "https://github.com/fernando-delrio/business-crew",
+  "sourceType": "github",
+  "licence": "MIT",
+  "langue": "fr",
+  "statut": "non-testé",
+  "runtime": "markdown",
+  "plateformes": [],
+  "tags": [],
+  "categories": [
+    "vitrine-premium",
+    "saas-webapp"
+  ],
+  "resume_fr": "Plugin Claude Code en espagnol : 18 agents à persona (CEO, PM, UX/UI, DevOps, directeur artistique…), cycle Shape Up (appetite, hill chart, circuit breaker) et skill design-direction qui impose un brief avant toute interface et note selon la rubrique Awwwards ; réservoir à piocher pour un projet SaaS ou vitrine.",
+  "importe_le": "2026-09-09",
+  "derniere_verif": null,
+  "note": "MIT, agents/skills en pur Markdown, hooks JSON avec deux scripts .sh facultatifs (Git Bash suffit). Trop volumineux pour le core (18 agents, contraire à « ne pas tout injecter ») et rédigé en espagnol, mais l'agent director-arte et le skill design-direction (rubrique Awwwards) valent d'être gardés consultables, voire promus seuls plus tard."
+}

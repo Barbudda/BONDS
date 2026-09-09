@@ -27,6 +27,8 @@
     "fork": false
   },
   "collecteLe": "2026-09-09T09:29:38.232Z",
-  "statut": "nouveau",
-  "score": 4
+  "statut": "rejeté",
+  "score": 4,
+  "decideLe": "2026-09-09T15:20:58.795Z",
+  "raison": "Passage de relais entre agents différents (Claude Code → Codex → Antigravity), usage qu'Hugo n'a pas ; hooks qui exigent jq et Python, absents ou fragiles sous Windows ; 0 étoile."
 }

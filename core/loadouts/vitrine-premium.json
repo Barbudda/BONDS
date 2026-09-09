@@ -64,7 +64,8 @@
   "mcp": [
     "playwright",
     "chrome-devtools",
-    "figma"
+    "figma",
+    "prodcheck"
   ],
   "design_md": true,
   "template": "CLAUDE.vitrine-premium.md",

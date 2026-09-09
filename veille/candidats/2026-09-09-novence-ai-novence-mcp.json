@@ -21,6 +21,8 @@
     "updatedAt": "2026-09-05T08:49:11.856911Z"
   },
   "collecteLe": "2026-09-09T09:29:38.232Z",
-  "statut": "nouveau",
-  "score": 4
+  "statut": "rejeté",
+  "score": 4,
+  "decideLe": "2026-09-09T15:20:57.724Z",
+  "raison": "Hébergement de sites statiques via MCP hébergé (api.novence.ai), compte obligatoire, payant dès le deuxième projet ; concurrent de Vercel qui est la cible de BONDS."
 }

@@ -38,6 +38,11 @@
     "keyword": "claude-skill"
   },
   "collecteLe": "2026-09-09T09:29:38.232Z",
-  "statut": "nouveau",
-  "score": 4
+  "statut": "admis",
+  "score": 4,
+  "tier": "core",
+  "destination": "core/skills/zero-slop",
+  "admisLe": "2026-09-09T15:20:57.604Z",
+  "decideLe": "2026-09-09T15:20:57.604Z",
+  "raison": "Complète hermes-humanizer avec une mesure déterministe et un seuil (`--gate`) directement exploitables par /bonds audit ; MIT, zéro dépendance npm, Python 3 stdlib seulement, 116 étoiles et 301 commits, SKILL.md à la racine, installable aussi par `npx skills add manavmishra/ZeroSlop` ou marketplace. Réserve : le CLI appelle `python3`, à vérifier sur Windows (alias `python` 3.10/3.14 présents) ; le MCP hébergé optionnel est sans compte mais distant, on s'en tient au skill local."
 }

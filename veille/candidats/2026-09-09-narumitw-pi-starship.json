@@ -27,6 +27,8 @@
     "keyword": "agent-skill"
   },
   "collecteLe": "2026-09-09T09:29:38.232Z",
-  "statut": "nouveau",
-  "score": 3
+  "statut": "rejeté",
+  "score": 3,
+  "decideLe": "2026-09-09T15:20:59.944Z",
+  "raison": "Statusline pour l'agent Pi, pas Claude Code."
 }

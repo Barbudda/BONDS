@@ -20,7 +20,9 @@
     "ecc-coding-standards",
     "token-economy",
     "hermes-humanizer",
-    "grill-me"
+    "grill-me",
+    "zero-slop",
+    "clear-writing"
   ],
   "agents": [
     "qa-test-expert"

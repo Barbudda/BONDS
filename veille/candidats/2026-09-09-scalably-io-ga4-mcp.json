@@ -26,6 +26,8 @@
     "fork": false
   },
   "collecteLe": "2026-09-09T09:29:38.232Z",
-  "statut": "nouveau",
-  "score": 3
+  "statut": "plus-tard",
+  "score": 3,
+  "decideLe": "2026-09-09T15:20:59.935Z",
+  "raison": "MIT, compte de service Google gratuit (analytics.readonly), mais distribué comme paquet Python via uvx (dépendances hors stdlib) : exclu sur cette machine. Priorité moindre que gsc-mcp ; attendre un équivalent npx ou tester le .mcpb."
 }

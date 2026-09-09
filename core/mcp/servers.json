@@ -276,6 +276,25 @@
         "resume_fr": "MCP officiel Supabase (tables, migrations, SQL, docs, logs) en stdio npx avec jeton personnel gratuit (SaaS).",
         "importe_le": "2026-09-09"
       }
+    },
+    "prodcheck": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "--package=prodcheck",
+        "prodcheck-mcp"
+      ],
+      "bonds": {
+        "statut": "non-testé",
+        "note": "Zéro dépendance, commande npx documentée (npx -y --package=prodcheck prodcheck-mcp), 26 suppléments de pile dont Next.js, Supabase, Vercel, Stripe, Cloudflare ; complète l'audit PAS-IA par un audit de mise en prod. « npx prodcheck init » génère en plus un skill de revue dans le projet.",
+        "secret": [],
+        "categories": [
+          "saas-webapp",
+          "vitrine-premium"
+        ],
+        "resume_fr": "Checklist de mise en production (sécurité, perf, scaling, Stripe, Supabase, Vercel, Next.js) servie en MCP et en skill de revue, à passer avant de lancer un SaaS ou une vitrine.",
+        "importe_le": "2026-09-09"
+      }
     }
   }
 }

@@ -24,6 +24,8 @@
     "updatedAt": "2026-09-06T05:10:14.373927Z"
   },
   "collecteLe": "2026-09-09T09:29:38.232Z",
-  "statut": "nouveau",
-  "score": 4
+  "statut": "rejeté",
+  "score": 4,
+  "decideLe": "2026-09-09T15:20:57.713Z",
+  "raison": "Dépôt GitHub introuvable (404), README npm vide ; le paquet @smartmemory/stratum embarque les SDK OpenAI/Anthropic/Codex (clé API probable). Non documenté, non installable en confiance."
 }

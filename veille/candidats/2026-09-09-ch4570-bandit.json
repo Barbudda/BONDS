@@ -27,6 +27,17 @@
     "fork": false
   },
   "collecteLe": "2026-09-09T09:29:38.232Z",
-  "statut": "nouveau",
-  "score": 3
+  "statut": "admis",
+  "score": 3,
+  "tier": "annexe",
+  "destination": [
+    "annexe/skills/autres/bandit--bandit",
+    "annexe/skills/autres/bandit--bandit-research",
+    "annexe/skills/autres/bandit--bandit-review",
+    "annexe/skills/autres/bandit--bandit-scope",
+    "annexe/skills/autres/bandit--bandit-specify"
+  ],
+  "admisLe": "2026-09-09T15:21:03.854Z",
+  "decideLe": "2026-09-09T15:21:03.854Z",
+  "raison": "MIT, Markdown pur, anglais (doc coréenne en plus), installation npx sans dépendance ; cadrage produit en amont du loadout saas-webapp, mais tout neuf (v0.4, 0 étoile) et recoupe brainstorming, donc annexe."
 }

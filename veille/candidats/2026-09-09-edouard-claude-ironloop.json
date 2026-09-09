@@ -34,6 +34,8 @@
     "fork": false
   },
   "collecteLe": "2026-09-09T09:29:38.232Z",
-  "statut": "nouveau",
-  "score": 3
+  "statut": "rejeté",
+  "score": 3,
+  "decideLe": "2026-09-09T15:21:01.506Z",
+  "raison": "Harness de vérification exclusivement Rust (cargo, proptest, cargo-mutants, semgrep), le README exclut explicitement JS/TS : hors stack."
 }

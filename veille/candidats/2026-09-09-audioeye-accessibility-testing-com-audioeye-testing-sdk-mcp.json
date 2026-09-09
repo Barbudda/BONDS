@@ -24,6 +24,8 @@
     "updatedAt": "2026-09-03T17:55:58.36474Z"
   },
   "collecteLe": "2026-09-09T09:29:38.232Z",
-  "statut": "nouveau",
-  "score": 4
+  "statut": "plus-tard",
+  "score": 4,
+  "decideLe": "2026-09-09T15:20:58.814Z",
+  "raison": "Sujet en plein périmètre (a11y) et lancement npx documenté dans le registre MCP, mais le dépôt GitHub annoncé est introuvable (404) et deux variables de licence (AUDIOEYE_TESTING_SDK_CLIENT_ID / CLIENT_TOKEN) sont exigées : Hugo doit vérifier sur developer.audioeye.com si un accès gratuit existe avant toute admission."
 }

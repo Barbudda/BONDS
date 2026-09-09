@@ -39,6 +39,8 @@
     "keyword": "mcp-server"
   },
   "collecteLe": "2026-09-09T09:29:38.232Z",
-  "statut": "nouveau",
-  "score": 4
+  "statut": "rejeté",
+  "score": 4,
+  "decideLe": "2026-09-09T15:20:57.718Z",
+  "raison": "WordPress + page builders (Divi, Elementor) hors stack Next/Vercel de BONDS ; dépend de @sentry/profiling-node (module natif) ; plugin compagnon et clé Respira obligatoires."
 }

@@ -16,6 +16,8 @@
     "query": "claude code"
   },
   "collecteLe": "2026-09-09T09:29:38.232Z",
-  "statut": "nouveau",
-  "score": 3
+  "statut": "rejeté",
+  "score": 3,
+  "decideLe": "2026-09-09T15:21:01.514Z",
+  "raison": "Agent de code autonome (extension VS Code, démo hébergée, tree-sitter natif) sans MCP ni skill Claude Code : hors périmètre."
 }

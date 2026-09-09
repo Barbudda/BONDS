@@ -36,6 +36,8 @@
     "fork": false
   },
   "collecteLe": "2026-09-09T09:29:38.232Z",
-  "statut": "nouveau",
-  "score": 4
+  "statut": "rejeté",
+  "score": 4,
+  "decideLe": "2026-09-09T15:20:57.691Z",
+  "raison": "Serveur MCP de « conseil » multi-modèles installé par pip/pipx depuis les sources (pas sur npm ni PyPI), 0 étoile : pip est exclu par ADMISSION, et réutiliser la session Claude Code pour se rappeler soi-même n'apporte rien aux loadouts."
 }

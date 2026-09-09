@@ -26,6 +26,8 @@
     "updatedAt": "2026-09-07T14:20:14.194141Z"
   },
   "collecteLe": "2026-09-09T09:29:38.232Z",
-  "statut": "nouveau",
-  "score": 4
+  "statut": "rejeté",
+  "score": 4,
+  "decideLe": "2026-09-09T15:20:57.689Z",
+  "raison": "APIs payantes à l'appel pour agents (reçus vérifiables) : paiement obligatoire, hors périmètre."
 }

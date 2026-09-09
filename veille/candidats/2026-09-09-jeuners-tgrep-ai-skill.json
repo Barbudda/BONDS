@@ -25,6 +25,8 @@
     "fork": false
   },
   "collecteLe": "2026-09-09T09:29:38.232Z",
-  "statut": "nouveau",
-  "score": 4
+  "statut": "rejeté",
+  "score": 4,
+  "decideLe": "2026-09-09T15:20:57.630Z",
+  "raison": "Dépend du binaire tgrep et d'Ollama (modèle Qwen local) : dépendance native et hors périmètre."
 }

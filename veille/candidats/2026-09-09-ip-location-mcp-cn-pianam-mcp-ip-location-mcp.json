@@ -21,6 +21,8 @@
     "updatedAt": "2026-09-03T00:22:49.353111Z"
   },
   "collecteLe": "2026-09-09T09:29:38.232Z",
-  "statut": "nouveau",
-  "score": 4
+  "statut": "rejeté",
+  "score": 4,
+  "decideLe": "2026-09-09T15:20:58.840Z",
+  "raison": "Géolocalisation IP à sortie en chinois, hors périmètre."
 }

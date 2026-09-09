@@ -26,6 +26,8 @@
     "updatedAt": "2026-09-06T20:32:29.563773Z"
   },
   "collecteLe": "2026-09-09T09:29:38.232Z",
-  "statut": "nouveau",
-  "score": 3
+  "statut": "rejeté",
+  "score": 3,
+  "decideLe": "2026-09-09T15:21:03.874Z",
+  "raison": "Hébergeur commercial (déploiement, DNS, domaines) concurrent de Vercel, hors périmètre."
 }

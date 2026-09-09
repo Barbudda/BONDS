@@ -29,6 +29,8 @@
     "fork": false
   },
   "collecteLe": "2026-09-09T09:29:38.232Z",
-  "statut": "nouveau",
-  "score": 3
+  "statut": "plus-tard",
+  "score": 3,
+  "decideLe": "2026-09-09T15:21:03.869Z",
+  "raison": "MIT, zéro dépendance npm, Windows explicitement supporté, mais exige ffmpeg et un Chrome installés plus un « npm install -g . » après clone, et ce n'est pas un skill : installation manuelle à valider par Hugo."
 }

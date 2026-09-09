@@ -21,6 +21,8 @@
     "updatedAt": "2026-09-08T16:33:30.676195Z"
   },
   "collecteLe": "2026-09-09T09:29:38.232Z",
-  "statut": "nouveau",
-  "score": 4
+  "statut": "rejeté",
+  "score": 4,
+  "decideLe": "2026-09-09T15:20:57.635Z",
+  "raison": "MCP d'un CMS propriétaire (compte Agility CMS obligatoire) : clé/abonnement requis, aucun projet BONDS ne l'utilise."
 }

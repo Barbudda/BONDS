@@ -34,6 +34,8 @@
     "keyword": "mcp-server"
   },
   "collecteLe": "2026-09-09T09:29:38.232Z",
-  "statut": "nouveau",
-  "score": 4
+  "statut": "rejeté",
+  "score": 4,
+  "decideLe": "2026-09-09T15:20:57.683Z",
+  "raison": "Déploiement de sites statiques sur l'hébergeur tiers ShipStatic : Vercel est la cible de BONDS (skills vercel:* déjà disponibles), un hébergeur jetable n'a pas sa place, même en annexe."
 }

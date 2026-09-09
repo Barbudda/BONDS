@@ -26,6 +26,8 @@
     "updatedAt": "2026-09-08T11:19:42.515301Z"
   },
   "collecteLe": "2026-09-09T09:29:38.232Z",
-  "statut": "nouveau",
-  "score": 3
+  "statut": "rejeté",
+  "score": 3,
+  "decideLe": "2026-09-09T15:20:59.951Z",
+  "raison": "Service d'envoi d'emails et de campagnes pour agents, avec clé et quotas par compte : hors périmètre (marketing/CRM)."
 }

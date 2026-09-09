@@ -24,6 +24,8 @@
     "updatedAt": "2026-09-06T19:14:31.923987Z"
   },
   "collecteLe": "2026-09-09T09:29:38.232Z",
-  "statut": "nouveau",
-  "score": 4
+  "statut": "plus-tard",
+  "score": 4,
+  "decideLe": "2026-09-09T15:20:57.701Z",
+  "raison": "Utile pour BONDS lui-même (audit des candidats), Apache-2.0, Python 3.10+ sans dépendance runtime, mais installation documentée uniquement via pip/pipx ; à vérifier si lançable depuis un clone git avec la stdlib (python -m) avant d'admettre."
 }

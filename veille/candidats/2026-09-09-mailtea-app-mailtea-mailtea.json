@@ -21,6 +21,8 @@
     "updatedAt": "2026-09-07T00:25:45.523728Z"
   },
   "collecteLe": "2026-09-09T09:29:38.232Z",
-  "statut": "nouveau",
-  "score": 4
+  "statut": "rejeté",
+  "score": 4,
+  "decideLe": "2026-09-09T15:20:57.699Z",
+  "raison": "MCP hébergé (api.mailtea.app) avec compte Mailtea et domaine vérifié obligatoires ; les skills de design email/site sont liées à la plateforme Mailtea, pas réutilisables hors de ce service."
 }

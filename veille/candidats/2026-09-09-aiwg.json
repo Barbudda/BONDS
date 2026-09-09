@@ -39,6 +39,8 @@
     "keyword": "mcp-server"
   },
   "collecteLe": "2026-09-09T09:29:38.232Z",
-  "statut": "nouveau",
-  "score": 3
+  "statut": "plus-tard",
+  "score": 3,
+  "decideLe": "2026-09-09T15:20:58.871Z",
+  "raison": "MIT, pur JS sans module natif, Windows annoncé ; mais c'est un framework monolithique du même ordre que ruflo, impossible à injecter tel quel. Regard d'Hugo nécessaire pour décider d'y piocher des agents ou skills isolés."
 }

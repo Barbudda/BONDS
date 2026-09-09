@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "genere_le": "2026-09-09T15:09:58.288Z",
-  "bondsCommit": "734b12d49b898d18c779cd001203a4ee6b284056",
+  "genere_le": "2026-09-09T15:21:07.883Z",
+  "bondsCommit": "5e8b6c0eb4c7ff31bf8d0c7b50da61c683bb8786",
   "compte": {
-    "core": 99,
-    "annexe": 754
+    "core": 102,
+    "annexe": 765
   },
   "assets": [
     {
@@ -1480,6 +1480,39 @@
       "secret": []
     },
     {
+      "id": "mcp:prodcheck",
+      "type": "mcp",
+      "tier": "core",
+      "name": "prodcheck",
+      "path": "core/mcp/servers.json",
+      "description": "Checklist de mise en production (sécurité, perf, scaling, Stripe, Supabase, Vercel, Next.js) servie en MCP et en skill de revue, à passer avant de lancer un SaaS ou une vitrine.",
+      "hash": "ffa70c9b846b0aac12a46cdf2d584196afacb071",
+      "tools": [],
+      "source": "npm:prodcheck-mcp",
+      "sourceType": "npm",
+      "licence": null,
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "node",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "saas-webapp",
+        "vitrine-premium"
+      ],
+      "resume_fr": "Checklist de mise en production (sécurité, perf, scaling, Stripe, Supabase, Vercel, Next.js) servie en MCP et en skill de revue, à passer avant de lancer un SaaS ou une vitrine.",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "Zéro dépendance, commande npx documentée (npx -y --package=prodcheck prodcheck-mcp), 26 suppléments de pile dont Next.js, Supabase, Vercel, Stripe, Cloudflare ; complète l'audit PAS-IA par un audit de mise en prod. « npx prodcheck init » génère en plus un skill de revue dans le projet.",
+      "command": "npx",
+      "args": [
+        "-y",
+        "--package=prodcheck",
+        "prodcheck-mcp"
+      ],
+      "secret": []
+    },
+    {
       "id": "mcp:ruflo",
       "type": "mcp",
       "tier": "core",
@@ -1691,6 +1724,39 @@
       "importe_le": "2026-09-09",
       "derniere_verif": null,
       "note": "repris de ~/.second/skills/brainstorming"
+    },
+    {
+      "id": "skill:clear-writing",
+      "type": "skill",
+      "tier": "core",
+      "name": "clear-writing",
+      "path": "core/skills/clear-writing",
+      "description": "Write and edit text that is clear to a tired reader and does not read as\nmachine-generated. Combines ASD-STE100 Simplified Technical English for\ninstructional text with an AI-pattern audit for prose that carries a voice.\nUse for documentation, READMEs, setup guides, runbooks, error messages,\nrelease notes, incident reports, commit messages, agent instructions, blog\nposts, and social posts. Also use when the user says \"remove AI-isms\",\n\"make this sound less like AI\", \"de-slop\", \"clean up this writing\", \"audit\nthis for AI tells\", \"STE\", \"Simplified Technical English\", \"make this\nreadable\", or \"write for non-native readers\".",
+      "hash": "0513f0b5677770ed1c627bd271f2d84b1c42124c",
+      "tools": [],
+      "source": "https://github.com/pinkpixel-dev/clear-writing-skill/tree/HEAD/.claude/skills/clear-writing",
+      "sourceType": "github",
+      "licence": "Apache-2.0",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "base"
+      ],
+      "resume_fr": "Audit des tics d'écriture IA (mots creux, remplissage, modaux d'esquive) et anglais technique simplifié ASD-STE100 pour la doc, l'aide en ligne et la microcopy ; loadout base, en complément de humanizer.",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "Markdown pur, Apache-2.0, aucun script. Le volet STE (texte instructionnel, docs, écrans d'aide) n'existe pas dans humanizer ; le volet anti-IA le recoupe en partie, à arbitrer au niveau du loadout.",
+      "frontmatter": {
+        "version": "1.0.0",
+        "compatibility": "claude-code cursor codex gemini-cli opencode",
+        "metadata": {
+          "merged_from": "simple-english 1.0.0, avoid-ai-writing 3.15.0",
+          "standard": "ASD-STE100 Issue 9 (2025-01-15)"
+        }
+      }
     },
     {
       "id": "skill:creative-direction",
@@ -3166,6 +3232,37 @@
       "importe_le": "2026-09-09",
       "derniere_verif": "2026-09-09",
       "note": "repris de ~/.second/skills/writing-plans ; utilisé dans 4 projets voisins"
+    },
+    {
+      "id": "skill:zero-slop",
+      "type": "skill",
+      "tier": "core",
+      "name": "zero-slop",
+      "path": "core/skills/zero-slop",
+      "description": "Turn drafts into sharp, natural prose or inspect them without rewriting. Zero Slop runs inside the user's existing AI assistant; Claude, GPT, or another compatible model reads and edits in context while local tools point to exact phrases and protect the source. Use when the user asks to humanize or de-slop writing, inspect AI-sounding patterns, fix text that reads like ChatGPT, polish outward-facing prose, draft social or LinkedIn content, or apply a final quality check to prose the agent generated. The workflow preserves facts, voice, and format and learns privately from repeated, reason-labelled human edits.",
+      "hash": "2dbb31853baaad6f755aee6a3784a51754c7c8ad",
+      "tools": [],
+      "source": "https://github.com/manavmishra/ZeroSlop",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "python-stdlib",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "base"
+      ],
+      "resume_fr": "Skill d'édition plus scoreur hors-ligne (294 motifs pondérés, lexique de 96 termes, Python stdlib) et CLI `npx zero-slop score` qui repèrent les tournures IA, réécrivent en préservant noms, chiffres, liens et citations, et notent la prose de 0 à 100 ; pour la passe texte pas-IA de tout projet.",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "Complète hermes-humanizer avec une mesure déterministe et un seuil (`--gate`) directement exploitables par /bonds audit ; MIT, zéro dépendance npm, Python 3 stdlib seulement, 116 étoiles et 301 commits, SKILL.md à la racine, installable aussi par `npx skills add manavmishra/ZeroSlop` ou marketplace. Réserve : le CLI appelle `python3`, à vérifier sur Windows (alias `python` 3.10/3.14 présents) ; le MCP hébergé optionnel est sans compte mais distant, on s'en tient au skill local.",
+      "frontmatter": {
+        "metadata": {
+          "version": "2.11.5",
+          "author": "manavmishra"
+        }
+      }
     },
     {
       "id": "agent:ecc/a11y-architect",
@@ -6646,6 +6743,70 @@
       "secret": []
     },
     {
+      "id": "mcp:elicitly",
+      "type": "mcp",
+      "tier": "annexe",
+      "name": "elicitly",
+      "path": "annexe/mcp/servers.json",
+      "description": "MCP local d'élicitation (dialogues de confirmation et formulaires JSON Schema, plus un doctor de capacités) pour que skills et prompts demandent une validation humaine avant une action risquée ; utilitaire transverse pour le loadout base, sur demande.",
+      "hash": "016f812a748c3f8a21a20ca2b356de064022f005",
+      "tools": [],
+      "source": "npm:elicitly",
+      "sourceType": "npm",
+      "licence": null,
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "node",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "base"
+      ],
+      "resume_fr": "MCP local d'élicitation (dialogues de confirmation et formulaires JSON Schema, plus un doctor de capacités) pour que skills et prompts demandent une validation humaine avant une action risquée ; utilitaire transverse pour le loadout base, sur demande.",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "Apache-2.0, npx sans build natif (sdk MCP + zod), publié régulièrement (0.7.2 le 2026-09-07), aucun compte ni clé ; utilité marginale dans Claude Code qui dispose déjà d'AskUserQuestion, donc annexe.",
+      "command": "npx",
+      "args": [
+        "-y",
+        "elicitly"
+      ],
+      "secret": []
+    },
+    {
+      "id": "mcp:figma-mcp-scalably",
+      "type": "mcp",
+      "tier": "annexe",
+      "name": "figma-mcp-scalably",
+      "path": "annexe/mcp/servers.json",
+      "description": "Serveur MCP Figma minimaliste (deux outils : lister les frames d'un fichier, récupérer le PNG, le JSON et les images d'une frame) lancé en npx avec un jeton personnel ; repli léger au MCP Figma du core pour le loadout vitrine-premium.",
+      "hash": "5c0135650c127dd02d543a4c28d59c83c92e2c35",
+      "tools": [],
+      "source": "npm:@scalably-io/figma-mcp",
+      "sourceType": "npm",
+      "licence": null,
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "node",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "vitrine-premium"
+      ],
+      "resume_fr": "Serveur MCP Figma minimaliste (deux outils : lister les frames d'un fichier, récupérer le PNG, le JSON et les images d'une frame) lancé en npx avec un jeton personnel ; repli léger au MCP Figma du core pour le loadout vitrine-premium.",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "Doublon fonctionnel de mcp:figma déjà en core, donc annexe avec note ; gardé parce que c'est une alternative sobre (2 outils, MIT, TypeScript pur sans dépendance native, npx documenté, CI) si le MCP principal pose problème. 0 étoile, 6 commits, mais « en production chez Scalably ». Jeton Figma gratuit (scope file_content:read).",
+      "command": "npx",
+      "args": [
+        "-y",
+        "@scalably-io/figma-mcp"
+      ],
+      "secret": [
+        "FIGMA_TOKEN"
+      ]
+    },
+    {
       "id": "mcp:figwright",
       "type": "mcp",
       "tier": "annexe",
@@ -6893,6 +7054,136 @@
       }
     },
     {
+      "id": "skill:autres/bandit--bandit",
+      "type": "skill",
+      "tier": "annexe",
+      "name": "bandit",
+      "path": "annexe/skills/autres/bandit--bandit",
+      "description": "Coordinate product planning with BANDIT when the user asks for general planning or a task spanning research, MVP scope, specification creation or rewriting, and review. Use a named BANDIT specialist directly when the user selects one; excludes standalone UI styling, code implementation, and personal task scheduling.",
+      "hash": "a1653fe1b11a296aee7c88f8dfc825deee139370",
+      "tools": [],
+      "source": "https://github.com/ch4570/bandit/tree/HEAD/skills",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "saas-webapp"
+      ],
+      "resume_fr": "Cinq skills de cadrage produit (scope MVP, recherche client, rédaction et révision de PRD, revue des trous) pour poser le périmètre d'une web app SaaS avant writing-plans.",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "MIT, Markdown pur, anglais (doc coréenne en plus), installation npx sans dépendance ; cadrage produit en amont du loadout saas-webapp, mais tout neuf (v0.4, 0 étoile) et recoupe brainstorming, donc annexe.",
+      "pack": "autres"
+    },
+    {
+      "id": "skill:autres/bandit--bandit-research",
+      "type": "skill",
+      "tier": "annexe",
+      "name": "bandit-research",
+      "path": "annexe/skills/autres/bandit--bandit-research",
+      "description": "Research product opportunities, customer problems, competitors, business assumptions, and demand experiments. Use when the user asks what evidence supports a product decision or what to test next; excludes unrelated general research and implementation.",
+      "hash": "8e9ac21e1d63475b86e45971125d1c6c336aa8e8",
+      "tools": [],
+      "source": "https://github.com/ch4570/bandit/tree/HEAD/skills",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "saas-webapp"
+      ],
+      "resume_fr": "Cinq skills de cadrage produit (scope MVP, recherche client, rédaction et révision de PRD, revue des trous) pour poser le périmètre d'une web app SaaS avant writing-plans.",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "MIT, Markdown pur, anglais (doc coréenne en plus), installation npx sans dépendance ; cadrage produit en amont du loadout saas-webapp, mais tout neuf (v0.4, 0 étoile) et recoupe brainstorming, donc annexe.",
+      "pack": "autres"
+    },
+    {
+      "id": "skill:autres/bandit--bandit-review",
+      "type": "skill",
+      "tier": "annexe",
+      "name": "bandit-review",
+      "path": "annexe/skills/autres/bandit--bandit-review",
+      "description": "Review existing product plans and PRDs for consequential gaps, conflicting rules, unsupported claims, and verification limits. Use for scoped planning critique and proposed corrections; leaves the reviewed artifacts unchanged and excludes standalone UI or code-quality audits.",
+      "hash": "77e5321ddbf148cd96a5e95dd8ec6ed1ece30e1f",
+      "tools": [],
+      "source": "https://github.com/ch4570/bandit/tree/HEAD/skills",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "saas-webapp"
+      ],
+      "resume_fr": "Cinq skills de cadrage produit (scope MVP, recherche client, rédaction et révision de PRD, revue des trous) pour poser le périmètre d'une web app SaaS avant writing-plans.",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "MIT, Markdown pur, anglais (doc coréenne en plus), installation npx sans dépendance ; cadrage produit en amont du loadout saas-webapp, mais tout neuf (v0.4, 0 étoile) et recoupe brainstorming, donc annexe.",
+      "pack": "autres"
+    },
+    {
+      "id": "skill:autres/bandit--bandit-scope",
+      "type": "skill",
+      "tier": "annexe",
+      "name": "bandit-scope",
+      "path": "annexe/skills/autres/bandit--bandit-scope",
+      "description": "Define MVP scope and feature priorities under time, team, and product constraints. Use to choose what to build now, defer, or handle manually and compare product alternatives; excludes personal task scheduling and code implementation.",
+      "hash": "fb0399481a8e5ad986804775f7919c075564ceb2",
+      "tools": [],
+      "source": "https://github.com/ch4570/bandit/tree/HEAD/skills",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "saas-webapp"
+      ],
+      "resume_fr": "Cinq skills de cadrage produit (scope MVP, recherche client, rédaction et révision de PRD, revue des trous) pour poser le périmètre d'une web app SaaS avant writing-plans.",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "MIT, Markdown pur, anglais (doc coréenne en plus), installation npx sans dépendance ; cadrage produit en amont du loadout saas-webapp, mais tout neuf (v0.4, 0 étoile) et recoupe brainstorming, donc annexe.",
+      "pack": "autres"
+    },
+    {
+      "id": "skill:autres/bandit--bandit-specify",
+      "type": "skill",
+      "tier": "annexe",
+      "name": "bandit-specify",
+      "path": "annexe/skills/autres/bandit--bandit-specify",
+      "description": "Create, rewrite, or refine PRDs and product specifications from an idea, changed direction, or new evidence. Read an existing spec first and replace outdated rules with a coherent current plan, including flows, permissions, states, and acceptance scenarios; excludes code implementation and standalone visual styling.",
+      "hash": "a6082dd2233c524dd1506056ffe2367c29c9473c",
+      "tools": [],
+      "source": "https://github.com/ch4570/bandit/tree/HEAD/skills",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "saas-webapp"
+      ],
+      "resume_fr": "Cinq skills de cadrage produit (scope MVP, recherche client, rédaction et révision de PRD, revue des trous) pour poser le périmètre d'une web app SaaS avant writing-plans.",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "MIT, Markdown pur, anglais (doc coréenne en plus), installation npx sans dépendance ; cadrage produit en amont du loadout saas-webapp, mais tout neuf (v0.4, 0 étoile) et recoupe brainstorming, donc annexe.",
+      "pack": "autres"
+    },
+    {
       "id": "skill:autres/buscar-skills",
       "type": "skill",
       "tier": "annexe",
@@ -6914,6 +7205,87 @@
       "importe_le": "2026-09-09",
       "derniere_verif": null,
       "note": "Grille d'audit de skills par lecture du SKILL.md, directement réutilisable pour le triage de la veille BONDS, Markdown pur, MIT ; contenu en espagnol et deux commits, donc annexe.",
+      "pack": "autres"
+    },
+    {
+      "id": "skill:autres/business-crew--decision-framing",
+      "type": "skill",
+      "tier": "annexe",
+      "name": "decision-framing",
+      "path": "annexe/skills/autres/business-crew--decision-framing",
+      "description": "Cómo plantear una decisión antes de tomarla — sustituir el \"¿lo hago o no?\" por dos o tres caminos comparados, separar el problema de la solución propuesta, y clasificar la decisión por reversibilidad. Actívalo cuando alguien pregunte si debe construir algo, elegir entre opciones, o cuando llegue una petición que ya viene con la solución dentro.",
+      "hash": "d8d0d4c4f86439d6bfda203e3ce0264ce85c314c",
+      "tools": [],
+      "source": "https://github.com/fernando-delrio/business-crew",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "fr",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "vitrine-premium",
+        "saas-webapp"
+      ],
+      "resume_fr": "Plugin Claude Code en espagnol : 18 agents à persona (CEO, PM, UX/UI, DevOps, directeur artistique…), cycle Shape Up (appetite, hill chart, circuit breaker) et skill design-direction qui impose un brief avant toute interface et note selon la rubrique Awwwards ; réservoir à piocher pour un projet SaaS ou vitrine.",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "MIT, agents/skills en pur Markdown, hooks JSON avec deux scripts .sh facultatifs (Git Bash suffit). Trop volumineux pour le core (18 agents, contraire à « ne pas tout injecter ») et rédigé en espagnol, mais l'agent director-arte et le skill design-direction (rubrique Awwwards) valent d'être gardés consultables, voire promus seuls plus tard.",
+      "pack": "autres"
+    },
+    {
+      "id": "skill:autres/business-crew--design-direction",
+      "type": "skill",
+      "tier": "annexe",
+      "name": "design-direction",
+      "path": "annexe/skills/autres/business-crew--design-direction",
+      "description": "Dirección de arte antes de escribir una línea de interfaz. Fija el brief visual, evita la huella reconocible del diseño generado por IA, puntúa contra la rúbrica real de Awwwards (Diseño 40 / Usabilidad 30 / Creatividad 20 / Contenido 10), y enruta a las skills de diseño y animación ya instaladas. Úsalo antes de construir cualquier interfaz, al rediseñar, o cuando algo \"se ve genérico\" y no se sabe por qué.",
+      "hash": "d4ce3cee77cb4a81f284b264b41540661afe5a94",
+      "tools": [],
+      "source": "https://github.com/fernando-delrio/business-crew",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "fr",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "vitrine-premium",
+        "saas-webapp"
+      ],
+      "resume_fr": "Plugin Claude Code en espagnol : 18 agents à persona (CEO, PM, UX/UI, DevOps, directeur artistique…), cycle Shape Up (appetite, hill chart, circuit breaker) et skill design-direction qui impose un brief avant toute interface et note selon la rubrique Awwwards ; réservoir à piocher pour un projet SaaS ou vitrine.",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "MIT, agents/skills en pur Markdown, hooks JSON avec deux scripts .sh facultatifs (Git Bash suffit). Trop volumineux pour le core (18 agents, contraire à « ne pas tout injecter ») et rédigé en espagnol, mais l'agent director-arte et le skill design-direction (rubrique Awwwards) valent d'être gardés consultables, voire promus seuls plus tard.",
+      "pack": "autres"
+    },
+    {
+      "id": "skill:autres/business-crew--shape-up-cycle",
+      "type": "skill",
+      "tier": "annexe",
+      "name": "shape-up-cycle",
+      "path": "annexe/skills/autres/business-crew--shape-up-cycle",
+      "description": "Ciclo de trabajo real para quien programa solo o en equipo muy pequeño, basado en Shape Up (Basecamp) en lugar de Scrum. Úsalo para abrir una apuesta (alcance ↔ appetite), saber si estás cuesta arriba o cuesta abajo, detectar atascos, y cerrar un ciclo. Actívalo cuando alguien pregunte por dónde seguir, cuánto va a tardar algo, si sigue puliendo o lanza, o cuando lleve días sin avanzar visiblemente.",
+      "hash": "869921b6fe90f579532b71413d3e0f26356b8bed",
+      "tools": [],
+      "source": "https://github.com/fernando-delrio/business-crew",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "fr",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "vitrine-premium",
+        "saas-webapp"
+      ],
+      "resume_fr": "Plugin Claude Code en espagnol : 18 agents à persona (CEO, PM, UX/UI, DevOps, directeur artistique…), cycle Shape Up (appetite, hill chart, circuit breaker) et skill design-direction qui impose un brief avant toute interface et note selon la rubrique Awwwards ; réservoir à piocher pour un projet SaaS ou vitrine.",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "MIT, agents/skills en pur Markdown, hooks JSON avec deux scripts .sh facultatifs (Git Bash suffit). Trop volumineux pour le core (18 agents, contraire à « ne pas tout injecter ») et rédigé en espagnol, mais l'agent director-arte et le skill design-direction (rubrique Awwwards) valent d'être gardés consultables, voire promus seuls plus tard.",
       "pack": "autres"
     },
     {
@@ -11604,6 +11976,32 @@
       "importe_le": "2026-09-09",
       "derniere_verif": null,
       "note": "Passation de session utile au flux Claude Code, Markdown pur ; le hook est optionnel et BONDS ne livre pas de hooks, donc annexe.",
+      "pack": "autres"
+    },
+    {
+      "id": "skill:autres/session-handoff--session-handoff",
+      "type": "skill",
+      "tier": "annexe",
+      "name": "session-handoff",
+      "path": "annexe/skills/autres/session-handoff--session-handoff",
+      "description": "Assess context health and manage clean-session continuity. Use when the user mentions a handoff, a fresh or new session, continuing work elsewhere, context bloat/fullness/percentage, compaction, clearing, rewinding or summarizing, or picking up prior work. Also use after repeated corrections or failed approaches when session history may be distracting. Do not use for unrelated technical uses of the word \"context\". A context concern alone calls for an assessment, not automatically writing a handoff.",
+      "hash": "6b1724f37e96fd3f5d9dfefc277c81db6d1bd831",
+      "tools": [],
+      "source": "https://github.com/qiusuo0226/session-handoff-skill",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "base"
+      ],
+      "resume_fr": "Skill Markdown qui condense le contexte d'une session en un fichier de passation unique pour reprendre le travail dans une nouvelle conversation sans relire l'historique ; complément de continuité pour tout projet (base).",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "MIT, SKILL.md à la racine, aucun script requis, détecte Windows. Petit (2 étoiles) et proche des mécanismes natifs de Claude Code (compaction, reprise) et des skills de mémoire déjà en annexe (ECC, hermes), donc annexe plutôt que core.",
       "pack": "autres"
     },
     {

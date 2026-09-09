@@ -26,6 +26,8 @@
     "keyword": "claude-code"
   },
   "collecteLe": "2026-09-09T09:29:38.232Z",
-  "statut": "nouveau",
-  "score": 4
+  "statut": "rejeté",
+  "score": 4,
+  "decideLe": "2026-09-09T15:20:57.669Z",
+  "raison": "Client CLI headless du protocole ACP pour piloter des agents de code : outillage d'infrastructure, hors périmètre. Pas un skill."
 }

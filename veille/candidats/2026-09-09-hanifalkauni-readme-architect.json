@@ -33,6 +33,8 @@
     "fork": false
   },
   "collecteLe": "2026-09-09T09:29:38.232Z",
-  "statut": "nouveau",
-  "score": 4
+  "statut": "rejeté",
+  "score": 4,
+  "decideLe": "2026-09-09T15:20:58.839Z",
+  "raison": "Générateur de README saturé d'emojis et de badges, exactement le look que PAS-IA interdit ; dépôt à 0 étoile, 17 commits, aucune release."
 }

@@ -33,6 +33,8 @@
     "fork": false
   },
   "collecteLe": "2026-09-09T09:29:38.232Z",
-  "statut": "nouveau",
-  "score": 3
+  "statut": "rejeté",
+  "score": 3,
+  "decideLe": "2026-09-09T15:20:59.950Z",
+  "raison": "Projet de démonstration (suite E2E pour un site d'exercice, CI conteneurisée, dashboard Allure), pas un asset réutilisable ; playwright-cli déjà dans BONDS."
 }

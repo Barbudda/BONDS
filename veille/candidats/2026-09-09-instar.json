@@ -34,6 +34,8 @@
     "keyword": "claude-code"
   },
   "collecteLe": "2026-09-09T09:29:38.232Z",
-  "statut": "nouveau",
-  "score": 4
+  "statut": "rejeté",
+  "score": 4,
+  "decideLe": "2026-09-09T15:20:53.896Z",
+  "raison": "Infrastructure d'agents autonomes persistants (serveur Express, cloudflared, planificateur) qui exige des identifiants Claude API : hors périmètre et contraire au « sans clé ». Pas un skill malgré le classement npm."
 }

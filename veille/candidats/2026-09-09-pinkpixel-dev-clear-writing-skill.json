@@ -32,6 +32,11 @@
     "fork": false
   },
   "collecteLe": "2026-09-09T09:29:38.232Z",
-  "statut": "nouveau",
-  "score": 3
+  "statut": "admis",
+  "score": 3,
+  "tier": "core",
+  "destination": "core/skills/clear-writing",
+  "admisLe": "2026-09-09T15:20:59.920Z",
+  "decideLe": "2026-09-09T15:20:59.920Z",
+  "raison": "Markdown pur, Apache-2.0, aucun script. Le volet STE (texte instructionnel, docs, écrans d'aide) n'existe pas dans humanizer ; le volet anti-IA le recoupe en partie, à arbitrer au niveau du loadout."
 }

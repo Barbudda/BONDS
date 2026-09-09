@@ -39,6 +39,11 @@
     "fork": false
   },
   "collecteLe": "2026-09-09T09:29:38.232Z",
-  "statut": "nouveau",
-  "score": 4
+  "statut": "admis",
+  "score": 4,
+  "tier": "annexe",
+  "destination": "annexe/skills/autres/session-handoff--session-handoff",
+  "admisLe": "2026-09-09T15:20:58.805Z",
+  "decideLe": "2026-09-09T15:20:58.805Z",
+  "raison": "MIT, SKILL.md à la racine, aucun script requis, détecte Windows. Petit (2 étoiles) et proche des mécanismes natifs de Claude Code (compaction, reprise) et des skills de mémoire déjà en annexe (ECC, hermes), donc annexe plutôt que core."
 }

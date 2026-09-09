@@ -39,6 +39,11 @@
     "keyword": "agent-skill"
   },
   "collecteLe": "2026-09-09T09:29:38.232Z",
-  "statut": "nouveau",
-  "score": 3
+  "statut": "admis",
+  "score": 3,
+  "tier": "core",
+  "destination": "core/mcp/servers.json#prodcheck",
+  "admisLe": "2026-09-09T15:20:58.877Z",
+  "decideLe": "2026-09-09T15:20:58.877Z",
+  "raison": "Zéro dépendance, commande npx documentée (npx -y --package=prodcheck prodcheck-mcp), 26 suppléments de pile dont Next.js, Supabase, Vercel, Stripe, Cloudflare ; complète l'audit PAS-IA par un audit de mise en prod. « npx prodcheck init » génère en plus un skill de revue dans le projet."
 }

@@ -28,6 +28,8 @@
     "keyword": "claude-skill"
   },
   "collecteLe": "2026-09-09T09:29:38.232Z",
-  "statut": "nouveau",
-  "score": 4
+  "statut": "plus-tard",
+  "score": 4,
+  "decideLe": "2026-09-09T15:20:58.848Z",
+  "raison": "MIT, zéro dépendance (installeur npx), mais exige gh authentifié et un système de tickets ; Windows non traité (fichiers rc shell, chemins ~) et recouvrement partiel avec writing-plans / executing-plans. À essayer à la main sur un vrai projet avant de trancher."
 }

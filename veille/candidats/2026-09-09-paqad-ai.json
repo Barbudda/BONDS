@@ -36,6 +36,8 @@
     "keyword": "claude-code"
   },
   "collecteLe": "2026-09-09T09:29:38.232Z",
-  "statut": "nouveau",
-  "score": 3
+  "statut": "rejeté",
+  "score": 3,
+  "decideLe": "2026-09-09T15:21:01.512Z",
+  "raison": "Framework CLI autonome qui appelle l'API OpenAI et Voyage AI (clés payantes), pas un skill Claude Code ; dernière publication janvier 2025."
 }

@@ -1,0 +1,17 @@
+{
+  "source": "https://github.com/pinkpixel-dev/clear-writing-skill/tree/HEAD/.claude/skills/clear-writing",
+  "sourceType": "github",
+  "licence": "Apache-2.0",
+  "langue": "en",
+  "statut": "non-testé",
+  "runtime": "markdown",
+  "plateformes": [],
+  "tags": [],
+  "categories": [
+    "base"
+  ],
+  "resume_fr": "Audit des tics d'écriture IA (mots creux, remplissage, modaux d'esquive) et anglais technique simplifié ASD-STE100 pour la doc, l'aide en ligne et la microcopy ; loadout base, en complément de humanizer.",
+  "importe_le": "2026-09-09",
+  "derniere_verif": null,
+  "note": "Markdown pur, Apache-2.0, aucun script. Le volet STE (texte instructionnel, docs, écrans d'aide) n'existe pas dans humanizer ; le volet anti-IA le recoupe en partie, à arbitrer au niveau du loadout."
+}

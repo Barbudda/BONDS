@@ -24,6 +24,11 @@
     "updatedAt": "2026-09-07T20:03:55.192277Z"
   },
   "collecteLe": "2026-09-09T09:29:38.232Z",
-  "statut": "nouveau",
-  "score": 3
+  "statut": "admis",
+  "score": 3,
+  "tier": "annexe",
+  "destination": "annexe/mcp/servers.json#elicitly",
+  "admisLe": "2026-09-09T15:21:01.510Z",
+  "decideLe": "2026-09-09T15:21:01.510Z",
+  "raison": "Apache-2.0, npx sans build natif (sdk MCP + zod), publié régulièrement (0.7.2 le 2026-09-07), aucun compte ni clé ; utilité marginale dans Claude Code qui dispose déjà d'AskUserQuestion, donc annexe."
 }

@@ -16,6 +16,8 @@
     "query": "claude code"
   },
   "collecteLe": "2026-09-09T09:29:38.232Z",
-  "statut": "nouveau",
-  "score": 3
+  "statut": "rejeté",
+  "score": 3,
+  "decideLe": "2026-09-09T15:20:58.882Z",
+  "raison": "Application macOS, pas Windows, et pas un asset injectable."
 }

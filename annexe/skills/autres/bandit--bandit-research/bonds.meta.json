@@ -1,0 +1,17 @@
+{
+  "source": "https://github.com/ch4570/bandit/tree/HEAD/skills",
+  "sourceType": "github",
+  "licence": "MIT",
+  "langue": "en",
+  "statut": "non-testé",
+  "runtime": "markdown",
+  "plateformes": [],
+  "tags": [],
+  "categories": [
+    "saas-webapp"
+  ],
+  "resume_fr": "Cinq skills de cadrage produit (scope MVP, recherche client, rédaction et révision de PRD, revue des trous) pour poser le périmètre d'une web app SaaS avant writing-plans.",
+  "importe_le": "2026-09-09",
+  "derniere_verif": null,
+  "note": "MIT, Markdown pur, anglais (doc coréenne en plus), installation npx sans dépendance ; cadrage produit en amont du loadout saas-webapp, mais tout neuf (v0.4, 0 étoile) et recoupe brainstorming, donc annexe."
+}

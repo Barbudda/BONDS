@@ -24,6 +24,8 @@
     "updatedAt": "2026-09-06T20:01:57.641433Z"
   },
   "collecteLe": "2026-09-09T09:29:38.232Z",
-  "statut": "nouveau",
-  "score": 3
+  "statut": "rejeté",
+  "score": 3,
+  "decideLe": "2026-09-09T15:21:03.875Z",
+  "raison": "Tests E2E en YAML transpilés en Playwright, idée intéressante, mais le paquet @shiplightai/mcp embarque sharp (natif) et une télémétrie PostHog, sans licence déclarée, plateforme commerciale : doublon de playwright-cli déjà en core."
 }

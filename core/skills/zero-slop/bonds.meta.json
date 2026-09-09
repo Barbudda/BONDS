@@ -1,0 +1,17 @@
+{
+  "source": "https://github.com/manavmishra/ZeroSlop",
+  "sourceType": "github",
+  "licence": "MIT",
+  "langue": "en",
+  "statut": "non-testé",
+  "runtime": "python-stdlib",
+  "plateformes": [],
+  "tags": [],
+  "categories": [
+    "base"
+  ],
+  "resume_fr": "Skill d'édition plus scoreur hors-ligne (294 motifs pondérés, lexique de 96 termes, Python stdlib) et CLI `npx zero-slop score` qui repèrent les tournures IA, réécrivent en préservant noms, chiffres, liens et citations, et notent la prose de 0 à 100 ; pour la passe texte pas-IA de tout projet.",
+  "importe_le": "2026-09-09",
+  "derniere_verif": null,
+  "note": "Complète hermes-humanizer avec une mesure déterministe et un seuil (`--gate`) directement exploitables par /bonds audit ; MIT, zéro dépendance npm, Python 3 stdlib seulement, 116 étoiles et 301 commits, SKILL.md à la racine, installable aussi par `npx skills add manavmishra/ZeroSlop` ou marketplace. Réserve : le CLI appelle `python3`, à vérifier sur Windows (alias `python` 3.10/3.14 présents) ; le MCP hébergé optionnel est sans compte mais distant, on s'en tient au skill local."
+}

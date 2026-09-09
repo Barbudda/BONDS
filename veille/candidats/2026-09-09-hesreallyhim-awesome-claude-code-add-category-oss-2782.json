@@ -15,6 +15,8 @@
     "entryId": "tag:github.com,2008:Grit::Commit/ed3bdd8a859a710dccd0a95be55482fdf4e323c6"
   },
   "collecteLe": "2026-09-09T09:29:38.232Z",
-  "statut": "nouveau",
-  "score": 4
+  "statut": "rejeté",
+  "score": 4,
+  "decideLe": "2026-09-09T15:20:57.611Z",
+  "raison": "Commit d'organisation d'une liste awesome (nouvelle catégorie), pas un asset."
 }

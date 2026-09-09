@@ -39,6 +39,15 @@
     "fork": false
   },
   "collecteLe": "2026-09-09T09:29:38.232Z",
-  "statut": "nouveau",
-  "score": 4
+  "statut": "admis",
+  "score": 4,
+  "tier": "annexe",
+  "destination": [
+    "annexe/skills/autres/business-crew--decision-framing",
+    "annexe/skills/autres/business-crew--design-direction",
+    "annexe/skills/autres/business-crew--shape-up-cycle"
+  ],
+  "admisLe": "2026-09-09T15:20:58.794Z",
+  "decideLe": "2026-09-09T15:20:58.794Z",
+  "raison": "MIT, agents/skills en pur Markdown, hooks JSON avec deux scripts .sh facultatifs (Git Bash suffit). Trop volumineux pour le core (18 agents, contraire à « ne pas tout injecter ») et rédigé en espagnol, mais l'agent director-arte et le skill design-direction (rubrique Awwwards) valent d'être gardés consultables, voire promus seuls plus tard."
 }

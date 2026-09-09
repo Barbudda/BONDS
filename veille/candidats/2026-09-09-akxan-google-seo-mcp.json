@@ -39,6 +39,8 @@
     "fork": false
   },
   "collecteLe": "2026-09-09T09:29:38.232Z",
-  "statut": "nouveau",
-  "score": 4
+  "statut": "plus-tard",
+  "score": 4,
+  "decideLe": "2026-09-09T15:20:53.893Z",
+  "raison": "Très pertinent pour le SEO des vitrines, MIT, Node pur sans dépendance native, maintenu (CI). Mais pas de paquet npm : le README documente `node /chemin/dist/index.js` après clone + build, et le paquet npm `google-seo-mcp` est un homonyme d'un autre auteur (skiddgoddamn). Il faut aussi créer des identifiants Google (service account, gratuit) : à faire à la main par Hugo."
 }

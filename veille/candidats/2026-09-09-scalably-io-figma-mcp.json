@@ -26,6 +26,11 @@
     "fork": false
   },
   "collecteLe": "2026-09-09T09:29:38.232Z",
-  "statut": "nouveau",
-  "score": 4
+  "statut": "admis",
+  "score": 4,
+  "tier": "annexe",
+  "destination": "annexe/mcp/servers.json#figma-mcp-scalably",
+  "admisLe": "2026-09-09T15:20:57.627Z",
+  "decideLe": "2026-09-09T15:20:57.627Z",
+  "raison": "Doublon fonctionnel de mcp:figma déjà en core, donc annexe avec note ; gardé parce que c'est une alternative sobre (2 outils, MIT, TypeScript pur sans dépendance native, npx documenté, CI) si le MCP principal pose problème. 0 étoile, 6 commits, mais « en production chez Scalably ». Jeton Figma gratuit (scope file_content:read)."
 }

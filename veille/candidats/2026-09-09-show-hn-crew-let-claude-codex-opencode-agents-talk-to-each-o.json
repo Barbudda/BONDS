@@ -16,6 +16,8 @@
     "query": "claude skill"
   },
   "collecteLe": "2026-09-09T09:29:38.232Z",
-  "statut": "nouveau",
-  "score": 3
+  "statut": "rejeté",
+  "score": 3,
+  "decideLe": "2026-09-09T15:21:03.862Z",
+  "raison": "Messagerie entre sessions d'agents via hooks globaux ; le README limite le support à macOS et Linux : pas de Windows."
 }

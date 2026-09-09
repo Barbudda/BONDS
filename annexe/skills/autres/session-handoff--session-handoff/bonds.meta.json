@@ -1,0 +1,17 @@
+{
+  "source": "https://github.com/qiusuo0226/session-handoff-skill",
+  "sourceType": "github",
+  "licence": "MIT",
+  "langue": "en",
+  "statut": "non-testé",
+  "runtime": "markdown",
+  "plateformes": [],
+  "tags": [],
+  "categories": [
+    "base"
+  ],
+  "resume_fr": "Skill Markdown qui condense le contexte d'une session en un fichier de passation unique pour reprendre le travail dans une nouvelle conversation sans relire l'historique ; complément de continuité pour tout projet (base).",
+  "importe_le": "2026-09-09",
+  "derniere_verif": null,
+  "note": "MIT, SKILL.md à la racine, aucun script requis, détecte Windows. Petit (2 étoiles) et proche des mécanismes natifs de Claude Code (compaction, reprise) et des skills de mémoire déjà en annexe (ECC, hermes), donc annexe plutôt que core."
+}

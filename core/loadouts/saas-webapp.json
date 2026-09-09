@@ -58,7 +58,8 @@
   "mcp": [
     "playwright",
     "chrome-devtools",
-    "supabase"
+    "supabase",
+    "prodcheck"
   ],
   "design_md": true,
   "template": "CLAUDE.saas-webapp.md",

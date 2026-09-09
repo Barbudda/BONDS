@@ -6,6 +6,8 @@ export const id = "mcp-registry";
 export const label_fr = "Registre MCP officiel (registry.modelcontextprotocol.io)";
 /** Premier passage limité à 7 jours : le registre reçoit des dizaines de mises à jour par jour. */
 export const firstRunDays = 7;
+/** Espaces de noms du registre à ignorer (fiches auto-générées, hors périmètre). */
+export const BRUIT_REGISTRE = /^(ai.getvda|io.github.getvda)//;
 
 const BASE = "https://registry.modelcontextprotocol.io/v0/servers";
 const MAX_PAGES = 10; // 10 × 100 serveurs par passage, largement assez pour une cadence quotidienne
@@ -52,6 +54,8 @@ export async function collect(ctx) {
 
       const repo = s.repository?.url && !PLACEHOLDER_REPOS.has(s.repository.url.replace(/\.git$/, "")) ? s.repository.url : null;
       const url = repo || s.websiteUrl || `${BASE}/${encodeURIComponent(s.name)}`;
+      // Bruit connu du registre : fiches auto-générées ai.getvda/* (13 dans un seul lot de tri).
+      if (BRUIT_REGISTRE.test(String(s.name ?? ""))) continue;
       items.push({
         url,
         title: s.title && s.title !== s.name ? `${s.title} (${s.name})` : s.name,

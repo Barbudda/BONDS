@@ -27,6 +27,8 @@
     "fork": false
   },
   "collecteLe": "2026-09-09T09:29:38.232Z",
-  "statut": "nouveau",
-  "score": 4
+  "statut": "rejeté",
+  "score": 4,
+  "decideLe": "2026-09-09T15:20:58.837Z",
+  "raison": "Publication de Markdown en pages web immuables sur un service hébergé : hors périmètre (pas un outil de production de site), 2 étoiles."
 }

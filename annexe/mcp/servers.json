@@ -74,6 +74,45 @@
         "resume_fr": "MCP Figma bidirectionnel sans jeton ni siège Dev Mode, via un plugin Figma local (vitrine).",
         "importe_le": "2026-09-09"
       }
+    },
+    "figma-mcp-scalably": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@scalably-io/figma-mcp"
+      ],
+      "env": {
+        "FIGMA_TOKEN": "${FIGMA_TOKEN}"
+      },
+      "bonds": {
+        "statut": "non-testé",
+        "note": "Doublon fonctionnel de mcp:figma déjà en core, donc annexe avec note ; gardé parce que c'est une alternative sobre (2 outils, MIT, TypeScript pur sans dépendance native, npx documenté, CI) si le MCP principal pose problème. 0 étoile, 6 commits, mais « en production chez Scalably ». Jeton Figma gratuit (scope file_content:read).",
+        "secret": [
+          "FIGMA_TOKEN"
+        ],
+        "categories": [
+          "vitrine-premium"
+        ],
+        "resume_fr": "Serveur MCP Figma minimaliste (deux outils : lister les frames d'un fichier, récupérer le PNG, le JSON et les images d'une frame) lancé en npx avec un jeton personnel ; repli léger au MCP Figma du core pour le loadout vitrine-premium.",
+        "importe_le": "2026-09-09"
+      }
+    },
+    "elicitly": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "elicitly"
+      ],
+      "bonds": {
+        "statut": "non-testé",
+        "note": "Apache-2.0, npx sans build natif (sdk MCP + zod), publié régulièrement (0.7.2 le 2026-09-07), aucun compte ni clé ; utilité marginale dans Claude Code qui dispose déjà d'AskUserQuestion, donc annexe.",
+        "secret": [],
+        "categories": [
+          "base"
+        ],
+        "resume_fr": "MCP local d'élicitation (dialogues de confirmation et formulaires JSON Schema, plus un doctor de capacités) pour que skills et prompts demandent une validation humaine avant une action risquée ; utilitaire transverse pour le loadout base, sur demande.",
+        "importe_le": "2026-09-09"
+      }
     }
   }
 }

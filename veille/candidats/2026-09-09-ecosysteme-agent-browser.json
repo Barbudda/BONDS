@@ -1,0 +1,22 @@
+{
+  "id": "1ceb56a3b3745da84e0d2f1542867de60325d934",
+  "source": "recherche",
+  "kind": "cli",
+  "url": "https://github.com/vercel-labs/agent-browser",
+  "title": "agent-browser (Vercel Labs)",
+  "author": null,
+  "publishedAt": null,
+  "stars": 42295,
+  "score": 8,
+  "description": "CLI de pilotage Chromium avec skill et MCP, binaires Windows préconstruits, pour tester vitrines et SaaS.",
+  "raw": {
+    "origine": "balayage écosystème du 2026-09-09"
+  },
+  "collecteLe": "2026-09-09T14:45:42.713Z",
+  "statut": "admis",
+  "tier": "annexe",
+  "destination": "annexe/skills/autres/agent-browser--agent-browser",
+  "admisLe": "2026-09-09T14:45:47.245Z",
+  "decideLe": "2026-09-09T14:45:47.245Z",
+  "raison": "Doublon fonctionnel de playwright-cli, en réserve. (balayage écosystème du 2026-09-09)"
+}

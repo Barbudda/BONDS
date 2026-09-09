@@ -1,0 +1,23 @@
+{
+  "id": "10046a1f3c608e37c8eecf62ef918105e5799454",
+  "source": "recherche",
+  "kind": "mcp",
+  "url": "https://github.com/supabase/mcp",
+  "title": "Supabase MCP Server (officiel)",
+  "author": null,
+  "publishedAt": null,
+  "stars": 2899,
+  "score": 8,
+  "description": "MCP officiel Supabase (tables, migrations, SQL, docs, logs) en stdio npx avec jeton personnel gratuit (SaaS).",
+  "raw": {
+    "origine": "balayage écosystème du 2026-09-09"
+  },
+  "collecteLe": "2026-09-09T14:45:42.713Z",
+  "statut": "admis",
+  "tierDemande": "core",
+  "tier": "annexe",
+  "destination": "annexe/mcp/servers.json#supabase-mcp",
+  "admisLe": "2026-09-09T14:46:27.750Z",
+  "decideLe": "2026-09-09T14:46:27.750Z",
+  "raison": "Absent du catalogue alors que le loadout saas-webapp repose sur Supabase ; npx pur, secret en variable. (balayage écosystème du 2026-09-09)"
+}

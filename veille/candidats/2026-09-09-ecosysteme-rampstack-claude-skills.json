@@ -1,0 +1,38 @@
+{
+  "id": "13a38983a512921e61121f86f232b44dbdc4c3ad",
+  "source": "recherche",
+  "kind": "skill",
+  "url": "https://github.com/rampstackco/claude-skills",
+  "title": "Brand Build Skills (Rampstack)",
+  "author": null,
+  "publishedAt": null,
+  "stars": 832,
+  "score": 8,
+  "description": "103 skills couvrant le cycle d'un site (brand-voice, creative-direction, landing-page-copy, seo-technical, accessibility-audit).",
+  "raw": {
+    "origine": "balayage écosystème du 2026-09-09"
+  },
+  "collecteLe": "2026-09-09T14:45:42.713Z",
+  "statut": "admis",
+  "tier": "annexe",
+  "destination": [
+    "annexe/skills/autres/rampstack-claude-skills--accessibility-audit",
+    "annexe/skills/autres/rampstack-claude-skills--ads-creative-development",
+    "annexe/skills/autres/rampstack-claude-skills--ads-performance-analytics",
+    "annexe/skills/autres/rampstack-claude-skills--after-action-report",
+    "annexe/skills/autres/rampstack-claude-skills--ai-content-collaboration",
+    "annexe/skills/autres/rampstack-claude-skills--analytics-strategy",
+    "annexe/skills/autres/rampstack-claude-skills--art-direction",
+    "annexe/skills/autres/rampstack-claude-skills--backup-and-disaster-recovery",
+    "annexe/skills/autres/rampstack-claude-skills--beta-program-management",
+    "annexe/skills/autres/rampstack-claude-skills--brand-archetype-system",
+    "annexe/skills/autres/rampstack-claude-skills--brand-discovery",
+    "annexe/skills/autres/rampstack-claude-skills--brand-ideation",
+    "annexe/skills/autres/rampstack-claude-skills--brand-identity",
+    "annexe/skills/autres/rampstack-claude-skills--brand-style-guide",
+    "annexe/skills/autres/rampstack-claude-skills--brand-voice"
+  ],
+  "admisLe": "2026-09-09T14:46:27.748Z",
+  "decideLe": "2026-09-09T14:46:27.748Z",
+  "raison": "Trop gros pour le core ; brand-voice, landing-page-copy et seo-technical méritent une extraction. (balayage écosystème du 2026-09-09)"
+}

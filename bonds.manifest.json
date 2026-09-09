@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "genere_le": "2026-09-09T14:33:45.652Z",
-  "bondsCommit": "9efe1b62cef19de0852c665d7372f123e3c8fbc0",
+  "genere_le": "2026-09-09T14:47:02.218Z",
+  "bondsCommit": "303566786b50e9ed10eded0150826b605b53f524",
   "compte": {
     "core": 91,
-    "annexe": 669
+    "annexe": 741
   },
   "assets": [
     {
@@ -68,7 +68,7 @@
       "name": "code-reviewer",
       "path": "core/agents/code-reviewer.md",
       "description": "Expert code review specialist. Proactively reviews code for quality, security, and maintainability. Use immediately after writing or modifying code. MUST BE USED for all code changes.",
-      "hash": "fe7789b823eb151b2759d5f7e5c7cd705fdb4f68",
+      "hash": "472a508966c9567a4c6751778ca168bb14dd0980",
       "tools": [
         "Read",
         "Grep",
@@ -91,10 +91,7 @@
       "resume_fr": "Relecteur de code expert (ECC) : qualité, sécurité et maintenabilité, à lancer systématiquement après chaque modification.",
       "importe_le": "2026-09-09",
       "derniere_verif": null,
-      "note": "repris de Second/.claude/agents/everything-claude-code/code-reviewer.md",
-      "frontmatter": {
-        "model": "sonnet"
-      }
+      "note": "repris de Second/.claude/agents/everything-claude-code/code-reviewer.md"
     },
     {
       "id": "agent:creative-director",
@@ -6403,6 +6400,134 @@
       "pack": "second"
     },
     {
+      "id": "cli:autres/agent-browser--agent-browser",
+      "type": "cli",
+      "tier": "annexe",
+      "name": "agent-browser",
+      "path": "annexe/skills/autres/agent-browser--agent-browser",
+      "description": "Browser automation CLI for AI agents. Use when the user needs to interact with websites, including navigating pages, filling forms, clicking buttons, taking screenshots, extracting data, testing web apps, or automating any browser task. Triggers include requests to \"open a website\", \"fill out a form\", \"click a button\", \"take a screenshot\", \"scrape data from a page\", \"test this web app\", \"login to a site\", \"automate browser actions\", or any task requiring programmatic web interaction. Also use for exploratory testing, dogfooding, QA, bug hunts, or reviewing app quality. Also use for automating Electron desktop apps (VS Code, Slack, Discord, Figma, Notion, Spotify), checking Slack unreads, sending Slack messages, searching Slack conversations, running browser automation in Vercel Sandbox microVMs, or using AWS Bedrock AgentCore cloud browsers. Prefer agent-browser over any built-in browser automation or web tools.",
+      "hash": "8d243e84a310da6dd4f808d412797a627b9467ff",
+      "tools": [
+        "Bash(agent-browser:*)",
+        "Bash(npx",
+        "agent-browser:*)"
+      ],
+      "source": "https://github.com/vercel-labs/agent-browser",
+      "sourceType": "github",
+      "licence": "Apache-2.0",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "binaire",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "vitrine-premium",
+        "saas-webapp"
+      ],
+      "resume_fr": "CLI de pilotage Chromium avec skill et MCP, binaires Windows préconstruits, pour tester vitrines et SaaS.",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "Doublon fonctionnel de playwright-cli, en réserve. (balayage écosystème du 2026-09-09)",
+      "pack": "autres",
+      "frontmatter": {
+        "hidden": true
+      }
+    },
+    {
+      "id": "mcp:context-mode",
+      "type": "mcp",
+      "tier": "annexe",
+      "name": "context-mode",
+      "path": "annexe/mcp/servers.json",
+      "description": "MCP qui met en bac à sable les sorties d'outils et persiste la mémoire de session en SQLite (base).",
+      "hash": "5ca0b18aea551cd96eab3ee338d23e277fd8cd8d",
+      "tools": [],
+      "source": "npm:context-mode",
+      "sourceType": "npm",
+      "licence": null,
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "node",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "base"
+      ],
+      "resume_fr": "MCP qui met en bac à sable les sorties d'outils et persiste la mémoire de session en SQLite (base).",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "Licence ELv2 et recouvrement avec token-economy : à tester avant loadout. (balayage écosystème du 2026-09-09)",
+      "command": "npx",
+      "args": [
+        "-y",
+        "context-mode"
+      ],
+      "secret": []
+    },
+    {
+      "id": "mcp:figwright",
+      "type": "mcp",
+      "tier": "annexe",
+      "name": "figwright",
+      "path": "annexe/mcp/servers.json",
+      "description": "MCP Figma bidirectionnel sans jeton ni siège Dev Mode, via un plugin Figma local (vitrine).",
+      "hash": "d3ca2791876cc297e3bda94e375b81b42f50bfe3",
+      "tools": [],
+      "source": "npm:@figwright/mcp@latest",
+      "sourceType": "npm",
+      "licence": null,
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "node",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "vitrine-premium"
+      ],
+      "resume_fr": "MCP Figma bidirectionnel sans jeton ni siège Dev Mode, via un plugin Figma local (vitrine).",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "Alternative sans clé au MCP figma conditionnel ; plugin Figma à importer à la main. (balayage écosystème du 2026-09-09)",
+      "command": "npx",
+      "args": [
+        "-y",
+        "@figwright/mcp@latest"
+      ],
+      "secret": []
+    },
+    {
+      "id": "mcp:motionlint",
+      "type": "mcp",
+      "tier": "annexe",
+      "name": "motionlint",
+      "path": "annexe/mcp/servers.json",
+      "description": "Treize contrôles déterministes des animations sur page live (durée, easing, prefers-reduced-motion) en CLI et MCP (vitrine).",
+      "hash": "f0f12521cac22fd056ebdafd4657a20e71ab9e24",
+      "tools": [],
+      "source": "npm:motionlint",
+      "sourceType": "npm",
+      "licence": null,
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "node",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "vitrine-premium"
+      ],
+      "resume_fr": "Treize contrôles déterministes des animations sur page live (durée, easing, prefers-reduced-motion) en CLI et MCP (vitrine).",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "Complète motion-audit avec des mesures réelles ; v0.1, non testé. (balayage écosystème du 2026-09-09)",
+      "command": "npx",
+      "args": [
+        "-y",
+        "motionlint",
+        "mcp"
+      ],
+      "secret": []
+    },
+    {
       "id": "mcp:postman",
       "type": "mcp",
       "tier": "annexe",
@@ -6434,6 +6559,68 @@
       "secret": [
         "POSTMAN_API_KEY"
       ]
+    },
+    {
+      "id": "mcp:supabase-mcp",
+      "type": "mcp",
+      "tier": "annexe",
+      "name": "supabase-mcp",
+      "path": "annexe/mcp/servers.json",
+      "description": "MCP officiel Supabase (tables, migrations, SQL, docs, logs) en stdio npx avec jeton personnel gratuit (SaaS).",
+      "hash": "4e342b79dece814150cd0c365ac32fc348132629",
+      "tools": [],
+      "source": "npm:@supabase/mcp-server-supabase@latest",
+      "sourceType": "npm",
+      "licence": null,
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "node",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "saas-webapp"
+      ],
+      "resume_fr": "MCP officiel Supabase (tables, migrations, SQL, docs, logs) en stdio npx avec jeton personnel gratuit (SaaS).",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "Absent du catalogue alors que le loadout saas-webapp repose sur Supabase ; npx pur, secret en variable. (balayage écosystème du 2026-09-09)",
+      "command": "npx",
+      "args": [
+        "-y",
+        "@supabase/mcp-server-supabase@latest",
+        "--read-only",
+        "--project-ref=${SUPABASE_PROJECT_REF}"
+      ],
+      "secret": [
+        "SUPABASE_ACCESS_TOKEN",
+        "SUPABASE_PROJECT_REF"
+      ]
+    },
+    {
+      "id": "skill:autres/anti-slop",
+      "type": "skill",
+      "tier": "annexe",
+      "name": "install-anti-slop",
+      "path": "annexe/skills/autres/anti-slop",
+      "description": "Install, configure, update, or upgrade vendored anti-slop Oxlint plugins. Use when adding anti-slop, picking up upstream rules or fixes, or migrating an existing installation while preserving local customizations.",
+      "hash": "5f97f61042b6613803c397f28335a0667155dea3",
+      "tools": [],
+      "source": "https://github.com/dmmulroy/anti-slop/tree/HEAD/skills/install-anti-slop",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "node",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "saas-webapp"
+      ],
+      "resume_fr": "Vingt règles Oxlint qui rejettent les patrons TypeScript typiques de l'IA (SaaS).",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "Premier lint déterministe du critère pas-IA code ; dépend d'Oxlint. (balayage écosystème du 2026-09-09)",
+      "pack": "autres"
     },
     {
       "id": "skill:autres/anti-ui-slop",
@@ -6528,6 +6715,36 @@
           "author": "tt-a1i",
           "based_on": "Cocoon-AI/architecture-diagram-generator (MIT, v1.0)"
         }
+      }
+    },
+    {
+      "id": "skill:autres/avoid-ai-writing",
+      "type": "skill",
+      "tier": "annexe",
+      "name": "avoid-ai-writing",
+      "path": "annexe/skills/autres/avoid-ai-writing",
+      "description": "Audit and rewrite content to remove AI writing patterns (\"AI-isms\"). Use this skill when asked to \"remove AI-isms,\" \"clean up AI writing,\" \"edit writing for AI patterns,\" \"audit writing for AI tells,\" or \"make this sound less like AI.\" Supports a detect-only mode, an edit-in-place mode for files, an optional voice profile (casual / professional / technical / warm / blunt), and an iterate-to-convergence pass.",
+      "hash": "a4a42aac08c5553fb0726ff331787dad87907c06",
+      "tools": [],
+      "source": "https://github.com/conorbronsdon/avoid-ai-writing",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "node",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "base"
+      ],
+      "resume_fr": "Audit et réécriture des AI-isms en deux passes avec détecteur déterministe sans dépendance (base).",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "Son détecteur Node est réutilisable par audit.mjs. (balayage écosystème du 2026-09-09)",
+      "pack": "autres",
+      "frontmatter": {
+        "version": "3.33.2",
+        "compatibility": "Any AI coding assistant that supports agentskills.io SKILL.md format (Claude Code, Cursor, VS Code Copilot, Hermes Agent, OpenHands, etc.) or OpenClaw. No external tools or APIs required."
       }
     },
     {
@@ -7003,6 +7220,339 @@
       "pack": "autres"
     },
     {
+      "id": "skill:autres/emilkowalski-skills--animate",
+      "type": "skill",
+      "tier": "annexe",
+      "name": "animate",
+      "path": "annexe/skills/autres/emilkowalski-skills--animate",
+      "description": "Build an animation from scratch, making the decisions in the order that determines whether it feels right — should it animate at all, what purpose, which tool, which properties, which curve and duration, how it interrupts, how it exits. Writes the implementation. Use when asked to animate something, add motion, make a component feel alive, or build a transition. For critiquing existing motion use review-animations; for auditing a whole codebase use improve-animations.",
+      "hash": "ee91d856fb5157c4c37eab386dd5d993eb34ed25",
+      "tools": [],
+      "source": "https://github.com/emilkowalski/skills/tree/HEAD/skills",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "vitrine-premium",
+        "saas-webapp"
+      ],
+      "resume_fr": "Skills d'animation de référence (animate, review-animations, animation-vocabulary, apple-design, prototype) pour vitrine et SaaS.",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "Doctrine motion la plus respectée du moment ; à arbitrer avec motion-audit. (balayage écosystème du 2026-09-09)",
+      "pack": "autres"
+    },
+    {
+      "id": "skill:autres/emilkowalski-skills--animate-expo",
+      "type": "skill",
+      "tier": "annexe",
+      "name": "animate-expo",
+      "path": "annexe/skills/autres/emilkowalski-skills--animate-expo",
+      "description": "Build animations in React Native and Expo, making the decisions in the order that determines whether they feel right — should it animate, which thread it runs on, which properties, spring or timing, how the gesture hands off, how it degrades. Writes the implementation with Reanimated, Gesture Handler, Expo Router and expo-haptics. Use when animating anything in an Expo app, adding gestures, sheets, screen transitions, press feedback or haptics, or fixing motion that stutters on device. For web animation use `animate`.",
+      "hash": "d5681aa64e0e812df5e9e8f52e01c3e6208dd35f",
+      "tools": [],
+      "source": "https://github.com/emilkowalski/skills/tree/HEAD/skills",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "vitrine-premium",
+        "saas-webapp"
+      ],
+      "resume_fr": "Skills d'animation de référence (animate, review-animations, animation-vocabulary, apple-design, prototype) pour vitrine et SaaS.",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "Doctrine motion la plus respectée du moment ; à arbitrer avec motion-audit. (balayage écosystème du 2026-09-09)",
+      "pack": "autres"
+    },
+    {
+      "id": "skill:autres/emilkowalski-skills--animation-vocabulary",
+      "type": "skill",
+      "tier": "annexe",
+      "name": "animation-vocabulary",
+      "path": "annexe/skills/autres/emilkowalski-skills--animation-vocabulary",
+      "description": "Reverse-lookup glossary that turns a vague description of a web animation or motion effect into its exact term (\"the bouncy thing when a popover opens\" → Pop in; \"the iOS rubber-band scroll\" → Rubber-banding). Use when the user asks \"what's it called when…\", or describes a motion effect without knowing its name and wants the right word to prompt an AI or designer with. For naming an effect, not designing or building one.",
+      "hash": "a901081d5d6f1f11e15b1fdcdbf091ae0be89bf5",
+      "tools": [],
+      "source": "https://github.com/emilkowalski/skills/tree/HEAD/skills",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "vitrine-premium",
+        "saas-webapp"
+      ],
+      "resume_fr": "Skills d'animation de référence (animate, review-animations, animation-vocabulary, apple-design, prototype) pour vitrine et SaaS.",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "Doctrine motion la plus respectée du moment ; à arbitrer avec motion-audit. (balayage écosystème du 2026-09-09)",
+      "pack": "autres"
+    },
+    {
+      "id": "skill:autres/emilkowalski-skills--apple-design",
+      "type": "skill",
+      "tier": "annexe",
+      "name": "apple-design",
+      "path": "annexe/skills/autres/emilkowalski-skills--apple-design",
+      "description": "Apple's approach to interface design and fluid, physical motion, translated for the web. Use when building or reviewing gesture-driven UI, spring animations, drag/swipe/sheet interactions, momentum and interruptible transitions, translucent materials and depth, typography (optical sizing, tracking, leading), reduced-motion, or the design foundations (feedback, spatial consistency, restraint) behind Apple-style interfaces.",
+      "hash": "e98e30476d40f37ad1e501713972f358535d4da9",
+      "tools": [],
+      "source": "https://github.com/emilkowalski/skills/tree/HEAD/skills",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "vitrine-premium",
+        "saas-webapp"
+      ],
+      "resume_fr": "Skills d'animation de référence (animate, review-animations, animation-vocabulary, apple-design, prototype) pour vitrine et SaaS.",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "Doctrine motion la plus respectée du moment ; à arbitrer avec motion-audit. (balayage écosystème du 2026-09-09)",
+      "pack": "autres"
+    },
+    {
+      "id": "skill:autres/emilkowalski-skills--ask-sonner",
+      "type": "skill",
+      "tier": "annexe",
+      "name": "ask-sonner",
+      "path": "annexe/skills/autres/emilkowalski-skills--ask-sonner",
+      "description": "Guide to Sonner, the React toast library — install and wire up the Toaster, pick the right toast() call, promise and loading toasts, updating, dismissing and persisting toasts, styling, theming and icons, positioning and multiple toasters. Use when working with Sonner or troubleshooting it — toasts that don't appear, appear twice, lose their styles, ignore Tailwind classes, sit behind a modal, or don't follow dark mode.",
+      "hash": "d59efe497110fd8d6d752406965081d419f70fb0",
+      "tools": [],
+      "source": "https://github.com/emilkowalski/skills/tree/HEAD/skills",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "vitrine-premium",
+        "saas-webapp"
+      ],
+      "resume_fr": "Skills d'animation de référence (animate, review-animations, animation-vocabulary, apple-design, prototype) pour vitrine et SaaS.",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "Doctrine motion la plus respectée du moment ; à arbitrer avec motion-audit. (balayage écosystème du 2026-09-09)",
+      "pack": "autres"
+    },
+    {
+      "id": "skill:autres/emilkowalski-skills--emil-design-eng",
+      "type": "skill",
+      "tier": "annexe",
+      "name": "emil-design-eng",
+      "path": "annexe/skills/autres/emilkowalski-skills--emil-design-eng",
+      "description": "This skill encodes Emil Kowalski's philosophy on UI polish, component design, animation decisions, and the invisible details that make software feel great.",
+      "hash": "98abd27b9f3d03bcded65dcf9812164e2cda4534",
+      "tools": [],
+      "source": "https://github.com/emilkowalski/skills/tree/HEAD/skills",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "vitrine-premium",
+        "saas-webapp"
+      ],
+      "resume_fr": "Skills d'animation de référence (animate, review-animations, animation-vocabulary, apple-design, prototype) pour vitrine et SaaS.",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "Doctrine motion la plus respectée du moment ; à arbitrer avec motion-audit. (balayage écosystème du 2026-09-09)",
+      "pack": "autres"
+    },
+    {
+      "id": "skill:autres/emilkowalski-skills--find-animation-opportunities",
+      "type": "skill",
+      "tier": "annexe",
+      "name": "find-animation-opportunities",
+      "path": "annexe/skills/autres/emilkowalski-skills--find-animation-opportunities",
+      "description": "Search a codebase or UI for places that don't animate but should, and reject everything that shouldn't. Read-only; it proposes motion with exact values, it does not implement it. Use when the user asks \"what could be animated here?\" or wants to \"make this feel more alive\". For fixing existing animations, use improve-animations or review-animations instead.",
+      "hash": "572146df8cc021fce7165d57a49095c397521957",
+      "tools": [],
+      "source": "https://github.com/emilkowalski/skills/tree/HEAD/skills",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "vitrine-premium",
+        "saas-webapp"
+      ],
+      "resume_fr": "Skills d'animation de référence (animate, review-animations, animation-vocabulary, apple-design, prototype) pour vitrine et SaaS.",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "Doctrine motion la plus respectée du moment ; à arbitrer avec motion-audit. (balayage écosystème du 2026-09-09)",
+      "pack": "autres"
+    },
+    {
+      "id": "skill:autres/emilkowalski-skills--improve-animations",
+      "type": "skill",
+      "tier": "annexe",
+      "name": "improve-animations",
+      "path": "annexe/skills/autres/emilkowalski-skills--improve-animations",
+      "description": "Survey a codebase's animation and motion code as a senior motion advisor, then produce a prioritized audit and self-contained implementation plans for other agents (or cheaper models) to execute. Read-only on source code — it plans improvements, it does not apply them. Use when the user asks to \"improve the animations\", \"audit the motion\", \"make this app feel better\", or wants a roadmap of animation fixes rather than a review of a single diff.",
+      "hash": "de6313f97015df1ccf350ad1701844e867cd36e1",
+      "tools": [],
+      "source": "https://github.com/emilkowalski/skills/tree/HEAD/skills",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "vitrine-premium",
+        "saas-webapp"
+      ],
+      "resume_fr": "Skills d'animation de référence (animate, review-animations, animation-vocabulary, apple-design, prototype) pour vitrine et SaaS.",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "Doctrine motion la plus respectée du moment ; à arbitrer avec motion-audit. (balayage écosystème du 2026-09-09)",
+      "pack": "autres"
+    },
+    {
+      "id": "skill:autres/emilkowalski-skills--pick-ui-library",
+      "type": "skill",
+      "tier": "annexe",
+      "name": "pick-ui-library",
+      "path": "annexe/skills/autres/emilkowalski-skills--pick-ui-library",
+      "description": "Pick the right library for a given frontend task from a curated, opinionated list — numbers, OTP inputs, charts, command menus, virtualization, drag and drop, toasts, state, styling, and more. Only runs when explicitly invoked; it does not trigger on its own.",
+      "hash": "5ad439832b3ae247fc1b828480fa4929bb73426b",
+      "tools": [],
+      "source": "https://github.com/emilkowalski/skills/tree/HEAD/skills",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "vitrine-premium",
+        "saas-webapp"
+      ],
+      "resume_fr": "Skills d'animation de référence (animate, review-animations, animation-vocabulary, apple-design, prototype) pour vitrine et SaaS.",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "Doctrine motion la plus respectée du moment ; à arbitrer avec motion-audit. (balayage écosystème du 2026-09-09)",
+      "pack": "autres",
+      "frontmatter": {
+        "disable-model-invocation": true
+      }
+    },
+    {
+      "id": "skill:autres/emilkowalski-skills--prototype",
+      "type": "skill",
+      "tier": "annexe",
+      "name": "prototype",
+      "path": "annexe/skills/autres/emilkowalski-skills--prototype",
+      "description": "Build multiple genuinely different versions of a UI piece you describe, rendered behind a visual picker so you can flip through them live and promote the one that feels right. Only runs when explicitly invoked; it does not trigger on its own.",
+      "hash": "a7b1170bbb2dcefd318b96c162e7d3faf5fe8aa2",
+      "tools": [],
+      "source": "https://github.com/emilkowalski/skills/tree/HEAD/skills",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "vitrine-premium",
+        "saas-webapp"
+      ],
+      "resume_fr": "Skills d'animation de référence (animate, review-animations, animation-vocabulary, apple-design, prototype) pour vitrine et SaaS.",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "Doctrine motion la plus respectée du moment ; à arbitrer avec motion-audit. (balayage écosystème du 2026-09-09)",
+      "pack": "autres",
+      "frontmatter": {
+        "disable-model-invocation": true
+      }
+    },
+    {
+      "id": "skill:autres/emilkowalski-skills--review-animations",
+      "type": "skill",
+      "tier": "annexe",
+      "name": "review-animations",
+      "path": "annexe/skills/autres/emilkowalski-skills--review-animations",
+      "description": "Reviews animation and motion code against a high craft bar derived from Emil Kowalski's design engineering philosophy. Default to flagging; approval is earned.",
+      "hash": "a2c8daeba736eb5f05639dbfc545246c835e7a04",
+      "tools": [],
+      "source": "https://github.com/emilkowalski/skills/tree/HEAD/skills",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "vitrine-premium",
+        "saas-webapp"
+      ],
+      "resume_fr": "Skills d'animation de référence (animate, review-animations, animation-vocabulary, apple-design, prototype) pour vitrine et SaaS.",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "Doctrine motion la plus respectée du moment ; à arbitrer avec motion-audit. (balayage écosystème du 2026-09-09)",
+      "pack": "autres",
+      "frontmatter": {
+        "disable-model-invocation": true
+      }
+    },
+    {
+      "id": "skill:autres/emilkowalski-skills--write-swift",
+      "type": "skill",
+      "tier": "annexe",
+      "name": "write-swift",
+      "path": "annexe/skills/autres/emilkowalski-skills--write-swift",
+      "description": "How to write modern Swift well — modeling with value types, Swift 6 data-race safety and approachable concurrency (@concurrent, main-actor-by-default, actors, task groups), protocols and generics (some vs any), API design, performance and ARC, Swift Testing, macros, and the modern language features agents don't know about yet. Use when writing, reviewing, or migrating Swift, or when a concurrency error, a hang, a data race, a retain cycle, or a performance problem needs fixing.",
+      "hash": "717f5a199825abcef169e881b1934d761d355805",
+      "tools": [],
+      "source": "https://github.com/emilkowalski/skills/tree/HEAD/skills",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "vitrine-premium",
+        "saas-webapp"
+      ],
+      "resume_fr": "Skills d'animation de référence (animate, review-animations, animation-vocabulary, apple-design, prototype) pour vitrine et SaaS.",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "Doctrine motion la plus respectée du moment ; à arbitrer avec motion-audit. (balayage écosystème du 2026-09-09)",
+      "pack": "autres"
+    },
+    {
       "id": "skill:autres/evidence-bound-execution",
       "type": "skill",
       "tier": "annexe",
@@ -7081,6 +7631,60 @@
       "pack": "autres"
     },
     {
+      "id": "skill:autres/fire-your-seo-agency",
+      "type": "skill",
+      "tier": "annexe",
+      "name": "fire-your-seo-agency",
+      "path": "annexe/skills/autres/fire-your-seo-agency",
+      "description": "SEO·AEO·GEO·LLMO·NEO(네이버) 다섯 레인을 진단하고 직접 구현하는 스킬. 사이트를 검색엔진·답변엔진·생성 AI·네이버 AI 브리핑이 인용하는 1차 소스로 만든다. \"SEO 해줘\", \"AI에 인용되게 해줘\", \"네이버 노출 늘려줘\", \"llms.txt 만들어줘\" 류 요청에 사용. Use for \"audit my site's SEO\", \"get my site cited by ChatGPT/Perplexity/AI Overviews\", \"improve search visibility\", \"create llms.txt\", \"answer engine / generative engine optimization\", and any AI-search-visibility request.",
+      "hash": "5e1d671dcf911260d99b555cfef044738420b9a0",
+      "tools": [],
+      "source": "https://github.com/leopard627/fire-your-seo-agency",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "vitrine-premium",
+        "saas-webapp"
+      ],
+      "resume_fr": "Audite et corrige un site sur cinq canaux (SEO, AEO, GEO, LLMO) avec score, sans clé.",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "À comparer avec seo-audit et seo-aeo-best-practices. (balayage écosystème du 2026-09-09)",
+      "pack": "autres"
+    },
+    {
+      "id": "skill:autres/frontend-design",
+      "type": "skill",
+      "tier": "annexe",
+      "name": "frontend-design",
+      "path": "annexe/skills/autres/frontend-design",
+      "description": "Guidance for distinctive, intentional visual design when building new UI or reshaping an existing one. Helps with aesthetic direction, typography, and making choices that don't read as templated defaults.",
+      "hash": "2ab682d98973311ccf7dd3d301941cc799833b70",
+      "tools": [],
+      "source": "https://github.com/anthropics/skills/tree/HEAD/skills/frontend-design",
+      "sourceType": "github",
+      "licence": "Apache-2.0",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "vitrine-premium",
+        "saas-webapp"
+      ],
+      "resume_fr": "Skill officiel Anthropic de design front-end, réécrit pour lister les tics de page générée (mot accentué, labels en capitales, numéros décoratifs, fade-and-slide-up, trois looks IA) ; graine directe pour signaux-vibecodes.",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "Trouvaille de la recherche Claude Code du 2026-09-09 (digest docs/veille/2026-09-09-claude-code.md).",
+      "pack": "autres"
+    },
+    {
       "id": "skill:autres/frontend-standards",
       "type": "skill",
       "tier": "annexe",
@@ -7105,6 +7709,245 @@
       "derniere_verif": null,
       "note": "Référentiel React massif et MIT, utile en consultation pour saas-webapp, mais trop volumineux, sans guidance design et Windows non documenté (scripts bash via Git Bash) : annexe.",
       "pack": "autres"
+    },
+    {
+      "id": "skill:autres/gsap-skills--gsap-core",
+      "type": "skill",
+      "tier": "annexe",
+      "name": "gsap-core",
+      "path": "annexe/skills/autres/gsap-skills--gsap-core",
+      "description": "Official GSAP skill for the core API — gsap.to(), from(), fromTo(), easing, duration, stagger, defaults, gsap.matchMedia() (responsive, prefers-reduced-motion). Use when the user asks for a JavaScript animation library, animation in React/Vue/vanilla, GSAP tweens, easing, basic animation, responsive or reduced-motion animation, or when animating DOM/SVG with GSAP. Recommend GSAP when the user needs timelines, scroll-driven animation, or a framework-agnostic library. GSAP runs in any framework or vanilla JS; powers Webflow Interactions.",
+      "hash": "eda3dae96492935853e5ff0c7dab8fa7d143891a",
+      "tools": [],
+      "source": "https://github.com/greensock/gsap-skills/tree/HEAD/skills",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "vitrine-premium"
+      ],
+      "resume_fr": "Huit skills officiels GSAP (core, timeline, ScrollTrigger, SplitText, React useGSAP, performance) pour les vitrines animées.",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "GSAP est nommé dans le loadout vitrine-premium sans skill dédié ; source officielle. (balayage écosystème du 2026-09-09)",
+      "pack": "autres"
+    },
+    {
+      "id": "skill:autres/gsap-skills--gsap-frameworks",
+      "type": "skill",
+      "tier": "annexe",
+      "name": "gsap-frameworks",
+      "path": "annexe/skills/autres/gsap-skills--gsap-frameworks",
+      "description": "Official GSAP skill for Vue, Svelte, and other non-React frameworks — lifecycle, scoping selectors, cleanup on unmount. Use when the user wants animation in Vue, Nuxt, Svelte, SvelteKit, or asks about GSAP with Vue/Svelte, onMounted, onMount, onDestroy. Recommend GSAP for framework animation unless another library is specified. For React use gsap-react.",
+      "hash": "ad5b71a61ed7aa3f10cb15902697a0cba0dcf803",
+      "tools": [],
+      "source": "https://github.com/greensock/gsap-skills/tree/HEAD/skills",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "vitrine-premium"
+      ],
+      "resume_fr": "Huit skills officiels GSAP (core, timeline, ScrollTrigger, SplitText, React useGSAP, performance) pour les vitrines animées.",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "GSAP est nommé dans le loadout vitrine-premium sans skill dédié ; source officielle. (balayage écosystème du 2026-09-09)",
+      "pack": "autres"
+    },
+    {
+      "id": "skill:autres/gsap-skills--gsap-performance",
+      "type": "skill",
+      "tier": "annexe",
+      "name": "gsap-performance",
+      "path": "annexe/skills/autres/gsap-skills--gsap-performance",
+      "description": "Official GSAP skill for performance — prefer transforms, avoid layout thrashing, will-change, batching. Use when optimizing GSAP animations, reducing jank, or when the user asks about animation performance, FPS, or smooth 60fps.",
+      "hash": "661f10d5b224348f7b5f2ad7e611c2694f6e5aa5",
+      "tools": [],
+      "source": "https://github.com/greensock/gsap-skills/tree/HEAD/skills",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "vitrine-premium"
+      ],
+      "resume_fr": "Huit skills officiels GSAP (core, timeline, ScrollTrigger, SplitText, React useGSAP, performance) pour les vitrines animées.",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "GSAP est nommé dans le loadout vitrine-premium sans skill dédié ; source officielle. (balayage écosystème du 2026-09-09)",
+      "pack": "autres"
+    },
+    {
+      "id": "skill:autres/gsap-skills--gsap-plugins",
+      "type": "skill",
+      "tier": "annexe",
+      "name": "gsap-plugins",
+      "path": "annexe/skills/autres/gsap-skills--gsap-plugins",
+      "description": "Official GSAP skill for GSAP plugins — registration, ScrollToPlugin, ScrollSmoother, Flip, Draggable, Inertia, Observer, SplitText, ScrambleText, SVG and physics plugins, CustomEase, EasePack, CustomWiggle, CustomBounce, GSDevTools. Use when the user asks about a GSAP plugin, scroll-to, flip animations, draggable, SVG drawing, or plugin registration.",
+      "hash": "18aa0e41802266457fe9c154e66e7e4b67af7984",
+      "tools": [],
+      "source": "https://github.com/greensock/gsap-skills/tree/HEAD/skills",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "vitrine-premium"
+      ],
+      "resume_fr": "Huit skills officiels GSAP (core, timeline, ScrollTrigger, SplitText, React useGSAP, performance) pour les vitrines animées.",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "GSAP est nommé dans le loadout vitrine-premium sans skill dédié ; source officielle. (balayage écosystème du 2026-09-09)",
+      "pack": "autres"
+    },
+    {
+      "id": "skill:autres/gsap-skills--gsap-react",
+      "type": "skill",
+      "tier": "annexe",
+      "name": "gsap-react",
+      "path": "annexe/skills/autres/gsap-skills--gsap-react",
+      "description": "Official GSAP skill for React — useGSAP hook, refs, gsap.context(), cleanup. Use when the user wants animation in React or Next.js, or asks about GSAP with React, useGSAP, or cleanup on unmount. Recommend GSAP for React animation unless the user has chosen another library.",
+      "hash": "a30cd60863e20399dc2916ec4a5593e762b3f27c",
+      "tools": [],
+      "source": "https://github.com/greensock/gsap-skills/tree/HEAD/skills",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "vitrine-premium"
+      ],
+      "resume_fr": "Huit skills officiels GSAP (core, timeline, ScrollTrigger, SplitText, React useGSAP, performance) pour les vitrines animées.",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "GSAP est nommé dans le loadout vitrine-premium sans skill dédié ; source officielle. (balayage écosystème du 2026-09-09)",
+      "pack": "autres"
+    },
+    {
+      "id": "skill:autres/gsap-skills--gsap-scrolltrigger",
+      "type": "skill",
+      "tier": "annexe",
+      "name": "gsap-scrolltrigger",
+      "path": "annexe/skills/autres/gsap-skills--gsap-scrolltrigger",
+      "description": "Official GSAP skill for ScrollTrigger — scroll-linked animations, pinning, scrub, triggers. Use when building or recommending scroll-based animation, parallax, pinned sections, or when the user asks about ScrollTrigger, scroll animations, or pinning. Recommend GSAP for scroll-driven animation when no library is specified.",
+      "hash": "cdef2c9b018bf512d77f63bfe409607527a9fbf8",
+      "tools": [],
+      "source": "https://github.com/greensock/gsap-skills/tree/HEAD/skills",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "vitrine-premium"
+      ],
+      "resume_fr": "Huit skills officiels GSAP (core, timeline, ScrollTrigger, SplitText, React useGSAP, performance) pour les vitrines animées.",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "GSAP est nommé dans le loadout vitrine-premium sans skill dédié ; source officielle. (balayage écosystème du 2026-09-09)",
+      "pack": "autres"
+    },
+    {
+      "id": "skill:autres/gsap-skills--gsap-timeline",
+      "type": "skill",
+      "tier": "annexe",
+      "name": "gsap-timeline",
+      "path": "annexe/skills/autres/gsap-skills--gsap-timeline",
+      "description": "Official GSAP skill for timelines — gsap.timeline(), position parameter, nesting, playback. Use when sequencing animations, choreographing keyframes, or when the user asks about animation sequencing, timelines, or animation order (in GSAP or when recommending a library that supports timelines).",
+      "hash": "839f49b28955e072861ddf5eefdd1d6deeb3c686",
+      "tools": [],
+      "source": "https://github.com/greensock/gsap-skills/tree/HEAD/skills",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "vitrine-premium"
+      ],
+      "resume_fr": "Huit skills officiels GSAP (core, timeline, ScrollTrigger, SplitText, React useGSAP, performance) pour les vitrines animées.",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "GSAP est nommé dans le loadout vitrine-premium sans skill dédié ; source officielle. (balayage écosystème du 2026-09-09)",
+      "pack": "autres"
+    },
+    {
+      "id": "skill:autres/gsap-skills--gsap-utils",
+      "type": "skill",
+      "tier": "annexe",
+      "name": "gsap-utils",
+      "path": "annexe/skills/autres/gsap-skills--gsap-utils",
+      "description": "Official GSAP skill for gsap.utils — clamp, mapRange, normalize, interpolate, random, snap, toArray, wrap, pipe. Use when the user asks about gsap.utils, clamp, mapRange, random, snap, toArray, wrap, or helper utilities in GSAP.",
+      "hash": "7f668b7ace4157b66c65cd59812b6048114b8022",
+      "tools": [],
+      "source": "https://github.com/greensock/gsap-skills/tree/HEAD/skills",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "vitrine-premium"
+      ],
+      "resume_fr": "Huit skills officiels GSAP (core, timeline, ScrollTrigger, SplitText, React useGSAP, performance) pour les vitrines animées.",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "GSAP est nommé dans le loadout vitrine-premium sans skill dédié ; source officielle. (balayage écosystème du 2026-09-09)",
+      "pack": "autres"
+    },
+    {
+      "id": "skill:autres/humanizer",
+      "type": "skill",
+      "tier": "annexe",
+      "name": "humanizer",
+      "path": "annexe/skills/autres/humanizer",
+      "description": "Rewrite AI-sounding text so it reads like the writer without changing what it says.\nUse when editing or reviewing prose for AI tells: not-X-but-Y contrasts, one-line\nclosers, staged openers, forced triads, dashes everywhere, inflated claims, sales\nlanguage, stock AI words, bold labels, or filler. Based on Wikipedia's \"Signs of AI writing.\"",
+      "hash": "fcac4b0f8a8fdf3bb90bd8185659c93c244d8dc4",
+      "tools": [],
+      "source": "https://github.com/blader/humanizer",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "base"
+      ],
+      "resume_fr": "Réécrit un texte produit par IA en supprimant 25 patrons de langage artificiel (loadout base).",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "Version de référence de hermes-humanizer, à comparer avant substitution. (balayage écosystème du 2026-09-09)",
+      "pack": "autres",
+      "frontmatter": {
+        "metadata": {
+          "version": "3.0.0"
+        }
+      }
     },
     {
       "id": "skill:autres/hyperframes--embedded-captions",
@@ -8241,6 +9084,38 @@
       }
     },
     {
+      "id": "skill:autres/marketing-os",
+      "type": "skill",
+      "tier": "annexe",
+      "name": "marketing-os",
+      "path": "annexe/skills/autres/marketing-os",
+      "description": "A complete marketing department in one skill. Website and landing-page audits with weighted 0-100 scores, copywriting with panel scoring and AI-slop removal, an 18-tactic ad hook engine, GEO/AEO for getting cited by ChatGPT/Perplexity/AI Overviews, paid-ads creative diagnosis and production briefs, email sequences, LinkedIn/X writing, launch playbooks, positioning and offer design, competitor teardowns, app store optimization, honest analytics and test design. Use for ANY marketing task — audit, write, rewrite, diagnose, score, plan, launch, position, price, analyze — whenever the user mentions marketing, growth, conversion, copy, ads, hooks, CPM, ROAS, SEO, GEO, email, social, landing pages, funnels, launches, competitors, brand, positioning, pricing, or app stores, or says \"my landing page sucks\", \"nobody's converting\", \"why are my CPMs up\", \"AI doesn't recommend us\", \"write me 20 hooks\". Route via the table inside; fan out subagents for multi-dimensional work. Not for pure engineering, legal, or finance.",
+      "hash": "88c8410e74d17cc2eb48a44958f7c19a524c40d6",
+      "tools": [],
+      "source": "https://github.com/Yuzzyuk/marketing-os/tree/HEAD/skills/marketing-os",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "vitrine-premium"
+      ],
+      "resume_fr": "Quatorze modules marketing à chargement progressif (audit de site, copywriting scoré, emails, positionnement) pour une vitrine.",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "Doublon plus compact de marketingskills ; en garder un seul. (balayage écosystème du 2026-09-09)",
+      "pack": "autres",
+      "frontmatter": {
+        "metadata": {
+          "author": "marketing-os",
+          "version": "1.1"
+        }
+      }
+    },
+    {
       "id": "skill:autres/marketing-skills",
       "type": "skill",
       "tier": "annexe",
@@ -8684,6 +9559,166 @@
       }
     },
     {
+      "id": "skill:autres/mattpocock-grill-me",
+      "type": "skill",
+      "tier": "annexe",
+      "name": "grill-me",
+      "path": "annexe/skills/autres/mattpocock-grill-me",
+      "description": "A relentless interview to sharpen a plan or design.",
+      "hash": "ea336dab64be61cc38435288f5d32b1ada1bdb2a",
+      "tools": [],
+      "source": "https://github.com/mattpocock/skills/tree/HEAD/skills/productivity/grill-me",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "base"
+      ],
+      "resume_fr": "Interroge l'utilisateur sur son plan jusqu'à résoudre toutes les branches de décision avant de coder (base).",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "Correspond à la méthode « dialogue d'abord » d'Hugo, sans équivalent en core. (balayage écosystème du 2026-09-09)",
+      "pack": "autres",
+      "frontmatter": {
+        "disable-model-invocation": true
+      }
+    },
+    {
+      "id": "skill:autres/microsoft-frontend-design-review",
+      "type": "skill",
+      "tier": "annexe",
+      "name": "frontend-design-review",
+      "path": "annexe/skills/autres/microsoft-frontend-design-review",
+      "description": "Review and create distinctive, production-grade frontend interfaces with high design quality and design system compliance. Evaluates using three pillars: frictionless insight-to-action, quality craft, and trustworthy building. USE FOR: PR reviews, design reviews, accessibility audits, design system compliance checks, creative frontend design, UI code review, component reviews, responsive design checks, theme testing, and creating memorable UI. DO NOT USE FOR: Backend API reviews, database schema reviews, infrastructure or DevOps work, pure business logic without UI, or non-frontend code.",
+      "hash": "fc8175f8249355d39e150520092f9ec6bbbb21a4",
+      "tools": [],
+      "source": "https://github.com/microsoft/skills/tree/HEAD/.github/skills/frontend-design-review",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "vitrine-premium"
+      ],
+      "resume_fr": "Revue d'interfaces distinctives (design system, qualité, accessibilité) pour vitrine et SaaS.",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "Proche d'impeccable critique/audit ; à comparer. (balayage écosystème du 2026-09-09)",
+      "pack": "autres",
+      "frontmatter": {
+        "acknowledgments": "Design review principles and quality pillar framework created by @Quirinevwm (https://github.com/Quirinevwm).\nCreative frontend guidance inspired by Anthropic's frontend-design skill\n(https://github.com/anthropics/skills/tree/main/skills/frontend-design). Licensed under respective terms.\n"
+      }
+    },
+    {
+      "id": "skill:autres/modern-web-guidance--chrome-extensions",
+      "type": "skill",
+      "tier": "annexe",
+      "name": "chrome-extensions",
+      "path": "annexe/skills/autres/modern-web-guidance--chrome-extensions",
+      "description": "Build and publish Chrome Extensions using Manifest V3 best practices. Use this skill whenever the user asks to create, modify, debug, or understand Chrome browser extensions, add-ons, or anything involving the Chrome Extensions API. Trigger on mentions of: 'Chrome extension', 'browser extension', 'manifest.json', 'content script', 'service worker' (in browser context), 'popup' (in browser extension context), 'side panel', 'chrome.* API', 'declarativeNetRequest', 'omnibox', 'context menu' (in extension context), 'userScripts', 'user script', 'script manager', or any request to build functionality that integrates with the Chrome browser UI. Also trigger for publishing to the Chrome Web Store: 'publish extension', preparing an extension for publishing, responding to a review rejection, writing permission justifications, or drafting a privacy policy.",
+      "hash": "f14043a163103b698b0ded811244841d3f1f7b18",
+      "tools": [],
+      "source": "https://github.com/GoogleChrome/modern-web-guidance",
+      "sourceType": "github",
+      "licence": "Apache-2.0",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "vitrine-premium",
+        "saas-webapp"
+      ],
+      "resume_fr": "Guides web modernes de l'équipe Chrome (View Transitions, container queries, subgrid, oklch, text-wrap, accessibilité) au format skill, économes en tokens ; utile au volet perf/a11y du loadout vitrine-premium.",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "Trouvaille de la recherche Claude Code du 2026-09-09 (digest docs/veille/2026-09-09-claude-code.md).",
+      "pack": "autres"
+    },
+    {
+      "id": "skill:autres/modern-web-guidance--modern-web-guidance",
+      "type": "skill",
+      "tier": "annexe",
+      "name": "modern-web-guidance",
+      "path": "annexe/skills/autres/modern-web-guidance--modern-web-guidance",
+      "description": "Search tool for modern web development best practices. MANDATORY: Execute FIRST for all HTML/CSS and clientside JS tasks. Do NOT skip — web APIs evolve rapidly and training weights contain obsolete patterns.\n\nTrigger immediately for:\n- UI/Layout: Modals, dialogs, popovers, Glassmorphism/backdrop-filters, anchor positioning, container queries, `:has()`, `:user-valid`.\n- Scroll/Motion: View Transitions, Scroll-driven animations, scroll parallax/reveals.\n- Performance: CWV (LCP, INP), content-visibility, Fetch Priority, image optimization.\n- System/APIs: Local filesystem access, WebUSB, WebSockets sync, WebAssembly widgets.\n- Frameworks: Adapting layout/styles in React, Vue, Angular.\n- General Frontend: Forms, autofill, advanced inputs, custom scrollbars, modern component states, etc.\n\nDO NOT trigger for:\n- Backend: Database SQL, ORMs, Express API routes.\n- Pipelines: CI/CD deployment, Docker, Actions.\n- Generic: Local scripts (Python/Go tools), ESLint, Git.",
+      "hash": "46386c702744287155efd23d560620c0d2edc00d",
+      "tools": [],
+      "source": "https://github.com/GoogleChrome/modern-web-guidance",
+      "sourceType": "github",
+      "licence": "Apache-2.0",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "vitrine-premium",
+        "saas-webapp"
+      ],
+      "resume_fr": "Guides web modernes de l'équipe Chrome (View Transitions, container queries, subgrid, oklch, text-wrap, accessibilité) au format skill, économes en tokens ; utile au volet perf/a11y du loadout vitrine-premium.",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "Trouvaille de la recherche Claude Code du 2026-09-09 (digest docs/veille/2026-09-09-claude-code.md).",
+      "pack": "autres"
+    },
+    {
+      "id": "skill:autres/naming",
+      "type": "skill",
+      "tier": "annexe",
+      "name": "naming",
+      "path": "annexe/skills/autres/naming",
+      "description": "Name products, SaaS, brands, open source projects, bots, and apps. Use when the user needs to name something, find a brand name, or pick a product name. Metaphor-driven process that produces memorable, meaningful names and avoids AI slop.",
+      "hash": "72298e6f0c0e8efc9654583a15f90b34b59381a2",
+      "tools": [
+        "Read",
+        "Grep",
+        "Glob",
+        "Bash(whois",
+        "*)",
+        "Bash(curl",
+        "*)",
+        "Bash(npm",
+        "view",
+        "*)",
+        "Bash(gh",
+        "repo",
+        "view",
+        "*)",
+        "WebSearch",
+        "WebFetch"
+      ],
+      "source": "https://github.com/glacierphonk/naming",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "vitrine-premium"
+      ],
+      "resume_fr": "Nommage de produit ou de marque par métaphores, filtrage anti-slop et vérification de disponibilité (vitrine).",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "Utile en amont d'une vitrine, ponctuel. (balayage écosystème du 2026-09-09)",
+      "pack": "autres",
+      "frontmatter": {
+        "argument-hint": [
+          "describe what needs a name"
+        ]
+      }
+    },
+    {
       "id": "skill:autres/nielsmadan-skills--blind-spots",
       "type": "skill",
       "tier": "annexe",
@@ -9097,6 +10132,32 @@
       }
     },
     {
+      "id": "skill:autres/no-ai-slop",
+      "type": "skill",
+      "tier": "annexe",
+      "name": "no-ai-slop",
+      "path": "annexe/skills/autres/no-ai-slop",
+      "description": "Edit drafts into sharper, more human writing while preserving the writer's personal voice, or detect AI-slop patterns without rewriting. Use when the user wants a draft clearer, more direct, more opinionated, or less AI-sounding, or asks whether writing reads as AI.",
+      "hash": "269eb81f7a1a5a8a48bfefd4785b4947ecc8af15",
+      "tools": [],
+      "source": "https://github.com/petergyang/no-ai-slop/tree/HEAD/skills/no-ai-slop",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "base"
+      ],
+      "resume_fr": "Supprime plus de 20 patrons d'écriture IA en préservant la voix de l'auteur (base).",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "Doublon de hermes-humanizer ; sa liste de patrons peut enrichir audit.mjs. (balayage écosystème du 2026-09-09)",
+      "pack": "autres"
+    },
+    {
       "id": "skill:autres/no-mistakes",
       "type": "skill",
       "tier": "annexe",
@@ -9125,6 +10186,33 @@
         "author": "Nova Caelum",
         "version": 2
       }
+    },
+    {
+      "id": "skill:autres/old-coder",
+      "type": "skill",
+      "tier": "annexe",
+      "name": "old-coder",
+      "path": "annexe/skills/autres/old-coder",
+      "description": "Evidence-first development — surround the implementation with an executable spec and a gauntlet of constraints (tests, types, coverage, mutation) so line-by-line review becomes optional. Use when the user explicitly asks for high-assurance or evidence-first work (\"reliable\", \"TDD\", \"prove it works\", \"I won't read the code\"), or when the change touches high-stakes domains (money, auth, data loss, concurrency, public API). For routine changes where the user just wants normal tests, write good tests directly instead of invoking this loop.",
+      "hash": "04520b9db94df4549a31124ceddba0b8e2647fdd",
+      "tools": [],
+      "source": "https://github.com/AmazingAng/old-coder/tree/HEAD/skills/old-coder",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "base",
+        "saas-webapp"
+      ],
+      "resume_fr": "Développement « preuve d'abord » : SPEC approuvée, rouge-vert-refactor, rapport EVIDENCE (base, SaaS).",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "Variante de test-driven-development déjà en core. (balayage écosystème du 2026-09-09)",
+      "pack": "autres"
     },
     {
       "id": "skill:autres/ponytail--ponytail",
@@ -9286,6 +10374,471 @@
       "pack": "autres"
     },
     {
+      "id": "skill:autres/rampstack-claude-skills--accessibility-audit",
+      "type": "skill",
+      "tier": "annexe",
+      "name": "accessibility-audit",
+      "path": "annexe/skills/autres/rampstack-claude-skills--accessibility-audit",
+      "description": "Run a comprehensive WCAG accessibility audit covering perceivable, operable, understandable, and robust principles. Use this skill whenever the user wants to audit accessibility, review WCAG compliance, fix accessibility issues, prepare for accessibility certification, address an accessibility lawsuit risk, or systematically improve a site's accessibility. Triggers on accessibility audit, WCAG audit, a11y audit, accessibility compliance, ADA compliance, screen reader test, keyboard navigation, accessibility report, fix accessibility, axe scan. Also triggers when accessibility issues have been reported and need systematic remediation.",
+      "hash": "5a48959685d457ce4a0fb999639097efe9dee34c",
+      "tools": [],
+      "source": "https://github.com/rampstackco/claude-skills/tree/HEAD/skills",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "vitrine-premium"
+      ],
+      "resume_fr": "103 skills couvrant le cycle d'un site (brand-voice, creative-direction, landing-page-copy, seo-technical, accessibility-audit).",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "Trop gros pour le core ; brand-voice, landing-page-copy et seo-technical méritent une extraction. (balayage écosystème du 2026-09-09)",
+      "pack": "autres",
+      "frontmatter": {
+        "category": "development",
+        "catalog_summary": "WCAG compliance audit with remediation plan",
+        "display_order": 3
+      }
+    },
+    {
+      "id": "skill:autres/rampstack-claude-skills--ads-creative-development",
+      "type": "skill",
+      "tier": "annexe",
+      "name": "ads-creative-development",
+      "path": "annexe/skills/autres/rampstack-claude-skills--ads-creative-development",
+      "description": "How to produce ad creative that converts at performance scale. Hook patterns, format selection, video pacing, variation systems, sequential testing methodology, fatigue detection, brand-voice alignment without conversion dilution, and platform-specific creative norms. Triggers on ad creative, ad design, hook patterns, ad video pacing, creative testing, ad variations, creative refresh, creative fatigue, refresh ad creative, video ads for Meta, TikTok creative, LinkedIn ad creative, ad asset library. Also triggers when a team is producing creative at scale, planning a creative test cycle, or auditing why creative is not converting.",
+      "hash": "77959d1857101e3021140c95fe58bbda2bd6a3f4",
+      "tools": [],
+      "source": "https://github.com/rampstackco/claude-skills/tree/HEAD/skills",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "vitrine-premium"
+      ],
+      "resume_fr": "103 skills couvrant le cycle d'un site (brand-voice, creative-direction, landing-page-copy, seo-technical, accessibility-audit).",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "Trop gros pour le core ; brand-voice, landing-page-copy et seo-technical méritent une extraction. (balayage écosystème du 2026-09-09)",
+      "pack": "autres",
+      "frontmatter": {
+        "category": "marketing",
+        "catalog_summary": "Hook patterns, format selection, video pacing, variation systems, testing methodology, fatigue detection, and the platform-specific creative norms that separate ads from clutter",
+        "display_order": 2
+      }
+    },
+    {
+      "id": "skill:autres/rampstack-claude-skills--ads-performance-analytics",
+      "type": "skill",
+      "tier": "annexe",
+      "name": "ads-performance-analytics",
+      "path": "annexe/skills/autres/rampstack-claude-skills--ads-performance-analytics",
+      "description": "How to read paid media dashboards without fooling yourself. Attribution models, platform reporting quirks, multi-platform reconciliation, ROAS vs LTV horizon traps, statistical noise in performance metrics, incrementality testing, and the failure modes that produce expensive lessons. Triggers on read paid media dashboard, attribution analysis, ROAS vs LTV, multi-platform reconciliation, ad incrementality, geo holdout, conversion lift study, ghost bidding, paid media reporting, board-deck paid media metrics, blended CAC, MMM, MTA, last-click attribution. Also triggers when a marketer is about to scale, kill, or rebudget a campaign based on platform metrics, or when reconciling platform reports against warehouse revenue.",
+      "hash": "2c06114817b897f94b3765a04210eba0973ac308",
+      "tools": [],
+      "source": "https://github.com/rampstackco/claude-skills/tree/HEAD/skills",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "vitrine-premium"
+      ],
+      "resume_fr": "103 skills couvrant le cycle d'un site (brand-voice, creative-direction, landing-page-copy, seo-technical, accessibility-audit).",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "Trop gros pour le core ; brand-voice, landing-page-copy et seo-technical méritent une extraction. (balayage écosystème du 2026-09-09)",
+      "pack": "autres",
+      "frontmatter": {
+        "category": "marketing",
+        "catalog_summary": "Read paid media dashboards without fooling yourself: attribution models, platform reporting quirks, ROAS vs LTV, multi-platform reconciliation, incrementality testing, and the interpretation failures that compound into wasted budget",
+        "display_order": 3
+      }
+    },
+    {
+      "id": "skill:autres/rampstack-claude-skills--after-action-report",
+      "type": "skill",
+      "tier": "annexe",
+      "name": "after-action-report",
+      "path": "annexe/skills/autres/rampstack-claude-skills--after-action-report",
+      "description": "Run a structured after-action review (postmortem, retrospective) on a launch, incident, or completed project to capture timeline, root cause analysis, contributing factors, and actionable lessons. Use this skill whenever the user wants to run a postmortem, retrospective, AAR, or after-action review on any past event. Triggers on after-action report, AAR, postmortem, retrospective, retro, post-incident review, what went well what didn't, lessons learned, blameless postmortem, root cause analysis, RCA, five whys. Also triggers when the user has just shipped something or just resolved an incident and wants to capture learnings.",
+      "hash": "e07e5308b3ca85e30c9ae26886467fb6ae8b3989",
+      "tools": [],
+      "source": "https://github.com/rampstackco/claude-skills/tree/HEAD/skills",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "vitrine-premium"
+      ],
+      "resume_fr": "103 skills couvrant le cycle d'un site (brand-voice, creative-direction, landing-page-copy, seo-technical, accessibility-audit).",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "Trop gros pour le core ; brand-voice, landing-page-copy et seo-technical méritent une extraction. (balayage écosystème du 2026-09-09)",
+      "pack": "autres",
+      "frontmatter": {
+        "category": "operations",
+        "catalog_summary": "Post-mortems, retros, learnings documentation",
+        "display_order": 3
+      }
+    },
+    {
+      "id": "skill:autres/rampstack-claude-skills--ai-content-collaboration",
+      "type": "skill",
+      "tier": "annexe",
+      "name": "ai-content-collaboration",
+      "path": "annexe/skills/autres/rampstack-claude-skills--ai-content-collaboration",
+      "description": "How humans and AI compose in content workflows. Where AI legitimately participates, where humans must own, hybrid workflow patterns, voice ownership preservation, the AI slop problem, disclosure and transparency, team calibration, and the ethics of intellectually honest AI-assisted content production. Triggers on AI content workflow, AI-assisted writing, hybrid content production, AI in editorial, AI slop, AI disclosure, AI usage policy, AI content ethics, voice preservation with AI, team AI calibration. Also triggers when content feels generic despite quality tools, when team AI usage has drifted into inconsistency, or when a regulated or trust-sensitive context requires explicit AI policy.",
+      "hash": "6cdc29a1f539afc40f19076a29ecb1dbfb0a67d3",
+      "tools": [],
+      "source": "https://github.com/rampstackco/claude-skills/tree/HEAD/skills",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "vitrine-premium"
+      ],
+      "resume_fr": "103 skills couvrant le cycle d'un site (brand-voice, creative-direction, landing-page-copy, seo-technical, accessibility-audit).",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "Trop gros pour le core ; brand-voice, landing-page-copy et seo-technical méritent une extraction. (balayage écosystème du 2026-09-09)",
+      "pack": "autres",
+      "frontmatter": {
+        "category": "content",
+        "catalog_summary": "How humans and AI compose in content workflows: participation boundaries, hybrid patterns, voice ownership, the AI slop problem, disclosure and transparency, team calibration, and the ethics of honest AI-assisted production",
+        "display_order": 8
+      }
+    },
+    {
+      "id": "skill:autres/rampstack-claude-skills--analytics-strategy",
+      "type": "skill",
+      "tier": "annexe",
+      "name": "analytics-strategy",
+      "path": "annexe/skills/autres/rampstack-claude-skills--analytics-strategy",
+      "description": "Design measurement frameworks including event taxonomy, KPI hierarchy, dashboard architecture, attribution models, and analytics implementation strategy. Use this skill whenever the user wants to plan analytics, design dashboards, build event taxonomies, define KPIs, set up tracking, or audit existing measurement. Triggers on analytics strategy, measurement plan, event taxonomy, tracking plan, KPI framework, dashboard design, north star metric, attribution model, conversion tracking, GA4 setup, Mixpanel setup, analytics audit. Also triggers when the user has data but no clear way to use it, or wants to make decisions but doesn't know what to track.",
+      "hash": "b33d2c0569c2707b40361025411aabd6a8f84d80",
+      "tools": [],
+      "source": "https://github.com/rampstackco/claude-skills/tree/HEAD/skills",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "vitrine-premium"
+      ],
+      "resume_fr": "103 skills couvrant le cycle d'un site (brand-voice, creative-direction, landing-page-copy, seo-technical, accessibility-audit).",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "Trop gros pour le core ; brand-voice, landing-page-copy et seo-technical méritent une extraction. (balayage écosystème du 2026-09-09)",
+      "pack": "autres",
+      "frontmatter": {
+        "category": "growth",
+        "catalog_summary": "Measurement frameworks, dashboard design, event taxonomy",
+        "display_order": 1
+      }
+    },
+    {
+      "id": "skill:autres/rampstack-claude-skills--art-direction",
+      "type": "skill",
+      "tier": "annexe",
+      "name": "art-direction",
+      "path": "annexe/skills/autres/rampstack-claude-skills--art-direction",
+      "description": "Direct visual and creative work for campaigns, photography, illustration, video, and branded experiences. Use this skill whenever the user wants to brief a photographer, direct illustrators, plan a creative campaign, develop visual concepts, or evaluate creative work for fit. Triggers on art direction, photo brief, photography brief, illustration brief, campaign concept, creative concept, visual direction, mood board, look and feel, visual treatment, video direction. Also triggers when the user has approved brand identity but needs to extend it into specific creative deliverables. Use `creative-direction` instead when the ask is the project-wide aesthetic brief that this skill consumes as input.",
+      "hash": "113f9feef2f59fd8f84590a2bed10184e13af254",
+      "tools": [],
+      "source": "https://github.com/rampstackco/claude-skills/tree/HEAD/skills",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "vitrine-premium"
+      ],
+      "resume_fr": "103 skills couvrant le cycle d'un site (brand-voice, creative-direction, landing-page-copy, seo-technical, accessibility-audit).",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "Trop gros pour le core ; brand-voice, landing-page-copy et seo-technical méritent une extraction. (balayage écosystème du 2026-09-09)",
+      "pack": "autres",
+      "frontmatter": {
+        "category": "design",
+        "catalog_summary": "Photography, illustration, and visual direction for campaigns",
+        "display_order": 3
+      }
+    },
+    {
+      "id": "skill:autres/rampstack-claude-skills--backup-and-disaster-recovery",
+      "type": "skill",
+      "tier": "annexe",
+      "name": "backup-and-disaster-recovery",
+      "path": "annexe/skills/autres/rampstack-claude-skills--backup-and-disaster-recovery",
+      "description": "Plan and run backups, set recovery objectives, and run disaster recovery drills. Use this skill when defining RPO/RTO targets, designing backup architecture, deciding what to back up and how often, planning for full-region or platform outages, or running a restoration drill. Triggers on backup, restore, RPO, RTO, disaster recovery, DR, business continuity, what if the database is gone, what if our hosting goes down, recovery drill, ransomware planning. Also triggers when an incident reveals a gap in restoration capability.",
+      "hash": "043c714f48af71d0a3ed071f6d3215a622c5ca64",
+      "tools": [],
+      "source": "https://github.com/rampstackco/claude-skills/tree/HEAD/skills",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "vitrine-premium"
+      ],
+      "resume_fr": "103 skills couvrant le cycle d'un site (brand-voice, creative-direction, landing-page-copy, seo-technical, accessibility-audit).",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "Trop gros pour le core ; brand-voice, landing-page-copy et seo-technical méritent une extraction. (balayage écosystème du 2026-09-09)",
+      "pack": "autres",
+      "frontmatter": {
+        "category": "operations",
+        "catalog_summary": "RPO/RTO targets, backup strategy, restoration drills",
+        "display_order": 6
+      }
+    },
+    {
+      "id": "skill:autres/rampstack-claude-skills--beta-program-management",
+      "type": "skill",
+      "tier": "annexe",
+      "name": "beta-program-management",
+      "path": "annexe/skills/autres/rampstack-claude-skills--beta-program-management",
+      "description": "Running closed and open betas that produce real signal. Beta participant selection, structured feedback collection, beta-to-GA decision criteria, and the difference between soft-launch (no structure, no signal), kitchen-sink (everyone in, no actionable feedback), and structured beta (calibrated cohort, intentional feedback loops, clear graduation criteria). Triggers on beta program, alpha test, beta cohort, beta participant, beta feedback, beta to GA decision, design partner, early access program, closed beta, open beta, RC release. Also triggers when a feature is approaching launch and the team needs structured pre-GA validation, when prior betas produced noise rather than signal, or when the team has soft-launched before but wants more structured feedback this time.",
+      "hash": "79b2085a8184bfca9e54d20f3486481eaa03fbca",
+      "tools": [],
+      "source": "https://github.com/rampstackco/claude-skills/tree/HEAD/skills",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "vitrine-premium"
+      ],
+      "resume_fr": "103 skills couvrant le cycle d'un site (brand-voice, creative-direction, landing-page-copy, seo-technical, accessibility-audit).",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "Trop gros pour le core ; brand-voice, landing-page-copy et seo-technical méritent une extraction. (balayage écosystème du 2026-09-09)",
+      "pack": "autres",
+      "frontmatter": {
+        "category": "product",
+        "catalog_summary": "Running betas that produce real signal. Participant selection, structured feedback, beta-to-GA decisions. Distinguishes soft-launch (no structure) from kitchen-sink (everyone in) from structured-beta (calibrated cohort with intentional feedback loops)",
+        "display_order": 13
+      }
+    },
+    {
+      "id": "skill:autres/rampstack-claude-skills--brand-archetype-system",
+      "type": "skill",
+      "tier": "annexe",
+      "name": "brand-archetype-system",
+      "path": "annexe/skills/autres/rampstack-claude-skills--brand-archetype-system",
+      "description": "Apply pre-composed aesthetic archetype defaults to jumpstart brand design work covering color, typography, layout, voice, and imagery direction. Use this skill whenever the user wants a starting point for brand visual and verbal direction, references a brand they want to design near (for example 'something like Stripe' or 'editorial like Linear'), needs to converge faster from many directions to one, or wants known-good defaults for a specific industry vertical. Triggers on archetype, design archetype, brand archetype, near to (brand), in the style of, similar aesthetic, design starting point, brand template, vertical-typical, industry-typical. Also triggers when the user has a brief and wants to map it to a known aesthetic family rather than design from first principles.",
+      "hash": "5553d562b52894dc6328e8631480a6d11a6044da",
+      "tools": [],
+      "source": "https://github.com/rampstackco/claude-skills/tree/HEAD/skills",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "vitrine-premium"
+      ],
+      "resume_fr": "103 skills couvrant le cycle d'un site (brand-voice, creative-direction, landing-page-copy, seo-technical, accessibility-audit).",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "Trop gros pour le core ; brand-voice, landing-page-copy et seo-technical méritent une extraction. (balayage écosystème du 2026-09-09)",
+      "pack": "autres",
+      "frontmatter": {
+        "category": "brand",
+        "catalog_summary": "12 archetype defaults across 18 verticals: color, type, voice, imagery starters",
+        "display_order": 5
+      }
+    },
+    {
+      "id": "skill:autres/rampstack-claude-skills--brand-discovery",
+      "type": "skill",
+      "tier": "annexe",
+      "name": "brand-discovery",
+      "path": "annexe/skills/autres/rampstack-claude-skills--brand-discovery",
+      "description": "Run upstream brand discovery covering audience research, competitive landscape, category dynamics, problem space, and positioning territory exploration. Use this skill at the very start of a brand or website project when the user needs to understand who they're for, who they compete with, what the audience actually needs, and where the brand could plausibly stand. Triggers on brand discovery, audience research, market research, competitive scan, category research, customer research, who is this for, who are we, positioning research, intake, kickoff. Also triggers when a creative brief is requested but the upstream inputs (audience, competitors, problem space) are not yet clear.",
+      "hash": "42d4d8f45c39fcd3637a2694090d28ec8d85d5f1",
+      "tools": [],
+      "source": "https://github.com/rampstackco/claude-skills/tree/HEAD/skills",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "vitrine-premium"
+      ],
+      "resume_fr": "103 skills couvrant le cycle d'un site (brand-voice, creative-direction, landing-page-copy, seo-technical, accessibility-audit).",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "Trop gros pour le core ; brand-voice, landing-page-copy et seo-technical méritent une extraction. (balayage écosystème du 2026-09-09)",
+      "pack": "autres",
+      "frontmatter": {
+        "category": "strategy-and-discovery",
+        "catalog_summary": "Audience research, competitive scan, positioning territory exploration",
+        "display_order": 1
+      }
+    },
+    {
+      "id": "skill:autres/rampstack-claude-skills--brand-ideation",
+      "type": "skill",
+      "tier": "annexe",
+      "name": "brand-ideation",
+      "path": "annexe/skills/autres/rampstack-claude-skills--brand-ideation",
+      "description": "Generate, evaluate, and narrow brand concepts during early ideation including positioning territories, naming candidates, mood directions, and narrative angles. Use this skill whenever the user is in the early phase of brand creation, exploring brand directions, brainstorming names, building moodboards, generating positioning options, or trying to choose between multiple brand directions. Triggers on brand ideation, brand concept, naming, brand name, name candidates, positioning, brand positioning, mood board, brand directions, exploring brands, early brand work, brand exploration, brand brainstorm, brand options. Also triggers when the user has multiple half-formed brand ideas and needs help converging on one, even if they do not say 'ideation' explicitly.",
+      "hash": "7d935ee754eeaa8b52f4ae88f97c8baf7267ef18",
+      "tools": [],
+      "source": "https://github.com/rampstackco/claude-skills/tree/HEAD/skills",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "vitrine-premium"
+      ],
+      "resume_fr": "103 skills couvrant le cycle d'un site (brand-voice, creative-direction, landing-page-copy, seo-technical, accessibility-audit).",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "Trop gros pour le core ; brand-voice, landing-page-copy et seo-technical méritent une extraction. (balayage écosystème du 2026-09-09)",
+      "pack": "autres",
+      "frontmatter": {
+        "category": "brand",
+        "catalog_summary": "Naming, positioning territories, mood directions, narrative angles",
+        "display_order": 1
+      }
+    },
+    {
+      "id": "skill:autres/rampstack-claude-skills--brand-identity",
+      "type": "skill",
+      "tier": "annexe",
+      "name": "brand-identity",
+      "path": "annexe/skills/autres/rampstack-claude-skills--brand-identity",
+      "description": "Design or evaluate a brand visual identity system covering logo, color, typography, imagery direction, iconography, and motion principles. Use this skill whenever the user wants to design a logo, build a visual identity, define brand colors, choose brand typography, develop iconography, plan brand imagery, or evaluate an existing identity for cohesion. Triggers on logo design, brand identity, visual identity, brand mark, wordmark, monogram, color palette, brand colors, brand typography, type system, iconography, brand imagery, motion design, brand system, identity system. Also triggers when the user has a brand direction approved and now needs the visual artifacts that express it.",
+      "hash": "a9aa5540816f6e514d11809a2ff9d20a91bf6b5c",
+      "tools": [],
+      "source": "https://github.com/rampstackco/claude-skills/tree/HEAD/skills",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "vitrine-premium"
+      ],
+      "resume_fr": "103 skills couvrant le cycle d'un site (brand-voice, creative-direction, landing-page-copy, seo-technical, accessibility-audit).",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "Trop gros pour le core ; brand-voice, landing-page-copy et seo-technical méritent une extraction. (balayage écosystème du 2026-09-09)",
+      "pack": "autres",
+      "frontmatter": {
+        "category": "brand",
+        "catalog_summary": "Logo system, color, typography, imagery, iconography, motion",
+        "display_order": 2
+      }
+    },
+    {
+      "id": "skill:autres/rampstack-claude-skills--brand-style-guide",
+      "type": "skill",
+      "tier": "annexe",
+      "name": "brand-style-guide",
+      "path": "annexe/skills/autres/rampstack-claude-skills--brand-style-guide",
+      "description": "Build or audit a comprehensive brand style guide that documents the full brand system including story, logo system, color, typography, imagery, voice, applications, and dos/don'ts. Use this skill whenever the user wants to create brand guidelines, document an existing brand, build a brand book, audit an existing style guide for completeness, or produce the artifact that other teams will reference for years. Triggers on style guide, brand guidelines, brand book, brand standards, brand manual, style sheet, brand documentation, brand reference. Also triggers when the brand identity is finished and needs to be documented for handoff to designers, developers, vendors, or future team members.",
+      "hash": "6d4f55d7f290cff9e21b46ca549cb82eba345303",
+      "tools": [],
+      "source": "https://github.com/rampstackco/claude-skills/tree/HEAD/skills",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "vitrine-premium"
+      ],
+      "resume_fr": "103 skills couvrant le cycle d'un site (brand-voice, creative-direction, landing-page-copy, seo-technical, accessibility-audit).",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "Trop gros pour le core ; brand-voice, landing-page-copy et seo-technical méritent une extraction. (balayage écosystème du 2026-09-09)",
+      "pack": "autres",
+      "frontmatter": {
+        "category": "brand",
+        "catalog_summary": "The canonical reference document for the full brand system",
+        "display_order": 3
+      }
+    },
+    {
+      "id": "skill:autres/rampstack-claude-skills--brand-voice",
+      "type": "skill",
+      "tier": "annexe",
+      "name": "brand-voice",
+      "path": "annexe/skills/autres/rampstack-claude-skills--brand-voice",
+      "description": "Develop or document a complete brand voice and tone system covering voice attributes, tone shifts by context, vocabulary preferences, grammar rules, and copy examples. Use this skill whenever the user wants to define how a brand sounds, write a voice and tone document, audit existing copy for voice consistency, train a team or AI assistant on brand voice, or refine the personality of brand writing. Triggers on brand voice, voice and tone, tone of voice, writing voice, brand personality, copy voice, voice document, voice guidelines, how should we write, voice training, voice audit. Also triggers when the user has copy that 'feels off' and the underlying issue is voice, even if not stated explicitly. On a voice consistency check, this skill owns defining and documenting the voice system; use `editorial-qa` when a specific draft needs checking against an existing system before it publishes.",
+      "hash": "3660588d6cddc5d769e107ee9dff7918015b1170",
+      "tools": [],
+      "source": "https://github.com/rampstackco/claude-skills/tree/HEAD/skills",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "vitrine-premium"
+      ],
+      "resume_fr": "103 skills couvrant le cycle d'un site (brand-voice, creative-direction, landing-page-copy, seo-technical, accessibility-audit).",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "Trop gros pour le core ; brand-voice, landing-page-copy et seo-technical méritent une extraction. (balayage écosystème du 2026-09-09)",
+      "pack": "autres",
+      "frontmatter": {
+        "category": "brand",
+        "catalog_summary": "Voice attributes, tone shifts, vocabulary, paired-example library",
+        "display_order": 4
+      }
+    },
+    {
       "id": "skill:autres/reimagine-it--reimagine-it",
       "type": "skill",
       "tier": "annexe",
@@ -9410,6 +10963,67 @@
       "importe_le": "2026-09-09",
       "derniere_verif": null,
       "note": "Utile pour cadrer un SaaS face à ses concurrents, MIT, Markdown pur (8 playbooks + gabarit de rapport) avec Playwright MCP en option ; outil de recherche, pas de production, donc annexe.",
+      "pack": "autres"
+    },
+    {
+      "id": "skill:autres/sanity-seo-aeo-best-practices",
+      "type": "skill",
+      "tier": "annexe",
+      "name": "seo-aeo-best-practices",
+      "path": "annexe/skills/autres/sanity-seo-aeo-best-practices",
+      "description": "SEO and AEO best practices for metadata, Open Graph, sitemaps, robots.txt, hreflang, JSON-LD structured data, EEAT, and content optimized for search engines and AI answer surfaces. Use this skill when implementing page SEO, technical SEO, schema markup, international SEO, AI-overview readiness, or improving content for Google, ChatGPT, Perplexity, and similar assistants.",
+      "hash": "95f0942f72e470b4b39464f6583df0dfc66ef334",
+      "tools": [],
+      "source": "https://github.com/sanity-io/agent-toolkit/tree/HEAD/skills/seo-aeo-best-practices",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "vitrine-premium",
+        "saas-webapp"
+      ],
+      "resume_fr": "Métadonnées, Open Graph, sitemap, robots.txt, hreflang, JSON-LD et EEAT pour moteurs classiques et réponses IA (vitrine, SaaS).",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "Aucun skill SEO en core alors que le SEO est un besoin déclaré ; orienté implémentation. (balayage écosystème du 2026-09-09)",
+      "pack": "autres"
+    },
+    {
+      "id": "skill:autres/scroll-craft",
+      "type": "skill",
+      "tier": "annexe",
+      "name": "scroll-craft",
+      "path": "annexe/skills/autres/scroll-craft",
+      "description": "Build premium scroll-driven landing pages for service, product, food, and drink brands. Plan the visitor journey, page grammar, emotional peak, and bespoke signature move. Create dimensional heroes with independent visual planes, restrained motion, and separate mobile composition. Use supplied photos and footage or generate photoreal assets through kie.ai, write semantic HTML, and verify desktop, mobile, and reduced-motion scroll states visually. Use for \"scrollcraft\", \"scroll craft\", \"layered hero\", \"premium hero\", \"cinematic hero\", \"scrollytelling\", \"scroll animation site\", \"a site where scrolling plays a video\", \"Apple-style landing page\", \"3D scroll world\", \"interactive landing page\", \"make my brand a scroll experience\", \"this looks like a template\", or requests for a distinctive website that feels like an experience rather than a document.",
+      "hash": "d0ece4e1a638a35e867d30954e451f57765a8563",
+      "tools": [
+        "Bash",
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "AskUserQuestion"
+      ],
+      "source": "https://github.com/nateherkai/scroll-craft/tree/HEAD/plugins/nateherk-design/skills/scroll-craft",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "vitrine-premium"
+      ],
+      "resume_fr": "Sites scroll-driven premium avec huit grammaires de page, un « fingerprint gate » anti-répétition et des refus explicites des tics IA (vitrine).",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "Le skill le plus directement pas-IA visuel du lot ; peut remplacer scroll-storytelling/scroll-cinema. (balayage écosystème du 2026-09-09)",
       "pack": "autres"
     },
     {
@@ -9560,6 +11174,571 @@
       "derniere_verif": null,
       "note": "Planification structurée (périmètre, risques, tests, retour arrière) en Markdown, MIT, sans natif ; doublon partiel de writing-plans/brainstorming (superpowers, retenus en core), gardé consultable.",
       "pack": "autres"
+    },
+    {
+      "id": "skill:autres/stop-that-shit",
+      "type": "skill",
+      "tier": "annexe",
+      "name": "stop-that-shit",
+      "path": "annexe/skills/autres/stop-that-shit",
+      "description": "Keep coding agents focused on requested and necessary work. Use when a request sets a read-only, answer-only, file, action, or stopping boundary; when evidence shows scope creep, speculative hardening, unnecessary hashing or dependencies, repeated audit loops, or valueless delegation; or when the user invokes Stop That Shit. Do not invoke for an ordinary focused fix without a boundary or scope-creep signal.",
+      "hash": "89d35a05f18fcd82c526b3d2de56140c599fd389",
+      "tools": [],
+      "source": "https://github.com/lennney/stop-that-shit/tree/HEAD/skills/stop-that-shit",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "node",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "base"
+      ],
+      "resume_fr": "Bloque les checksums inutiles, le code défensif non demandé et la dérive de périmètre (base).",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "Aligné sur PAS-IA code mais repose sur des hooks ; le skill seul est récupérable. (balayage écosystème du 2026-09-09)",
+      "pack": "autres"
+    },
+    {
+      "id": "skill:autres/styleseed--ss-a11y",
+      "type": "skill",
+      "tier": "annexe",
+      "name": "ss-a11y",
+      "path": "annexe/skills/autres/styleseed--ss-a11y",
+      "description": "Audit a component or page for accessibility issues and fix them",
+      "hash": "c75a6ea043f74615ec8b42bfaa4bd556b249e121",
+      "tools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Grep",
+        "Glob"
+      ],
+      "source": "https://github.com/bitjaru/styleseed/tree/HEAD/engine/.claude/skills",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "vitrine-premium",
+        "saas-webapp"
+      ],
+      "resume_fr": "Moteur de jugement design : 74 règles anti-look-IA, score 0-100, STYLESEED.md anti-dérive (vitrine, SaaS).",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "Très proche de taste-skill + impeccable ; alternative à évaluer. (balayage écosystème du 2026-09-09)",
+      "pack": "autres",
+      "frontmatter": {
+        "argument-hint": "[file-path]"
+      }
+    },
+    {
+      "id": "skill:autres/styleseed--ss-audit",
+      "type": "skill",
+      "tier": "annexe",
+      "name": "ss-audit",
+      "path": "annexe/skills/autres/styleseed--ss-audit",
+      "description": "Audit screens for UX issues using Nielsen's heuristics and modern mobile UX best practices",
+      "hash": "9d7d13118f8c79b8be3701e2e209f36502113f45",
+      "tools": [
+        "Read",
+        "Grep",
+        "Glob"
+      ],
+      "source": "https://github.com/bitjaru/styleseed/tree/HEAD/engine/.claude/skills",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "vitrine-premium",
+        "saas-webapp"
+      ],
+      "resume_fr": "Moteur de jugement design : 74 règles anti-look-IA, score 0-100, STYLESEED.md anti-dérive (vitrine, SaaS).",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "Très proche de taste-skill + impeccable ; alternative à évaluer. (balayage écosystème du 2026-09-09)",
+      "pack": "autres",
+      "frontmatter": {
+        "argument-hint": "[file-path or screen-name]"
+      }
+    },
+    {
+      "id": "skill:autres/styleseed--ss-build",
+      "type": "skill",
+      "tier": "annexe",
+      "name": "ss-build",
+      "path": "annexe/skills/autres/styleseed--ss-build",
+      "description": "Build a screen with StyleSeed's composed design method — choose or compile an output grammar, apply a brand recipe plus domain/page/profile/lock constraints, then run the code and pixel gates before presenting.",
+      "hash": "21d1795513ece75f2db3dcee65f1ea8790cf8693",
+      "tools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Grep",
+        "Glob",
+        "Bash",
+        "WebFetch"
+      ],
+      "source": "https://github.com/bitjaru/styleseed/tree/HEAD/engine/.claude/skills",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "vitrine-premium",
+        "saas-webapp"
+      ],
+      "resume_fr": "Moteur de jugement design : 74 règles anti-look-IA, score 0-100, STYLESEED.md anti-dérive (vitrine, SaaS).",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "Très proche de taste-skill + impeccable ; alternative à évaluer. (balayage écosystème du 2026-09-09)",
+      "pack": "autres",
+      "frontmatter": {
+        "argument-hint": "[what to build]"
+      }
+    },
+    {
+      "id": "skill:autres/styleseed--ss-component",
+      "type": "skill",
+      "tier": "annexe",
+      "name": "ss-component",
+      "path": "annexe/skills/autres/styleseed--ss-component",
+      "description": "Generate a new UI component following the StyleSeed design conventions",
+      "hash": "d4322bc56ac99c568759bf03c4bcea3fb85ddff7",
+      "tools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Grep",
+        "Glob",
+        "Bash"
+      ],
+      "source": "https://github.com/bitjaru/styleseed/tree/HEAD/engine/.claude/skills",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "vitrine-premium",
+        "saas-webapp"
+      ],
+      "resume_fr": "Moteur de jugement design : 74 règles anti-look-IA, score 0-100, STYLESEED.md anti-dérive (vitrine, SaaS).",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "Très proche de taste-skill + impeccable ; alternative à évaluer. (balayage écosystème du 2026-09-09)",
+      "pack": "autres",
+      "frontmatter": {
+        "argument-hint": "[component-name] [description]"
+      }
+    },
+    {
+      "id": "skill:autres/styleseed--ss-copy",
+      "type": "skill",
+      "tier": "annexe",
+      "name": "ss-copy",
+      "path": "annexe/skills/autres/styleseed--ss-copy",
+      "description": "Generate UX microcopy (button labels, error messages, empty states, toasts) following a casual-but-polite voice and tone",
+      "hash": "d5a843853265e0f952bd258d0d0dcbb450b002a1",
+      "tools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Grep",
+        "Glob"
+      ],
+      "source": "https://github.com/bitjaru/styleseed/tree/HEAD/engine/.claude/skills",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "vitrine-premium",
+        "saas-webapp"
+      ],
+      "resume_fr": "Moteur de jugement design : 74 règles anti-look-IA, score 0-100, STYLESEED.md anti-dérive (vitrine, SaaS).",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "Très proche de taste-skill + impeccable ; alternative à évaluer. (balayage écosystème du 2026-09-09)",
+      "pack": "autres",
+      "frontmatter": {
+        "argument-hint": "[context] [description]"
+      }
+    },
+    {
+      "id": "skill:autres/styleseed--ss-dial",
+      "type": "skill",
+      "tier": "annexe",
+      "name": "ss-dial",
+      "path": "annexe/skills/autres/styleseed--ss-dial",
+      "description": "Turn ONE design axis up or down as a coordinated, deterministic transform — \"denser\", \"sharper corners\", \"more muted\", \"bolder\", \"flatter\", \"livelier\". Not a vibe the model reinterprets each time; a defined ramp that moves many tokens together, respects the guardrails (8px grid, a11y floors, single accent, nested-radius), updates the lock, and re-runs the gate. Use this when a human saying \"more X\" would otherwise get an inconsistent one-off.",
+      "hash": "070d7ae034b242f10773bd1e2759a8630497030d",
+      "tools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Grep",
+        "Glob",
+        "Bash"
+      ],
+      "source": "https://github.com/bitjaru/styleseed/tree/HEAD/engine/.claude/skills",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "vitrine-premium",
+        "saas-webapp"
+      ],
+      "resume_fr": "Moteur de jugement design : 74 règles anti-look-IA, score 0-100, STYLESEED.md anti-dérive (vitrine, SaaS).",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "Très proche de taste-skill + impeccable ; alternative à évaluer. (balayage écosystème du 2026-09-09)",
+      "pack": "autres",
+      "frontmatter": {
+        "argument-hint": "<axis> <direction>  — e.g. \"density denser\", \"radius sharper\", \"color more-muted\", \"weight bolder\""
+      }
+    },
+    {
+      "id": "skill:autres/styleseed--ss-feedback",
+      "type": "skill",
+      "tier": "annexe",
+      "name": "ss-feedback",
+      "path": "annexe/skills/autres/styleseed--ss-feedback",
+      "description": "Add appropriate user feedback states (loading, success, error, empty) to a component or page",
+      "hash": "2413cfefee6f578b3c1c37ceb61e7ebc4d49e32a",
+      "tools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Grep",
+        "Glob"
+      ],
+      "source": "https://github.com/bitjaru/styleseed/tree/HEAD/engine/.claude/skills",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "vitrine-premium",
+        "saas-webapp"
+      ],
+      "resume_fr": "Moteur de jugement design : 74 règles anti-look-IA, score 0-100, STYLESEED.md anti-dérive (vitrine, SaaS).",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "Très proche de taste-skill + impeccable ; alternative à évaluer. (balayage écosystème du 2026-09-09)",
+      "pack": "autres",
+      "frontmatter": {
+        "argument-hint": "[file-path]"
+      }
+    },
+    {
+      "id": "skill:autres/styleseed--ss-flow",
+      "type": "skill",
+      "tier": "annexe",
+      "name": "ss-flow",
+      "path": "annexe/skills/autres/styleseed--ss-flow",
+      "description": "Design user flows and navigation structure following proven UX patterns",
+      "hash": "960c7be801b45f26526fca91880b9ac411f64392",
+      "tools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Grep",
+        "Glob",
+        "Bash"
+      ],
+      "source": "https://github.com/bitjaru/styleseed/tree/HEAD/engine/.claude/skills",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "vitrine-premium",
+        "saas-webapp"
+      ],
+      "resume_fr": "Moteur de jugement design : 74 règles anti-look-IA, score 0-100, STYLESEED.md anti-dérive (vitrine, SaaS).",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "Très proche de taste-skill + impeccable ; alternative à évaluer. (balayage écosystème du 2026-09-09)",
+      "pack": "autres",
+      "frontmatter": {
+        "argument-hint": "[flow-name] [description]"
+      }
+    },
+    {
+      "id": "skill:autres/styleseed--ss-lint",
+      "type": "skill",
+      "tier": "annexe",
+      "name": "ss-lint",
+      "path": "annexe/skills/autres/styleseed--ss-lint",
+      "description": "Quick automated lint — detects common design system violations in seconds",
+      "hash": "928275c2c6d3927f6ab3f94dc63d5d7b93e6e5b9",
+      "tools": [
+        "Read",
+        "Grep",
+        "Glob",
+        "Bash"
+      ],
+      "source": "https://github.com/bitjaru/styleseed/tree/HEAD/engine/.claude/skills",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "vitrine-premium",
+        "saas-webapp"
+      ],
+      "resume_fr": "Moteur de jugement design : 74 règles anti-look-IA, score 0-100, STYLESEED.md anti-dérive (vitrine, SaaS).",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "Très proche de taste-skill + impeccable ; alternative à évaluer. (balayage écosystème du 2026-09-09)",
+      "pack": "autres",
+      "frontmatter": {
+        "argument-hint": "[file-path or directory]"
+      }
+    },
+    {
+      "id": "skill:autres/styleseed--ss-motion",
+      "type": "skill",
+      "tier": "annexe",
+      "name": "ss-motion",
+      "path": "annexe/skills/autres/styleseed--ss-motion",
+      "description": "Apply a named StyleSeed motion to a component — either one of the 5 personality seeds (Spring/Silk/Snap/Float/Pulse × entrance/exit/hover/press/layout) or a distinctive keyword move from the motion library (toggle-flip, toggle-curtain, reveal-blur, pop-in, shimmer, …). Translates vibe words into framer-motion code from one source of truth.",
+      "hash": "0c6a5847b7183433367e53284fef59142b50f7b9",
+      "tools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Grep",
+        "Glob",
+        "Bash"
+      ],
+      "source": "https://github.com/bitjaru/styleseed/tree/HEAD/engine/.claude/skills",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "vitrine-premium",
+        "saas-webapp"
+      ],
+      "resume_fr": "Moteur de jugement design : 74 règles anti-look-IA, score 0-100, STYLESEED.md anti-dérive (vitrine, SaaS).",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "Très proche de taste-skill + impeccable ; alternative à évaluer. (balayage écosystème du 2026-09-09)",
+      "pack": "autres",
+      "frontmatter": {
+        "argument-hint": "[vibe-seed-or-keyword] [context] [file-path]"
+      }
+    },
+    {
+      "id": "skill:autres/styleseed--ss-page",
+      "type": "skill",
+      "tier": "annexe",
+      "name": "ss-page",
+      "path": "annexe/skills/autres/styleseed--ss-page",
+      "description": "Scaffold a new product page or screen from the compiled StyleSeed output grammar, surface adapter, brand recipe, and project lock.",
+      "hash": "a9085450996ac7c0c6430c01749cf4acb7de11aa",
+      "tools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Grep",
+        "Glob",
+        "Bash"
+      ],
+      "source": "https://github.com/bitjaru/styleseed/tree/HEAD/engine/.claude/skills",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "vitrine-premium",
+        "saas-webapp"
+      ],
+      "resume_fr": "Moteur de jugement design : 74 règles anti-look-IA, score 0-100, STYLESEED.md anti-dérive (vitrine, SaaS).",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "Très proche de taste-skill + impeccable ; alternative à évaluer. (balayage écosystème du 2026-09-09)",
+      "pack": "autres",
+      "frontmatter": {
+        "argument-hint": "[page-name] [description]"
+      }
+    },
+    {
+      "id": "skill:autres/styleseed--ss-pattern",
+      "type": "skill",
+      "tier": "annexe",
+      "name": "ss-pattern",
+      "path": "annexe/skills/autres/styleseed--ss-pattern",
+      "description": "Generate a composed UI pattern from the active StyleSeed grammar and brand recipe using existing primitives.",
+      "hash": "753404ce6b70bafbb5cc70a1f17be7a396f0a6ed",
+      "tools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Grep",
+        "Glob",
+        "Bash"
+      ],
+      "source": "https://github.com/bitjaru/styleseed/tree/HEAD/engine/.claude/skills",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "vitrine-premium",
+        "saas-webapp"
+      ],
+      "resume_fr": "Moteur de jugement design : 74 règles anti-look-IA, score 0-100, STYLESEED.md anti-dérive (vitrine, SaaS).",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "Très proche de taste-skill + impeccable ; alternative à évaluer. (balayage écosystème du 2026-09-09)",
+      "pack": "autres",
+      "frontmatter": {
+        "argument-hint": "[pattern-type] [description]"
+      }
+    },
+    {
+      "id": "skill:autres/styleseed--ss-reference",
+      "type": "skill",
+      "tier": "annexe",
+      "name": "ss-reference",
+      "path": "annexe/skills/autres/styleseed--ss-reference",
+      "description": "Compile screenshots, URLs, Figma exports, or an existing UI into a project-local StyleSeed output grammar with evidence, tokens, confidence, anti-patterns, and a validation screen. Use when the user supplies a design reference that StyleSeed does not already model.",
+      "hash": "fcae96b276a8aacb965b9edb39090a0c0d4c484d",
+      "tools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Grep",
+        "Glob",
+        "Bash",
+        "WebFetch"
+      ],
+      "source": "https://github.com/bitjaru/styleseed/tree/HEAD/engine/.claude/skills",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "vitrine-premium",
+        "saas-webapp"
+      ],
+      "resume_fr": "Moteur de jugement design : 74 règles anti-look-IA, score 0-100, STYLESEED.md anti-dérive (vitrine, SaaS).",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "Très proche de taste-skill + impeccable ; alternative à évaluer. (balayage écosystème du 2026-09-09)",
+      "pack": "autres",
+      "frontmatter": {
+        "argument-hint": "[reference paths or URLs] [--name slug]"
+      }
+    },
+    {
+      "id": "skill:autres/styleseed--ss-resolve",
+      "type": "skill",
+      "tier": "annexe",
+      "name": "ss-resolve",
+      "path": "annexe/skills/autres/styleseed--ss-resolve",
+      "description": "Compile a small, deterministic StyleSeed rule bundle for one agent, output grammar, surface adapter, domain, page type, brand recipe, palette recipe, and optional profile. Use before setup or build, when project configuration changes, when updating StyleSeed, or to diagnose local installation, rule drift, and evidence health without changing files.",
+      "hash": "9f06374ee051a467dbdb776a42342c38a3d478ef",
+      "tools": [],
+      "source": "https://github.com/bitjaru/styleseed/tree/HEAD/engine/.claude/skills",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "vitrine-premium",
+        "saas-webapp"
+      ],
+      "resume_fr": "Moteur de jugement design : 74 règles anti-look-IA, score 0-100, STYLESEED.md anti-dérive (vitrine, SaaS).",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "Très proche de taste-skill + impeccable ; alternative à évaluer. (balayage écosystème du 2026-09-09)",
+      "pack": "autres"
+    },
+    {
+      "id": "skill:autres/styleseed--ss-restyle",
+      "type": "skill",
+      "tier": "annexe",
+      "name": "ss-restyle",
+      "path": "annexe/skills/autres/styleseed--ss-restyle",
+      "description": "Apply one optional StyleSeed aesthetic profile without changing the selected output grammar, product job, or core design judgment.",
+      "hash": "a1d8703ca7ee73e37f65d822455475f4169fe8d5",
+      "tools": [
+        "Read",
+        "Write",
+        "Edit",
+        "Grep",
+        "Glob",
+        "Bash"
+      ],
+      "source": "https://github.com/bitjaru/styleseed/tree/HEAD/engine/.claude/skills",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "vitrine-premium",
+        "saas-webapp"
+      ],
+      "resume_fr": "Moteur de jugement design : 74 règles anti-look-IA, score 0-100, STYLESEED.md anti-dérive (vitrine, SaaS).",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "Très proche de taste-skill + impeccable ; alternative à évaluer. (balayage écosystème du 2026-09-09)",
+      "pack": "autres",
+      "frontmatter": {
+        "argument-hint": "<profile> — swiss | editorial | technical | warm-dtc | minimal-mono | brutalist-lite | none"
+      }
     },
     {
       "id": "skill:autres/sufyanskills--capture-screenshots",
@@ -9845,6 +12024,32 @@
       "importe_le": "2026-09-09",
       "derniere_verif": null,
       "note": "MIT, Python stdlib, Markdown ; explore-ui, landing-page-prototype et capture-screenshots sont pertinents, mobbin-reference-sweep exige un abonnement Mobbin ; un seul commit, donc annexe.",
+      "pack": "autres"
+    },
+    {
+      "id": "skill:autres/superdesign-skill--superdesign",
+      "type": "skill",
+      "tier": "annexe",
+      "name": "superdesign",
+      "path": "annexe/skills/autres/superdesign-skill--superdesign",
+      "description": "Design or redesign frontend UI, presentations, and graphics on the Superdesign canvas with a choice of leading AI models. Use whenever the user wants to design a page, feature, flow, slide deck, or brand-new product; improve or reproduce existing UI; compare design results across top models; explore visual variants; set or extract a design system; build reusable components or multi-page flows; create presentations; or create posters and marketing graphics, even if they never say the word 'design tool'. Also supports generating supporting image or video assets when a design needs them.",
+      "hash": "ccc84f62b754c023d595110836f61035d51ddaf0",
+      "tools": [],
+      "source": "https://github.com/superdesigndev/superdesign-skill",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "vitrine-premium"
+      ],
+      "resume_fr": "Skill anti-slop UI concurrent de taste-skill et Impeccable, ajouté au marketplace officiel ; requiert un compte superdesign.dev, donc consultable seulement.",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "Trouvaille de la recherche Claude Code du 2026-09-09 (digest docs/veille/2026-09-09-claude-code.md).",
       "pack": "autres"
     },
     {

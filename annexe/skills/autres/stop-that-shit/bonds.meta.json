@@ -1,0 +1,17 @@
+{
+  "source": "https://github.com/lennney/stop-that-shit/tree/HEAD/skills/stop-that-shit",
+  "sourceType": "github",
+  "licence": "MIT",
+  "langue": "en",
+  "statut": "non-testé",
+  "runtime": "node",
+  "plateformes": [],
+  "tags": [],
+  "categories": [
+    "base"
+  ],
+  "resume_fr": "Bloque les checksums inutiles, le code défensif non demandé et la dérive de périmètre (base).",
+  "importe_le": "2026-09-09",
+  "derniere_verif": null,
+  "note": "Aligné sur PAS-IA code mais repose sur des hooks ; le skill seul est récupérable. (balayage écosystème du 2026-09-09)"
+}

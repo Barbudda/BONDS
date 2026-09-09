@@ -1,0 +1,23 @@
+{
+  "id": "5860b5c783049f5ea967f374edd2c812732af8ce",
+  "source": "recherche",
+  "kind": "skill",
+  "url": "https://github.com/mattpocock/skills/tree/main/skills/productivity/grill-me",
+  "title": "grill-me (Matt Pocock)",
+  "author": null,
+  "publishedAt": null,
+  "stars": 257571,
+  "score": 8,
+  "description": "Interroge l'utilisateur sur son plan jusqu'à résoudre toutes les branches de décision avant de coder (base).",
+  "raw": {
+    "origine": "balayage écosystème du 2026-09-09"
+  },
+  "collecteLe": "2026-09-09T14:45:42.713Z",
+  "statut": "admis",
+  "tierDemande": "core",
+  "tier": "annexe",
+  "destination": "annexe/skills/autres/mattpocock-grill-me",
+  "admisLe": "2026-09-09T14:45:44.699Z",
+  "decideLe": "2026-09-09T14:45:44.699Z",
+  "raison": "Correspond à la méthode « dialogue d'abord » d'Hugo, sans équivalent en core. (balayage écosystème du 2026-09-09)"
+}

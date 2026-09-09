@@ -1,0 +1,22 @@
+{
+  "id": "d53d2f42895708a123f27bb1048445549957e5fb",
+  "source": "recherche",
+  "kind": "mcp",
+  "url": "https://github.com/bobaba99/motionlint",
+  "title": "MotionLint",
+  "author": null,
+  "publishedAt": null,
+  "stars": 0,
+  "score": 8,
+  "description": "Treize contrôles déterministes des animations sur page live (durée, easing, prefers-reduced-motion) en CLI et MCP (vitrine).",
+  "raw": {
+    "origine": "balayage écosystème du 2026-09-09"
+  },
+  "collecteLe": "2026-09-09T14:45:42.713Z",
+  "statut": "admis",
+  "tier": "annexe",
+  "destination": "annexe/mcp/servers.json#motionlint",
+  "admisLe": "2026-09-09T14:46:05.303Z",
+  "decideLe": "2026-09-09T14:46:05.303Z",
+  "raison": "Complète motion-audit avec des mesures réelles ; v0.1, non testé. (balayage écosystème du 2026-09-09)"
+}

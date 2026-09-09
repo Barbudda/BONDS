@@ -22,6 +22,84 @@
         "resume_fr": "MCP officiel Postman (collections, spécifications, environnements, génération de client API) pour tester et documenter l'API d'une web app depuis la session, loadout saas-webapp.",
         "importe_le": "2026-09-09"
       }
+    },
+    "context-mode": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "context-mode"
+      ],
+      "bonds": {
+        "statut": "non-testé",
+        "note": "Licence ELv2 et recouvrement avec token-economy : à tester avant loadout. (balayage écosystème du 2026-09-09)",
+        "secret": [],
+        "categories": [
+          "base"
+        ],
+        "resume_fr": "MCP qui met en bac à sable les sorties d'outils et persiste la mémoire de session en SQLite (base).",
+        "importe_le": "2026-09-09"
+      }
+    },
+    "motionlint": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "motionlint",
+        "mcp"
+      ],
+      "bonds": {
+        "statut": "non-testé",
+        "note": "Complète motion-audit avec des mesures réelles ; v0.1, non testé. (balayage écosystème du 2026-09-09)",
+        "secret": [],
+        "categories": [
+          "vitrine-premium"
+        ],
+        "resume_fr": "Treize contrôles déterministes des animations sur page live (durée, easing, prefers-reduced-motion) en CLI et MCP (vitrine).",
+        "importe_le": "2026-09-09"
+      }
+    },
+    "figwright": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@figwright/mcp@latest"
+      ],
+      "bonds": {
+        "statut": "non-testé",
+        "note": "Alternative sans clé au MCP figma conditionnel ; plugin Figma à importer à la main. (balayage écosystème du 2026-09-09)",
+        "secret": [],
+        "categories": [
+          "vitrine-premium"
+        ],
+        "resume_fr": "MCP Figma bidirectionnel sans jeton ni siège Dev Mode, via un plugin Figma local (vitrine).",
+        "importe_le": "2026-09-09"
+      }
+    },
+    "supabase-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@supabase/mcp-server-supabase@latest",
+        "--read-only",
+        "--project-ref=${SUPABASE_PROJECT_REF}"
+      ],
+      "env": {
+        "SUPABASE_ACCESS_TOKEN": "${SUPABASE_ACCESS_TOKEN}",
+        "SUPABASE_PROJECT_REF": "${SUPABASE_PROJECT_REF}"
+      },
+      "bonds": {
+        "statut": "non-testé",
+        "note": "Absent du catalogue alors que le loadout saas-webapp repose sur Supabase ; npx pur, secret en variable. (balayage écosystème du 2026-09-09)",
+        "secret": [
+          "SUPABASE_ACCESS_TOKEN",
+          "SUPABASE_PROJECT_REF"
+        ],
+        "categories": [
+          "saas-webapp"
+        ],
+        "resume_fr": "MCP officiel Supabase (tables, migrations, SQL, docs, logs) en stdio npx avec jeton personnel gratuit (SaaS).",
+        "importe_le": "2026-09-09"
+      }
     }
   }
 }

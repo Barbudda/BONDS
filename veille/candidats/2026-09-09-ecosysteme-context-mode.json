@@ -1,0 +1,22 @@
+{
+  "id": "c4764ac37ccdddc8e7717cba92f01f19c175907a",
+  "source": "recherche",
+  "kind": "mcp",
+  "url": "https://github.com/mksglu/context-mode",
+  "title": "Context Mode",
+  "author": null,
+  "publishedAt": null,
+  "stars": 21621,
+  "score": 8,
+  "description": "MCP qui met en bac à sable les sorties d'outils et persiste la mémoire de session en SQLite (base).",
+  "raw": {
+    "origine": "balayage écosystème du 2026-09-09"
+  },
+  "collecteLe": "2026-09-09T14:45:42.713Z",
+  "statut": "admis",
+  "tier": "annexe",
+  "destination": "annexe/mcp/servers.json#context-mode",
+  "admisLe": "2026-09-09T14:45:44.701Z",
+  "decideLe": "2026-09-09T14:45:44.701Z",
+  "raison": "Licence ELv2 et recouvrement avec token-economy : à tester avant loadout. (balayage écosystème du 2026-09-09)"
+}

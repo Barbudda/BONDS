@@ -1,0 +1,23 @@
+{
+  "id": "a1784f519dae356b3ba6d2cee89c95122abe6340",
+  "source": "recherche",
+  "kind": "skill",
+  "url": "https://github.com/sanity-io/agent-toolkit/tree/main/skills/seo-aeo-best-practices",
+  "title": "SEO/AEO Best Practices (Sanity)",
+  "author": null,
+  "publishedAt": null,
+  "stars": 182,
+  "score": 8,
+  "description": "Métadonnées, Open Graph, sitemap, robots.txt, hreflang, JSON-LD et EEAT pour moteurs classiques et réponses IA (vitrine, SaaS).",
+  "raw": {
+    "origine": "balayage écosystème du 2026-09-09"
+  },
+  "collecteLe": "2026-09-09T14:45:42.713Z",
+  "statut": "admis",
+  "tierDemande": "core",
+  "tier": "annexe",
+  "destination": "annexe/skills/autres/sanity-seo-aeo-best-practices",
+  "admisLe": "2026-09-09T14:46:19.161Z",
+  "decideLe": "2026-09-09T14:46:19.161Z",
+  "raison": "Aucun skill SEO en core alors que le SEO est un besoin déclaré ; orienté implémentation. (balayage écosystème du 2026-09-09)"
+}

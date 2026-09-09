@@ -1,0 +1,22 @@
+{
+  "id": "b9eafdaf29b241a85df31c29af882e1a69851f3a",
+  "source": "recherche",
+  "kind": "plugin",
+  "url": "https://github.com/lennney/stop-that-shit",
+  "title": "Stop That Shit",
+  "author": null,
+  "publishedAt": null,
+  "stars": 1826,
+  "score": 8,
+  "description": "Bloque les checksums inutiles, le code défensif non demandé et la dérive de périmètre (base).",
+  "raw": {
+    "origine": "balayage écosystème du 2026-09-09"
+  },
+  "collecteLe": "2026-09-09T14:45:42.713Z",
+  "statut": "admis",
+  "tier": "annexe",
+  "destination": "annexe/skills/autres/stop-that-shit",
+  "admisLe": "2026-09-09T14:46:12.698Z",
+  "decideLe": "2026-09-09T14:46:12.698Z",
+  "raison": "Aligné sur PAS-IA code mais repose sur des hooks ; le skill seul est récupérable. (balayage écosystème du 2026-09-09)"
+}

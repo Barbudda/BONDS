@@ -1,0 +1,22 @@
+{
+  "id": "40d34ab83f014fffe5b0e559c1fba22706f9797a",
+  "source": "recherche",
+  "kind": "skill",
+  "url": "https://github.com/petergyang/no-ai-slop",
+  "title": "No AI Slop",
+  "author": null,
+  "publishedAt": null,
+  "stars": 7732,
+  "score": 8,
+  "description": "Supprime plus de 20 patrons d'écriture IA en préservant la voix de l'auteur (base).",
+  "raw": {
+    "origine": "balayage écosystème du 2026-09-09"
+  },
+  "collecteLe": "2026-09-09T14:45:42.713Z",
+  "statut": "admis",
+  "tier": "annexe",
+  "destination": "annexe/skills/autres/no-ai-slop",
+  "admisLe": "2026-09-09T14:45:45.654Z",
+  "decideLe": "2026-09-09T14:45:45.654Z",
+  "raison": "Doublon de hermes-humanizer ; sa liste de patrons peut enrichir audit.mjs. (balayage écosystème du 2026-09-09)"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "c0ad282d3a81749a62e17010ade68eb5bbd3f492",
+  "source": "recherche",
+  "kind": "skill",
+  "url": "https://github.com/AmazingAng/old-coder",
+  "title": "Old Coder",
+  "author": null,
+  "publishedAt": null,
+  "stars": 718,
+  "score": 8,
+  "description": "Développement « preuve d'abord » : SPEC approuvée, rouge-vert-refactor, rapport EVIDENCE (base, SaaS).",
+  "raw": {
+    "origine": "balayage écosystème du 2026-09-09"
+  },
+  "collecteLe": "2026-09-09T14:45:42.713Z",
+  "statut": "admis",
+  "tier": "annexe",
+  "destination": "annexe/skills/autres/old-coder",
+  "admisLe": "2026-09-09T14:46:23.522Z",
+  "decideLe": "2026-09-09T14:46:23.522Z",
+  "raison": "Variante de test-driven-development déjà en core. (balayage écosystème du 2026-09-09)"
+}

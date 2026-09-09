@@ -48,7 +48,8 @@ Sans argument, demande à Hugo laquelle il veut.
    `<!-- bonds:start -->` … `<!-- bonds:end -->`) et `bonds-lock.json`. Il n'écrase rien sans `--force`
    et ne supprime jamais.
 5. Après l'installation, rappelle que **les serveurs MCP ne sont chargés qu'au prochain démarrage de
-   session** et que les secrets `${VAR}` doivent exister dans l'environnement.
+   session**, que les secrets `${VAR}` doivent exister dans l'environnement, et que le `CLAUDE.md` écrit
+   n'est relu par Claude Code qu'après `/clear`, `/compact` ou un redémarrage de session.
 6. Si le loadout est `vitrine-premium` : propose une graine de `DESIGN.md` à partir d'un fichier de
    `.claude/design-md/` (lis l'index, propose 2-3 références proches du ton voulu, demande à Hugo) ; la
    direction se fait ensuite avec `taste-skill` en amont et Impeccable en aval.
@@ -138,6 +139,9 @@ Après chaque lot, demande si Hugo veut continuer. Ne clone jamais sans sa répo
 2. Lis `<BONDS>/bonds.manifest.json` : `compte.core` / `compte.annexe`, date de génération, et compte
    les candidats de veille `nouveau`. Compare les hashes du lock au manifeste et signale s'il y a des
    mises à jour (`update`).
+3. Conseille `/skill-doctor` (Claude Code ≥ 2.1.261) : il montre quels skills chargés ne servent jamais et
+   ce qu'ils coûtent en contexte. Propose de retirer du loadout ceux qui n'ont pas servi (le core vise
+   30-40 assets, pas plus).
 
 ## doctor
 

@@ -18,6 +18,7 @@ sources publiques, `veille/run.mjs` normalise, dédoublonne et dépose une fiche
 | `hn` | Hacker News (API Algolia `search_by_date`) sur « claude skill », « claude code », « mcp server », « agent skills », « design skill » | aucune | ~10 000 req/h | |
 | `npm` | Paquets récents par mot-clé (`mcp-server`, `claude-skill`, `agent-skill`, `claude-code`) | aucune | aucune | |
 | `rss` | Newsletters (The Rundown AI, TLDR via bridge) et chaînes YouTube (`FEEDS` dans `rss.mjs`, liste YouTube vide par défaut) | aucune | aucune | Format YouTube : `https://www.youtube.com/feeds/videos.xml?channel_id=…` |
+| `best-skills` | Classement quotidien `trending-7d.csv` de LinklyAI/best-skills (skills.sh + ClawHub + GitHub, CC BY 4.0) | aucune | aucune | Seules les entrées du top 100 à ≥ 200 installations/semaine jamais vues sont proposées |
 
 Écartées volontairement (décision ADR 0001, « sans clé, zéro euro ») : X/Twitter (API payante, Nitter
 fermé le 25 août 2026), Reddit (`.json` bloqué depuis mai 2026, OAuth requis), Bluesky (compte requis

@@ -31,6 +31,11 @@ export const REPOS = [
   { repo: "obra/superpowers", kind: "skill" },
   { repo: "affaan-m/ECC", kind: "skill" },
   { repo: "NousResearch/hermes-agent", kind: "agent" },
+  { repo: "GoogleChrome/modern-web-guidance", kind: "plugin" },
+  { repo: "mattpocock/skills", kind: "skill" },
+  { repo: "superdesigndev/superdesign-skill", kind: "skill" },
+  { repo: "blader/humanizer", kind: "skill" },
+  { repo: "anthropics/claude-plugins-official", kind: "plugin", commits: true },
 ];
 
 /** Sujets de commit sans intérêt pour la veille (fusions, maintenance, mise à jour de README). */

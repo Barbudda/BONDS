@@ -1,0 +1,22 @@
+{
+  "id": "4084656a8cc824991df04f026b7682b043e91f04",
+  "source": "recherche",
+  "kind": "mcp",
+  "url": "https://github.com/awdr74100/figwright",
+  "title": "Figwright",
+  "author": null,
+  "publishedAt": null,
+  "stars": 716,
+  "score": 8,
+  "description": "MCP Figma bidirectionnel sans jeton ni siège Dev Mode, via un plugin Figma local (vitrine).",
+  "raw": {
+    "origine": "balayage écosystème du 2026-09-09"
+  },
+  "collecteLe": "2026-09-09T14:45:42.713Z",
+  "statut": "admis",
+  "tier": "annexe",
+  "destination": "annexe/mcp/servers.json#figwright",
+  "admisLe": "2026-09-09T14:46:05.305Z",
+  "decideLe": "2026-09-09T14:46:05.305Z",
+  "raison": "Alternative sans clé au MCP figma conditionnel ; plugin Figma à importer à la main. (balayage écosystème du 2026-09-09)"
+}

@@ -1,0 +1,17 @@
+{
+  "source": "https://github.com/dmmulroy/anti-slop/tree/HEAD/skills/install-anti-slop",
+  "sourceType": "github",
+  "licence": "MIT",
+  "langue": "en",
+  "statut": "non-testé",
+  "runtime": "node",
+  "plateformes": [],
+  "tags": [],
+  "categories": [
+    "saas-webapp"
+  ],
+  "resume_fr": "Vingt règles Oxlint qui rejettent les patrons TypeScript typiques de l'IA (SaaS).",
+  "importe_le": "2026-09-09",
+  "derniere_verif": null,
+  "note": "Premier lint déterministe du critère pas-IA code ; dépend d'Oxlint. (balayage écosystème du 2026-09-09)"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "1d99f72ce4b17803560c87607a047bc783d7e591",
+  "source": "recherche",
+  "kind": "skill",
+  "url": "https://github.com/dmmulroy/anti-slop",
+  "title": "anti-slop (règles Oxlint)",
+  "author": null,
+  "publishedAt": null,
+  "stars": 4192,
+  "score": 8,
+  "description": "Vingt règles Oxlint qui rejettent les patrons TypeScript typiques de l'IA (SaaS).",
+  "raw": {
+    "origine": "balayage écosystème du 2026-09-09"
+  },
+  "collecteLe": "2026-09-09T14:45:42.713Z",
+  "statut": "admis",
+  "tier": "annexe",
+  "destination": "annexe/skills/autres/anti-slop",
+  "admisLe": "2026-09-09T14:46:10.606Z",
+  "decideLe": "2026-09-09T14:46:10.606Z",
+  "raison": "Premier lint déterministe du critère pas-IA code ; dépend d'Oxlint. (balayage écosystème du 2026-09-09)"
+}

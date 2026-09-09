@@ -38,6 +38,9 @@
 
 ## Méthode machine
 
+- **Lis un fichier avant de l'écraser** : les modèles récents peuvent réécrire un fichier jamais lu dans la
+  session ; relis-le d'abord, puis édite au plus juste.
+- Style de sortie **« Concise »** conseillé (`/config` → Output style) : résultats d'abord, sans narration.
 - **Petits lots séquentiels** : sur cette machine, les longues rafales d'appels d'outils en
   parallèle (surtout PowerShell) se télescopent et s'annulent. Faire, vérifier, continuer.
 - **Windows 11 + OneDrive** : pas de dépendance native (node-gyp casse), pas de symlink, chemins

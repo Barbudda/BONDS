@@ -38,6 +38,9 @@ tiennent, prends la moins attendue mais défendable, justifie-la en une phrase, 
 
 ## Méthode machine
 
+- **Lis un fichier avant de l'écraser** : les modèles récents peuvent réécrire un fichier jamais lu dans la
+  session ; relis-le d'abord, puis édite au plus juste.
+- Style de sortie **« Concise »** conseillé (`/config` → Output style) : résultats d'abord, sans narration.
 - **Petits lots séquentiels** : les rafales d'appels parallèles se télescopent sur cette machine.
 - **Windows 11 + OneDrive** : pas de dépendance native, pas de symlink, chemins entre guillemets.
   Préférer le Bash tool aux commandes PowerShell.

@@ -1,0 +1,32 @@
+{
+  "id": "7272db318468f4860b17c1675b2193d44cfa95d7",
+  "source": "recherche",
+  "kind": "skill",
+  "url": "https://github.com/greensock/gsap-skills",
+  "title": "GSAP Skills (GreenSock, officiel)",
+  "author": null,
+  "publishedAt": null,
+  "stars": 15087,
+  "score": 8,
+  "description": "Huit skills officiels GSAP (core, timeline, ScrollTrigger, SplitText, React useGSAP, performance) pour les vitrines animées.",
+  "raw": {
+    "origine": "balayage écosystème du 2026-09-09"
+  },
+  "collecteLe": "2026-09-09T14:45:42.713Z",
+  "statut": "admis",
+  "tierDemande": "core",
+  "tier": "annexe",
+  "destination": [
+    "annexe/skills/autres/gsap-skills--gsap-core",
+    "annexe/skills/autres/gsap-skills--gsap-frameworks",
+    "annexe/skills/autres/gsap-skills--gsap-performance",
+    "annexe/skills/autres/gsap-skills--gsap-plugins",
+    "annexe/skills/autres/gsap-skills--gsap-react",
+    "annexe/skills/autres/gsap-skills--gsap-scrolltrigger",
+    "annexe/skills/autres/gsap-skills--gsap-timeline",
+    "annexe/skills/autres/gsap-skills--gsap-utils"
+  ],
+  "admisLe": "2026-09-09T14:45:51.175Z",
+  "decideLe": "2026-09-09T14:45:51.175Z",
+  "raison": "GSAP est nommé dans le loadout vitrine-premium sans skill dédié ; source officielle. (balayage écosystème du 2026-09-09)"
+}

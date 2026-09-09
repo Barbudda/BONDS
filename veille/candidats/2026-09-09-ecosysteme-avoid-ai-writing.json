@@ -1,0 +1,22 @@
+{
+  "id": "a66ab760f90c772ab03c3be45704715ab29090e5",
+  "source": "recherche",
+  "kind": "skill",
+  "url": "https://github.com/conorbronsdon/avoid-ai-writing",
+  "title": "Avoid AI Writing",
+  "author": null,
+  "publishedAt": null,
+  "stars": 4247,
+  "score": 8,
+  "description": "Audit et réécriture des AI-isms en deux passes avec détecteur déterministe sans dépendance (base).",
+  "raw": {
+    "origine": "balayage écosystème du 2026-09-09"
+  },
+  "collecteLe": "2026-09-09T14:45:42.713Z",
+  "statut": "admis",
+  "tier": "annexe",
+  "destination": "annexe/skills/autres/avoid-ai-writing",
+  "admisLe": "2026-09-09T14:46:03.877Z",
+  "decideLe": "2026-09-09T14:46:03.877Z",
+  "raison": "Son détecteur Node est réutilisable par audit.mjs. (balayage écosystème du 2026-09-09)"
+}

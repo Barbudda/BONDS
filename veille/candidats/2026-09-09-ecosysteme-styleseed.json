@@ -1,0 +1,38 @@
+{
+  "id": "f067f63d29d0be5d4edf533912a16c79907451ea",
+  "source": "recherche",
+  "kind": "design",
+  "url": "https://github.com/bitjaru/styleseed",
+  "title": "StyleSeed",
+  "author": null,
+  "publishedAt": null,
+  "stars": 946,
+  "score": 8,
+  "description": "Moteur de jugement design : 74 règles anti-look-IA, score 0-100, STYLESEED.md anti-dérive (vitrine, SaaS).",
+  "raw": {
+    "origine": "balayage écosystème du 2026-09-09"
+  },
+  "collecteLe": "2026-09-09T14:45:42.713Z",
+  "statut": "admis",
+  "tier": "annexe",
+  "destination": [
+    "annexe/skills/autres/styleseed--ss-a11y",
+    "annexe/skills/autres/styleseed--ss-audit",
+    "annexe/skills/autres/styleseed--ss-build",
+    "annexe/skills/autres/styleseed--ss-component",
+    "annexe/skills/autres/styleseed--ss-copy",
+    "annexe/skills/autres/styleseed--ss-dial",
+    "annexe/skills/autres/styleseed--ss-feedback",
+    "annexe/skills/autres/styleseed--ss-flow",
+    "annexe/skills/autres/styleseed--ss-lint",
+    "annexe/skills/autres/styleseed--ss-motion",
+    "annexe/skills/autres/styleseed--ss-page",
+    "annexe/skills/autres/styleseed--ss-pattern",
+    "annexe/skills/autres/styleseed--ss-reference",
+    "annexe/skills/autres/styleseed--ss-resolve",
+    "annexe/skills/autres/styleseed--ss-restyle"
+  ],
+  "admisLe": "2026-09-09T14:46:55.245Z",
+  "decideLe": "2026-09-09T14:46:55.245Z",
+  "raison": "Très proche de taste-skill + impeccable ; alternative à évaluer. (balayage écosystème du 2026-09-09)"
+}

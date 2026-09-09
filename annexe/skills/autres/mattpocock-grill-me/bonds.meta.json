@@ -1,0 +1,17 @@
+{
+  "source": "https://github.com/mattpocock/skills/tree/HEAD/skills/productivity/grill-me",
+  "sourceType": "github",
+  "licence": "MIT",
+  "langue": "en",
+  "statut": "non-testé",
+  "runtime": "markdown",
+  "plateformes": [],
+  "tags": [],
+  "categories": [
+    "base"
+  ],
+  "resume_fr": "Interroge l'utilisateur sur son plan jusqu'à résoudre toutes les branches de décision avant de coder (base).",
+  "importe_le": "2026-09-09",
+  "derniere_verif": null,
+  "note": "Correspond à la méthode « dialogue d'abord » d'Hugo, sans équivalent en core. (balayage écosystème du 2026-09-09)"
+}

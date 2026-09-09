@@ -37,6 +37,9 @@
 
 ## Méthode machine
 
+- **Lis un fichier avant de l'écraser** : les modèles récents peuvent réécrire un fichier jamais lu dans la
+  session ; relis-le d'abord, puis édite au plus juste.
+- Style de sortie **« Concise »** conseillé (`/config` → Output style) : résultats d'abord, sans narration.
 - **Petits lots séquentiels** : les rafales d'appels parallèles se télescopent sur cette machine.
 - **Windows 11 + OneDrive** : pas de dépendance native, pas de symlink, chemins entre guillemets.
   Préférer le Bash tool aux commandes PowerShell.
@@ -94,6 +97,10 @@ Les 22 autres (AVERTISSEMENT) : skill `signaux-vibecodes` et `/bonds audit`.
 
 ## Règles backend
 
+- **Revue de code** : `/code-review` (alias `/review`, tourne en sous-agent d'arrière-plan) couvre la
+  revue du diff ; l'agent `code-reviewer` sert pour une relecture ciblée, pas en doublon. Le plugin officiel
+  `security-guidance` (`/plugin install security-guidance@claude-plugins-official`) est une option en plus
+  de `ecc-security-review`, jamais un preset BONDS.
 - `ecc-backend-patterns` pour la structure serveur ; `ecc-frontend-patterns` côté client.
 - **Revue sécurité avant merge** : `ecc-security-review` + agent `security-expert` sur tout ce
   qui touche auth, sessions, uploads, webhooks, paiements, permissions.

@@ -1,0 +1,25 @@
+{
+  "id": "5175b6a2b765750a6d5cc37ad8b4945c20190f28",
+  "source": "recherche",
+  "kind": "plugin",
+  "url": "https://github.com/GoogleChrome/modern-web-guidance",
+  "title": "GoogleChrome/modern-web-guidance",
+  "author": null,
+  "publishedAt": null,
+  "stars": 2159,
+  "score": 9,
+  "description": "Guides web modernes de l'équipe Chrome (View Transitions, container queries, subgrid, oklch, text-wrap, accessibilité) au format skill, économes en tokens ; utile au volet perf/a11y du loadout vitrine-premium.",
+  "raw": {
+    "origine": "recherche Claude Code du 2026-09-09"
+  },
+  "collecteLe": "2026-09-09T14:42:22.465Z",
+  "statut": "admis",
+  "tier": "annexe",
+  "destination": [
+    "annexe/skills/autres/modern-web-guidance--chrome-extensions",
+    "annexe/skills/autres/modern-web-guidance--modern-web-guidance"
+  ],
+  "admisLe": "2026-09-09T14:42:25.304Z",
+  "decideLe": "2026-09-09T14:42:25.304Z",
+  "raison": "Trouvaille de la recherche Claude Code du 2026-09-09 (digest docs/veille/2026-09-09-claude-code.md)."
+}

@@ -1,0 +1,22 @@
+{
+  "id": "db09b457282c5683f4708e1728050a1122c31af0",
+  "source": "recherche",
+  "kind": "skill",
+  "url": "https://github.com/blader/humanizer",
+  "title": "Humanizer (blader)",
+  "author": null,
+  "publishedAt": null,
+  "stars": 45814,
+  "score": 8,
+  "description": "Réécrit un texte produit par IA en supprimant 25 patrons de langage artificiel (loadout base).",
+  "raw": {
+    "origine": "balayage écosystème du 2026-09-09"
+  },
+  "collecteLe": "2026-09-09T14:45:42.713Z",
+  "statut": "admis",
+  "tier": "annexe",
+  "destination": "annexe/skills/autres/humanizer",
+  "admisLe": "2026-09-09T14:45:43.733Z",
+  "decideLe": "2026-09-09T14:45:43.733Z",
+  "raison": "Version de référence de hermes-humanizer, à comparer avant substitution. (balayage écosystème du 2026-09-09)"
+}

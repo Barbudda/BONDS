@@ -1,0 +1,17 @@
+{
+  "source": "https://github.com/NeoLabHQ/context-engineering-kit/tree/HEAD/antigravity/skills/apply-anthropic-skill-best-practices",
+  "sourceType": "github",
+  "licence": "GPL-3.0",
+  "langue": "en",
+  "statut": "non-testé",
+  "runtime": "markdown",
+  "plateformes": [],
+  "tags": [],
+  "categories": [
+    "base"
+  ],
+  "resume_fr": "Relecture d'un SKILL.md selon les bonnes pratiques Anthropic.",
+  "importe_le": "2026-09-09",
+  "derniere_verif": null,
+  "note": "Admission en annexe avec le bon sous-chemin (GPL-3.0 : jamais en core ni copié dans un projet client)."
+}

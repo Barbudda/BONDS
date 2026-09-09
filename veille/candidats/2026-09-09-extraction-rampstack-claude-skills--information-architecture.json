@@ -1,0 +1,22 @@
+{
+  "id": "d00f5b6a9658ada86a3ba9e1a14855d020871709",
+  "source": "recherche",
+  "kind": "skill",
+  "url": "https://github.com/rampstackco/claude-skills/tree/main/skills/information-architecture",
+  "title": "Rampstack — information-architecture",
+  "author": null,
+  "publishedAt": null,
+  "stars": null,
+  "score": 6,
+  "description": "Architecture de l'information : plan du site, navigation, nommage.",
+  "raw": {
+    "origine": "extraction ciblée du 2026-09-09"
+  },
+  "collecteLe": "2026-09-09T15:09:11.540Z",
+  "statut": "admis",
+  "tier": "annexe",
+  "destination": "annexe/skills/autres/rampstack-claude-skills--information-architecture",
+  "admisLe": "2026-09-09T15:09:40.870Z",
+  "decideLe": "2026-09-09T15:09:40.870Z",
+  "raison": "Extraction ciblée du 2026-09-09 (sous-skill laissé de côté par le plafond de 15)."
+}

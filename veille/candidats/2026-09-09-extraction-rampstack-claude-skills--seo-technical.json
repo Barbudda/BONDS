@@ -1,0 +1,22 @@
+{
+  "id": "7f81ff326d265b72dee1c109c55d09ef52145a38",
+  "source": "recherche",
+  "kind": "skill",
+  "url": "https://github.com/rampstackco/claude-skills/tree/main/skills/seo-technical",
+  "title": "Rampstack — seo-technical",
+  "author": null,
+  "publishedAt": null,
+  "stars": null,
+  "score": 6,
+  "description": "SEO technique : balises, sitemap, robots, performance, données structurées.",
+  "raw": {
+    "origine": "extraction ciblée du 2026-09-09"
+  },
+  "collecteLe": "2026-09-09T15:09:11.540Z",
+  "statut": "admis",
+  "tier": "annexe",
+  "destination": "annexe/skills/autres/rampstack-claude-skills--seo-technical",
+  "admisLe": "2026-09-09T15:09:27.756Z",
+  "decideLe": "2026-09-09T15:09:27.756Z",
+  "raison": "Extraction ciblée du 2026-09-09 (sous-skill laissé de côté par le plafond de 15)."
+}

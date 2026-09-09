@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "genere_le": "2026-09-09T14:55:24.603Z",
-  "bondsCommit": "b768dce2a1080eadfddfc9e56c7cfbdfb4072833",
+  "genere_le": "2026-09-09T15:09:58.288Z",
+  "bondsCommit": "734b12d49b898d18c779cd001203a4ee6b284056",
   "compte": {
     "core": 99,
-    "annexe": 733
+    "annexe": 754
   },
   "assets": [
     {
@@ -7310,6 +7310,110 @@
       "pack": "autres"
     },
     {
+      "id": "skill:autres/context-engineering-kit--agent-evaluation",
+      "type": "skill",
+      "tier": "annexe",
+      "name": "agent-evaluation",
+      "path": "annexe/skills/autres/context-engineering-kit--agent-evaluation",
+      "description": "Evaluate and improve Claude Code commands, skills, and agents. Use when testing prompt effectiveness, validating context engineering choices, or measuring improvement quality.",
+      "hash": "a7111b4aca562122bbdc5179fea720a5b9759f11",
+      "tools": [],
+      "source": "https://github.com/NeoLabHQ/context-engineering-kit/tree/HEAD/antigravity/skills/agent-evaluation",
+      "sourceType": "github",
+      "licence": "GPL-3.0",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "base"
+      ],
+      "resume_fr": "Évaluation d'un agent ou d'un skill sur des cas de test.",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "Admission en annexe avec le bon sous-chemin (GPL-3.0 : jamais en core ni copié dans un projet client).",
+      "pack": "autres"
+    },
+    {
+      "id": "skill:autres/context-engineering-kit--apply-anthropic-skill-best-practices",
+      "type": "skill",
+      "tier": "annexe",
+      "name": "apply-anthropic-skill-best-practices",
+      "path": "annexe/skills/autres/context-engineering-kit--apply-anthropic-skill-best-practices",
+      "description": "Comprehensive guide for skill development based on Anthropic's official best practices - use for complex skills requiring detailed structure",
+      "hash": "fabb0cdc666e8d311367360b5965e2eb4cc7487b",
+      "tools": [],
+      "source": "https://github.com/NeoLabHQ/context-engineering-kit/tree/HEAD/antigravity/skills/apply-anthropic-skill-best-practices",
+      "sourceType": "github",
+      "licence": "GPL-3.0",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "base"
+      ],
+      "resume_fr": "Relecture d'un SKILL.md selon les bonnes pratiques Anthropic.",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "Admission en annexe avec le bon sous-chemin (GPL-3.0 : jamais en core ni copié dans un projet client).",
+      "pack": "autres"
+    },
+    {
+      "id": "skill:autres/context-engineering-kit--brainstorm",
+      "type": "skill",
+      "tier": "annexe",
+      "name": "brainstorm",
+      "path": "annexe/skills/autres/context-engineering-kit--brainstorm",
+      "description": "Use when creating or developing, before writing code or implementation plans - refines rough ideas into fully-formed designs through collaborative questioning, alternative exploration, and incremental validation. Don't use during clear 'mechanical' processes",
+      "hash": "d95d4133e372aa8eea8aa5b1b620f94de440a606",
+      "tools": [],
+      "source": "https://github.com/NeoLabHQ/context-engineering-kit/tree/HEAD/antigravity/skills/brainstorm",
+      "sourceType": "github",
+      "licence": "GPL-3.0",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "base"
+      ],
+      "resume_fr": "Séance de brainstorm structurée avant de coder (variante GPL de brainstorming).",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "Admission en annexe avec le bon sous-chemin (GPL-3.0 : jamais en core ni copié dans un projet client).",
+      "pack": "autres"
+    },
+    {
+      "id": "skill:autres/context-engineering-kit--cause-and-effect",
+      "type": "skill",
+      "tier": "annexe",
+      "name": "cause-and-effect",
+      "path": "annexe/skills/autres/context-engineering-kit--cause-and-effect",
+      "description": "Systematic Fishbone analysis exploring problem causes across six categories",
+      "hash": "ab9367e704ce700ed7bab6a10d0de0593becdfc6",
+      "tools": [],
+      "source": "https://github.com/NeoLabHQ/context-engineering-kit/tree/HEAD/antigravity/skills/cause-and-effect",
+      "sourceType": "github",
+      "licence": "GPL-3.0",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "base"
+      ],
+      "resume_fr": "Analyse cause-effet d'un problème (diagramme d'Ishikawa) avant correction.",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "Admission en annexe avec le bon sous-chemin (GPL-3.0 : jamais en core ni copié dans un projet client).",
+      "pack": "autres"
+    },
+    {
       "id": "skill:autres/diagram-design",
       "type": "skill",
       "tier": "annexe",
@@ -9078,6 +9182,262 @@
       }
     },
     {
+      "id": "skill:autres/marketingskills--ai-seo",
+      "type": "skill",
+      "tier": "annexe",
+      "name": "ai-seo",
+      "path": "annexe/skills/autres/marketingskills--ai-seo",
+      "description": "When the user wants to optimize content for AI search engines, get cited by LLMs, or appear in AI-generated answers. Also use when the user mentions 'AI SEO,' 'AEO,' 'GEO,' 'LLMO,' 'answer engine optimization,' 'generative engine optimization,' 'LLM optimization,' 'AI Overviews,' 'optimize for ChatGPT,' 'optimize for Perplexity,' 'AI citations,' 'AI visibility,' 'zero-click search,' 'how do I show up in AI answers,' 'LLM mentions,' 'optimize for Claude/Gemini,' 'llms.txt,' 'llms-full.txt,' 'OKF,' 'Open Knowledge Format,' 'knowledge bundle,' 'agent-readable site,' 'agent readiness,' 'is my site agent-ready,' 'WebMCP,' 'do listicles still work for AI,' 'ChatGPT stopped citing comparison pages,' or 'AI citation format shift.' Use this whenever someone wants their content to be cited or surfaced by AI assistants and AI search engines. For traditional technical and on-page SEO audits, see seo-audit. For structured data implementation, see schema.",
+      "hash": "5ce626973cc67007eb9db55fb616c97e0a254016",
+      "tools": [],
+      "source": "https://github.com/coreyhaines31/marketingskills/tree/HEAD/skills/ai-seo",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "vitrine-premium",
+        "saas-webapp"
+      ],
+      "resume_fr": "Référencement dans les réponses IA (AEO/GEO) en complément du SEO classique.",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "Extraction ciblée du 2026-09-09 (sous-skill laissé de côté par le plafond de 15).",
+      "pack": "autres",
+      "frontmatter": {
+        "metadata": {
+          "version": "2.5.0"
+        }
+      }
+    },
+    {
+      "id": "skill:autres/marketingskills--copy-editing",
+      "type": "skill",
+      "tier": "annexe",
+      "name": "copy-editing",
+      "path": "annexe/skills/autres/marketingskills--copy-editing",
+      "description": "When the user wants to edit, review, or improve existing marketing copy, or refresh outdated content. Also use when the user mentions 'edit this copy,' 'review my copy,' 'copy feedback,' 'proofread,' 'polish this,' 'make this better,' 'copy sweep,' 'tighten this up,' 'this reads awkwardly,' 'clean up this text,' 'too wordy,' 'sharpen the messaging,' 'refresh this content,' 'update this page,' 'this content is outdated,' or 'content audit.' Use this when the user already has copy and wants it improved or refreshed rather than rewritten from scratch. For writing new copy, see copywriting.",
+      "hash": "af521d9f95e24c9b1d438d6b09587529b1121d92",
+      "tools": [],
+      "source": "https://github.com/coreyhaines31/marketingskills/tree/HEAD/skills/copy-editing",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "vitrine-premium",
+        "saas-webapp"
+      ],
+      "resume_fr": "Relecture et resserrage d'un texte marketing existant, sans jargon.",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "Extraction ciblée du 2026-09-09 (sous-skill laissé de côté par le plafond de 15).",
+      "pack": "autres",
+      "frontmatter": {
+        "metadata": {
+          "version": "2.0.0"
+        }
+      }
+    },
+    {
+      "id": "skill:autres/marketingskills--copywriting",
+      "type": "skill",
+      "tier": "annexe",
+      "name": "copywriting",
+      "path": "annexe/skills/autres/marketingskills--copywriting",
+      "description": "When the user wants to write, rewrite, or improve marketing copy for any page — including homepage, landing pages, pricing pages, feature pages, about pages, or product pages. Also use when the user says \"write copy for,\" \"improve this copy,\" \"rewrite this page,\" \"marketing copy,\" \"headline help,\" \"CTA copy,\" \"value proposition,\" \"tagline,\" \"subheadline,\" \"hero section copy,\" \"above the fold,\" \"this copy is weak,\" \"make this more compelling,\" or \"help me describe my product.\" Use this whenever someone is working on website text that needs to persuade or convert. For email copy, see emails. For popup copy, see popups. For editing existing copy, see copy-editing. For the offer underneath the copy (bonuses, guarantees, value framing), see offers.",
+      "hash": "8b9d809a507f358c2fc330271970abd1ab707b63",
+      "tools": [],
+      "source": "https://github.com/coreyhaines31/marketingskills/tree/HEAD/skills/copywriting",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "vitrine-premium",
+        "saas-webapp"
+      ],
+      "resume_fr": "Rédaction de pages marketing (titres, propositions de valeur, preuves) pour une vitrine.",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "Extraction ciblée du 2026-09-09 (sous-skill laissé de côté par le plafond de 15).",
+      "pack": "autres",
+      "frontmatter": {
+        "metadata": {
+          "version": "2.0.2"
+        }
+      }
+    },
+    {
+      "id": "skill:autres/marketingskills--cro",
+      "type": "skill",
+      "tier": "annexe",
+      "name": "cro",
+      "path": "annexe/skills/autres/marketingskills--cro",
+      "description": "When the user wants to optimize, improve, or increase conversions on any marketing page or form — including homepage, landing pages, pricing pages, feature pages, lead capture forms, or contact forms. Also use when the user says 'CRO,' 'conversion rate optimization,' 'this page isn't converting,' 'improve conversions,' 'why isn't this page working,' 'my landing page sucks,' 'form abandonment,' 'nobody's converting,' 'low conversion rate,' or 'this page needs work.' Use this even if the user just shares a URL and asks for feedback. For signup/registration flows, see signup. For post-signup activation, see onboarding. For popups/modals, see popups.",
+      "hash": "016a52fab3793b7162cf48a7eeb21e67c0254963",
+      "tools": [],
+      "source": "https://github.com/coreyhaines31/marketingskills/tree/HEAD/skills/cro",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "vitrine-premium",
+        "saas-webapp"
+      ],
+      "resume_fr": "Optimisation du taux de conversion d'une page : hiérarchie, friction, preuve sociale.",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "Extraction ciblée du 2026-09-09 (sous-skill laissé de côté par le plafond de 15).",
+      "pack": "autres",
+      "frontmatter": {
+        "metadata": {
+          "version": "2.0.0"
+        }
+      }
+    },
+    {
+      "id": "skill:autres/marketingskills--customer-research",
+      "type": "skill",
+      "tier": "annexe",
+      "name": "customer-research",
+      "path": "annexe/skills/autres/marketingskills--customer-research",
+      "description": "When the user wants to conduct, analyze, or synthesize customer research. Use when the user mentions \"customer research,\" \"ICP research,\" \"talk to customers,\" \"analyze transcripts,\" \"customer interviews,\" \"survey analysis,\" \"support ticket analysis,\" \"voice of customer,\" \"VOC,\" \"build personas,\" \"customer personas,\" \"jobs to be done,\" \"JTBD,\" \"what do customers say,\" \"what are customers struggling with,\" \"Reddit mining,\" \"G2 reviews,\" \"review mining,\" \"digital watering holes,\" \"community research,\" \"forum research,\" \"competitor reviews,\" \"customer sentiment,\" \"PMF survey,\" \"product/market fit survey,\" \"customer interview questions,\" \"interview outreach,\" \"Sales Safari,\" or \"find out why customers churn/convert/buy.\" Use for analyzing existing research assets, mining online sources, AND running primary research (interviews and surveys). For writing copy informed by research, see copywriting. For acting on research to improve pages, see cro.",
+      "hash": "371c4e3d2ba6f89b5a54ab07ab2bfe53562a66ab",
+      "tools": [],
+      "source": "https://github.com/coreyhaines31/marketingskills/tree/HEAD/skills/customer-research",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "vitrine-premium",
+        "saas-webapp"
+      ],
+      "resume_fr": "Recherche client : entretiens, verbatims, jobs-to-be-done pour nourrir le texte.",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "Extraction ciblée du 2026-09-09 (sous-skill laissé de côté par le plafond de 15).",
+      "pack": "autres",
+      "frontmatter": {
+        "metadata": {
+          "version": "2.0.2"
+        }
+      }
+    },
+    {
+      "id": "skill:autres/marketingskills--launch",
+      "type": "skill",
+      "tier": "annexe",
+      "name": "launch",
+      "path": "annexe/skills/autres/marketingskills--launch",
+      "description": "When the user wants to plan a product launch, feature announcement, or release strategy. Also use when the user mentions 'launch,' 'Product Hunt,' 'feature release,' 'announcement,' 'go-to-market,' 'beta launch,' 'early access,' 'waitlist,' 'product update,' 'how do I launch this,' 'launch checklist,' 'GTM plan,' or 'we're about to ship.' Use this whenever someone is preparing to release something publicly. For ongoing marketing after launch, see marketing-ideas. For the offer being launched (bonuses, guarantees, scarcity, naming), see offers.",
+      "hash": "42f40522da099acc3b42b560d1c1e53b2bbc46fd",
+      "tools": [],
+      "source": "https://github.com/coreyhaines31/marketingskills/tree/HEAD/skills/launch",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "vitrine-premium",
+        "saas-webapp"
+      ],
+      "resume_fr": "Plan de lancement d'un produit ou d'un site.",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "Extraction ciblée du 2026-09-09 (sous-skill laissé de côté par le plafond de 15).",
+      "pack": "autres",
+      "frontmatter": {
+        "metadata": {
+          "version": "2.0.2"
+        }
+      }
+    },
+    {
+      "id": "skill:autres/marketingskills--onboarding",
+      "type": "skill",
+      "tier": "annexe",
+      "name": "onboarding",
+      "path": "annexe/skills/autres/marketingskills--onboarding",
+      "description": "When the user wants to optimize post-signup onboarding, user activation, first-run experience, or time-to-value. Also use when the user mentions \"onboarding flow,\" \"activation rate,\" \"user activation,\" \"first-run experience,\" \"empty states,\" \"onboarding checklist,\" \"aha moment,\" \"new user experience,\" \"users aren't activating,\" \"nobody completes setup,\" \"low activation rate,\" \"users sign up but don't use the product,\" \"time to value,\" or \"first session experience.\" Use this whenever users are signing up but not sticking around. For signup/registration optimization, see signup. For ongoing email sequences, see emails.",
+      "hash": "275a3da88987d44141d629227a1fd558c3b34bd3",
+      "tools": [],
+      "source": "https://github.com/coreyhaines31/marketingskills/tree/HEAD/skills/onboarding",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "vitrine-premium",
+        "saas-webapp"
+      ],
+      "resume_fr": "Parcours d'activation d'un nouvel utilisateur (SaaS).",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "Extraction ciblée du 2026-09-09 (sous-skill laissé de côté par le plafond de 15).",
+      "pack": "autres",
+      "frontmatter": {
+        "metadata": {
+          "version": "2.0.1"
+        }
+      }
+    },
+    {
+      "id": "skill:autres/marketingskills--pricing",
+      "type": "skill",
+      "tier": "annexe",
+      "name": "pricing",
+      "path": "annexe/skills/autres/marketingskills--pricing",
+      "description": "When the user wants help with pricing decisions, packaging, or monetization strategy. Also use when the user mentions 'pricing,' 'pricing tiers,' 'freemium,' 'free trial,' 'packaging,' 'price increase,' 'value metric,' 'Van Westendorp,' 'willingness to pay,' 'monetization,' 'how much should I charge,' 'my pricing is wrong,' 'pricing page,' 'annual vs monthly,' 'per seat pricing,' 'should I offer a free plan,' 'pricing page teardown,' 'pricing page audit,' 'is my pricing page AI-readable,' or 'can AI read my pricing.' Use this whenever someone is figuring out what to charge, how to structure their plans, or wants to audit a pricing page (for humans and for the AI agents that shortlist tools). For in-app upgrade screens, see paywalls. For offer construction (bonuses, guarantees, value framing, naming) on services/courses/coaching/high-ticket B2B, see offers.",
+      "hash": "a0e2ae149ccd98f6907a29f8509869b8987711e5",
+      "tools": [],
+      "source": "https://github.com/coreyhaines31/marketingskills/tree/HEAD/skills/pricing",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "vitrine-premium",
+        "saas-webapp"
+      ],
+      "resume_fr": "Structure et présentation d'une grille tarifaire crédible (SaaS).",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "Extraction ciblée du 2026-09-09 (sous-skill laissé de côté par le plafond de 15).",
+      "pack": "autres",
+      "frontmatter": {
+        "metadata": {
+          "version": "2.1.1"
+        }
+      }
+    },
+    {
       "id": "skill:autres/matt-pocock-skills--ask-matt",
       "type": "skill",
       "tier": "annexe",
@@ -10740,6 +11100,262 @@
       }
     },
     {
+      "id": "skill:autres/rampstack-claude-skills--creative-direction",
+      "type": "skill",
+      "tier": "annexe",
+      "name": "creative-direction",
+      "path": "annexe/skills/autres/rampstack-claude-skills--creative-direction",
+      "description": "Walk the user through four directional axes (tone register, aesthetic philosophy, audience relationship, sensory ambition) and produce a structured aesthetic brief that downstream content, copy, design, and art-direction skills consume as required input. The aesthetic depth layer, distinct from `creative-brief` (operational kickoff: scope, audience, deliverables, constraints). Use when a project needs aesthetic coherence across many small decisions and the user has only a vague feeling, or when multiple downstream aesthetic-producing skills need a shared brief. Triggers on creative direction, aesthetic direction, set the aesthetic, define the visual direction, what's the vibe, what's the tone, the four axes. Does NOT fire for a general kickoff brief (use `creative-brief`), tactical single-piece work, already-documented direction, purely functional output, or locked production-stage work.",
+      "hash": "fd00eea7201b92eac6906ebe3f1360173e8fe30d",
+      "tools": [],
+      "source": "https://github.com/rampstackco/claude-skills/tree/HEAD/skills/creative-direction",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "vitrine-premium",
+        "saas-webapp"
+      ],
+      "resume_fr": "Direction créative d'un site : intention, références, cohérence visuelle.",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "Extraction ciblée du 2026-09-09 (sous-skill laissé de côté par le plafond de 15).",
+      "pack": "autres",
+      "frontmatter": {
+        "category": "strategy-and-discovery",
+        "catalog_summary": "Four-axis aesthetic brief (tone, aesthetic, audience, sensory ambition) for cross-skill coherence",
+        "display_order": 3
+      }
+    },
+    {
+      "id": "skill:autres/rampstack-claude-skills--design-standards",
+      "type": "skill",
+      "tier": "annexe",
+      "name": "design-standards",
+      "path": "annexe/skills/autres/rampstack-claude-skills--design-standards",
+      "description": "Apply production-grade design standards when building or reviewing pages, components, or UI. Use this skill whenever the user asks to build a page, design a component, lay out a section, review the UI, fix the layout, or check design quality. Triggers on build a page, create a component, design a section, hero, card, CTA, layout, review the UI, fix the design, design system, design tokens, spacing, typography scale, button standards, mobile design. Also triggers for any production design decision where contrast, accessibility, spacing, or visual hierarchy matters.",
+      "hash": "1efe0a3eccc5e7ccf3363f90e7c95277059f0ed2",
+      "tools": [],
+      "source": "https://github.com/rampstackco/claude-skills/tree/HEAD/skills/design-standards",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "vitrine-premium",
+        "saas-webapp"
+      ],
+      "resume_fr": "Standards de design à respecter sur toutes les pages (tokens, espacements, états).",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "Extraction ciblée du 2026-09-09 (sous-skill laissé de côté par le plafond de 15).",
+      "pack": "autres",
+      "frontmatter": {
+        "category": "design",
+        "catalog_summary": "Production-grade page and component design standards",
+        "display_order": 2
+      }
+    },
+    {
+      "id": "skill:autres/rampstack-claude-skills--form-strategy",
+      "type": "skill",
+      "tier": "annexe",
+      "name": "form-strategy",
+      "path": "annexe/skills/autres/rampstack-claude-skills--form-strategy",
+      "description": "Design forms that convert, validate well, resist spam, and integrate cleanly with downstream systems. Use this skill when designing or auditing any form (contact, signup, checkout, multi-step, embedded), planning validation logic, fighting spam, choosing form tooling, or improving form conversion. Triggers on form design, form validation, form conversion, multi-step form, form spam, captcha, honeypot, form abandonment, signup form, contact form. Also triggers when form completion rates are low or spam is overwhelming.",
+      "hash": "e2f25dae3025d36dccd0c3b21081745bbce2f44b",
+      "tools": [],
+      "source": "https://github.com/rampstackco/claude-skills/tree/HEAD/skills/form-strategy",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "vitrine-premium",
+        "saas-webapp"
+      ],
+      "resume_fr": "Stratégie de formulaires : champs, validation, friction minimale.",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "Extraction ciblée du 2026-09-09 (sous-skill laissé de côté par le plafond de 15).",
+      "pack": "autres",
+      "frontmatter": {
+        "category": "cross-cutting",
+        "catalog_summary": "Form design, validation patterns, spam prevention, conversion tuning",
+        "display_order": 1
+      }
+    },
+    {
+      "id": "skill:autres/rampstack-claude-skills--information-architecture",
+      "type": "skill",
+      "tier": "annexe",
+      "name": "information-architecture",
+      "path": "annexe/skills/autres/rampstack-claude-skills--information-architecture",
+      "description": "Design the structure of a website or product including sitemap, navigation, URL structure, content types, taxonomy, and labeling. Use this skill whenever the user asks to plan a sitemap, design navigation, structure URLs, define content types, build taxonomies, design site search, or organize content at the system level. Triggers on sitemap, site structure, navigation, IA, information architecture, URL structure, content types, taxonomy, categorization, breadcrumbs, hub pages, faceted navigation, site search, labeling. Also triggers when content is being created without a structural plan, or when an existing site's structure is being audited or restructured.",
+      "hash": "90b303846cc6b4945b62a75fe2f3f2cec0019580",
+      "tools": [],
+      "source": "https://github.com/rampstackco/claude-skills/tree/HEAD/skills/information-architecture",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "vitrine-premium",
+        "saas-webapp"
+      ],
+      "resume_fr": "Architecture de l'information : plan du site, navigation, nommage.",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "Extraction ciblée du 2026-09-09 (sous-skill laissé de côté par le plafond de 15).",
+      "pack": "autres",
+      "frontmatter": {
+        "category": "strategy-and-discovery",
+        "catalog_summary": "Sitemap, navigation, URL structure, content types, taxonomy",
+        "display_order": 4
+      }
+    },
+    {
+      "id": "skill:autres/rampstack-claude-skills--landing-page-copy",
+      "type": "skill",
+      "tier": "annexe",
+      "name": "landing-page-copy",
+      "path": "annexe/skills/autres/rampstack-claude-skills--landing-page-copy",
+      "description": "Write landing page copy with attention to the hero, value proposition, social proof, objection handling, and conversion-focused CTAs. Use this skill whenever the user wants to write a landing page, sales page, hero section, or any conversion-focused web copy. Triggers on landing page, sales page, hero copy, value proposition, headline, subheadline, hero section, CTA copy, conversion copy, opt-in page, squeeze page. Also triggers when the user has a marketing campaign or product launch needing dedicated conversion copy. Use `cro-optimization` instead when the page already exists and the ask is to lift its conversion rate through testing rather than to write the copy.",
+      "hash": "1abc8f1ab8554dc85f6ff7cc3b88797cfc5f4942",
+      "tools": [],
+      "source": "https://github.com/rampstackco/claude-skills/tree/HEAD/skills/landing-page-copy",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "vitrine-premium",
+        "saas-webapp"
+      ],
+      "resume_fr": "Texte de landing page structuré par sections, avec preuves et appels à l'action.",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "Extraction ciblée du 2026-09-09 (sous-skill laissé de côté par le plafond de 15).",
+      "pack": "autres",
+      "frontmatter": {
+        "category": "content",
+        "catalog_summary": "Landing pages, sales pages, hero-to-CTA flow",
+        "display_order": 4
+      }
+    },
+    {
+      "id": "skill:autres/rampstack-claude-skills--onboarding-wizard-design",
+      "type": "skill",
+      "tier": "annexe",
+      "name": "onboarding-wizard-design",
+      "path": "annexe/skills/autres/rampstack-claude-skills--onboarding-wizard-design",
+      "description": "Designing first-run product onboarding wizards that get users to the ah-ha moment without overwhelming them. Step architecture, progressive disclosure, escape hatches, completion incentives, drop-off measurement. Honest about tutorial-overload (dump everything upfront), skip-friendly-empty (skipped onboarding leads to abandoned product), and earned-progressive-disclosure (right things at the right moments) patterns. Triggers on onboarding wizard, product onboarding, first-run experience, signup flow, activation flow, FRX, time-to-value, ah-ha moment design. Also triggers when activation rates are low, when users skip onboarding and never return, when onboarding flows are being scoped for the first time, or when audience research shows users not finding key features.",
+      "hash": "74cca1387b0073a12c0710b2233a15e37d7466f1",
+      "tools": [],
+      "source": "https://github.com/rampstackco/claude-skills/tree/HEAD/skills/onboarding-wizard-design",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "vitrine-premium",
+        "saas-webapp"
+      ],
+      "resume_fr": "Conception d'un assistant d'onboarding pas à pas (SaaS).",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "Extraction ciblée du 2026-09-09 (sous-skill laissé de côté par le plafond de 15).",
+      "pack": "autres",
+      "frontmatter": {
+        "category": "growth-tooling",
+        "catalog_summary": "Designing first-run product onboarding wizards. Distinguishes tutorial-overload (dump everything upfront) from skip-friendly-empty (skipped onboarding leads to abandoned product) from earned-progressive-disclosure (right things at the right moments)",
+        "display_order": 7
+      }
+    },
+    {
+      "id": "skill:autres/rampstack-claude-skills--performance-optimization",
+      "type": "skill",
+      "tier": "annexe",
+      "name": "performance-optimization",
+      "path": "annexe/skills/autres/rampstack-claude-skills--performance-optimization",
+      "description": "Diagnose and fix web performance issues including Core Web Vitals (LCP, INP, CLS), bundle size, asset optimization, render performance, and runtime efficiency. Use this skill whenever the user wants to improve page speed, fix Core Web Vitals, optimize assets, reduce bundle size, debug slow renders, or systematically improve a site's performance. Triggers on performance, page speed, Core Web Vitals, LCP, INP, CLS, FID, TTFB, bundle size, code splitting, image optimization, lazy loading, render blocking, slow page, performance audit, Lighthouse score. Also triggers when traffic or conversion is dropping due to perceived slowness.",
+      "hash": "290b4baea2d541333889ed482e9676b7e21499c6",
+      "tools": [],
+      "source": "https://github.com/rampstackco/claude-skills/tree/HEAD/skills/performance-optimization",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "vitrine-premium",
+        "saas-webapp"
+      ],
+      "resume_fr": "Optimisation des performances web (Core Web Vitals, images, scripts).",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "Extraction ciblée du 2026-09-09 (sous-skill laissé de côté par le plafond de 15).",
+      "pack": "autres",
+      "frontmatter": {
+        "category": "development",
+        "catalog_summary": "Core Web Vitals, asset optimization, render performance",
+        "display_order": 4
+      }
+    },
+    {
+      "id": "skill:autres/rampstack-claude-skills--seo-technical",
+      "type": "skill",
+      "tier": "annexe",
+      "name": "seo-technical",
+      "path": "annexe/skills/autres/rampstack-claude-skills--seo-technical",
+      "description": "Run a comprehensive technical SEO audit covering crawlability, indexability, rendering, site architecture, structured data, page experience, security, and internationalization. Use this skill whenever the user asks about technical SEO, crawl issues, indexing problems, sitemaps, robots.txt, canonical tags, schema markup, page speed, Core Web Vitals, hreflang, redirects, or site-wide search performance. Triggers on technical SEO, site audit, crawlability, indexability, sitemap, robots.txt, canonical, redirect chain, schema, JSON-LD, Core Web Vitals, page speed, hreflang, mobile usability, HTTPS, security headers, render-blocking, JavaScript SEO. Also triggers when a site has indexing problems, traffic drops, or migration concerns, even if 'technical SEO' is not said explicitly.",
+      "hash": "5bb1e74f75d909afb5b6688e50e6f0bf0d4bb6b4",
+      "tools": [],
+      "source": "https://github.com/rampstackco/claude-skills/tree/HEAD/skills/seo-technical",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "vitrine-premium",
+        "saas-webapp"
+      ],
+      "resume_fr": "SEO technique : balises, sitemap, robots, performance, données structurées.",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "Extraction ciblée du 2026-09-09 (sous-skill laissé de côté par le plafond de 15).",
+      "pack": "autres",
+      "frontmatter": {
+        "category": "seo-foundation",
+        "catalog_summary": "Crawlability, indexability, rendering, schema, page experience",
+        "display_order": 2
+      }
+    },
+    {
       "id": "skill:autres/reimagine-it--reimagine-it",
       "type": "skill",
       "tier": "annexe",
@@ -10900,6 +11516,37 @@
           "devsecops",
           "claude-code"
         ]
+      }
+    },
+    {
+      "id": "skill:autres/seo-landing",
+      "type": "skill",
+      "tier": "annexe",
+      "name": "seo-landing",
+      "path": "annexe/skills/autres/seo-landing",
+      "description": "Generates fast, SEO-optimized static HTML landing pages targeting 100/100 PageSpeed (LCP < 2.5s, INP < 100ms, CLS < 0.1), full schema.org JSON-LD, AVIF images, critical CSS, zero external dependencies. Use when: user asks to create/build/generate a landing page, one-pager, or static site with focus on SEO, speed, or PageSpeed; asks for an SEO-friendly page from a brief/ТЗ; or asks to audit/fix a landing against a performance checklist.",
+      "hash": "ceb19f2c64b714a743822cd75510fcc157cdb7f7",
+      "tools": [],
+      "source": "https://github.com/aleksandr-alhoff/seo-landing",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "vitrine-premium"
+      ],
+      "resume_fr": "SEO technique de landing page visant 100/100 PageSpeed : Core Web Vitals, sémantique, Schema.org, AVIF (vitrine).",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "Admission en annexe avec le bon sous-chemin (SKILL.md à la racine).",
+      "pack": "autres",
+      "frontmatter": {
+        "metadata": {
+          "argument-hint": "[topic/domain or brief]"
+        }
       }
     },
     {

@@ -183,6 +183,19 @@ function controleCompatibilite(manifest) {
   else ok("compatibilité", "aucun asset core incompatible");
 }
 
+/** Claude Code tronque description + when_to_use à 1 536 caractères dans le listing des skills (doc du 2026-09). */
+const MAX_DESCRIPTION = 1536;
+
+function controleDescriptions(manifest) {
+  if (!manifest) return;
+  const longs = manifest.assets
+    .filter((a) => a.tier === "core" && ["skill", "cli", "agent"].includes(a.type))
+    .map((a) => ({ id: a.id, n: `${a.description ?? ""}${a.when_to_use ?? ""}`.length }))
+    .filter((x) => x.n > MAX_DESCRIPTION);
+  if (longs.length) avert("descriptions", `${longs.length} asset(s) core dont la description dépasse ${MAX_DESCRIPTION} caractères (tronquée par Claude Code : mettre le cas d'usage en premier)`, longs.map((x) => `${x.id} : ${x.n} caractères`));
+  else ok("descriptions", `aucune description core au-dessus de ${MAX_DESCRIPTION} caractères`);
+}
+
 // ---------------------------------------------------------------------------------------------
 // d. Loadouts
 // ---------------------------------------------------------------------------------------------
@@ -373,6 +386,7 @@ function main() {
   const manifest = controleManifeste();
   controleSecrets();
   controleCompatibilite(manifest);
+  controleDescriptions(manifest);
   controleLoadouts(manifest);
   controleRuntimes();
   controleTache();

@@ -1,0 +1,22 @@
+{
+  "id": "b56a2cb5d1af9af3623b2591bd2c148bcab92d0a",
+  "source": "recherche",
+  "kind": "skill",
+  "url": "https://github.com/rampstackco/claude-skills/tree/main/skills/onboarding-wizard-design",
+  "title": "Rampstack — onboarding-wizard-design",
+  "author": null,
+  "publishedAt": null,
+  "stars": null,
+  "score": 6,
+  "description": "Conception d'un assistant d'onboarding pas à pas (SaaS).",
+  "raw": {
+    "origine": "extraction ciblée du 2026-09-09"
+  },
+  "collecteLe": "2026-09-09T15:09:11.540Z",
+  "statut": "admis",
+  "tier": "annexe",
+  "destination": "annexe/skills/autres/rampstack-claude-skills--onboarding-wizard-design",
+  "admisLe": "2026-09-09T15:09:44.010Z",
+  "decideLe": "2026-09-09T15:09:44.010Z",
+  "raison": "Extraction ciblée du 2026-09-09 (sous-skill laissé de côté par le plafond de 15)."
+}

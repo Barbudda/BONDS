@@ -137,9 +137,12 @@ export function verifierSignaux(r, proj, fichiers, lireTexte) {
 
     // Ligne par ligne.
     const lignes = text.split("\n");
+    let enBlocCode = false; // blocs ``` d'un Markdown : code ou texte cité, pas de la copie
     for (let i = 0; i < lignes.length; i++) {
       const l = lignes[i];
       const num = i + 1;
+      if (prose && /^\s*(```|~~~)/.test(l)) { enBlocCode = !enBlocCode; continue; }
+      if (prose && enBlocCode) continue;
       const contexte = lignes.slice(Math.max(0, i - 40), i).join("\n");
       const hero = /\bhero\b|<header\b|<section\b/i.test(contexte + l);
 

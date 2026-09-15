@@ -122,7 +122,10 @@ function verifierTexte(r, file, text, ext) {
       return [t, motif(t)];
     }),
   ];
+  let enBlocCode = false; // les blocs ``` d'un Markdown citent du code ou un texte tiers : pas de la copie
   lignes.forEach((ligne, i) => {
+    if (prose && /^\s*(```|~~~)/.test(ligne)) { enBlocCode = !enBlocCode; return; }
+    if (prose && enBlocCode) return;
     for (const [t, re] of motifsPlaceholders) if (re.test(ligne)) r.bloquant("Texte de remplissage", file, i + 1, `« ${t} » : ${ligne.trim().slice(0, 80)}`);
     if (!prose && !composant) return;
     for (const [t, re] of motifsAi) {

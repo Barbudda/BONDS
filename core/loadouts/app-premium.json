@@ -1,0 +1,64 @@
+{
+  "$comment": "Application web premium et immersive (dashboard, parcours client, admin) : la direction artistique et l'animation d'un site vitrine, le squelette d'une app (états, données, sécurité), sans SEO ni 3D lourde par défaut. Hérite de base. Choisi explicitement avec --loadout=app-premium ; la détection le propose quand le projet Next a des routes d'app (dashboard, login, admin).",
+  "id": "app-premium",
+  "nom": "Application premium immersive",
+  "description_fr": "Web app mobile-first au rendu premium et immersif : direction artistique en amont (taste-skill, frontend-design, DESIGN.md), craft React et animation maîtrisée (Emil Kowalski, GSAP, motion), états designés, Impeccable en aval, preuve par captures et Lighthouse.",
+  "herite": "base",
+  "detect": {
+    "deps_any": ["next", "react"],
+    "files_any": ["src/app/dashboard", "app/dashboard", "src/app/login", "app/login", "src/app/admin", "app/admin", "src/app/(app)", "app/(app)"],
+    "kinds_any": ["frontend"],
+    "priorite": 0
+  },
+  "skills": [
+    "taste-skill",
+    "impeccable",
+    "signaux-vibecodes",
+    "frontend-design",
+    "react-design-craft",
+    "ui-ux-pro-max",
+    "sheleg-design",
+    "creative-direction",
+    "luxury-design-system",
+    "interaction-lab",
+    "image-transformation-lab",
+    "motion-audit",
+    "visual-performance-optimizer",
+    "emil-animate",
+    "emil-review-animations",
+    "emil-animation-vocabulary",
+    "gsap-core",
+    "gsap-react",
+    "gsap-scrolltrigger",
+    "gsap-performance",
+    "scroll-craft",
+    "immersive-landing-page",
+    "webgl-hero",
+    "threejs-r3f-scene",
+    "img2threejs",
+    "ecc-frontend-patterns",
+    "ecc-backend-patterns",
+    "ecc-security-review",
+    "playwright-cli"
+  ],
+  "agents": [
+    "design-craft-expert",
+    "creative-director",
+    "motion-designer",
+    "interaction-designer",
+    "visual-qa"
+  ],
+  "mcp": [
+    "playwright",
+    "chrome-devtools",
+    "prodcheck"
+  ],
+  "design_md": true,
+  "template": "CLAUDE.app-premium.md",
+  "notes_fr": [
+    "Agents optionnels hors plafond : frontend-architect (routing, data layer, monorepo) et qa-test-expert (tests de parcours). Les demander explicitement à /bonds equip ; ils remplacent alors les derniers de la liste.",
+    "figma n'est pas dans ce loadout : sans FIGMA_API_KEY le serveur échouerait au démarrage de session ; l'ajouter à la main dans .mcp.json si une maquette Figma existe.",
+    "webgl-hero, threejs-r3f-scene et img2threejs sont là pour un moment immersif (écran d'accueil, transition), pas pour le dashboard lui-même : une app reste rapide sur mobile.",
+    "Le core est un réservoir (décision du 2026-09-09) : après l'équipement, `/skill-doctor` montre les skills jamais invoqués ; retirer du projet ceux qui ne servent pas."
+  ]
+}

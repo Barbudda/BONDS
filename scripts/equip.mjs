@@ -19,7 +19,7 @@ import { pathToFileURL } from "node:url";
 import { spawnSync } from "node:child_process";
 import { createInterface } from "node:readline";
 import { P } from "./lib/paths.mjs";
-import { readJson, writeJson, readText, writeText, listFiles, isFile, ensureDir, SKIP_DIRS } from "./lib/fs.mjs";
+import { readJson, writeJson, readText, writeText, listFiles, listDirs, isFile, ensureDir, SKIP_DIRS } from "./lib/fs.mjs";
 import { sha1, hashFile } from "./lib/hash.mjs";
 import { log, parseArgs } from "./lib/log.mjs";
 
@@ -50,6 +50,18 @@ export function analyze(projectPath) {
     let pkg = {};
     try { pkg = readJson(join(path, "package.json")); } catch { /* package.json illisible : on continue */ }
     deps = { ...(pkg.dependencies ?? {}), ...(pkg.devDependencies ?? {}) };
+    if (pkg.workspaces) kinds.add("monorepo");
+    // Monorepo : les dépendances vivent dans apps/* et packages/* ; on les agrège un cran plus bas
+    // (le package.json racine d'un monorepo est souvent vide, ce qui masquerait toute la stack).
+    for (const dossier of ["apps", "packages"]) {
+      if (!has(dossier)) continue;
+      kinds.add("monorepo");
+      for (const sous of listDirs(join(path, dossier))) {
+        const pj = join(path, dossier, sous, "package.json");
+        if (!existsSync(pj)) continue;
+        try { const p = readJson(pj); deps = { ...deps, ...(p.dependencies ?? {}), ...(p.devDependencies ?? {}) }; markers.push(`${dossier}/${sous}`); } catch { /* ignoré */ }
+      }
+    }
     const dep = (n) => n in deps;
     if (dep("next")) { kinds.add("next"); kinds.add("frontend"); }
     if (dep("react") || dep("react-dom")) { kinds.add("react"); kinds.add("frontend"); }
@@ -59,7 +71,6 @@ export function analyze(projectPath) {
     if (dep("@tauri-apps/api") || dep("@tauri-apps/cli")) { kinds.add("tauri"); kinds.add("desktop"); }
     if (dep("electron")) { kinds.add("desktop"); }
     if (dep("express") || dep("fastify") || dep("koa") || dep("hono") || dep("@nestjs/core")) { kinds.add("backend"); kinds.add("api"); }
-    if (pkg.workspaces) kinds.add("monorepo");
   }
   if (has("Cargo.toml")) { markers.push("Cargo.toml"); kinds.add("rust"); }
   if (has("src-tauri") || has("src-tauri/Cargo.toml")) { markers.push("src-tauri"); kinds.add("tauri"); kinds.add("desktop"); kinds.add("rust"); }

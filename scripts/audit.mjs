@@ -38,6 +38,8 @@ const MAX_AFFICHES = 25; // constats affichés par catégorie avant « +N autres
 const IGNORER_DIRS = new Set([
   "node_modules", ".git", ".next", "dist", "build", "out", "coverage", ".turbo", ".cache", ".vercel",
   ".playwright-cli", "__pycache__", ".venv", "venv", ".claude", "target", ".svelte-kit", ".astro", ".nuxt", ".output",
+  // Outillage d'agents installé dans le projet : ce n'est pas le produit qu'on audite.
+  ".claude-flow", ".swarm", ".hive-mind", ".ruflo", ".agents", ".cursor", ".github", "src-tauri",
 ]);
 const IGNORER_FICHIERS = new Set([
   "package-lock.json", "pnpm-lock.yaml", "yarn.lock", "bun.lockb", "bonds-lock.json",

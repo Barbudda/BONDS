@@ -1,0 +1,42 @@
+{
+  "id": "91fec9dbed40881bbd7463330363db290422a9c7",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/baberarjumand/technical-resume-generator_agent-skill",
+  "title": "baberarjumand/technical-resume-generator_agent-skill",
+  "author": "baberarjumand",
+  "publishedAt": "2026-09-11T10:46:23.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent skill: Generate one-page ATS-safe tech resumes from career files",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai",
+      "ai-agent",
+      "ai-tools",
+      "ats",
+      "claude",
+      "claude-code",
+      "claude-skills",
+      "cursor",
+      "cursor-ai",
+      "resume",
+      "resume-analysis",
+      "resume-analyzer",
+      "resume-builder",
+      "resume-creator",
+      "resume-generator",
+      "resume-parser",
+      "skills-sh"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-11T12:53:30Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

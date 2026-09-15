@@ -1,0 +1,43 @@
+{
+  "id": "46d2adaf754d2750d610dd18198bb388c8cfb7b7",
+  "source": "npm",
+  "kind": "mcp",
+  "url": "https://www.npmjs.com/package/semiotic",
+  "title": "semiotic",
+  "author": "GitHub Actions",
+  "publishedAt": "2026-09-11T05:05:36.365Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Verified generative visualization for React and agents, with deterministic chart validation, repair, rendering evidence, and MCP.",
+  "raw": {
+    "version": "3.10.0",
+    "repository": "https://github.com/nteract/semiotic",
+    "homepage": "https://github.com/nteract/semiotic#readme",
+    "license": "Apache-2.0",
+    "keywords": [
+      "mcp",
+      "model-context-protocol",
+      "mcp-server",
+      "data-visualization",
+      "charts",
+      "react",
+      "d3",
+      "canvas",
+      "svg",
+      "streaming",
+      "network-graph",
+      "ai",
+      "llm",
+      "claude",
+      "copilot",
+      "geographic",
+      "choropleth",
+      "sankey",
+      "force-directed"
+    ],
+    "downloadsWeekly": 4159,
+    "keyword": "mcp-server"
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

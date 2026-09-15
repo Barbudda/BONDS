@@ -1,0 +1,32 @@
+{
+  "id": "0b4449ee17e2bf5a21ee15f130b25097cae86775",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/gostanos/smallprint-action",
+  "title": "gostanos/smallprint-action",
+  "author": "gostanos",
+  "publishedAt": "2026-09-14T05:16:13.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Small Print: the GitHub Action that fails a build when the small print your agents read moved, and the MCP server that reads the public record. smallprint.dev",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "claude-code",
+      "github-actions",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "supply-chain-security"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-14T05:54:25Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-14T07:15:58.117Z",
+  "statut": "nouveau"
+}

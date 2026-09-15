@@ -1,0 +1,30 @@
+{
+  "id": "cd24749b862fa356ddda5d5daf393777fc2aec1a",
+  "source": "npm",
+  "kind": "skill",
+  "url": "https://www.npmjs.com/package/scroll-flyover",
+  "title": "scroll-flyover",
+  "author": "jalonsc66",
+  "publishedAt": "2026-09-10T22:08:35.026Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Claude Code skill + Three.js/WebGL engine for cinematic, scroll-driven fly-through landing pages — no AI image/video generation, zero per-build cost.",
+  "raw": {
+    "version": "1.7.0",
+    "repository": "https://github.com/jasc66/scroll-flyover",
+    "homepage": "https://github.com/jasc66/scroll-flyover#readme",
+    "license": "MIT",
+    "keywords": [
+      "claude-code",
+      "claude-skill",
+      "threejs",
+      "webgl",
+      "scrollytelling",
+      "3d"
+    ],
+    "downloadsWeekly": 550,
+    "keyword": "claude-skill"
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

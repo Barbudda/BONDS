@@ -1,0 +1,31 @@
+{
+  "id": "4273bb6b31c2205f0d6b5c023cb809c8838c691c",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/saranya-sallagundla/resume-builder-skill",
+  "title": "saranya-sallagundla/resume-builder-skill",
+  "author": "saranya-sallagundla",
+  "publishedAt": "2026-09-11T10:41:09.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "An open-source Claude skill that builds ATS-optimized resumes with a 100-point scoring rubric, candidate-type playbooks, and a strict no-fabrication rule.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "ats",
+      "claude-skills",
+      "devops",
+      "github-actions",
+      "kubernetes",
+      "resume",
+      "terraform"
+    ],
+    "language": "HTML",
+    "license": "MIT",
+    "pushed_at": "2026-09-12T03:16:20Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

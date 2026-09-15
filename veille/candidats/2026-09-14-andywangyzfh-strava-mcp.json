@@ -1,0 +1,28 @@
+{
+  "id": "a8339058deccc32c4ec8998c99589f89b1236430",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/andywangyzfh/strava-mcp",
+  "title": "andywangyzfh/strava-mcp",
+  "author": "andywangyzfh",
+  "publishedAt": "2026-09-14T00:45:06.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Read-only MCP server for personal Strava cardio data using the official API",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "fitness",
+      "mcp-server",
+      "model-context-protocol",
+      "strava"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-14T00:45:09Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-14T07:15:58.117Z",
+  "statut": "nouveau"
+}

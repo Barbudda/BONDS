@@ -1,0 +1,32 @@
+{
+  "id": "5894c395eeadcf7cc64ada9b8d0c229af5d6c999",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/arvelvale/openplane",
+  "title": "arvelvale/openplane",
+  "author": "arvelvale",
+  "publishedAt": "2026-09-14T04:29:43.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "A local-first cockpit for your AI coding agents: Claude Code & Kimi Code sessions, tokens and disk usage in one window.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "ai-agents",
+      "claude-code",
+      "developer-tools",
+      "kimi-code",
+      "local-first",
+      "rust",
+      "tauri",
+      "token-usage"
+    ],
+    "language": "Rust",
+    "license": "MIT",
+    "pushed_at": "2026-09-14T05:33:30Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-14T07:15:58.117Z",
+  "statut": "nouveau"
+}

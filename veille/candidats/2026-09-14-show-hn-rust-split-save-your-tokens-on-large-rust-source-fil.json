@@ -1,0 +1,21 @@
+{
+  "id": "a9fdaa08e08ab8a4e90148eea95fbe23835e5533",
+  "source": "hn",
+  "kind": "inconnu",
+  "url": "https://news.ycombinator.com/item?id=49671509",
+  "title": "Show HN: Rust-split – save your tokens on large Rust source files",
+  "author": "owebeeone",
+  "publishedAt": "2026-09-12T12:10:15.000Z",
+  "stars": 5,
+  "score": 2,
+  "description": "A common failure mode for AI SW development is that agents tend to build large \"God\" files. This is bad on your token burn. A) because the larger your source file the more churn the LLM takes to find and emit edits, which are more likely to fail, and B) the real kicker - the agent's process is to mo",
+  "raw": {
+    "objectID": "49671509",
+    "hnUrl": "https://news.ycombinator.com/item?id=49671509",
+    "points": 5,
+    "num_comments": 2,
+    "query": "agent skills"
+  },
+  "collecteLe": "2026-09-14T07:15:58.117Z",
+  "statut": "nouveau"
+}

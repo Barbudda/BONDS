@@ -1,0 +1,26 @@
+{
+  "id": "9567d63bfe13e62df5ac8cb01e26c87dfa96de51",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/just-done/just-domain-mcp",
+  "title": "Just Domain (ai.justdomain/just-domain)",
+  "author": "ai.justdomain",
+  "publishedAt": "2026-09-09T19:21:36.924Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Search domain availability and pricing, and check if a domain can transfer in, from chat.",
+  "raw": {
+    "name": "ai.justdomain/just-domain",
+    "version": "0.5.1",
+    "repository": "https://github.com/just-done/just-domain-mcp",
+    "websiteUrl": "https://justdomain.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-09T19:21:36.924877Z"
+  },
+  "collecteLe": "2026-09-10T07:00:04.344Z",
+  "statut": "nouveau"
+}

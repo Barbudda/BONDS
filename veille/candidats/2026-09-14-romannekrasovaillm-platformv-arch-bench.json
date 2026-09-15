@@ -1,0 +1,38 @@
+{
+  "id": "62aaa9af0eb4f3f9bde54d2219541abdf8b32160",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/romannekrasovaillm/platformv-arch-bench",
+  "title": "romannekrasovaillm/platformv-arch-bench",
+  "author": "romannekrasovaillm",
+  "publishedAt": "2026-09-13T12:09:23.000Z",
+  "stars": 0,
+  "score": -2,
+  "description": "Бенчмарк архитектурных задач Platform V: роль харнесса и формата Spine против универсальных кодовых харнессов (748 прогонов, 24 задачи, LLM-судья, RU/EN)",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "agent-harness",
+      "ai-agents",
+      "benchmark",
+      "claude-code",
+      "deepseek",
+      "enterprise-architecture",
+      "glm",
+      "kimi",
+      "llm-agents",
+      "llm-benchmark",
+      "llm-evaluation",
+      "platform-v",
+      "sbertech",
+      "solution-architecture"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-14T04:45:27Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-14T07:15:58.117Z",
+  "statut": "nouveau"
+}

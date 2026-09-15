@@ -1,0 +1,35 @@
+{
+  "id": "f7ae14f9136cf1c7a426f09ca142edafcebee04b",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/alphaparkinc/genpark-agentic-workflow-state-checkpoint-skill",
+  "title": "alphaparkinc/genpark-agentic-workflow-state-checkpoint-skill",
+  "author": "alphaparkinc",
+  "publishedAt": "2026-09-14T04:32:28.000Z",
+  "stars": 7,
+  "score": 4,
+  "description": "Stateful workflow checkpoint manager calculating state hashes and rollback points",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agent",
+      "compliance",
+      "hybrid-search",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "python",
+      "rerank-fusion",
+      "state-machine",
+      "zero-dependency"
+    ],
+    "language": "Python",
+    "license": null,
+    "pushed_at": "2026-09-14T04:32:45Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-14T07:15:58.117Z",
+  "statut": "nouveau"
+}

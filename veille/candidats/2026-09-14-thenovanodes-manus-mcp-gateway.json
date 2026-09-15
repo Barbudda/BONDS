@@ -1,0 +1,31 @@
+{
+  "id": "bdde3ef1e0f9bbc8ea71159521893167989dc457",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/TheNovaNodes/manus-mcp-gateway",
+  "title": "TheNovaNodes/manus-mcp-gateway",
+  "author": "TheNovaNodes",
+  "publishedAt": "2026-09-13T14:16:13.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Production Pure Go Model Context Protocol (MCP) server for Manus AI v2 with Credit-Aware Capacity Pool",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "golang",
+      "manus",
+      "manus-ai",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol"
+    ],
+    "language": "Go",
+    "license": "MIT",
+    "pushed_at": "2026-09-14T06:25:55Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-14T07:15:58.117Z",
+  "statut": "nouveau"
+}

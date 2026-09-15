@@ -1,0 +1,26 @@
+{
+  "id": "daa24f0dd3379817ac9e35478491ce192b028999",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://edge-agents.ai/agents/mcp",
+  "title": "ai.edge-agents/intelligence",
+  "author": "ai.edge-agents",
+  "publishedAt": "2026-09-13T21:48:22.507Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Macro, market and decision intelligence over x402. Gaps are unavailable rather than estimated.",
+  "raw": {
+    "name": "ai.edge-agents/intelligence",
+    "version": "1.7.1",
+    "repository": null,
+    "websiteUrl": "https://edge-agents.ai/agents/mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-13T21:48:22.507578Z"
+  },
+  "collecteLe": "2026-09-14T07:15:58.117Z",
+  "statut": "nouveau"
+}

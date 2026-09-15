@@ -1,0 +1,34 @@
+{
+  "id": "a0fceb698a68c7dd8aff62680c0661670b219a25",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/feverZHONG/liya-sillytavern-cards",
+  "title": "feverZHONG/liya-sillytavern-cards",
+  "author": "feverZHONG",
+  "publishedAt": "2026-09-13T10:08:11.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "莉娅的酒馆写卡方法 —— 把角色资料写成 SillyTavern 角色卡（V2 格式 / PList+Ali:Chat 写法 / 机制清单 / 三个 Python 工具 / 从资料到成品卡的完整实例）。中文。",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-roleplay",
+      "character-card",
+      "character-card-v2",
+      "chinese",
+      "claude-skills",
+      "liya",
+      "prompt-engineering",
+      "sillytavern",
+      "skill"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-13T10:11:51Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-14T07:15:58.117Z",
+  "statut": "nouveau"
+}

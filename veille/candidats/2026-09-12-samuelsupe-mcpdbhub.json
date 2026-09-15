@@ -1,0 +1,34 @@
+{
+  "id": "54f695f539319ef6ea29cbe915af234543e7839f",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/SamuelSupe/mcpdbhub",
+  "title": "SamuelSupe/mcpdbhub",
+  "author": "SamuelSupe",
+  "publishedAt": "2026-09-11T09:52:06.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Read-only MCP database hub in Go: 18 databases, shared business ontologies, source mappings, verified query templates, OAuth and OTLP audit logs.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "database",
+      "golang",
+      "mcp",
+      "mcp-server",
+      "oauth2",
+      "ontology",
+      "read-only",
+      "self-hosted",
+      "semantic-layer"
+    ],
+    "language": "Go",
+    "license": null,
+    "pushed_at": "2026-09-12T02:48:21Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

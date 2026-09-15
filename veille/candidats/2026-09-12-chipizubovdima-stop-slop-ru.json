@@ -1,0 +1,28 @@
+{
+  "id": "58293ad8461f114503181aaa90244a60a601b125",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/chipizubovdima/stop-slop-ru",
+  "title": "chipizubovdima/stop-slop-ru",
+  "author": "chipizubovdima",
+  "publishedAt": "2026-09-11T12:50:27.000Z",
+  "stars": 1,
+  "score": 2,
+  "description": "Русская версия скилла stop-slop для Claude: убирает канцелярит, вводные обороты и другие признаки машинного текста",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "claude",
+      "claude-skills",
+      "russian",
+      "writing"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-09-11T12:50:37Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

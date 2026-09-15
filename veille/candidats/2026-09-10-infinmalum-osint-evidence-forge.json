@@ -1,0 +1,32 @@
+{
+  "id": "738fa094642e01fffa9627222baecf55158ec92d",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/infinmalum/osint-evidence-forge",
+  "title": "infinmalum/osint-evidence-forge",
+  "author": "infinmalum",
+  "publishedAt": "2026-09-10T02:05:04.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Epistemic hygiene skill for AI agents doing open-source investigations",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "evidence-analysis",
+      "geolocation",
+      "hermes-agent",
+      "media-forensics",
+      "open-source-intelligence",
+      "osint"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-09-10T02:28:01Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-10T07:00:04.344Z",
+  "statut": "nouveau"
+}

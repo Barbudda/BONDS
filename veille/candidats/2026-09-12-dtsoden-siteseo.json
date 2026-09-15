@@ -1,0 +1,34 @@
+{
+  "id": "bb6eb816a08110bfb2ea7e1abac6350141c0e334",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/dtsoden/siteseo",
+  "title": "dtsoden/siteseo",
+  "author": "dtsoden",
+  "publishedAt": "2026-09-11T17:27:16.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Search and AI search readiness auditing for sites you own. Local build or live URL, evidence behind every finding, two scores that are never blended, and a free offline pre-deploy gate. Claude Code plugin.",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "agent-skills",
+      "ai-search",
+      "claude-code",
+      "claude-plugin",
+      "core-web-vitals",
+      "robots-txt",
+      "search-console",
+      "seo",
+      "structured-data",
+      "technical-seo"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-11T19:42:50Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

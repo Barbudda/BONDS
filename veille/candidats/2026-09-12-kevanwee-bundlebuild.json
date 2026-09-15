@@ -1,0 +1,34 @@
+{
+  "id": "6aba6f9117e9741a5d2525e08e59f6afabfda2e7",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/kevanwee/bundlebuild",
+  "title": "kevanwee/bundlebuild",
+  "author": "kevanwee",
+  "publishedAt": "2026-09-12T02:45:06.000Z",
+  "stars": 1,
+  "score": 2,
+  "description": "Court bundles from a YAML index: pre-flight the inputs, merge PDFs, stamp continuous page numbers, generate a hyperlinked index and PDF bookmarks. Library, CLI and MCP server.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "court-bundle",
+      "law",
+      "legal",
+      "legaltech",
+      "litigation",
+      "mcp",
+      "mcp-server",
+      "pdf",
+      "python",
+      "singapore"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-12T02:46:46Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

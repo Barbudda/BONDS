@@ -1,0 +1,26 @@
+{
+  "id": "a757c2e0a3cb9e964cdd8df4edf0de5252066a12",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/ProductNowAI/productnow-mcp",
+  "title": "ProductNow (ai.productnow/productnow)",
+  "author": "ai.productnow",
+  "publishedAt": "2026-09-09T22:08:13.867Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Connect AI agents to ProductNow's context engine to search, create, review, and act.",
+  "raw": {
+    "name": "ai.productnow/productnow",
+    "version": "1.0.1",
+    "repository": "https://github.com/ProductNowAI/productnow-mcp",
+    "websiteUrl": "https://productnow.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-09T22:08:13.867695Z"
+  },
+  "collecteLe": "2026-09-10T07:00:04.344Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "57522f491ca52f066a3a76c6324ba7e591f418f7",
+  "source": "atom-feeds",
+  "kind": "plugin",
+  "url": "https://github.com/anthropics/claude-plugins-official/commit/0b2f3e30a9c6f6e5ed7ca72408ffb957103174ca",
+  "title": "anthropics/claude-plugins-official — security-guidance: resolve repository from command and edited paths (…",
+  "author": "OctavianGuzu",
+  "publishedAt": "2026-09-09T13:41:46.000Z",
+  "stars": 0,
+  "score": 6,
+  "description": "security-guidance: resolve repository from command and edited paths (2.0.7 → 2.0.8) - Adds repository resolution from `git -C <dir>` / `cd <dir>` in the hook command, from the commit SHA, and from edited file paths when the hook cwd is not a git repository. - Adds PostToolUse matchers for `git",
+  "raw": {
+    "repo": "anthropics/claude-plugins-official",
+    "feed": "commits",
+    "feedUrl": "https://github.com/anthropics/claude-plugins-official/commits.atom",
+    "entryId": "tag:github.com,2008:Grit::Commit/0b2f3e30a9c6f6e5ed7ca72408ffb957103174ca"
+  },
+  "collecteLe": "2026-09-10T07:00:04.344Z",
+  "statut": "nouveau"
+}

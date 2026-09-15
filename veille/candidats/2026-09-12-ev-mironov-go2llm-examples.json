@@ -1,0 +1,31 @@
+{
+  "id": "39c83a0e5b3f9ea690b49b83d73b953197a41762",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/ev-mironov/go2llm-examples",
+  "title": "ev-mironov/go2llm-examples",
+  "author": "ev-mironov",
+  "publishedAt": "2026-09-12T05:29:53.000Z",
+  "stars": 0,
+  "score": 1,
+  "description": "Working integration examples for go2llm — one API key for Anthropic- and OpenAI-compatible endpoints. Runnable curl, Python, TypeScript, JS, Claude Code and OpenCode samples.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "ai-gateway",
+      "anthropic-api",
+      "claude-code",
+      "llm-api",
+      "llm-gateway",
+      "llm-proxy",
+      "openai-compatible"
+    ],
+    "language": "Shell",
+    "license": "MIT",
+    "pushed_at": "2026-09-12T05:29:57Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

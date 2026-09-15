@@ -1,0 +1,28 @@
+{
+  "id": "2a0858ea6fe43c0b346e1672a09bed4a80b4eabf",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Shellishack/infinite-pokemon",
+  "title": "Shellishack/infinite-pokemon",
+  "author": "Shellishack",
+  "publishedAt": "2026-09-14T01:06:12.000Z",
+  "stars": 20,
+  "score": 4,
+  "description": "A Pokémon-style adventure built with Codex, featuring AI-generated maps, NPCs, branching saves, and multiplayer. The adventure never ends.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code-skill",
+      "claude-skills",
+      "generative-gameplay"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-14T03:47:32Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-14T07:15:58.117Z",
+  "statut": "nouveau"
+}

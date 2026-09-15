@@ -1,0 +1,41 @@
+{
+  "id": "e6db0f690b111ab152778271ce7638272df510b6",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/bootgs/skills",
+  "title": "bootgs/skills",
+  "author": "bootgs",
+  "publishedAt": "2026-09-13T09:32:23.000Z",
+  "stars": 1,
+  "score": 5,
+  "description": "Agent Skills for the boot.gs Google Apps Script framework and plain Google Apps Script – Claude Code, Gemini CLI, Cursor, and npx skills compatible.",
+  "raw": {
+    "topic": "claude-code-skills",
+    "topics": [
+      "agent-skills",
+      "apps-script",
+      "bootgs",
+      "clasp",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-code-plugins",
+      "claude-code-skill",
+      "claude-code-skills",
+      "cursor",
+      "gemini-cli",
+      "gemini-cli-extension",
+      "gemini-cli-extensions",
+      "gemini-cli-skills",
+      "google-apps-script",
+      "skills",
+      "skills-sh"
+    ],
+    "language": "Python",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-09-13T12:23:13Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-14T07:15:58.117Z",
+  "statut": "nouveau"
+}

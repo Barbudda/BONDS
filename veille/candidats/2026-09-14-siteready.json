@@ -1,0 +1,34 @@
+{
+  "id": "19e3c04c98f4a90bb4356dcedd45a24a62cf1f75",
+  "source": "npm",
+  "kind": "skill",
+  "url": "https://www.npmjs.com/package/siteready",
+  "title": "siteready",
+  "author": "danielkimdev",
+  "publishedAt": "2026-09-12T15:26:35.269Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Scan a website with agent-readiness scanners (afdocs, Vercel Is Agentic, Ora), get a unified scorecard, auto-fix supported issues (Astro + Starlight, or plain Astro, + Cloudflare Pages, Netlify, or GitLab Pages; Next.js + Vercel or Netlify; Jekyll + GitHu",
+  "raw": {
+    "version": "1.15.0",
+    "repository": "https://github.com/dkdev24/siteready",
+    "homepage": "https://dkdev24.github.io/siteready/",
+    "license": "MIT",
+    "keywords": [
+      "agent-readiness",
+      "llms.txt",
+      "afdocs",
+      "is-agentic",
+      "ora",
+      "ai-agents",
+      "cli",
+      "astro",
+      "cloudflare-pages",
+      "claude-skill"
+    ],
+    "downloadsWeekly": 627,
+    "keyword": "claude-skill"
+  },
+  "collecteLe": "2026-09-14T07:15:58.117Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "2e6f0a830f09c6572264d05c78a910610651ab92",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/mcpiatkowski/openrouter-panel",
+  "title": "mcpiatkowski/openrouter-panel",
+  "author": "mcpiatkowski",
+  "publishedAt": "2026-09-13T09:45:00.000Z",
+  "stars": 0,
+  "score": -2,
+  "description": "Ask several OpenRouter models the same question at once, independently, then compare the answers.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "claude-code",
+      "llm",
+      "llm-comparison",
+      "openrouter"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-14T06:31:33Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-14T07:15:58.117Z",
+  "statut": "nouveau"
+}

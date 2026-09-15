@@ -1,0 +1,30 @@
+{
+  "id": "f47206db50fea2433e4b671994a52db73647d956",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/imDev2023/agent-skills-index",
+  "title": "imDev2023/agent-skills-index",
+  "author": "imDev2023",
+  "publishedAt": "2026-09-12T04:58:08.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "A categorised, deduplicated index of 115 GitHub repos for AI agent skills, context engineering, coding harnesses and self-hosted tooling.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "awesome-list",
+      "claude-code",
+      "context-engineering",
+      "llm-tools"
+    ],
+    "language": null,
+    "license": null,
+    "pushed_at": "2026-09-12T05:39:00Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

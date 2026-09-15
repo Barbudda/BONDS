@@ -1,0 +1,32 @@
+{
+  "id": "07f6a32257fb5b4387a6b38d59a02d44eb4b90a8",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/LightSpeedC/20260912-claude-code-cleanup",
+  "title": "LightSpeedC/20260912-claude-code-cleanup",
+  "author": "LightSpeedC",
+  "publishedAt": "2026-09-12T04:43:44.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Windows 機に重複していた Claude Code（CLI・GUI・npm 版）の実体を洗い出し、旧版と残骸を整理した調査記録",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "claude-code",
+      "cleanup",
+      "disk-space",
+      "documentation",
+      "japanese",
+      "powershell",
+      "troubleshooting",
+      "windows"
+    ],
+    "language": "HTML",
+    "license": null,
+    "pushed_at": "2026-09-12T05:14:38Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

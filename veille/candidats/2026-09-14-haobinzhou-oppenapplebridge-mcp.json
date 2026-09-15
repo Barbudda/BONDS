@@ -1,0 +1,36 @@
+{
+  "id": "db7af74ef1612673bd67129f44aad20d46a479fe",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/HaobinZhou/OppenAppleBridge-MCP",
+  "title": "HaobinZhou/OppenAppleBridge-MCP",
+  "author": "HaobinZhou",
+  "publishedAt": "2026-09-14T06:18:04.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Connect ChatGPT to Apple Reminders, Calendar and Notes on your Mac. Guided installer, OpenAI Secure MCP Tunnel, or self-hosted HTTPS with OAuth.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "apple-notes",
+      "apple-shortcuts",
+      "calendar",
+      "chatgpt",
+      "macos",
+      "mcp",
+      "mcp-server",
+      "oauth2",
+      "python",
+      "reminders",
+      "secure-mcp-tunnel",
+      "self-hosted"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-14T06:49:49Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-14T07:15:58.117Z",
+  "statut": "nouveau"
+}

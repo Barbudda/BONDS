@@ -1,0 +1,36 @@
+{
+  "id": "e568ab2ce224a1d6b5af5d1c2c5d073a45a04606",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/rajanaggarwal11/mcpcheck",
+  "title": "rajanaggarwal11/mcpcheck",
+  "author": "rajanaggarwal11",
+  "publishedAt": "2026-09-13T06:31:51.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Correctness checks for MCP servers — prompt-injection lint, contract drift, over-broad tools, dishonest annotations. Never calls a tool.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "ci",
+      "developer-tools",
+      "linter",
+      "llm",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "prompt-injection",
+      "security",
+      "testing",
+      "typescript"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-14T06:33:05Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-14T07:15:58.117Z",
+  "statut": "nouveau"
+}

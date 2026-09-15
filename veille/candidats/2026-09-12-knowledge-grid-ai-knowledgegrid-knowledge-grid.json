@@ -1,0 +1,26 @@
+{
+  "id": "36913aaaffbb32f6454acf55177bd16e2368ac66",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://knowledgegrid.ai/",
+  "title": "Knowledge Grid (ai.knowledgegrid/knowledge-grid)",
+  "author": "ai.knowledgegrid",
+  "publishedAt": "2026-09-11T18:50:01.283Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Search log events, investigate anomalies, and manage cases in your Knowledge Grid tenant.",
+  "raw": {
+    "name": "ai.knowledgegrid/knowledge-grid",
+    "version": "1.0.1",
+    "repository": null,
+    "websiteUrl": "https://knowledgegrid.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-11T18:50:01.28336Z"
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

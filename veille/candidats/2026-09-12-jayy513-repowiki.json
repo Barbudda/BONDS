@@ -1,0 +1,30 @@
+{
+  "id": "51e206e4b275d90b734076b140401b8f0a0f93ef",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/JAYY513/repowiki",
+  "title": "JAYY513/repowiki",
+  "author": "JAYY513",
+  "publishedAt": "2026-09-11T03:44:43.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Agent-facing project wiki pipeline: scan, generate, validate and keep project knowledge fresh for coding agents",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "cli",
+      "documentation",
+      "knowledge-base",
+      "wiki"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-12T02:43:38Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

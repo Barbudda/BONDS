@@ -1,0 +1,32 @@
+{
+  "id": "1a3c437e105a567c0416417d4d7170fc6af576ef",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/FarazHayder/n8n-mcp-guard",
+  "title": "FarazHayder/n8n-mcp-guard",
+  "author": "FarazHayder",
+  "publishedAt": "2026-09-12T00:47:39.000Z",
+  "stars": 4,
+  "score": 3,
+  "description": "Let an AI agent build and change your n8n workflows with a guaranteed way back: every write is backed up, version-checked, and verified by readback.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "automation",
+      "claude-code",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "n8n",
+      "n8n-workflow"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-12T01:32:54Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

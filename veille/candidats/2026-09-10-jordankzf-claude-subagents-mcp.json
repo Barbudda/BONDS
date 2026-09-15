@@ -1,0 +1,41 @@
+{
+  "id": "6b2c0dc293cd98f403583d06d5f02295ba8963eb",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/jordankzf/claude-subagents-mcp",
+  "title": "jordankzf/claude-subagents-mcp",
+  "author": "jordankzf",
+  "publishedAt": "2026-09-10T02:04:16.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Use Claude subagents in Codex via an MCP server with parallel delegation across up to four concurrent agents.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "agent-orchestration",
+      "ai-agents",
+      "anthropic",
+      "claude",
+      "claude-subagents",
+      "codex",
+      "developer-tools",
+      "llm-tools",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "parallel-agents",
+      "python",
+      "reasoning-effort",
+      "stdio",
+      "subagents",
+      "task-delegation"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-10T02:06:48Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-10T07:00:04.344Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "698a0bf658b5d8699231dfd2ec751c1262cd5784",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/Shen-An/learn-skill",
+  "title": "Shen-An/learn-skill",
+  "author": "Shen-An",
+  "publishedAt": "2026-09-13T10:20:10.000Z",
+  "stars": 2,
+  "score": 3,
+  "description": "Agent skill that distills AI study chats into a causal-chain learning wiki — mechanical checks, a regression eval gate, evidence-driven self-iteration (RSI). DSH / Codex / Claude Code. ｜ 把 AI 学习问答沉淀为因果链学习 Wiki：机械校验 + 回归门禁 + 证据驱动的自迭代。",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "agent-skill",
+      "ai-agent",
+      "claude-code",
+      "codex",
+      "llm",
+      "prompt-engineering",
+      "self-improvement",
+      "wiki"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-14T03:30:33Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-14T07:15:58.117Z",
+  "statut": "nouveau"
+}

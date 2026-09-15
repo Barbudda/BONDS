@@ -1,0 +1,32 @@
+{
+  "id": "9c510a5eec063b24ce248bdb24be64c38c3294e0",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/ferronicardoso/harness-setup",
+  "title": "ferronicardoso/harness-setup",
+  "author": "ferronicardoso",
+  "publishedAt": "2026-09-10T01:11:44.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Bootstraps and reconciles AI coding-agent configuration — currently Codex and Claude Code — for any project, new or existing. Install it once per user; every project then gets /harness-setup (Claude Code) or $harness-setup (Codex).",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "artificial-intelligence",
+      "chatgpt",
+      "claude",
+      "claude-code",
+      "claude-skills",
+      "codex",
+      "harness",
+      "harness-engineering"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-10T01:11:47Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-10T07:00:04.344Z",
+  "statut": "nouveau"
+}

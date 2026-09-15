@@ -1,0 +1,21 @@
+{
+  "id": "c7825857030a696f00f9b5ed50e6dfe94cc10c2a",
+  "source": "hn",
+  "kind": "inconnu",
+  "url": "https://github.com/jerriclynsjohn/tmux-agent-pulse",
+  "title": "Show HN: AgentPulse – Claude Code and Codex status in tmux",
+  "author": "jerriclynsjohn",
+  "publishedAt": "2026-09-09T09:41:52.000Z",
+  "stars": 4,
+  "score": 3,
+  "description": "I use Claude Code and Codex every day, often across several tmux panes. I kept switching windows to check which agents were still working and which needed an answer. I built AgentPulse so I could see that at a glance. It is a TPM plugin that uses lifecycle hooks to show working, waiting, idle, and i",
+  "raw": {
+    "objectID": "49623768",
+    "hnUrl": "https://news.ycombinator.com/item?id=49623768",
+    "points": 4,
+    "num_comments": 0,
+    "query": "claude skill"
+  },
+  "collecteLe": "2026-09-10T07:00:04.344Z",
+  "statut": "nouveau"
+}

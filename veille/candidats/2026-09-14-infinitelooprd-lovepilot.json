@@ -1,0 +1,35 @@
+{
+  "id": "44ff4e566dc0a6fda630af20998798cc2324bfd9",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/InfiniteLoopRD/lovepilot",
+  "title": "InfiniteLoopRD/lovepilot",
+  "author": "InfiniteLoopRD",
+  "publishedAt": "2026-09-13T19:11:32.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "LovePilot - MCP server for playing LÖVE2D games in real time: introspect state, simulate input, screenshots, live Lua execution, hot-reload, and push state updates.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai",
+      "game-development",
+      "love2d",
+      "love2d-game",
+      "love2d-mcp",
+      "lua",
+      "lua-mcp",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "real-time"
+    ],
+    "language": "Lua",
+    "license": "MIT",
+    "pushed_at": "2026-09-14T02:26:55Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-14T07:15:58.117Z",
+  "statut": "nouveau"
+}

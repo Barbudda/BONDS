@@ -1,0 +1,35 @@
+{
+  "id": "56e657084a4e82dd2c51a7e6b5cee18d4eace850",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/alphaparkinc/genpark-automated-compliance-policy-evaluator-skill",
+  "title": "alphaparkinc/genpark-automated-compliance-policy-evaluator-skill",
+  "author": "alphaparkinc",
+  "publishedAt": "2026-09-14T04:34:32.000Z",
+  "stars": 7,
+  "score": 4,
+  "description": "E-commerce advertising policy scanner detecting prohibited claims and trademarks",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agent",
+      "compliance",
+      "hybrid-search",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "python",
+      "rerank-fusion",
+      "state-machine",
+      "zero-dependency"
+    ],
+    "language": "Python",
+    "license": null,
+    "pushed_at": "2026-09-14T04:34:54Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-14T07:15:58.117Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "345e9f51ed8d4b7385be02ccea43541630b8c958",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Sugra-Systems/sugra-api-skills",
+  "title": "Sugra-Systems/sugra-api-skills",
+  "author": "Sugra-Systems",
+  "publishedAt": "2026-09-11T16:52:24.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Official Sugra API skills for Claude, Grok, Codex, Cursor, Gemini, and ChatGPT. 1,500+ endpoints, 36 domains, one envelope. HTTPS and MCP.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "claude-code",
+      "gemini",
+      "grok",
+      "intelligence-infrastructure",
+      "mcp",
+      "openai"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-12T06:55:20Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

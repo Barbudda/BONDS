@@ -1,0 +1,32 @@
+{
+  "id": "190e7a2cc7e4496981b20b5070e0d78aa40b4836",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/steveyongnam/naver-marketing-skills",
+  "title": "steveyongnam/naver-marketing-skills",
+  "author": "steveyongnam",
+  "publishedAt": "2026-09-13T07:38:32.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Claude Code skills for Naver, the search engine your AI stack can't read. Extract Korean blog posts that WebFetch blocks, then rank on C-Rank, D.I.A.+, SmartBlock and AI 브리핑.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "claude-code",
+      "claude-skills",
+      "content-marketing",
+      "korea",
+      "korean",
+      "naver",
+      "seo",
+      "web-scraping"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-13T07:38:36Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-14T07:15:58.117Z",
+  "statut": "nouveau"
+}

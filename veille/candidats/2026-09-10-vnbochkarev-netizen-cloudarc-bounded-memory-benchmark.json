@@ -1,0 +1,31 @@
+{
+  "id": "6b416d63fee77977f88fc1dbad2c951ffa17ffc2",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/vnbochkarev-netizen/cloudarc-bounded-memory-benchmark",
+  "title": "vnbochkarev-netizen/cloudarc-bounded-memory-benchmark",
+  "author": "vnbochkarev-netizen",
+  "publishedAt": "2026-09-10T06:34:51.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "📦 CloudArc bounded-memory benchmark: streaming pack/unpack SLOs, multi-file .vibo dedup, remote-search telemetry, CI gates #agentskills #benchmark #memory #vibo",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "benchmark",
+      "cli",
+      "cloudarc",
+      "memory",
+      "performance",
+      "vibo"
+    ],
+    "language": "Python",
+    "license": null,
+    "pushed_at": "2026-09-10T06:34:56Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-10T07:00:04.344Z",
+  "statut": "nouveau"
+}

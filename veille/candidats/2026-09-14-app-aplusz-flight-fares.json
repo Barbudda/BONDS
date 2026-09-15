@@ -1,0 +1,26 @@
+{
+  "id": "69666207876f9ded49de5bbac81cff8b2dc3d3b6",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/dagrang-repository/aplusz",
+  "title": "app.aplusz/flight-fares",
+  "author": "app.aplusz",
+  "publishedAt": "2026-09-13T09:42:55.594Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Cheapest observed fare, 6-month low and best departure date for a city pair.",
+  "raw": {
+    "name": "app.aplusz/flight-fares",
+    "version": "1.0.0",
+    "repository": "https://github.com/dagrang-repository/aplusz",
+    "websiteUrl": "https://aplusz.app",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-13T09:42:55.594463Z"
+  },
+  "collecteLe": "2026-09-14T07:15:58.117Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "828804115ce42ee78d8b71483470847ce95556eb",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/naudyweb/passport-ui",
+  "title": "naudyweb/passport-ui",
+  "author": "naudyweb",
+  "publishedAt": "2026-09-11T06:52:57.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Plugin de Claude Code para adaptar UI web a pantallas anchas y cortas: covers de plegables y móviles formato pasaporte (16:10, 5:3, 16:9.5).",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "claude-code",
+      "claude-plugin",
+      "claude-skill",
+      "css",
+      "foldable",
+      "frontend",
+      "media-queries",
+      "responsive-design",
+      "viewport"
+    ],
+    "language": "HTML",
+    "license": "MIT",
+    "pushed_at": "2026-09-11T07:12:12Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

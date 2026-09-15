@@ -1,0 +1,29 @@
+{
+  "id": "7b62777bd515bfdc0fa20c9fcea1d67164029425",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/wilsonwu-ai/pyramid-principle-for-operators",
+  "title": "wilsonwu-ai/pyramid-principle-for-operators",
+  "author": "wilsonwu-ai",
+  "publishedAt": "2026-09-11T19:16:05.000Z",
+  "stars": 0,
+  "score": 1,
+  "description": "Lead with the answer. Then prove it. Minto's Pyramid Principle for operators: an ELI5 article with diagrams, every claim checked, and a Claude Code skill that rewrites drafts answer-first and lints them.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "business-writing",
+      "claude-code",
+      "claude-skills",
+      "eli5",
+      "pyramid-principle"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-11T19:16:09Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

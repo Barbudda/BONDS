@@ -1,0 +1,33 @@
+{
+  "id": "25709632e00a623cb7d1120d4802ff4bd0678087",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/Navifra-Sally/vda5050-skill",
+  "title": "Navifra-Sally/vda5050-skill",
+  "author": "Navifra-Sally",
+  "publishedAt": "2026-09-13T13:14:49.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "VDA 5050 reference skill for Claude Code: spec facts, JSON schemas, message validator",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "agv",
+      "amr",
+      "claude-code",
+      "claude-plugin",
+      "claude-skill",
+      "fleet-management",
+      "mqtt",
+      "robotics",
+      "vda5050"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-13T14:00:26Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-14T07:15:58.117Z",
+  "statut": "nouveau"
+}

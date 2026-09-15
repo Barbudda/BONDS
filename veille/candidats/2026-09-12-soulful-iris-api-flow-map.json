@@ -1,0 +1,30 @@
+{
+  "id": "61ac2f9a9d40290bd61c1c60bdbc412928a8fd82",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/Soulful-Iris/api-flow-map",
+  "title": "Soulful-Iris/api-flow-map",
+  "author": "Soulful-Iris",
+  "publishedAt": "2026-09-12T02:46:41.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Claude Code skill: map API request flows in plain English and review what a PR changes. Before/after diagrams, risk gate, pre-push hook.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "api",
+      "claude-code",
+      "claude-skill",
+      "code-review",
+      "pull-request",
+      "static-analysis"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-12T06:45:46Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

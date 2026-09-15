@@ -1,0 +1,36 @@
+{
+  "id": "91ea9f5f32c0bbd2f1d9c4fc7e2292e91cabaebb",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/itsryanlenk/cutlist",
+  "title": "itsryanlenk/cutlist",
+  "author": "itsryanlenk",
+  "publishedAt": "2026-09-10T02:51:25.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Any long video plus its captions in, a clip plan, every title and description, and one thumbnail out. One Agent Skill for Claude Code, Codex, Cursor, Gemini CLI, and Copilot. Never publishes.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "clips",
+      "codex",
+      "cursor",
+      "ffmpeg",
+      "gemini-cli",
+      "github-copilot",
+      "podcast",
+      "shorts",
+      "thumbnail",
+      "youtube"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-10T05:10:29Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-10T07:00:04.344Z",
+  "statut": "nouveau"
+}

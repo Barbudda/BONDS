@@ -1,0 +1,27 @@
+{
+  "id": "bdc1b379191e2986738464e2883b795b4f93c4f5",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/chaoticravena/evidence-gate",
+  "title": "chaoticravena/evidence-gate",
+  "author": "chaoticravena",
+  "publishedAt": "2026-09-10T05:33:48.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Pre-deploy audit skill for Claude Code across 8 fixed categories (cost, isolation, config, abuse, deploy, error UX, supply chain, docs) — every pass requires concrete evidence, not just a read-through.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "audit",
+      "claude-code",
+      "skill"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-09-10T06:00:49Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-10T07:00:04.344Z",
+  "statut": "nouveau"
+}

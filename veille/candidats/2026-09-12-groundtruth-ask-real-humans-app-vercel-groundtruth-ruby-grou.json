@@ -1,0 +1,26 @@
+{
+  "id": "1557b70845ce2b010f42712490430f4caf883ab5",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/aniketshaw748-hub/groundtruth",
+  "title": "Groundtruth — Ask Real Humans (app.vercel.groundtruth-ruby/groundtruth)",
+  "author": "app.vercel.groundtruth-ruby",
+  "publishedAt": "2026-09-11T15:23:23.590Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Human-in-the-loop user research: ask real people what the web can't answer, get verbatim replies",
+  "raw": {
+    "name": "app.vercel.groundtruth-ruby/groundtruth",
+    "version": "0.1.1",
+    "repository": "https://github.com/aniketshaw748-hub/groundtruth",
+    "websiteUrl": "https://groundtruth-ruby.vercel.app",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-11T15:23:23.59059Z"
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

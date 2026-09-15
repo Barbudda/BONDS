@@ -1,0 +1,30 @@
+{
+  "id": "2d16af0b3ad7dc0bad1f234a566f8b29b6271878",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/Rixmerz/rastro",
+  "title": "Rixmerz/rastro",
+  "author": "Rixmerz",
+  "publishedAt": "2026-09-13T15:13:33.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Browser for AI agents: minimal interactive view, causal action-to-effect event trace, on-demand investigation.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "ai-agents",
+      "browser-automation",
+      "cdp",
+      "claude-code",
+      "mcp",
+      "playwright"
+    ],
+    "language": "TypeScript",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-09-14T03:43:28Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-14T07:15:58.117Z",
+  "statut": "nouveau"
+}

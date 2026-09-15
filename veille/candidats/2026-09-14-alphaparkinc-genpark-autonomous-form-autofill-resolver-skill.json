@@ -1,0 +1,36 @@
+{
+  "id": "4cf607dd77eaf0b7574dd0201d58d97c265cf074",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/alphaparkinc/genpark-autonomous-form-autofill-resolver-skill",
+  "title": "alphaparkinc/genpark-autonomous-form-autofill-resolver-skill",
+  "author": "alphaparkinc",
+  "publishedAt": "2026-09-14T04:50:38.000Z",
+  "stars": 7,
+  "score": 4,
+  "description": "Autonomous web checkout form field analyzer and heuristic autofill engine resolving buyer parameters",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agent",
+      "dsp-audio",
+      "form-autofill",
+      "json-patch",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "prompt-cache",
+      "python",
+      "rate-limiter",
+      "zero-dependency"
+    ],
+    "language": "Python",
+    "license": null,
+    "pushed_at": "2026-09-14T04:50:55Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-14T07:15:58.117Z",
+  "statut": "nouveau"
+}

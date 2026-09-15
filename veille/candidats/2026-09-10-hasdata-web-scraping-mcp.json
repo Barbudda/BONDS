@@ -1,0 +1,39 @@
+{
+  "id": "601065ae3fc6a6db919414d1782d55afe5df90ca",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/HasData/web-scraping-mcp",
+  "title": "HasData/web-scraping-mcp",
+  "author": "HasData",
+  "publishedAt": "2026-09-10T05:40:58.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "MCP server for HasData's Web Scraping API: fetch any public URL through managed proxies, render JavaScript when needed, and get markdown, text, HTML or structured JSON. From 1 credit a call.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "claude",
+      "cursor",
+      "hasdata",
+      "headless-browser",
+      "llm-tools",
+      "markdown",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "proxy",
+      "rag",
+      "scraper",
+      "web-scraping",
+      "windsurf"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-10T05:41:13Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-10T07:00:04.344Z",
+  "statut": "nouveau"
+}

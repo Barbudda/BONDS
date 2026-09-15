@@ -1,0 +1,29 @@
+{
+  "id": "b2e8014a8630625b2031cc2e51b9eacfed551331",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/EitaPreulaJhol/ida_mcp",
+  "title": "EitaPreulaJhol/ida_mcp",
+  "author": "EitaPreulaJhol",
+  "publishedAt": "2026-09-13T15:18:58.000Z",
+  "stars": 1,
+  "score": 2,
+  "description": "A simple IDA Pro MCP Server for your reverse engineering needs!",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ida-plugin",
+      "idapro",
+      "idapython",
+      "mcp-server",
+      "reverse-engineering"
+    ],
+    "language": "Python",
+    "license": null,
+    "pushed_at": "2026-09-13T22:48:48Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-14T07:15:58.117Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "d6b1fe1b36edb55027f2d35ef5c8cd4afea86f6e",
+  "source": "npm",
+  "kind": "skill",
+  "url": "https://www.npmjs.com/package/domdomdom",
+  "title": "domdomdom",
+  "author": "GitHub Actions",
+  "publishedAt": "2026-09-10T06:33:35.374Z",
+  "stars": 0,
+  "score": 3,
+  "description": "DOM-aware JS evaluator. Pipe code via stdin to run against any HTML page (URL, local file, or inline). Lightweight happy-dom alternative to Playwright for non-layout, non-interactive tasks.",
+  "raw": {
+    "version": "0.6.2",
+    "repository": "https://github.com/scruffymongrel/domdomdom",
+    "homepage": "https://github.com/scruffymongrel/domdomdom",
+    "license": "MIT",
+    "keywords": [
+      "dom",
+      "happy-dom",
+      "html",
+      "evaluation",
+      "scraping",
+      "testing",
+      "cli",
+      "claude-code",
+      "agent-skill",
+      "xpath",
+      "document-evaluate",
+      "htmx"
+    ],
+    "downloadsWeekly": 567,
+    "keyword": "agent-skill"
+  },
+  "collecteLe": "2026-09-10T07:00:04.344Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "0c1059a4d1f1519641ab1e2c7b65621f9973a578",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/ymatrab/seo-longform-skill",
+  "title": "ymatrab/seo-longform-skill",
+  "author": "ymatrab",
+  "publishedAt": "2026-09-11T22:42:35.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Claude Code skill for long-form SEO articles, reverse-engineered from 38 ranked posts. Section skeleton, metadata formulas, answer-first voice, swappable site profiles, and a validator that enforces every rule.",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "claude-code",
+      "claude-plugin",
+      "claude-skill",
+      "content-writing",
+      "seo"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-11T22:42:39Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

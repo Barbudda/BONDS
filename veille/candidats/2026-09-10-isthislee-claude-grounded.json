@@ -1,0 +1,32 @@
+{
+  "id": "5b72272aa1c31e07f492618731e07896c0bf2076",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/IsthisLee/claude-grounded",
+  "title": "IsthisLee/claude-grounded",
+  "author": "IsthisLee",
+  "publishedAt": "2026-09-10T06:36:33.000Z",
+  "stars": 0,
+  "score": 1,
+  "description": "Turns Claude Code best practices into enforced gates: no ungrounded claims, no false \"done\", no disabled tests, no rewritten migrations.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "agentic-coding",
+      "claude",
+      "claude-code",
+      "code-quality",
+      "guardrails",
+      "hooks",
+      "llm-tools",
+      "tdd"
+    ],
+    "language": "Shell",
+    "license": "MIT",
+    "pushed_at": "2026-09-10T07:00:08Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-10T07:00:04.344Z",
+  "statut": "nouveau"
+}

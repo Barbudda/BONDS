@@ -1,0 +1,31 @@
+{
+  "id": "5e28584c83e05b07aad044ab186cd719007377fa",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/metapak/claude-bounded-orchestrator",
+  "title": "metapak/claude-bounded-orchestrator",
+  "author": "metapak",
+  "publishedAt": "2026-09-10T02:53:00.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Bounded multi-agent workflows for Claude Code with one owner, local task tracking, explicit write scopes, and finite review loops. English / Türkçe.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "ai-agents",
+      "claude-code",
+      "code-review",
+      "developer-tools",
+      "multi-agent",
+      "orchestration",
+      "python"
+    ],
+    "language": "Python",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-09-10T03:42:49Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-10T07:00:04.344Z",
+  "statut": "nouveau"
+}

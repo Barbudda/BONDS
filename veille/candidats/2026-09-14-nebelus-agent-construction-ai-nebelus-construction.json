@@ -1,0 +1,26 @@
+{
+  "id": "996ba6f9b9975e314f2046b5a07a7e6f6ca4783e",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://nebelus.ai/",
+  "title": "Nebelus Agent Construction (ai.nebelus/construction)",
+  "author": "ai.nebelus",
+  "publishedAt": "2026-09-13T20:38:38.016Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Build & govern AI agents for regulated industries: EU/GCC residency, governance, audit.",
+  "raw": {
+    "name": "ai.nebelus/construction",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://nebelus.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-13T20:38:38.016038Z"
+  },
+  "collecteLe": "2026-09-14T07:15:58.117Z",
+  "statut": "nouveau"
+}

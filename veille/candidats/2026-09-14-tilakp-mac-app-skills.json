@@ -1,0 +1,30 @@
+{
+  "id": "9d1b4378a3636447aa6d8ce62119ab233a880534",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/tilakp/mac-app-skills",
+  "title": "tilakp/mac-app-skills",
+  "author": "tilakp",
+  "publishedAt": "2026-09-14T03:59:41.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Claude Code skills for building and publishing macOS apps with SwiftPM: stable local signing, app bundling, terminal-driven UI checks, GitHub releases, executable tests, Dictionary Services.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "macos",
+      "skills",
+      "swift",
+      "swiftpm"
+    ],
+    "language": "Swift",
+    "license": "MIT",
+    "pushed_at": "2026-09-14T03:59:45Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-14T07:15:58.117Z",
+  "statut": "nouveau"
+}

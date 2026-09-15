@@ -1,0 +1,33 @@
+{
+  "id": "6e57b91552fd82d9447e6b371163ed1c2325c588",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/metapak/codex-bounded-orchestrator",
+  "title": "metapak/codex-bounded-orchestrator",
+  "author": "metapak",
+  "publishedAt": "2026-09-10T01:22:23.000Z",
+  "stars": 1,
+  "score": 3,
+  "description": "Bounded multi-agent workflows for Codex: one owner, explicit write scopes, frozen review candidates, and finite review loops. English / Türkçe.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "code-review",
+      "codex",
+      "developer-tools",
+      "multi-agent",
+      "orchestration",
+      "python",
+      "task-tracking"
+    ],
+    "language": "Python",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-09-10T03:26:17Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-10T07:00:04.344Z",
+  "statut": "nouveau"
+}

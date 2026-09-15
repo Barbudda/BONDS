@@ -1,0 +1,34 @@
+{
+  "id": "4384c7cab51df5950cf4c68f82d5b4339ed58488",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/routsom/portcullis",
+  "title": "routsom/portcullis",
+  "author": "routsom",
+  "publishedAt": "2026-09-11T21:25:05.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "An open-source MCP gateway you can put in front of untrusted tools — identity, isolation, audit, and protocol translation in one Apache-2.0 binary. Lower the gate on untrusted tools.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "api-gateway",
+      "gateway",
+      "llm-tools",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "rust",
+      "sandbox",
+      "security"
+    ],
+    "language": "Rust",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-09-11T22:07:03Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

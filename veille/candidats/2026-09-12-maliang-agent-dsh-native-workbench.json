@@ -1,0 +1,41 @@
+{
+  "id": "c8922ad48ffa5b5374f5cb32362d084c4b5b3f58",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/maliang-agent/dsh-native-workbench",
+  "title": "maliang-agent/dsh-native-workbench",
+  "author": "maliang-agent",
+  "publishedAt": "2026-09-12T03:34:11.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Self-hosted Web UI for OpenAI Codex CLI & Claude Code: remote AI coding, web terminal, session management, file uploads and private app previews. Codex / Claude Code 自部署网页版：远程编程、会话管理、文件上传与内网页面预览。",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "ai-coding",
+      "claude-code",
+      "claude-code-web",
+      "codex",
+      "codex-cli",
+      "coding-agent",
+      "deepseek",
+      "developer-tools",
+      "file-upload",
+      "nodejs",
+      "openai-codex",
+      "remote-development",
+      "self-hosted",
+      "session-management",
+      "typescript",
+      "web-terminal",
+      "web-ui"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-12T06:44:35Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

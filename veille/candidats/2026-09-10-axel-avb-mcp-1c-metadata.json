@@ -1,0 +1,41 @@
+{
+  "id": "3f78d0b036b33c4efc72921be9291036f7cccd17",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/axel-avb/mcp-1c-metadata",
+  "title": "axel-avb/mcp-1c-metadata",
+  "author": "axel-avb",
+  "publishedAt": "2026-09-10T05:11:14.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "mcp-1c-metadata-helper. qadrant embeddings, fast configuration search with rerank in configuration codebase",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "1c",
+      "1c-enterprise",
+      "1c-metadata",
+      "bsl",
+      "bsl-parser",
+      "mcp",
+      "mcp-client",
+      "mcp-server",
+      "mcp-servers",
+      "mcp-tools",
+      "metadata-parser",
+      "metadata-parsing",
+      "qdrant",
+      "qdrant-client",
+      "qdrant-edge",
+      "qdrant-rag",
+      "qdrant-vector-database"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-09-10T05:45:29Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-10T07:00:04.344Z",
+  "statut": "nouveau"
+}

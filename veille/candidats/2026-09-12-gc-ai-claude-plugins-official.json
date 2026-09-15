@@ -1,0 +1,27 @@
+{
+  "id": "3bf6f6f653c70eb1671104e569489f270cf5cb91",
+  "source": "marketplaces",
+  "kind": "plugin",
+  "url": "https://github.com/GC-AI-Inc/gc-ai-claude-plugin",
+  "title": "gc-ai (claude-plugins-official)",
+  "author": "GC AI",
+  "publishedAt": null,
+  "stars": 0,
+  "score": 3,
+  "description": "Work in your GC AI legal knowledge base from Claude: upload documents, run review playbooks, and ask questions grounded in your own files, all as you.",
+  "raw": {
+    "marketplace": "anthropics/claude-plugins-official",
+    "name": "gc-ai",
+    "category": "productivity",
+    "version": null,
+    "homepage": "https://docs.gc.ai/api-reference/mcp/overview",
+    "keywords": [],
+    "source": {
+      "source": "url",
+      "url": "https://github.com/GC-AI-Inc/gc-ai-claude-plugin.git",
+      "sha": "efda779972c7b7162e79234e164bc2f359a8a518"
+    }
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

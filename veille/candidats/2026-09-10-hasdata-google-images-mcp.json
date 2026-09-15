@@ -1,0 +1,39 @@
+{
+  "id": "8089168e455d3ddaea65175b6e6806f5b4f3def6",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/HasData/google-images-mcp",
+  "title": "HasData/google-images-mcp",
+  "author": "HasData",
+  "publishedAt": "2026-09-10T05:31:34.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "MCP server for Google Images: image search with size, colour and type filters, 100 results a call with the source page and the full-resolution URL. 1,000 free credits every month.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "claude",
+      "cursor",
+      "google-images",
+      "hasdata",
+      "image-search",
+      "llm-tools",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "reverse-image",
+      "seo",
+      "serp",
+      "web-scraping",
+      "windsurf"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-10T05:31:51Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-10T07:00:04.344Z",
+  "statut": "nouveau"
+}

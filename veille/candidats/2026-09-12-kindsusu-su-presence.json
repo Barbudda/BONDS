@@ -1,0 +1,41 @@
+{
+  "id": "439604be33375a9294f327282a0347d88118197e",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/kindsusu/su-presence",
+  "title": "kindsusu/su-presence",
+  "author": "kindsusu",
+  "publishedAt": "2026-09-12T02:11:34.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Are we present in search and AI answers? One audit surface for SEO, AEO, GEO, LLMO and Korean engines (Naver, Daum). Crawl, draft, verify and measure citations. Python standard library, no dependencies.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "aeo",
+      "ai-search",
+      "chatgpt",
+      "claude-code",
+      "claude-skills",
+      "daum",
+      "gemini",
+      "geo",
+      "kakao",
+      "keo",
+      "llmo",
+      "llms-txt",
+      "naver",
+      "python",
+      "seo",
+      "structured-data",
+      "technical-seo"
+    ],
+    "language": "Python",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-09-12T06:40:38Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

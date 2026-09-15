@@ -1,0 +1,33 @@
+{
+  "id": "d3512b989103a6ec0ba944e7d37e80f9a4b80d3a",
+  "source": "npm",
+  "kind": "skill",
+  "url": "https://www.npmjs.com/package/upcontrol",
+  "title": "upcontrol",
+  "author": "upcontrol",
+  "publishedAt": "2026-09-11T11:42:08.146Z",
+  "stars": 0,
+  "score": 5,
+  "description": "One command to wire upcontrol monitoring into your app through the coding agent you already use: installs the agent skill, pins the SDK, provisions a key, verifies data is flowing, and builds the project's dashboard.",
+  "raw": {
+    "version": "0.2.3",
+    "repository": null,
+    "homepage": "https://upcontrol.io",
+    "license": "MIT",
+    "keywords": [
+      "monitoring",
+      "uptime",
+      "logs",
+      "observability",
+      "incidents",
+      "dashboard",
+      "cursor",
+      "codex",
+      "agent-skill"
+    ],
+    "downloadsWeekly": 658,
+    "keyword": "agent-skill"
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

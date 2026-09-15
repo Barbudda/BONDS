@@ -1,0 +1,26 @@
+{
+  "id": "17596e4d7c9fb347ee775eb8f1b9af80bd07e792",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://pentatrail.co/ctem",
+  "title": "PentaTrail CTEM (co.pentatrail/ctem)",
+  "author": "co.pentatrail",
+  "publishedAt": "2026-09-11T00:49:35.407Z",
+  "stars": 0,
+  "score": -1,
+  "description": "PentaTrail ASM/CTEM: attack surface discovery, asset inventory, findings by threat level",
+  "raw": {
+    "name": "co.pentatrail/ctem",
+    "version": "1.0.5",
+    "repository": null,
+    "websiteUrl": "https://pentatrail.co/ctem",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-11T00:49:35.407587Z"
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

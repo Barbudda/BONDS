@@ -1,0 +1,26 @@
+{
+  "id": "6607a84ced6c693c7b5f1045e028ccaf7fba0dea",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://bodenrichtwert.ai/",
+  "title": "bodenrichtwert.ai — Verlässliche Bodenrichtwerte für Mensch und KI (ai.bodenrichtwert/mcp)",
+  "author": "ai.bodenrichtwert",
+  "publishedAt": "2026-09-13T22:04:50.509Z",
+  "stars": 0,
+  "score": 2,
+  "description": "German land values (Bodenrichtwerte) by address + land-use type. Coverage varies; not in SH/SN/BY.",
+  "raw": {
+    "name": "ai.bodenrichtwert/mcp",
+    "version": "1.2.1",
+    "repository": null,
+    "websiteUrl": "https://bodenrichtwert.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-13T22:04:50.509558Z"
+  },
+  "collecteLe": "2026-09-14T07:15:58.117Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "f4b7dd8e6adfe4cab95b9757a7b4b6c60b1ef781",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/niharnm/grok-bridge",
+  "title": "niharnm/grok-bridge",
+  "author": "niharnm",
+  "publishedAt": "2026-09-13T20:11:00.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Experimental task handoffs between Grok Bot, Codex, Claude Code, Cursor, and Antigravity. One CLI.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-handoff",
+      "agent-skills",
+      "antigravity",
+      "antigravity-skills",
+      "claude-code",
+      "claude-code-skill",
+      "claude-skills",
+      "cli",
+      "codex",
+      "codex-plugin",
+      "cursor",
+      "cursor-plugin",
+      "grok-bot",
+      "grokbot",
+      "plugins"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-13T22:37:01Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-14T07:15:58.117Z",
+  "statut": "nouveau"
+}

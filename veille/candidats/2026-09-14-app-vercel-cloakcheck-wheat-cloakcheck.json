@@ -1,0 +1,26 @@
+{
+  "id": "e37f8338cefbe772ab029e4c11b02d8faf17539a",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://cloakcheck-wheat.vercel.app/",
+  "title": "app.vercel.cloakcheck-wheat/cloakcheck",
+  "author": "app.vercel.cloakcheck-wheat",
+  "publishedAt": "2026-09-13T05:40:50.474Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Scan a page for hidden prompt-injection payloads targeting AI agents.",
+  "raw": {
+    "name": "app.vercel.cloakcheck-wheat/cloakcheck",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://cloakcheck-wheat.vercel.app",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-13T05:40:50.474611Z"
+  },
+  "collecteLe": "2026-09-14T07:15:58.117Z",
+  "statut": "nouveau"
+}

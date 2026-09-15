@@ -1,0 +1,26 @@
+{
+  "id": "1830f2827f21ddc4e6737aac03f1c62f935115d4",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/satohubai/onchain-agents",
+  "title": "Sato Hub: Onchain Agents (ai.satohub/onchain-agents)",
+  "author": "ai.satohub",
+  "publishedAt": "2026-09-12T22:40:27.617Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Search scored onchain-agent tooling: frameworks, MCP servers, wallets, x402 rails, deploy specs.",
+  "raw": {
+    "name": "ai.satohub/onchain-agents",
+    "version": "1.2.0",
+    "repository": "https://github.com/satohubai/onchain-agents",
+    "websiteUrl": "https://satohub.ai/mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-12T22:40:27.617103Z"
+  },
+  "collecteLe": "2026-09-14T07:15:58.117Z",
+  "statut": "nouveau"
+}

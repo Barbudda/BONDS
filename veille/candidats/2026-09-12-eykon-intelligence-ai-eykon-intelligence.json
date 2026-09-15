@@ -1,0 +1,26 @@
+{
+  "id": "7ace0c0d8f436dd3e7e47d14a030cf5aaba9738b",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://eykon.ai/mcp",
+  "title": "eYKON Intelligence (ai.eykon/intelligence)",
+  "author": "ai.eykon",
+  "publishedAt": "2026-09-10T13:08:26.135Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Live geopolitical intelligence feeds, plus eYKON's own scored and published forecast record.",
+  "raw": {
+    "name": "ai.eykon/intelligence",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://eykon.ai/mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-10T13:08:26.135511Z"
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

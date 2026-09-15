@@ -1,0 +1,36 @@
+{
+  "id": "dedae3fb6df1f7e44d4052a57926d738692913da",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/daubesonntag-dotcom/daube-agent-bridge",
+  "title": "daubesonntag-dotcom/daube-agent-bridge",
+  "author": "daubesonntag-dotcom",
+  "publishedAt": "2026-09-12T03:48:37.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Universal AI skill compiler + MCP bridge. Write once, run across ChatGPT/Codex, Claude, Gemini, DeepSeek, Meta/Llama and browsers.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "chatgpt",
+      "claude",
+      "codex",
+      "deepseek",
+      "developer-tools",
+      "gemini",
+      "llama",
+      "llm-tools",
+      "mcp",
+      "model-context-protocol"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-12T06:47:22Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

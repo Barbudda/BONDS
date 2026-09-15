@@ -1,0 +1,20 @@
+{
+  "id": "223d885f62184efbca5b6cfc2bf0684ed2f175db",
+  "source": "atom-feeds",
+  "kind": "plugin",
+  "url": "https://github.com/GoogleChrome/modern-web-guidance/releases/tag/v0.0.188",
+  "title": "GoogleChrome/modern-web-guidance — v0.0.188",
+  "author": "chrome-devrel-infra[bot]",
+  "publishedAt": "2026-09-11T19:45:34.000Z",
+  "stars": 0,
+  "score": 6,
+  "description": "Release Notes: v0.0.188 📊 Benchmark Evaluations Agent + Model Tasks / Assertions Unguided → Guided Pass Rate Uplift codex_cli (gpt-5.6-sol) 132 / 1124 59% → 81% +22pp claude_code (claude-sonnet-5) 132 / 1124 54% → 87% +33pp antigravity (gemini-3.8-flash-medium) 132 / 1124 65% → 91% +26pp",
+  "raw": {
+    "repo": "GoogleChrome/modern-web-guidance",
+    "feed": "releases",
+    "feedUrl": "https://github.com/GoogleChrome/modern-web-guidance/releases.atom",
+    "entryId": "tag:github.com,2008:Repository/1189825116/v0.0.188"
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

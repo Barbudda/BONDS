@@ -1,0 +1,32 @@
+{
+  "id": "ec9c9f51565751bf4eada9bf22a24261bd71c08b",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/fugisakimatheus/typescript-skills",
+  "title": "fugisakimatheus/typescript-skills",
+  "author": "fugisakimatheus",
+  "publishedAt": "2026-09-13T01:58:39.000Z",
+  "stars": 1,
+  "score": 5,
+  "description": "Modern TypeScript implementations of the 22 GoF design patterns, formatted as an Agent Skill for AI coding assistants and a developer playbook.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-skills",
+      "claude-skills",
+      "cursor-skills",
+      "design-patterns",
+      "development",
+      "engineering",
+      "typescript"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-13T22:27:44Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-14T07:15:58.117Z",
+  "statut": "nouveau"
+}

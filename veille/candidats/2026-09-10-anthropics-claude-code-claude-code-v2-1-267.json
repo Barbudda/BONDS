@@ -1,0 +1,20 @@
+{
+  "id": "a38ee7265d0d8cf57e78aba00f058b9f0c1004e8",
+  "source": "atom-feeds",
+  "kind": "cli",
+  "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.267",
+  "title": "anthropics/claude-code — Claude Code v2.1.267",
+  "author": null,
+  "publishedAt": "2026-09-09T19:58:08.000Z",
+  "stars": 0,
+  "score": 7,
+  "description": "• Added maxEffortLevel setting (top-level or per model under modelSettings): caps the effort level on every provider, including Bedrock, Vertex and Foundry; users can still pick a lower level • Added --system-prompt-snapshot off to render the system prompt fresh on every request instead of reusing t",
+  "raw": {
+    "repo": "anthropics/claude-code",
+    "feed": "changelog",
+    "feedUrl": "https://raw.githubusercontent.com/anthropics/claude-code/main/feed.xml",
+    "entryId": "https://github.com/anthropics/claude-code/releases/tag/v2.1.267"
+  },
+  "collecteLe": "2026-09-10T07:00:04.344Z",
+  "statut": "nouveau"
+}

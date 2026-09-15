@@ -1,0 +1,20 @@
+{
+  "id": "6cda09df36c1f6972ee0d36051ffdb047ac72cbf",
+  "source": "atom-feeds",
+  "kind": "plugin",
+  "url": "https://github.com/anthropics/claude-plugins-official/commit/f03d41e2c96f30b7b59a05566e998e6236a943e7",
+  "title": "anthropics/claude-plugins-official — Adjust SubagentStop handling and repository precedence",
+  "author": "OctavianGuzu",
+  "publishedAt": "2026-09-09T16:46:55.000Z",
+  "stars": 0,
+  "score": 6,
+  "description": "Adjust SubagentStop handling and repository precedence - SubagentStop reviews without consuming or advancing the session's Stop state; an identical diff is not reviewed twice. - SubagentStop from a different working tree than the project is skipped. - An explicit `git -C <dir>` / `cd <dir>` namin",
+  "raw": {
+    "repo": "anthropics/claude-plugins-official",
+    "feed": "commits",
+    "feedUrl": "https://github.com/anthropics/claude-plugins-official/commits.atom",
+    "entryId": "tag:github.com,2008:Grit::Commit/f03d41e2c96f30b7b59a05566e998e6236a943e7"
+  },
+  "collecteLe": "2026-09-10T07:00:04.344Z",
+  "statut": "nouveau"
+}

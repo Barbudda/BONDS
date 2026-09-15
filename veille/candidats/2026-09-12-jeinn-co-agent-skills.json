@@ -1,0 +1,30 @@
+{
+  "id": "1fadb9ca6c8fe376951455d764a9a607ac06fee4",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Jeinn-co/agent-skills",
+  "title": "Jeinn-co/agent-skills",
+  "author": "Jeinn-co",
+  "publishedAt": "2026-09-11T17:28:41.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent skills for Claude Code, Codex CLI and Grok Build. SKILL.md format, host-independent.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-tools",
+      "claude-code",
+      "codex-cli",
+      "grok",
+      "skills-sh"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-12T05:15:07Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

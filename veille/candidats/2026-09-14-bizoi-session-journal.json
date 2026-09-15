@@ -1,0 +1,35 @@
+{
+  "id": "4dbaabdbbac45501cb6a2a38ad7cbeadcfd658de",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/Bizoi/session-journal",
+  "title": "Bizoi/session-journal",
+  "author": "Bizoi",
+  "publishedAt": "2026-09-13T09:00:51.000Z",
+  "stars": 0,
+  "score": 1,
+  "description": "Auto-log every Claude Code session per git repo (opened→closed) with a /closession summary command. A dev-process journal of decisions, separate from git history.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "ai",
+      "claude",
+      "claude-code",
+      "claude-code-plugin",
+      "developer-tools",
+      "documentation",
+      "git",
+      "hooks",
+      "journal",
+      "productivity",
+      "slash-commands"
+    ],
+    "language": "Shell",
+    "license": "MIT",
+    "pushed_at": "2026-09-14T05:29:15Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-14T07:15:58.117Z",
+  "statut": "nouveau"
+}

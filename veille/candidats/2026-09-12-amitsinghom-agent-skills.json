@@ -1,0 +1,29 @@
+{
+  "id": "94344725762723c9524693be7d88042a97e0a537",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/AmitSinghOM/agent-skills",
+  "title": "AmitSinghOM/agent-skills",
+  "author": "AmitSinghOM",
+  "publishedAt": "2026-09-12T00:13:32.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Tested Agent Skills for coding agents: a changed-line code-quality gate on cqa-analyzer, a structured learning loop, and calibrated source-grounded claims. Spec-validated, CI-gated, MIT.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "code-quality",
+      "kiro",
+      "sarif"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-12T01:02:20Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "1a2a404d7c96160b1c3f66dae638c5c3b5d50a88",
+  "source": "atom-feeds",
+  "kind": "cli",
+  "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.269",
+  "title": "anthropics/claude-code — Claude Code v2.1.269",
+  "author": null,
+  "publishedAt": "2026-09-11T19:17:47.000Z",
+  "stars": 0,
+  "score": 8,
+  "description": "• Added claude plugin eval: run a plugin's eval suite against Claude Code and get scored, reproducible results (JSON + HTML report); see claude plugin eval --help • Added /output-style [name] to list and switch output styles, including over Remote Control and in cloud and other headless sessions • A",
+  "raw": {
+    "repo": "anthropics/claude-code",
+    "feed": "changelog",
+    "feedUrl": "https://raw.githubusercontent.com/anthropics/claude-code/main/feed.xml",
+    "entryId": "https://github.com/anthropics/claude-code/releases/tag/v2.1.269"
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

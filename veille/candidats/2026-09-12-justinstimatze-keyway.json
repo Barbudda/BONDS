@@ -1,0 +1,29 @@
+{
+  "id": "4114a4d1f5d61de9b8adeb2858fe04ecdd66cbc6",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/justinstimatze/keyway",
+  "title": "justinstimatze/keyway",
+  "author": "justinstimatze",
+  "publishedAt": "2026-09-11T23:22:08.000Z",
+  "stars": 0,
+  "score": 1,
+  "description": "Claude Code SessionStart/PostModelSwitch hook that injects model- and project-specific CLAUDE.md-style instruction content.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "claude-code",
+      "cli",
+      "go",
+      "hooks",
+      "llm-tooling"
+    ],
+    "language": "Go",
+    "license": "MIT",
+    "pushed_at": "2026-09-12T06:26:37Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

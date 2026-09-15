@@ -1,0 +1,29 @@
+{
+  "id": "f900b4a693088eccc73708653f6410e198d083e8",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/codemistake/bass-boost",
+  "title": "codemistake/bass-boost",
+  "author": "codemistake",
+  "publishedAt": "2026-09-10T02:33:14.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "An Agent Skill that gives a coding agent the senses it lacks: images, video, audio, reach, an outside view, and a cheaper meter.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "claude-code",
+      "llm",
+      "openrouter"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-10T02:41:59Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-10T07:00:04.344Z",
+  "statut": "nouveau"
+}

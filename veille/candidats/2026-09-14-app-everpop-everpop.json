@@ -1,0 +1,26 @@
+{
+  "id": "0a65413bad188fd1724d8045aeaf9fd4f12f6f94",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://everpop.app/agents",
+  "title": "app.everpop/everpop",
+  "author": "app.everpop",
+  "publishedAt": "2026-09-13T19:00:52.719Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Clip your own videos into published Shorts with real 48h/7d receipts and campaign payout proof.",
+  "raw": {
+    "name": "app.everpop/everpop",
+    "version": "1.0.1",
+    "repository": null,
+    "websiteUrl": "https://everpop.app/agents",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-13T19:00:52.719829Z"
+  },
+  "collecteLe": "2026-09-14T07:15:58.117Z",
+  "statut": "nouveau"
+}

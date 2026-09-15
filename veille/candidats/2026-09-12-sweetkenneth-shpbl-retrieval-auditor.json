@@ -1,0 +1,32 @@
+{
+  "id": "6495a9cb5720ebdc325d6992ddaeb5efe7999b99",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/SweetKenneth/shpbl-retrieval-auditor",
+  "title": "SweetKenneth/shpbl-retrieval-auditor",
+  "author": "SweetKenneth",
+  "publishedAt": "2026-09-11T20:19:56.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Retrieval Context Provenance Auditor — MIT reference implementation of the public SHPBL behaviour specification. Influence attribution, lineage, advisory source trust and retrieval drift for agent retrieval supply chains. Zero runtime dependencies.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agent-security",
+      "cybersecurity",
+      "deterministic",
+      "evidence",
+      "mcp",
+      "mcp-server",
+      "shpbl",
+      "tenable-cyberagents"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-11T22:15:02Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

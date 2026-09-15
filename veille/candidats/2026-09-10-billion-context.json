@@ -1,0 +1,37 @@
+{
+  "id": "13268f8abbf73ed929a8e427f8124c6e0a2b67dc",
+  "source": "npm",
+  "kind": "skill",
+  "url": "https://www.npmjs.com/package/billion-context",
+  "title": "billion-context",
+  "author": "ranxianglei",
+  "publishedAt": "2026-09-10T02:45:56.652Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Universal context-compression proxy for AI coding agents. Sits between any agent and its model API, rewriting Anthropic/OpenAI streams with acp-kernel compression. Any agent that can set a base URL (Claude Code, Codex, Cursor, Aider) works out of the box.",
+  "raw": {
+    "version": "0.1.99",
+    "repository": "https://github.com/ranxianglei/billion-context",
+    "homepage": "https://github.com/ranxianglei/billion-context#readme",
+    "license": "MIT",
+    "keywords": [
+      "context",
+      "compression",
+      "proxy",
+      "acp",
+      "ai",
+      "agent",
+      "claude-code",
+      "cursor",
+      "codex",
+      "aider",
+      "anthropic",
+      "openai",
+      "pi-package"
+    ],
+    "downloadsWeekly": 31583,
+    "keyword": "claude-code"
+  },
+  "collecteLe": "2026-09-10T07:00:04.344Z",
+  "statut": "nouveau"
+}

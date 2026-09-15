@@ -1,0 +1,36 @@
+{
+  "id": "9ac4cd6dc6fddac9df8157bdbcdfd65f3f87d3d5",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/ice-lfernandes/claude-spring-architect",
+  "title": "ice-lfernandes/claude-spring-architect",
+  "author": "ice-lfernandes",
+  "publishedAt": "2026-09-11T13:42:58.000Z",
+  "stars": 2,
+  "score": 5,
+  "description": "Generates Spring Boot projects ready for AI-assisted coding. Ships Claude Code skills/agents/hooks that enforce DDD, dependency direction, and naming across the whole stack — domain, persistence, REST, messaging, tests — so AI-written code stays on-architecture.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "ai",
+      "ai-agents",
+      "claude",
+      "claude-ai",
+      "claude-code",
+      "claude-code-skills",
+      "claude-skills",
+      "java",
+      "spring",
+      "spring-boot",
+      "springboot",
+      "springframework"
+    ],
+    "language": "Java",
+    "license": "MIT",
+    "pushed_at": "2026-09-11T19:48:07Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

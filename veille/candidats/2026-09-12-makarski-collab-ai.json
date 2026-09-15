@@ -1,0 +1,35 @@
+{
+  "id": "4ec2298d4a1cfdf15beae4180861da778940d07e",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/makarski/collab-ai",
+  "title": "makarski/collab-ai",
+  "author": "makarski",
+  "publishedAt": "2026-09-11T19:32:19.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Local messaging for AI coding agents. Connect Codex and Claude Code through an MCP server, Unix sockets, and a SQLite-backed broker.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "agent-collaboration",
+      "ai-agents",
+      "claude-code",
+      "codex",
+      "golang",
+      "mcp",
+      "mcp-server",
+      "message-broker",
+      "model-context-protocol",
+      "sqlite",
+      "unix-sockets"
+    ],
+    "language": "Go",
+    "license": "MIT",
+    "pushed_at": "2026-09-11T22:27:37Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

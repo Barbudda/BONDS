@@ -1,0 +1,31 @@
+{
+  "id": "de58fa4588a3d50e1073f74bb20e95356865a7f0",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/mark-shark/vps-ssh-hardening",
+  "title": "mark-shark/vps-ssh-hardening",
+  "author": "mark-shark",
+  "publishedAt": "2026-09-11T22:36:57.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Claude Code skill for hardening SSH access to a remote Linux server without locking yourself out. Symptom-first pitfalls, rollback-safe procedures, and an eval suite that measures whether it helps.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "claude-code",
+      "devops",
+      "fail2ban",
+      "security",
+      "ssh",
+      "ssh-hardening",
+      "sysadmin"
+    ],
+    "language": "Shell",
+    "license": "MIT",
+    "pushed_at": "2026-09-12T06:48:28Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "1a9466bfdd02a64c92277d2b5c8c1af14fe9254c",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/brightheartma/skill-reminder",
+  "title": "brightheartma/skill-reminder",
+  "author": "brightheartma",
+  "publishedAt": "2026-09-10T03:21:47.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent-agnostic reminders for relevant installed skills",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "claude-code",
+      "codex",
+      "developer-tools",
+      "workflow-automation"
+    ],
+    "language": "Shell",
+    "license": "MIT",
+    "pushed_at": "2026-09-10T04:11:55Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-10T07:00:04.344Z",
+  "statut": "nouveau"
+}

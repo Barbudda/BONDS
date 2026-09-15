@@ -1,0 +1,30 @@
+{
+  "id": "185898b4be24b2c6bd35edbb9a03c6c4a22df55a",
+  "source": "npm",
+  "kind": "mcp",
+  "url": "https://www.npmjs.com/package/@ironbee-ai/devtools",
+  "title": "@ironbee-ai/devtools",
+  "author": "serkan-ozal",
+  "publishedAt": "2026-09-14T06:24:59.948Z",
+  "stars": 0,
+  "score": 2,
+  "description": "MCP Server and CLI for IronBee DevTools",
+  "raw": {
+    "version": "0.46.0",
+    "repository": "https://github.com/ironbee-ai/ironbee-devtools",
+    "homepage": "https://github.com/ironbee-ai/ironbee-devtools",
+    "license": "Elastic-2.0",
+    "keywords": [
+      "ai",
+      "mcp",
+      "mcp-server",
+      "browser",
+      "dev-tools",
+      "debug"
+    ],
+    "downloadsWeekly": 7574,
+    "keyword": "mcp-server"
+  },
+  "collecteLe": "2026-09-14T07:15:58.117Z",
+  "statut": "nouveau"
+}

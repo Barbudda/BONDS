@@ -1,0 +1,30 @@
+{
+  "id": "be0162c8c073f2f3dce9207729584589bec418df",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/eternityspring/reelbench-skills",
+  "title": "eternityspring/reelbench-skills",
+  "author": "eternityspring",
+  "publishedAt": "2026-09-11T04:55:49.000Z",
+  "stars": 221,
+  "score": 8,
+  "description": "Learning notes and tooling skills for AI video - AI 视频相关的学习与工具 skill",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "ai-video",
+      "claude-code",
+      "claude-skills",
+      "ffmpeg",
+      "shot-analysis",
+      "video-analysis"
+    ],
+    "language": "HTML",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-09-12T01:56:22Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

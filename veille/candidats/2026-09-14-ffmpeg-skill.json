@@ -1,0 +1,35 @@
+{
+  "id": "702a07a2dc2495347595ce1cfba1d5dfdea78a5b",
+  "source": "npm",
+  "kind": "skill",
+  "url": "https://www.npmjs.com/package/ffmpeg-skill",
+  "title": "ffmpeg-skill",
+  "author": "kajisho5",
+  "publishedAt": "2026-09-14T03:17:06.105Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent Skill that gives coding agents (Claude Code, Cursor, Codex) a local video editor: 42 FFmpeg tools with a machine-readable contract, contract-derived MCP server, FFmpeg capability detection, probe-first / verify-last workflow. Cut, join, silence remo",
+  "raw": {
+    "version": "1.16.1",
+    "repository": "https://github.com/kajisho5/ffmpeg-skill",
+    "homepage": "https://github.com/kajisho5/ffmpeg-skill#readme",
+    "license": "MIT",
+    "keywords": [
+      "ffmpeg",
+      "video",
+      "video-editing",
+      "video-processing",
+      "audio",
+      "agent-skill",
+      "claude-code",
+      "cursor",
+      "codex",
+      "mcp",
+      "skill"
+    ],
+    "downloadsWeekly": 3094,
+    "keyword": "agent-skill"
+  },
+  "collecteLe": "2026-09-14T07:15:58.117Z",
+  "statut": "nouveau"
+}

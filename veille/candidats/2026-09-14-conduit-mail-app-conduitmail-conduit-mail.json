@@ -1,0 +1,26 @@
+{
+  "id": "60a3b45c4836c4ef98e5562096bc2834f2bc9a29",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://conduitmail.app/",
+  "title": "Conduit Mail (app.conduitmail/conduit-mail)",
+  "author": "app.conduitmail",
+  "publishedAt": "2026-09-13T17:09:42.634Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Your mailbox for MCP clients: search, read, draft, send, rules and notes. Sending is off by default.",
+  "raw": {
+    "name": "app.conduitmail/conduit-mail",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://conduitmail.app",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-13T17:09:42.634655Z"
+  },
+  "collecteLe": "2026-09-14T07:15:58.117Z",
+  "statut": "nouveau"
+}

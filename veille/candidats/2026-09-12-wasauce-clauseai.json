@@ -1,0 +1,28 @@
+{
+  "id": "adca94a31ec42c2f2b99d3ac2b1bcc65948788a7",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/wasauce/clauseai",
+  "title": "wasauce/clauseai",
+  "author": "wasauce",
+  "publishedAt": "2026-09-11T22:11:48.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Generate startup legal documents from attorney-drafted templates: NDAs, MSAs, DPAs, privacy policies, offer letters, and more. Download PDF, ODT, or Markdown through MCP or an agent skill. No account required.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "legal",
+      "mcp",
+      "mcp-server"
+    ],
+    "language": "Python",
+    "license": null,
+    "pushed_at": "2026-09-11T23:57:30Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

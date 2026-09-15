@@ -1,0 +1,26 @@
+{
+  "id": "5d6c44b0d0f83bc3107d49386cf6d299110ad3a0",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://402rates.com/integration",
+  "title": "402rates agent tests and data (com.402rates/compass)",
+  "author": "com.402rates",
+  "publishedAt": "2026-09-09T18:45:01.823Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Free agent tests (no account or payment); paid ping, treasury data, settlement costs.",
+  "raw": {
+    "name": "com.402rates/compass",
+    "version": "0.1.0",
+    "repository": null,
+    "websiteUrl": "https://402rates.com/integration/",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-09T18:45:01.823988Z"
+  },
+  "collecteLe": "2026-09-10T07:00:04.344Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "d214f1b86bcedbdea183f43592752449ef2909fe",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/ChenneyZhuang/agent-skills-cn",
+  "title": "ChenneyZhuang/agent-skills-cn",
+  "author": "ChenneyZhuang",
+  "publishedAt": "2026-09-14T05:01:49.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Bilingual (EN/CN) agent skills: email deliverability audit, competitor recon, resume localization CN→EN, delivery checklist — battle-tested domain workflows as open SKILL.md files.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "bilingual",
+      "claude-code",
+      "competitor-research",
+      "dsh",
+      "dsh-plugin",
+      "email-deliverability",
+      "hermes",
+      "resume",
+      "skill-library"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-09-14T05:23:26Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-14T07:15:58.117Z",
+  "statut": "nouveau"
+}

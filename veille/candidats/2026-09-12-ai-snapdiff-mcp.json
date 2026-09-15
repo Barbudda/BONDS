@@ -1,0 +1,29 @@
+{
+  "id": "e4a5cef3f6403f47d7c5806fe1b47525875f223f",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/corralimited/snapdiff-mcp",
+  "title": "ai.snapdiff/mcp",
+  "author": "ai.snapdiff",
+  "publishedAt": "2026-09-11T07:55:42.900Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Visual-diff & change-detection tools that catch agentic UI drift for coding agents.",
+  "raw": {
+    "name": "ai.snapdiff/mcp",
+    "version": "0.5.0",
+    "repository": "https://github.com/corralimited/snapdiff-mcp",
+    "websiteUrl": null,
+    "remotes": [],
+    "packages": [
+      {
+        "registryType": "npm",
+        "identifier": "@corralimited/snapdiff-mcp"
+      }
+    ],
+    "status": "active",
+    "updatedAt": "2026-09-11T07:55:42.900045Z"
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "6ce8943dcb6e1caa52b4f00988c92aa0d7e5c430",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/jacek4yang/codebuddy-proxy",
+  "title": "jacek4yang/codebuddy-proxy",
+  "author": "jacek4yang",
+  "publishedAt": "2026-09-12T03:29:09.000Z",
+  "stars": 0,
+  "score": 1,
+  "description": "High-performance Rust Anthropic Messages API proxy for CodeBuddy, optimized for Claude Code and deepseek-v4.1-flash.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "anthropic",
+      "claude-code",
+      "codebuddy",
+      "deepseek",
+      "llm",
+      "proxy",
+      "rust"
+    ],
+    "language": "Rust",
+    "license": "MIT",
+    "pushed_at": "2026-09-12T06:10:51Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

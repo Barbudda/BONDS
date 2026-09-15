@@ -1,0 +1,31 @@
+{
+  "id": "22250e8fe45d831cf4d06d96bb364d633339e91a",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/GRD-Chang/grill-engineering",
+  "title": "GRD-Chang/grill-engineering",
+  "author": "GRD-Chang",
+  "publishedAt": "2026-09-14T03:11:43.000Z",
+  "stars": 2,
+  "score": 3,
+  "description": "From Matt Pocock Skills to working code. Automate GitHub ticket development, verification, and repair with Codex.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "automation",
+      "codex",
+      "developer-tools",
+      "github-issues",
+      "grill-me"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-14T04:32:19Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-14T07:15:58.117Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "a8011bcff9318f645643672611521e25b3335769",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/weihermans/VOLO",
+  "title": "ai.flyvolo/knowledge",
+  "author": "ai.flyvolo",
+  "publishedAt": "2026-09-14T05:40:00.072Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Evidence-graded, task-level record of how AI and automation change 70 occupations. Read-only.",
+  "raw": {
+    "name": "ai.flyvolo/knowledge",
+    "version": "0.1.0",
+    "repository": "https://github.com/weihermans/VOLO",
+    "websiteUrl": "https://flyvolo.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-14T05:40:00.072325Z"
+  },
+  "collecteLe": "2026-09-14T07:15:58.117Z",
+  "statut": "nouveau"
+}

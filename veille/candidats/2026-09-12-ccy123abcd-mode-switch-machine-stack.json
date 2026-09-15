@@ -1,0 +1,33 @@
+{
+  "id": "b82a12cb0877fee570d3de9e906678577af98544",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/ccy123abcd/mode-switch-machine-stack",
+  "title": "ccy123abcd/mode-switch-machine-stack",
+  "author": "ccy123abcd",
+  "publishedAt": "2026-09-12T03:57:26.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "One command flips your whole machine stack - VPN, background agents, local services, model tier - from a single YAML mode matrix. Watchdogs repair the current mode and never revive what you switched off.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "automation",
+      "claude-code",
+      "hermes",
+      "local-services",
+      "openclaw",
+      "power-management",
+      "vpn",
+      "watchdog"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-12T04:06:53Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

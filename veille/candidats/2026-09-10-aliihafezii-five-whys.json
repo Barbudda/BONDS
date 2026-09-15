@@ -1,0 +1,30 @@
+{
+  "id": "ef453acc3ffcda5a54dd6f9191064709ae6a8360",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/aliihafezii/five-whys",
+  "title": "aliihafezii/five-whys",
+  "author": "aliihafezii",
+  "publishedAt": "2026-09-10T05:07:32.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Taiichi Ohno's Five Whys run in both directions: backward from a failure to a systemic root cause, and forward from a claim to the intermediate steps required to reach it.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "critical-thinking",
+      "five-whys",
+      "postmortem",
+      "root-cause-analysis"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-09-10T06:10:22Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-10T07:00:04.344Z",
+  "statut": "nouveau"
+}

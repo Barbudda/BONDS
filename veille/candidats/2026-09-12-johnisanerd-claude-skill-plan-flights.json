@@ -1,0 +1,30 @@
+{
+  "id": "1d480bcc76bb79d00eac0dea6fd56142a1a8cfef",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/johnisanerd/claude-skill-plan-flights",
+  "title": "johnisanerd/claude-skill-plan-flights",
+  "author": "johnisanerd",
+  "publishedAt": "2026-09-11T21:54:54.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Claude/agent skill: plan flights with ranked options and Google Flights price insights, powered by the Apify Google Flights Data Scraper.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "apify",
+      "claude-skills",
+      "flights",
+      "mcp",
+      "travel"
+    ],
+    "language": "Python",
+    "license": null,
+    "pushed_at": "2026-09-12T01:21:59Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

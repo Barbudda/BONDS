@@ -1,0 +1,42 @@
+{
+  "id": "908a94af74e8fbfac61dfd7e951d15f312aab585",
+  "source": "npm",
+  "kind": "mcp",
+  "url": "https://www.npmjs.com/package/@yawlabs/postgres-mcp",
+  "title": "@yawlabs/postgres-mcp",
+  "author": "jeffyaw",
+  "publishedAt": "2026-09-14T03:57:19.077Z",
+  "stars": 0,
+  "score": 3,
+  "description": "PostgreSQL MCP server, read-only by default: query, schema introspection, EXPLAIN plans, index advisor, and DBA health checks.",
+  "raw": {
+    "version": "0.13.0",
+    "repository": "https://github.com/YawLabs/postgres-mcp",
+    "homepage": "https://yaw.sh/mcp-servers/postgres-mcp/",
+    "license": "MIT",
+    "keywords": [
+      "postgres",
+      "postgresql",
+      "database",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "ai",
+      "agent",
+      "claude",
+      "claude-code",
+      "cursor",
+      "llm",
+      "sql",
+      "schema",
+      "explain",
+      "dba",
+      "index-advisor",
+      "query-optimization"
+    ],
+    "downloadsWeekly": 8572,
+    "keyword": "mcp-server"
+  },
+  "collecteLe": "2026-09-14T07:15:58.117Z",
+  "statut": "nouveau"
+}

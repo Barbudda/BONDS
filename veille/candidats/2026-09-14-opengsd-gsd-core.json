@@ -1,0 +1,32 @@
+{
+  "id": "1a0c3df1de440d8f1efd46d558deb282fec16adb",
+  "source": "npm",
+  "kind": "skill",
+  "url": "https://www.npmjs.com/package/@opengsd/gsd-core",
+  "title": "@opengsd/gsd-core",
+  "author": "GitHub Actions",
+  "publishedAt": "2026-09-14T00:01:33.730Z",
+  "stars": 0,
+  "score": 3,
+  "description": "GSD Core is a meta-prompting, context engineering, and spec-driven development system for AI coding agents.",
+  "raw": {
+    "version": "1.14.0",
+    "repository": "https://github.com/open-gsd/gsd-core",
+    "homepage": "https://github.com/open-gsd/gsd-core",
+    "license": "MIT",
+    "keywords": [
+      "claude",
+      "claude-code",
+      "ai",
+      "meta-prompting",
+      "context-engineering",
+      "spec-driven-development",
+      "codex",
+      "codex-cli"
+    ],
+    "downloadsWeekly": 9526,
+    "keyword": "claude-code"
+  },
+  "collecteLe": "2026-09-14T07:15:58.117Z",
+  "statut": "nouveau"
+}

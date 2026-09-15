@@ -1,0 +1,29 @@
+{
+  "id": "683538e48e015a7040105c03627bd1ef10bab5f8",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/Vanclief/promptlang",
+  "title": "Vanclief/promptlang",
+  "author": "Vanclief",
+  "publishedAt": "2026-09-10T01:53:38.000Z",
+  "stars": 0,
+  "score": 1,
+  "description": "Instruction syntax highlighting for Codex CLI, Pi, and Claude Code via Ctrl+G.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "claude-code",
+      "codex",
+      "pi",
+      "prompt-engineering",
+      "syntax-highlighting"
+    ],
+    "language": "Rust",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-09-10T04:51:42Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-10T07:00:04.344Z",
+  "statut": "nouveau"
+}

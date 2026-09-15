@@ -1,0 +1,26 @@
+{
+  "id": "b70abbcb9dc67d0ea7620698ac267a8ec3cd9ccc",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://docs.once.app/mcp",
+  "title": "ONCE (app.once/mcp)",
+  "author": "app.once",
+  "publishedAt": "2026-09-11T20:26:19.716Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Music distribution for agents: upload, AI-check, submit and track releases on ONCE.",
+  "raw": {
+    "name": "app.once/mcp",
+    "version": "0.1.0",
+    "repository": null,
+    "websiteUrl": "https://docs.once.app/mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-11T20:26:19.71615Z"
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

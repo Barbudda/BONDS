@@ -1,0 +1,21 @@
+{
+  "id": "28f06dd60d9fdca679413f0fb74152be6bfa00ad",
+  "source": "hn",
+  "kind": "inconnu",
+  "url": "https://news.ycombinator.com/item?id=49672213",
+  "title": "Novgraph: Persistent Knowledge Graph for Codebases",
+  "author": "Shourya_55",
+  "publishedAt": "2026-09-12T13:39:22.000Z",
+  "stars": 3,
+  "score": 1,
+  "description": "Hello HN , I built a knowledge graph engine for codebases - Records why each change was made — written back by agents as they work, so it gets better the longer you use it - Dashboard stays in sync with commits and updates from GitHub and GitLab - Flags stale files&#x2F;code and deranks them interna",
+  "raw": {
+    "objectID": "49672213",
+    "hnUrl": "https://news.ycombinator.com/item?id=49672213",
+    "points": 3,
+    "num_comments": 2,
+    "query": "claude code"
+  },
+  "collecteLe": "2026-09-14T07:15:58.117Z",
+  "statut": "nouveau"
+}

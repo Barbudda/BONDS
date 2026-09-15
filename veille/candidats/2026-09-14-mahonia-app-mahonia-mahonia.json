@@ -1,0 +1,26 @@
+{
+  "id": "9ed62cc6fb2660874bfe0b007bcea99804fee927",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/ryankiley/mahonia",
+  "title": "Mahonia (app.mahonia/mahonia)",
+  "author": "app.mahonia",
+  "publishedAt": "2026-09-12T16:21:24.471Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Read and edit Mahonia backpacking gear lists via share and edit links; no account needed.",
+  "raw": {
+    "name": "app.mahonia/mahonia",
+    "version": "1.0.0",
+    "repository": "https://github.com/ryankiley/mahonia",
+    "websiteUrl": "https://mahonia.app/about",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-12T16:21:24.471305Z"
+  },
+  "collecteLe": "2026-09-14T07:15:58.117Z",
+  "statut": "nouveau"
+}

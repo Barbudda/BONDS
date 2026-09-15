@@ -1,0 +1,21 @@
+{
+  "id": "2243bc95a09dddf9ae579af2d416f1f55c45955a",
+  "source": "hn",
+  "kind": "inconnu",
+  "url": "https://news.ycombinator.com/item?id=49688861",
+  "title": "Ask HN: Is there an emerging pattern for NEGATIVESKILLS.md files?",
+  "author": "mehmetoguzderin",
+  "publishedAt": "2026-09-13T21:23:17.000Z",
+  "stars": 3,
+  "score": 2,
+  "description": "I am increasingly hitting cases where agents pick something from skills in part due to regex-based reading, since putting them all in context would be less efficient, leave out the negative, and do something exactly opposite of what is intended. Just like negative prompts for diffusion models, I fee",
+  "raw": {
+    "objectID": "49688861",
+    "hnUrl": "https://news.ycombinator.com/item?id=49688861",
+    "points": 3,
+    "num_comments": 2,
+    "query": "agent skills"
+  },
+  "collecteLe": "2026-09-14T07:15:58.117Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "0f266875e1e3c9ef7689fa1ce72d0527e28dd9ba",
+  "source": "atom-feeds",
+  "kind": "agent",
+  "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v2026.9.11",
+  "title": "NousResearch/hermes-agent — Hermes Agent v0.21.2 (v2026.9.11)",
+  "author": "teknium1",
+  "publishedAt": "2026-09-11T19:20:31.000Z",
+  "stars": 0,
+  "score": 8,
+  "description": "Hermes Agent v0.21.2 (v2026.9.11) — The state.db Patch Release Release Date: September 11, 2026 Patch release. v0.21.0 shipped a large rewrite of the session store's connection handling, and for some installs it made state.db fragile: second writers cancelling each other's locks, healthy databases r",
+  "raw": {
+    "repo": "NousResearch/hermes-agent",
+    "feed": "releases",
+    "feedUrl": "https://github.com/NousResearch/hermes-agent/releases.atom",
+    "entryId": "tag:github.com,2008:Repository/1024554267/v2026.9.11"
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

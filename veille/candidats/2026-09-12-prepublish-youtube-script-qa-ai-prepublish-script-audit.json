@@ -1,0 +1,26 @@
+{
+  "id": "677153e37cf34ad9dc7e13d365c643ea22d77f8a",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://prepublish.ai/mcp-server",
+  "title": "PrePublish - YouTube script QA (ai.prepublish/script-audit)",
+  "author": "ai.prepublish",
+  "publishedAt": "2026-09-10T11:32:39.824Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Audit a YouTube script before recording: hook, pacing, drop-off risk, copy-paste rewrites.",
+  "raw": {
+    "name": "ai.prepublish/script-audit",
+    "version": "1.0.1",
+    "repository": null,
+    "websiteUrl": "https://prepublish.ai/mcp-server",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-10T11:32:39.824127Z"
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

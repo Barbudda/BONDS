@@ -1,0 +1,21 @@
+{
+  "id": "427889d79e50205a324b7f151825c593754c365d",
+  "source": "hn",
+  "kind": "inconnu",
+  "url": "https://news.ycombinator.com/item?id=49635577",
+  "title": "Ask HN: Would you use an MCP server for your personality test result?",
+  "author": "LeoLeaS",
+  "publishedAt": "2026-09-09T22:37:16.000Z",
+  "stars": 1,
+  "score": 2,
+  "description": "I run JungOcean, a free Big Five + Jungian type test that stores your result with no account. I'm considering an API or an MCP server so you could bring your own result into Claude or ChatGPT and ask questions against it. Would you use that, and for what? Evaluating if I should build it, and what.",
+  "raw": {
+    "objectID": "49635577",
+    "hnUrl": "https://news.ycombinator.com/item?id=49635577",
+    "points": 1,
+    "num_comments": 0,
+    "query": "mcp server"
+  },
+  "collecteLe": "2026-09-10T07:00:04.344Z",
+  "statut": "nouveau"
+}

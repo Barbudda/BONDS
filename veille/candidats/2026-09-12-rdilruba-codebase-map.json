@@ -1,0 +1,37 @@
+{
+  "id": "c99c1ba7036144726aacf193cad42b1e7042eb3a",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/rdilruba/codebase-map",
+  "title": "rdilruba/codebase-map",
+  "author": "rdilruba",
+  "publishedAt": "2026-09-11T18:46:51.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Turn an unfamiliar repo into something you can contribute to. An agent skill that maps architecture, traces real flows, and writes it all to docs/codebase-map/.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "architecture",
+      "claude-code",
+      "claude-code-skill",
+      "claude-code-skills",
+      "claude-skills",
+      "codebase-analysis",
+      "codex-skill",
+      "codex-skills",
+      "developer-tools",
+      "documentation",
+      "mermaid",
+      "onboarding"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-09-11T21:23:03Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

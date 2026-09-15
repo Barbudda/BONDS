@@ -1,0 +1,29 @@
+{
+  "id": "abf007a041a2793932911c8dac18c1205de42f0f",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/ero-qt/by-the-book",
+  "title": "ero-qt/by-the-book",
+  "author": "ero-qt",
+  "publishedAt": "2026-09-11T08:50:22.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Another Claude feature implementation workflow skill: issue to pull request on one fixed path, with a gate before every artifact.",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "claude-code",
+      "claude-plugin",
+      "github",
+      "tdd",
+      "workflow"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-09-11T18:15:43Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

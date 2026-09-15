@@ -1,0 +1,27 @@
+{
+  "id": "0f97f1a0e030ba4369a89278b68be7a330925ca1",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/aiybiz/aiybiz-next",
+  "title": "Atako (ai.atako/mcp)",
+  "author": "ai.atako",
+  "publishedAt": "2026-09-10T11:38:52.479Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Remote MCP server to read and manage your Atako AI agents, messages, files, and integrations.",
+  "raw": {
+    "name": "ai.atako/mcp",
+    "version": "0.1.0",
+    "repository": "https://github.com/aiybiz/aiybiz-next",
+    "websiteUrl": "https://atako.ai/en/developers",
+    "remotes": [
+      "streamable-http",
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-10T11:38:52.479628Z"
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "3ab2c21e6d3663cdf6c1c3bc6deda5688fc8aebc",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/haoyuchang0-ai/skill-manager",
+  "title": "haoyuchang0-ai/skill-manager",
+  "author": "haoyuchang0-ai",
+  "publishedAt": "2026-09-14T05:47:07.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "A small Codex skill to inspect installed skills, understand usage, and update without losing local edits.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "codex",
+      "developer-tools",
+      "python",
+      "skill-manager"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-14T05:47:53Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-14T07:15:58.117Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "45a0faf0fbd2da18c3278cce7600de8c2640c304",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/deserteaglemj/orbitdiff",
+  "title": "deserteaglemj/orbitdiff",
+  "author": "deserteaglemj",
+  "publishedAt": "2026-09-12T00:46:47.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Track confirmed changes in public Instagram following lists. Local-first CLI plus portable Agent Skill.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "change-detection",
+      "claude-code",
+      "codex",
+      "cursor",
+      "gemini-cli",
+      "github-copilot",
+      "instagram",
+      "instagram-tracker",
+      "local-first",
+      "privacy",
+      "python",
+      "social-graph",
+      "social-media",
+      "sqlite"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-12T01:59:09Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

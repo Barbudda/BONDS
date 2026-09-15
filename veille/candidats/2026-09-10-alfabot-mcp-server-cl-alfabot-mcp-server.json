@@ -1,0 +1,26 @@
+{
+  "id": "1bdfeb4990970f90370926812d1c24d9d0bd2bb8",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://alfabot.cl/",
+  "title": "Alfabot MCP Server (cl.alfabot/mcp-server)",
+  "author": "cl.alfabot",
+  "publishedAt": "2026-09-09T13:46:49.691Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Consulta de planes de productos Alfabot y agendamiento de reuniones para colegios y empresas",
+  "raw": {
+    "name": "cl.alfabot/mcp-server",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://alfabot.cl/",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-09T13:46:49.691688Z"
+  },
+  "collecteLe": "2026-09-10T07:00:04.344Z",
+  "statut": "nouveau"
+}

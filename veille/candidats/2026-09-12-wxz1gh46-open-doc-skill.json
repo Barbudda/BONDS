@@ -1,0 +1,32 @@
+{
+  "id": "47f13d0f0472fcf56ee7c11f76e3bac5063aaf19",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/wxz1gh46/open-doc-skill",
+  "title": "wxz1gh46/open-doc-skill",
+  "author": "wxz1gh46",
+  "publishedAt": "2026-09-12T01:42:51.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "模型无关的通用文档处理 Skill：以提示词工程为核心资产，跨模型/跨格式/跨任务复用（摘要·抽取·分类·对比·溯源问答·缺失检测）",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "citation",
+      "document-processing",
+      "llm",
+      "model-agnostic",
+      "prompt-engineering",
+      "rag",
+      "summarization"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-12T01:44:11Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "10e9db15f399bae1650d49e84abd5d000f570f11",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/EtherealMingo/university-teacher-skills",
+  "title": "EtherealMingo/university-teacher-skills",
+  "author": "EtherealMingo",
+  "publishedAt": "2026-09-10T05:51:19.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "高校教师 AI 提效技能包：22 个子技能覆盖教学·科研·指导·行政事务·考核，含自建中文 office 产出层（Word 原生批注 / 课件 / 成绩分析）。适用于 Claude Code、Codex、DSH 等支持 Agent Skills 的客户端。",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "academic",
+      "agent-skills",
+      "chinese",
+      "claude-code",
+      "codex",
+      "docx",
+      "education",
+      "higher-education",
+      "pptx",
+      "productivity",
+      "research",
+      "teacher-tools",
+      "teaching",
+      "university",
+      "xlsx"
+    ],
+    "language": "Python",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-09-10T06:45:29Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-10T07:00:04.344Z",
+  "statut": "nouveau"
+}

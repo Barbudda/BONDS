@@ -1,0 +1,31 @@
+{
+  "id": "b1267ed5d09abbc2e9808900780e4292ef5f484e",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/tamashi486/dsh-openspec",
+  "title": "tamashi486/dsh-openspec",
+  "author": "tamashi486",
+  "publishedAt": "2026-09-11T11:41:24.000Z",
+  "stars": 1,
+  "score": 5,
+  "description": "把 OpenSpec（规范驱动开发）接入 DeepSeek Harness：内置六个 agent skill，并从插件自身依赖解析 openspec CLI，无需全局安装、无需按项目拷贝 .agents/skills ｜ OpenSpec (spec-driven development) for DeepSeek Harness: six bundled agent skills + CLI resolution from the plugin dependency. No global install.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-coding-agent",
+      "deepseek-harness",
+      "dsh-plugin",
+      "openspec",
+      "sdd",
+      "spec-driven-development"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-12T03:42:24Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

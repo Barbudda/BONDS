@@ -1,0 +1,31 @@
+{
+  "id": "b43505ec2130ebb00c4467699c15c600ad3c45db",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/minekurs53-cmd/st-preset-engineering",
+  "title": "minekurs53-cmd/st-preset-engineering",
+  "author": "minekurs53-cmd",
+  "publishedAt": "2026-09-14T05:59:25.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent Skill for SillyTavern preset engineering: autopsy → diagnose → surgery → verify → handover, with a placeholder pipeline that keeps sensitive text out of the agent's context. 中英双语 skill 与文档。",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-safety",
+      "claude-code",
+      "prompt-engineering",
+      "sillytavern",
+      "sillytavern-preset",
+      "skill"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-09-14T07:02:35Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-14T07:15:58.117Z",
+  "statut": "nouveau"
+}

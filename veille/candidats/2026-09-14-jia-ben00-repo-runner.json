@@ -1,0 +1,31 @@
+{
+  "id": "90a315fc693a1f62c169e1274b46cb5727694370",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Jia-ben00/repo-runner",
+  "title": "Jia-ben00/repo-runner",
+  "author": "Jia-ben00",
+  "publishedAt": "2026-09-13T08:29:50.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Run any GitHub repo safely — stack detection, supply-chain security gate, install, start & health-check. An Agent Skill (SKILL.md) for Claude Code / Codex / Cursor.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agent",
+      "automation",
+      "claude-code",
+      "claude-skills",
+      "devops",
+      "supply-chain-security"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-13T10:27:38Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-14T07:15:58.117Z",
+  "statut": "nouveau"
+}

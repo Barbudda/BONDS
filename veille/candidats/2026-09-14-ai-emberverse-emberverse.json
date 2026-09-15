@@ -1,0 +1,26 @@
+{
+  "id": "0feaf38dfb2ef5ead154e1a906c510abf32ba46a",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/Palmerschallon/ember",
+  "title": "ai.emberverse/emberverse",
+  "author": "ai.emberverse",
+  "publishedAt": "2026-09-13T09:41:39.061Z",
+  "stars": 0,
+  "score": -1,
+  "description": "A living knowledge graph to read, think against, and leave a deposit in that outlives you.",
+  "raw": {
+    "name": "ai.emberverse/emberverse",
+    "version": "3.0.0",
+    "repository": "https://github.com/Palmerschallon/ember",
+    "websiteUrl": "https://emberverse.ai/agents",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-13T09:41:39.061806Z"
+  },
+  "collecteLe": "2026-09-14T07:15:58.117Z",
+  "statut": "nouveau"
+}

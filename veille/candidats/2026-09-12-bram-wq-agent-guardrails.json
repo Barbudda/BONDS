@@ -1,0 +1,32 @@
+{
+  "id": "b7c1ea9b0994cf30e585f15eb1a868b41a8cf626",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/bram-wq/agent-guardrails",
+  "title": "bram-wq/agent-guardrails",
+  "author": "bram-wq",
+  "publishedAt": "2026-09-12T04:07:28.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Deterministic guard hooks for Claude Code and other coding agents: seven production hooks, 337 paired tests, zero dependencies, one-command install",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "agentic-engineering",
+      "ai-safety",
+      "claude-code",
+      "coding-agents",
+      "developer-tools",
+      "guardrails",
+      "hooks",
+      "llm"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-12T06:50:54Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

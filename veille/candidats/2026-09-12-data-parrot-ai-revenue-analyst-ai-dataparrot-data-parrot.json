@@ -1,0 +1,26 @@
+{
+  "id": "5a82788d007331d3b167ea97dd1b872a8e013809",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://dataparrot.ai/docs/mcp",
+  "title": "Data Parrot AI Revenue Analyst (ai.dataparrot/data-parrot)",
+  "author": "ai.dataparrot",
+  "publishedAt": "2026-09-11T20:00:25.076Z",
+  "stars": 0,
+  "score": -4,
+  "description": "Data Parrot brings AI revenue analysis of your HubSpot data into your AI tools.",
+  "raw": {
+    "name": "ai.dataparrot/data-parrot",
+    "version": "1.1.0",
+    "repository": null,
+    "websiteUrl": "https://dataparrot.ai/docs/mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-11T20:00:25.076543Z"
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

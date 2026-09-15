@@ -1,0 +1,20 @@
+{
+  "id": "a754c5c42a5b53c5fce6b83e621e2c12bc676722",
+  "source": "atom-feeds",
+  "kind": "cli",
+  "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.268",
+  "title": "anthropics/claude-code — Claude Code v2.1.268",
+  "author": null,
+  "publishedAt": "2026-09-10T20:30:46.000Z",
+  "stars": 0,
+  "score": 8,
+  "description": "• Added to the Claude apps gateway: with pricing: set in gateway.yaml, signed-in Claude Code clients receive the same rates through managed settings, so /cost and telemetry match the spend meter • Added a startup warning for gateways when access_control.allow_cidrs is empty, and a one-time warning t",
+  "raw": {
+    "repo": "anthropics/claude-code",
+    "feed": "changelog",
+    "feedUrl": "https://raw.githubusercontent.com/anthropics/claude-code/main/feed.xml",
+    "entryId": "https://github.com/anthropics/claude-code/releases/tag/v2.1.268"
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "5912c93c93a9fe92e2fac0ea7ef0be8f400facd0",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Jessmatth/invoice-auditor",
+  "title": "Jessmatth/invoice-auditor",
+  "author": "Jessmatth",
+  "publishedAt": "2026-09-11T02:11:35.000Z",
+  "stars": 0,
+  "score": 0,
+  "description": "A Claude skill that extracts invoices and proves the extraction is correct. Model extracts, code audits the arithmetic. 0 false positives on 76 real invoices; found 2 mislabeled records in a public training dataset.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "accounts-payable",
+      "claude",
+      "claude-code",
+      "claude-skills",
+      "data-extraction",
+      "document-extraction",
+      "evaluation",
+      "invoice",
+      "ocr"
+    ],
+    "language": "Python",
+    "license": null,
+    "pushed_at": "2026-09-11T17:03:05Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

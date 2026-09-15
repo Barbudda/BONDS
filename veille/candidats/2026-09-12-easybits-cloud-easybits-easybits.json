@@ -1,0 +1,31 @@
+{
+  "id": "4d1b1df8faf717d4123a3194aaf7074dcc1e67fd",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/blissito/easybits",
+  "title": "EasyBits (cloud.easybits/easybits)",
+  "author": "cloud.easybits",
+  "publishedAt": "2026-09-10T15:38:43.263Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Persistent Linux microVMs for agents: root, internet, sub-second resume and a public URL.",
+  "raw": {
+    "name": "cloud.easybits/easybits",
+    "version": "0.3.5",
+    "repository": "https://github.com/blissito/easybits",
+    "websiteUrl": "https://www.easybits.cloud",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [
+      {
+        "registryType": "npm",
+        "identifier": "@easybits.cloud/mcp"
+      }
+    ],
+    "status": "active",
+    "updatedAt": "2026-09-10T15:38:43.263225Z"
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

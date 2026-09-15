@@ -1,0 +1,33 @@
+{
+  "id": "7fd040725e62de2425a7f9dfe7c8423c155356be",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/buenapp/vcenter-mcp",
+  "title": "buenapp/vcenter-mcp",
+  "author": "buenapp",
+  "publishedAt": "2026-09-12T02:58:33.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "VMware vCenter MCP server on the Enchilada Framework",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "mcp",
+      "mcp-server",
+      "mcp-servers",
+      "vcenter",
+      "vcenter-api",
+      "vcenter-server",
+      "vmware",
+      "vsphere",
+      "vsphere-api"
+    ],
+    "language": "PHP",
+    "license": "BSD-2-Clause",
+    "pushed_at": "2026-09-12T03:41:01Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

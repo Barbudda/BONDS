@@ -1,0 +1,36 @@
+{
+  "id": "f18259213360b0003cdff0a48cfa7550791c7c99",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/ip930/patentmax-patent-search",
+  "title": "ip930/patentmax-patent-search",
+  "author": "ip930",
+  "publishedAt": "2026-09-10T04:56:16.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "让 AI 真的会查专利 — 接入全球专利库的 MCP 检索 Skill",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agent",
+      "china-patent",
+      "claude-skill",
+      "intellectual-property",
+      "llm-tools",
+      "novelty-search",
+      "patent",
+      "patent-api",
+      "patent-search",
+      "prior-art",
+      "skillhub"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-10T05:30:32Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-10T07:00:04.344Z",
+  "statut": "nouveau"
+}

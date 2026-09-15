@@ -1,0 +1,33 @@
+{
+  "id": "3d1a583af034fa7acb9710d96e120d57c2b2be65",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/calmsprite2001/ai-trip-guide-skills",
+  "title": "calmsprite2001/ai-trip-guide-skills",
+  "author": "calmsprite2001",
+  "publishedAt": "2026-09-13T10:07:42.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "把一句话旅行需求变成手机端可打开的攻略页 + 社交图文卡片（适合中国境内大陆旅游攻略制作）。两个 Claude Skill：trip-guide-builder / social-card-render",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "ai-agent",
+      "claude-skill",
+      "claude-skills",
+      "codex",
+      "html-report",
+      "travel-guide",
+      "travel-planner",
+      "workbuddy",
+      "xiaohongshu"
+    ],
+    "language": "HTML",
+    "license": "MIT",
+    "pushed_at": "2026-09-13T10:28:57Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-14T07:15:58.117Z",
+  "statut": "nouveau"
+}

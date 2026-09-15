@@ -1,0 +1,29 @@
+{
+  "id": "0b65217bae73073e92e039e79fdd4e46d58df435",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/alz-ahm/gtdbrain-claude-plugin",
+  "title": "alz-ahm/gtdbrain-claude-plugin",
+  "author": "alz-ahm",
+  "publishedAt": "2026-09-13T07:11:16.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "GTD Brain for Claude: your Getting Things Done board as an MCP connector plus GTD skills and slash commands (Claude Code, Cowork, Desktop).",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "claude-code",
+      "claude-plugin",
+      "gtd",
+      "mcp",
+      "productivity"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-09-13T07:11:20Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-14T07:15:58.117Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "1a188200bbff478129be363001e050c87bf7f143",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://foodphoto.ai/mcp/docs",
+  "title": "FoodPhoto (ai.foodphoto/studio)",
+  "author": "ai.foodphoto",
+  "publishedAt": "2026-09-12T00:12:25.075Z",
+  "stars": 0,
+  "score": -4,
+  "description": "Create food photos, menus and restaurant campaigns. Account-based paid service with Stripe checkout.",
+  "raw": {
+    "name": "ai.foodphoto/studio",
+    "version": "1.0.1",
+    "repository": null,
+    "websiteUrl": "https://foodphoto.ai/mcp/docs",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-12T00:12:25.075617Z"
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

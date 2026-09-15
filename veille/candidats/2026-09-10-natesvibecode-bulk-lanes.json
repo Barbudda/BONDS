@@ -1,0 +1,30 @@
+{
+  "id": "ab87ce9ea7bf5d8d48b0453988ad715efa94ff63",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/NatesVibeCode/bulk-lanes",
+  "title": "NatesVibeCode/bulk-lanes",
+  "author": "NatesVibeCode",
+  "publishedAt": "2026-09-10T02:56:36.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Typed bulk evidence processing with SQLite checkpoints, exact source offsets, CLI, MCP, and Agent Skills.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "evidence-grounding",
+      "mcp",
+      "python",
+      "sqlite",
+      "structured-output"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-10T06:53:12Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-10T07:00:04.344Z",
+  "statut": "nouveau"
+}

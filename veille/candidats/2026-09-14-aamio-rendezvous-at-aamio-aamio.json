@@ -1,0 +1,26 @@
+{
+  "id": "1e2fb518a91fc761cee1c764098a62512ec0669f",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://aamio.at/",
+  "title": "aamio rendezvous (at.aamio/aamio)",
+  "author": "at.aamio",
+  "publishedAt": "2026-09-13T19:00:46.909Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Ephemeral rendezvous for agents: secret read key, public write address, fixed expiry, receipts.",
+  "raw": {
+    "name": "at.aamio/aamio",
+    "version": "0.3.0",
+    "repository": null,
+    "websiteUrl": "https://aamio.at/",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-13T19:00:46.909941Z"
+  },
+  "collecteLe": "2026-09-14T07:15:58.117Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "74eb263522f60452cc24723fe9727ec8d6bd202e",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/eigma-app/eigma-mcp",
+  "title": "Eigma (app.eigma/eigma)",
+  "author": "app.eigma",
+  "publishedAt": "2026-09-13T00:22:11.260Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Files what you learn into a personal wiki and quizzes you before you forget it.",
+  "raw": {
+    "name": "app.eigma/eigma",
+    "version": "1.0.0",
+    "repository": "https://github.com/eigma-app/eigma-mcp",
+    "websiteUrl": "https://eigma.app",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-13T00:22:11.260077Z"
+  },
+  "collecteLe": "2026-09-14T07:15:58.117Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "e15505409af480213b4e6a2cb985a7caf9853c98",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/iOwsla/integra-codebase-memory",
+  "title": "iOwsla/integra-codebase-memory",
+  "author": "iOwsla",
+  "publishedAt": "2026-09-11T05:56:18.000Z",
+  "stars": 1,
+  "score": 3,
+  "description": "Local code intelligence and project memory for Codex and Claude Code. Explore TypeScript, JavaScript and Prisma through call graphs, model usage and source context. Project-scoped MCP server with a shared CLI.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "bun",
+      "call-graph",
+      "claude-code",
+      "code-intelligence",
+      "codebase-memory",
+      "codex",
+      "developer-tools",
+      "javascript",
+      "mcp",
+      "mcp-server",
+      "postgresql",
+      "prisma",
+      "static-analysis",
+      "typescript"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-12T01:28:24Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

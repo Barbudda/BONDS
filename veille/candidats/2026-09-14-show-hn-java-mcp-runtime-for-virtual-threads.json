@@ -1,0 +1,21 @@
+{
+  "id": "3628268d96ad5c400ff44ead8d8ce34c2105e26a",
+  "source": "hn",
+  "kind": "inconnu",
+  "url": "https://tachyonmcp.dev/",
+  "title": "Show HN: Java MCP Runtime for virtual threads",
+  "author": "lumestro",
+  "publishedAt": "2026-09-12T13:35:09.000Z",
+  "stars": 2,
+  "score": 3,
+  "description": "TachyonMCP is JVM library making it easy to expose Java business logic and resources as Streamable MCP server. Supports both latest and legacy MCP specifications via unified API. Runs on modern JVM with virtual threads.",
+  "raw": {
+    "objectID": "49672180",
+    "hnUrl": "https://news.ycombinator.com/item?id=49672180",
+    "points": 2,
+    "num_comments": 1,
+    "query": "mcp server"
+  },
+  "collecteLe": "2026-09-14T07:15:58.117Z",
+  "statut": "nouveau"
+}

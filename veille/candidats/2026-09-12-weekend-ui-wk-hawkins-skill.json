@@ -1,0 +1,34 @@
+{
+  "id": "b55f466a6e66821403e5ff30982e1646846578eb",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/weekend-ui/wk-hawkins-skill",
+  "title": "weekend-ui/wk-hawkins-skill",
+  "author": "weekend-ui",
+  "publishedAt": "2026-09-12T04:42:50.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "霍金斯能量頻率檢查師：給 Claude Code 的覺察 skill。把一段文字逐句對照霍金斯能量層級，指出落在哪一格，並給可以直接換上去的寫法。設計：週末哥 WeKen AI",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "chinese",
+      "claude-code",
+      "claude-skill",
+      "consciousness",
+      "hawkins",
+      "prompt-engineering",
+      "self-awareness",
+      "traditional-chinese",
+      "writing-tools"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-09-12T04:43:10Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "f1c8563a7672830446fa219fe355edb28051fe7b",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://tenderdelta.netlify.app/quickstart.txt",
+  "title": "TenderDelta (app.netlify.tenderdelta/tenders)",
+  "author": "app.netlify.tenderdelta",
+  "publishedAt": "2026-09-13T22:18:50.071Z",
+  "stars": 0,
+  "score": -1,
+  "description": "TED procurement notices and changes for AI workflows, with source links, deadlines and freshness.",
+  "raw": {
+    "name": "app.netlify.tenderdelta/tenders",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://tenderdelta.netlify.app/quickstart.txt",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-13T22:18:50.071487Z"
+  },
+  "collecteLe": "2026-09-14T07:15:58.117Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "65b17941b0a9dbff242ac2096d60565bda51c9a5",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/mqm08/vigil-lid-awake",
+  "title": "mqm08/vigil-lid-awake",
+  "author": "mqm08",
+  "publishedAt": "2026-09-13T17:41:08.000Z",
+  "stars": 0,
+  "score": -2,
+  "description": "守夜 Vigil — 让 MacBook 合盖后继续运行的菜单栏工具,带低电量保护与过热暂停。Keep your Mac awake with the lid closed, safely.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "apple-silicon",
+      "clamshell",
+      "claude-code",
+      "keep-awake",
+      "lid-closed",
+      "macos",
+      "menubar-app",
+      "prevent-sleep",
+      "swiftui"
+    ],
+    "language": "Swift",
+    "license": "MIT",
+    "pushed_at": "2026-09-14T04:16:21Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-14T07:15:58.117Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "93664cd47808cf6c955cf003a3579f0fefffe6c3",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/XanthanL/website-style-router",
+  "title": "XanthanL/website-style-router",
+  "author": "XanthanL",
+  "publishedAt": "2026-09-13T07:51:32.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "An Agent Skill that turns content you already have into a buildable site plan — stack, style, IA, page granularity, and real tokens. It narrows the style space by constraints instead of offering a menu, because menus converge on the average.",
+  "raw": {
+    "topic": "claude-code-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "claude-code-skills",
+      "codex",
+      "cursor",
+      "design-system",
+      "design-tokens",
+      "font-pairing",
+      "information-architecture",
+      "static-site",
+      "typography",
+      "web-design"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-13T09:03:13Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-14T07:15:58.117Z",
+  "statut": "nouveau"
+}

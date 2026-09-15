@@ -1,0 +1,31 @@
+{
+  "id": "3b57d943c8204314eaf374a2868f3998acf50481",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/yellowcandle/hk-canto-humanize",
+  "title": "yellowcandle/hk-canto-humanize",
+  "author": "yellowcandle",
+  "publishedAt": "2026-09-14T04:34:16.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Claude Code skill that rewrites AI-generated Hong Kong Cantonese (粵文) so it reads like a Hongkonger wrote it, plus a zero-dependency statistical AI-tell audit script (canto_audit.py)",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "cantonese",
+      "claude-code",
+      "hong-kong",
+      "humanizer",
+      "nlp",
+      "yue"
+    ],
+    "language": "Python",
+    "license": null,
+    "pushed_at": "2026-09-14T04:45:04Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-14T07:15:58.117Z",
+  "statut": "nouveau"
+}

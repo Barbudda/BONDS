@@ -1,0 +1,26 @@
+{
+  "id": "10dccfd88df5109a3e970cb521d22766b81ad4ba",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://triageshield.vercel.app/",
+  "title": "app.vercel.triageshield/triageshield",
+  "author": "app.vercel.triageshield",
+  "publishedAt": "2026-09-13T05:20:02.674Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Verify a vuln report's file/line/function claims against a real GitHub repo.",
+  "raw": {
+    "name": "app.vercel.triageshield/triageshield",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://triageshield.vercel.app",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-13T05:20:02.674884Z"
+  },
+  "collecteLe": "2026-09-14T07:15:58.117Z",
+  "statut": "nouveau"
+}

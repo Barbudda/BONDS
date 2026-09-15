@@ -1,0 +1,30 @@
+{
+  "id": "b886d91374845cf854a28541d80783cb8665b006",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/vforge/claude-skills-to-codex",
+  "title": "vforge/claude-skills-to-codex",
+  "author": "vforge",
+  "publishedAt": "2026-09-11T22:35:37.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Load Claude Code skills into Codex sessions with automatic discovery and /reload-skills.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "claude-code",
+      "claude-skills",
+      "codex",
+      "codex-cli",
+      "codex-plugin",
+      "developer-tools"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-11T22:47:31Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

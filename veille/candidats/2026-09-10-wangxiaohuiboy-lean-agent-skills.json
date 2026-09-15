@@ -1,0 +1,33 @@
+{
+  "id": "11f9e989c7a878bf62257812cf735567ea849f0b",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/wangxiaohuiboy/lean-agent-skills",
+  "title": "wangxiaohuiboy/lean-agent-skills",
+  "author": "wangxiaohuiboy",
+  "publishedAt": "2026-09-10T05:20:59.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Seven agent skills for token-lean coding and front-end craft: context, diffs, answers, handoffs, UI design, performance, accessibility.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "accessibility",
+      "agent-skills",
+      "ai-agents",
+      "claude-code",
+      "codex",
+      "frontend",
+      "prompt-engineering",
+      "token-efficiency",
+      "web-performance"
+    ],
+    "language": "Shell",
+    "license": "MIT",
+    "pushed_at": "2026-09-10T05:24:44Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-10T07:00:04.344Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "a32df593d97dafb00e3f437f611ba6e811ab047c",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://www.tru-stock.ai/",
+  "title": "Tru-Stock AI (ai.tru-stock/inventory)",
+  "author": "ai.tru-stock",
+  "publishedAt": "2026-09-10T17:44:35.040Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Find the cash trapped in your inventory, then size reorder points, safety stock and EOQ.",
+  "raw": {
+    "name": "ai.tru-stock/inventory",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://www.tru-stock.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-10T17:44:35.040989Z"
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

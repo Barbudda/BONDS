@@ -1,0 +1,37 @@
+{
+  "id": "6951934e5595643c657c3dda4c160ae180ac4099",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/niceysam/tracefrugal",
+  "title": "niceysam/tracefrugal",
+  "author": "niceysam",
+  "publishedAt": "2026-09-11T06:12:23.000Z",
+  "stars": 0,
+  "score": 1,
+  "description": "Measure Claude Code and Codex usage. Try reversible local Claude optimizations with version checks, hourly comparisons and quality history. Go, EN/KO.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "ai-agents",
+      "claude-code",
+      "cli",
+      "codex",
+      "context-engineering",
+      "continuous-integration",
+      "cost-optimization",
+      "developer-tools",
+      "go",
+      "llm",
+      "mcp",
+      "prompt-caching",
+      "token-optimization"
+    ],
+    "language": "Go",
+    "license": "MIT",
+    "pushed_at": "2026-09-12T04:53:06Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

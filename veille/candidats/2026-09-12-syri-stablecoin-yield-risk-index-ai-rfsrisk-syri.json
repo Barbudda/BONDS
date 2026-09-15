@@ -1,0 +1,26 @@
+{
+  "id": "e7664e4f4925514e93e74f3990b45c0b26b9e192",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://syri.rfsrisk.ai/",
+  "title": "SYRI — Stablecoin Yield Risk Index (ai.rfsrisk/syri)",
+  "author": "ai.rfsrisk",
+  "publishedAt": "2026-09-10T14:28:23.999Z",
+  "stars": 0,
+  "score": -1,
+  "description": "0-100 risk score for stablecoin yield venues (Aave, Morpho, Ondo, Ethena). Pay per call via x402.",
+  "raw": {
+    "name": "ai.rfsrisk/syri",
+    "version": "2026.2.0",
+    "repository": null,
+    "websiteUrl": "https://syri.rfsrisk.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-10T14:35:27.377069Z"
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

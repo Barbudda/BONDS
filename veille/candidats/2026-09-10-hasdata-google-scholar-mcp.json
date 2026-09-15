@@ -1,0 +1,39 @@
+{
+  "id": "dfe9fbe733dcbd3521f3250d67edad845dd27f3d",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/HasData/google-scholar-mcp",
+  "title": "HasData/google-scholar-mcp",
+  "author": "HasData",
+  "publishedAt": "2026-09-10T05:35:29.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "MCP server for Google Scholar: search papers with Scholar operators, year ranges, cited-by and all-versions lookups, plus citations in five styles with BibTeX export. 1,000 free credits every month.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "academic",
+      "ai-agents",
+      "bibliometrics",
+      "citations",
+      "claude",
+      "cursor",
+      "google-scholar",
+      "hasdata",
+      "llm-tools",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "research",
+      "scholar-mcp",
+      "windsurf"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-10T05:35:45Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-10T07:00:04.344Z",
+  "statut": "nouveau"
+}

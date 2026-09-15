@@ -1,0 +1,29 @@
+{
+  "id": "ba5d891c9f95896d6352c1be8feea80e4a8ef9a4",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/jshelley/briefing-mcp",
+  "title": "jshelley/briefing-mcp",
+  "author": "jshelley",
+  "publishedAt": "2026-09-11T23:29:10.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "MCP server for Briefing Service: hourly LLM-ranked news as JSON, e-ink pages and a free provenance dump",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "e-ink",
+      "mcp",
+      "mcp-server",
+      "news",
+      "x402"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-12T00:13:58Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

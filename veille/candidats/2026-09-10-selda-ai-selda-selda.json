@@ -1,0 +1,26 @@
+{
+  "id": "92263acfa2e5d1970e94e504d31834dfdc04dfcd",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/Selda-AI/Selda-mcp-docs",
+  "title": "Selda (ai.selda/selda)",
+  "author": "ai.selda",
+  "publishedAt": "2026-09-09T11:21:47.841Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Find customers, research each one and draft the outreach. Nothing sends without approval.",
+  "raw": {
+    "name": "ai.selda/selda",
+    "version": "0.4.0",
+    "repository": "https://github.com/Selda-AI/Selda-mcp-docs",
+    "websiteUrl": "https://docs.selda.ai/ways-to-use/mcp-server",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-09T11:21:47.841425Z"
+  },
+  "collecteLe": "2026-09-10T07:00:04.344Z",
+  "statut": "nouveau"
+}

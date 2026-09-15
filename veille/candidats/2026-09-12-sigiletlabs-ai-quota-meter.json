@@ -1,0 +1,27 @@
+{
+  "id": "faefab5476da86b5a43c65cf0a370c1156c8a6da",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/sigiletlabs/ai-quota-meter",
+  "title": "sigiletlabs/ai-quota-meter",
+  "author": "sigiletlabs",
+  "publishedAt": "2026-09-12T04:19:57.000Z",
+  "stars": 0,
+  "score": 1,
+  "description": "Claude Code knows how much quota you have left on nearly every turn, and only shows you if you ask. This puts the percentages on your status line where you can see them. The numbers are Anthropic's own. Run it once and it sets itself up, and it turns on Codex's built in quota display too.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "claude-code",
+      "codex",
+      "codex-cli"
+    ],
+    "language": "Go",
+    "license": "MIT",
+    "pushed_at": "2026-09-12T05:02:31Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

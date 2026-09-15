@@ -1,0 +1,26 @@
+{
+  "id": "7ed8905e69895259c320ab52f177578a3caa0901",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/Hexahedral-Inc/siren-mcp",
+  "title": "Siren (ai.mysiren/siren)",
+  "author": "ai.mysiren",
+  "publishedAt": "2026-09-09T17:36:33.915Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Deterministic visual marketing engine. Your agent plans, renders, and posts on-brand campaigns.",
+  "raw": {
+    "name": "ai.mysiren/siren",
+    "version": "1.1.0",
+    "repository": "https://github.com/Hexahedral-Inc/siren-mcp",
+    "websiteUrl": null,
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-09T17:36:33.915122Z"
+  },
+  "collecteLe": "2026-09-10T07:00:04.344Z",
+  "statut": "nouveau"
+}

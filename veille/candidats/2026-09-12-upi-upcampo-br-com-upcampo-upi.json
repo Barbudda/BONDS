@@ -1,0 +1,26 @@
+{
+  "id": "fbff3010c82ad749e0a325b07e053e2507de10a8",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://upcampo.com.br/",
+  "title": "UPí — upCampo (br.com.upcampo/upi)",
+  "author": "br.com.upcampo",
+  "publishedAt": "2026-09-11T00:17:27.921Z",
+  "stars": 0,
+  "score": -1,
+  "description": "A UPí, IA da upCampo: consulte a fazenda e registre chuva, abastecimento e execução de OS.",
+  "raw": {
+    "name": "br.com.upcampo/upi",
+    "version": "0.2.0",
+    "repository": null,
+    "websiteUrl": "https://upcampo.com.br",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-11T00:17:27.921224Z"
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

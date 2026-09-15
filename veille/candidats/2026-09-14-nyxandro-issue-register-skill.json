@@ -1,0 +1,35 @@
+{
+  "id": "99f7749f30d7767fda38c12ed768938a15d40f7d",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/nyxandro/issue-register-skill",
+  "title": "nyxandro/issue-register-skill",
+  "author": "nyxandro",
+  "publishedAt": "2026-09-13T02:19:33.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Issue register skill for Claude Code and OpenCode: revise a project's register of open problems against the code, cut what is closed, keep one file, report",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "claude",
+      "claude-code",
+      "claude-code-skill",
+      "claude-skills",
+      "documentation",
+      "issue-tracking",
+      "opencode",
+      "skill",
+      "skills",
+      "technical-debt"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-09-13T10:57:16Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-14T07:15:58.117Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "cd11f9ba0563afe2b15debcded6169e64f954dbb",
+  "source": "npm",
+  "kind": "skill",
+  "url": "https://www.npmjs.com/package/@cablate/mcp-google-map",
+  "title": "@cablate/mcp-google-map",
+  "author": "cablate",
+  "publishedAt": "2026-09-11T14:09:01.947Z",
+  "stars": 0,
+  "score": 5,
+  "description": "18 Google Maps tools for AI agents — geocode, search, directions, weather, air quality, local rank tracking, map images via MCP server or standalone CLI",
+  "raw": {
+    "version": "0.0.56",
+    "repository": "https://github.com/cablate/mcp-google-map",
+    "homepage": "https://github.com/cablate/mcp-google-map#readme",
+    "license": "MIT",
+    "keywords": [
+      "google",
+      "google-maps",
+      "map",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "agent-skill",
+      "ai-agent",
+      "geospatial",
+      "geocoding",
+      "places",
+      "directions",
+      "navigation",
+      "location",
+      "streamable-http",
+      "typescript"
+    ],
+    "downloadsWeekly": 584,
+    "keyword": "agent-skill"
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

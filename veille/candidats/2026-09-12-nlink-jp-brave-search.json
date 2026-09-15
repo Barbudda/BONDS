@@ -1,0 +1,31 @@
+{
+  "id": "097bf7a4c79f3e3f9d20f7abe284f29ea775d920",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/nlink-jp/brave-search",
+  "title": "nlink-jp/brave-search",
+  "author": "nlink-jp",
+  "publishedAt": "2026-09-12T06:45:18.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Brave Search API as a CLI and MCP server — web results, LLM-ready page context, and Brave-grounded answers with citations",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "brave-search",
+      "cli",
+      "golang",
+      "llm",
+      "mcp",
+      "mcp-server",
+      "web-search"
+    ],
+    "language": "Go",
+    "license": "MIT",
+    "pushed_at": "2026-09-12T06:45:40Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

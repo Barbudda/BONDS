@@ -1,0 +1,33 @@
+{
+  "id": "b8707a046c775596cf8be93f44fa203ad80ad5cc",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/Drop-to-run/drop2run-cli",
+  "title": "Drop-to-run/drop2run-cli",
+  "author": "Drop-to-run",
+  "publishedAt": "2026-09-10T04:45:46.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Source for the drop2run CLI and MCP server — publish a static site or an agent's output to an HTTPS link, no git and no build config.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "claude",
+      "cli",
+      "cloudflare",
+      "deploy",
+      "mcp",
+      "mcp-server",
+      "static-site",
+      "static-site-hosting"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-10T06:59:45Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-10T07:00:04.344Z",
+  "statut": "nouveau"
+}

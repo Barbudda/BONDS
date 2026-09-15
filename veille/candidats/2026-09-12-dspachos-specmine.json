@@ -1,0 +1,35 @@
+{
+  "id": "88a4cf8bf701bdf20952522cc86b59d0b9d45716",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/dspachos/specmine",
+  "title": "dspachos/specmine",
+  "author": "dspachos",
+  "publishedAt": "2026-09-11T17:31:47.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "⛏️ Mine your codebase's requirements into a citation-backed .specs/ knowledge base — AI agents read it before coding, CI checks every PR against it",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "ai-coding-agent",
+      "claude",
+      "code-review",
+      "cursor",
+      "llm",
+      "requirements",
+      "reverse-engineering",
+      "skills",
+      "specifications"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-12T06:47:34Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

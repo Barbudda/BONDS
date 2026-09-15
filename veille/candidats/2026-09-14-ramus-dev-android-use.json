@@ -1,0 +1,35 @@
+{
+  "id": "61e3b4f4f2b5f9ccf895f847bec8fdd678172796",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/ramus-dev/android-use",
+  "title": "ramus-dev/android-use",
+  "author": "ramus-dev",
+  "publishedAt": "2026-09-13T05:25:29.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Android-use for coding agents: give Claude Code, Codex, Cursor or any MCP client a disposable Android device it can see, tap, type on and screenshot. Powered by Ramus.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "android",
+      "android-emulator",
+      "android-use",
+      "claude-code",
+      "claude-code-skills",
+      "claude-skills",
+      "codex",
+      "computer-use",
+      "gemini-cli-extension",
+      "mcp"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-09-14T05:12:35Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-14T07:15:58.117Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "cead6013b70f6e41a6690a5cf03ef706cb8bd8d7",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://organizewith.ai/en/guides/connect-ai-assistants",
+  "title": "Organize with AI (ai.organizewith/owai)",
+  "author": "ai.organizewith",
+  "publishedAt": "2026-09-14T00:24:03.879Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Search photos/videos; manage collections, people and duplicates. Requires paid OwAI Cloud Access.",
+  "raw": {
+    "name": "ai.organizewith/owai",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://organizewith.ai/en/guides/connect-ai-assistants",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-14T00:24:03.879132Z"
+  },
+  "collecteLe": "2026-09-14T07:15:58.117Z",
+  "statut": "nouveau"
+}

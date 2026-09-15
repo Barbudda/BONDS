@@ -1,0 +1,32 @@
+{
+  "id": "4ba3a9fd25f0f31cdfe5efa22c37a773d7d5ac4e",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/S1N6H/Bug-Bounty-Skills",
+  "title": "S1N6H/Bug-Bounty-Skills",
+  "author": "S1N6H",
+  "publishedAt": "2026-09-11T08:44:50.000Z",
+  "stars": 7,
+  "score": 5,
+  "description": "Every great bug bounty skill on GitHub, one repo, refreshed daily — auto-harvested, deduplicated, and credited to every source author",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "bugbounty",
+      "claude-code",
+      "claude-skills",
+      "osint",
+      "pentesting",
+      "red-team",
+      "security"
+    ],
+    "language": "Python",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-09-11T11:34:53Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

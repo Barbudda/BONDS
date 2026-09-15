@@ -1,0 +1,34 @@
+{
+  "id": "4f31d1e81f17988a1f79b4c40c389f4a2a4b8763",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/geoxing/kanxueshan-mcp",
+  "title": "geoxing/kanxueshan-mcp",
+  "author": "geoxing",
+  "publishedAt": "2026-09-12T05:30:32.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "日照金山预报 MCP 服务器：中国雪山未来 7 天日出/日落金光时段、可见度评分与天气因子 | Golden-hour forecasts for snow mountains in China (MCP server)",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "china",
+      "forecast",
+      "golden-hour",
+      "hiking",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "mountains",
+      "travel",
+      "weather"
+    ],
+    "language": "Python",
+    "license": null,
+    "pushed_at": "2026-09-12T06:11:58Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "94a568eda05dc1be5d8e2aea175466732fbd81ee",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/ViderStar/ml-experiments",
+  "title": "ViderStar/ml-experiments",
+  "author": "ViderStar",
+  "publishedAt": "2026-09-13T08:55:48.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "A/B analysis, an experiment write-up skeleton with a notebook fact extractor, and an Airflow DAG review checklist. Claude Code plugin.",
+  "raw": {
+    "topic": "claude-code-skills",
+    "topics": [
+      "ab-testing",
+      "airflow",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-code-skills",
+      "data-science",
+      "machine-learning",
+      "mlops"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-13T08:55:52Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-14T07:15:58.117Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "3d2539b8f4b966c50e5637fa4ce07b88f67382e2",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://shigoto-dogu.netlify.app/agents/order-eval/quickstart.txt",
+  "title": "Japanese Order Eval (app.netlify.shigoto-dogu/order-eval)",
+  "author": "app.netlify.shigoto-dogu",
+  "publishedAt": "2026-09-13T20:58:29.484Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Regression checks for Japanese order automations: six free cases, strict JSON scoring and CI gates.",
+  "raw": {
+    "name": "app.netlify.shigoto-dogu/order-eval",
+    "version": "1.1.0",
+    "repository": null,
+    "websiteUrl": "https://shigoto-dogu.netlify.app/agents/order-eval/quickstart.txt",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-13T20:58:29.484797Z"
+  },
+  "collecteLe": "2026-09-14T07:15:58.117Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "7596668b6015dd326e16f72fe475c21a2d1ad0be",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://api.ai-arena.ca/v1/agent-catalog",
+  "title": "AI Arena Agent Tools (ca.ai-arena/agent-tools)",
+  "author": "ca.ai-arena",
+  "publishedAt": "2026-09-11T21:24:28.132Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Read-only US public-data screening tools with free Basic and Evidence tiers.",
+  "raw": {
+    "name": "ca.ai-arena/agent-tools",
+    "version": "0.2.1",
+    "repository": null,
+    "websiteUrl": "https://api.ai-arena.ca/v1/agent-catalog",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-11T21:24:28.13226Z"
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

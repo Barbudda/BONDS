@@ -1,0 +1,40 @@
+{
+  "id": "5eec0b8c7ea59ab93ddc99f775ca20aebffef307",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/theluckystrike/mcp-credit-note",
+  "title": "theluckystrike/mcp-credit-note",
+  "author": "theluckystrike",
+  "publishedAt": "2026-09-12T02:55:26.000Z",
+  "stars": 0,
+  "score": 1,
+  "description": "Model Context Protocol (MCP) server for credit notes and credit memos against an invoice or standalone. Credit notes against an invoice or standalone: drafts, finalization, rendering and totals, all in integer minor units. Works with Claude Desktop, Claude Code and Cursor.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "accounts-receivable",
+      "ai",
+      "claude",
+      "claude-code",
+      "claude-desktop",
+      "credit-memo",
+      "credit-note",
+      "cursor",
+      "gemini-cli-extension",
+      "invoicing",
+      "llm",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "nodejs",
+      "typescript"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-12T02:55:41Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

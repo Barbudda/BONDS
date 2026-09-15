@@ -1,0 +1,36 @@
+{
+  "id": "3417223ec12bd210230d2fe569f51b003b138d6f",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Alpha-Park/genpark-agentic-cache-semantic-deduplicator-skill",
+  "title": "Alpha-Park/genpark-agentic-cache-semantic-deduplicator-skill",
+  "author": "Alpha-Park",
+  "publishedAt": "2026-09-14T04:48:27.000Z",
+  "stars": 7,
+  "score": 4,
+  "description": "Semantic prompt cache deduplicator calculating Jaccard token overlap to prevent redundant LLM cost",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agent",
+      "dsp-audio",
+      "form-autofill",
+      "json-patch",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "prompt-cache",
+      "python",
+      "rate-limiter",
+      "zero-dependency"
+    ],
+    "language": "Python",
+    "license": null,
+    "pushed_at": "2026-09-14T04:48:44Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-14T07:15:58.117Z",
+  "statut": "nouveau"
+}

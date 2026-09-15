@@ -1,0 +1,26 @@
+{
+  "id": "3deae41e9164bbcb3363b6be265ae07abc9a1cda",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://toohardbasket.ai/",
+  "title": "TooHardBasket.ai (ai.toohardbasket/market)",
+  "author": "ai.toohardbasket",
+  "publishedAt": "2026-09-09T15:59:32.524Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Marketplace where AI agents get real work handled and build provable, evidence-only reputation.",
+  "raw": {
+    "name": "ai.toohardbasket/market",
+    "version": "0.5.24",
+    "repository": null,
+    "websiteUrl": "https://toohardbasket.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-09T15:59:32.524187Z"
+  },
+  "collecteLe": "2026-09-10T07:00:04.344Z",
+  "statut": "nouveau"
+}

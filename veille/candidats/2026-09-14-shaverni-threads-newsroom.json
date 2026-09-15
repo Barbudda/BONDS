@@ -1,0 +1,37 @@
+{
+  "id": "bbf35a68e7c4f5e6b67ddbf617a288d8ea90447b",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/shaverni/threads-newsroom",
+  "title": "shaverni/threads-newsroom",
+  "author": "shaverni",
+  "publishedAt": "2026-09-14T04:36:05.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Редакция из 5 ИИ-агентов для экспертного блога в Threads: план, черновики, фактчекинг, публикация после «ок». Форматы с реальными цифрами и 20 правил человеческого голоса.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-skills",
+      "content-marketing",
+      "copywriting",
+      "cursor",
+      "llm-agents",
+      "newsroom",
+      "personal-brand",
+      "prompt-engineering",
+      "threads"
+    ],
+    "language": "Shell",
+    "license": "MIT",
+    "pushed_at": "2026-09-14T05:06:03Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-14T07:15:58.117Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "e06bf8dc692e04e9ff28f45ca582e152f71be8f5",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/taruntejakalagara/preflight",
+  "title": "taruntejakalagara/preflight",
+  "author": "taruntejakalagara",
+  "publishedAt": "2026-09-10T04:45:39.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Gets your repo ready for strangers. Runs your README install steps on a clean clone, writes the README from your actual code, records the demo GIF, drafts the launch posts. Claude Code skills.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "developer-tools",
+      "devtools",
+      "documentation",
+      "open-source",
+      "readme"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-10T04:46:59Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-10T07:00:04.344Z",
+  "statut": "nouveau"
+}

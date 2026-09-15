@@ -1,0 +1,26 @@
+{
+  "id": "3e4b667d6a84a0a66f60cb110d41be2f0904d103",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://www.vokse.ai/mcp",
+  "title": "vokse (ai.vokse/vokse)",
+  "author": "ai.vokse",
+  "publishedAt": "2026-09-13T10:35:34.716Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Household budgeting app with AI assistant: zero-based envelopes, accounts, transactions, reports.",
+  "raw": {
+    "name": "ai.vokse/vokse",
+    "version": "1.0.1",
+    "repository": null,
+    "websiteUrl": "https://www.vokse.ai/mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-13T10:35:34.716707Z"
+  },
+  "collecteLe": "2026-09-14T07:15:58.117Z",
+  "statut": "nouveau"
+}

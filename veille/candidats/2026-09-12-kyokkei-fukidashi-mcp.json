@@ -1,0 +1,39 @@
+{
+  "id": "3721006182cf505aaf9eb717da46c32876fb975f",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/Kyokkei/fukidashi-mcp",
+  "title": "Kyokkei/fukidashi-mcp",
+  "author": "Kyokkei",
+  "publishedAt": "2026-09-12T02:09:07.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "100% local manga & comic translation MCP server. Offline OCR, LaMa inpainting, smart typesetting & native desktop QA editor for Claude, Codex, Grok, and Gemini.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "claude-code",
+      "claude-desktop",
+      "codex",
+      "comic-translate",
+      "grok",
+      "lama-inpainting",
+      "manga",
+      "manga-ocr",
+      "manga-translation",
+      "manga-translator",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "rust",
+      "typesetting"
+    ],
+    "language": "Rust",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-09-12T03:55:53Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

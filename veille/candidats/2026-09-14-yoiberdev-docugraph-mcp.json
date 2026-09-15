@@ -1,0 +1,31 @@
+{
+  "id": "7c2e124dea84e4e15f92a6e750d01ed88ca38883",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/yoiberdev/docugraph-mcp",
+  "title": "yoiberdev/docugraph-mcp",
+  "author": "yoiberdev",
+  "publishedAt": "2026-09-13T20:10:44.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Universal Document Knowledge Graph MCP Server for AI Agents",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "context-optimization",
+      "knowledge-graph",
+      "mcp",
+      "mcp-server",
+      "pdf-parser",
+      "rag",
+      "rust"
+    ],
+    "language": "Rust",
+    "license": "MIT",
+    "pushed_at": "2026-09-14T05:38:17Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-14T07:15:58.117Z",
+  "statut": "nouveau"
+}

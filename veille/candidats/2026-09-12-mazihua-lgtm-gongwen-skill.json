@@ -1,0 +1,30 @@
+{
+  "id": "42ef33fbfda1430b260ee1b145270318eaaad3b5",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/mazihua-lgtm/gongwen-skill",
+  "title": "mazihua-lgtm/gongwen-skill",
+  "author": "mazihua-lgtm",
+  "publishedAt": "2026-09-11T10:19:02.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "SKILL.md pack: Chinese official documents (GB-style 公文) · docx generation + WPS PDF + coordinate-level layout verification · Works across 70+ agents",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "chinese",
+      "claude-skills",
+      "docx",
+      "gongwen",
+      "skill-md"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-11T10:56:14Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

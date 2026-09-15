@@ -1,0 +1,30 @@
+{
+  "id": "a7f59d2ddb25fac4722a65fc485f2c998721b619",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/ottobunge/Custom-Voice-Plugin-for-Codex-Claude-Code",
+  "title": "ottobunge/Custom-Voice-Plugin-for-Codex-Claude-Code",
+  "author": "ottobunge",
+  "publishedAt": "2026-09-14T00:08:18.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Local MCP voice plugin for Codex / Claude Desktop / Cursor — cloned TTS via AuK-Flash on Apple Silicon, fully offline",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "claude-desktop",
+      "codex",
+      "mcp-server",
+      "text-to-speech",
+      "tts",
+      "voice-cloning"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-14T00:37:15Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-14T07:15:58.117Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "1c70eed95bb46eb2ada0c764a9850fd2773cd210",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://registry.modelcontextprotocol.io/v0/servers/ai.arclan%2Fregistry",
+  "title": "Arclan MCP Registry (ai.arclan/registry)",
+  "author": "ai.arclan",
+  "publishedAt": "2026-09-12T15:54:16.751Z",
+  "stars": 0,
+  "score": 3,
+  "description": "MCP registry: 138k servers crawled, handshake-validated, reliability-scored. 744 production-safe.",
+  "raw": {
+    "name": "ai.arclan/registry",
+    "version": "0.2.0",
+    "repository": null,
+    "websiteUrl": null,
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-12T15:54:16.751648Z"
+  },
+  "collecteLe": "2026-09-14T07:15:58.117Z",
+  "statut": "nouveau"
+}

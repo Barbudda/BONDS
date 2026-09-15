@@ -1,0 +1,26 @@
+{
+  "id": "91ddd083b7c6890c326859323c82d3924f634342",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://tbrp.app/connect",
+  "title": "TBRP Codex (app.tbrp/codex)",
+  "author": "app.tbrp",
+  "publishedAt": "2026-09-09T14:36:19.772Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Search, read and cite a researcher's own library and the canonical corpora on tbrp.app.",
+  "raw": {
+    "name": "app.tbrp/codex",
+    "version": "0.4.0",
+    "repository": null,
+    "websiteUrl": "https://tbrp.app/connect",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-09T14:36:19.772946Z"
+  },
+  "collecteLe": "2026-09-10T07:00:04.344Z",
+  "statut": "nouveau"
+}

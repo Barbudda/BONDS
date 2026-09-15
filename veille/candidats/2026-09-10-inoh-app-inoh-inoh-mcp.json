@@ -1,0 +1,26 @@
+{
+  "id": "e9802f401a2b7a082f2e052fa727cfd17ade0c14",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/inoh-app/inoh-mcp",
+  "title": "Inoh (app.inoh/inoh-mcp)",
+  "author": "app.inoh",
+  "publishedAt": "2026-09-09T23:55:31.486Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Search the Inoh dictionary and create, track and delete your own vocabulary flashcards.",
+  "raw": {
+    "name": "app.inoh/inoh-mcp",
+    "version": "0.0.1",
+    "repository": "https://github.com/inoh-app/inoh-mcp",
+    "websiteUrl": "https://inoh.app",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-09T23:55:31.48626Z"
+  },
+  "collecteLe": "2026-09-10T07:00:04.344Z",
+  "statut": "nouveau"
+}

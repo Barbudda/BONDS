@@ -1,0 +1,26 @@
+{
+  "id": "823568facdf6e2acde4531c5db8d9a2a35bf8456",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://portamora.app/docs/mcp",
+  "title": "Portamora (app.portamora/mcp)",
+  "author": "app.portamora",
+  "publishedAt": "2026-09-10T21:43:05.664Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Explore 3D worlds, build atmospheric environments, and publish them with your Portamora account.",
+  "raw": {
+    "name": "app.portamora/mcp",
+    "version": "0.1.0",
+    "repository": null,
+    "websiteUrl": "https://portamora.app/docs/mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-10T21:43:05.664889Z"
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

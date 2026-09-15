@@ -1,0 +1,29 @@
+{
+  "id": "66d3a91a525192ef666d5c92874a5f29e69d407d",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/ai4xedu/tabtree-mcp",
+  "title": "TabTree (app.tabtree/tabtree)",
+  "author": "app.tabtree",
+  "publishedAt": "2026-09-09T23:17:34.587Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Turn conversations into mind maps and whiteboards — in your TabTree account, or local files.",
+  "raw": {
+    "name": "app.tabtree/tabtree",
+    "version": "1.2.1",
+    "repository": "https://github.com/ai4xedu/tabtree-mcp",
+    "websiteUrl": "https://tabtree.app/",
+    "remotes": [],
+    "packages": [
+      {
+        "registryType": "npm",
+        "identifier": "tabtree-mcp"
+      }
+    ],
+    "status": "active",
+    "updatedAt": "2026-09-09T23:17:34.587891Z"
+  },
+  "collecteLe": "2026-09-10T07:00:04.344Z",
+  "statut": "nouveau"
+}

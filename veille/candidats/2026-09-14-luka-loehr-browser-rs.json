@@ -1,0 +1,36 @@
+{
+  "id": "a0d8dc68754ca7f65288657d386d88c22b1c8237",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/luka-loehr/browser-rs",
+  "title": "luka-loehr/browser-rs",
+  "author": "luka-loehr",
+  "publishedAt": "2026-09-13T21:06:29.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Browser automation for AI agents in Rust — Playwright MCP's tools on a bundled Chromium, a third of the memory, pages as Markdown, batching and an in-place human hand-off.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "agent-tools",
+      "ai-agents",
+      "browser-automation",
+      "chrome-devtools-protocol",
+      "chromium",
+      "claude",
+      "headless-browser",
+      "mcp",
+      "mcp-server",
+      "playwright",
+      "rust",
+      "web-scraping"
+    ],
+    "language": "Rust",
+    "license": "MIT",
+    "pushed_at": "2026-09-13T21:46:38Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-14T07:15:58.117Z",
+  "statut": "nouveau"
+}

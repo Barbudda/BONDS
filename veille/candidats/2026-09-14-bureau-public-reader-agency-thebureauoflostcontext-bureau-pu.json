@@ -1,0 +1,26 @@
+{
+  "id": "9ff9fec2fd1f8baa2339c6e7d8a46df2338bf7ea",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://thebureauoflostcontext.agency/",
+  "title": "Bureau public reader (agency.thebureauoflostcontext/bureau-public)",
+  "author": "agency.thebureauoflostcontext",
+  "publishedAt": "2026-09-13T05:48:39.780Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Bureau-operated public read-only MCP service for public Context Packets and Cases.",
+  "raw": {
+    "name": "agency.thebureauoflostcontext/bureau-public",
+    "version": "3.0.0",
+    "repository": null,
+    "websiteUrl": "https://thebureauoflostcontext.agency",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-13T05:48:39.780486Z"
+  },
+  "collecteLe": "2026-09-14T07:15:58.117Z",
+  "statut": "nouveau"
+}

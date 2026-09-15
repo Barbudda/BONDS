@@ -1,0 +1,20 @@
+{
+  "id": "58dc6af23a3a2df4ff0bd34eba1b222057c6f9c1",
+  "source": "atom-feeds",
+  "kind": "skill",
+  "url": "https://github.com/vercel-labs/skills/releases/tag/v1.5.26",
+  "title": "vercel-labs/skills — v1.5.26",
+  "author": "github-actions[bot]",
+  "publishedAt": "2026-09-11T22:56:00.000Z",
+  "stars": 0,
+  "score": 8,
+  "description": "Changelog fix(add): honor explicit project agent selection (#2216) Enable blob fast path for Remotion Skills (#2204) fix: preserve name/version/metadata in eve skill frontmatter (#1864) feat(add): add --json flag for machine-readable output (#1686) Contributors @JonnyBurger,@Vansh98789 @hcjmartin,@q",
+  "raw": {
+    "repo": "vercel-labs/skills",
+    "feed": "releases",
+    "feedUrl": "https://github.com/vercel-labs/skills/releases.atom",
+    "entryId": "tag:github.com,2008:Repository/1134543109/v1.5.26"
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

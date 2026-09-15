@@ -1,0 +1,29 @@
+{
+  "id": "93407fe4218d60b3cb7b230b7580ba0aa7718276",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/sammyjoyce/prime-pstack",
+  "title": "sammyjoyce/prime-pstack",
+  "author": "sammyjoyce",
+  "publishedAt": "2026-09-14T05:57:33.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "pstack for Prime Agent: rigorous agent workflows you can parallelize with confidence. poteto-mode playbooks, engineering principles, multi-model review panels, native rlm.spawn subagents.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "pi-package",
+      "poteto-mode",
+      "prime-agent",
+      "pstack"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-14T05:59:46Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-14T07:15:58.117Z",
+  "statut": "nouveau"
+}

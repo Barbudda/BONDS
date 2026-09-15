@@ -1,0 +1,40 @@
+{
+  "id": "445cf6074b4741c50d01e077886dd340cd6f724d",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/theluckystrike/mcp-bill-of-sale",
+  "title": "theluckystrike/mcp-bill-of-sale",
+  "author": "theluckystrike",
+  "publishedAt": "2026-09-12T02:55:03.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Model Context Protocol (MCP) server for a bill of sale generator: bills of sale for vehicles, equipment and stock with signature lines. Record a sale of equipment, a vehicle or stock and get a printable bill of sale with signature lines. Works with Claude Desktop, Claude Code and Cursor.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai",
+      "bill-of-sale",
+      "claude",
+      "claude-code",
+      "claude-desktop",
+      "cursor",
+      "gemini-cli-extension",
+      "llm",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "nodejs",
+      "proof-of-purchase",
+      "sales-receipt",
+      "typescript",
+      "vehicle-sale"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-12T02:55:19Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

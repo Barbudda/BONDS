@@ -1,0 +1,38 @@
+{
+  "id": "dd9edede2590e20f92e20e8f17ed0a07daf904fe",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/marioluciofjr/prompt-link",
+  "title": "marioluciofjr/prompt-link",
+  "author": "marioluciofjr",
+  "publishedAt": "2026-09-14T03:03:45.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Transforma qualquer texto em um link de prompt pronto para Claude, ChatGPT, Perplexity ou Grok, confere o limite de 7500 caracteres, encurta pelo zip1.io e entrega o link aprovado.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agents",
+      "agentskills",
+      "claude",
+      "claude-ai",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-code-skills",
+      "claude-desktop",
+      "claude-plugin",
+      "claude-skills",
+      "mcp",
+      "mcp-server",
+      "plugin",
+      "prompt"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-14T03:50:36Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-14T07:15:58.117Z",
+  "statut": "nouveau"
+}

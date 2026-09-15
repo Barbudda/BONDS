@@ -1,0 +1,37 @@
+{
+  "id": "d1557a832f30d0c345bc052784d1e7fcd67edac6",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/kangkangzi2025/mnvitop",
+  "title": "kangkangzi2025/mnvitop",
+  "author": "kangkangzi2025",
+  "publishedAt": "2026-09-10T03:31:35.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "One terminal for the GPUs of all your ssh hosts, with an MCP server so agents can find a free GPU. The remote side needs only nvidia-smi.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "cli",
+      "gpu",
+      "gpu-monitoring",
+      "mcp",
+      "mcp-server",
+      "monitoring",
+      "nvidia",
+      "nvidia-smi",
+      "nvitop",
+      "python",
+      "ssh",
+      "terminal",
+      "tui"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-10T06:14:21Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-10T07:00:04.344Z",
+  "statut": "nouveau"
+}

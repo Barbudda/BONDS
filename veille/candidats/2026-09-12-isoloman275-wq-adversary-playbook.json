@@ -1,0 +1,36 @@
+{
+  "id": "2d90369876bcbc22fe6b51b40776504df4e6f29a",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/isoloman275-wq/adversary-playbook",
+  "title": "isoloman275-wq/adversary-playbook",
+  "author": "isoloman275-wq",
+  "publishedAt": "2026-09-11T04:51:19.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "14 battle-tested offensive-security skills for AI coding agents - IDOR, SSRF, XSS chains, CI injection, AD escalation, privesc. MIT.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "active-directory",
+      "agent-skills",
+      "claude-code",
+      "ctf",
+      "hermes-agent",
+      "idor",
+      "offensive-security",
+      "osint",
+      "pentest",
+      "privilege-escalation",
+      "red-team",
+      "ssrf"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-12T00:57:27Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

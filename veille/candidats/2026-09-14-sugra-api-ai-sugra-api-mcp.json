@@ -1,0 +1,31 @@
+{
+  "id": "417afd027dc2a5bb008644aa77119f84a944314b",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/Sugra-Systems/sugra-api-mcp",
+  "title": "Sugra API (ai.sugra/api-mcp)",
+  "author": "ai.sugra",
+  "publishedAt": "2026-09-12T08:30:56.990Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Gateway between LLM agents and world data through eight tools and a bundled endpoint catalog.",
+  "raw": {
+    "name": "ai.sugra/api-mcp",
+    "version": "0.12.0",
+    "repository": "https://github.com/Sugra-Systems/sugra-api-mcp",
+    "websiteUrl": null,
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [
+      {
+        "registryType": "pypi",
+        "identifier": "sugra-api-mcp"
+      }
+    ],
+    "status": "active",
+    "updatedAt": "2026-09-12T08:30:56.990294Z"
+  },
+  "collecteLe": "2026-09-14T07:15:58.117Z",
+  "statut": "nouveau"
+}

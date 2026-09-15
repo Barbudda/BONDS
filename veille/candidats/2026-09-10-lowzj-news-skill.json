@@ -1,0 +1,31 @@
+{
+  "id": "46e679be19d77118a5f172b3aa2558722c73d44f",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/lowzj/news-skill",
+  "title": "lowzj/news-skill",
+  "author": "lowzj",
+  "publishedAt": "2026-09-10T03:17:39.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "News CLI and agent skill for Codex, Claude Code, OpenCode, and Pi. Query news in natural language and get briefings with summaries, sources, and original links.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "cli",
+      "codex",
+      "news",
+      "opencode",
+      "pi-agent"
+    ],
+    "language": "TypeScript",
+    "license": null,
+    "pushed_at": "2026-09-10T04:55:08Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-10T07:00:04.344Z",
+  "statut": "nouveau"
+}

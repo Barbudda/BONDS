@@ -1,0 +1,32 @@
+{
+  "id": "5962fa4fecfd9e646f4887fab3fab1f42aa35ea7",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/RichardLeeY/skill-eval-marketplace",
+  "title": "RichardLeeY/skill-eval-marketplace",
+  "author": "RichardLeeY",
+  "publishedAt": "2026-09-13T09:45:47.000Z",
+  "stars": 2,
+  "score": 5,
+  "description": "Agent skills marketplace with a built-in eval kit. Each skill ships its own test cases; CI evaluates changed skills on every pull request and blocks the merge when scores fall below the bar.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "architecture-diagrams",
+      "aws-bedrock",
+      "claude-code",
+      "drawio",
+      "github-actions",
+      "gitlab-ci",
+      "llm-evaluation"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-14T05:34:05Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-14T07:15:58.117Z",
+  "statut": "nouveau"
+}

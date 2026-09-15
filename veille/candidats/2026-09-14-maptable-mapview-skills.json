@@ -1,0 +1,28 @@
+{
+  "id": "8d65c8f5af391709f14e34229271ae3fa19e37bb",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/maptable/mapview-skills",
+  "title": "maptable/mapview-skills",
+  "author": "maptable",
+  "publishedAt": "2026-09-14T03:00:06.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "地图视图 Agent Skill —— 把 CSV / Excel 表格数据变成可分享的交互地图：区域统计图、点图层、热力图，支持地理编码与区域匹配",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "data-visualization",
+      "geocoding",
+      "map"
+    ],
+    "language": "Python",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-09-14T05:57:09Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-14T07:15:58.117Z",
+  "statut": "nouveau"
+}

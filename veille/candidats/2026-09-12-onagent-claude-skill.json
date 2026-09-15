@@ -1,0 +1,27 @@
+{
+  "id": "8927b53ae5ec0ff111315f59d00d8737b5930645",
+  "source": "npm",
+  "kind": "skill",
+  "url": "https://www.npmjs.com/package/@onagent/claude-skill",
+  "title": "@onagent/claude-skill",
+  "author": "GitHub Actions",
+  "publishedAt": "2026-09-10T08:21:02.871Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Claude Code skill installer for onagent-cli-setup, with bundled onagent CLI binaries for zero-setup use.",
+  "raw": {
+    "version": "0.0.4",
+    "repository": "https://github.com/tim72117/onagent",
+    "homepage": "https://github.com/tim72117/onagent#readme",
+    "license": "Proprietary",
+    "keywords": [
+      "claude-code",
+      "claude-skill",
+      "onagent"
+    ],
+    "downloadsWeekly": 247,
+    "keyword": "claude-skill"
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "4893dffb319a40e55d59ef2e4c837f3d2e339efb",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/KERF-AU/kerf-plugin",
+  "title": "KERF-AU/kerf-plugin",
+  "author": "KERF-AU",
+  "publishedAt": "2026-09-10T02:57:35.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "KERF Agent Skill: connect an AI agent to KERF, the online waterjet cutting service in Melbourne. File preparation, materials, ordering and DFM guidance.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "australia",
+      "kerf",
+      "manufacturing",
+      "mcp",
+      "waterjet-cutting"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-09-10T06:41:22Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-10T07:00:04.344Z",
+  "statut": "nouveau"
+}

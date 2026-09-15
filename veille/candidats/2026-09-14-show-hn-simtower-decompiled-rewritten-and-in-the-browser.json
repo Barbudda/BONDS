@@ -1,0 +1,21 @@
+{
+  "id": "62f84509918db630b1dcfb95965b36b5a4d34abf",
+  "source": "hn",
+  "kind": "inconnu",
+  "url": "https://kvetch.io/conciliatower",
+  "title": "Show HN: SimTower, Decompiled, Rewritten, and in the Browser",
+  "author": "jonahss",
+  "publishedAt": "2026-09-12T19:40:21.000Z",
+  "stars": 2,
+  "score": 2,
+  "description": "I wanted to re-play SimTower but found it too difficult to get running through emulation. Instead, I worked for 6 months with Claude Code on a complete rewrite, replicating all the functionality from a Ghidra decompilation of the binary, an AI-generated summary of the original source code and my mem",
+  "raw": {
+    "objectID": "49676394",
+    "hnUrl": "https://news.ycombinator.com/item?id=49676394",
+    "points": 2,
+    "num_comments": 2,
+    "query": "claude code"
+  },
+  "collecteLe": "2026-09-14T07:15:58.117Z",
+  "statut": "nouveau"
+}

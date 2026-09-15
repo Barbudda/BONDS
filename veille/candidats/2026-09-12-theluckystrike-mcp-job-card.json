@@ -1,0 +1,40 @@
+{
+  "id": "c942b97546d1deee149f4845c63e5b8b10d94b65",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/theluckystrike/mcp-job-card",
+  "title": "theluckystrike/mcp-job-card",
+  "author": "theluckystrike",
+  "publishedAt": "2026-09-12T02:55:48.000Z",
+  "stars": 0,
+  "score": 1,
+  "description": "Model Context Protocol (MCP) server for job cards for trades and field service: hours and materials per job. One card per job: hours and materials logged against it, a status machine from open to invoiced, and the printed card for client sign-off. Works with Claude Desktop, Claude Code and Cursor.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai",
+      "claude",
+      "claude-code",
+      "claude-desktop",
+      "cursor",
+      "field-service",
+      "gemini-cli-extension",
+      "job-card",
+      "llm",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "nodejs",
+      "sign-off",
+      "trades",
+      "typescript"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-12T02:56:04Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

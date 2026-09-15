@@ -1,0 +1,31 @@
+{
+  "id": "faf23fd89840e007c6c92e7db826af94cbdf6d4f",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/quanfanpro-code/config-migration-package",
+  "title": "quanfanpro-code/config-migration-package",
+  "author": "quanfanpro-code",
+  "publishedAt": "2026-09-11T08:28:05.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "打包一个 AI 工具的配置成迁移包，让新电脑上的 AI 照着装到一模一样。Pack an AI tool's configuration into a migration package. | Agent Skill",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai",
+      "backup",
+      "configuration",
+      "migration",
+      "skill",
+      "windows"
+    ],
+    "language": "PowerShell",
+    "license": "MIT",
+    "pushed_at": "2026-09-12T03:36:54Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

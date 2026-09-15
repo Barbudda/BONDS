@@ -1,0 +1,29 @@
+{
+  "id": "f7a110fea2632b358f2a02c0dc0014ef1d4a6c70",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/lbailey94/whitemagic-plugins",
+  "title": "lbailey94/whitemagic-plugins",
+  "author": "lbailey94",
+  "publishedAt": "2026-09-14T03:00:47.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Claude Code plugin marketplace for WhiteMagic — local-first memory and session continuity for coding agents (MCP)",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "agent-memory",
+      "claude-code",
+      "claude-plugin",
+      "local-first",
+      "mcp"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-09-14T03:03:21Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-14T07:15:58.117Z",
+  "statut": "nouveau"
+}

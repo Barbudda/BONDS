@@ -1,0 +1,31 @@
+{
+  "id": "1ba3f725cb26c909d32dddc075ed033145a30ca2",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Rich627/slides-skill",
+  "title": "Rich627/slides-skill",
+  "author": "Rich627",
+  "publishedAt": "2026-09-10T01:46:49.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent skill (Claude Code / Codex / Cursor) that generates editable .pptx decks from a JSON spec — 15 slide types, 7 themes, visual QA loop",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "codex",
+      "pptx",
+      "pptxgenjs",
+      "presentation",
+      "skills"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-10T02:03:29Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-10T07:00:04.344Z",
+  "statut": "nouveau"
+}

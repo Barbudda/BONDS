@@ -1,0 +1,34 @@
+{
+  "id": "a9abd779bd19cfd00c01ed2f49112ca5af5e769a",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/flytomoon/al-buddy-memory",
+  "title": "flytomoon/al-buddy-memory",
+  "author": "flytomoon",
+  "publishedAt": "2026-09-11T01:23:37.000Z",
+  "stars": 1,
+  "score": 2,
+  "description": "Portable, governed, model-agnostic memory for AI agents: facts invalidated never deleted, raw text as truth, one documented export format.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "agent-memory",
+      "ai-agents",
+      "benchmark",
+      "llm",
+      "mcp",
+      "mcp-server",
+      "memory",
+      "provenance",
+      "sqlite",
+      "typescript"
+    ],
+    "language": "TypeScript",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-09-12T06:52:07Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

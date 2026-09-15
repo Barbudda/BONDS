@@ -1,0 +1,26 @@
+{
+  "id": "1c163793829ef39b1c001e32a45a8caefe1bc707",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://merron.app/integrations/mcp",
+  "title": "Merron (app.merron/ai-act-check)",
+  "author": "app.merron",
+  "publishedAt": "2026-09-12T10:38:38.451Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Inspect selected project excerpts and screen user-confirmed facts for bounded EU AI Act readiness.",
+  "raw": {
+    "name": "app.merron/ai-act-check",
+    "version": "0.1.0",
+    "repository": null,
+    "websiteUrl": "https://merron.app/integrations/mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-12T10:38:38.451191Z"
+  },
+  "collecteLe": "2026-09-14T07:15:58.117Z",
+  "statut": "nouveau"
+}

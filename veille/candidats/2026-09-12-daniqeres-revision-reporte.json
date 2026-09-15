@@ -1,0 +1,30 @@
+{
+  "id": "5a8672d522ba56c021706a91509dfc8d71000283",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/DaniQEres/revision-reporte",
+  "title": "DaniQEres/revision-reporte",
+  "author": "DaniQEres",
+  "publishedAt": "2026-09-12T06:17:22.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Claude Code skill that reviews academic LaTeX reports without rewriting your prose: structure, APA 7 references verified against Crossref, SI units, experimental data consistency.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "academic-writing",
+      "apa7",
+      "claude-code",
+      "crossref",
+      "latex",
+      "python"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-12T06:26:03Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "23e52f0dd20386ff14bd06b297365b66db93da4d",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/yugasun/TokenGo",
+  "title": "yugasun/TokenGo",
+  "author": "yugasun",
+  "publishedAt": "2026-09-10T01:45:19.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Local, read-only Agent Skills for understanding how AI coding agents spend tokens.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "codex",
+      "cursor",
+      "skills",
+      "token-usage"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-10T03:35:27Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-10T07:00:04.344Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "d9211ab32de9670f2e3de99357daef0fa785f22b",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/jmanuelrosa/kura",
+  "title": "jmanuelrosa/kura",
+  "author": "jmanuelrosa",
+  "publishedAt": "2026-09-10T05:40:09.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Manage coding-agent skills, agents, and plugins from one catalog. Supports Claude Code installs and Pi-compatible skill and agent views.",
+  "raw": {
+    "topic": "claude-code-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "claude-code",
+      "claude-code-skills",
+      "cli",
+      "coding-agents",
+      "configuration-management",
+      "developer-tools",
+      "pi-coding-agent",
+      "plugin-manager",
+      "python"
+    ],
+    "language": "Python",
+    "license": null,
+    "pushed_at": "2026-09-10T05:43:18Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-10T07:00:04.344Z",
+  "statut": "nouveau"
+}

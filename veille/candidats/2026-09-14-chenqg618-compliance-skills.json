@@ -1,0 +1,42 @@
+{
+  "id": "ba176e51f318727825d5adb43f70f15ef23307df",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/chenqg618/compliance-skills",
+  "title": "chenqg618/compliance-skills",
+  "author": "chenqg618",
+  "publishedAt": "2026-09-13T18:57:51.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Mechanical-check AI agent skills for contracts, invoices, tender/bidding documents and ad copy: every finding is recomputable evidence, fully offline, no model, no network. 合同、票据、招投标与广告文案的机械核对型 AI 技能（免费版源码）。",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "advertising-law",
+      "agent-skills",
+      "ai-agent",
+      "bidding",
+      "chinese",
+      "claude-skills",
+      "compliance",
+      "contract",
+      "contract-review",
+      "deepseek-harness",
+      "document-consistency",
+      "dsh-plugin",
+      "dsh-skill",
+      "invoice",
+      "offline",
+      "openclaw",
+      "skill",
+      "tender"
+    ],
+    "language": "JavaScript",
+    "license": null,
+    "pushed_at": "2026-09-14T06:38:40Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-14T07:15:58.117Z",
+  "statut": "nouveau"
+}

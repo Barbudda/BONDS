@@ -1,0 +1,31 @@
+{
+  "id": "5ff82978ebbf9aa4b496beeae4490cd5a2efdc60",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/seanlu2006/vid-for-agents",
+  "title": "seanlu2006/vid-for-agents",
+  "author": "seanlu2006",
+  "publishedAt": "2026-09-10T05:26:48.000Z",
+  "stars": 0,
+  "score": 1,
+  "description": "把影片變成 AI 讀得懂的東西：一行指令把 Reels/YouTube/本機影片拆成抽樣影格 + 本機逐字稿，零成本、不上雲",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "ai-agents",
+      "claude-code",
+      "cli",
+      "ffmpeg",
+      "video-transcription",
+      "whisper",
+      "yt-dlp"
+    ],
+    "language": "Shell",
+    "license": "MIT",
+    "pushed_at": "2026-09-10T05:27:14Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-10T07:00:04.344Z",
+  "statut": "nouveau"
+}

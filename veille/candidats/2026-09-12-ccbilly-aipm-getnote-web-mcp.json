@@ -1,0 +1,33 @@
+{
+  "id": "a4134c860a0c2f479265195615248aca457cd798",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/ccBilly-aipm/getnote-web-mcp",
+  "title": "ccBilly-aipm/getnote-web-mcp",
+  "author": "ccBilly-aipm",
+  "publishedAt": "2026-09-12T05:14:21.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "得到大脑（原Get笔记）网页版 API 的 MCP Server + CLI：免费账号读取 AI 总结、原始逐字稿、音频附件（非官方 / Unofficial）",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "biji",
+      "dedao",
+      "dedao-brain",
+      "getnote",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "notes",
+      "transcription"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-12T05:17:39Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

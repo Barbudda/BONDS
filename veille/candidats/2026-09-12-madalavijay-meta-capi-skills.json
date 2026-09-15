@@ -1,0 +1,36 @@
+{
+  "id": "059bdff2035cc500175f3a1afb1dec43c4f997dc",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/MadalaVijay/meta-capi-skills",
+  "title": "MadalaVijay/meta-capi-skills",
+  "author": "MadalaVijay",
+  "publishedAt": "2026-09-11T09:58:20.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Claude Code skills for diagnosing Meta Conversions API measurement after the integration is built. Deduplication, match quality, event taxonomy, and reconciling against the money.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "ai-agents",
+      "attribution",
+      "capi",
+      "claude-code",
+      "claude-skills",
+      "conversion-tracking",
+      "conversions-api",
+      "facebook-ads",
+      "marketing-analytics",
+      "meta-ads",
+      "paid-media",
+      "server-side-tracking"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-09-11T09:58:24Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

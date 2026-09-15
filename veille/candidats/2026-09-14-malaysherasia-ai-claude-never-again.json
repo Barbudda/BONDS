@@ -1,0 +1,30 @@
+{
+  "id": "3ebc3ba5b0ecc22b5844a17da55f1365457a1c59",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/malaysherasia-ai/claude-never-again",
+  "title": "malaysherasia-ai/claude-never-again",
+  "author": "malaysherasia-ai",
+  "publishedAt": "2026-09-13T06:23:23.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Your coding agent keeps repeating the same bug. never-again turns each fix into a Claude Code hook that blocks the wrong path automatically — or one short line in LESSONS.md when a script can't make the call. Zero tokens per turn, unlike CLAUDE.md advice. New hooks warn before they block. MIT, local, no telemetry, no account.",
+  "raw": {
+    "topic": "claude-code-skills",
+    "topics": [
+      "ai-agents",
+      "claude-code",
+      "claude-code-hooks",
+      "claude-code-skills",
+      "developer-tools",
+      "llm"
+    ],
+    "language": "Shell",
+    "license": "MIT",
+    "pushed_at": "2026-09-13T17:06:42Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-14T07:15:58.117Z",
+  "statut": "nouveau"
+}

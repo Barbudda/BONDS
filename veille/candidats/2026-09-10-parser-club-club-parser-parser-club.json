@@ -1,0 +1,26 @@
+{
+  "id": "bfce4955cd5d65f811d90d01a76ca0cbad0ef756",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://parser.club/",
+  "title": "Parser Club (club.parser/parser-club)",
+  "author": "club.parser",
+  "publishedAt": "2026-09-09T19:58:36.018Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Telegram/VK audience scraping, marketplaces, Russian government registers. Free open dataset.",
+  "raw": {
+    "name": "club.parser/parser-club",
+    "version": "1.0.1",
+    "repository": null,
+    "websiteUrl": "https://parser.club",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-09T19:58:36.018873Z"
+  },
+  "collecteLe": "2026-09-10T07:00:04.344Z",
+  "statut": "nouveau"
+}

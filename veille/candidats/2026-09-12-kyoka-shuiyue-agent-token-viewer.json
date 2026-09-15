@@ -1,0 +1,40 @@
+{
+  "id": "571dff17570d56dad780abf368cbcd1366a725e1",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/kyoka-shuiyue/agent-token-viewer",
+  "title": "kyoka-shuiyue/agent-token-viewer",
+  "author": "kyoka-shuiyue",
+  "publishedAt": "2026-09-12T04:47:25.000Z",
+  "stars": 1,
+  "score": 3,
+  "description": "本机 AI 编码 Agent 的 Token 用量总览 · 零依赖 · 支持 Proma / Pi / oh-my-Pi / Claude Code / Claude Desktop / Codex / ZCode / DeepSeek Harness / OpenCode",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "ai-agents",
+      "claude-code",
+      "codex",
+      "cost-estimation",
+      "deepseek-harness",
+      "llm-usage",
+      "local-first",
+      "nodejs",
+      "opencode",
+      "pi-agent",
+      "privacy",
+      "proma",
+      "token-usage",
+      "usage-dashboard",
+      "zcode",
+      "zero-dependency"
+    ],
+    "language": "HTML",
+    "license": "MIT",
+    "pushed_at": "2026-09-12T05:13:08Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

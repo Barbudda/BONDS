@@ -1,0 +1,31 @@
+{
+  "id": "dc2c40a01ddf6140c73cb85100841e601d12abe4",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/DEOWL-kan/github-profile-studio",
+  "title": "DEOWL-kan/github-profile-studio",
+  "author": "DEOWL-kan",
+  "publishedAt": "2026-09-12T05:12:36.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "A Claude skill for building a GitHub profile README that fits the person: copy a style you like, turn a picture into an ASCII portrait card, compose widgets, preview both themes, publish safely.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "ascii-art",
+      "claude",
+      "claude-code",
+      "claude-skills",
+      "github-profile",
+      "neofetch",
+      "profile-readme"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-12T05:27:17Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

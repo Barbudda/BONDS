@@ -1,0 +1,34 @@
+{
+  "id": "3d80ec36a4a1627a2570276bf455c63a53f12ab2",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/1abhishekpandey/scrape-mcp",
+  "title": "1abhishekpandey/scrape-mcp",
+  "author": "1abhishekpandey",
+  "publishedAt": "2026-09-10T05:28:08.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Web scraping CLI and MCP server that turns any page into clean markdown — runs locally, or deploys to Cloudflare Workers in one command for use inside Claude and Codex sessions.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "claude",
+      "cli",
+      "cloudflare-workers",
+      "markdown",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "nodejs",
+      "scraper",
+      "web-scraping"
+    ],
+    "language": "JavaScript",
+    "license": null,
+    "pushed_at": "2026-09-10T05:34:45Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-10T07:00:04.344Z",
+  "statut": "nouveau"
+}

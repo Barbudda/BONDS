@@ -1,0 +1,38 @@
+{
+  "id": "c0494a01f90d8967c5734a0adfeecb543c671367",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/NapolianAdmin/directorate",
+  "title": "NapolianAdmin/directorate",
+  "author": "NapolianAdmin",
+  "publishedAt": "2026-09-12T04:42:29.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Multi-agent orchestration for coding agents: a boss/chief agent plans a mission, delegates to specialist directors, verifies every report against the actual diff, checkpoints or rolls back on failure, and remembers what went wrong. Works with Claude Code, OpenCode, and anything that reads AGENTS.md.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "agentic-ai",
+      "agents-md",
+      "ai-agents",
+      "ai-coding-assistant",
+      "automation",
+      "claude-code",
+      "cli",
+      "codex",
+      "developer-tools",
+      "llm-agents",
+      "multi-agent-systems",
+      "opencode",
+      "orchestration",
+      "skill"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-12T06:05:22Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

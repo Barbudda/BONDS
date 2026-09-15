@@ -1,0 +1,40 @@
+{
+  "id": "2ac595245545f84d3f40ae1bd7ed8a8af09f0fbe",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/theluckystrike/mcp-dunning-letters",
+  "title": "theluckystrike/mcp-dunning-letters",
+  "author": "theluckystrike",
+  "publishedAt": "2026-09-12T02:56:11.000Z",
+  "stars": 0,
+  "score": 1,
+  "description": "Model Context Protocol (MCP) server for dunning letters and overdue invoice payment reminders: reminder, final notice and aging. Chase overdue invoices on a ladder anchored to the due date: reminder 1, reminder 2, the final notice, with the aging and the day's chase list. Works with Claude Desktop, Claude Code and Cursor.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "accounts-receivable",
+      "ai",
+      "claude",
+      "claude-code",
+      "claude-desktop",
+      "cursor",
+      "debt-collection",
+      "dunning",
+      "gemini-cli-extension",
+      "llm",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "nodejs",
+      "overdue-invoices",
+      "typescript"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-12T02:56:27Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

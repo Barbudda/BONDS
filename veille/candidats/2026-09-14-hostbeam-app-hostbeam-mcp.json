@@ -1,0 +1,29 @@
+{
+  "id": "7b8a81812048b7336be3d7a1667f8910c5813c92",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/PunkAbeat/hostbeam-mcp",
+  "title": "Hostbeam (app.hostbeam/mcp)",
+  "author": "app.hostbeam",
+  "publishedAt": "2026-09-14T00:33:09.041Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Lets a coding agent read the screenshots you beam to its server with Hostbeam.",
+  "raw": {
+    "name": "app.hostbeam/mcp",
+    "version": "0.1.0",
+    "repository": "https://github.com/PunkAbeat/hostbeam-mcp",
+    "websiteUrl": "https://hostbeam.app",
+    "remotes": [],
+    "packages": [
+      {
+        "registryType": "npm",
+        "identifier": "@hostbeam/mcp"
+      }
+    ],
+    "status": "active",
+    "updatedAt": "2026-09-14T00:33:09.041393Z"
+  },
+  "collecteLe": "2026-09-14T07:15:58.117Z",
+  "statut": "nouveau"
+}

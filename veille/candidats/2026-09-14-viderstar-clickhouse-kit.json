@@ -1,0 +1,32 @@
+{
+  "id": "954606efae5b9a798fe8489e4426ef2e620679c6",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/ViderStar/clickhouse-kit",
+  "title": "ViderStar/clickhouse-kit",
+  "author": "ViderStar",
+  "publishedAt": "2026-09-13T08:55:10.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "ClickHouse for coding agents: MCP wiring from environment variables, a query-hygiene skill, and guard hooks against inflated counts and full-history scans.",
+  "raw": {
+    "topic": "claude-code-skills",
+    "topics": [
+      "analytics",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-code-skills",
+      "clickhouse",
+      "data-engineering",
+      "mcp",
+      "sql"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-13T08:55:29Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-14T07:15:58.117Z",
+  "statut": "nouveau"
+}

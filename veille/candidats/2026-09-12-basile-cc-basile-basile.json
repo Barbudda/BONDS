@@ -1,0 +1,26 @@
+{
+  "id": "767a81df061d6185a2abc02ec73d7e0b33cf1c02",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/Bridgers-Agency/mcpbasile",
+  "title": "Basile (cc.basile/basile)",
+  "author": "cc.basile",
+  "publishedAt": "2026-09-11T08:52:12.691Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Data B2B française : 26,7 M d'entreprises et 29,5 M de contacts (registre légal, LinkedIn, Maps).",
+  "raw": {
+    "name": "cc.basile/basile",
+    "version": "0.2.0",
+    "repository": "https://github.com/Bridgers-Agency/mcpbasile",
+    "websiteUrl": "https://basile.cc",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-11T08:52:12.691046Z"
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

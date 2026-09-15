@@ -1,0 +1,30 @@
+{
+  "id": "726803fe3f58b735fca4166a6b442078ea6d8931",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/chenhz01/skill-audit-kit",
+  "title": "chenhz01/skill-audit-kit",
+  "author": "chenhz01",
+  "publishedAt": "2026-09-12T06:23:32.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Health check for an existing skill/rule library: reference graph, orphans, hubs, conflicts, and zero-dependency semantic near-duplicate detection. Offline CLI with JSON + HTML reports.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "cli",
+      "dependency-graph",
+      "orphan-detection",
+      "tf-idf",
+      "zero-dependencies"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-12T06:52:45Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "10f56537270ba9344f2da685a2a3bae641f74523",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/khanakia/browserctrl",
+  "title": "khanakia/browserctrl",
+  "author": "khanakia",
+  "publishedAt": "2026-09-12T06:07:20.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Map Claude-in-Chrome device ids to the Chromium browser, profile and email behind them, see which profiles are open right now, and resolve a nickname like 'work chrome' to an id in one command. CLI + Go library. Reads Chrome, Edge, Brave, Vivaldi, Opera, Arc and Chromium profile stores read-only: no browser flags, no network.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "ai-agents",
+      "browser",
+      "browser-automation",
+      "chrome",
+      "chrome-extension",
+      "chrome-profiles",
+      "chromium",
+      "claude",
+      "claude-code",
+      "claude-in-chrome",
+      "cli",
+      "developer-tools",
+      "devtools",
+      "go",
+      "golang",
+      "leveldb",
+      "local-first",
+      "mcp"
+    ],
+    "language": "Go",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-09-12T06:58:44Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

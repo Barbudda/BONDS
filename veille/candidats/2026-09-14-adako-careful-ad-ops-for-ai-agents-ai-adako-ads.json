@@ -1,0 +1,26 @@
+{
+  "id": "66f1b2e5d0d2a3fff96a59bf098a11342b138382",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/ruslan2027/adako-mcp",
+  "title": "Adako — careful ad ops for AI agents (ai.adako/ads)",
+  "author": "ai.adako",
+  "publishedAt": "2026-09-13T20:00:50.661Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Google, Meta, ChatGPT, TikTok and LinkedIn Ads for AI agents. Every write needs your approval.",
+  "raw": {
+    "name": "ai.adako/ads",
+    "version": "0.2.0",
+    "repository": "https://github.com/ruslan2027/adako-mcp",
+    "websiteUrl": "https://adako.ai/docs",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-13T20:00:50.661243Z"
+  },
+  "collecteLe": "2026-09-14T07:15:58.117Z",
+  "statut": "nouveau"
+}

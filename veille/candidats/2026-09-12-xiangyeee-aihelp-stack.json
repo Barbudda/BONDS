@@ -1,0 +1,29 @@
+{
+  "id": "50fcea58c908f5696fae2cd1d16df676f8e1497d",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/XiangYeee/aihelp-stack",
+  "title": "XiangYeee/aihelp-stack",
+  "author": "XiangYeee",
+  "publishedAt": "2026-09-12T03:36:30.000Z",
+  "stars": 0,
+  "score": -2,
+  "description": "连接公司内网 AIHelp 开发平台。须 VPN。配置 ~/.aihelp-stack.env：AIHELP_MCP_HOST、AIHELP_MCP_BASIC、AIHELP_GITLAB_MCP_TOKEN、JUMPSERVER_MCP_ACCESSKEY、AIHELP_LANGFUSE_MCP_BASIC。",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "claude-code",
+      "cursor-plugin",
+      "gemini-cli-extension",
+      "grok-plugin",
+      "mcp"
+    ],
+    "language": "Python",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-09-12T06:41:43Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

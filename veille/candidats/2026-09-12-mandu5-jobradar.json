@@ -1,0 +1,32 @@
+{
+  "id": "d2e3eb43ce841632ba87ae481c4d45f9c369e371",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/mandu5/jobradar",
+  "title": "mandu5/jobradar",
+  "author": "mandu5",
+  "publishedAt": "2026-09-12T06:21:55.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "A daily job search that runs itself: scrape the boards, grade every posting against your own rubric with Claude Code, get one email. Korean boards + global ATS.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "agentic-workflow",
+      "ai-agent",
+      "automation",
+      "claude-code",
+      "job-hunting",
+      "job-search",
+      "korea",
+      "python"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-12T06:59:12Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

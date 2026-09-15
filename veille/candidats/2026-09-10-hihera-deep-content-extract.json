@@ -1,0 +1,34 @@
+{
+  "id": "d79294f0d7d45b6f51f232d0aba3adf2e49a6a45",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/hihera/deep-content-extract",
+  "title": "hihera/deep-content-extract",
+  "author": "hihera",
+  "publishedAt": "2026-09-10T03:42:27.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Turn articles, videos, and podcasts into evidence-linked deep notes and one core visual.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "bilibili",
+      "bilingual",
+      "codex",
+      "content-extraction",
+      "faster-whisper",
+      "podcast",
+      "transcription",
+      "youtube",
+      "yt-dlp"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-10T03:42:52Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-10T07:00:04.344Z",
+  "statut": "nouveau"
+}

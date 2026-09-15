@@ -1,0 +1,32 @@
+{
+  "id": "2bb939cf738b909953bf5b686b592da8f2d38379",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/RobertAgterhuis/speckit-azure-interview",
+  "title": "RobertAgterhuis/speckit-azure-interview",
+  "author": "RobertAgterhuis",
+  "publishedAt": "2026-09-13T08:41:06.000Z",
+  "stars": 0,
+  "score": -2,
+  "description": "A Spec Kit extension that conducts a structured, adaptive Azure architecture interview before specification. It captures requirements, existing resources, constraints, ownership, networking, security, governance, and open decisions to produce validated input for specification-driven IaC development.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "azure",
+      "azure-verified-modules",
+      "bicep",
+      "claude-code",
+      "hermes-agent",
+      "infrastructure-as-code",
+      "spec-kit",
+      "specification-driven-development"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-14T05:25:02Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-14T07:15:58.117Z",
+  "statut": "nouveau"
+}

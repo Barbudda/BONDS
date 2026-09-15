@@ -1,0 +1,35 @@
+{
+  "id": "8c774cb414af78734fc079cca099902a3503c392",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/alphaparkinc/genpark-visual-grounding-spec-comparison-skill",
+  "title": "alphaparkinc/genpark-visual-grounding-spec-comparison-skill",
+  "author": "alphaparkinc",
+  "publishedAt": "2026-09-14T04:33:25.000Z",
+  "stars": 7,
+  "score": 4,
+  "description": "Multimodal visual spec grounding engine calculating physical dimensions and DoF",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agent",
+      "compliance",
+      "hybrid-search",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "python",
+      "rerank-fusion",
+      "state-machine",
+      "zero-dependency"
+    ],
+    "language": "Python",
+    "license": null,
+    "pushed_at": "2026-09-14T04:33:43Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-14T07:15:58.117Z",
+  "statut": "nouveau"
+}

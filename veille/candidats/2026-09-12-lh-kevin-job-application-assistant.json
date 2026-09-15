@@ -1,0 +1,27 @@
+{
+  "id": "80347aeaf3b082eae118cd9768f2512ef555eba1",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/LH-kevin/job-application-assistant",
+  "title": "LH-kevin/job-application-assistant",
+  "author": "LH-kevin",
+  "publishedAt": "2026-09-12T04:41:45.000Z",
+  "stars": 3,
+  "score": 3,
+  "description": "个人求职助手 Skill（Claude/Codex）—— 搜索招聘公司、投递前先做背景调查、集中管理投递记录、辅助填写申请表单，每次真正提交都需要人工确认。",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "claude-skills",
+      "job-search",
+      "python"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-12T05:53:17Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

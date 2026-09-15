@@ -1,0 +1,26 @@
+{
+  "id": "0308c48b21bf5937bddc379f31b20e63a5113705",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://luckdrop.app/",
+  "title": "LuckDrop (app.luckdrop/luckdrop)",
+  "author": "app.luckdrop",
+  "publishedAt": "2026-09-11T13:37:40.169Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Enter LuckDrop's free weekly on-chain prize draw, check the live draw, and claim prizes.",
+  "raw": {
+    "name": "app.luckdrop/luckdrop",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://luckdrop.app",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-11T13:37:40.169153Z"
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

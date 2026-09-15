@@ -1,0 +1,30 @@
+{
+  "id": "2d9a87cf8de36953707772845e146883a0c14e5a",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/KaueTartari/anti-slop-ui",
+  "title": "KaueTartari/anti-slop-ui",
+  "author": "KaueTartari",
+  "publishedAt": "2026-09-14T05:34:36.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Skill para o Claude parar de gerar interfaces com cara de IA: design tokens antes do código, grid de 8px, micro-tipografia, Lei de Hick e textura autoral.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "claude",
+      "claude-code",
+      "claude-skills",
+      "design-system",
+      "frontend",
+      "ui-ux"
+    ],
+    "language": null,
+    "license": "CC-BY-4.0",
+    "pushed_at": "2026-09-14T05:34:41Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-14T07:15:58.117Z",
+  "statut": "nouveau"
+}

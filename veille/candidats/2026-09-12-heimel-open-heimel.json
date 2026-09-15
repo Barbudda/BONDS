@@ -1,0 +1,41 @@
+{
+  "id": "ab1dec1dcb03303c0fb675a0248b2e45f3b807b5",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/Heimel-open/Heimel",
+  "title": "Heimel-open/Heimel",
+  "author": "Heimel-open",
+  "publishedAt": "2026-09-11T19:40:34.000Z",
+  "stars": 0,
+  "score": 1,
+  "description": "HEIMEL Intent. Realized. HEIMEL is open infrastructure for the transition from intent to consequence.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai",
+      "ai-agent",
+      "ai-agents",
+      "ai-tools",
+      "api",
+      "context-api",
+      "control-plane",
+      "governance",
+      "langchain",
+      "langgraph",
+      "mcp",
+      "mcp-client",
+      "mcp-server",
+      "mcu",
+      "oauth",
+      "open-source",
+      "postgres"
+    ],
+    "language": "Python",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-09-12T04:55:10Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

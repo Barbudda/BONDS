@@ -1,0 +1,26 @@
+{
+  "id": "41bada09d3eff40c891d468ceb4bf2b8b48a78c7",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/yenta-ai/yenta-mcp",
+  "title": "Yenta Directory (ai.yentaknows/directory)",
+  "author": "ai.yentaknows",
+  "publishedAt": "2026-09-10T09:03:32.688Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Anonymous, read-only cross-venue discovery of partner-approved venues, cities, destinations.",
+  "raw": {
+    "name": "ai.yentaknows/directory",
+    "version": "0.1.0",
+    "repository": "https://github.com/yenta-ai/yenta-mcp",
+    "websiteUrl": "https://yentaknows.ai/",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-10T09:03:32.68857Z"
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

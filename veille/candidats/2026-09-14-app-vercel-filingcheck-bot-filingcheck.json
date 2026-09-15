@@ -1,0 +1,26 @@
+{
+  "id": "d60db28bb0f69436852b9f3c55880f7be08d869e",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://filingcheck-bot.vercel.app/",
+  "title": "app.vercel.filingcheck-bot/filingcheck",
+  "author": "app.vercel.filingcheck-bot",
+  "publishedAt": "2026-09-13T02:06:18.714Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Real SEC EDGAR filing metrics: margin-of-safety, EPS growth, going-concern flags.",
+  "raw": {
+    "name": "app.vercel.filingcheck-bot/filingcheck",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://filingcheck-bot.vercel.app",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-13T02:06:18.714341Z"
+  },
+  "collecteLe": "2026-09-14T07:15:58.117Z",
+  "statut": "nouveau"
+}

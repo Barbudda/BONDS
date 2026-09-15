@@ -1,0 +1,31 @@
+{
+  "id": "4eb1d6135a44f6a9840f9d7e1f16db07596c697c",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/hihera/hera-content-radar-skill",
+  "title": "hihera/hera-content-radar-skill",
+  "author": "hihera",
+  "publishedAt": "2026-09-10T03:27:55.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "A source-backed daily content radar Agent Skill for YouTube, podcasts, AI news, newsletters, and public X sources.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-news",
+      "claude-code",
+      "codex",
+      "content-radar",
+      "podcasts",
+      "youtube"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-10T06:46:28Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-10T07:00:04.344Z",
+  "statut": "nouveau"
+}

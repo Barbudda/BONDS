@@ -1,0 +1,29 @@
+{
+  "id": "f3a6955cd91b04079f9712cfcf2d90f26cd51e79",
+  "source": "npm",
+  "kind": "skill",
+  "url": "https://www.npmjs.com/package/@musistudio/claude-code-router",
+  "title": "@musistudio/claude-code-router",
+  "author": "musistudio",
+  "publishedAt": "2026-09-10T06:54:04.110Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Local Claude Code Router gateway with CLI and web management UI.",
+  "raw": {
+    "version": "3.1.0",
+    "repository": "ssh://git@github.com/musistudio/claude-code-router",
+    "homepage": "https://github.com/musistudio/claude-code-router#readme",
+    "license": "MIT",
+    "keywords": [
+      "claude-code",
+      "codex",
+      "llm",
+      "gateway",
+      "router"
+    ],
+    "downloadsWeekly": 57737,
+    "keyword": "claude-code"
+  },
+  "collecteLe": "2026-09-10T07:00:04.344Z",
+  "statut": "nouveau"
+}

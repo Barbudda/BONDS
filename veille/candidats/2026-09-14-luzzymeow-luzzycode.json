@@ -1,0 +1,31 @@
+{
+  "id": "bb78deb1c8f08bccab06dc74b1ca80d86367644b",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/LuzzyMeow/LuzzyCode",
+  "title": "LuzzyMeow/LuzzyCode",
+  "author": "LuzzyMeow",
+  "publishedAt": "2026-09-13T16:43:36.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "鹿溪（Coding 模式）· 编码 Agent 行为契约。常驻提示词 8.4k token 承载硬规定与安全红线，14 个配套 skill 按需加载承载细则——用分层设计把常驻约束从 200+ 条压到 70 条，细则一条不删。含 SSH 优先的 GitHub 工作流、AnySearch 唯一检索通道与免密钥应急引导、五类必读 skill 门禁、以及可自更新的 skill 索引。",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agent",
+      "coding-agent",
+      "progressive-disclosure",
+      "prompt-engineering",
+      "system-prompt",
+      "yagni"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-14T04:23:55Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-14T07:15:58.117Z",
+  "statut": "nouveau"
+}

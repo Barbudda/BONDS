@@ -1,0 +1,30 @@
+{
+  "id": "c2ca5917e218fcc2a5af6d5b0c4e4aacc39279bd",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/CharlesXu/mp",
+  "title": "CharlesXu/mp",
+  "author": "CharlesXu",
+  "publishedAt": "2026-09-12T00:07:37.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Cross-runtime marketplace for Codex, Claude Code and WorkBuddy plugins, skills and MCP servers",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "codex",
+      "mcp",
+      "plugin-marketplace",
+      "workbuddy"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-12T00:33:54Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

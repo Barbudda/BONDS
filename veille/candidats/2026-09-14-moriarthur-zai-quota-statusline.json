@@ -1,0 +1,31 @@
+{
+  "id": "22bc55264a90da9d3232338770df6c30250406a1",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/moriarthur/zai-quota-statusline",
+  "title": "moriarthur/zai-quota-statusline",
+  "author": "moriarthur",
+  "publishedAt": "2026-09-13T20:08:20.000Z",
+  "stars": 0,
+  "score": 1,
+  "description": "Native-feeling Z.AI / GLM quota statusline for Claude Code — real-time 5h/7d limits in Claude's brand palette. Event-driven hooks, no cron, no polling.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "bash",
+      "claude-code",
+      "glm",
+      "hooks",
+      "quota",
+      "statusline",
+      "zai"
+    ],
+    "language": "Shell",
+    "license": "MIT",
+    "pushed_at": "2026-09-14T03:36:42Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-14T07:15:58.117Z",
+  "statut": "nouveau"
+}

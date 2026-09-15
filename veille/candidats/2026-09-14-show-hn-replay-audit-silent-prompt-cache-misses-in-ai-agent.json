@@ -1,0 +1,21 @@
+{
+  "id": "71294fa980648795236b715ef792a3975a586541",
+  "source": "hn",
+  "kind": "inconnu",
+  "url": "https://replay.doctor/",
+  "title": "Show HN: Replay – Audit silent prompt cache misses in AI agent transcripts",
+  "author": "danielsaito",
+  "publishedAt": "2026-09-14T02:38:58.000Z",
+  "stars": 1,
+  "score": 3,
+  "description": "I built Replay because AI agent bills spike without a single warning or error in your logs when a prompt cache breaks. Whether your team runs Claude Code, Cursor, or Aider, the provider just silently re-bills your entire conversation history at cold-write prices instead of cached read prices. Replay",
+  "raw": {
+    "objectID": "49691257",
+    "hnUrl": "https://news.ycombinator.com/item?id=49691257",
+    "points": 1,
+    "num_comments": 0,
+    "query": "claude code"
+  },
+  "collecteLe": "2026-09-14T07:15:58.117Z",
+  "statut": "nouveau"
+}

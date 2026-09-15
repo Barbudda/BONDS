@@ -1,0 +1,36 @@
+{
+  "id": "f6d8f7966135427d6a5049c45fb5003da427a3fe",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/alphaparkinc/genpark-adaptive-token-rate-limiter-skill",
+  "title": "alphaparkinc/genpark-adaptive-token-rate-limiter-skill",
+  "author": "alphaparkinc",
+  "publishedAt": "2026-09-14T04:48:54.000Z",
+  "stars": 7,
+  "score": 4,
+  "description": "Adaptive token bucket concurrency rate limiter and backoff scheduler preventing HTTP 429 exceptions",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agent",
+      "dsp-audio",
+      "form-autofill",
+      "json-patch",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "prompt-cache",
+      "python",
+      "rate-limiter",
+      "zero-dependency"
+    ],
+    "language": "Python",
+    "license": null,
+    "pushed_at": "2026-09-14T04:49:10Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-14T07:15:58.117Z",
+  "statut": "nouveau"
+}

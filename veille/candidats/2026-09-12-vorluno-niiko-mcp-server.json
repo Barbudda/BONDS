@@ -1,0 +1,32 @@
+{
+  "id": "934048d601f27561c748c8876ed46f4239c85764",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/vorluno/niiko-mcp-server",
+  "title": "vorluno/niiko-mcp-server",
+  "author": "vorluno",
+  "publishedAt": "2026-09-11T23:34:44.000Z",
+  "stars": 1,
+  "score": 4,
+  "description": "The remote MCP server of niiko — connect Claude or any OAuth-capable MCP client and every action you grant becomes a tool.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "claude",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "niiko",
+      "oauth",
+      "vorluno"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-09-12T00:41:45Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

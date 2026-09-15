@@ -1,0 +1,26 @@
+{
+  "id": "58a7b5ff6feeed5354098628172f5b8474b642e0",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/aisenseapi/aisense-free-public-rest-apis",
+  "title": "AI SENSE Free Public Tools (com.aisenseapi/free-public-tools)",
+  "author": "com.aisenseapi",
+  "publishedAt": "2026-09-09T16:24:37.607Z",
+  "stars": 0,
+  "score": -1,
+  "description": "28 public tools for queues, inboxes, webhooks, approvals and temporary workflows. Two resources.",
+  "raw": {
+    "name": "com.aisenseapi/free-public-tools",
+    "version": "1.8.0",
+    "repository": "https://github.com/aisenseapi/aisense-free-public-rest-apis",
+    "websiteUrl": null,
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-09T16:24:37.607711Z"
+  },
+  "collecteLe": "2026-09-10T07:00:04.344Z",
+  "statut": "nouveau"
+}

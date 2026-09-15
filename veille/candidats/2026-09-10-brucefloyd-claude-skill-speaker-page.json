@@ -1,0 +1,28 @@
+{
+  "id": "689a62df74d4f6e3bda95f7df9cb8b0566d1754e",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/BruceFloyd/claude-skill-speaker-page",
+  "title": "BruceFloyd/claude-skill-speaker-page",
+  "author": "BruceFloyd",
+  "publishedAt": "2026-09-10T02:27:47.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "A Claude Code skill for adding a speaker or profile page to an event website — and every place the site lists people.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "claude-skill",
+      "static-site"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-10T02:28:59Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-10T07:00:04.344Z",
+  "statut": "nouveau"
+}

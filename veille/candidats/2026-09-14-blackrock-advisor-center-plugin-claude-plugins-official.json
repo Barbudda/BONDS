@@ -1,0 +1,27 @@
+{
+  "id": "55138dcd3af04c2868369266013ce49246b92d5c",
+  "source": "marketplaces",
+  "kind": "plugin",
+  "url": "https://github.com/blackrock/advisor-center-agent-skills",
+  "title": "blackrock-advisor-center-plugin (claude-plugins-official)",
+  "author": "BlackRock Advisor Center",
+  "publishedAt": null,
+  "stars": 0,
+  "score": 8,
+  "description": "BlackRock Advisor Center 360° skills for financial advisors: portfolio review, opportunity and fund-health checks, guided benchmark selection, guided portfolio building, wealth projections, and routing to Advisor Center web workflows. Requires the BlackRock Advisor Center connector and an Advisor Center account.",
+  "raw": {
+    "marketplace": "anthropics/claude-plugins-official",
+    "name": "blackrock-advisor-center-plugin",
+    "category": "productivity",
+    "version": null,
+    "homepage": "https://github.com/blackrock/advisor-center-agent-skills",
+    "keywords": [],
+    "source": {
+      "source": "url",
+      "url": "https://github.com/blackrock/advisor-center-agent-skills.git",
+      "sha": "591c758960c18c26fe8342ddb8ad3ba4dcfac6fe"
+    }
+  },
+  "collecteLe": "2026-09-14T07:15:58.117Z",
+  "statut": "nouveau"
+}

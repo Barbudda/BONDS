@@ -1,0 +1,26 @@
+{
+  "id": "6dc62e51992fc841190a794699cbca735e6cebe9",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://actiondock.app/agents",
+  "title": "ActionDock (app.actiondock/actiondock)",
+  "author": "app.actiondock",
+  "publishedAt": "2026-09-10T13:49:57.414Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Supervised API-write gateway for AI agents with policy, human approval and execution receipts.",
+  "raw": {
+    "name": "app.actiondock/actiondock",
+    "version": "0.2.0",
+    "repository": null,
+    "websiteUrl": "https://actiondock.app/agents",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-10T13:49:57.414198Z"
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

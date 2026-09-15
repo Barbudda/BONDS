@@ -1,0 +1,30 @@
+{
+  "id": "77fd657b3357d60a549db4270d5c416774411f76",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/johnisanerd/claude-skill-plan-hotel-stays",
+  "title": "johnisanerd/claude-skill-plan-hotel-stays",
+  "author": "johnisanerd",
+  "publishedAt": "2026-09-11T21:54:47.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Claude/agent skill: plan hotel stays with a ranked hotel and rental comparison and an email-ready price table, powered by the Apify Google Hotels Search Scraper.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "apify",
+      "claude-skills",
+      "hotels",
+      "mcp",
+      "travel"
+    ],
+    "language": "Python",
+    "license": null,
+    "pushed_at": "2026-09-12T01:21:58Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

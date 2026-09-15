@@ -1,0 +1,27 @@
+{
+  "id": "d6f1f71745b56961e950d9d43160548371366ffc",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/jyswee/oddsockets",
+  "title": "ai.oddsockets/remote-mcp",
+  "author": "ai.oddsockets",
+  "publishedAt": "2026-09-12T21:09:08.602Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Agent-first real-time messaging over MCP: self-provision channels, publish, history, presence.",
+  "raw": {
+    "name": "ai.oddsockets/remote-mcp",
+    "version": "1.1.0",
+    "repository": "https://github.com/jyswee/oddsockets",
+    "websiteUrl": "https://oddsockets.com",
+    "remotes": [
+      "streamable-http",
+      "sse"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-12T21:09:08.602365Z"
+  },
+  "collecteLe": "2026-09-14T07:15:58.117Z",
+  "statut": "nouveau"
+}

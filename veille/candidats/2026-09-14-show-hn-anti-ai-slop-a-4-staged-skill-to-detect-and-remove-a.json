@@ -1,0 +1,21 @@
+{
+  "id": "2c9039d784df3f4f050e165a2dbd5cfba4cc5651",
+  "source": "hn",
+  "kind": "inconnu",
+  "url": "https://github.com/misbahsy/anti-ai-slop",
+  "title": "Show HN: Anti-AI-slop: a 4 staged skill to detect and remove any AI writing slop",
+  "author": "misbahsy",
+  "publishedAt": "2026-09-14T06:11:01.000Z",
+  "stars": 1,
+  "score": 2,
+  "description": "catches 41 different slop patterns: • ~120 ai words, ~100 phrases • em dashes, emoji bullets, title case headings • watermarks, negative parallelism, colon reveals, throat-clearing openers 4 gates: 1. sanitize invisible chars 2. remove common ai words&#x2F;chars 3. an agent reviews original vs rewri",
+  "raw": {
+    "objectID": "49692619",
+    "hnUrl": "https://news.ycombinator.com/item?id=49692619",
+    "points": 1,
+    "num_comments": 0,
+    "query": "agent skills"
+  },
+  "collecteLe": "2026-09-14T07:15:58.117Z",
+  "statut": "nouveau"
+}

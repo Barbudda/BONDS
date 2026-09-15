@@ -1,0 +1,32 @@
+{
+  "id": "346f13a188ce7eb8c7dd8a3e9180bf3dbba1710b",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/ViderStar/nb-run",
+  "title": "ViderStar/nb-run",
+  "author": "ViderStar",
+  "publishedAt": "2026-09-13T08:54:59.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Run Jupyter notebooks on a remote machine with named profiles of env flags: pre-flight checks, detached from ssh, notification when it finishes. Claude Code plugin and standalone CLI, stdlib only.",
+  "raw": {
+    "topic": "claude-code-skills",
+    "topics": [
+      "claude-code",
+      "claude-code-plugin",
+      "claude-code-skills",
+      "jupyter",
+      "mlops",
+      "nbconvert",
+      "remote-execution",
+      "ssh"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-13T08:55:28Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-14T07:15:58.117Z",
+  "statut": "nouveau"
+}

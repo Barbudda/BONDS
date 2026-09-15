@@ -1,0 +1,29 @@
+{
+  "id": "60600d35cc244cb208e6e6664669bf6668d4b66f",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/edubraqd/claude-context-forensics",
+  "title": "edubraqd/claude-context-forensics",
+  "author": "edubraqd",
+  "publishedAt": "2026-09-14T04:08:51.000Z",
+  "stars": 0,
+  "score": 1,
+  "description": "Where the tokens go in Claude Code: cache forensics on 641 sessions, measurement tools, and context hooks (guard, batch eviction, handoff, canary)",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "claude-code",
+      "hooks",
+      "llm-agents",
+      "prompt-caching",
+      "token-usage"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-14T04:20:20Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-14T07:15:58.117Z",
+  "statut": "nouveau"
+}

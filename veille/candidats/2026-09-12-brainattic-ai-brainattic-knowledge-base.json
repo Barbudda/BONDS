@@ -1,0 +1,26 @@
+{
+  "id": "6a5bfad97f971f44b34b44505207633c254711ab",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://registry.modelcontextprotocol.io/v0/servers/ai.brainattic%2Fknowledge-base",
+  "title": "brainattic (ai.brainattic/knowledge-base)",
+  "author": "ai.brainattic",
+  "publishedAt": "2026-09-11T12:51:22.845Z",
+  "stars": 0,
+  "score": 2,
+  "description": "The knowledge base your AI reads and writes, under your rules — over MCP, EU-hosted.",
+  "raw": {
+    "name": "ai.brainattic/knowledge-base",
+    "version": "3.1.0",
+    "repository": null,
+    "websiteUrl": null,
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-11T12:51:22.845631Z"
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

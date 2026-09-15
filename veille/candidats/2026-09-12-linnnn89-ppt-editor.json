@@ -1,0 +1,30 @@
+{
+  "id": "876c1f9f6fd81355f539143f0591f07d27e013f9",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/linnnn89/ppt-editor",
+  "title": "linnnn89/ppt-editor",
+  "author": "linnnn89",
+  "publishedAt": "2026-09-12T04:30:22.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "基于 Node.js 的 PowerPoint 编辑工具，支持 OOXML 批量修改、原生 COM 自动化、原稿保护与编辑结果验证，采用按需启动的独立进程架构。",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent",
+      "agent-skills",
+      "node-js",
+      "ppt",
+      "ppt-generator",
+      "windows-11"
+    ],
+    "language": "JavaScript",
+    "license": null,
+    "pushed_at": "2026-09-12T04:31:26Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

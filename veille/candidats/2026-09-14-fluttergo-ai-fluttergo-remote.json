@@ -1,0 +1,26 @@
+{
+  "id": "59da0f9767d97d3eeaf5aa506f2422adce08969c",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/fasmartpaf/fluttergo.ai",
+  "title": "FlutterGo (ai.fluttergo/remote)",
+  "author": "ai.fluttergo",
+  "publishedAt": "2026-09-14T05:24:09.289Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Create, edit, preview, and build Flutter apps via FlutterGo.AI cloud MCP (OAuth).",
+  "raw": {
+    "name": "ai.fluttergo/remote",
+    "version": "1.0.0",
+    "repository": "https://github.com/fasmartpaf/fluttergo.ai",
+    "websiteUrl": "https://fluttergo.ai/integrations/mcp/",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-14T05:24:09.289776Z"
+  },
+  "collecteLe": "2026-09-14T07:15:58.117Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "ce1a3b77d37660a25a08705a9b20984913d6337a",
+  "source": "atom-feeds",
+  "kind": "cli",
+  "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.270",
+  "title": "anthropics/claude-code — Claude Code v2.1.270",
+  "author": null,
+  "publishedAt": "2026-09-12T19:45:38.000Z",
+  "stars": 0,
+  "score": 7,
+  "description": "• Fixed read-only git commands in Bash unexpectedly asking for permission after a session had been running for a while (regression in 2.1.269)",
+  "raw": {
+    "repo": "anthropics/claude-code",
+    "feed": "changelog",
+    "feedUrl": "https://raw.githubusercontent.com/anthropics/claude-code/main/feed.xml",
+    "entryId": "https://github.com/anthropics/claude-code/releases/tag/v2.1.270"
+  },
+  "collecteLe": "2026-09-14T07:15:58.117Z",
+  "statut": "nouveau"
+}

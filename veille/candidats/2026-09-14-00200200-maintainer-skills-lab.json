@@ -1,0 +1,40 @@
+{
+  "id": "e96d13ae1f3708d40737f9ddd3a3f0fb51da5bc2",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/00200200/maintainer-skills-lab",
+  "title": "00200200/maintainer-skills-lab",
+  "author": "00200200",
+  "publishedAt": "2026-09-13T07:50:02.000Z",
+  "stars": 6,
+  "score": 5,
+  "description": "16 reusable skills and 6 agents for Codex, Claude Code, Cursor and OpenCode. Humanizer rewrite checks, ML debugging and Skill Watch MCP. Free MIT open source.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "change-detection",
+      "claude-code",
+      "codex",
+      "cursor",
+      "developer-tools",
+      "git-hooks",
+      "grok-bot",
+      "humanizer",
+      "markdown",
+      "mcp-server",
+      "open-source",
+      "opencode",
+      "pre-commit",
+      "web-scraping"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-14T02:20:04Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-14T07:15:58.117Z",
+  "statut": "nouveau"
+}

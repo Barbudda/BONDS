@@ -1,0 +1,26 @@
+{
+  "id": "6999bd0d5f30d6f25983f04862f524e6a16f257a",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://renewalmatrix.vercel.app/",
+  "title": "app.vercel.renewalmatrix/renewalmatrix",
+  "author": "app.vercel.renewalmatrix",
+  "publishedAt": "2026-09-13T06:08:07.792Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Score a subscription flow against US click-to-cancel / auto-renewal laws.",
+  "raw": {
+    "name": "app.vercel.renewalmatrix/renewalmatrix",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://renewalmatrix.vercel.app",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-13T06:08:07.792053Z"
+  },
+  "collecteLe": "2026-09-14T07:15:58.117Z",
+  "statut": "nouveau"
+}

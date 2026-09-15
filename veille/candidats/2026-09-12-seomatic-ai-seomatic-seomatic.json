@@ -1,0 +1,26 @@
+{
+  "id": "a6f6becd3d1276b4afa560de821826ee5a0a8097",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/Minh42/seomatic-mcp",
+  "title": "SEOmatic (ai.seomatic/seomatic)",
+  "author": "ai.seomatic",
+  "publishedAt": "2026-09-11T18:48:38.926Z",
+  "stars": 0,
+  "score": 3,
+  "description": "SEO agent: GSC, keyword, backlink and AI-visibility insights, plus approval-gated site actions",
+  "raw": {
+    "name": "ai.seomatic/seomatic",
+    "version": "1.0.2",
+    "repository": "https://github.com/Minh42/seomatic-mcp",
+    "websiteUrl": "https://seomatic.ai/developers/mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-11T18:48:38.926218Z"
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

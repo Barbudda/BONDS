@@ -1,0 +1,38 @@
+{
+  "id": "6a0f6890defbdfefc7f136a90ea12be7b31d370a",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/romangalaxys10-spec/smart-context-delegation",
+  "title": "romangalaxys10-spec/smart-context-delegation",
+  "author": "romangalaxys10-spec",
+  "publishedAt": "2026-09-12T06:28:34.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Cut coding-agent token usage by ~90%: a PreToolUse hook blocks large file reads; bulk-read/code-write delegate to a cheap model. Works with Claude Code, zcode, Trae, opencode, Cursor, Cline and any shell-capable agent.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "claude-code",
+      "cline",
+      "context-management",
+      "cursor",
+      "hooks",
+      "llm",
+      "opencode",
+      "prompt-engineering",
+      "skills",
+      "token-optimization",
+      "trae",
+      "zcode"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-12T06:29:05Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

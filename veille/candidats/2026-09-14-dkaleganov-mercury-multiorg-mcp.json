@@ -1,0 +1,32 @@
+{
+  "id": "14b60ec211ad04e6532e0763c609d9a0f2dbd083",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/dkaleganov/mercury-multiorg-mcp",
+  "title": "dkaleganov/mercury-multiorg-mcp",
+  "author": "dkaleganov",
+  "publishedAt": "2026-09-14T01:42:44.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Unofficial read-only MCP server that works across several Mercury banking organizations in one AI session.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "banking",
+      "fintech",
+      "mcp",
+      "mcp-server",
+      "mercury",
+      "model-context-protocol",
+      "python",
+      "read-only"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-14T01:42:53Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-14T07:15:58.117Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "0acc25258d18e38f7c40e612a95d33143fdaa645",
+  "source": "npm",
+  "kind": "skill",
+  "url": "https://www.npmjs.com/package/agent-reviews",
+  "title": "agent-reviews",
+  "author": "paulbakaus",
+  "publishedAt": "2026-09-10T23:27:06.797Z",
+  "stars": 0,
+  "score": 5,
+  "description": "CLI and agent skills for managing GitHub PR review comments. List, filter, reply, and watch for bot findings.",
+  "raw": {
+    "version": "1.1.0",
+    "repository": "https://github.com/pbakaus/agent-reviews",
+    "homepage": "https://github.com/pbakaus/agent-reviews#readme",
+    "license": "MIT",
+    "keywords": [
+      "github",
+      "pull-request",
+      "code-review",
+      "cli",
+      "ai-agent",
+      "agent-skill",
+      "pr-comments",
+      "review-bot"
+    ],
+    "downloadsWeekly": 4711,
+    "keyword": "agent-skill"
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

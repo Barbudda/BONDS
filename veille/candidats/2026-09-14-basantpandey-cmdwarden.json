@@ -1,0 +1,33 @@
+{
+  "id": "6fb89437cf718f1b96da51cf1e8b564e58fef3cb",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/BasantPandey/CmdWarden",
+  "title": "BasantPandey/CmdWarden",
+  "author": "BasantPandey",
+  "publishedAt": "2026-09-14T03:31:24.000Z",
+  "stars": 0,
+  "score": -2,
+  "description": "Windows secret gate for CLI tools (gh, git, az, docker). Policy by launcher identity: your terminal stays trusted, AI harnesses get an approval card.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "ai-agents",
+      "claude-code",
+      "cli",
+      "csharp",
+      "cursor",
+      "dotnet",
+      "secrets-management",
+      "security",
+      "windows"
+    ],
+    "language": "C#",
+    "license": null,
+    "pushed_at": "2026-09-14T04:58:25Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-14T07:15:58.117Z",
+  "statut": "nouveau"
+}

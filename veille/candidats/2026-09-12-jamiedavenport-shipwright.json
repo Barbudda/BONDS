@@ -1,0 +1,29 @@
+{
+  "id": "cfc84b51182f47ae4bf9a9a1fbb682d792b3f3fd",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/jamiedavenport/shipwright",
+  "title": "jamiedavenport/shipwright",
+  "author": "jamiedavenport",
+  "publishedAt": "2026-09-11T20:56:23.000Z",
+  "stars": 2,
+  "score": 3,
+  "description": "Skill-driven workflows for creating and maintaining idiomatic language ports, validated against shared conformance fixtures.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "code-generation",
+      "language-porting",
+      "python",
+      "typescript"
+    ],
+    "language": "Rust",
+    "license": "MIT",
+    "pushed_at": "2026-09-12T02:41:14Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

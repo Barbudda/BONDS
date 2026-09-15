@@ -1,0 +1,32 @@
+{
+  "id": "06f55e08da89b0e96e87f6e990fbfcffa8fe1f86",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Xopoko/delivery",
+  "title": "Xopoko/delivery",
+  "author": "Xopoko",
+  "publishedAt": "2026-09-10T00:02:03.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent skills for app releases, publishing, and deployment. For Codex, Claude Code, Cursor, and other agents.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "app-store",
+      "claude-code",
+      "codex",
+      "deployment",
+      "developer-tools",
+      "python",
+      "release-management"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-10T02:15:57Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-10T07:00:04.344Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "ea0a4542dfe1ce339fbe9a20c7f01df1738ea070",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/sharafutdinovdi/revit-model-mcp",
+  "title": "sharafutdinovdi/revit-model-mcp",
+  "author": "sharafutdinovdi",
+  "publishedAt": "2026-09-11T12:07:26.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Read-only MCP server for querying, aggregating and visually inspecting live Autodesk Revit models",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "bim",
+      "claude",
+      "dotnet",
+      "mcp",
+      "mcp-server",
+      "python",
+      "revit",
+      "revit-api"
+    ],
+    "language": "C#",
+    "license": "MIT",
+    "pushed_at": "2026-09-12T04:12:08Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

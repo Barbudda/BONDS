@@ -1,0 +1,36 @@
+{
+  "id": "9bf6cd9860e44eb00e0a4f300b9871ac6637b1fa",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Alpha-Park/genpark-structured-data-diff-patcher-skill",
+  "title": "Alpha-Park/genpark-structured-data-diff-patcher-skill",
+  "author": "Alpha-Park",
+  "publishedAt": "2026-09-14T04:52:00.000Z",
+  "stars": 7,
+  "score": 4,
+  "description": "Minimal JSON Patch (RFC 6902) operational differential engine supporting atomic state sync",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agent",
+      "dsp-audio",
+      "form-autofill",
+      "json-patch",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "prompt-cache",
+      "python",
+      "rate-limiter",
+      "zero-dependency"
+    ],
+    "language": "Python",
+    "license": null,
+    "pushed_at": "2026-09-14T04:52:18Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-14T07:15:58.117Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "817c6a42f770baf9a9973dbb3f3e9d9fa8f67cfc",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://majorlabs.co/",
+  "title": "Major Labs (co.majorlabs/major-labs)",
+  "author": "co.majorlabs",
+  "publishedAt": "2026-09-11T22:57:30.385Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Open agentic-web datasets: Agent Trust Index, MCP stats, incident timeline. Read-only, CC-BY-4.0.",
+  "raw": {
+    "name": "co.majorlabs/major-labs",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://majorlabs.co",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-11T22:57:30.385456Z"
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

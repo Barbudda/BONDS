@@ -1,0 +1,32 @@
+{
+  "id": "8420a22ca9df4381effef8bf0976cc2df71746c3",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/buda-ai/api-claws",
+  "title": "buda-ai/api-claws",
+  "author": "buda-ai",
+  "publishedAt": "2026-09-10T02:34:52.000Z",
+  "stars": 1,
+  "score": 5,
+  "description": "Build an agent harness on Buda API Claws — an agent skill plus a runnable TypeScript quickstart for giving your device, app, or SaaS a hosted AI agent.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-harness",
+      "agent-skills",
+      "ai-agents",
+      "ai-infrastructure",
+      "claude-skills",
+      "llm",
+      "rest-api",
+      "typescript"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-10T06:41:35Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-10T07:00:04.344Z",
+  "statut": "nouveau"
+}

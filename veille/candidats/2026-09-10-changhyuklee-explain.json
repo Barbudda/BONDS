@@ -1,0 +1,27 @@
+{
+  "id": "822791f497a4a5685ca508fdb4586ead92a1effa",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/changhyuklee/explain",
+  "title": "changhyuklee/explain",
+  "author": "changhyuklee",
+  "publishedAt": "2026-09-10T05:26:52.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "An agent skill that turns code changes and technical concepts into self-contained HTML articles.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "developer-tools",
+      "technical-writing"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-10T06:39:10Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-10T07:00:04.344Z",
+  "statut": "nouveau"
+}

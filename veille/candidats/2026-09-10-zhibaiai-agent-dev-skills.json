@@ -1,0 +1,28 @@
+{
+  "id": "812fc59dc2715cba1718d05415d2ef37abebb4ff",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/ZhiBaiAI/agent-dev-skills",
+  "title": "ZhiBaiAI/agent-dev-skills",
+  "author": "ZhiBaiAI",
+  "publishedAt": "2026-09-10T03:54:26.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "面向 Agent 项目开发的技能集：设计 → 选型 → 脚手架 → 评测 → 评审，含安全与复杂度纪律技能及共享知识库",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "claude-code",
+      "skills"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-09-10T03:54:31Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-10T07:00:04.344Z",
+  "statut": "nouveau"
+}

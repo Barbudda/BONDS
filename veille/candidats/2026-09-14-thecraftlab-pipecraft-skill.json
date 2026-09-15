@@ -1,0 +1,36 @@
+{
+  "id": "e9f7b85124598c2709f9147af343afe896b9c15c",
+  "source": "npm",
+  "kind": "skill",
+  "url": "https://www.npmjs.com/package/@thecraftlab/pipecraft-skill",
+  "title": "@thecraftlab/pipecraft-skill",
+  "author": "GitHub Actions",
+  "publishedAt": "2026-09-12T18:02:31.150Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent skill for Pipecraft, the trunk-based CI/CD workflow generator for GitHub Actions",
+  "raw": {
+    "version": "0.47.23",
+    "repository": "https://github.com/the-craftlab/pipecraft",
+    "homepage": "https://pipecraft.thecraftlab.dev",
+    "license": "MIT",
+    "keywords": [
+      "pipecraft",
+      "claude-code",
+      "claude-skill",
+      "agent-skill",
+      "skill",
+      "cursor",
+      "copilot",
+      "windsurf",
+      "codex",
+      "ci-cd",
+      "github-actions",
+      "workflow-generator"
+    ],
+    "downloadsWeekly": 365,
+    "keyword": "claude-skill"
+  },
+  "collecteLe": "2026-09-14T07:15:58.117Z",
+  "statut": "nouveau"
+}

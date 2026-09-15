@@ -1,0 +1,26 @@
+{
+  "id": "1d1faabab6b9fcec3ceeb8b24e907fbaaef18287",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://senaro.ai/",
+  "title": "Senaro Personal Finance (ai.senaro/personal-finance)",
+  "author": "ai.senaro",
+  "publishedAt": "2026-09-11T04:49:44.041Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Deterministic money math. Same inputs, same answer. Every number cites the rule it implements.",
+  "raw": {
+    "name": "ai.senaro/personal-finance",
+    "version": "1.23.0",
+    "repository": null,
+    "websiteUrl": "https://senaro.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-11T04:49:44.041438Z"
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

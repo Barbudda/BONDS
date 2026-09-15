@@ -1,0 +1,26 @@
+{
+  "id": "4d705d09aa151067e748674f7bc3b75fc9122230",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://malinois.app/mcp",
+  "title": "Malinois (app.malinois/scan)",
+  "author": "app.malinois",
+  "publishedAt": "2026-09-11T03:49:27.423Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Check a live app you own for public databases, leaked keys and exposed files.",
+  "raw": {
+    "name": "app.malinois/scan",
+    "version": "1.1.0",
+    "repository": null,
+    "websiteUrl": "https://malinois.app/mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-11T03:49:27.42357Z"
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

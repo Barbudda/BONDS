@@ -1,0 +1,36 @@
+{
+  "id": "0425d4f05afa4052a7143b4c3149e5bd023fd45c",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/liyixuan201211/dsh-rewind",
+  "title": "liyixuan201211/dsh-rewind",
+  "author": "liyixuan201211",
+  "publishedAt": "2026-09-14T04:29:39.000Z",
+  "stars": 1,
+  "score": 5,
+  "description": "Undo what an agent did to a directory: content-addressed snapshots, one-command rewind, and an undo you can undo. Works in any folder — git or not. DSH plugin + skill, zero dependencies.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "cli",
+      "coding-agents",
+      "content-addressed",
+      "data-recovery",
+      "deepseek-harness",
+      "developer-tools",
+      "dsh-plugin",
+      "rollback",
+      "snapshot",
+      "undo"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-14T04:29:44Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-14T07:15:58.117Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "144933bc28b694835c117c45dfef19697bc324c6",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://slopcheck-one.vercel.app/",
+  "title": "app.vercel.slopcheck-one/slopcheck",
+  "author": "app.vercel.slopcheck-one",
+  "publishedAt": "2026-09-13T04:49:12.832Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Score a YouTube channel's upload pattern against YouTube's inauthentic-content policy.",
+  "raw": {
+    "name": "app.vercel.slopcheck-one/slopcheck",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://slopcheck-one.vercel.app",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-13T04:49:12.832458Z"
+  },
+  "collecteLe": "2026-09-14T07:15:58.117Z",
+  "statut": "nouveau"
+}

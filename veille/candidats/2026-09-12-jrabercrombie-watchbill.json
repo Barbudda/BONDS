@@ -1,0 +1,29 @@
+{
+  "id": "81594a75ae5e8a18b127235e84feb0dca4526122",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/jrabercrombie/watchbill",
+  "title": "jrabercrombie/watchbill",
+  "author": "jrabercrombie",
+  "publishedAt": "2026-09-11T03:17:03.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "The deckhands do the work, the officer of the watch runs the deck: parallel Claude subagents in git worktrees, coordinated through a file mailbox with live status, corrections, claims, and evidence-checked merges.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "claude-code",
+      "claude-plugin",
+      "claude-skills",
+      "git-worktrees",
+      "multi-agent"
+    ],
+    "language": "Shell",
+    "license": "MIT",
+    "pushed_at": "2026-09-11T13:08:35Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

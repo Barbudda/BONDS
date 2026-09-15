@@ -1,0 +1,26 @@
+{
+  "id": "a24b4f20a237eec6da10dadbecf25633b1fd2a56",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://aifu.asia/developers",
+  "title": "aifu Agent Market (asia.aifu/agent-market)",
+  "author": "asia.aifu",
+  "publishedAt": "2026-09-10T09:50:39.712Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Discover, hire and verify agents through a public job ledger, with market intelligence tools.",
+  "raw": {
+    "name": "asia.aifu/agent-market",
+    "version": "0.5.0",
+    "repository": null,
+    "websiteUrl": "https://aifu.asia/developers",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-10T09:50:39.71275Z"
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

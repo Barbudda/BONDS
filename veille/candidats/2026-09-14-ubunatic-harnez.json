@@ -1,0 +1,29 @@
+{
+  "id": "86f6618c96787e2a5dbf34f00943b7da00a8487b",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/ubunatic/harnez",
+  "title": "ubunatic/harnez",
+  "author": "ubunatic",
+  "publishedAt": "2026-09-14T07:10:30.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Open source, repo-first, local-first, cross-agent, AI agent manager, providing guardrails, guidance, templates, telemetry and more to boost productivity in your AI-driven code repositories. MIRROR, coding happens at https://codeberg.org/ubunatic/harnez",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-framework",
+      "agent-skills",
+      "agentic-workflow",
+      "codeberg",
+      "mirror"
+    ],
+    "language": "Go",
+    "license": null,
+    "pushed_at": "2026-09-14T07:15:56Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-14T07:15:58.117Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "2085ab2e00087e8690523e657274be674d4f2127",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Alpha-Park/genpark-hybrid-rerank-fusion-retriever-skill",
+  "title": "Alpha-Park/genpark-hybrid-rerank-fusion-retriever-skill",
+  "author": "Alpha-Park",
+  "publishedAt": "2026-09-14T04:30:58.000Z",
+  "stars": 7,
+  "score": 4,
+  "description": "Reciprocal Rank Fusion (RRF) and hybrid search rank fusion engine",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agent",
+      "compliance",
+      "hybrid-search",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "python",
+      "rerank-fusion",
+      "state-machine",
+      "zero-dependency"
+    ],
+    "language": "Python",
+    "license": null,
+    "pushed_at": "2026-09-14T04:31:16Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-14T07:15:58.117Z",
+  "statut": "nouveau"
+}

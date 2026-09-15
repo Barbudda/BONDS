@@ -1,0 +1,32 @@
+{
+  "id": "6091fa86d34e929f575ae82e89962af3e599d528",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/NeevCloudAI/agent-skills",
+  "title": "NeevCloudAI/agent-skills",
+  "author": "NeevCloudAI",
+  "publishedAt": "2026-09-12T04:13:05.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Official NeevCloud agent skills - teach Claude Code, Cursor, and Codex to drive NeevCloud sandboxes with the CLI and SDKs.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "claude-code",
+      "codex",
+      "cursor",
+      "developer-tools",
+      "neevcloud",
+      "sandbox"
+    ],
+    "language": null,
+    "license": "Apache-2.0",
+    "pushed_at": "2026-09-12T05:25:53Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

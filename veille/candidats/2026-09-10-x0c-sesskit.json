@@ -1,0 +1,34 @@
+{
+  "id": "9042f88cfe3c41c3c169177c7f9e1be5232f4ce2",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/x0c/sesskit",
+  "title": "x0c/sesskit",
+  "author": "x0c",
+  "publishedAt": "2026-09-10T03:11:15.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Language-agnostic SDK to read, parse, and export local coding-agent sessions (Claude Code, Codex, OpenCode, Kimi, Cursor, Pi)",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "ai-agent",
+      "claude-code",
+      "cli",
+      "codex",
+      "cursor",
+      "opencode",
+      "python",
+      "sdk",
+      "session",
+      "transcript"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-10T03:13:56Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-10T07:00:04.344Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "12b53c8393cc8c93bbded49fafeeb4cfa33974f9",
+  "source": "marketplaces",
+  "kind": "plugin",
+  "url": "https://github.com/Dynatrace/dynatrace-for-ai",
+  "title": "dynatrace (claude-plugins-official)",
+  "author": "Dynatrace",
+  "publishedAt": null,
+  "stars": 0,
+  "score": 8,
+  "description": "Dynatrace observability skills: DQL query patterns, application and infrastructure monitoring, log analysis, problem investigation, and incident response workflows, with the Dynatrace MCP server for live platform access.",
+  "raw": {
+    "marketplace": "anthropics/claude-plugins-official",
+    "name": "dynatrace",
+    "category": "monitoring",
+    "version": null,
+    "homepage": "https://www.dynatrace.com/hub/detail/claude-code-cli/",
+    "keywords": [],
+    "source": {
+      "source": "url",
+      "url": "https://github.com/Dynatrace/dynatrace-for-ai.git",
+      "sha": "9ebe70d408ea59d2df4b371b745c6c2aa6229e5b"
+    }
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

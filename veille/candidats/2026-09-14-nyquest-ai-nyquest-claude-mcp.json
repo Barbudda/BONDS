@@ -1,0 +1,30 @@
+{
+  "id": "a28136ef3ab76cc227e2e2e67ae180144cf7bbc5",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/Nyquest-ai/nyquest-claude-mcp",
+  "title": "Nyquest-ai/nyquest-claude-mcp",
+  "author": "Nyquest-ai",
+  "publishedAt": "2026-09-13T17:59:25.000Z",
+  "stars": 1,
+  "score": 3,
+  "description": "Nyquest Context Manager for Claude Code: keeps large tool results out of Claude's context with exact-line digests and on-demand recall",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "claude-code",
+      "claude-code-plugin",
+      "context-management",
+      "mcp",
+      "mcp-server",
+      "nyquest"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-14T02:17:43Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-14T07:15:58.117Z",
+  "statut": "nouveau"
+}

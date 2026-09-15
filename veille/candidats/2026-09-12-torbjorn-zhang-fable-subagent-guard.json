@@ -1,0 +1,29 @@
+{
+  "id": "28696d7fc96d77412566c72129196879e585876d",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/Torbjorn-Zhang/fable-subagent-guard",
+  "title": "Torbjorn-Zhang/fable-subagent-guard",
+  "author": "Torbjorn-Zhang",
+  "publishedAt": "2026-09-12T05:57:53.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Keep Fable models out of Claude Code subagents so ultracode and workflows don't multiply your Fable usage.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "claude-code",
+      "claude-code-plugin",
+      "fable",
+      "hooks",
+      "subagents"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-12T06:03:03Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

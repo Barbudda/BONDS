@@ -1,0 +1,26 @@
+{
+  "id": "fa71537bdc630909447f1a1f62b041864747f2be",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://auditflag-lac.vercel.app/",
+  "title": "app.vercel.auditflag-lac/auditflag",
+  "author": "app.vercel.auditflag-lac",
+  "publishedAt": "2026-09-13T06:30:46.421Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Search SEC EDGAR for going-concern auditor opinions in real 10-K/10-Q filings.",
+  "raw": {
+    "name": "app.vercel.auditflag-lac/auditflag",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://auditflag-lac.vercel.app",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-13T06:30:46.421887Z"
+  },
+  "collecteLe": "2026-09-14T07:15:58.117Z",
+  "statut": "nouveau"
+}

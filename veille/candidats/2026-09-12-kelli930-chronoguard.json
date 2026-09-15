@@ -1,0 +1,35 @@
+{
+  "id": "a3a9be92ecf68136face449ac697c8c5a91eb068",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/kelli930/chronoguard",
+  "title": "kelli930/chronoguard",
+  "author": "kelli930",
+  "publishedAt": "2026-09-11T19:01:55.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Deterministic temporal resolution and business-date arithmetic for AI agents via MCP.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agent",
+      "ai-agents",
+      "business-days",
+      "datetime",
+      "holiday",
+      "holiday-calculation",
+      "holidays",
+      "mcp",
+      "mcp-server",
+      "python",
+      "timezone"
+    ],
+    "language": "Python",
+    "license": null,
+    "pushed_at": "2026-09-11T23:35:10Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

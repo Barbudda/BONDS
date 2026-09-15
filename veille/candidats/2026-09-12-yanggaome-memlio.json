@@ -1,0 +1,35 @@
+{
+  "id": "8cd23f972fb561ce38b85cd418091f131d13164a",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/yanggaome/memlio",
+  "title": "yanggaome/memlio",
+  "author": "yanggaome",
+  "publishedAt": "2026-09-11T21:47:36.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Personal memory for Claude Code and Codex. Save links, notes, and files from inside the agent; find them later by describing what you remember. Local SQLite + embeddings, no API key.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "bookmark-manager",
+      "bookmarks",
+      "claude-code",
+      "codex",
+      "embeddings",
+      "knowledge-management",
+      "mcp",
+      "mcp-server",
+      "mcp-tools",
+      "semantic-search",
+      "sqlite"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-12T04:12:17Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

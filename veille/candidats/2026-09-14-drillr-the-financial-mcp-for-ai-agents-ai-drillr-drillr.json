@@ -1,0 +1,26 @@
+{
+  "id": "27a230cc3270a4780bd4814ad65ed7d347d3a56e",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/Little-Grebe-Inc/drillr-mcp-server",
+  "title": "Drillr — The financial MCP for AI agents (ai.drillr/drillr)",
+  "author": "ai.drillr",
+  "publishedAt": "2026-09-13T14:22:16.738Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Financial data and research MCP for US/CN/JP equities: filings, statements, ownership, signals.",
+  "raw": {
+    "name": "ai.drillr/drillr",
+    "version": "2.3.0",
+    "repository": "https://github.com/Little-Grebe-Inc/drillr-mcp-server",
+    "websiteUrl": "https://drillr.ai/docs/mcp?ref=mp_registry",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-13T14:22:16.738525Z"
+  },
+  "collecteLe": "2026-09-14T07:15:58.117Z",
+  "statut": "nouveau"
+}

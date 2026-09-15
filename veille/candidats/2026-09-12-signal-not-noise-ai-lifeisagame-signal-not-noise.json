@@ -1,0 +1,26 @@
+{
+  "id": "57b66dc5bd604fb31b6106557b3c9bd3ba9e0dfe",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://lifeisagame.ai/signal",
+  "title": "Signal not Noise (ai.lifeisagame/signal-not-noise)",
+  "author": "ai.lifeisagame",
+  "publishedAt": "2026-09-10T23:36:20.605Z",
+  "stars": 0,
+  "score": 2,
+  "description": "AI-driven daily-focus todo app on your phone (max 3/day). View & add todos from any MCP client.",
+  "raw": {
+    "name": "ai.lifeisagame/signal-not-noise",
+    "version": "1.0.2",
+    "repository": null,
+    "websiteUrl": "https://lifeisagame.ai/signal",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-10T23:36:20.605897Z"
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

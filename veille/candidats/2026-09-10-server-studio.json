@@ -1,0 +1,33 @@
+{
+  "id": "50348cdacb96d2697cdfe20a4040dcee6da244f3",
+  "source": "npm",
+  "kind": "skill",
+  "url": "https://www.npmjs.com/package/server-studio",
+  "title": "server-studio",
+  "author": "mahdicreates",
+  "publishedAt": "2026-09-09T21:56:05.815Z",
+  "stars": 0,
+  "score": 2,
+  "description": "A tiny dashboard for your local dev servers. One click to run, stop and open them, with one permanent port per project.",
+  "raw": {
+    "version": "1.2.7",
+    "repository": "https://github.com/mehdi214designer/server-studio",
+    "homepage": "https://github.com/mehdi214designer/server-studio#readme",
+    "license": "MIT",
+    "keywords": [
+      "localhost",
+      "dev-server",
+      "ports",
+      "dashboard",
+      "macos",
+      "windows",
+      "linux",
+      "claude-code",
+      "claude-skill"
+    ],
+    "downloadsWeekly": 142,
+    "keyword": "claude-skill"
+  },
+  "collecteLe": "2026-09-10T07:00:04.344Z",
+  "statut": "nouveau"
+}

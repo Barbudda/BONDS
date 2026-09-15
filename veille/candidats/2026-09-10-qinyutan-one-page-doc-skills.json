@@ -1,0 +1,43 @@
+{
+  "id": "1245453d25813588b529e0396b951bd99162e4da",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/QinyuTan/one-page-doc-skills",
+  "title": "QinyuTan/one-page-doc-skills",
+  "author": "QinyuTan",
+  "publishedAt": "2026-09-10T02:08:33.000Z",
+  "stars": 1,
+  "score": 5,
+  "description": "基于亚马逊一页纸写作原则 & MBB咨询方法论，把任何文本转换为一页纸形式（HTML&PDF）；An agent skill that compresses anything into one page worth reading.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai",
+      "ai-agents",
+      "amazon",
+      "consulting",
+      "distilling-the-knowledge",
+      "documentation",
+      "html",
+      "one",
+      "one-pager",
+      "one-pager-template",
+      "one-pagers",
+      "pdf",
+      "pdf-document",
+      "pdf-generation",
+      "presentation",
+      "workflow",
+      "writer-tools",
+      "writing-tool"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-10T03:27:06Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-10T07:00:04.344Z",
+  "statut": "nouveau"
+}

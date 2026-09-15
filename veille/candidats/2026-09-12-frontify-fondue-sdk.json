@@ -1,0 +1,30 @@
+{
+  "id": "4a19609a48d232d82ba37e4d361336fca434d8a9",
+  "source": "npm",
+  "kind": "skill",
+  "url": "https://www.npmjs.com/package/@frontify/fondue-sdk",
+  "title": "@frontify/fondue-sdk",
+  "author": "GitHub Actions",
+  "publishedAt": "2026-09-11T07:51:21.871Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Machine-readable SDK for Frontify Fondue — components, icons, tokens — exposed as a navigable graph. Designed for MCP servers, CLI tools, AI agents, and other integrations.",
+  "raw": {
+    "version": "0.2.2",
+    "repository": "https://github.com/Frontify/fondue",
+    "homepage": "https://github.com/Frontify/fondue",
+    "license": null,
+    "keywords": [
+      "agent-skill",
+      "design-system",
+      "fondue",
+      "frontify",
+      "mcp",
+      "sdk"
+    ],
+    "downloadsWeekly": 409,
+    "keyword": "agent-skill"
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

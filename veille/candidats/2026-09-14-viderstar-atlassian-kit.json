@@ -1,0 +1,32 @@
+{
+  "id": "5b6cfd3526567175399dd593810e57014f327bc9",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/ViderStar/atlassian-kit",
+  "title": "ViderStar/atlassian-kit",
+  "author": "ViderStar",
+  "publishedAt": "2026-09-13T08:55:43.000Z",
+  "stars": 0,
+  "score": 1,
+  "description": "Jira and Confluence Cloud from the command line: stdlib only, dry-run by default on writes, custom fields by human name. Claude Code plugin.",
+  "raw": {
+    "topic": "claude-code-skills",
+    "topics": [
+      "atlassian",
+      "automation",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-code-skills",
+      "cli",
+      "confluence",
+      "jira"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-13T08:55:47Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-14T07:15:58.117Z",
+  "statut": "nouveau"
+}

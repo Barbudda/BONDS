@@ -1,0 +1,31 @@
+{
+  "id": "9670d2732bb5dbaeea02fc6497ee66a336b3a6d1",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/b2bvic/skills",
+  "title": "b2bvic/skills",
+  "author": "b2bvic",
+  "publishedAt": "2026-09-11T16:22:51.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Claude Code skills for session search, agent status, response checks, and bounded vault context.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-oversight",
+      "agent-skills",
+      "ai-agents",
+      "claude-code",
+      "claude-skills",
+      "context-management",
+      "observability"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-11T23:08:45Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

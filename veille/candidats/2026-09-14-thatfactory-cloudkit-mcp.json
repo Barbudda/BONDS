@@ -1,0 +1,30 @@
+{
+  "id": "8f32b5d2b1a3c69b5b69671eb3d510b57018ecc4",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/thatfactory/cloudkit-mcp",
+  "title": "thatfactory/cloudkit-mcp",
+  "author": "thatfactory",
+  "publishedAt": "2026-09-13T20:12:51.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Inspect and debug CloudKit databases, records, zones, and sharing through a secure, read-only MCP server. ☁️",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai",
+      "claude-code",
+      "cloudkit",
+      "codex",
+      "mcp",
+      "mcp-server"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-14T07:15:00Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-14T07:15:58.117Z",
+  "statut": "nouveau"
+}

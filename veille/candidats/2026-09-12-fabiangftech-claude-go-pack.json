@@ -1,0 +1,31 @@
+{
+  "id": "efc9bd8e3ee7e38e6f27d8a7a640b165c5bc15e1",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/fabiangftech/claude-go-pack",
+  "title": "fabiangftech/claude-go-pack",
+  "author": "fabiangftech",
+  "publishedAt": "2026-09-12T00:11:42.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Free core of the Claude Code Go Pack: skills, a reviewer subagent and a gofmt/vet hook that make Claude Code write idiomatic Go.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-coding",
+      "claude",
+      "claude-code",
+      "developer-tools",
+      "go",
+      "golang"
+    ],
+    "language": "Shell",
+    "license": "MIT",
+    "pushed_at": "2026-09-12T00:11:45Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

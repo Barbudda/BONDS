@@ -1,0 +1,26 @@
+{
+  "id": "bd2617037e8c082c3af392fdfe7f329a1903c4f2",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://stripecheckup.vercel.app/",
+  "title": "app.vercel.stripecheckup/stripecheckup",
+  "author": "app.vercel.stripecheckup",
+  "publishedAt": "2026-09-13T04:31:29.710Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Scan pasted Stripe webhook/checkout code for common integration bugs.",
+  "raw": {
+    "name": "app.vercel.stripecheckup/stripecheckup",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://stripecheckup.vercel.app",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-13T04:31:29.710593Z"
+  },
+  "collecteLe": "2026-09-14T07:15:58.117Z",
+  "statut": "nouveau"
+}

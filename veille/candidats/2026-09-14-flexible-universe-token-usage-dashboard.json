@@ -1,0 +1,30 @@
+{
+  "id": "d74424be78aa656ad01e62458dd48b5aa4422c78",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/Flexible-Universe/Token-Usage-Dashboard",
+  "title": "Flexible-Universe/Token-Usage-Dashboard",
+  "author": "Flexible-Universe",
+  "publishedAt": "2026-09-13T09:29:08.000Z",
+  "stars": 0,
+  "score": 1,
+  "description": "A privacy-first, local dashboard for exploring Claude Code and Codex usage across tokens, costs, models, projects, sessions, billing blocks, and RTK savings. It reads exported JSON data, runs on Python’s standard library, and requires no dependencies, build step, or cloud service.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "ccusage",
+      "ccusage-dashboard",
+      "claude-code",
+      "codex",
+      "codex-dashboard",
+      "dashboard"
+    ],
+    "language": "Python",
+    "license": "AGPL-3.0",
+    "pushed_at": "2026-09-14T03:49:32Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-14T07:15:58.117Z",
+  "statut": "nouveau"
+}

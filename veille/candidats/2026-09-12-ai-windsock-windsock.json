@@ -1,0 +1,35 @@
+{
+  "id": "2f6e21b1e8eab0dd8840b59cffa93d08403322f2",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/team-windsock/windsock-mcp",
+  "title": "ai.windsock/windsock",
+  "author": "ai.windsock",
+  "publishedAt": "2026-09-11T19:59:52.232Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Aircraft valuations, registry lookup, cost of ownership, market metrics, reports and logbooks.",
+  "raw": {
+    "name": "ai.windsock/windsock",
+    "version": "1.0.4",
+    "repository": "https://github.com/team-windsock/windsock-mcp",
+    "websiteUrl": "https://windsock.ai/mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [
+      {
+        "registryType": "npm",
+        "identifier": "windsock-mcp"
+      },
+      {
+        "registryType": "pypi",
+        "identifier": "windsock-mcp"
+      }
+    ],
+    "status": "active",
+    "updatedAt": "2026-09-11T19:59:52.232348Z"
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "db0ab6ea162275ee32ea95ca7b11e5dddf93bcbc",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://lifeisagame.ai/mcp/conquer-fear",
+  "title": "Conquer Fear (ai.lifeisagame/conquer-fear)",
+  "author": "ai.lifeisagame",
+  "publishedAt": "2026-09-11T18:46:00.266Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Fear ladders for your assistant: small exposure steps, logged attempts, real progress.",
+  "raw": {
+    "name": "ai.lifeisagame/conquer-fear",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://lifeisagame.ai/mcp/conquer-fear",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-11T18:46:00.266584Z"
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

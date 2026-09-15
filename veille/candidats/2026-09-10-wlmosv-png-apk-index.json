@@ -1,0 +1,36 @@
+{
+  "id": "6135a6cf05909c0ef97bf309621db574f0cecf54",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/wlmosv-png/apk-index",
+  "title": "wlmosv-png/apk-index",
+  "author": "wlmosv-png",
+  "publishedAt": "2026-09-10T04:38:40.000Z",
+  "stars": 2,
+  "score": 2,
+  "description": "零依赖的本地 APK/AAR/DEX 结构索引 + MCP Server。17 个工具，为 Xposed 模块开发提供静态反查。",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "android",
+      "apk",
+      "dex",
+      "llm",
+      "lsposed",
+      "mcp",
+      "mcp-server",
+      "repl",
+      "reverse-engineering",
+      "smali",
+      "static-analysis",
+      "xposed"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-10T04:55:48Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-10T07:00:04.344Z",
+  "statut": "nouveau"
+}

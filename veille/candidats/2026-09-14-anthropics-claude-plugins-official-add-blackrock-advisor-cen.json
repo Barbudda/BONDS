@@ -1,0 +1,20 @@
+{
+  "id": "f97abd60c4237002e0faacd9ae5d9588f83f18f5",
+  "source": "atom-feeds",
+  "kind": "plugin",
+  "url": "https://github.com/anthropics/claude-plugins-official/commit/02bc302b0cd18575b00d750407859b915b378b63",
+  "title": "anthropics/claude-plugins-official — Add BlackRock Advisor Center plugin (#6094)",
+  "author": "jordanecker-ant",
+  "publishedAt": "2026-09-13T23:05:28.000Z",
+  "stars": 0,
+  "score": 8,
+  "description": "Add BlackRock Advisor Center plugin (#6094) Add the BlackRock Advisor Center skills plugin (blackrock/advisor-center-agent-skills, Apache-2.0). Skills-only: six SKILL.md workflows plus rendering/design-token references, plugin.json, and an .mcp.json pointing at the already-listed production Advisor",
+  "raw": {
+    "repo": "anthropics/claude-plugins-official",
+    "feed": "commits",
+    "feedUrl": "https://github.com/anthropics/claude-plugins-official/commits.atom",
+    "entryId": "tag:github.com,2008:Grit::Commit/02bc302b0cd18575b00d750407859b915b378b63"
+  },
+  "collecteLe": "2026-09-14T07:15:58.117Z",
+  "statut": "nouveau"
+}

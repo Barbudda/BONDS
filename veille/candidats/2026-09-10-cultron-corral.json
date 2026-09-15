@@ -1,0 +1,31 @@
+{
+  "id": "b337ed40fc1353ee7906f517d5947c03e6aeb81e",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/cultron/corral",
+  "title": "cultron/corral",
+  "author": "cultron",
+  "publishedAt": "2026-09-10T02:16:03.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "macOS menu bar app, web dashboard, and CLI for running scheduled AI agents and recovering Claude Code sessions",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "ai-agents",
+      "claude-code",
+      "deepseek",
+      "launchd",
+      "macos",
+      "menubar",
+      "ollama"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-10T02:50:52Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-10T07:00:04.344Z",
+  "statut": "nouveau"
+}

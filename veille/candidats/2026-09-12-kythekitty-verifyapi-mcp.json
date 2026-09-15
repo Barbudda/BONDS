@@ -1,0 +1,34 @@
+{
+  "id": "a2e14fe2deeb4788b7d7f893eb8b0d6b49c8fad3",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/KyTheKitty/verifyapi-mcp",
+  "title": "KyTheKitty/verifyapi-mcp",
+  "author": "KyTheKitty",
+  "publishedAt": "2026-09-12T01:05:53.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "MCP server that fact-checks claims — verify_claim tool with signed receipts",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "anthropic",
+      "claude",
+      "cline",
+      "cursor",
+      "fact-checking",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "verification"
+    ],
+    "language": "TypeScript",
+    "license": null,
+    "pushed_at": "2026-09-12T01:26:18Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

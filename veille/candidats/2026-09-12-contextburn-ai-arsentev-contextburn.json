@@ -1,0 +1,29 @@
+{
+  "id": "d00c3d6f38025b17657ce2a4af9606c56799ee45",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/arsentev-ai/contextburn",
+  "title": "contextburn (ai.arsentev/contextburn)",
+  "author": "ai.arsentev",
+  "publishedAt": "2026-09-11T18:05:08.425Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Run efficiency for coding agents: share of paid tokens that became output, not context re-reading.",
+  "raw": {
+    "name": "ai.arsentev/contextburn",
+    "version": "0.2.1",
+    "repository": "https://github.com/arsentev-ai/contextburn",
+    "websiteUrl": "https://arsentev.ai",
+    "remotes": [],
+    "packages": [
+      {
+        "registryType": "pypi",
+        "identifier": "contextburn"
+      }
+    ],
+    "status": "active",
+    "updatedAt": "2026-09-11T18:05:08.42567Z"
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

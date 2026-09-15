@@ -1,0 +1,32 @@
+{
+  "id": "435dc6b4bb414f8582ac5b1ad021efb67b3c916b",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/SweetKenneth/shpbl-action-ledger",
+  "title": "SweetKenneth/shpbl-action-ledger",
+  "author": "SweetKenneth",
+  "publishedAt": "2026-09-11T21:09:23.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Agent action evidence ledger: append-only, hash-linked record of agent proposals, executions, redactions and annotations with an independent verifier. Reference implementation of the public SHPBL behaviour specification.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agent-security",
+      "cybersecurity",
+      "deterministic",
+      "evidence",
+      "mcp",
+      "mcp-server",
+      "shpbl",
+      "tenable-cyberagents"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-11T22:14:58Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

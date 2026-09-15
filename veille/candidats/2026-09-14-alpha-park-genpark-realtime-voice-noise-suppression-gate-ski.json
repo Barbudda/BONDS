@@ -1,0 +1,36 @@
+{
+  "id": "388ec29afbc565c7766a6ff66fd8b741c9cb41f5",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Alpha-Park/genpark-realtime-voice-noise-suppression-gate-skill",
+  "title": "Alpha-Park/genpark-realtime-voice-noise-suppression-gate-skill",
+  "author": "Alpha-Park",
+  "publishedAt": "2026-09-14T04:50:13.000Z",
+  "stars": 7,
+  "score": 4,
+  "description": "Real-time acoustic noise floor estimator and spectral gate suppressing ambient reverberation",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agent",
+      "dsp-audio",
+      "form-autofill",
+      "json-patch",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "prompt-cache",
+      "python",
+      "rate-limiter",
+      "zero-dependency"
+    ],
+    "language": "Python",
+    "license": null,
+    "pushed_at": "2026-09-14T04:50:29Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-14T07:15:58.117Z",
+  "statut": "nouveau"
+}

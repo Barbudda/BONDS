@@ -1,0 +1,26 @@
+{
+  "id": "16c3b8e2e6804d928625084b85ca43d2251296de",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/Riskstate/mcp",
+  "title": "RiskState — Crypto Risk Engine (ai.riskstate/mcp)",
+  "author": "ai.riskstate",
+  "publishedAt": "2026-09-10T11:27:58.859Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Live BTC/ETH risk state: risk policy, market structure and trading playbooks. Keyless free tier.",
+  "raw": {
+    "name": "ai.riskstate/mcp",
+    "version": "1.0.1",
+    "repository": "https://github.com/Riskstate/mcp",
+    "websiteUrl": "https://riskstate.ai/connect",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-10T11:27:58.859421Z"
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "f11f78a526dc3e824875fa8ac65c281666b4306f",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/kmdesle/sendinel-ai",
+  "title": "Sendinel (ai.sendinel/mcp-server)",
+  "author": "ai.sendinel",
+  "publishedAt": "2026-09-14T00:42:56.984Z",
+  "stars": 0,
+  "score": 2,
+  "description": "AI-controlled email ops for campaigns, contacts, segments, analytics, and sending.",
+  "raw": {
+    "name": "ai.sendinel/mcp-server",
+    "version": "1.0.11",
+    "repository": "https://github.com/kmdesle/sendinel-ai",
+    "websiteUrl": "https://sendinel.ai/developer",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [
+      {
+        "registryType": "npm",
+        "identifier": "@sendinel/mcp-server"
+      }
+    ],
+    "status": "active",
+    "updatedAt": "2026-09-14T00:42:56.984067Z"
+  },
+  "collecteLe": "2026-09-14T07:15:58.117Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "b1d099cba038c5fa7e476912750631e38481685a",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/OkYongChoi/memostem-plugins",
+  "title": "OkYongChoi/memostem-plugins",
+  "author": "OkYongChoi",
+  "publishedAt": "2026-09-14T07:00:11.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Public MemoStem plugins, skills, and MCP connection metadata for ChatGPT, Codex, and Claude.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "codex",
+      "mcp",
+      "memostem"
+    ],
+    "language": "JavaScript",
+    "license": null,
+    "pushed_at": "2026-09-14T07:00:15Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-14T07:15:58.117Z",
+  "statut": "nouveau"
+}

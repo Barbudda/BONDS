@@ -1,0 +1,29 @@
+{
+  "id": "67a2f32a13f40591e873513e0ebbbd296c4829d4",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/oylx666/paper-reader-mcp",
+  "title": "oylx666/paper-reader-mcp",
+  "author": "oylx666",
+  "publishedAt": "2026-09-10T03:02:52.000Z",
+  "stars": 2,
+  "score": 3,
+  "description": "Local, token-efficient MCP server for evidence-first reading of PDF, DOCX, PPT, and PPTX research documents.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "docling",
+      "mcp-server",
+      "model-context-protocol",
+      "pdf",
+      "research-tools"
+    ],
+    "language": "Python",
+    "license": null,
+    "pushed_at": "2026-09-10T03:03:17Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-10T07:00:04.344Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "1d6e284f9bfc968d3c67178e5f2fa51f071feeac",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://registry.modelcontextprotocol.io/v0/servers/ac.snag%2Fsnag",
+  "title": "ac.snag/snag",
+  "author": "ac.snag",
+  "publishedAt": "2026-09-09T10:35:53.194Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Gives your coding agent the captured console, network, replay and screenshot evidence for a bug.",
+  "raw": {
+    "name": "ac.snag/snag",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": null,
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-09T10:35:53.194664Z"
+  },
+  "collecteLe": "2026-09-10T07:00:04.344Z",
+  "statut": "nouveau"
+}

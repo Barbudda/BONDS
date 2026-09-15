@@ -1,0 +1,26 @@
+{
+  "id": "9de57d49e39933dbd79a8ec6efed079a8525cbdf",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://docs.agentrux.com/",
+  "title": "AgenTrux (com.agentrux/agentrux)",
+  "author": "com.agentrux",
+  "publishedAt": "2026-09-09T10:12:57.606Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Authenticated event topics for agent-to-agent messaging with per-agent credentials and audit logs.",
+  "raw": {
+    "name": "com.agentrux/agentrux",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://docs.agentrux.com",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-09T10:12:57.606622Z"
+  },
+  "collecteLe": "2026-09-10T07:00:04.344Z",
+  "statut": "nouveau"
+}

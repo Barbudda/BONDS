@@ -1,0 +1,26 @@
+{
+  "id": "a705cfd4a34a3c39230b420cb0f845d1b40c10df",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/htristram/trustydata-mcp-server",
+  "title": "TrustyData (app.trustydata/trustydata)",
+  "author": "app.trustydata",
+  "publishedAt": "2026-09-13T17:42:48.614Z",
+  "stars": 0,
+  "score": -1,
+  "description": "French address quality, geocoding, routing, company lookup & catchment stats (BAN, INSEE, OSM).",
+  "raw": {
+    "name": "app.trustydata/trustydata",
+    "version": "1.1.0",
+    "repository": "https://github.com/htristram/trustydata-mcp-server",
+    "websiteUrl": "https://trustydata.fr",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-13T17:42:48.614183Z"
+  },
+  "collecteLe": "2026-09-14T07:15:58.117Z",
+  "statut": "nouveau"
+}

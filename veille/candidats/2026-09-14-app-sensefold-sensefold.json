@@ -1,0 +1,26 @@
+{
+  "id": "04753b369a1d28ae28fdf153b57e3c02a1655444",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/SenseFoldLabs/sensefold-mcp",
+  "title": "app.sensefold/sensefold",
+  "author": "app.sensefold",
+  "publishedAt": "2026-09-12T23:04:04.844Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Personal context for every AI: search, read, and write back to your private Markdown library.",
+  "raw": {
+    "name": "app.sensefold/sensefold",
+    "version": "1.0.0",
+    "repository": "https://github.com/SenseFoldLabs/sensefold-mcp",
+    "websiteUrl": "https://sensefold.app/for-agents",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-12T23:04:04.844968Z"
+  },
+  "collecteLe": "2026-09-14T07:15:58.117Z",
+  "statut": "nouveau"
+}

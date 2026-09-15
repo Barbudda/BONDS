@@ -1,0 +1,36 @@
+{
+  "id": "64a954f31b112062100d544fecb5a398330b65ea",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/nyxandro/property-testing-skill",
+  "title": "nyxandro/property-testing-skill",
+  "author": "nyxandro",
+  "publishedAt": "2026-09-13T14:19:39.000Z",
+  "stars": 1,
+  "score": 5,
+  "description": "Property-based testing skill for Claude Code and OpenCode: fast-check and Hypothesis, strongest property, honest generators, order-of-arrival properties, failure triage",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "claude",
+      "claude-code",
+      "claude-code-skill",
+      "claude-skills",
+      "fast-check",
+      "hypothesis",
+      "opencode",
+      "property-based-testing",
+      "skill",
+      "skills",
+      "testing"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-09-13T16:26:34Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-14T07:15:58.117Z",
+  "statut": "nouveau"
+}

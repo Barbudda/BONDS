@@ -1,0 +1,29 @@
+{
+  "id": "cdf4889820ed3fb2c4fd415b0b7b38a99656ceab",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/luminelumine/rusty-lake-avatar-skill",
+  "title": "luminelumine/rusty-lake-avatar-skill",
+  "author": "luminelumine",
+  "publishedAt": "2026-09-11T15:18:46.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Generate square, canon-aware Rusty Lake-inspired avatars from portraits with Codex.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "avatar-generator",
+      "codex-skill",
+      "image-generation",
+      "rusty-lake"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-09-12T04:22:28Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

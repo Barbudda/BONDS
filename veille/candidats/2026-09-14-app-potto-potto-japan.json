@@ -1,0 +1,26 @@
+{
+  "id": "b2be8770a6e082be793a1204e59f9134e6b5c438",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://potto.app/developers",
+  "title": "app.potto/potto-japan",
+  "author": "app.potto",
+  "publishedAt": "2026-09-14T01:19:47.772Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Authoritative JLPT-graded Japanese dataset (kanji, vocab, grammar, history) via MCP and REST.",
+  "raw": {
+    "name": "app.potto/potto-japan",
+    "version": "1.0.1",
+    "repository": null,
+    "websiteUrl": "https://potto.app/developers/",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-14T01:19:47.772622Z"
+  },
+  "collecteLe": "2026-09-14T07:15:58.117Z",
+  "statut": "nouveau"
+}

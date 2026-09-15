@@ -1,0 +1,31 @@
+{
+  "id": "fa1d66980a9b0bde31a043a6e0a0d09c2e87775b",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/bigu1/grok-plugin-claude",
+  "title": "bigu1/grok-plugin-claude",
+  "author": "bigu1",
+  "publishedAt": "2026-09-12T01:29:57.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Claude Code plugin to use Grok. 在 Claude Code 里直接用 Grok 的插件。",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "claude-code",
+      "claude-plugin",
+      "code-review",
+      "grok",
+      "grok-build",
+      "plugin",
+      "xai"
+    ],
+    "language": "JavaScript",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-09-12T01:30:01Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

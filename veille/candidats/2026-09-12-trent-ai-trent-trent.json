@@ -1,0 +1,27 @@
+{
+  "id": "8c290e12a1494b808ccecdba78235a33bbd139e6",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/trnt-ai/trent-agent-plugin",
+  "title": "Trent (ai.trent/trent)",
+  "author": "ai.trent",
+  "publishedAt": "2026-09-11T03:18:29.284Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Security reviews, threat models over a repo or website, and remediation tracking, in your editor.",
+  "raw": {
+    "name": "ai.trent/trent",
+    "version": "0.1.0",
+    "repository": "https://github.com/trnt-ai/trent-agent-plugin",
+    "websiteUrl": "https://trent.ai",
+    "remotes": [
+      "streamable-http",
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-11T03:18:29.284974Z"
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

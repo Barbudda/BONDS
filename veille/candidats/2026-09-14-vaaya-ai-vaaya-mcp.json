@@ -1,0 +1,31 @@
+{
+  "id": "50739d733213dbc8ff8be2f9c4c84165854695ef",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/vaaya-ai/vaaya-mcp",
+  "title": "Vaaya (ai.vaaya/mcp)",
+  "author": "ai.vaaya",
+  "publishedAt": "2026-09-13T17:44:08.010Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Paid APIs and tokenized shares for agents. Prepaid funding, including authorized Instinct checkout.",
+  "raw": {
+    "name": "ai.vaaya/mcp",
+    "version": "0.6.8",
+    "repository": "https://github.com/vaaya-ai/vaaya-mcp",
+    "websiteUrl": "https://vaaya.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [
+      {
+        "registryType": "npm",
+        "identifier": "@vaaya/mcp"
+      }
+    ],
+    "status": "active",
+    "updatedAt": "2026-09-13T17:44:08.010892Z"
+  },
+  "collecteLe": "2026-09-14T07:15:58.117Z",
+  "statut": "nouveau"
+}

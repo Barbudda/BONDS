@@ -1,0 +1,31 @@
+{
+  "id": "b8570415317bb7460bf847074557a10e28bb3709",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/zkylek1212-k/Project-init-skill",
+  "title": "zkylek1212-k/Project-init-skill",
+  "author": "zkylek1212-k",
+  "publishedAt": "2026-09-14T01:46:20.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Manual-only, once-per-project kickoff skill for Claude Code: wires up the agent-hub dispatch roster, reviews and improves implement.md, and scaffolds shared project memory.",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "ai-agents",
+      "anthropic",
+      "claude-code",
+      "claude-plugin",
+      "claude-skill",
+      "developer-tools",
+      "project-scaffolding"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-09-14T01:47:06Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-14T07:15:58.117Z",
+  "statut": "nouveau"
+}

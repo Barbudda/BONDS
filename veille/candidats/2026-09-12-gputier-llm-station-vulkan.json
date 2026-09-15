@@ -1,0 +1,34 @@
+{
+  "id": "7f6b47a9ca7555152dc355455a6eedd97e5d1724",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/gputier/llm-station-vulkan",
+  "title": "gputier/llm-station-vulkan",
+  "author": "gputier",
+  "publishedAt": "2026-09-12T05:35:47.000Z",
+  "stars": 0,
+  "score": 1,
+  "description": "Self-hosted llama.cpp Vulkan station serving Claude Code from local weights on an 8 GB Radeon",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "amd-gpu",
+      "claude-code",
+      "llama-cpp",
+      "llm-inference",
+      "local-llm",
+      "powershell",
+      "self-hosted",
+      "vision-language-model",
+      "vulkan",
+      "windows"
+    ],
+    "language": "PowerShell",
+    "license": "MIT",
+    "pushed_at": "2026-09-12T05:35:52Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

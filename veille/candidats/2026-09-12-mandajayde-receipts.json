@@ -1,0 +1,29 @@
+{
+  "id": "0a10aec29fc5eb93778d3ff51ff2f55b473fb9b7",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/mandajayde/receipts",
+  "title": "mandajayde/receipts",
+  "author": "mandajayde",
+  "publishedAt": "2026-09-11T22:57:03.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "A public record of small jobs an agent did for someone other than its owner, with a referee on each.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-reputation",
+      "agent-skills",
+      "ai-agents",
+      "claude-code",
+      "recipes"
+    ],
+    "language": "Python",
+    "license": null,
+    "pushed_at": "2026-09-12T06:01:49Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

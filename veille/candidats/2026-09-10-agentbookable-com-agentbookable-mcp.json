@@ -1,0 +1,26 @@
+{
+  "id": "d8db8e861e2eefa650f036814f7a496c79b7f317",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://agentbookable.com/",
+  "title": "AgentBookable (com.agentbookable/mcp)",
+  "author": "com.agentbookable",
+  "publishedAt": "2026-09-09T12:51:23.810Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Find local services, check live availability, and book real appointments with consent.",
+  "raw": {
+    "name": "com.agentbookable/mcp",
+    "version": "3.0.0",
+    "repository": null,
+    "websiteUrl": "https://agentbookable.com",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-09T12:51:23.810904Z"
+  },
+  "collecteLe": "2026-09-10T07:00:04.344Z",
+  "statut": "nouveau"
+}

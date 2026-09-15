@@ -1,0 +1,26 @@
+{
+  "id": "7db23058e972adaa8dd02c3ba2386888d8ad6009",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://wem3.ai/extension/ai",
+  "title": "WEM Price Compare (ai.wem3/wem-price-compare)",
+  "author": "ai.wem3",
+  "publishedAt": "2026-09-13T09:48:48.386Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Price comparison across partner retailers. Read-only, 90-day history, disclosed affiliate.",
+  "raw": {
+    "name": "ai.wem3/wem-price-compare",
+    "version": "1.0.3",
+    "repository": null,
+    "websiteUrl": "https://wem3.ai/extension/ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-13T09:48:48.386756Z"
+  },
+  "collecteLe": "2026-09-14T07:15:58.117Z",
+  "statut": "nouveau"
+}

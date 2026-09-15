@@ -1,0 +1,32 @@
+{
+  "id": "0beb34a85afa326cd15c80c311af90867a314643",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/Floriferous/tipee-tools",
+  "title": "Floriferous/tipee-tools",
+  "author": "Floriferous",
+  "publishedAt": "2026-09-13T11:48:27.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Tipee for Claude: a plugin that lets Claude read and change your company's Tipee HR data — employees, teams, shifts, absences, on-calls, activities, time clock.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "claude",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-desktop",
+      "hr",
+      "mcp",
+      "mcp-server",
+      "tipee"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-13T22:23:30Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-14T07:15:58.117Z",
+  "statut": "nouveau"
+}

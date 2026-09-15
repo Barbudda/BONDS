@@ -1,0 +1,26 @@
+{
+  "id": "20f1922542370741fa10a4257200921b7f1e4e4f",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/savantcat/savantcat-answers-mcp",
+  "title": "AI 客服国标合规知识库 (GB/T 47746—2026) (cn.savantcat/answers)",
+  "author": "cn.savantcat",
+  "publishedAt": "2026-09-11T08:48:35.682Z",
+  "stars": 0,
+  "score": -1,
+  "description": "中国 AI 客服国标 GB/T 47746—2026 合规问答库：必须自动转人工的场景、强制自查项、上线备案要求，答案标注条款依据。",
+  "raw": {
+    "name": "cn.savantcat/answers",
+    "version": "1.0.0",
+    "repository": "https://github.com/savantcat/savantcat-answers-mcp",
+    "websiteUrl": "https://savantcat.cn/mcp/",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-11T08:48:35.682965Z"
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

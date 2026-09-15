@@ -1,0 +1,29 @@
+{
+  "id": "09227c0391007148b848775c262b39176d20b947",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/verlon-ai/mcp",
+  "title": "Verlon AI MCP (ai.verlon/mcp)",
+  "author": "ai.verlon",
+  "publishedAt": "2026-09-13T05:05:35.402Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Inspect and manage Verlon AI gates, logs, recommendations, and experiments from any MCP client.",
+  "raw": {
+    "name": "ai.verlon/mcp",
+    "version": "0.4.1",
+    "repository": "https://github.com/verlon-ai/mcp",
+    "websiteUrl": "https://docs.verlon.ai/integrations/mcp",
+    "remotes": [],
+    "packages": [
+      {
+        "registryType": "npm",
+        "identifier": "@verlon-ai/mcp"
+      }
+    ],
+    "status": "active",
+    "updatedAt": "2026-09-13T05:05:35.402511Z"
+  },
+  "collecteLe": "2026-09-14T07:15:58.117Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "8b42bfd2d91f6f1fe824016e77f85cee67509b1d",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/isoloman275-wq/homelab-ai-operator",
+  "title": "isoloman275-wq/homelab-ai-operator",
+  "author": "isoloman275-wq",
+  "publishedAt": "2026-09-11T05:22:55.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "10 production-proven skills for running a multi-node local AI lab on consumer hardware. Model sizing, VRAM optimization, tiered routing, watchdogs. MIT.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "fine-tuning",
+      "gpu",
+      "hermes-agent",
+      "homelab",
+      "llama-cpp",
+      "local-llm",
+      "model-routing",
+      "ollama",
+      "pxe",
+      "self-hosted",
+      "vram",
+      "watchdog"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-09-12T04:55:32Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

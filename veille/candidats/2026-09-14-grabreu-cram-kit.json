@@ -1,0 +1,30 @@
+{
+  "id": "9071b8b53a225a8b6eaf7d6d558ff6f4f212283c",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/grabreu/cram-kit",
+  "title": "grabreu/cram-kit",
+  "author": "grabreu",
+  "publishedAt": "2026-09-13T14:06:36.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Claude Code skill that turns study text/topics into cached summaries, flashcards, and quizzes as printable HTML.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "claude-code",
+      "claude-skills",
+      "education",
+      "flashcards",
+      "python",
+      "study-tools"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-09-13T15:51:44Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-14T07:15:58.117Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "637332ef9e6cd550f3569b76e10df17d13f1bd09",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://shotclick.ai/mcp",
+  "title": "ShotClick Screenwriting (ai.shotclick/screenwriting)",
+  "author": "ai.shotclick",
+  "publishedAt": "2026-09-10T15:23:33.007Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Your AI writes inside real screenplays: formatted scenes, locked numbering, outlines, research.",
+  "raw": {
+    "name": "ai.shotclick/screenwriting",
+    "version": "1.3.0",
+    "repository": null,
+    "websiteUrl": "https://shotclick.ai/mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-10T15:23:33.007728Z"
+  },
+  "collecteLe": "2026-09-12T07:00:04.981Z",
+  "statut": "nouveau"
+}

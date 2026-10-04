@@ -1,0 +1,32 @@
+{
+  "id": "63dab4b5f09f1c5468b1cc806879ebc9ac63e5d2",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/29af29/spring-cloud-alibaba-guardrails",
+  "title": "29af29/spring-cloud-alibaba-guardrails",
+  "author": "29af29",
+  "publishedAt": "2026-09-23T05:03:29.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "给 AI 戴上企业级 Java 微服务的护具：写代码时按规范约束，审代码时输出分级问题清单",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agent",
+      "code-review",
+      "developer-tools",
+      "java",
+      "microservices",
+      "spring-boot",
+      "spring-cloud-alibaba"
+    ],
+    "language": "Java",
+    "license": "MIT",
+    "pushed_at": "2026-09-23T06:47:39Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-23T07:00:04.586Z",
+  "statut": "nouveau"
+}

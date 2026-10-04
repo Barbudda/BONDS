@@ -1,0 +1,35 @@
+{
+  "id": "5b4a2e4f81a5093ea1edfc0b76b072f86cea0347",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/nabolom/geo-mql-auditor",
+  "title": "nabolom/geo-mql-auditor",
+  "author": "nabolom",
+  "publishedAt": "2026-09-15T00:39:13.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Skill de Claude Code para auditar y medir la visibilidad de un sitio en motores de respuesta con IA (ChatGPT, Perplexity, Google AI Overviews). Rulebook de 73 reglas con fuente verificada, doble etiqueta de evidencia y sin métricas de impacto proyectado. En español.",
+  "raw": {
+    "topic": "claude-code-skills",
+    "topics": [
+      "aeo",
+      "ai-search",
+      "answer-engine-optimization",
+      "claude-code",
+      "claude-code-skill",
+      "claude-code-skills",
+      "espanol",
+      "generative-engine-optimization",
+      "geo",
+      "python",
+      "seo"
+    ],
+    "language": "Python",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-09-15T18:29:02Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-16T07:00:05.817Z",
+  "statut": "nouveau"
+}

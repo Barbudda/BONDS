@@ -1,0 +1,33 @@
+{
+  "id": "8a7c9c011c13b3dbc03139b496632b7f091f798f",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/timo-reymann/agent-skills",
+  "title": "timo-reymann/agent-skills",
+  "author": "timo-reymann",
+  "publishedAt": "2026-10-03T15:06:06.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent skills for OpenCode and Claude for personal use",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "claude",
+      "claude-code",
+      "claude-skills",
+      "opencode",
+      "opencode-skill",
+      "opencode-skills",
+      "skill",
+      "skill-md",
+      "skills"
+    ],
+    "language": "Shell",
+    "license": "Unlicense",
+    "pushed_at": "2026-10-03T15:15:42Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-04T07:00:05.128Z",
+  "statut": "nouveau"
+}

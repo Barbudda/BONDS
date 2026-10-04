@@ -1,0 +1,38 @@
+{
+  "id": "a367ee34640b6fd5d7086a8c400692074f8023e9",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/QorpIQ/mcp-server",
+  "title": "QorpIQ/mcp-server",
+  "author": "QorpIQ",
+  "publishedAt": "2026-09-29T03:49:11.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "MCP server for Indian company and director data (MCA registry): CIN, LLPIN, DIN lookups, MCA status, new incorporations. Free, read-only.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-tools",
+      "chatgpt",
+      "cin",
+      "claude",
+      "company-data",
+      "company-registry",
+      "din",
+      "gst",
+      "india",
+      "kyb",
+      "mca",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-29T04:07:44Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-29T07:31:02.834Z",
+  "statut": "nouveau"
+}

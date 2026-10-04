@@ -1,0 +1,35 @@
+{
+  "id": "db11add114825ce7816dfd5e78b791f7e7e85756",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/alphaparkinc/genpark-bezier-curve-surface-evaluator-skill",
+  "title": "alphaparkinc/genpark-bezier-curve-surface-evaluator-skill",
+  "author": "alphaparkinc",
+  "publishedAt": "2026-09-28T05:08:21.000Z",
+  "stars": 7,
+  "score": 3,
+  "description": "Parametric polynomial curves and surfaces with de Casteljau's algorithm and bicubic Bézier patch evaluation.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "agent-skills",
+      "bezier-curves",
+      "cad",
+      "computer-graphics",
+      "de-casteljau",
+      "geometric-modeling",
+      "mcp-server",
+      "model-context-protocol",
+      "parametric-surfaces",
+      "python",
+      "splines"
+    ],
+    "language": "Python",
+    "license": null,
+    "pushed_at": "2026-09-28T05:08:44Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

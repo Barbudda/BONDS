@@ -1,0 +1,26 @@
+{
+  "id": "aecb8dae2757a52ab81d17fa2d7c3a021b2430b9",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/OrigoZero/zeromind-plugin",
+  "title": "ZeroMind (OrigoZero game engine) (ai.origozero/zeromind)",
+  "author": "ai.origozero",
+  "publishedAt": "2026-09-20T07:32:01.928Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Build, run and publish 3D games in the Zero engine from Claude Code, Cursor or Codex, over MCP.",
+  "raw": {
+    "name": "ai.origozero/zeromind",
+    "version": "1.0.0",
+    "repository": "https://github.com/OrigoZero/zeromind-plugin",
+    "websiteUrl": "https://origozero.ai/mcp-server",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-20T07:32:01.928245Z"
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

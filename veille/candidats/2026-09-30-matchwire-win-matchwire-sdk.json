@@ -1,0 +1,39 @@
+{
+  "id": "12fc36bedadb1a795c6991928bd24b82b988b1be",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/MatchWire-Win/matchwire-sdk",
+  "title": "MatchWire-Win/matchwire-sdk",
+  "author": "MatchWire-Win",
+  "publishedAt": "2026-09-30T05:21:55.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Mapped prediction-market data: one row per game across Kalshi, Polymarket US, Polymarket International and Predict.fun, each venue's own market id intact. Node.js + Python SDK (npm i matchwire.win / pip install matchwire.win) plus the MCP server at api.matchwire.win/mcp. Mapping only — no prices.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "api-client",
+      "cross-venue",
+      "event-mapping",
+      "kalshi",
+      "kalshi-api",
+      "market-mapping",
+      "mcp",
+      "mcp-server",
+      "nodejs",
+      "polymarket",
+      "polymarket-api",
+      "predictfun",
+      "prediction-markets",
+      "python",
+      "sports-data"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-30T05:30:34Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-30T08:58:31.154Z",
+  "statut": "nouveau"
+}

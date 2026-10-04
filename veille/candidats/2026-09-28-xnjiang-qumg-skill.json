@@ -1,0 +1,32 @@
+{
+  "id": "f6e20f4f969ba594a2febb49b408ab46f9d35693",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/xnjiang/qumg-skill",
+  "title": "xnjiang/qumg-skill",
+  "author": "xnjiang",
+  "publishedAt": "2026-09-27T08:29:41.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "The Qumge skill — let your agent find and call paid apps, install curated skills, and reach many LLMs with one key. For Claude Code, Cursor, Codex & any agent.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "claude-code",
+      "claude-skills",
+      "llm-gateway",
+      "mcp",
+      "qumge",
+      "skill"
+    ],
+    "language": "Shell",
+    "license": "MIT",
+    "pushed_at": "2026-09-28T05:16:21Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

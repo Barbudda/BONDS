@@ -1,0 +1,32 @@
+{
+  "id": "31710c2bcff1606ea542d77b00c72df2bce889a7",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/Developer-Zahid/how-to-connect-claude-to-multiple-webflow-sites",
+  "title": "Developer-Zahid/how-to-connect-claude-to-multiple-webflow-sites",
+  "author": "Developer-Zahid",
+  "publishedAt": "2026-09-16T03:41:18.000Z",
+  "stars": 0,
+  "score": 1,
+  "description": "This guide covers how to give Claude access to more than one Webflow workspace at a time, and why the \"obvious\" approach in the claude.ai / Claude Desktop chat app doesn't work.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "claude",
+      "claude-cli",
+      "mcp",
+      "mcp-protocol",
+      "mcp-server",
+      "mcp-servers",
+      "webflow",
+      "webflow-mcp"
+    ],
+    "language": null,
+    "license": null,
+    "pushed_at": "2026-09-16T03:55:05Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-16T07:00:05.817Z",
+  "statut": "nouveau"
+}

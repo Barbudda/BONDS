@@ -1,0 +1,28 @@
+{
+  "id": "0aa38f50d5184a6afa04b0a6043b73b3f5d7c6b4",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/cyberinecore/cc-dev-guard",
+  "title": "cyberinecore/cc-dev-guard",
+  "author": "cyberinecore",
+  "publishedAt": "2026-09-27T16:03:29.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Claude Code plugin that asks before Write, Edit or NotebookEdit touch another git repository the session was not given.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "agent-safety",
+      "claude-code",
+      "claude-code-plugin",
+      "hooks"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-28T06:53:07Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

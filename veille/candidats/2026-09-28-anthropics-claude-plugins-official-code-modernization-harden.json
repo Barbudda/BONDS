@@ -1,0 +1,20 @@
+{
+  "id": "c02cfd2ab3776b31984551050267d003ae5c55e3",
+  "source": "atom-feeds",
+  "kind": "plugin",
+  "url": "https://github.com/anthropics/claude-plugins-official/commit/5b8ec4b30f45b5e8b4c8a6efd63719730cf1a5ad",
+  "title": "anthropics/claude-plugins-official — code-modernization: harden the numeric tolerance and say what Rehost …",
+  "author": "morganl-ant",
+  "publishedAt": "2026-09-25T03:34:21.000Z",
+  "stars": 0,
+  "score": 6,
+  "description": "code-modernization: harden the numeric tolerance and say what Rehost and Replace mean Follow-ups from review of the tolerance check: an absolute tolerance above 1e-6 is refused like a relative one above 1%, numbers are compared as exact decimals rather than doubles, dotted runs such as 1.2.3 or 10.",
+  "raw": {
+    "repo": "anthropics/claude-plugins-official",
+    "feed": "commits",
+    "feedUrl": "https://github.com/anthropics/claude-plugins-official/commits.atom",
+    "entryId": "tag:github.com,2008:Grit::Commit/5b8ec4b30f45b5e8b4c8a6efd63719730cf1a5ad"
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

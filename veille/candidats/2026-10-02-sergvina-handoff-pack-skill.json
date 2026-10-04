@@ -1,0 +1,39 @@
+{
+  "id": "d4af46f75975011b3ed942ad57d56389134fd20f",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/SergVina/Handoff-pack-skill",
+  "title": "SergVina/Handoff-pack-skill",
+  "author": "SergVina",
+  "publishedAt": "2026-10-01T11:31:47.000Z",
+  "stars": 1,
+  "score": 5,
+  "description": "Agent Skill that interviews you until every detail is settled, then writes a validated Markdown handoff pack so Claude Code, GitHub Copilot or Cursor can build your idea without losing context.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skill",
+      "agent-skills",
+      "agents-md-alternative",
+      "agents-md-template",
+      "agents-md-validator",
+      "ai-agents",
+      "claude",
+      "claude-code",
+      "claude-skills",
+      "developer-tools",
+      "github-copilot",
+      "handoff-dev",
+      "handoffs",
+      "prds",
+      "spec-driven-development"
+    ],
+    "language": "Shell",
+    "license": "MIT",
+    "pushed_at": "2026-10-02T00:18:55Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-02T07:00:05.032Z",
+  "statut": "nouveau"
+}

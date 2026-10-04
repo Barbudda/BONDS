@@ -1,0 +1,36 @@
+{
+  "id": "73e25cf2de6b3db8932021212963855da4a053e0",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/usestring/gate-inbox",
+  "title": "usestring/gate-inbox",
+  "author": "usestring",
+  "publishedAt": "2026-09-23T05:41:32.000Z",
+  "stars": 2,
+  "score": 2,
+  "description": "One terminal inbox for every coding-agent session waiting on you: Claude Code, Codex and OpenCode in tmux.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "ai-agents",
+      "claude-code",
+      "cli",
+      "codex",
+      "devx",
+      "gate",
+      "go",
+      "inbox",
+      "opencode",
+      "productivity",
+      "tmux",
+      "tui"
+    ],
+    "language": "Go",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-09-23T05:41:38Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-23T07:00:04.586Z",
+  "statut": "nouveau"
+}

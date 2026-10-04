@@ -1,0 +1,30 @@
+{
+  "id": "b7f25c4facb2a2e86ea54056a8a40d37826a51cf",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/oleg-chibikov/agent-skills",
+  "title": "oleg-chibikov/agent-skills",
+  "author": "oleg-chibikov",
+  "publishedAt": "2026-09-16T02:01:43.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Writing, code review and pull request skills for coding agents. One installer, any agent, your choice of review language.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "claude-code",
+      "code-review",
+      "coding-agent",
+      "pull-request"
+    ],
+    "language": "Shell",
+    "license": "MIT",
+    "pushed_at": "2026-09-16T04:17:10Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-16T07:00:05.817Z",
+  "statut": "nouveau"
+}

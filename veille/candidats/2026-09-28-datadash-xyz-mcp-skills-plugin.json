@@ -1,0 +1,30 @@
+{
+  "id": "022354d04aa520c7ee3476e43f6eebbac090626e",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/datadash-xyz/mcp-skills-plugin",
+  "title": "datadash-xyz/mcp-skills-plugin",
+  "author": "datadash-xyz",
+  "publishedAt": "2026-09-25T06:24:27.000Z",
+  "stars": 2,
+  "score": 5,
+  "description": "MCP Plugin that provides common skills for Datadash MCP tools",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "claude-plugin",
+      "claude-skills",
+      "codex",
+      "codex-plugin",
+      "codex-skill",
+      "mcp"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-09-25T08:14:00Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

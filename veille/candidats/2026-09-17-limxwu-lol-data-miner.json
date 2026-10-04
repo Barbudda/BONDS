@@ -1,0 +1,30 @@
+{
+  "id": "d3d4f67cf844a7e842e48f5211135ca9cad58c7b",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/limxwu/lol-data-miner",
+  "title": "limxwu/lol-data-miner",
+  "author": "limxwu",
+  "publishedAt": "2026-09-17T07:37:38.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Agent skill: mine current-patch League of Legends data (tier lists, augments, items, patch notes) and turn it into grounded meta analysis",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-skills",
+      "aram-mayhem",
+      "league-of-legends",
+      "lol",
+      "skills-sh"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-17T08:17:33Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-17T09:22:07.774Z",
+  "statut": "nouveau"
+}

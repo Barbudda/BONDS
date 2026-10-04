@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "genere_le": "2026-09-09T15:21:07.883Z",
-  "bondsCommit": "5e8b6c0eb4c7ff31bf8d0c7b50da61c683bb8786",
+  "genere_le": "2026-10-04T10:04:35.360Z",
+  "bondsCommit": "069d0bd8cf342411ab3777cc0431e1d658af9ad1",
   "compte": {
-    "core": 102,
-    "annexe": 765
+    "core": 115,
+    "annexe": 752
   },
   "assets": [
     {
@@ -1672,6 +1672,99 @@
       ]
     },
     {
+      "id": "skill:ai-seo",
+      "type": "skill",
+      "tier": "core",
+      "name": "ai-seo",
+      "path": "core/skills/ai-seo",
+      "description": "When the user wants to optimize content for AI search engines, get cited by LLMs, or appear in AI-generated answers. Also use when the user mentions 'AI SEO,' 'AEO,' 'GEO,' 'LLMO,' 'answer engine optimization,' 'generative engine optimization,' 'LLM optimization,' 'AI Overviews,' 'optimize for ChatGPT,' 'optimize for Perplexity,' 'AI citations,' 'AI visibility,' 'zero-click search,' 'how do I show up in AI answers,' 'LLM mentions,' 'optimize for Claude/Gemini,' 'llms.txt,' 'llms-full.txt,' 'OKF,' 'Open Knowledge Format,' 'knowledge bundle,' 'agent-readable site,' 'agent readiness,' 'is my site agent-ready,' 'WebMCP,' 'do listicles still work for AI,' 'ChatGPT stopped citing comparison pages,' or 'AI citation format shift.' Use this whenever someone wants their content to be cited or surfaced by AI assistants and AI search engines. For traditional technical and on-page SEO audits, see seo-audit. For structured data implementation, see schema.",
+      "hash": "5ce626973cc67007eb9db55fb616c97e0a254016",
+      "tools": [],
+      "source": "https://github.com/coreyhaines31/marketingskills/tree/HEAD/skills/ai-seo",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "vitrine-premium"
+      ],
+      "resume_fr": "Référencement dans les réponses IA (AEO/GEO) en complément du SEO classique.",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "Extraction ciblée du 2026-09-09 (sous-skill laissé de côté par le plafond de 15). Promu en core le 2026-10-04 (volet SEO / optimisation / anti-IA du loadout vitrine-premium).",
+      "frontmatter": {
+        "metadata": {
+          "version": "2.5.0"
+        }
+      }
+    },
+    {
+      "id": "skill:anti-ui-slop",
+      "type": "skill",
+      "tier": "core",
+      "name": "anti-ui-slop",
+      "path": "core/skills/anti-ui-slop",
+      "description": "Stop coding agents from shipping generic UI. Use UIZZE's 800,000+ real web and iOS screens to build product-specific interfaces, define a design contract, cover required states, and run a hard finish gate. Use when designing, implementing, redesigning, critiquing, or pre-ship reviewing a web or iOS interface in Codex, Claude Code, Cursor, Copilot, or another coding agent. Trigger with \"anti-ui-slop\", \"stop UI slop\", \"ground this UI in real screens\", or \"run the UI finish gate\".",
+      "hash": "a974644e887a2f08ec1b6a5e32e9905ae59b8962",
+      "tools": [],
+      "source": "https://github.com/uizze/gemini-extension/tree/HEAD/skills/anti-ui-slop",
+      "sourceType": "github",
+      "licence": "MIT (playbooks Apache-2.0)",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "vitrine-premium",
+        "saas-webapp"
+      ],
+      "resume_fr": "Skill anti-slop qui part du produit existant (brief, composants, tokens), choisit un playbook (création, opérations, polish, audit, iOS) et impose un rendu inspecté avant handoff, sans inventer de nouveauté gratuite, pour vitrine-premium et saas-webapp ; le MCP UIZZE payant est facultatif.",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "Emballé en extension Gemini mais le SKILL.md est agnostique et cite Claude Code, MIT + Apache-2.0, sans dépendance ; contrepoint utile à taste-skill (« travailler depuis le produit »), le MCP payant reste hors jeu. Promu en core le 2026-10-04 (volet SEO / optimisation / anti-IA du loadout vitrine-premium).",
+      "frontmatter": {
+        "metadata": {
+          "version": "1.2.13",
+          "author": "UIZZE <business@uizze.com>",
+          "compatibility": "Designed for Claude Code, Codex, Cursor, and GitHub Copilot; works in any agent that can read project files and fetch a URL.",
+          "tags": "ui-design, design-system, design-review, frontend, web-ui, ios-ui"
+        }
+      }
+    },
+    {
+      "id": "skill:avoid-ai-writing",
+      "type": "skill",
+      "tier": "core",
+      "name": "avoid-ai-writing",
+      "path": "core/skills/avoid-ai-writing",
+      "description": "Audit and rewrite content to remove AI writing patterns (\"AI-isms\"). Use this skill when asked to \"remove AI-isms,\" \"clean up AI writing,\" \"edit writing for AI patterns,\" \"audit writing for AI tells,\" or \"make this sound less like AI.\" Supports a detect-only mode, an edit-in-place mode for files, an optional voice profile (casual / professional / technical / warm / blunt), and an iterate-to-convergence pass.",
+      "hash": "a4a42aac08c5553fb0726ff331787dad87907c06",
+      "tools": [],
+      "source": "https://github.com/conorbronsdon/avoid-ai-writing",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "node",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "base"
+      ],
+      "resume_fr": "Audit et réécriture des AI-isms en deux passes avec détecteur déterministe sans dépendance (base).",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "Son détecteur Node est réutilisable par audit.mjs. (balayage écosystème du 2026-09-09) Promu en core le 2026-10-04 (volet SEO / optimisation / anti-IA du loadout vitrine-premium).",
+      "frontmatter": {
+        "version": "3.33.2",
+        "compatibility": "Any AI coding assistant that supports agentskills.io SKILL.md format (Claude Code, Cursor, VS Code Copilot, Hermes Agent, OpenHands, etc.) or OpenClaw. No external tools or APIs required."
+      }
+    },
+    {
       "id": "skill:awwwards-redesign",
       "type": "skill",
       "tier": "core",
@@ -1755,6 +1848,36 @@
         "metadata": {
           "merged_from": "simple-english 1.0.0, avoid-ai-writing 3.15.0",
           "standard": "ASD-STE100 Issue 9 (2025-01-15)"
+        }
+      }
+    },
+    {
+      "id": "skill:copywriting",
+      "type": "skill",
+      "tier": "core",
+      "name": "copywriting",
+      "path": "core/skills/copywriting",
+      "description": "When the user wants to write, rewrite, or improve marketing copy for any page — including homepage, landing pages, pricing pages, feature pages, about pages, or product pages. Also use when the user says \"write copy for,\" \"improve this copy,\" \"rewrite this page,\" \"marketing copy,\" \"headline help,\" \"CTA copy,\" \"value proposition,\" \"tagline,\" \"subheadline,\" \"hero section copy,\" \"above the fold,\" \"this copy is weak,\" \"make this more compelling,\" or \"help me describe my product.\" Use this whenever someone is working on website text that needs to persuade or convert. For email copy, see emails. For popup copy, see popups. For editing existing copy, see copy-editing. For the offer underneath the copy (bonuses, guarantees, value framing), see offers.",
+      "hash": "8b9d809a507f358c2fc330271970abd1ab707b63",
+      "tools": [],
+      "source": "https://github.com/coreyhaines31/marketingskills/tree/HEAD/skills/copywriting",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "vitrine-premium"
+      ],
+      "resume_fr": "Rédaction de pages marketing (titres, propositions de valeur, preuves) pour une vitrine.",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "Extraction ciblée du 2026-09-09 (sous-skill laissé de côté par le plafond de 15). Promu en core le 2026-10-04 (volet SEO / optimisation / anti-IA du loadout vitrine-premium).",
+      "frontmatter": {
+        "metadata": {
+          "version": "2.0.2"
         }
       }
     },
@@ -2618,6 +2741,32 @@
       "note": ""
     },
     {
+      "id": "skill:modern-web-guidance",
+      "type": "skill",
+      "tier": "core",
+      "name": "modern-web-guidance",
+      "path": "core/skills/modern-web-guidance",
+      "description": "Search tool for modern web development best practices. MANDATORY: Execute FIRST for all HTML/CSS and clientside JS tasks. Do NOT skip — web APIs evolve rapidly and training weights contain obsolete patterns.\n\nTrigger immediately for:\n- UI/Layout: Modals, dialogs, popovers, Glassmorphism/backdrop-filters, anchor positioning, container queries, `:has()`, `:user-valid`.\n- Scroll/Motion: View Transitions, Scroll-driven animations, scroll parallax/reveals.\n- Performance: CWV (LCP, INP), content-visibility, Fetch Priority, image optimization.\n- System/APIs: Local filesystem access, WebUSB, WebSockets sync, WebAssembly widgets.\n- Frameworks: Adapting layout/styles in React, Vue, Angular.\n- General Frontend: Forms, autofill, advanced inputs, custom scrollbars, modern component states, etc.\n\nDO NOT trigger for:\n- Backend: Database SQL, ORMs, Express API routes.\n- Pipelines: CI/CD deployment, Docker, Actions.\n- Generic: Local scripts (Python/Go tools), ESLint, Git.",
+      "hash": "46386c702744287155efd23d560620c0d2edc00d",
+      "tools": [],
+      "source": "https://github.com/GoogleChrome/modern-web-guidance",
+      "sourceType": "github",
+      "licence": "Apache-2.0",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "vitrine-premium",
+        "saas-webapp"
+      ],
+      "resume_fr": "Guides web modernes de l'équipe Chrome (View Transitions, container queries, subgrid, oklch, text-wrap, accessibilité) au format skill, économes en tokens ; utile au volet perf/a11y du loadout vitrine-premium.",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "Trouvaille de la recherche Claude Code du 2026-09-09 (digest docs/veille/2026-09-09-claude-code.md). Promu en core le 2026-10-04 (volet SEO / optimisation / anti-IA du loadout vitrine-premium)."
+    },
+    {
       "id": "skill:motion-audit",
       "type": "skill",
       "tier": "core",
@@ -2643,6 +2792,31 @@
       "importe_le": "2026-09-09",
       "derniere_verif": null,
       "note": ""
+    },
+    {
+      "id": "skill:no-ai-slop",
+      "type": "skill",
+      "tier": "core",
+      "name": "no-ai-slop",
+      "path": "core/skills/no-ai-slop",
+      "description": "Edit drafts into sharper, more human writing while preserving the writer's personal voice, or detect AI-slop patterns without rewriting. Use when the user wants a draft clearer, more direct, more opinionated, or less AI-sounding, or asks whether writing reads as AI.",
+      "hash": "269eb81f7a1a5a8a48bfefd4785b4947ecc8af15",
+      "tools": [],
+      "source": "https://github.com/petergyang/no-ai-slop/tree/HEAD/skills/no-ai-slop",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "base"
+      ],
+      "resume_fr": "Supprime plus de 20 patrons d'écriture IA en préservant la voix de l'auteur (base).",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "Doublon de hermes-humanizer ; sa liste de patrons peut enrichir audit.mjs. (balayage écosystème du 2026-09-09) Promu en core le 2026-10-04 (volet SEO / optimisation / anti-IA du loadout vitrine-premium)."
     },
     {
       "id": "skill:react-design-craft",
@@ -2784,6 +2958,124 @@
       "importe_le": "2026-09-09",
       "derniere_verif": null,
       "note": "Aucun skill SEO en core alors que le SEO est un besoin déclaré ; orienté implémentation. (balayage écosystème du 2026-09-09) Promu en core le 2026-09-09 (décision d'Hugo : le core est le réservoir, BONDS pioche par projet)."
+    },
+    {
+      "id": "skill:seo-audit-canaux",
+      "type": "skill",
+      "tier": "core",
+      "name": "fire-your-seo-agency",
+      "path": "core/skills/seo-audit-canaux",
+      "description": "SEO·AEO·GEO·LLMO·NEO(네이버) 다섯 레인을 진단하고 직접 구현하는 스킬. 사이트를 검색엔진·답변엔진·생성 AI·네이버 AI 브리핑이 인용하는 1차 소스로 만든다. \"SEO 해줘\", \"AI에 인용되게 해줘\", \"네이버 노출 늘려줘\", \"llms.txt 만들어줘\" 류 요청에 사용. Use for \"audit my site's SEO\", \"get my site cited by ChatGPT/Perplexity/AI Overviews\", \"improve search visibility\", \"create llms.txt\", \"answer engine / generative engine optimization\", and any AI-search-visibility request.",
+      "hash": "5e1d671dcf911260d99b555cfef044738420b9a0",
+      "tools": [],
+      "source": "https://github.com/leopard627/fire-your-seo-agency",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "vitrine-premium",
+        "saas-webapp"
+      ],
+      "resume_fr": "Audite et corrige un site sur cinq canaux (SEO, AEO, GEO, LLMO) avec score, sans clé.",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "À comparer avec seo-audit et seo-aeo-best-practices. (balayage écosystème du 2026-09-09) Promu en core le 2026-10-04 (volet SEO / optimisation / anti-IA du loadout vitrine-premium)."
+    },
+    {
+      "id": "skill:seo-landing",
+      "type": "skill",
+      "tier": "core",
+      "name": "seo-landing",
+      "path": "core/skills/seo-landing",
+      "description": "Generates fast, SEO-optimized static HTML landing pages targeting 100/100 PageSpeed (LCP < 2.5s, INP < 100ms, CLS < 0.1), full schema.org JSON-LD, AVIF images, critical CSS, zero external dependencies. Use when: user asks to create/build/generate a landing page, one-pager, or static site with focus on SEO, speed, or PageSpeed; asks for an SEO-friendly page from a brief/ТЗ; or asks to audit/fix a landing against a performance checklist.",
+      "hash": "ceb19f2c64b714a743822cd75510fcc157cdb7f7",
+      "tools": [],
+      "source": "https://github.com/aleksandr-alhoff/seo-landing",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "vitrine-premium",
+        "saas-webapp"
+      ],
+      "resume_fr": "SEO technique de landing page visant 100/100 PageSpeed : Core Web Vitals, sémantique, Schema.org, AVIF (vitrine).",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "Admission en annexe avec le bon sous-chemin (SKILL.md à la racine). Promu en core le 2026-10-04 (volet SEO / optimisation / anti-IA du loadout vitrine-premium).",
+      "frontmatter": {
+        "metadata": {
+          "argument-hint": "[topic/domain or brief]"
+        }
+      }
+    },
+    {
+      "id": "skill:seo-technique",
+      "type": "skill",
+      "tier": "core",
+      "name": "seo-technical",
+      "path": "core/skills/seo-technique",
+      "description": "Run a comprehensive technical SEO audit covering crawlability, indexability, rendering, site architecture, structured data, page experience, security, and internationalization. Use this skill whenever the user asks about technical SEO, crawl issues, indexing problems, sitemaps, robots.txt, canonical tags, schema markup, page speed, Core Web Vitals, hreflang, redirects, or site-wide search performance. Triggers on technical SEO, site audit, crawlability, indexability, sitemap, robots.txt, canonical, redirect chain, schema, JSON-LD, Core Web Vitals, page speed, hreflang, mobile usability, HTTPS, security headers, render-blocking, JavaScript SEO. Also triggers when a site has indexing problems, traffic drops, or migration concerns, even if 'technical SEO' is not said explicitly.",
+      "hash": "5bb1e74f75d909afb5b6688e50e6f0bf0d4bb6b4",
+      "tools": [],
+      "source": "https://github.com/rampstackco/claude-skills/tree/HEAD/skills/seo-technical",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "vitrine-premium",
+        "saas-webapp"
+      ],
+      "resume_fr": "SEO technique : balises, sitemap, robots, performance, données structurées.",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "Extraction ciblée du 2026-09-09 (sous-skill laissé de côté par le plafond de 15). Promu en core le 2026-10-04 (volet SEO / optimisation / anti-IA du loadout vitrine-premium).",
+      "frontmatter": {
+        "category": "seo-foundation",
+        "catalog_summary": "Crawlability, indexability, rendering, schema, page experience",
+        "display_order": 2
+      }
+    },
+    {
+      "id": "skill:sepia",
+      "type": "skill",
+      "tier": "core",
+      "name": "sepia",
+      "path": "core/skills/sepia",
+      "description": "Make AI-generated writing read as human-written, in fiction and in professional prose. Repairs the narrative architecture of fiction and stories (based on StoryScope, arXiv:2604.03136); routes professional text through domain rules for release notes, announcements, PR and issue replies, code-review comments, incident postmortems, tickets, work orders, technical articles, and blog posts. Four operations - write, review (diagnose AI tells without editing), refactor (minimal in-place edits), recreate (full rewrite). Use when asked to humanize, de-AI, unslop, or strip AI flavor from any text; when writing or revising any of these document types; or whenever output must not read as machine-written.",
+      "hash": "71ddf34a8223d125d6a16d787b56790291626ac0",
+      "tools": [],
+      "source": "https://github.com/Nanako0129/sepia/tree/HEAD/skills/sepia",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "base"
+      ],
+      "resume_fr": "Réécrit ou diagnostique un texte pour effacer la signature IA au niveau de la structure (chaînes causales, explication du thème) et applique des règles par type de document technique, en complément d'hermes-humanizer.",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "Le dépôt visé (Nanako0129/sepia, MIT, Markdown, 2,5 k étoiles) dé-IAise la structure d'un texte et les documents techniques (notes de version, PR, post-mortem), un cran au-dessus d'hermes-humanizer qui travaille au niveau des mots. Promu en core le 2026-10-04 (volet SEO / optimisation / anti-IA du loadout vitrine-premium).",
+      "frontmatter": {
+        "metadata": {
+          "version": "0.9.0"
+        }
+      }
     },
     {
       "id": "skill:sheleg-design",
@@ -3098,6 +3390,32 @@
       "note": ""
     },
     {
+      "id": "skill:ui-slop-audit",
+      "type": "skill",
+      "tier": "core",
+      "name": "ui-slop-audit",
+      "path": "core/skills/ui-slop-audit",
+      "description": "Diagnose generic, cluttered, or AI-looking product UI through read-only evidence and prioritized findings. Use when asked to audit or critique a screen before editing; identify task friction, hierarchy problems, and misleading states without redesigning or changing code.",
+      "hash": "d4e105cbaf0cade35171d2c65c2836040c21862d",
+      "tools": [],
+      "source": "https://github.com/ch4570/lutriva/tree/HEAD/skills",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "vitrine-premium",
+        "saas-webapp"
+      ],
+      "resume_fr": "Sept skills UI/UX anti-slop (audit en lecture seule avec preuves, refonte visuelle, flux et états, UX writing, porte qualité) qui diagnostiquent puis corrigent une interface au look générique en respectant la marque existante, pour les loadouts vitrine-premium et saas-webapp.",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "Audit anti-slop substantiel (findings observé → impact → preuve → correction) sans dépendance, installeur Python stdlib facultatif, mais dépôt tout neuf à 0 étoile qui recouvre impeccable /audit : à essayer avant toute promotion. Promu en core le 2026-10-04 (volet SEO / optimisation / anti-IA du loadout vitrine-premium)."
+    },
+    {
       "id": "skill:ui-ux-pro-max",
       "type": "skill",
       "tier": "core",
@@ -3124,6 +3442,32 @@
       "importe_le": "2026-09-09",
       "derniere_verif": "2026-09-09",
       "note": "repris de ~/.second/skills/ui-ux-pro-max ; utilisé dans 4 projets voisins"
+    },
+    {
+      "id": "skill:ux-writing",
+      "type": "skill",
+      "tier": "core",
+      "name": "ux-writing",
+      "path": "core/skills/ux-writing",
+      "description": "Write or refine truthful product microcopy for action labels, field help, errors, empty states, loading, and confirmations, including natural Korean. Use when interface wording is vague, stiff, misleading, too long, or hard to recover from; preserve behavior, localization contracts, and product terminology.",
+      "hash": "8c97e014982db63f1f412b5c5150d06835238c48",
+      "tools": [],
+      "source": "https://github.com/ch4570/lutriva/tree/HEAD/skills",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "vitrine-premium",
+        "saas-webapp"
+      ],
+      "resume_fr": "Sept skills UI/UX anti-slop (audit en lecture seule avec preuves, refonte visuelle, flux et états, UX writing, porte qualité) qui diagnostiquent puis corrigent une interface au look générique en respectant la marque existante, pour les loadouts vitrine-premium et saas-webapp.",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "Audit anti-slop substantiel (findings observé → impact → preuve → correction) sans dépendance, installeur Python stdlib facultatif, mais dépôt tout neuf à 0 étoile qui recouvre impeccable /audit : à essayer avant toute promotion. Promu en core le 2026-10-04 (volet SEO / optimisation / anti-IA du loadout vitrine-premium)."
     },
     {
       "id": "skill:verification-before-completion",
@@ -3178,6 +3522,37 @@
       "importe_le": "2026-09-09",
       "derniere_verif": null,
       "note": ""
+    },
+    {
+      "id": "skill:web-performance",
+      "type": "skill",
+      "tier": "core",
+      "name": "performance-optimization",
+      "path": "core/skills/web-performance",
+      "description": "Diagnose and fix web performance issues including Core Web Vitals (LCP, INP, CLS), bundle size, asset optimization, render performance, and runtime efficiency. Use this skill whenever the user wants to improve page speed, fix Core Web Vitals, optimize assets, reduce bundle size, debug slow renders, or systematically improve a site's performance. Triggers on performance, page speed, Core Web Vitals, LCP, INP, CLS, FID, TTFB, bundle size, code splitting, image optimization, lazy loading, render blocking, slow page, performance audit, Lighthouse score. Also triggers when traffic or conversion is dropping due to perceived slowness.",
+      "hash": "290b4baea2d541333889ed482e9676b7e21499c6",
+      "tools": [],
+      "source": "https://github.com/rampstackco/claude-skills/tree/HEAD/skills/performance-optimization",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "vitrine-premium",
+        "saas-webapp"
+      ],
+      "resume_fr": "Optimisation des performances web (Core Web Vitals, images, scripts).",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "Extraction ciblée du 2026-09-09 (sous-skill laissé de côté par le plafond de 15). Promu en core le 2026-10-04 (volet SEO / optimisation / anti-IA du loadout vitrine-premium).",
+      "frontmatter": {
+        "category": "development",
+        "catalog_summary": "Core Web Vitals, asset optimization, render performance",
+        "display_order": 4
+      }
     },
     {
       "id": "skill:webgl-hero",
@@ -6929,41 +7304,6 @@
       "pack": "autres"
     },
     {
-      "id": "skill:autres/anti-ui-slop",
-      "type": "skill",
-      "tier": "annexe",
-      "name": "anti-ui-slop",
-      "path": "annexe/skills/autres/anti-ui-slop",
-      "description": "Stop coding agents from shipping generic UI. Use UIZZE's 800,000+ real web and iOS screens to build product-specific interfaces, define a design contract, cover required states, and run a hard finish gate. Use when designing, implementing, redesigning, critiquing, or pre-ship reviewing a web or iOS interface in Codex, Claude Code, Cursor, Copilot, or another coding agent. Trigger with \"anti-ui-slop\", \"stop UI slop\", \"ground this UI in real screens\", or \"run the UI finish gate\".",
-      "hash": "a974644e887a2f08ec1b6a5e32e9905ae59b8962",
-      "tools": [],
-      "source": "https://github.com/uizze/gemini-extension/tree/HEAD/skills/anti-ui-slop",
-      "sourceType": "github",
-      "licence": "MIT (playbooks Apache-2.0)",
-      "langue": "en",
-      "statut": "non-testé",
-      "runtime": "markdown",
-      "plateformes": [],
-      "tags": [],
-      "categories": [
-        "vitrine-premium",
-        "saas-webapp"
-      ],
-      "resume_fr": "Skill anti-slop qui part du produit existant (brief, composants, tokens), choisit un playbook (création, opérations, polish, audit, iOS) et impose un rendu inspecté avant handoff, sans inventer de nouveauté gratuite, pour vitrine-premium et saas-webapp ; le MCP UIZZE payant est facultatif.",
-      "importe_le": "2026-09-09",
-      "derniere_verif": null,
-      "note": "Emballé en extension Gemini mais le SKILL.md est agnostique et cite Claude Code, MIT + Apache-2.0, sans dépendance ; contrepoint utile à taste-skill (« travailler depuis le produit »), le MCP payant reste hors jeu.",
-      "pack": "autres",
-      "frontmatter": {
-        "metadata": {
-          "version": "1.2.13",
-          "author": "UIZZE <business@uizze.com>",
-          "compatibility": "Designed for Claude Code, Codex, Cursor, and GitHub Copilot; works in any agent that can read project files and fetch a URL.",
-          "tags": "ui-design, design-system, design-review, frontend, web-ui, ios-ui"
-        }
-      }
-    },
-    {
       "id": "skill:autres/arch-lens",
       "type": "skill",
       "tier": "annexe",
@@ -7021,36 +7361,6 @@
           "author": "tt-a1i",
           "based_on": "Cocoon-AI/architecture-diagram-generator (MIT, v1.0)"
         }
-      }
-    },
-    {
-      "id": "skill:autres/avoid-ai-writing",
-      "type": "skill",
-      "tier": "annexe",
-      "name": "avoid-ai-writing",
-      "path": "annexe/skills/autres/avoid-ai-writing",
-      "description": "Audit and rewrite content to remove AI writing patterns (\"AI-isms\"). Use this skill when asked to \"remove AI-isms,\" \"clean up AI writing,\" \"edit writing for AI patterns,\" \"audit writing for AI tells,\" or \"make this sound less like AI.\" Supports a detect-only mode, an edit-in-place mode for files, an optional voice profile (casual / professional / technical / warm / blunt), and an iterate-to-convergence pass.",
-      "hash": "a4a42aac08c5553fb0726ff331787dad87907c06",
-      "tools": [],
-      "source": "https://github.com/conorbronsdon/avoid-ai-writing",
-      "sourceType": "github",
-      "licence": "MIT",
-      "langue": "en",
-      "statut": "non-testé",
-      "runtime": "node",
-      "plateformes": [],
-      "tags": [],
-      "categories": [
-        "base"
-      ],
-      "resume_fr": "Audit et réécriture des AI-isms en deux passes avec détecteur déterministe sans dépendance (base).",
-      "importe_le": "2026-09-09",
-      "derniere_verif": null,
-      "note": "Son détecteur Node est réutilisable par audit.mjs. (balayage écosystème du 2026-09-09)",
-      "pack": "autres",
-      "frontmatter": {
-        "version": "3.33.2",
-        "compatibility": "Any AI coding assistant that supports agentskills.io SKILL.md format (Claude Code, Cursor, VS Code Copilot, Hermes Agent, OpenHands, etc.) or OpenClaw. No external tools or APIs required."
       }
     },
     {
@@ -8165,33 +8475,6 @@
       "importe_le": "2026-09-09",
       "derniere_verif": null,
       "note": "Amont design sérieux (tokens sémantiques, a11y, reduced-motion) en Python stdlib, tributaire du MCP figma déjà au catalogue en conditionnel ; annexe faute d'usage vérifié.",
-      "pack": "autres"
-    },
-    {
-      "id": "skill:autres/fire-your-seo-agency",
-      "type": "skill",
-      "tier": "annexe",
-      "name": "fire-your-seo-agency",
-      "path": "annexe/skills/autres/fire-your-seo-agency",
-      "description": "SEO·AEO·GEO·LLMO·NEO(네이버) 다섯 레인을 진단하고 직접 구현하는 스킬. 사이트를 검색엔진·답변엔진·생성 AI·네이버 AI 브리핑이 인용하는 1차 소스로 만든다. \"SEO 해줘\", \"AI에 인용되게 해줘\", \"네이버 노출 늘려줘\", \"llms.txt 만들어줘\" 류 요청에 사용. Use for \"audit my site's SEO\", \"get my site cited by ChatGPT/Perplexity/AI Overviews\", \"improve search visibility\", \"create llms.txt\", \"answer engine / generative engine optimization\", and any AI-search-visibility request.",
-      "hash": "5e1d671dcf911260d99b555cfef044738420b9a0",
-      "tools": [],
-      "source": "https://github.com/leopard627/fire-your-seo-agency",
-      "sourceType": "github",
-      "licence": "MIT",
-      "langue": "en",
-      "statut": "non-testé",
-      "runtime": "markdown",
-      "plateformes": [],
-      "tags": [],
-      "categories": [
-        "vitrine-premium",
-        "saas-webapp"
-      ],
-      "resume_fr": "Audite et corrige un site sur cinq canaux (SEO, AEO, GEO, LLMO) avec score, sans clé.",
-      "importe_le": "2026-09-09",
-      "derniere_verif": null,
-      "note": "À comparer avec seo-audit et seo-aeo-best-practices. (balayage écosystème du 2026-09-09)",
       "pack": "autres"
     },
     {
@@ -9351,33 +9634,6 @@
       "pack": "autres"
     },
     {
-      "id": "skill:autres/lutriva--ui-slop-audit",
-      "type": "skill",
-      "tier": "annexe",
-      "name": "ui-slop-audit",
-      "path": "annexe/skills/autres/lutriva--ui-slop-audit",
-      "description": "Diagnose generic, cluttered, or AI-looking product UI through read-only evidence and prioritized findings. Use when asked to audit or critique a screen before editing; identify task friction, hierarchy problems, and misleading states without redesigning or changing code.",
-      "hash": "d4e105cbaf0cade35171d2c65c2836040c21862d",
-      "tools": [],
-      "source": "https://github.com/ch4570/lutriva/tree/HEAD/skills",
-      "sourceType": "github",
-      "licence": "MIT",
-      "langue": "en",
-      "statut": "non-testé",
-      "runtime": "markdown",
-      "plateformes": [],
-      "tags": [],
-      "categories": [
-        "vitrine-premium",
-        "saas-webapp"
-      ],
-      "resume_fr": "Sept skills UI/UX anti-slop (audit en lecture seule avec preuves, refonte visuelle, flux et états, UX writing, porte qualité) qui diagnostiquent puis corrigent une interface au look générique en respectant la marque existante, pour les loadouts vitrine-premium et saas-webapp.",
-      "importe_le": "2026-09-09",
-      "derniere_verif": null,
-      "note": "Audit anti-slop substantiel (findings observé → impact → preuve → correction) sans dépendance, installeur Python stdlib facultatif, mais dépôt tout neuf à 0 étoile qui recouvre impeccable /audit : à essayer avant toute promotion.",
-      "pack": "autres"
-    },
-    {
       "id": "skill:autres/lutriva--ui-visual-refine",
       "type": "skill",
       "tier": "annexe",
@@ -9412,33 +9668,6 @@
       "path": "annexe/skills/autres/lutriva--ux-flow-refine",
       "description": "Improve product interaction behavior, immediate feedback, state transitions, error recovery, and purposeful motion. Use when saves feel unreliable, flows are confusing, input or animation races occur, loading obscures progress, or keyboard and touch access fail; preserve the existing data and navigation architecture.",
       "hash": "9b366115ca2f3900c8c64ec2862946c6400ed26a",
-      "tools": [],
-      "source": "https://github.com/ch4570/lutriva/tree/HEAD/skills",
-      "sourceType": "github",
-      "licence": "MIT",
-      "langue": "en",
-      "statut": "non-testé",
-      "runtime": "markdown",
-      "plateformes": [],
-      "tags": [],
-      "categories": [
-        "vitrine-premium",
-        "saas-webapp"
-      ],
-      "resume_fr": "Sept skills UI/UX anti-slop (audit en lecture seule avec preuves, refonte visuelle, flux et états, UX writing, porte qualité) qui diagnostiquent puis corrigent une interface au look générique en respectant la marque existante, pour les loadouts vitrine-premium et saas-webapp.",
-      "importe_le": "2026-09-09",
-      "derniere_verif": null,
-      "note": "Audit anti-slop substantiel (findings observé → impact → preuve → correction) sans dépendance, installeur Python stdlib facultatif, mais dépôt tout neuf à 0 étoile qui recouvre impeccable /audit : à essayer avant toute promotion.",
-      "pack": "autres"
-    },
-    {
-      "id": "skill:autres/lutriva--ux-writing",
-      "type": "skill",
-      "tier": "annexe",
-      "name": "ux-writing",
-      "path": "annexe/skills/autres/lutriva--ux-writing",
-      "description": "Write or refine truthful product microcopy for action labels, field help, errors, empty states, loading, and confirmations, including natural Korean. Use when interface wording is vague, stiff, misleading, too long, or hard to recover from; preserve behavior, localization contracts, and product terminology.",
-      "hash": "8c97e014982db63f1f412b5c5150d06835238c48",
       "tools": [],
       "source": "https://github.com/ch4570/lutriva/tree/HEAD/skills",
       "sourceType": "github",
@@ -9554,38 +9783,6 @@
       }
     },
     {
-      "id": "skill:autres/marketingskills--ai-seo",
-      "type": "skill",
-      "tier": "annexe",
-      "name": "ai-seo",
-      "path": "annexe/skills/autres/marketingskills--ai-seo",
-      "description": "When the user wants to optimize content for AI search engines, get cited by LLMs, or appear in AI-generated answers. Also use when the user mentions 'AI SEO,' 'AEO,' 'GEO,' 'LLMO,' 'answer engine optimization,' 'generative engine optimization,' 'LLM optimization,' 'AI Overviews,' 'optimize for ChatGPT,' 'optimize for Perplexity,' 'AI citations,' 'AI visibility,' 'zero-click search,' 'how do I show up in AI answers,' 'LLM mentions,' 'optimize for Claude/Gemini,' 'llms.txt,' 'llms-full.txt,' 'OKF,' 'Open Knowledge Format,' 'knowledge bundle,' 'agent-readable site,' 'agent readiness,' 'is my site agent-ready,' 'WebMCP,' 'do listicles still work for AI,' 'ChatGPT stopped citing comparison pages,' or 'AI citation format shift.' Use this whenever someone wants their content to be cited or surfaced by AI assistants and AI search engines. For traditional technical and on-page SEO audits, see seo-audit. For structured data implementation, see schema.",
-      "hash": "5ce626973cc67007eb9db55fb616c97e0a254016",
-      "tools": [],
-      "source": "https://github.com/coreyhaines31/marketingskills/tree/HEAD/skills/ai-seo",
-      "sourceType": "github",
-      "licence": "MIT",
-      "langue": "en",
-      "statut": "non-testé",
-      "runtime": "markdown",
-      "plateformes": [],
-      "tags": [],
-      "categories": [
-        "vitrine-premium",
-        "saas-webapp"
-      ],
-      "resume_fr": "Référencement dans les réponses IA (AEO/GEO) en complément du SEO classique.",
-      "importe_le": "2026-09-09",
-      "derniere_verif": null,
-      "note": "Extraction ciblée du 2026-09-09 (sous-skill laissé de côté par le plafond de 15).",
-      "pack": "autres",
-      "frontmatter": {
-        "metadata": {
-          "version": "2.5.0"
-        }
-      }
-    },
-    {
       "id": "skill:autres/marketingskills--copy-editing",
       "type": "skill",
       "tier": "annexe",
@@ -9614,38 +9811,6 @@
       "frontmatter": {
         "metadata": {
           "version": "2.0.0"
-        }
-      }
-    },
-    {
-      "id": "skill:autres/marketingskills--copywriting",
-      "type": "skill",
-      "tier": "annexe",
-      "name": "copywriting",
-      "path": "annexe/skills/autres/marketingskills--copywriting",
-      "description": "When the user wants to write, rewrite, or improve marketing copy for any page — including homepage, landing pages, pricing pages, feature pages, about pages, or product pages. Also use when the user says \"write copy for,\" \"improve this copy,\" \"rewrite this page,\" \"marketing copy,\" \"headline help,\" \"CTA copy,\" \"value proposition,\" \"tagline,\" \"subheadline,\" \"hero section copy,\" \"above the fold,\" \"this copy is weak,\" \"make this more compelling,\" or \"help me describe my product.\" Use this whenever someone is working on website text that needs to persuade or convert. For email copy, see emails. For popup copy, see popups. For editing existing copy, see copy-editing. For the offer underneath the copy (bonuses, guarantees, value framing), see offers.",
-      "hash": "8b9d809a507f358c2fc330271970abd1ab707b63",
-      "tools": [],
-      "source": "https://github.com/coreyhaines31/marketingskills/tree/HEAD/skills/copywriting",
-      "sourceType": "github",
-      "licence": "MIT",
-      "langue": "en",
-      "statut": "non-testé",
-      "runtime": "markdown",
-      "plateformes": [],
-      "tags": [],
-      "categories": [
-        "vitrine-premium",
-        "saas-webapp"
-      ],
-      "resume_fr": "Rédaction de pages marketing (titres, propositions de valeur, preuves) pour une vitrine.",
-      "importe_le": "2026-09-09",
-      "derniere_verif": null,
-      "note": "Extraction ciblée du 2026-09-09 (sous-skill laissé de côté par le plafond de 15).",
-      "pack": "autres",
-      "frontmatter": {
-        "metadata": {
-          "version": "2.0.2"
         }
       }
     },
@@ -10277,33 +10442,6 @@
       "pack": "autres"
     },
     {
-      "id": "skill:autres/modern-web-guidance--modern-web-guidance",
-      "type": "skill",
-      "tier": "annexe",
-      "name": "modern-web-guidance",
-      "path": "annexe/skills/autres/modern-web-guidance--modern-web-guidance",
-      "description": "Search tool for modern web development best practices. MANDATORY: Execute FIRST for all HTML/CSS and clientside JS tasks. Do NOT skip — web APIs evolve rapidly and training weights contain obsolete patterns.\n\nTrigger immediately for:\n- UI/Layout: Modals, dialogs, popovers, Glassmorphism/backdrop-filters, anchor positioning, container queries, `:has()`, `:user-valid`.\n- Scroll/Motion: View Transitions, Scroll-driven animations, scroll parallax/reveals.\n- Performance: CWV (LCP, INP), content-visibility, Fetch Priority, image optimization.\n- System/APIs: Local filesystem access, WebUSB, WebSockets sync, WebAssembly widgets.\n- Frameworks: Adapting layout/styles in React, Vue, Angular.\n- General Frontend: Forms, autofill, advanced inputs, custom scrollbars, modern component states, etc.\n\nDO NOT trigger for:\n- Backend: Database SQL, ORMs, Express API routes.\n- Pipelines: CI/CD deployment, Docker, Actions.\n- Generic: Local scripts (Python/Go tools), ESLint, Git.",
-      "hash": "46386c702744287155efd23d560620c0d2edc00d",
-      "tools": [],
-      "source": "https://github.com/GoogleChrome/modern-web-guidance",
-      "sourceType": "github",
-      "licence": "Apache-2.0",
-      "langue": "en",
-      "statut": "non-testé",
-      "runtime": "markdown",
-      "plateformes": [],
-      "tags": [],
-      "categories": [
-        "vitrine-premium",
-        "saas-webapp"
-      ],
-      "resume_fr": "Guides web modernes de l'équipe Chrome (View Transitions, container queries, subgrid, oklch, text-wrap, accessibilité) au format skill, économes en tokens ; utile au volet perf/a11y du loadout vitrine-premium.",
-      "importe_le": "2026-09-09",
-      "derniere_verif": null,
-      "note": "Trouvaille de la recherche Claude Code du 2026-09-09 (digest docs/veille/2026-09-09-claude-code.md).",
-      "pack": "autres"
-    },
-    {
       "id": "skill:autres/naming",
       "type": "skill",
       "tier": "annexe",
@@ -10763,32 +10901,6 @@
         "argument-hint": "[target dir] [--refresh] [--force-all]",
         "effort": "medium"
       }
-    },
-    {
-      "id": "skill:autres/no-ai-slop",
-      "type": "skill",
-      "tier": "annexe",
-      "name": "no-ai-slop",
-      "path": "annexe/skills/autres/no-ai-slop",
-      "description": "Edit drafts into sharper, more human writing while preserving the writer's personal voice, or detect AI-slop patterns without rewriting. Use when the user wants a draft clearer, more direct, more opinionated, or less AI-sounding, or asks whether writing reads as AI.",
-      "hash": "269eb81f7a1a5a8a48bfefd4785b4947ecc8af15",
-      "tools": [],
-      "source": "https://github.com/petergyang/no-ai-slop/tree/HEAD/skills/no-ai-slop",
-      "sourceType": "github",
-      "licence": "MIT",
-      "langue": "en",
-      "statut": "non-testé",
-      "runtime": "markdown",
-      "plateformes": [],
-      "tags": [],
-      "categories": [
-        "base"
-      ],
-      "resume_fr": "Supprime plus de 20 patrons d'écriture IA en préservant la voix de l'auteur (base).",
-      "importe_le": "2026-09-09",
-      "derniere_verif": null,
-      "note": "Doublon de hermes-humanizer ; sa liste de patrons peut enrichir audit.mjs. (balayage écosystème du 2026-09-09)",
-      "pack": "autres"
     },
     {
       "id": "skill:autres/no-mistakes",
@@ -11664,70 +11776,6 @@
       }
     },
     {
-      "id": "skill:autres/rampstack-claude-skills--performance-optimization",
-      "type": "skill",
-      "tier": "annexe",
-      "name": "performance-optimization",
-      "path": "annexe/skills/autres/rampstack-claude-skills--performance-optimization",
-      "description": "Diagnose and fix web performance issues including Core Web Vitals (LCP, INP, CLS), bundle size, asset optimization, render performance, and runtime efficiency. Use this skill whenever the user wants to improve page speed, fix Core Web Vitals, optimize assets, reduce bundle size, debug slow renders, or systematically improve a site's performance. Triggers on performance, page speed, Core Web Vitals, LCP, INP, CLS, FID, TTFB, bundle size, code splitting, image optimization, lazy loading, render blocking, slow page, performance audit, Lighthouse score. Also triggers when traffic or conversion is dropping due to perceived slowness.",
-      "hash": "290b4baea2d541333889ed482e9676b7e21499c6",
-      "tools": [],
-      "source": "https://github.com/rampstackco/claude-skills/tree/HEAD/skills/performance-optimization",
-      "sourceType": "github",
-      "licence": "MIT",
-      "langue": "en",
-      "statut": "non-testé",
-      "runtime": "markdown",
-      "plateformes": [],
-      "tags": [],
-      "categories": [
-        "vitrine-premium",
-        "saas-webapp"
-      ],
-      "resume_fr": "Optimisation des performances web (Core Web Vitals, images, scripts).",
-      "importe_le": "2026-09-09",
-      "derniere_verif": null,
-      "note": "Extraction ciblée du 2026-09-09 (sous-skill laissé de côté par le plafond de 15).",
-      "pack": "autres",
-      "frontmatter": {
-        "category": "development",
-        "catalog_summary": "Core Web Vitals, asset optimization, render performance",
-        "display_order": 4
-      }
-    },
-    {
-      "id": "skill:autres/rampstack-claude-skills--seo-technical",
-      "type": "skill",
-      "tier": "annexe",
-      "name": "seo-technical",
-      "path": "annexe/skills/autres/rampstack-claude-skills--seo-technical",
-      "description": "Run a comprehensive technical SEO audit covering crawlability, indexability, rendering, site architecture, structured data, page experience, security, and internationalization. Use this skill whenever the user asks about technical SEO, crawl issues, indexing problems, sitemaps, robots.txt, canonical tags, schema markup, page speed, Core Web Vitals, hreflang, redirects, or site-wide search performance. Triggers on technical SEO, site audit, crawlability, indexability, sitemap, robots.txt, canonical, redirect chain, schema, JSON-LD, Core Web Vitals, page speed, hreflang, mobile usability, HTTPS, security headers, render-blocking, JavaScript SEO. Also triggers when a site has indexing problems, traffic drops, or migration concerns, even if 'technical SEO' is not said explicitly.",
-      "hash": "5bb1e74f75d909afb5b6688e50e6f0bf0d4bb6b4",
-      "tools": [],
-      "source": "https://github.com/rampstackco/claude-skills/tree/HEAD/skills/seo-technical",
-      "sourceType": "github",
-      "licence": "MIT",
-      "langue": "en",
-      "statut": "non-testé",
-      "runtime": "markdown",
-      "plateformes": [],
-      "tags": [],
-      "categories": [
-        "vitrine-premium",
-        "saas-webapp"
-      ],
-      "resume_fr": "SEO technique : balises, sitemap, robots, performance, données structurées.",
-      "importe_le": "2026-09-09",
-      "derniere_verif": null,
-      "note": "Extraction ciblée du 2026-09-09 (sous-skill laissé de côté par le plafond de 15).",
-      "pack": "autres",
-      "frontmatter": {
-        "category": "seo-foundation",
-        "catalog_summary": "Crawlability, indexability, rendering, schema, page experience",
-        "display_order": 2
-      }
-    },
-    {
       "id": "skill:autres/reimagine-it--reimagine-it",
       "type": "skill",
       "tier": "annexe",
@@ -11888,68 +11936,6 @@
           "devsecops",
           "claude-code"
         ]
-      }
-    },
-    {
-      "id": "skill:autres/seo-landing",
-      "type": "skill",
-      "tier": "annexe",
-      "name": "seo-landing",
-      "path": "annexe/skills/autres/seo-landing",
-      "description": "Generates fast, SEO-optimized static HTML landing pages targeting 100/100 PageSpeed (LCP < 2.5s, INP < 100ms, CLS < 0.1), full schema.org JSON-LD, AVIF images, critical CSS, zero external dependencies. Use when: user asks to create/build/generate a landing page, one-pager, or static site with focus on SEO, speed, or PageSpeed; asks for an SEO-friendly page from a brief/ТЗ; or asks to audit/fix a landing against a performance checklist.",
-      "hash": "ceb19f2c64b714a743822cd75510fcc157cdb7f7",
-      "tools": [],
-      "source": "https://github.com/aleksandr-alhoff/seo-landing",
-      "sourceType": "github",
-      "licence": "MIT",
-      "langue": "en",
-      "statut": "non-testé",
-      "runtime": "markdown",
-      "plateformes": [],
-      "tags": [],
-      "categories": [
-        "vitrine-premium"
-      ],
-      "resume_fr": "SEO technique de landing page visant 100/100 PageSpeed : Core Web Vitals, sémantique, Schema.org, AVIF (vitrine).",
-      "importe_le": "2026-09-09",
-      "derniere_verif": null,
-      "note": "Admission en annexe avec le bon sous-chemin (SKILL.md à la racine).",
-      "pack": "autres",
-      "frontmatter": {
-        "metadata": {
-          "argument-hint": "[topic/domain or brief]"
-        }
-      }
-    },
-    {
-      "id": "skill:autres/sepia",
-      "type": "skill",
-      "tier": "annexe",
-      "name": "sepia",
-      "path": "annexe/skills/autres/sepia",
-      "description": "Make AI-generated writing read as human-written, in fiction and in professional prose. Repairs the narrative architecture of fiction and stories (based on StoryScope, arXiv:2604.03136); routes professional text through domain rules for release notes, announcements, PR and issue replies, code-review comments, incident postmortems, tickets, work orders, technical articles, and blog posts. Four operations - write, review (diagnose AI tells without editing), refactor (minimal in-place edits), recreate (full rewrite). Use when asked to humanize, de-AI, unslop, or strip AI flavor from any text; when writing or revising any of these document types; or whenever output must not read as machine-written.",
-      "hash": "71ddf34a8223d125d6a16d787b56790291626ac0",
-      "tools": [],
-      "source": "https://github.com/Nanako0129/sepia/tree/HEAD/skills/sepia",
-      "sourceType": "github",
-      "licence": "MIT",
-      "langue": "en",
-      "statut": "non-testé",
-      "runtime": "markdown",
-      "plateformes": [],
-      "tags": [],
-      "categories": [
-        "base"
-      ],
-      "resume_fr": "Réécrit ou diagnostique un texte pour effacer la signature IA au niveau de la structure (chaînes causales, explication du thème) et applique des règles par type de document technique, en complément d'hermes-humanizer.",
-      "importe_le": "2026-09-09",
-      "derniere_verif": null,
-      "note": "Le dépôt visé (Nanako0129/sepia, MIT, Markdown, 2,5 k étoiles) dé-IAise la structure d'un texte et les documents techniques (notes de version, PR, post-mortem), un cran au-dessus d'hermes-humanizer qui travaille au niveau des mots.",
-      "pack": "autres",
-      "frontmatter": {
-        "metadata": {
-          "version": "0.9.0"
-        }
       }
     },
     {

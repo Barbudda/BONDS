@@ -1,0 +1,20 @@
+{
+  "id": "a871c054f69227f0c190d1ba020dccd8f1d8f314",
+  "source": "atom-feeds",
+  "kind": "agent",
+  "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v2026.9.14",
+  "title": "NousResearch/hermes-agent — Hermes Agent v0.21.3 (v2026.9.14)",
+  "author": "teknium1",
+  "publishedAt": "2026-09-14T16:04:14.000Z",
+  "stars": 0,
+  "score": 8,
+  "description": "Hermes Agent v0.21.3 (v2026.9.14) Release Date: September 14, 2026 Patch release. This tag rolls up the ~338 PRs merged since v0.21.2 into a stable tagged release for downstream consumers (Docker images, Hermes Cloud, hosted deployments). It exists so the remote-gateway sign-in fixes below reach Clo",
+  "raw": {
+    "repo": "NousResearch/hermes-agent",
+    "feed": "releases",
+    "feedUrl": "https://github.com/NousResearch/hermes-agent/releases.atom",
+    "entryId": "tag:github.com,2008:Repository/1024554267/v2026.9.14"
+  },
+  "collecteLe": "2026-09-16T07:00:05.817Z",
+  "statut": "nouveau"
+}

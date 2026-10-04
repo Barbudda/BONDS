@@ -1,0 +1,26 @@
+{
+  "id": "cd5c078260f024eb64a198a9191e8751a84d8582",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/aetherBytes/rokha-sdk",
+  "title": "Rokha (ai.rokha/rokha)",
+  "author": "ai.rokha",
+  "publishedAt": "2026-09-25T23:07:51.067Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Search a registry of agent skills and MCP servers, then run them for real. No install, traced.",
+  "raw": {
+    "name": "ai.rokha/rokha",
+    "version": "1.0.0",
+    "repository": "https://github.com/aetherBytes/rokha-sdk",
+    "websiteUrl": "https://rokha.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-25T23:07:51.067514Z"
+  },
+  "collecteLe": "2026-09-29T07:31:02.834Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "592c0fcbe48ea76c4fe8ab9588cc9bf789c53016",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/jimmylee827/agent-browser",
+  "title": "jimmylee827/agent-browser",
+  "author": "jimmylee827",
+  "publishedAt": "2026-09-15T17:27:57.000Z",
+  "stars": 1,
+  "score": 4,
+  "description": "A browser body for an AI agent: drive a real, persistent Chrome over MCP. Accessibility-tree perception, act-by-name, no CDP.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "accessibility-tree",
+      "ai-agent",
+      "browser-automation",
+      "chrome-extension",
+      "claude",
+      "llm-tools",
+      "mcp",
+      "mcp-server",
+      "web-agent"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-15T17:43:01Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-16T07:00:05.817Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "633c265bb5bec28dc14e73691d103a438fad54e5",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/LeonardLeroy/i-dont-believe-you",
+  "title": "LeonardLeroy/i-dont-believe-you",
+  "author": "LeonardLeroy",
+  "publishedAt": "2026-09-15T22:43:48.000Z",
+  "stars": 1,
+  "score": 4,
+  "description": "A skill to stop your coding agent from telling you it works when the diff says otherwise.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skill",
+      "agent-skills",
+      "ai-agents",
+      "claude-code",
+      "claude-skills",
+      "codex",
+      "coding-agent",
+      "developer-tools",
+      "llm",
+      "testing"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-15T23:53:03Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-16T07:00:05.817Z",
+  "statut": "nouveau"
+}

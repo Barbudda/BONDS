@@ -1,0 +1,29 @@
+{
+  "id": "61fdb7ab8f8a64430188df0b5afec63eedefd622",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/Da6ka/huntflow-tools",
+  "title": "Da6ka/huntflow-tools",
+  "author": "Da6ka",
+  "publishedAt": "2026-10-01T21:24:56.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Unofficial CLI tools for the Huntflow ATS: query vacancies and candidates, move and add applicants from a CV, reorder pipeline stages. Works with Claude Code skills.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "ats",
+      "claude-code",
+      "cli",
+      "huntflow",
+      "recruiting"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-02T06:59:59Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-02T07:00:05.032Z",
+  "statut": "nouveau"
+}

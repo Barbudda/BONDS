@@ -1,0 +1,31 @@
+{
+  "id": "49e029800ef95b73d1eb79631e1baf4db7d75bb9",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/bitcompool/prompt-enhancer-codex-plugin",
+  "title": "bitcompool/prompt-enhancer-codex-plugin",
+  "author": "bitcompool",
+  "publishedAt": "2026-10-02T06:51:18.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Prompt Enhancer for Codex and ChatGPT: an AI prompt enhancer and prompt optimizer. Rewrites a draft prompt or coding task into one clear, ready-to-send prompt. Skills-only, no network calls.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "chatgpt-plugin",
+      "codex-plugin",
+      "openai-codex",
+      "prompt-engineering",
+      "prompt-enhancer",
+      "prompt-optimizer"
+    ],
+    "language": null,
+    "license": "Apache-2.0",
+    "pushed_at": "2026-10-02T06:51:23Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-02T07:00:05.032Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "e5959614c4c7638bab30b7428e2558dbcb5d3443",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/MohammedAtya/guardrail-forge",
+  "title": "MohammedAtya/guardrail-forge",
+  "author": "MohammedAtya",
+  "publishedAt": "2026-09-27T20:34:54.000Z",
+  "stars": 3,
+  "score": 4,
+  "description": "Correct Claude once. It stays corrected. A Claude Code skill that turns corrections into tested, tamper-proof hook guardrails.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "ai-safety",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-skills",
+      "developer-tools",
+      "guardrails",
+      "hooks"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-27T20:36:07Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

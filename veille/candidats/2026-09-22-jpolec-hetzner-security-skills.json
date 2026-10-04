@@ -1,0 +1,35 @@
+{
+  "id": "e8fd08b13276b9745a09e01cde267a72eb60cb33",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/jpolec/hetzner-security-skills",
+  "title": "jpolec/hetzner-security-skills",
+  "author": "jpolec",
+  "publishedAt": "2026-09-22T06:05:46.000Z",
+  "stars": 0,
+  "score": 1,
+  "description": "Agentic security auditing for Hetzner Cloud, Linux, containers and databases.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "agentic-ai",
+      "ai-agents",
+      "claude-code",
+      "cloud-security",
+      "codex",
+      "devsecops",
+      "docker",
+      "hetzner",
+      "infrastructure-as-code",
+      "postgres",
+      "security"
+    ],
+    "language": "Python",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-09-22T06:31:03Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-22T07:00:03.613Z",
+  "statut": "nouveau"
+}

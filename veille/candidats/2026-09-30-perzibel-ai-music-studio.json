@@ -1,0 +1,33 @@
+{
+  "id": "77cfce63363c7aef898aeeab91a31b5cc41ea303",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/perzibel/ai-music-studio",
+  "title": "perzibel/ai-music-studio",
+  "author": "perzibel",
+  "publishedAt": "2026-09-30T06:26:55.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Let Claude Code, Codex or any MCP AI produce real music locally: real sampled instruments, real amp captures, AI vocals, mixing & mastering",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ace-step",
+      "ai-music",
+      "claude-code",
+      "mcp",
+      "mcp-server",
+      "music-production",
+      "neural-amp-modeler",
+      "sfz",
+      "text-to-music"
+    ],
+    "language": "Python",
+    "license": "GPL-3.0",
+    "pushed_at": "2026-09-30T06:27:03Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-30T08:58:31.154Z",
+  "statut": "nouveau"
+}

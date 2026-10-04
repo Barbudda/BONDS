@@ -1,0 +1,40 @@
+{
+  "id": "0dd9c614ed3d43f8b16e7ddc3125fcf7e15d7cff",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/ppsdang/ai-workspace",
+  "title": "ppsdang/ai-workspace",
+  "author": "ppsdang",
+  "publishedAt": "2026-09-28T06:03:44.000Z",
+  "stars": 0,
+  "score": 1,
+  "description": "Claude Code plugin: work tickets from Jira, GitHub, Trello or markdown across all your repositories, any stack, with human approval before anything is pushed",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "ai-coding",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-plugin",
+      "code-review",
+      "developer-tools",
+      "github",
+      "gitlab",
+      "jenkins",
+      "jira",
+      "monorepo",
+      "multi-repo",
+      "self-hosted",
+      "trello"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-28T07:00:31Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

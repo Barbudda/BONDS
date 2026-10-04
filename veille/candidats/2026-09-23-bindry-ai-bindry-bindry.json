@@ -1,0 +1,26 @@
+{
+  "id": "8ca7bd9847a8dba54d9a3963b23485e47e78b15e",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://registry.modelcontextprotocol.io/v0/servers/ai.bindry%2Fbindry",
+  "title": "Bindry (ai.bindry/bindry)",
+  "author": "ai.bindry",
+  "publishedAt": "2026-09-22T20:34:30.591Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Reuse your team's AI instructions (Bindings and Stacks) from Bindry in any MCP client.",
+  "raw": {
+    "name": "ai.bindry/bindry",
+    "version": "0.2.2",
+    "repository": null,
+    "websiteUrl": null,
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-22T20:34:30.591525Z"
+  },
+  "collecteLe": "2026-09-23T07:00:04.586Z",
+  "statut": "nouveau"
+}

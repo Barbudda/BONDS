@@ -1,0 +1,38 @@
+{
+  "id": "992e32bc133a2c6fad03409ced83809a2112989b",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/dwalu/measured-agent-skills",
+  "title": "dwalu/measured-agent-skills",
+  "author": "dwalu",
+  "publishedAt": "2026-09-29T07:11:46.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Measured engineering knowledge packaged as portable Agent Skills (SKILL.md) — Postgres, Prisma, CI, containers and proof construction, read by both Claude Code and Gemini CLI from one canonical copy",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "agents",
+      "ai-agents",
+      "claude-code",
+      "coding-agents",
+      "developer-tools",
+      "devops",
+      "docker",
+      "gemini-cli",
+      "github-actions",
+      "llm",
+      "postgresql",
+      "prisma",
+      "testing"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-29T07:22:57Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-29T07:31:02.834Z",
+  "statut": "nouveau"
+}

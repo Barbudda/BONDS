@@ -1,0 +1,33 @@
+{
+  "id": "d6c6d4434cc13d93c84bed7e493f22464a352dde",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/yshameer/executive-presence-framework",
+  "title": "yshameer/executive-presence-framework",
+  "author": "yshameer",
+  "publishedAt": "2026-09-19T14:02:38.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Two Claude Skills for high-stakes workplace communication, built on 12 frameworks (BLUF, Minto, PMI, SCR, A·D·A). One writes the words you need; one drills you until you can.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "ai-prompts",
+      "anthropic",
+      "bluf",
+      "claude-code",
+      "claude-skills",
+      "communication",
+      "executive-presence",
+      "leadership",
+      "minto-pyramid"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-19T14:12:57Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

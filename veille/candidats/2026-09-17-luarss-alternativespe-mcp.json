@@ -1,0 +1,32 @@
+{
+  "id": "e02f193c578560425c4a6bf1f68586ecda58e13a",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/luarss/alternativespe-mcp",
+  "title": "luarss/alternativespe-mcp",
+  "author": "luarss",
+  "publishedAt": "2026-09-17T00:55:51.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "MCP server for the Alternatives Partner API v3 (altdmp.io) — private-market data across Southeast Asia",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "altdmp",
+      "api",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "private-markets",
+      "southeast-asia",
+      "venture-capital"
+    ],
+    "language": "TypeScript",
+    "license": "WTFPL",
+    "pushed_at": "2026-09-17T02:22:08Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-17T09:22:07.774Z",
+  "statut": "nouveau"
+}

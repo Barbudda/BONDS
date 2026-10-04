@@ -1,0 +1,30 @@
+{
+  "id": "e441544b22439453a3e2ddab6fd8cb5d881376c9",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Yuezhiui/uListen",
+  "title": "Yuezhiui/uListen",
+  "author": "Yuezhiui",
+  "publishedAt": "2026-09-29T05:22:07.000Z",
+  "stars": 1,
+  "score": 4,
+  "description": "Universal execution-focus and anti-drift skill (/listen) for OpenAI Codex and Google Antigravity - keeps AI coding and computer-use agents locked on your objective without side quests or scratch-script sprawl.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "antigravity",
+      "codex",
+      "computer-use",
+      "prompt-engineering"
+    ],
+    "language": "PowerShell",
+    "license": "MIT",
+    "pushed_at": "2026-09-29T06:59:22Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-29T07:31:02.834Z",
+  "statut": "nouveau"
+}

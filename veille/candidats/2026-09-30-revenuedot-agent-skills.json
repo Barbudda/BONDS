@@ -1,0 +1,36 @@
+{
+  "id": "1d69dfc0f7148b33702fe8a2feddb8d67b080549",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/revenuedot/agent-skills",
+  "title": "revenuedot/agent-skills",
+  "author": "revenuedot",
+  "publishedAt": "2026-09-30T08:03:42.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent skills for Claude Code, Codex and Cursor: migrate an app from RevenueCat, add in-app purchases and paywalls to iOS, Android, React Native and Flutter, and self-host RevenueDot.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "android",
+      "claude-code",
+      "codex",
+      "cursor",
+      "in-app-purchase",
+      "ios",
+      "paywall",
+      "revenuecat-alternative",
+      "revenuecat-migration",
+      "subscriptions"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-09-30T08:03:47Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-30T08:58:31.154Z",
+  "statut": "nouveau"
+}

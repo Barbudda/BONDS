@@ -1,0 +1,30 @@
+{
+  "id": "a1893826077cfd62ac3b002eb52481b273111d1c",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/ClaudioRojasMon/claude-skills-historia",
+  "title": "ClaudioRojasMon/claude-skills-historia",
+  "author": "ClaudioRojasMon",
+  "publishedAt": "2026-09-19T22:33:31.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Skills para Claude orientadas a investigación histórica: análisis de fuentes, paleografía alemana (Kurrent/Fraktur), referencias bibliográficas, correspondencia con archivos y adaptación divulgativa.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "citas-bibliograficas",
+      "claude-skills",
+      "divulgacion-historica",
+      "historia",
+      "investigacion-historica",
+      "paleografia"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-09-19T22:39:00Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

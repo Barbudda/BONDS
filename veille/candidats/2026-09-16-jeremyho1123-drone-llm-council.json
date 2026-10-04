@@ -1,0 +1,32 @@
+{
+  "id": "13ef6744a3559d078fdd39a3927d186aba8767ed",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/JeremyHo1123/drone-llm-council",
+  "title": "JeremyHo1123/drone-llm-council",
+  "author": "JeremyHo1123",
+  "publishedAt": "2026-09-15T14:32:38.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Claude Code skill for drone & PX4 engineering decisions: five advisors, blind peer review, and a verdict with what to verify first.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "claude-code",
+      "claude-skills",
+      "decision-making",
+      "drone",
+      "llm-council",
+      "px4",
+      "robotics",
+      "uav"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-09-15T14:32:43Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-16T07:00:05.817Z",
+  "statut": "nouveau"
+}

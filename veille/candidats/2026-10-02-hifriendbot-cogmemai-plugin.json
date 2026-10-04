@@ -1,0 +1,29 @@
+{
+  "id": "bea1213d85d64e16bd176c7c8dd4c75a8adcecb8",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/hifriendbot/cogmemai-plugin",
+  "title": "hifriendbot/cogmemai-plugin",
+  "author": "hifriendbot",
+  "publishedAt": "2026-10-01T19:23:30.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "CogmemAi plugin for Claude: a memory that remembers, enforces your rules and reviews the work. Remote MCP server plus skills.",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "ai-memory",
+      "claude-plugin",
+      "cogmemai",
+      "devsecops",
+      "mcp"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-10-01T19:25:40Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-02T07:00:05.032Z",
+  "statut": "nouveau"
+}

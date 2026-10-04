@@ -1,0 +1,20 @@
+{
+  "id": "6a294ba8cc6ff771cc52cd2447c47987453ee3d9",
+  "source": "atom-feeds",
+  "kind": "agent",
+  "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v2026.9.21",
+  "title": "NousResearch/hermes-agent — Hermes Agent v0.21.4 (v2026.9.21)",
+  "author": "teknium1",
+  "publishedAt": "2026-09-21T18:10:55.000Z",
+  "stars": 0,
+  "score": 8,
+  "description": "Hermes Agent v0.21.4 (v2026.9.21) Release Date: September 21, 2026 Patch release. This tag rolls up the ~1,800 PRs merged since v0.21.3 into a stable tagged release for downstream consumers (Docker images, Hermes Cloud, hosted deployments). Full curated notes for this window are deferred to v0.22.0.",
+  "raw": {
+    "repo": "NousResearch/hermes-agent",
+    "feed": "releases",
+    "feedUrl": "https://github.com/NousResearch/hermes-agent/releases.atom",
+    "entryId": "tag:github.com,2008:Repository/1024554267/v2026.9.21"
+  },
+  "collecteLe": "2026-09-22T07:00:03.613Z",
+  "statut": "nouveau"
+}

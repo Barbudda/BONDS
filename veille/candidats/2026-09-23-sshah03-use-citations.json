@@ -1,0 +1,31 @@
+{
+  "id": "f08e9136e204ada240c2baa261f3dc1ec842a0c7",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/sshah03/use-citations",
+  "title": "sshah03/use-citations",
+  "author": "sshah03",
+  "publishedAt": "2026-09-23T05:58:30.000Z",
+  "stars": 1,
+  "score": 4,
+  "description": "A Claude Code skill that answers research questions from source documents and checks every quote against the source.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "citations",
+      "claude-code",
+      "claude-skills",
+      "fact-checking",
+      "legal-tech",
+      "llm",
+      "research"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-23T06:28:28Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-23T07:00:04.586Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "6e63d814bb1ba61690615e7273d30330779fe27a",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/SokolskyNikita/annas-mcp",
+  "title": "SokolskyNikita/annas-mcp",
+  "author": "SokolskyNikita",
+  "publishedAt": "2026-09-29T05:09:37.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "MCP server and CLI for searching and downloading books and articles from Anna's Archive",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "annas-archive",
+      "books",
+      "claude",
+      "cursor",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "scientific-papers"
+    ],
+    "language": "Go",
+    "license": "MIT",
+    "pushed_at": "2026-09-29T06:55:15Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-29T07:31:02.834Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "208777c61d7e138a37c636f757e47153f4e149a8",
+  "source": "hn",
+  "kind": "inconnu",
+  "url": "https://news.ycombinator.com/item?id=49727921",
+  "title": "Ask HN: Has anyone measured how often agents use the skills you ship?",
+  "author": "sohaibtariq",
+  "publishedAt": "2026-09-16T14:50:44.000Z",
+  "stars": 1,
+  "score": 3,
+  "description": "A lot of SaaS and API platforms now publish agent skills. We did too, but I cannot tell how useful they are for real users. We have evals for testing that the skills work under ideal conditions, but I'm interested in runtime behaviour in the wild. For instance: How often did an agent fall back to we",
+  "raw": {
+    "objectID": "49727921",
+    "hnUrl": "https://news.ycombinator.com/item?id=49727921",
+    "points": 1,
+    "num_comments": 2,
+    "query": "agent skills"
+  },
+  "collecteLe": "2026-09-17T09:22:07.774Z",
+  "statut": "nouveau"
+}

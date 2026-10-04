@@ -1,0 +1,29 @@
+{
+  "id": "62fe735556f95d1624206ef2b828a82a4d6c9aba",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/AlonDrilich/72fm-radio-plugin",
+  "title": "AlonDrilich/72fm-radio-plugin",
+  "author": "AlonDrilich",
+  "publishedAt": "2026-10-02T01:56:11.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Claude plugin: find live internet radio stations and get stream URLs (Radio Browser data). Skill + local MCP server. By 72FM.",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "claude-code-plugin",
+      "claude-plugin",
+      "internet-radio",
+      "mcp",
+      "radio-browser"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-02T01:58:05Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-02T07:00:05.032Z",
+  "statut": "nouveau"
+}

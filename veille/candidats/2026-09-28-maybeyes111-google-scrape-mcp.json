@@ -1,0 +1,38 @@
+{
+  "id": "468201b272854858ab1ceb5f4c1d5c4f337cf12f",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/Maybeyes111/google-scrape-mcp",
+  "title": "Maybeyes111/google-scrape-mcp",
+  "author": "Maybeyes111",
+  "publishedAt": "2026-09-27T13:33:56.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "MCP server for Google Search via pure scraping (no API key): HTTP fast path with cookie bootstrap, Camoufox browser fallback, proxy pool, adaptive cooldowns, forensics.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "camoufox",
+      "cli",
+      "curl-cffi",
+      "google",
+      "google-search",
+      "llm",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "no-api-key",
+      "python",
+      "scraper",
+      "web-scraping"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-28T07:04:01Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

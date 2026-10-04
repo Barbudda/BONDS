@@ -1,0 +1,26 @@
+{
+  "id": "317b760dfe8f61f8ef5749318e7118f88beb8aa7",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://www.zrev.ai/mcp",
+  "title": "zRev AI (ai.zrev/zrev)",
+  "author": "ai.zrev",
+  "publishedAt": "2026-09-17T11:07:28.044Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Grade any llms.txt, cold-read a homepage, run a B2B GTM ROI model, get a GTM diligence checklist.",
+  "raw": {
+    "name": "ai.zrev/zrev",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://www.zrev.ai/mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-17T11:07:28.044899Z"
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

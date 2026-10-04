@@ -1,0 +1,29 @@
+{
+  "id": "4607377319a9792916f7719d11c899fe7c2948c1",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Thakay/agent-skills",
+  "title": "Thakay/agent-skills",
+  "author": "Thakay",
+  "publishedAt": "2026-10-02T02:01:22.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Portable agent skills for Codex, Claude Code, and other Agent Skills hosts.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "claude-code",
+      "claude-skills",
+      "codex"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-02T03:48:51Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-02T07:00:05.032Z",
+  "statut": "nouveau"
+}

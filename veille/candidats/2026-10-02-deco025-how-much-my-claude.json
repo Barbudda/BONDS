@@ -1,0 +1,34 @@
+{
+  "id": "022336569dc6fbf64d74af3b8cc3f35770a7fd9f",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/Deco025/how-much-my-claude",
+  "title": "Deco025/how-much-my-claude",
+  "author": "Deco025",
+  "publishedAt": "2026-10-01T10:40:56.000Z",
+  "stars": 1,
+  "score": -2,
+  "description": "What is one Claude / Codex quota window worth, and did it just shrink? Local tool that turns subscription usage into API-equivalent dollars and flags silent quota changes. 把订阅用量折算成 API 美元，监控额度有没有被暗调。",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "anthropic",
+      "claude",
+      "claude-code",
+      "codex",
+      "desktop-app",
+      "llm",
+      "openai",
+      "python",
+      "quota",
+      "usage-tracker"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-02T06:19:44Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-02T07:00:05.032Z",
+  "statut": "nouveau"
+}

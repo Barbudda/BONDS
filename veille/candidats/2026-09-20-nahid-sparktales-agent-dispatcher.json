@@ -1,0 +1,34 @@
+{
+  "id": "53c5565c32877cf71ffbea52724e8eebe2c1db29",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/nahid-sparktales/agent-dispatcher",
+  "title": "nahid-sparktales/agent-dispatcher",
+  "author": "nahid-sparktales",
+  "publishedAt": "2026-09-19T02:47:37.000Z",
+  "stars": 25,
+  "score": 7,
+  "description": "Capability-aware Claude Code dispatcher with 27 specialist roles, composable skills, MCP/tool routing, verification workflows, and direct role commands",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "automation",
+      "claude-code",
+      "code-review",
+      "developer-tools",
+      "mcp",
+      "multi-agent",
+      "prompt-engineering",
+      "testing"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-20T06:02:55Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

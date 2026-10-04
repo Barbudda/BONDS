@@ -1,0 +1,32 @@
+{
+  "id": "1fd581f3df81947e02847db34e20d9ca4cfad37a",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/PerryLink/laya-mcp",
+  "title": "PerryLink/laya-mcp",
+  "author": "PerryLink",
+  "publishedAt": "2026-09-21T12:09:37.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "MCP server for Laya typed decisions (noul / choice / score): warm model sidecar, token-budget preflight, persisted calibration, honest confidence.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "calibration",
+      "claude-code",
+      "codex",
+      "decision-model",
+      "laya",
+      "mcp",
+      "mcp-server",
+      "system-one"
+    ],
+    "language": "Python",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-09-22T04:32:49Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-22T07:00:03.613Z",
+  "statut": "nouveau"
+}

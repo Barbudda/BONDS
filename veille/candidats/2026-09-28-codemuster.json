@@ -1,0 +1,34 @@
+{
+  "id": "628ddf10bbb668ee7274a89cfd6926999679e361",
+  "source": "npm",
+  "kind": "skill",
+  "url": "https://www.npmjs.com/package/codemuster",
+  "title": "codemuster",
+  "author": "GitHub Actions",
+  "publishedAt": "2026-09-27T18:32:12.040Z",
+  "stars": 0,
+  "score": 4,
+  "description": "CodeMuster: full-coverage codebase audits with a coverage number, driven by your coding agent through one skill.",
+  "raw": {
+    "version": "0.3.7",
+    "repository": "https://github.com/TSCarterJr/CodeMuster",
+    "homepage": "https://github.com/TSCarterJr/CodeMuster",
+    "license": "SEE LICENSE IN LICENSE",
+    "keywords": [
+      "code-audit",
+      "code-review",
+      "security",
+      "coverage",
+      "ai",
+      "agent-skill",
+      "claude-code",
+      "codex",
+      "gemini-cli",
+      "opencode"
+    ],
+    "downloadsWeekly": 959,
+    "keyword": "agent-skill"
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

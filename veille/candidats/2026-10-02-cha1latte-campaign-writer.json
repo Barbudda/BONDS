@@ -1,0 +1,38 @@
+{
+  "id": "90fba318a001c77846ea8c70d5c93aedc5b95ad6",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/cha1latte/campaign-writer",
+  "title": "cha1latte/campaign-writer",
+  "author": "cha1latte",
+  "publishedAt": "2026-10-01T22:41:01.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Tell your AI what adventure you want, get the whole book: GM PDF, maps (GM/player/VTT), handouts, pregens, balanced fights. Teach mode turns any subject into a quest. D&D 5e, Pathfinder 2e, Call of Cthulhu.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "adventure-generator",
+      "ai-gm",
+      "call-of-cthulhu",
+      "claude-code",
+      "claude-skills",
+      "dnd",
+      "dnd5e",
+      "educational-games",
+      "foundry-vtt",
+      "game-master",
+      "owlbear-rodeo",
+      "pathfinder2e",
+      "roll20",
+      "ttrpg"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-01T22:41:55Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-02T07:00:05.032Z",
+  "statut": "nouveau"
+}

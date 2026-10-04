@@ -1,0 +1,33 @@
+{
+  "id": "c599d5e6c47523dc0e1ad4d0b7427a1ce97cb505",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/nathanpitman/WordPress-to-Astro-migration-skill",
+  "title": "nathanpitman/WordPress-to-Astro-migration-skill",
+  "author": "nathanpitman",
+  "publishedAt": "2026-10-03T16:33:45.000Z",
+  "stars": 1,
+  "score": 5,
+  "description": "Claude Code skill: crawl a live WordPress site and rebuild it in Astro with SEO-identical markup.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "astro",
+      "claude-code",
+      "claude-skills",
+      "payload-cms",
+      "seo",
+      "site-migration",
+      "wordpress",
+      "wordpress-migration"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-03T19:42:07Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-04T07:00:05.128Z",
+  "statut": "nouveau"
+}

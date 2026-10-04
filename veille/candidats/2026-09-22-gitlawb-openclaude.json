@@ -1,0 +1,32 @@
+{
+  "id": "7b3e773ac45a36a54822ec674b3b554f5c0d123f",
+  "source": "npm",
+  "kind": "skill",
+  "url": "https://www.npmjs.com/package/@gitlawb/openclaude",
+  "title": "@gitlawb/openclaude",
+  "author": "GitHub Actions",
+  "publishedAt": "2026-09-22T04:19:58.214Z",
+  "stars": 0,
+  "score": 3,
+  "description": "OpenClaude opens coding-agent workflows to any LLM — OpenAI, Gemini, DeepSeek, Ollama, and 200+ models",
+  "raw": {
+    "version": "0.31.0",
+    "repository": "https://github.com/Gitlawb/openclaude",
+    "homepage": "https://github.com/Gitlawb/openclaude#readme",
+    "license": "SEE LICENSE FILE",
+    "keywords": [
+      "claude-code",
+      "openai",
+      "llm",
+      "cli",
+      "agent",
+      "deepseek",
+      "ollama",
+      "gemini"
+    ],
+    "downloadsWeekly": 11026,
+    "keyword": "claude-code"
+  },
+  "collecteLe": "2026-09-22T07:00:03.613Z",
+  "statut": "nouveau"
+}

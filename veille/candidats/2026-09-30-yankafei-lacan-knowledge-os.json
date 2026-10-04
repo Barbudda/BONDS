@@ -1,0 +1,40 @@
+{
+  "id": "53b9780e928776c283732f0fbe46db8711f51452",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/YanKaFei/Lacan-Knowledge-OS",
+  "title": "YanKaFei/Lacan-Knowledge-OS",
+  "author": "YanKaFei",
+  "publishedAt": "2026-09-30T01:19:18.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Corpus-grounded research environment for Lacanian psychoanalysis: frozen scholarly core (39 hash-pinned components), evidence-carrying answers with provenance, MCP surface (10 tools), Obsidian bridge. Engine ships no source text — the reference corpus is a separate public repository, research use only.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "corpus",
+      "deepseek",
+      "deepseek-harness",
+      "dsh-plugin",
+      "evidence",
+      "frozen-core",
+      "i18n",
+      "knowledge-os",
+      "lacan",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "obsidian",
+      "psychoanalysis",
+      "python",
+      "research-tool"
+    ],
+    "language": "Python",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-09-30T08:18:24Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-30T08:58:31.154Z",
+  "statut": "nouveau"
+}

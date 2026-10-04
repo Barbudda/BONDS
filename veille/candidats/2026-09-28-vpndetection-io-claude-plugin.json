@@ -1,0 +1,38 @@
+{
+  "id": "d4d5b4d6d295148b724b041adc1271bffbec0a86",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/vpndetection-io/claude-plugin",
+  "title": "vpndetection-io/claude-plugin",
+  "author": "vpndetection-io",
+  "publishedAt": "2026-09-26T09:39:23.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Official VPNDetection plugin for Claude.",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "ai-agents",
+      "anthropic",
+      "claude",
+      "claude-code",
+      "claude-plugin",
+      "fraud-prevention",
+      "ip-intelligence",
+      "mcp",
+      "model-context-protocol",
+      "proxy-detection",
+      "tor",
+      "vpn",
+      "vpn-detection",
+      "vpndetection"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-09-27T10:16:53Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

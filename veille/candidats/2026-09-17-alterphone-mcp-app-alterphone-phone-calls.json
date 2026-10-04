@@ -1,0 +1,26 @@
+{
+  "id": "f1b511ffa68362a03255d9e378cc28f91fe493f1",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/marius-bardan/alterphone-mcp",
+  "title": "AlterPhone MCP (app.alterphone/phone-calls)",
+  "author": "app.alterphone",
+  "publishedAt": "2026-09-16T14:32:16.341Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Place real phone calls and hold spoken conversations on a user's behalf, billed per minute.",
+  "raw": {
+    "name": "app.alterphone/phone-calls",
+    "version": "1.0.1",
+    "repository": "https://github.com/marius-bardan/alterphone-mcp",
+    "websiteUrl": "https://alterphone.app/llms.txt",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-16T14:32:16.341697Z"
+  },
+  "collecteLe": "2026-09-17T09:22:07.774Z",
+  "statut": "nouveau"
+}

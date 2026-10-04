@@ -1,0 +1,37 @@
+{
+  "id": "10af671969b2e24c899daca3837cea637ee75e90",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/MJorgin/preflight-decks",
+  "title": "MJorgin/preflight-decks",
+  "author": "MJorgin",
+  "publishedAt": "2026-09-17T03:47:18.000Z",
+  "stars": 1,
+  "score": 5,
+  "description": "Agent skill for HTML presentations: pick from three real design directions, then one single-file deck verified on projector and phone.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-skills",
+      "claude-code",
+      "claude-skill",
+      "claude-skills",
+      "codex",
+      "design-review",
+      "html-deck",
+      "html-presentations",
+      "pitch-deck",
+      "playwright",
+      "presentations",
+      "slides"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-17T09:08:19Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-17T09:22:07.774Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "8027de09ce69dcc44af841aa2d6f81ffbbbff76e",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/alphaparkinc/genpark-personal-agent-unified-autonomous-copilot-skill",
+  "title": "alphaparkinc/genpark-personal-agent-unified-autonomous-copilot-skill",
+  "author": "alphaparkinc",
+  "publishedAt": "2026-09-29T01:53:26.000Z",
+  "stars": 7,
+  "score": 4,
+  "description": "Master cognitive personal copilot integrating Today AI (agenda), Manus (autonomous sandbox), Cue (ambient cues), Instinct (fast reflex), and Muse (episodic memory).",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "agent-skills",
+      "ai-agent",
+      "autonomous-agent",
+      "manus-ai",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "personal-agent",
+      "today-ai",
+      "zero-dependency"
+    ],
+    "language": "Python",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-09-29T01:53:50Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-29T07:31:02.834Z",
+  "statut": "nouveau"
+}

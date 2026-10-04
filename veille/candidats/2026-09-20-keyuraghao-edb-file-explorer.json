@@ -1,0 +1,39 @@
+{
+  "id": "4d39e09c050b1bc2de976dabf9e0bdcbce3155e7",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/keyuraghao/EDB_FILE_EXPLORER",
+  "title": "keyuraghao/EDB_FILE_EXPLORER",
+  "author": "keyuraghao",
+  "publishedAt": "2026-09-20T04:33:48.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Cross-platform GUI, CLI and MCP server for Microsoft ESE databases (ntds.dit, SRUDB.dat, Exchange .edb, WebCacheV01.dat, Windows.edb) - digital forensics tool with multi-format extract and reporting",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "dfir",
+      "edb",
+      "ese",
+      "esedb",
+      "exchange",
+      "forensics",
+      "incident-response",
+      "mcp",
+      "mcp-server",
+      "ntds",
+      "pyside6",
+      "python",
+      "srum",
+      "webcache",
+      "windows-forensics"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-20T06:30:14Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

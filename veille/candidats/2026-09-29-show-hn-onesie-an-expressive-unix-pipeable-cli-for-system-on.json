@@ -1,0 +1,21 @@
+{
+  "id": "2cff5bb5b5899b1444142dd890be99a5441e824e",
+  "source": "hn",
+  "kind": "inconnu",
+  "url": "https://github.com/frodi-karlsson/onesie",
+  "title": "Show HN: onesie – An expressive Unix-pipeable CLI for System One models like Jev",
+  "author": "frodikarlsson",
+  "publishedAt": "2026-09-28T11:37:25.000Z",
+  "stars": 3,
+  "score": -2,
+  "description": "onesie is a Unix-style CLI for using System One models in shell pipelines, scripts, and agentic workflows: https:&#x2F;&#x2F;github.com&#x2F;frodi-karlsson&#x2F;onesie echo 'EVERYTHING IS DOWN, CALL ME NOW' | onesie 'does this convey urgency' -r # 0.99 It provides caching, batching, deduplication, u",
+  "raw": {
+    "objectID": "49876472",
+    "hnUrl": "https://news.ycombinator.com/item?id=49876472",
+    "points": 3,
+    "num_comments": 0,
+    "query": "mcp server"
+  },
+  "collecteLe": "2026-09-29T07:31:02.834Z",
+  "statut": "nouveau"
+}

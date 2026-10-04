@@ -1,0 +1,39 @@
+{
+  "id": "35228ad9bd7da49098141784e5f4e36bf2aa8cbf",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/minhnd410/computer-control",
+  "title": "minhnd410/computer-control",
+  "author": "minhnd410",
+  "publishedAt": "2026-09-18T05:49:25.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Cross-platform desktop and mobile-simulator automation in C++20 — macOS, Windows, Linux, iOS simulators and Android emulators. Native library, stable C ABI, CLI and MCP server.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "accessibility",
+      "android-emulator",
+      "automation",
+      "computer-use",
+      "cpp",
+      "cpp20",
+      "gui-automation",
+      "ios-simulator",
+      "linux",
+      "macos",
+      "mcp",
+      "mcp-server",
+      "multi-touch",
+      "screenshot",
+      "windows"
+    ],
+    "language": "C++",
+    "license": "MIT",
+    "pushed_at": "2026-09-20T07:41:36Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

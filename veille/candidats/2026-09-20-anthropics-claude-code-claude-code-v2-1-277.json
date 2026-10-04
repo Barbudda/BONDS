@@ -1,0 +1,20 @@
+{
+  "id": "2e32a5a9d6feffb76c90904debe93e61978142c0",
+  "source": "atom-feeds",
+  "kind": "cli",
+  "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.277",
+  "title": "anthropics/claude-code — Claude Code v2.1.277",
+  "author": null,
+  "publishedAt": "2026-09-18T18:06:17.000Z",
+  "stars": 0,
+  "score": 8,
+  "description": "• Added AGENTS.md support: in a project with no CLAUDE.md, Claude Code reads AGENTS.md instead; change it under \"Project instructions\" in /config (not yet on Bedrock, Vertex or Foundry) • Added CLAUDE_GATEWAY_PROXY_IS_EGRESS_BOUNDARY=1 for Claude apps gateways whose only egress is a forward proxy: e",
+  "raw": {
+    "repo": "anthropics/claude-code",
+    "feed": "changelog",
+    "feedUrl": "https://raw.githubusercontent.com/anthropics/claude-code/main/feed.xml",
+    "entryId": "https://github.com/anthropics/claude-code/releases/tag/v2.1.277"
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

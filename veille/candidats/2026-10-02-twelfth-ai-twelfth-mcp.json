@@ -1,0 +1,34 @@
+{
+  "id": "65e464209dc9fe759ecfb3d60726ed453fca8428",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/twelfth-ai/twelfth-mcp",
+  "title": "twelfth-ai/twelfth-mcp",
+  "author": "twelfth-ai",
+  "publishedAt": "2026-10-02T06:47:13.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Connect Cursor, Claude and other AI assistants to your Twelfth retail workspace over MCP (hosted, read-only, OAuth).",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "category-management",
+      "claude-code-plugin",
+      "cursor-plugin",
+      "ecommerce",
+      "inventory",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "pricing",
+      "retail"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-02T07:00:50Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-02T07:00:05.032Z",
+  "statut": "nouveau"
+}

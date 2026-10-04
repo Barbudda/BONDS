@@ -1,0 +1,20 @@
+{
+  "id": "4266a3c5d7291873591168e8e615b92a69b4c9b4",
+  "source": "atom-feeds",
+  "kind": "plugin",
+  "url": "https://github.com/anthropics/claude-plugins-official/commit/6436c5a81d2b163fe5a1c971b96f211d910bd75a",
+  "title": "anthropics/claude-plugins-official — code-modernization: safer, more general version uplifts",
+  "author": "morganl-ant",
+  "publishedAt": "2026-09-25T04:10:47.000Z",
+  "stars": 0,
+  "score": 6,
+  "description": "code-modernization: safer, more general version uplifts Found by reading the commands as an engineer with a large Java 8 system: - The baseline suite was run \"on legacy/<system>\", which writes build output into the source. It now runs on a scratch copy, its result files or log are kept under a",
+  "raw": {
+    "repo": "anthropics/claude-plugins-official",
+    "feed": "commits",
+    "feedUrl": "https://github.com/anthropics/claude-plugins-official/commits.atom",
+    "entryId": "tag:github.com,2008:Grit::Commit/6436c5a81d2b163fe5a1c971b96f211d910bd75a"
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

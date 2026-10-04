@@ -1,0 +1,35 @@
+{
+  "id": "9115a5b96b91c36916c482dba651c2ce834197e2",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/Alpha-Park/genpark-matrix4x4-perspective-projection-pipeline-skill",
+  "title": "Alpha-Park/genpark-matrix4x4-perspective-projection-pipeline-skill",
+  "author": "Alpha-Park",
+  "publishedAt": "2026-09-28T05:07:46.000Z",
+  "stars": 7,
+  "score": 3,
+  "description": "Homogeneous 4x4 matrix transformation pipeline with symmetrical perspective frustum projection and clipping.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "3d-transforms",
+      "4x4-matrix",
+      "agent-skills",
+      "graphics-pipeline",
+      "homogeneous-coordinates",
+      "mcp-server",
+      "model-context-protocol",
+      "perspective-projection",
+      "projection-matrix",
+      "python",
+      "view-frustum"
+    ],
+    "language": "Python",
+    "license": null,
+    "pushed_at": "2026-09-28T05:08:09Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "a6f146b0a9fc38c32d00027a155274db71620d48",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://jasonlovell.ai/agents",
+  "title": "Jason Lovell (ai.jasonlovell/site)",
+  "author": "ai.jasonlovell",
+  "publishedAt": "2026-09-28T20:01:41.655Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Read-only tools for Jason Lovell's AI research: studies, builds, releases, search and contact.",
+  "raw": {
+    "name": "ai.jasonlovell/site",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://jasonlovell.ai/agents",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-28T20:01:41.655919Z"
+  },
+  "collecteLe": "2026-09-29T07:31:02.834Z",
+  "statut": "nouveau"
+}

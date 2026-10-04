@@ -1,0 +1,26 @@
+{
+  "id": "2d3be05381ffad2d3a12c3be59d5aaa9f622e62c",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://meeting.ai/mcp",
+  "title": "Meeting.ai (ai.meeting/memo-mcp)",
+  "author": "ai.meeting",
+  "publishedAt": "2026-09-30T10:10:16.508Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Let AI assistants record meetings and work with notes, transcripts, contacts, and Drive.",
+  "raw": {
+    "name": "ai.meeting/memo-mcp",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://meeting.ai/mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-30T10:10:16.508195Z"
+  },
+  "collecteLe": "2026-10-02T07:00:05.032Z",
+  "statut": "nouveau"
+}

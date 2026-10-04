@@ -1,0 +1,41 @@
+{
+  "id": "7d63da4bd9f45184e4c7803c33bb061bd19509f5",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/nexibeo/jev-organize",
+  "title": "nexibeo/jev-organize",
+  "author": "nexibeo",
+  "publishedAt": "2026-09-19T15:43:36.000Z",
+  "stars": 1,
+  "score": 5,
+  "description": "Throw in a pile of company files and get them classified and organized by department, type, sensitivity, date, counterparty and PII, with an index for AI agents. Powered by TypeSafe's Jev on OpenRouter (17¢ per 1,000 files). Zero-dependency Node CLI + Claude skill + Codex agent.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "claude-skills",
+      "codex-skill",
+      "codex-skills",
+      "data-classification",
+      "document-classification",
+      "document-management",
+      "document-management-system",
+      "document-manager",
+      "document-organizer",
+      "document-processing",
+      "file-organiser",
+      "file-organization",
+      "file-organizer",
+      "jev",
+      "jev-ai",
+      "mcp",
+      "typesafe"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-19T16:17:03Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

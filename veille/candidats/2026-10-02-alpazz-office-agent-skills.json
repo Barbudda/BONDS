@@ -1,0 +1,38 @@
+{
+  "id": "5fabf0e80bcb665cafdef4eb06504d4eb1792212",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/AlpaZZ/office-agent-skills",
+  "title": "AlpaZZ/office-agent-skills",
+  "author": "AlpaZZ",
+  "publishedAt": "2026-10-02T02:36:47.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agentic skills for Word (.docx), PowerPoint (.pptx), Excel (.xlsx), and reference verification. Features LaTeX math to Word equations, live Zotero field codes, and CrossRef/arXiv anti-hallucination checks.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "antygravity",
+      "claude-code",
+      "claude-skills",
+      "codex",
+      "docx",
+      "microsoft-office",
+      "office-documents",
+      "pandoc",
+      "pptx",
+      "python-docx",
+      "skills",
+      "word",
+      "xlsx"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-02T06:45:34Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-02T07:00:05.032Z",
+  "statut": "nouveau"
+}

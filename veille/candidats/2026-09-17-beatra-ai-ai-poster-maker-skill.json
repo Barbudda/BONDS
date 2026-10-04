@@ -1,0 +1,39 @@
+{
+  "id": "70a7738ec7ec496b6cd7046de3402613f2c4072c",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/beatra-ai/ai-poster-maker-skill",
+  "title": "beatra-ai/ai-poster-maker-skill",
+  "author": "beatra-ai",
+  "publishedAt": "2026-09-17T02:13:33.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "AI poster maker agent skill for Claude Code, Codex & OpenClaw: turn an event brief, a product photo, or brand references into event posters, promo banners, flyers, and social media graphics with clear hierarchy and text-safe space. AI海报设计 · 活动海报 · 宣传banner",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-poster-maker",
+      "banner-design",
+      "claude-code",
+      "claude-skills",
+      "codex",
+      "flyer-maker",
+      "graphic-design",
+      "image-generation",
+      "openclaw",
+      "poster-design",
+      "poster-generator",
+      "skill-md",
+      "social-media-graphics",
+      "text-to-image"
+    ],
+    "language": "Python",
+    "license": "MIT-0",
+    "pushed_at": "2026-09-17T08:52:46Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-17T09:22:07.774Z",
+  "statut": "nouveau"
+}

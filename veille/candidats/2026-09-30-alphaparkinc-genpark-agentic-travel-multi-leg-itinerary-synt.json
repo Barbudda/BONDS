@@ -1,0 +1,34 @@
+{
+  "id": "65f7484b906c54d668842fd4fae5cbe1af539c4e",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/alphaparkinc/genpark-agentic-travel-multi-leg-itinerary-synthesizer-skill",
+  "title": "alphaparkinc/genpark-agentic-travel-multi-leg-itinerary-synthesizer-skill",
+  "author": "alphaparkinc",
+  "publishedAt": "2026-09-30T03:48:26.000Z",
+  "stars": 7,
+  "score": 3,
+  "description": "Universal Agentic Travel & Multi-Leg Hospitality Itinerary Synthesizer (inspired by Meta Muse, Expedia, Booking). Translates natural language vacation and business travel goals into multi-leg flight segments, lodging selection, layover time buffers, baggage fee optimization, and consolidated reservation manifests.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "agentic-commerce",
+      "autonomous-agent",
+      "developer-tools",
+      "enterprise-ai",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "personal-agent",
+      "work-agent",
+      "zero-dependency"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-30T03:48:46Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-30T08:58:31.154Z",
+  "statut": "nouveau"
+}

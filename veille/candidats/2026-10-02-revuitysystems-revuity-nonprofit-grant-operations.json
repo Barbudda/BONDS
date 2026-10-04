@@ -1,0 +1,31 @@
+{
+  "id": "1f87b58c229f2df0156a4e8e0e548d79edc15543",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/revuitysystems/revuity-nonprofit-grant-operations",
+  "title": "revuitysystems/revuity-nonprofit-grant-operations",
+  "author": "revuitysystems",
+  "publishedAt": "2026-10-02T00:05:33.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Free Claude workflow plugin by Revuity Systems for managing grant operations from opportunity review through reporting and renewal.",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "claude",
+      "claude-plugin",
+      "grants",
+      "nonprofit",
+      "operations",
+      "revuity",
+      "workflow"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-02T03:40:21Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-02T07:00:05.032Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "0f3525ab7e928716f7ad3a3653e9cfc3da0b2b05",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/rocketlist-ai/startup-jobs",
+  "title": "RocketList (ai.rocketlist/rocketlist)",
+  "author": "ai.rocketlist",
+  "publishedAt": "2026-09-21T03:23:19.682Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Search current startup jobs and hiring companies through RocketList's public read-only data.",
+  "raw": {
+    "name": "ai.rocketlist/rocketlist",
+    "version": "1.0.0",
+    "repository": "https://github.com/rocketlist-ai/startup-jobs",
+    "websiteUrl": "https://rocketlist.ai/open-data",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-21T03:23:19.682198Z"
+  },
+  "collecteLe": "2026-09-22T07:00:03.613Z",
+  "statut": "nouveau"
+}

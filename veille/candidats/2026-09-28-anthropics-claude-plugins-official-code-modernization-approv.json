@@ -1,0 +1,20 @@
+{
+  "id": "4381550d3a49535111ce8f6b4378b99ff398e1af",
+  "source": "atom-feeds",
+  "kind": "plugin",
+  "url": "https://github.com/anthropics/claude-plugins-official/commit/d3a40f72165764888f9a57a3e93db86e88f8e063",
+  "title": "anthropics/claude-plugins-official — code-modernization: approve a difference once per input",
+  "author": "morganl-ant",
+  "publishedAt": "2026-09-25T04:27:42.000Z",
+  "stars": 0,
+  "score": 6,
+  "description": "code-modernization: approve a difference once per input An independent check of a rewritten batch job found differences on two new inputs of one family (a blank numeric field the rewrite rejects on purpose and the old program reads as zero). Each input has several output files, so accepting the dev",
+  "raw": {
+    "repo": "anthropics/claude-plugins-official",
+    "feed": "commits",
+    "feedUrl": "https://github.com/anthropics/claude-plugins-official/commits.atom",
+    "entryId": "tag:github.com,2008:Grit::Commit/d3a40f72165764888f9a57a3e93db86e88f8e063"
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

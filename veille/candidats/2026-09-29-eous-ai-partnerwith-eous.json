@@ -1,0 +1,26 @@
+{
+  "id": "8b1cd08c33dfcef77ee61d3753db008434ed4200",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://registry.modelcontextprotocol.io/v0/servers/ai.partnerwith%2Feous",
+  "title": "Eous (ai.partnerwith/eous)",
+  "author": "ai.partnerwith",
+  "publishedAt": "2026-09-25T12:26:44.492Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Checks a claim at its primary source and grades it. A person reviews every answer.",
+  "raw": {
+    "name": "ai.partnerwith/eous",
+    "version": "0.2.0",
+    "repository": null,
+    "websiteUrl": null,
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-25T12:26:44.492063Z"
+  },
+  "collecteLe": "2026-09-29T07:31:02.834Z",
+  "statut": "nouveau"
+}

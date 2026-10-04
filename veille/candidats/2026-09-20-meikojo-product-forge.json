@@ -1,0 +1,36 @@
+{
+  "id": "90d2f297deeb2b95aaf14358716a9f0eec3de33a",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/meikojo/product-forge",
+  "title": "meikojo/product-forge",
+  "author": "meikojo",
+  "publishedAt": "2026-09-18T20:54:44.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "A gated 8-phase build methodology for AI coding agents — intake, architecture, vertical-slice build, hardening, a read-only security audit in a separate session, and ship. For web apps, marketing sites, mobile apps, and games. MIT licensed.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "claude",
+      "claude-code",
+      "codex",
+      "cursor",
+      "developer-tools",
+      "devsecops",
+      "mcp",
+      "sdlc",
+      "security",
+      "software-architecture"
+    ],
+    "language": "Shell",
+    "license": "MIT",
+    "pushed_at": "2026-09-20T07:48:51Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

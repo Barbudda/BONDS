@@ -1,0 +1,34 @@
+{
+  "id": "d74368c13f1db1b2ea1c9c198f708c2ceeb2eced",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/xAmirHamza77/ClaudeSwitch",
+  "title": "xAmirHamza77/ClaudeSwitch",
+  "author": "xAmirHamza77",
+  "publishedAt": "2026-09-24T08:10:44.000Z",
+  "stars": 1,
+  "score": 2,
+  "description": "Native macOS utility for Claude Desktop 3P inference. Features HTTP/1.1 persistent keep-alive proxy, wire-model rewriting, lowercase UUID fix, and one-click profile switching.",
+  "raw": {
+    "topic": "claude-code-skills",
+    "topics": [
+      "claude",
+      "claude-ai",
+      "claude-api",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-code-skill",
+      "claude-code-skills",
+      "claude-desktop",
+      "claude-plugin",
+      "claude-skills"
+    ],
+    "language": "Swift",
+    "license": "MIT",
+    "pushed_at": "2026-09-24T22:01:06Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

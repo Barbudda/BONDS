@@ -1,0 +1,32 @@
+{
+  "id": "bb07e94294e2001f4dc548eae82ea24a9dab40b2",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/KERNlang/nero-spec",
+  "title": "KERNlang/nero-spec",
+  "author": "KERNlang",
+  "publishedAt": "2026-09-30T06:44:12.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Short specs for AI coding agents: a critic attacks the spec before you build. Plain markdown /spec skill for Claude Code, Codex and more.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "claude-code",
+      "code-review",
+      "codex",
+      "developer-tools",
+      "llm",
+      "spec-driven-development"
+    ],
+    "language": "Shell",
+    "license": "MIT",
+    "pushed_at": "2026-09-30T08:14:28Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-30T08:58:31.154Z",
+  "statut": "nouveau"
+}

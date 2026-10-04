@@ -1,0 +1,39 @@
+{
+  "id": "0d33cfa943dbf50dc3c9e0452fb86a658f777d36",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/golearnalanguage/DBabel",
+  "title": "golearnalanguage/DBabel",
+  "author": "golearnalanguage",
+  "publishedAt": "2026-09-23T03:09:12.000Z",
+  "stars": 1,
+  "score": 2,
+  "description": "DBabel helps translators, technical writers, and database teams use the right term for the right product, version, and context.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agent",
+      "database",
+      "database-documentation",
+      "i18n",
+      "l10n",
+      "localization",
+      "machine-translation",
+      "sql",
+      "technical-translation",
+      "technical-writing",
+      "terminology",
+      "terminology-management",
+      "translation",
+      "translation-tool"
+    ],
+    "language": "Python",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-09-23T05:31:10Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-23T07:00:04.586Z",
+  "statut": "nouveau"
+}

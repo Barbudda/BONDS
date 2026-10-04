@@ -1,0 +1,42 @@
+{
+  "id": "e48c6fb183c84254639534c3888bc897696048c1",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/prodBirdy/painpoints",
+  "title": "prodBirdy/painpoints",
+  "author": "prodBirdy",
+  "publishedAt": "2026-09-17T08:31:20.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Find the architectural pain points in any codebase. Scores every file on layering, complexity, data access, failure handling, UI cost and trust-boundary risk against Google, Amazon and OWASP guidance. Ranked JSON for AI coding agents, an MCP server, a native viewer. Rust.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "architecture",
+      "claude-code",
+      "cli",
+      "code-quality",
+      "code-review",
+      "codebase-analysis",
+      "coding-agents",
+      "cursor",
+      "developer-tools",
+      "llm",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "refactoring",
+      "rust",
+      "static-analysis",
+      "technical-debt"
+    ],
+    "language": "Rust",
+    "license": "MIT",
+    "pushed_at": "2026-09-17T09:15:19Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-17T09:22:07.774Z",
+  "statut": "nouveau"
+}

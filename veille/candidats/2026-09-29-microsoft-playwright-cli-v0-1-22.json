@@ -1,0 +1,20 @@
+{
+  "id": "12f2077885c7b4d68bc16725de130d537f4421ee",
+  "source": "atom-feeds",
+  "kind": "cli",
+  "url": "https://github.com/microsoft/playwright-cli/releases/tag/v0.1.22",
+  "title": "microsoft/playwright-cli — v0.1.22",
+  "author": "yury-s",
+  "publishedAt": "2026-09-28T23:23:13.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Bug Fixes run-code scripts can use timers, fetch, URL, Buffer, crypto, AbortController and TextEncoder/TextDecoder; require and process stay unavailable (#471). (microsoft/playwright#42975) find --filename=results.md saves matches to a file when a query produces too many of them (microsoft/playwrigh",
+  "raw": {
+    "repo": "microsoft/playwright-cli",
+    "feed": "releases",
+    "feedUrl": "https://github.com/microsoft/playwright-cli/releases.atom",
+    "entryId": "tag:github.com,2008:Repository/273562379/v0.1.22"
+  },
+  "collecteLe": "2026-09-29T07:31:02.834Z",
+  "statut": "nouveau"
+}

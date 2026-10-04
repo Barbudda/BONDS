@@ -1,0 +1,40 @@
+{
+  "id": "ae80b9aa1a3688e6413170c13b0f83771d151811",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/ashlrai/lexicon",
+  "title": "ashlrai/lexicon",
+  "author": "ashlrai",
+  "publishedAt": "2026-09-19T07:20:15.000Z",
+  "stars": 1,
+  "score": 3,
+  "description": "A personal lexicon for voice-to-agents. One YAML file of the words speech-to-text gets wrong, applied everywhere your voice lands: MCP, Claude Code, the browser, macOS.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "accessibility",
+      "ai-agents",
+      "browser-extension",
+      "claude",
+      "claude-code",
+      "cli",
+      "dictation",
+      "macos",
+      "mcp",
+      "model-context-protocol",
+      "speech-to-text",
+      "swift",
+      "typescript",
+      "vocabulary",
+      "voice",
+      "whisper"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-20T07:37:16Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

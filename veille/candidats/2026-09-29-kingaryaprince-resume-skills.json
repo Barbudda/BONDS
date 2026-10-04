@@ -1,0 +1,30 @@
+{
+  "id": "4f9fd0b07779cd217d2740bef02d59be25298b7a",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/kingaryaprince/resume-skills",
+  "title": "kingaryaprince/resume-skills",
+  "author": "kingaryaprince",
+  "publishedAt": "2026-09-29T00:31:21.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Evidence-first fork of ResumeSkills: AI agent skills for resumes and job applications that never invent metrics, with rules audited against graded hiring research.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ats",
+      "claude-code",
+      "claude-skills",
+      "job-search",
+      "resume"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-29T00:31:25Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-29T07:31:02.834Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "76f1343a403a5e667e48fa54c4c0d4235a8b5d52",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/mutlumehmet/agent-skills",
+  "title": "mutlumehmet/agent-skills",
+  "author": "mutlumehmet",
+  "publishedAt": "2026-09-30T02:05:03.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent Skills I use every day with Claude, cleaned up so they work on anyone's machine.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "claude",
+      "claude-code",
+      "claude-skills"
+    ],
+    "language": "Shell",
+    "license": "MIT",
+    "pushed_at": "2026-09-30T04:02:49Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-30T08:58:31.154Z",
+  "statut": "nouveau"
+}

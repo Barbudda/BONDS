@@ -1,0 +1,38 @@
+{
+  "id": "9c25c5056f2bade13146821c549d94ddf1926c8a",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/ChadPapineau/yahoo-fantasy-football-mcp",
+  "title": "ChadPapineau/yahoo-fantasy-football-mcp",
+  "author": "ChadPapineau",
+  "publishedAt": "2026-09-30T01:02:21.000Z",
+  "stars": 0,
+  "score": 1,
+  "description": "MCP server for Yahoo Fantasy Football: format-aware, deeply reasoned roster, waiver, trade and start/sit recommendations grounded in your league's real scoring, cross-referenced with NFL usage, injury, betting and news context. Ships with expert Skills. Node/TypeScript.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agent",
+      "claude",
+      "claude-code",
+      "fantasy-football",
+      "fantasy-sports",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "nfl",
+      "nfl-analytics",
+      "nodejs",
+      "typescript",
+      "yahoo-fantasy",
+      "yahoo-fantasy-sports"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-30T06:43:17Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-30T08:58:31.154Z",
+  "statut": "nouveau"
+}

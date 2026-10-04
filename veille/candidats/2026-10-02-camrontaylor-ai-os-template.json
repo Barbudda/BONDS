@@ -1,0 +1,28 @@
+{
+  "id": "0eadfdf913f70fe463e23dd3462ec141e18beb81",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/camrontaylor/AI-OS-Template",
+  "title": "camrontaylor/AI-OS-Template",
+  "author": "camrontaylor",
+  "publishedAt": "2026-10-01T01:11:04.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "AI-OS: a local workspace for Codex and Claude Code, with business context, memory, 93 skills, client workspaces and an optional grayscale Command Centre.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-os",
+      "claude-code",
+      "codex"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-02T05:43:17Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-02T07:00:05.032Z",
+  "statut": "nouveau"
+}

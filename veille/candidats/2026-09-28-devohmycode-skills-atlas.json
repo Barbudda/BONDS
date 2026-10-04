@@ -1,0 +1,33 @@
+{
+  "id": "929618c817acdba0fa3fcda5fa55c7bd81d9bd86",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/devohmycode/skills-atlas",
+  "title": "devohmycode/skills-atlas",
+  "author": "devohmycode",
+  "publishedAt": "2026-09-26T17:27:24.000Z",
+  "stars": 1,
+  "score": 5,
+  "description": "Browse every public Agent Skill grouped by theme, multi-select and install them through npx skills add.",
+  "raw": {
+    "topic": "claude-code-skills",
+    "topics": [
+      "antigravity-skills",
+      "claude-code",
+      "claude-code-skills",
+      "claude-skills",
+      "codex",
+      "codex-skills",
+      "devin",
+      "factory-droid",
+      "skills"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-27T10:11:24Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

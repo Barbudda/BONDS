@@ -1,0 +1,27 @@
+{
+  "id": "cfb52a18e0e24c9f4da42869283c25dfe587d6bc",
+  "source": "marketplaces",
+  "kind": "plugin",
+  "url": "https://github.com/intuit/quickbooks-claude-plugin",
+  "title": "intuit-quickbooks (claude-plugins-official)",
+  "author": "Intuit QuickBooks",
+  "publishedAt": null,
+  "stars": 0,
+  "score": 3,
+  "description": "QuickBooks business insights and actions: financial health briefings across P&L, cash flow, balance sheet and A/R, industry benchmarking, payroll cost analysis, overdue-invoice reminders, estimate/invoice drafting from email, payroll onboarding and base-pay changes (with confirmation), and QuickBooks Capital lending guidance. Requires the Intuit QuickBooks connector.",
+  "raw": {
+    "marketplace": "anthropics/claude-plugins-official",
+    "name": "intuit-quickbooks",
+    "category": "productivity",
+    "version": null,
+    "homepage": "https://github.com/intuit/quickbooks-claude-plugin",
+    "keywords": [],
+    "source": {
+      "source": "url",
+      "url": "https://github.com/intuit/quickbooks-claude-plugin.git",
+      "sha": "bb30cbdf7b5b1fc1a00bc210a3192f7efc78b3c4"
+    }
+  },
+  "collecteLe": "2026-09-17T09:22:07.774Z",
+  "statut": "nouveau"
+}

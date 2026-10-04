@@ -1,0 +1,28 @@
+{
+  "id": "c35fda75e3c7595dfdbb22e68e552209fc7d5c3e",
+  "source": "npm",
+  "kind": "skill",
+  "url": "https://www.npmjs.com/package/pi-cc-extensions",
+  "title": "pi-cc-extensions",
+  "author": "minuque",
+  "publishedAt": "2026-09-28T03:55:12.690Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Claude Code-style TUI output with some personal touches and handy utilities.",
+  "raw": {
+    "version": "0.9.7",
+    "repository": "https://github.com/minuque/pi-cc-extensions",
+    "homepage": "https://github.com/minuque/pi-cc-extensions#readme",
+    "license": "MIT",
+    "keywords": [
+      "pi-package",
+      "pi-extension",
+      "pi-coding-agent",
+      "claude-code"
+    ],
+    "downloadsWeekly": 19699,
+    "keyword": "claude-code"
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

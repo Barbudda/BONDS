@@ -1,0 +1,26 @@
+{
+  "id": "96c864ce3a93db3feb96e881bb9eb7c02c210ffb",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://lifescenario.ai/",
+  "title": "Life Scenario (ai.lifescenario/info)",
+  "author": "ai.lifescenario",
+  "publishedAt": "2026-10-01T10:50:22.974Z",
+  "stars": 0,
+  "score": -1,
+  "description": "For parents and teachers: SEL trait guides, practice scenarios, what-to-say guides (ages 6-14).",
+  "raw": {
+    "name": "ai.lifescenario/info",
+    "version": "1.2.2",
+    "repository": null,
+    "websiteUrl": "https://lifescenario.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-01T10:50:22.974233Z"
+  },
+  "collecteLe": "2026-10-02T07:00:05.032Z",
+  "statut": "nouveau"
+}

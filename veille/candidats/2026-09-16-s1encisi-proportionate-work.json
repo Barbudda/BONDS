@@ -1,0 +1,30 @@
+{
+  "id": "cc548b2441043c4f76138a0abb5ec72499a4e9e0",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/s1encisi/proportionate-work",
+  "title": "s1encisi/proportionate-work",
+  "author": "s1encisi",
+  "publishedAt": "2026-09-16T06:40:50.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "适度工作与充分验证：面向 Codex / Claude Code 等 Agent 的轻量技能包，按实际风险匹配验证深度，减少重复检查与免责声明堆砌，同时守住必要验证底线。",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "claude-code",
+      "codex",
+      "prompt-engineering",
+      "software-engineering"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-09-16T06:41:04Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-16T07:00:05.817Z",
+  "statut": "nouveau"
+}

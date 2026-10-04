@@ -1,0 +1,34 @@
+{
+  "id": "7f061e07c93290ca6fc3b5339bd6df5d0b9a9c20",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/Alpha-Park/genpark-manus-autonomous-generalist-sandbox-executor-skill",
+  "title": "Alpha-Park/genpark-manus-autonomous-generalist-sandbox-executor-skill",
+  "author": "Alpha-Park",
+  "publishedAt": "2026-09-29T01:50:42.000Z",
+  "stars": 7,
+  "score": 3,
+  "description": "General-purpose autonomous task decomposition, multi-modal web/sandbox execution loop, and self-correcting goal resolution (inspired by Manus AI).",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "agent-skills",
+      "ai-agent",
+      "autonomous-agent",
+      "manus-ai",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "personal-agent",
+      "today-ai",
+      "zero-dependency"
+    ],
+    "language": "Python",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-09-29T01:51:04Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-29T07:31:02.834Z",
+  "statut": "nouveau"
+}

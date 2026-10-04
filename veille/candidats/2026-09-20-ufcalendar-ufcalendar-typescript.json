@@ -1,0 +1,35 @@
+{
+  "id": "20f38a14acb65684f51a104ef66fc2837d4baa89",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/UFCalendar/ufcalendar-typescript",
+  "title": "UFCalendar/ufcalendar-typescript",
+  "author": "UFCalendar",
+  "publishedAt": "2026-09-19T01:03:41.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Official TypeScript SDK for the UFCalendar Fight API — MMA API & UFC API (UFC, PFL, OKTAGON, BKFC, RIZIN): schedules, results, per-round stats, rankings history, judges' scorecards. Pairs with the UFCalendar MMA MCP server.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "api",
+      "fight-api",
+      "mcp",
+      "mcp-server",
+      "mma",
+      "mma-api",
+      "sdk",
+      "sports-data",
+      "typescript",
+      "ufc",
+      "ufc-api"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-20T04:17:37Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

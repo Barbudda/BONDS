@@ -1,0 +1,29 @@
+{
+  "id": "005bfe0d5fb4974cb59919b7a984405d8915011c",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/adrianodpdiaz/qlikview-mcp-server",
+  "title": "adrianodpdiaz/qlikview-mcp-server",
+  "author": "adrianodpdiaz",
+  "publishedAt": "2026-09-21T20:21:51.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Read-only MCP server for QlikView Desktop: script, data model, sheets & charts via static export parsing, plus live expression evaluation via COM (Windows only).",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "java",
+      "mcp",
+      "mcp-server",
+      "qlikview",
+      "spring-ai"
+    ],
+    "language": "Java",
+    "license": "MIT",
+    "pushed_at": "2026-09-21T20:35:22Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-22T07:00:03.613Z",
+  "statut": "nouveau"
+}

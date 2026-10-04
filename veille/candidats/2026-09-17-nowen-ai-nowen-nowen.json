@@ -1,0 +1,26 @@
+{
+  "id": "a40f8cc3f53b35c3c4c0ab7e26c5139b67bd9e17",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://nowen.ai/mcp",
+  "title": "Nowen (ai.nowen/nowen)",
+  "author": "ai.nowen",
+  "publishedAt": "2026-09-16T13:29:06.223Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Research companies with an AI advisor, run vendor comparisons, and generate ranked business ideas.",
+  "raw": {
+    "name": "ai.nowen/nowen",
+    "version": "2.0.0",
+    "repository": null,
+    "websiteUrl": "https://nowen.ai/mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-16T13:29:06.223507Z"
+  },
+  "collecteLe": "2026-09-17T09:22:07.774Z",
+  "statut": "nouveau"
+}

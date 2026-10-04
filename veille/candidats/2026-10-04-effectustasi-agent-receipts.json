@@ -1,0 +1,33 @@
+{
+  "id": "0729df277a9620ac71a4852c04c1c846fe96db3b",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/effectustasi/agent-receipts",
+  "title": "effectustasi/agent-receipts",
+  "author": "effectustasi",
+  "publishedAt": "2026-10-03T16:47:58.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Claude Code skills & plugin that make AI coding agents (Codex, Cursor, Copilot) prove 'done' with real test output. No hallucinated APIs, no blind bug fixes.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "ai-coding",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-skills",
+      "codex",
+      "cursor",
+      "hacktoberfest"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-10-03T18:19:00Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-04T07:00:05.128Z",
+  "statut": "nouveau"
+}

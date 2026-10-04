@@ -1,0 +1,36 @@
+{
+  "id": "342295c55a87fd7b2039d592ebaf92e2685cd0c8",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Woo3aN/obsidian-note-ingest",
+  "title": "Woo3aN/obsidian-note-ingest",
+  "author": "Woo3aN",
+  "publishedAt": "2026-09-30T01:43:36.000Z",
+  "stars": 1,
+  "score": 5,
+  "description": "把课件 / 录音稿 / 讲义整理成 Obsidian 笔记的 AI Agent skill：PPTX、PDF、DOCX、字幕稿、截图 → 结构化笔记。自动查重、写入先备份可回滚，不绑定任何 Agent 框架。",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "claude-code",
+      "knowledge-management",
+      "lecture-notes",
+      "markdown",
+      "note-taking",
+      "obsidian",
+      "pdf",
+      "pptx",
+      "python",
+      "workbuddy"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-30T05:11:12Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-30T08:58:31.154Z",
+  "statut": "nouveau"
+}

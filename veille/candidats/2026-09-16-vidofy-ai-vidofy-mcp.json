@@ -1,0 +1,31 @@
+{
+  "id": "76b457971cbd41d5b7812a60d98f299b1c535267",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/vidofy/mcp",
+  "title": "Vidofy (ai.vidofy/mcp)",
+  "author": "ai.vidofy",
+  "publishedAt": "2026-09-15T22:18:40.876Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Generate video, images, audio and speech with Vidofy — Veo 3.1, Kling 3.0, Flux 2 and 570+ models.",
+  "raw": {
+    "name": "ai.vidofy/mcp",
+    "version": "0.1.0",
+    "repository": "https://github.com/vidofy/mcp",
+    "websiteUrl": "https://vidofy.ai/en/mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [
+      {
+        "registryType": "npm",
+        "identifier": "@vidofy/mcp"
+      }
+    ],
+    "status": "active",
+    "updatedAt": "2026-09-15T22:18:40.876694Z"
+  },
+  "collecteLe": "2026-09-16T07:00:05.817Z",
+  "statut": "nouveau"
+}

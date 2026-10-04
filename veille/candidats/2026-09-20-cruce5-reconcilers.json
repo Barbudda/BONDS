@@ -1,0 +1,33 @@
+{
+  "id": "9004c6b8a753eb75878643092b9c75368935201d",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/cruce5/reconcilers",
+  "title": "cruce5/reconcilers",
+  "author": "cruce5",
+  "publishedAt": "2026-09-20T00:45:55.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "An audit team for data products: ten heroes, a summoner, and a villain who audits the auditors. A Claude skill.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "ai-agents",
+      "anthropic",
+      "claude",
+      "claude-code",
+      "claude-skills",
+      "code-review",
+      "data-quality",
+      "data-visualization",
+      "subagents"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-20T00:56:04Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

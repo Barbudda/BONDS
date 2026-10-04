@@ -1,0 +1,33 @@
+{
+  "id": "219c93696b7cd6e8cf9aa9bc90aca33f6f851aef",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/hraness/system-one-skills",
+  "title": "hraness/system-one-skills",
+  "author": "hraness",
+  "publishedAt": "2026-09-19T06:04:33.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "System One skills for Devin, Claude Code and Codex. Cut noisy validation-log tokens with one deterministic skill, private full logs, and measured evidence.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "codex",
+      "devin",
+      "system-one",
+      "system-one-skills",
+      "test-logs",
+      "token-efficiency",
+      "token-savings"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-20T05:07:44Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "393a5980511e925c0dc2bd2b3cafc181dfe4505a",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://mazdek.ai/",
+  "title": "mazdek AI — Kurdish Language Tools (ai.mazdek/mazdek-ai)",
+  "author": "ai.mazdek",
+  "publishedAt": "2026-09-19T21:48:23.700Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Kurdish-first AI tools: translation (250+ languages), spell check, grammar and Kurdish TTS.",
+  "raw": {
+    "name": "ai.mazdek/mazdek-ai",
+    "version": "1.1.0",
+    "repository": null,
+    "websiteUrl": "https://mazdek.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-19T21:48:23.700782Z"
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

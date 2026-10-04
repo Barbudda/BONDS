@@ -1,0 +1,20 @@
+{
+  "id": "c00ec17e03568249c82b7118561fcd6703ebe237",
+  "source": "atom-feeds",
+  "kind": "plugin",
+  "url": "https://github.com/anthropics/claude-plugins-official/commit/4672eac1e36ff37394189376217bdc6f2b2e2e4a",
+  "title": "anthropics/claude-plugins-official — code-modernization: compare floating-point output within a declared t…",
+  "author": "morganl-ant",
+  "publishedAt": "2026-09-25T03:31:54.000Z",
+  "stars": 0,
+  "score": 6,
+  "description": "code-modernization: compare floating-point output within a declared tolerance The equivalence check compared bytes only, which cannot pass for numeric code (Fortran, C, scientific and financial results) whose last digits differ between compilers and math libraries, so those cases pushed people to m",
+  "raw": {
+    "repo": "anthropics/claude-plugins-official",
+    "feed": "commits",
+    "feedUrl": "https://github.com/anthropics/claude-plugins-official/commits.atom",
+    "entryId": "tag:github.com,2008:Grit::Commit/4672eac1e36ff37394189376217bdc6f2b2e2e4a"
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

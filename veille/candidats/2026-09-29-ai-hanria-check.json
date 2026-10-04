@@ -1,0 +1,26 @@
+{
+  "id": "b166d3f0a8edd03cb2b94ee464e74fc897e0746b",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://hanria.ai/",
+  "title": "ai.hanria/check",
+  "author": "ai.hanria",
+  "publishedAt": "2026-09-29T01:52:40.995Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Check a proposed agent action against operator's rules: permit, deny or escalate, with the clause.",
+  "raw": {
+    "name": "ai.hanria/check",
+    "version": "0.2.0",
+    "repository": null,
+    "websiteUrl": "https://hanria.ai/",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-29T01:52:40.995705Z"
+  },
+  "collecteLe": "2026-09-29T07:31:02.834Z",
+  "statut": "nouveau"
+}

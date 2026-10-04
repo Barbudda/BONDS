@@ -1,0 +1,35 @@
+{
+  "id": "a3f39fe2da0cdaa20dc14978481de6f1c4f7d3eb",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/ararai1991/wp-plugin-skill",
+  "title": "ararai1991/wp-plugin-skill",
+  "author": "ararai1991",
+  "publishedAt": "2026-09-15T19:03:45.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Build WordPress plugins with AI that don't ship vulnerabilities. A Claude skill covering all 18 Plugin Handbook chapters plus the security model behind nearly every plugin CVE — with a 79-check security and correctness scanner.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "claude",
+      "claude-ai",
+      "claude-code",
+      "claude-code-skill",
+      "claude-skills",
+      "plugin-development",
+      "security",
+      "security-audit",
+      "wordpress",
+      "wordpress-development",
+      "wordpress-plugin"
+    ],
+    "language": "Shell",
+    "license": "MIT",
+    "pushed_at": "2026-09-15T20:17:20Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-16T07:00:05.817Z",
+  "statut": "nouveau"
+}

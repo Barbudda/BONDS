@@ -1,0 +1,30 @@
+{
+  "id": "d9f20707e935fe2d994f109b57a41d6abf3bfe44",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/erkamyaman/iphone-duo-capacitor-skills",
+  "title": "erkamyaman/iphone-duo-capacitor-skills",
+  "author": "erkamyaman",
+  "publishedAt": "2026-09-30T06:31:43.000Z",
+  "stars": 2,
+  "score": 5,
+  "description": "Agent skills for adapting Capacitor and Ionic apps to iPhone Duo and Android foldables: crease-aware layout, hinge angle, posture, size classes, Device Posture and Viewport Segments polyfill.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "capacitor",
+      "claude-code",
+      "foldable",
+      "ionic",
+      "iphone-duo"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-09-30T07:00:57Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-30T08:58:31.154Z",
+  "statut": "nouveau"
+}

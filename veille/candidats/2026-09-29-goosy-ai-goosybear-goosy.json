@@ -1,0 +1,26 @@
+{
+  "id": "a6488b8f531c6f3fc10c6c68c38e23442a91b819",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://goosybear.ai/",
+  "title": "Goosy (ai.goosybear/goosy)",
+  "author": "ai.goosybear",
+  "publishedAt": "2026-09-28T08:32:04.430Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Create, organize, and publish marketing work with Goosy's tenant-scoped tools.",
+  "raw": {
+    "name": "ai.goosybear/goosy",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://goosybear.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-28T08:32:04.430797Z"
+  },
+  "collecteLe": "2026-09-29T07:31:02.834Z",
+  "statut": "nouveau"
+}

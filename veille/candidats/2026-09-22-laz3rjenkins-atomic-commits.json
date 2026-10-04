@@ -1,0 +1,31 @@
+{
+  "id": "c670eea889eb9581d61cdd5ff4d788cd0cf5aad2",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/laz3rjenkins/atomic-commits",
+  "title": "laz3rjenkins/atomic-commits",
+  "author": "laz3rjenkins",
+  "publishedAt": "2026-09-21T15:26:30.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Claude Code plugin that splits your changes into one Conventional Commit per task. /commit, /push, /sync, /undo, /branch, /pr – plus Russian variants. No AI co-author trailers.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "atomic-commits",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-skills",
+      "conventional-commits",
+      "developer-tools",
+      "git"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-09-21T15:39:59Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-22T07:00:03.613Z",
+  "statut": "nouveau"
+}

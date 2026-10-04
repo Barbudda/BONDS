@@ -1,0 +1,37 @@
+{
+  "id": "ddac842110f216be1e52e99dd58af84ad5f83400",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/flatmarstheory/rag-reference-discovery-mcp",
+  "title": "flatmarstheory/rag-reference-discovery-mcp",
+  "author": "flatmarstheory",
+  "publishedAt": "2026-09-16T05:04:05.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "A production-oriented, read-only MCP server for discovering and independently validating scholarly metadata from text extracted by an MCP client's own attachment/RAG system.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "mcp",
+      "mcp-client",
+      "mcp-server",
+      "mcp-servers",
+      "mcp-tools",
+      "reference-management",
+      "reference-management-python",
+      "reference-management-windows",
+      "zotero-addon",
+      "zotero-api",
+      "zotero-plugin",
+      "zotero-plugin-development",
+      "zotero-sync"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-16T05:04:09Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-16T07:00:05.817Z",
+  "statut": "nouveau"
+}

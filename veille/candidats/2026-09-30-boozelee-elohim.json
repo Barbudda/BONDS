@@ -1,0 +1,34 @@
+{
+  "id": "cd2c1aa7d7db976928c0ce7e789a6ac7ad231408",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/BoozeLee/elohim",
+  "title": "BoozeLee/elohim",
+  "author": "BoozeLee",
+  "publishedAt": "2026-09-30T01:00:47.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Agent skills that run hard mathematics behind a checksum-pinned gate: 66 pinned facts, 31 independent trap re-derivations, and a tamper test that must fail",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "checksum",
+      "ledger",
+      "mathematics",
+      "mit-license",
+      "numerical-analysis",
+      "python",
+      "reproducibility",
+      "skills",
+      "verification"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-30T08:36:39Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-30T08:58:31.154Z",
+  "statut": "nouveau"
+}

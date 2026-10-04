@@ -1,0 +1,26 @@
+{
+  "id": "8546d6075f4708f94446d996f58fceba5e165427",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://husverket.ai/connect",
+  "title": "Husverket – Swedish Prefab Houses (ai.husverket/husverket)",
+  "author": "ai.husverket",
+  "publishedAt": "2026-09-29T11:04:52.195Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Husverket AB knowledge base: 350 Q&A on attefallshus, prices and building permits in Sweden.",
+  "raw": {
+    "name": "ai.husverket/husverket",
+    "version": "2.0.0",
+    "repository": null,
+    "websiteUrl": "https://husverket.ai/connect/",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-29T11:04:52.195913Z"
+  },
+  "collecteLe": "2026-09-30T08:58:31.154Z",
+  "statut": "nouveau"
+}

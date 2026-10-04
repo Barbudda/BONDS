@@ -1,0 +1,30 @@
+{
+  "id": "eb1e55ae3a5334b94e1245bef34177cd75063efc",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/zkousama/morocco-communes",
+  "title": "zkousama/morocco-communes",
+  "author": "zkousama",
+  "publishedAt": "2026-09-21T14:01:22.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Morocco's 1,503 communes as open data: HCP codes, the 2024 and 2014 censuses, boundaries, an HTTP API and an MCP server.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "api",
+      "census",
+      "geojson",
+      "mcp-server",
+      "morocco",
+      "open-data"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-21T23:21:53Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-22T07:00:03.613Z",
+  "statut": "nouveau"
+}

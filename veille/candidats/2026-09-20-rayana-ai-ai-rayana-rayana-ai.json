@@ -1,0 +1,26 @@
+{
+  "id": "a9cdfc759dfb33b53aded3959fc58bb21dff26c7",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://rayana.ai/docs",
+  "title": "Rayana AI (ai.rayana/rayana-ai)",
+  "author": "ai.rayana",
+  "publishedAt": "2026-09-18T21:16:11.220Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Read-only impersonal market research: portfolio rankings, ticker scores, signals, daily briefs.",
+  "raw": {
+    "name": "ai.rayana/rayana-ai",
+    "version": "1.1.0",
+    "repository": null,
+    "websiteUrl": "https://rayana.ai/docs",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-18T21:16:11.220886Z"
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

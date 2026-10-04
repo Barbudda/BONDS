@@ -1,0 +1,43 @@
+{
+  "id": "f44b985800ebf0cc6da9e8a8088e576170ec4379",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/xinbetween/flowlight",
+  "title": "xinbetween/flowlight",
+  "author": "xinbetween",
+  "publishedAt": "2026-09-22T05:47:45.000Z",
+  "stars": 1,
+  "score": 3,
+  "description": "Native macOS network monitor: every app's traffic to every domain, plus AI agent oversight with per-agent allowlists and tool/MCP server attribution. Free, open source (GPL-3.0), no telemetry.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "ai-agents",
+      "ai-security",
+      "allowlist",
+      "claude-code",
+      "data-exfiltration",
+      "dns",
+      "llm",
+      "macos",
+      "mcp",
+      "menubar-app",
+      "model-context-protocol",
+      "network-monitor",
+      "network-monitoring",
+      "observability",
+      "packet-capture",
+      "privacy",
+      "security",
+      "swift",
+      "swiftui"
+    ],
+    "language": "Swift",
+    "license": "GPL-3.0",
+    "pushed_at": "2026-09-22T06:59:50Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-22T07:00:03.613Z",
+  "statut": "nouveau"
+}

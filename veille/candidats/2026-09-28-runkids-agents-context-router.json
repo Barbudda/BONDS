@@ -1,0 +1,43 @@
+{
+  "id": "2c75a905bf2e00a9ed708b84ecc28062e3383c2d",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/runkids/agents-context-router",
+  "title": "runkids/agents-context-router",
+  "author": "runkids",
+  "publishedAt": "2026-09-24T17:54:58.000Z",
+  "stars": 3,
+  "score": 5,
+  "description": "🧭 Keep AGENTS.md lean. Route coding agents to task-specific docs with byte budgets and integrity checks.",
+  "raw": {
+    "topic": "claude-code-skills",
+    "topics": [
+      "agent-skills",
+      "agents-md",
+      "ai-skills",
+      "claude-code",
+      "claude-code-skills",
+      "codex",
+      "coding-agents",
+      "context-engineering",
+      "context-window",
+      "cursor",
+      "documentation",
+      "gemini-cli",
+      "llm",
+      "llm-wiki",
+      "llm-wiki-karpathy",
+      "progressive-disclosure",
+      "skills",
+      "skillshare",
+      "wiki"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-25T13:43:13Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

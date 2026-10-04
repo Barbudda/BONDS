@@ -1,0 +1,30 @@
+{
+  "id": "b08e302490d042d5f9483b8b4adbb0822101f7be",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/mcpcheckup/preflight",
+  "title": "mcpcheckup/preflight",
+  "author": "mcpcheckup",
+  "publishedAt": "2026-09-20T05:37:08.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Look up an MCP server before your agent connects to it. Rules and a plugin that point Claude Code, Cursor, and AGENTS.md-aware agents at MCP Checkup's public MCP endpoint.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "attestation",
+      "dsse",
+      "json-canonicalization",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol"
+    ],
+    "language": null,
+    "license": "Apache-2.0",
+    "pushed_at": "2026-09-20T05:37:09Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

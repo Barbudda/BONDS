@@ -1,0 +1,35 @@
+{
+  "id": "32a03c394114eb9f4a878759f4ca36e6b1e92ab7",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/zhengjiaqiao/sophia",
+  "title": "zhengjiaqiao/sophia",
+  "author": "zhengjiaqiao",
+  "publishedAt": "2026-10-02T06:24:33.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Desktop app for the skills, MCP servers and models your AI coding agents share — link skills into Claude Code, Codex, Cursor and 37 more with one click.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "claude-code",
+      "codex",
+      "cursor",
+      "desktop-app",
+      "developer-tools",
+      "mcp",
+      "model-context-protocol",
+      "rust",
+      "tauri"
+    ],
+    "language": "Rust",
+    "license": "MIT",
+    "pushed_at": "2026-10-02T06:25:23Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-02T07:00:05.032Z",
+  "statut": "nouveau"
+}

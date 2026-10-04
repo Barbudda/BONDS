@@ -1,0 +1,29 @@
+{
+  "id": "221cb0298c1d1a649adf9fe73aa1c5fca12ac5ab",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/pecico/controllo-accessibilita-agid",
+  "title": "pecico/controllo-accessibilita-agid",
+  "author": "pecico",
+  "publishedAt": "2026-09-21T13:49:58.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Skill per Claude Cowork per supportare la verifica parziale dell'accessibilità, dei siti web o delle applicazioni, secondo i requisiti AGID.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "accessibility",
+      "accessibility-testing",
+      "agid",
+      "claude-desktop",
+      "claude-skills"
+    ],
+    "language": null,
+    "license": "NOASSERTION",
+    "pushed_at": "2026-09-21T13:59:26Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-22T07:00:03.613Z",
+  "statut": "nouveau"
+}

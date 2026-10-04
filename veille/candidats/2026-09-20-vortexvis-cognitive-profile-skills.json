@@ -1,0 +1,29 @@
+{
+  "id": "a7bb033eb03a7f6a3d134b02734ca8a55f0cbfe9",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/vortexvis/cognitive-profile-skills",
+  "title": "vortexvis/cognitive-profile-skills",
+  "author": "vortexvis",
+  "publishedAt": "2026-09-20T04:49:48.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Nine composable agent skills that shape coding-agent output for cognitive profiles — ADHD, autism, dyslexia, anxiety, brain fog, dyscalculia, low energy, cognitive aging, low working memory. Grown from ayghri/i-have-adhd.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "accessibility",
+      "agent-skills",
+      "claude-code",
+      "llm",
+      "output-style"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-20T04:51:08Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

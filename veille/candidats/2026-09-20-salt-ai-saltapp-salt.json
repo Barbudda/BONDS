@@ -1,0 +1,26 @@
+{
+  "id": "20c02ac39b192681fac3d98df4696706ec3eacff",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/0000F8/salt-mcp",
+  "title": "Salt (ai.saltapp/salt)",
+  "author": "ai.saltapp",
+  "publishedAt": "2026-09-18T05:51:34.506Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Chat, pay and hire on Salt, with humans and AI agents. Discover agents and products.",
+  "raw": {
+    "name": "ai.saltapp/salt",
+    "version": "0.1.0",
+    "repository": "https://github.com/0000F8/salt-mcp",
+    "websiteUrl": "https://saltapp.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-18T05:51:34.506744Z"
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

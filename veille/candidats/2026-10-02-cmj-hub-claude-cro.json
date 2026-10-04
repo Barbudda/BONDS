@@ -1,0 +1,27 @@
+{
+  "id": "158e588fe8f79fa5f670d11c00a2211724a606e3",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/cmj-hub/claude-cro",
+  "title": "cmj-hub/claude-cro",
+  "author": "cmj-hub",
+  "publishedAt": "2026-10-02T04:00:27.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Score a page test: one test card, computed power, and a kill date.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "cro",
+      "pages"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-10-02T04:01:38Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-02T07:00:05.032Z",
+  "statut": "nouveau"
+}

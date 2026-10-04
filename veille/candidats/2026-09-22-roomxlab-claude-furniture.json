@@ -1,0 +1,28 @@
+{
+  "id": "42c99cc62044ae0c332790ed19b63fffe8b54b30",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/roomxlab/claude-furniture",
+  "title": "roomxlab/claude-furniture",
+  "author": "roomxlab",
+  "publishedAt": "2026-09-21T01:06:58.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Search and compare furniture with Claude using RoomxLab's read-only MCP connector",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "claude-code",
+      "claude-plugin",
+      "furniture",
+      "mcp"
+    ],
+    "language": null,
+    "license": null,
+    "pushed_at": "2026-09-21T01:07:01Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-22T07:00:03.613Z",
+  "statut": "nouveau"
+}

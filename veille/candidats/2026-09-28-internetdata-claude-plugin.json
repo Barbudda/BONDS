@@ -1,0 +1,36 @@
+{
+  "id": "e907f2c15f548f8ce8cf45267bc5c68a2692a94f",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/internetdata/claude-plugin",
+  "title": "internetdata/claude-plugin",
+  "author": "internetdata",
+  "publishedAt": "2026-09-26T09:39:25.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Official InternetData plugin for Claude.",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "ai-agents",
+      "anthropic",
+      "asn",
+      "claude",
+      "claude-code",
+      "claude-plugin",
+      "geoip",
+      "internetdata",
+      "ip-database",
+      "ip-intelligence",
+      "mcp",
+      "model-context-protocol"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-09-27T09:50:36Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

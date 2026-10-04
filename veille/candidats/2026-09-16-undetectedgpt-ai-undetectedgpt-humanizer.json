@@ -1,0 +1,26 @@
+{
+  "id": "d580f13a43b083d168270f17ff93b125a4b4e874",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://www.undetectedgpt.ai/feature/mcp",
+  "title": "UndetectedGPT (ai.undetectedgpt/humanizer)",
+  "author": "ai.undetectedgpt",
+  "publishedAt": "2026-09-15T14:27:39.631Z",
+  "stars": 0,
+  "score": 2,
+  "description": "AI humanizer for MCP clients. Rewrites AI text so it reads naturally and sounds human.",
+  "raw": {
+    "name": "ai.undetectedgpt/humanizer",
+    "version": "1.0.1",
+    "repository": null,
+    "websiteUrl": "https://www.undetectedgpt.ai/feature/mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-15T14:27:39.631348Z"
+  },
+  "collecteLe": "2026-09-16T07:00:05.817Z",
+  "statut": "nouveau"
+}

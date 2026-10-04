@@ -1,0 +1,40 @@
+{
+  "id": "63af4e77d78d83862627f23b5579546dd49c4bc5",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/brainbook0/robopartpicker",
+  "title": "brainbook0/robopartpicker",
+  "author": "brainbook0",
+  "publishedAt": "2026-09-18T22:23:07.000Z",
+  "stars": 0,
+  "score": 1,
+  "description": "Open robotics project discovery, bill-of-materials compilation and parts sourcing. Source-linked, evidence-first, live at robopartpicker.com.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "agent-tools",
+      "bill-of-materials",
+      "bom",
+      "cloudflare-workers",
+      "d1",
+      "hono",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "open-source-hardware",
+      "parts-catalog",
+      "react",
+      "robot",
+      "robotics",
+      "sourcing",
+      "typescript"
+    ],
+    "language": "TypeScript",
+    "license": null,
+    "pushed_at": "2026-09-20T03:13:12Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

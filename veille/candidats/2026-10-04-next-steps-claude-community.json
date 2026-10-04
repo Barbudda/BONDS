@@ -1,0 +1,23 @@
+{
+  "id": "5c60940ee63d4c6ffa8255c46223e3ed697ba06b",
+  "source": "marketplaces",
+  "kind": "plugin",
+  "url": "https://github.com/anthropics/claude-plugins-community/tree/main/next-steps",
+  "title": "next-steps (claude-community)",
+  "author": "Anthropic",
+  "publishedAt": null,
+  "stars": 0,
+  "score": 5,
+  "description": "After each turn, suggests up to three next prompts above the input. Press 1, 2 or 3 to put one in the prompt box as a draft you can edit, 0 to dismiss.",
+  "raw": {
+    "marketplace": "anthropics/claude-plugins-community",
+    "name": "next-steps",
+    "category": "productivity",
+    "version": null,
+    "homepage": null,
+    "keywords": [],
+    "source": "./next-steps"
+  },
+  "collecteLe": "2026-10-04T07:00:05.128Z",
+  "statut": "nouveau"
+}

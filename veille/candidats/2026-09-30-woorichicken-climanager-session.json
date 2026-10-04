@@ -1,0 +1,28 @@
+{
+  "id": "3065bb7d310708deb01fd6c880a08f1ae51d187c",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/woorichicken/climanager-session",
+  "title": "woorichicken/climanager-session",
+  "author": "woorichicken",
+  "publishedAt": "2026-09-30T05:38:55.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent skill: open visible CLI Manager terminal sessions and drive coding agents in them",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "codex",
+      "skills-sh"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-30T05:39:00Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-30T08:58:31.154Z",
+  "statut": "nouveau"
+}

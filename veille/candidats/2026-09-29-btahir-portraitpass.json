@@ -1,0 +1,40 @@
+{
+  "id": "a5f77168954ddd5fbb0c38c7ecfc560e0cbf47a7",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/btahir/portraitpass",
+  "title": "btahir/portraitpass",
+  "author": "btahir",
+  "publishedAt": "2026-09-29T05:55:12.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Free passport, visa and ID photo maker that runs in your browser. Exact sizes for 49 documents, head and eye guides, print sheets. Photos never leave your device.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "biometric-photo",
+      "id-photo",
+      "local-first",
+      "mcp-server",
+      "mediapipe",
+      "offline-first",
+      "open-data",
+      "passport-photo",
+      "passport-photo-maker",
+      "photo-requirements",
+      "privacy",
+      "pwa",
+      "react",
+      "typescript",
+      "visa-photo",
+      "vite"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-29T06:34:28Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-29T07:31:02.834Z",
+  "statut": "nouveau"
+}

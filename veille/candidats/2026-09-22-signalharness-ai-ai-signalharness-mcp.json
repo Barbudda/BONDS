@@ -1,0 +1,26 @@
+{
+  "id": "7d348f4dce47c850b32e1796b85aa73afa1e522b",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://signalharness.ai/",
+  "title": "SignalHarness.ai (ai.signalharness/mcp)",
+  "author": "ai.signalharness",
+  "publishedAt": "2026-09-21T01:36:44.899Z",
+  "stars": 0,
+  "score": 0,
+  "description": "330 production AI-agent services for data, validation, AI, crypto, and x402 pay-per-use.",
+  "raw": {
+    "name": "ai.signalharness/mcp",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://signalharness.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-21T01:36:44.899231Z"
+  },
+  "collecteLe": "2026-09-22T07:00:03.613Z",
+  "statut": "nouveau"
+}

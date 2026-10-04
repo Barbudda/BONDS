@@ -1,0 +1,30 @@
+{
+  "id": "c4883005d457a9a1eae4836922a01e23fb7ce8c5",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/Bosaj/filesystem-mcp-with-FastMCP-server",
+  "title": "Bosaj/filesystem-mcp-with-FastMCP-server",
+  "author": "Bosaj",
+  "publishedAt": "2026-09-19T20:31:35.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Model Context Protocol (MCP) Filesystem Bridge powered by FastMCP for Agentic Tool Execution.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "agentic-tools",
+      "anthropic-claude",
+      "fastmcp",
+      "mcp-server",
+      "model-context-protocol",
+      "python"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-20T04:04:27Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

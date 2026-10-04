@@ -1,0 +1,32 @@
+{
+  "id": "4f25db11f03d704d43721d60d12f148e89d9c5dc",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/indranilbanerjee/socialforge-copy-adapter",
+  "title": "indranilbanerjee/socialforge-copy-adapter",
+  "author": "indranilbanerjee",
+  "publishedAt": "2026-10-04T03:00:31.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Adapt one social post for LinkedIn, Instagram, X, Facebook, YouTube, TikTok, Pinterest, Threads and Bluesky: a stdlib script measures each variant against sourced, dated platform limits (X counted the way X counts), turns the CTA into each platform's mechanism, and reports every hashtag it drops. From SocialForge.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "claude-skills",
+      "copywriting",
+      "instagram",
+      "linkedin",
+      "social-media",
+      "twitter"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-04T03:00:39Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-04T07:00:05.128Z",
+  "statut": "nouveau"
+}

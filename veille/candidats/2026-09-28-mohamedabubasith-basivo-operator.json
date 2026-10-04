@@ -1,0 +1,31 @@
+{
+  "id": "1d1167c569e456acc74b15f6b4e6a1053d389114",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/mohamedabubasith/basivo-operator",
+  "title": "mohamedabubasith/basivo-operator",
+  "author": "mohamedabubasith",
+  "publishedAt": "2026-09-25T09:35:23.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Claude plugin: do plain-language tasks on any website inside your own logged-in browser. No APIs, no cookies, no stored credentials. Draft-first, human-in-the-loop before anything irreversible. Ships Medium/LinkedIn/Substack/Dev.to/Hashnode playbooks + a generic discovery engine.",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "automation",
+      "browser-automation",
+      "claude-code",
+      "claude-plugin",
+      "human-in-the-loop",
+      "medium",
+      "playwright"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-25T12:46:59Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "794b37f5c349c27e4e89a9b51eb469bbfb9b4483",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/Knuckles-Team/world-reference-mcp",
+  "title": "Knuckles-Team/world-reference-mcp",
+  "author": "Knuckles-Team",
+  "publishedAt": "2026-09-28T05:17:57.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "World-reference data (taxonomy, OBO terms, nutrition, observations, Wikidata alignment) MCP server and agent-connector-sdk source adapters",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "mcp-server",
+      "ontology",
+      "python",
+      "taxonomy",
+      "wikidata"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-28T05:51:14Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

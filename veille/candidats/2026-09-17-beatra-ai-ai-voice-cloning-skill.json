@@ -1,0 +1,38 @@
+{
+  "id": "38c489333033cfa7af6d0588e7db906096ed9b72",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/beatra-ai/ai-voice-cloning-skill",
+  "title": "beatra-ai/ai-voice-cloning-skill",
+  "author": "beatra-ai",
+  "publishedAt": "2026-09-17T04:03:46.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "AI voice cloning agent skill for Claude Code, Codex & OpenClaw: create a reusable personal or brand voice from a clean audio sample, name it, and hear it in a short test reading. AI声音克隆 · 专属音色",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-voice",
+      "ai-voice-cloning",
+      "brand-voice",
+      "claude-code",
+      "claude-skills",
+      "codex",
+      "custom-voice",
+      "openclaw",
+      "skill-md",
+      "text-to-speech",
+      "tts",
+      "voice-clone",
+      "voice-cloning"
+    ],
+    "language": "Python",
+    "license": "MIT-0",
+    "pushed_at": "2026-09-17T08:58:53Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-17T09:22:07.774Z",
+  "statut": "nouveau"
+}

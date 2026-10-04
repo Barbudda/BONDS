@@ -1,0 +1,41 @@
+{
+  "id": "9a6e2f046b12a9b869ffe98def075c44eaf596a3",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/OneMoh/html-explainer",
+  "title": "OneMoh/html-explainer",
+  "author": "OneMoh",
+  "publishedAt": "2026-09-21T04:42:31.000Z",
+  "stars": 9,
+  "score": 3,
+  "description": "把一个主题做成有配音、字幕、封面的讲解分析类视频 —— 全本地、用 HTML 写画面，稳定音画同步。 面向 AI 编程智能体的确定性 HTML → MP4 渲染流水线。",
+  "raw": {
+    "topic": "claude-code-skills",
+    "topics": [
+      "agent-skill",
+      "agent-skills",
+      "claude-code",
+      "claude-code-skill",
+      "claude-code-skills",
+      "codex",
+      "codex-skill",
+      "codex-skills",
+      "explainer-video",
+      "explainer-videos",
+      "html-to-video",
+      "text-to-speech",
+      "tts",
+      "video-generation",
+      "workbuddy",
+      "workbuddy-skill",
+      "workbuddy-skills"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-21T06:53:33Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-22T07:00:03.613Z",
+  "statut": "nouveau"
+}

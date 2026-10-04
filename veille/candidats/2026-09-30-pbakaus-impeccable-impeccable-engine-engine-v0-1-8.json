@@ -1,0 +1,20 @@
+{
+  "id": "2456e0f25f50889b6e88e7429f23b482f0c87998",
+  "source": "atom-feeds",
+  "kind": "skill",
+  "url": "https://github.com/pbakaus/impeccable/releases/tag/engine-v0.1.8",
+  "title": "pbakaus/impeccable — impeccable engine engine-v0.1.8",
+  "author": "github-actions[bot]",
+  "publishedAt": "2026-09-29T21:52:43.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Prebuilt impeccable engine binaries (engine-v0.1.8). The launcher, the npm shim and impeccable install download these on first run. Docs: https://impeccable.style",
+  "raw": {
+    "repo": "pbakaus/impeccable",
+    "feed": "releases",
+    "feedUrl": "https://github.com/pbakaus/impeccable/releases.atom",
+    "entryId": "tag:github.com,2008:Repository/1097346685/engine-v0.1.8"
+  },
+  "collecteLe": "2026-09-30T08:58:31.154Z",
+  "statut": "nouveau"
+}

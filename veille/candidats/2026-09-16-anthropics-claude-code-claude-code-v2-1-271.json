@@ -1,0 +1,20 @@
+{
+  "id": "bb4d61dbe9a918b1aba7f2db24f1e0822bad38a4",
+  "source": "atom-feeds",
+  "kind": "cli",
+  "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.271",
+  "title": "anthropics/claude-code — Claude Code v2.1.271",
+  "author": null,
+  "publishedAt": "2026-09-14T22:12:48.000Z",
+  "stars": 0,
+  "score": 8,
+  "description": "• Added fast mode in Claude Code Remote sessions (cloud and self-hosted runners): the host's fast-mode setting or /fast typed in the session applies where your organization allows it • Added mouse support to the /config panel in fullscreen mode: the wheel scrolls the settings list, a click on a sett",
+  "raw": {
+    "repo": "anthropics/claude-code",
+    "feed": "changelog",
+    "feedUrl": "https://raw.githubusercontent.com/anthropics/claude-code/main/feed.xml",
+    "entryId": "https://github.com/anthropics/claude-code/releases/tag/v2.1.271"
+  },
+  "collecteLe": "2026-09-16T07:00:05.817Z",
+  "statut": "nouveau"
+}

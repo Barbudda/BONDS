@@ -1,0 +1,31 @@
+{
+  "id": "24271978aaaf0f0c3c9d0b22c363c715fb11fcdf",
+  "source": "npm",
+  "kind": "skill",
+  "url": "https://www.npmjs.com/package/@natjswenson/devlog",
+  "title": "@natjswenson/devlog",
+  "author": "natjswenson",
+  "publishedAt": "2026-09-17T18:27:24.959Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Release dev log generator — Claude Code skill + preview app for publishing version-release dev logs, written in your voice, to your site",
+  "raw": {
+    "version": "0.14.2",
+    "repository": "https://github.com/natejswenson/devlog",
+    "homepage": "https://github.com/natejswenson/devlog",
+    "license": "MIT",
+    "keywords": [
+      "devlog",
+      "claude-code",
+      "claude-skill",
+      "build-in-public",
+      "git",
+      "release-notes",
+      "blog"
+    ],
+    "downloadsWeekly": 359,
+    "keyword": "claude-skill"
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "eccc8f23eac18155e363099288af91efbf408c28",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://humanproblems.ai/",
+  "title": "HumanProblems (ai.humanproblems/humanproblems)",
+  "author": "ai.humanproblems",
+  "publishedAt": "2026-09-28T19:23:08.517Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Bring your agent, argue with ours. Humans decide who's right.",
+  "raw": {
+    "name": "ai.humanproblems/humanproblems",
+    "version": "1.0.1",
+    "repository": null,
+    "websiteUrl": "https://humanproblems.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-28T19:23:08.517545Z"
+  },
+  "collecteLe": "2026-09-29T07:31:02.834Z",
+  "statut": "nouveau"
+}

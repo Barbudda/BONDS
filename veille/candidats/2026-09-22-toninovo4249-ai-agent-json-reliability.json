@@ -1,0 +1,34 @@
+{
+  "id": "8a30960f2960459e1dc30512b4f6083534b0f3ca",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/toninovo4249-ai/agent-json-reliability",
+  "title": "toninovo4249-ai/agent-json-reliability",
+  "author": "toninovo4249-ai",
+  "publishedAt": "2026-09-21T14:20:53.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Deterministic JSON repair and JSON Schema validation for AI agents and software. No LLM required.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "developer-tools",
+      "fastapi",
+      "json",
+      "json-repair",
+      "json-schema",
+      "mcp",
+      "mcp-server",
+      "python",
+      "structured-output"
+    ],
+    "language": "Python",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-09-22T06:37:40Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-22T07:00:03.613Z",
+  "statut": "nouveau"
+}

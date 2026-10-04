@@ -1,0 +1,30 @@
+{
+  "id": "929b1c60c67bd362ea265cedff3d6347f8c6ba40",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/fxyadela/autocad-mac-live-redraw",
+  "title": "fxyadela/autocad-mac-live-redraw",
+  "author": "fxyadela",
+  "publishedAt": "2026-09-15T09:29:52.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Experimental AutoCAD for Mac native redraw agent skill with editable CAD output and honest verification gates",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "autocad",
+      "autolisp",
+      "cad",
+      "doubao",
+      "macos"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-16T06:28:21Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-16T07:00:05.817Z",
+  "statut": "nouveau"
+}

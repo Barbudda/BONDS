@@ -1,0 +1,29 @@
+{
+  "id": "0b42e5daa5292ded018e980df3315986fe56ac6d",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/alluvoai/alluvo-ba",
+  "title": "alluvoai/alluvo-ba",
+  "author": "alluvoai",
+  "publishedAt": "2026-09-15T21:31:57.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Bundesagentur-Daten (Jobsuche, AÜG-Erlaubnisregister) als Claude-Plugin und CLI — kostenlos, von alluvo",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "bundesagentur",
+      "claude-plugin",
+      "cli",
+      "personaldienstleister",
+      "zeitarbeit"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-16T05:38:54Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-16T07:00:05.817Z",
+  "statut": "nouveau"
+}

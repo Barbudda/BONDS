@@ -1,0 +1,31 @@
+{
+  "id": "0b08c77bbda8073035e65a9d80d2534771b6b47d",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/MohammadMD1383/claude-usage-plugin",
+  "title": "MohammadMD1383/claude-usage-plugin",
+  "author": "MohammadMD1383",
+  "publishedAt": "2026-10-01T11:01:04.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Claude Code plugin that makes Claude aware of your 5-hour and weekly usage limits. Near the limit it works leaner, commits checkpoints and writes a HANDOFF.md that any agent can resume from, before it gets cut off. Zero context tokens while usage is normal.",
+  "raw": {
+    "topic": "claude-code-skills",
+    "topics": [
+      "claude",
+      "claude-ai",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-code-skills",
+      "claude-plugin",
+      "claude-skills"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-01T11:38:44Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-02T07:00:05.032Z",
+  "statut": "nouveau"
+}

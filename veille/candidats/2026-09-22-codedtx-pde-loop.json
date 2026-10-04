@@ -1,0 +1,33 @@
+{
+  "id": "173698e25b899c3f0c2aa344efc161ff6bd5b087",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/CodeDTX/pde-loop",
+  "title": "CodeDTX/pde-loop",
+  "author": "CodeDTX",
+  "publishedAt": "2026-09-21T11:48:09.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Brainstorm product ideas and have a different model grade them. Whoever proposed an idea never decides whether it survives.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "adversarial-review",
+      "brainstorming",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-skills",
+      "codex",
+      "cross-model",
+      "product-discovery",
+      "product-management"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-21T11:58:38Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-22T07:00:03.613Z",
+  "statut": "nouveau"
+}

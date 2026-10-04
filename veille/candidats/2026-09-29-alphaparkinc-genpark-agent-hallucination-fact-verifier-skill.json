@@ -1,0 +1,34 @@
+{
+  "id": "983cad1ad62e72f5c9019c0d058f06ddb7156b5d",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/alphaparkinc/genpark-agent-hallucination-fact-verifier-skill",
+  "title": "alphaparkinc/genpark-agent-hallucination-fact-verifier-skill",
+  "author": "alphaparkinc",
+  "publishedAt": "2026-09-29T00:57:17.000Z",
+  "stars": 7,
+  "score": 4,
+  "description": "Atomic claim decomposition and cross-context fact verification engine detecting ungrounded claims, numerical contradictions, and hallucinated entities against reference knowledge.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "agent-skills",
+      "agent-tools",
+      "ai-agent",
+      "claude-desktop",
+      "cursor",
+      "developer-tools",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "zero-dependency"
+    ],
+    "language": "Python",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-09-29T00:57:35Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-29T07:31:02.834Z",
+  "statut": "nouveau"
+}

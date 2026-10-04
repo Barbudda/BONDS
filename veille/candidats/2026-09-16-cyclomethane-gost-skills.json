@@ -1,0 +1,32 @@
+{
+  "id": "9d6988f90f98f44d944e485dcd9ccce1f47b2ea1",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/cyclomethane/gost-skills",
+  "title": "cyclomethane/gost-skills",
+  "author": "cyclomethane",
+  "publishedAt": "2026-09-15T23:20:55.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Скиллы ИИ-агентов для оформления и приёмки документов по ГОСТ: ВКР, отчёты о НИР, статьи, диссертации, рефераты, делопроизводство, библиография, единицы величин",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "academic-writing",
+      "agent-skills",
+      "ai-agents",
+      "dissertation",
+      "docx",
+      "gost",
+      "gost-vkr",
+      "russia"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-16T06:37:28Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-16T07:00:05.817Z",
+  "statut": "nouveau"
+}

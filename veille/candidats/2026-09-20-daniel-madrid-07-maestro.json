@@ -1,0 +1,31 @@
+{
+  "id": "acfff7fd7bcece0ac41bfc0a74f7d84de0d83fc9",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/daniel-madrid-07/Maestro",
+  "title": "daniel-madrid-07/Maestro",
+  "author": "daniel-madrid-07",
+  "publishedAt": "2026-09-18T06:03:27.000Z",
+  "stars": 1,
+  "score": 2,
+  "description": "Run a dozen full Claude Code sessions at once, directed by one of them or by Claude in your editor. A tmux fleet with a live panel, control tools to unstick agents, and isolated git worktrees.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "ai-agents",
+      "claude-code",
+      "developer-tools",
+      "mcp",
+      "multi-agent",
+      "orchestration",
+      "tmux"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-20T07:46:38Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

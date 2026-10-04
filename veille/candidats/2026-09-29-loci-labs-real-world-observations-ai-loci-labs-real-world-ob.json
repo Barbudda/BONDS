@@ -1,0 +1,26 @@
+{
+  "id": "ed61e84dce8c6b4f1242447b55dd11bd12607b55",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://mcp.loci-labs.ai/",
+  "title": "Loci Labs Real-World Observations (ai.loci-labs/real-world-observations)",
+  "author": "ai.loci-labs",
+  "publishedAt": "2026-09-27T02:11:03.342Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Fresh human-observable information about physical places and conditions that may be stale online.",
+  "raw": {
+    "name": "ai.loci-labs/real-world-observations",
+    "version": "0.1.0",
+    "repository": null,
+    "websiteUrl": "https://mcp.loci-labs.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-27T02:11:03.342842Z"
+  },
+  "collecteLe": "2026-09-29T07:31:02.834Z",
+  "statut": "nouveau"
+}

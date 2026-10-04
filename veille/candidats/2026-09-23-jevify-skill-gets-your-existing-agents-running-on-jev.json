@@ -1,0 +1,21 @@
+{
+  "id": "af502e43d429ef6d69d32cd98572a460ac9997d4",
+  "source": "hn",
+  "kind": "inconnu",
+  "url": "https://news.ycombinator.com/item?id=49812519",
+  "title": "Jevify skill – Gets your existing agents running on Jev",
+  "author": "soupz011",
+  "publishedAt": "2026-09-23T06:46:37.000Z",
+  "stars": 2,
+  "score": 3,
+  "description": "Tried Jev when it came out last week and it's crazy fast. Heaps of the LLM calls in my agents were already structured data anyway, so I thought I'd try moving them over. It worked, so I wrapped it in a skill that does it end-to-end. Tested on popular repo and it all worked, see the demo in GitHub re",
+  "raw": {
+    "objectID": "49812519",
+    "hnUrl": "https://news.ycombinator.com/item?id=49812519",
+    "points": 2,
+    "num_comments": 0,
+    "query": "agent skills"
+  },
+  "collecteLe": "2026-09-23T07:00:04.586Z",
+  "statut": "nouveau"
+}

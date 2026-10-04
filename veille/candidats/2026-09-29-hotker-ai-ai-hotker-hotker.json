@@ -1,0 +1,26 @@
+{
+  "id": "47d6decfa8ac1df57fff467abf1423b286fff49c",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/c2bcom10-ship-it/hotker",
+  "title": "HOTKER 핫커 | 한국 상품·휴대폰 성지 구매가 AI (ai.hotker/hotker)",
+  "author": "ai.hotker",
+  "publishedAt": "2026-09-25T00:13:30.089Z",
+  "stars": 0,
+  "score": 2,
+  "description": "한국 상품·휴대폰 검증 조건 검색과 총비용·약정 반환금·결합할인 참고 계산. 출처·누락 조건을 제공하는 무인증·읽기 전용 MCP입니다.",
+  "raw": {
+    "name": "ai.hotker/hotker",
+    "version": "1.0.1",
+    "repository": "https://github.com/c2bcom10-ship-it/hotker",
+    "websiteUrl": "https://hotker.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-25T00:13:30.089901Z"
+  },
+  "collecteLe": "2026-09-29T07:31:02.834Z",
+  "statut": "nouveau"
+}

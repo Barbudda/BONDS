@@ -1,0 +1,42 @@
+{
+  "id": "bd3ab3b0c0ee77fdf71ce5a2cbace2cba95a8e2b",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/bitranox/btx-skill-jev-judge",
+  "title": "bitranox/btx-skill-jev-judge",
+  "author": "bitranox",
+  "publishedAt": "2026-10-01T13:00:39.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Claude Code plugin and Python CLI: hand a judgment repeated over many items to TypeSafe's Jev, with redaction, rate limiting, a pilot and a flat-question check.",
+  "raw": {
+    "topic": "claude-code-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "anthropic",
+      "batch-processing",
+      "classification",
+      "claude",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-code-skills",
+      "cli",
+      "data-labeling",
+      "developer-tools",
+      "jev",
+      "llm",
+      "llm-judge",
+      "python",
+      "typesafe",
+      "uvx"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-01T21:58:28Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-02T07:00:05.032Z",
+  "statut": "nouveau"
+}

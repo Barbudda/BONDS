@@ -1,0 +1,36 @@
+{
+  "id": "4233f839787bcebfbfca68988a0fd40b22eb7313",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/jinjin20220405/guitar-playalong-simulator",
+  "title": "jinjin20220405/guitar-playalong-simulator",
+  "author": "jinjin20220405",
+  "publishedAt": "2026-10-03T05:45:42.000Z",
+  "stars": 1,
+  "score": 5,
+  "description": "Agent Skill: turn a guitar tab image (tablature + jianpu) into a play-along web page with a moving cursor, synced accompaniment and melody, tempo, looping, capo and 9 UI languages. 把吉他谱图片做成可跟弹的网页。",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "claude",
+      "claude-skills",
+      "guitar",
+      "guitar-tabs",
+      "jianpu",
+      "karplus-strong",
+      "music-education",
+      "music-practice",
+      "play-along",
+      "tablature",
+      "web-audio"
+    ],
+    "language": "HTML",
+    "license": "MIT",
+    "pushed_at": "2026-10-03T15:00:57Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-04T07:00:05.128Z",
+  "statut": "nouveau"
+}

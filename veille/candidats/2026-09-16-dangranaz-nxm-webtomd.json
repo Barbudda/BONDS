@@ -1,0 +1,38 @@
+{
+  "id": "175f74d5f2a92275fb4fa14dd47a0e64cf96174c",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/dangranaz/nxm-webtomd",
+  "title": "dangranaz/nxm-webtomd",
+  "author": "dangranaz",
+  "publishedAt": "2026-09-16T04:07:24.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "A small, dependency-light MCP server that fetches web articles and converts them to clean Markdown (stdio).",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai",
+      "ai-agents",
+      "claude",
+      "developer-tools",
+      "html-to-markdown",
+      "llm",
+      "markdown",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "opencode",
+      "readability",
+      "rust",
+      "web-scraping"
+    ],
+    "language": "Rust",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-09-16T04:28:02Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-16T07:00:05.817Z",
+  "statut": "nouveau"
+}

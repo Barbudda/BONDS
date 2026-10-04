@@ -1,0 +1,30 @@
+{
+  "id": "a9d7c4f6a779f9e6395a9df776a9fbeee6b30afc",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/vibecodedapps-official/codex-review-skills",
+  "title": "vibecodedapps-official/codex-review-skills",
+  "author": "vibecodedapps-official",
+  "publishedAt": "2026-09-18T08:32:14.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "A Codex plugin for $code-review: five sub-reviews run at once, then a pass that tries to disprove every finding. Covers correctness, the repository's own instruction files, testing, breaking changes, and change size.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "code-review",
+      "codex",
+      "codex-plugin",
+      "developer-tools",
+      "openai-codex"
+    ],
+    "language": "Shell",
+    "license": "MIT",
+    "pushed_at": "2026-09-20T08:09:26Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "22cc5fdfddf45c61989a6a8385c2a3f847305715",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/OceanHu123/course-notes-skill",
+  "title": "OceanHu123/course-notes-skill",
+  "author": "OceanHu123",
+  "publishedAt": "2026-09-17T07:29:20.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Turn Canvas/Ed lecture PDFs & Ed slides into structured study notes (Trae/Cursor Agent Skill)",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "canvas-lms",
+      "cursor-skills",
+      "edstem",
+      "ocr",
+      "study-notes",
+      "trae",
+      "trae-skills"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-17T08:28:20Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-17T09:22:07.774Z",
+  "statut": "nouveau"
+}

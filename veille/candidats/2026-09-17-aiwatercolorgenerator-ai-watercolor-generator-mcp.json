@@ -1,0 +1,29 @@
+{
+  "id": "d8f732bb6c932f42ac1fdf7dbb45a5ea75b6c141",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/AIWatercolorGenerator/ai-watercolor-generator-mcp",
+  "title": "AIWatercolorGenerator/ai-watercolor-generator-mcp",
+  "author": "AIWatercolorGenerator",
+  "publishedAt": "2026-09-17T03:47:08.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Local stdio MCP server for creating and editing AI watercolor artwork.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-image-generation",
+      "image-editing",
+      "mcp-server",
+      "stdio",
+      "watercolor"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-17T07:11:42Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-17T09:22:07.774Z",
+  "statut": "nouveau"
+}

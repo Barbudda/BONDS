@@ -1,0 +1,28 @@
+{
+  "id": "4e90a4341f4925b38791c90d457bda958dd8c390",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/ringalls2020/youtube-transcript",
+  "title": "ringalls2020/youtube-transcript",
+  "author": "ringalls2020",
+  "publishedAt": "2026-09-23T04:00:50.000Z",
+  "stars": 1,
+  "score": 4,
+  "description": "Agent skill that fetches a public YouTube transcript from a URL. No API key.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "skill",
+      "transcripts",
+      "youtube"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-23T05:38:13Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-23T07:00:04.586Z",
+  "statut": "nouveau"
+}

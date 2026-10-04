@@ -1,0 +1,32 @@
+{
+  "id": "15523b257ead6791762d41512a41504890445325",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/WowWashington/CLI-Commander",
+  "title": "WowWashington/CLI-Commander",
+  "author": "WowWashington",
+  "publishedAt": "2026-09-29T05:48:11.000Z",
+  "stars": 0,
+  "score": 1,
+  "description": "A compact private console for Claude Code, Codex and Gemini CLI sessions, with mobile access over Tailscale and safe inactivity archiving.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "claude-code",
+      "codex",
+      "gemini-cli",
+      "mobile",
+      "self-hosted",
+      "tailscale",
+      "terminal",
+      "tmux"
+    ],
+    "language": "Python",
+    "license": null,
+    "pushed_at": "2026-09-29T05:58:43Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-29T07:31:02.834Z",
+  "statut": "nouveau"
+}

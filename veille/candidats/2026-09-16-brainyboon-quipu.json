@@ -1,0 +1,30 @@
+{
+  "id": "7d4b796174131b3e90c099b308371a38792223c7",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/brainyboon/quipu",
+  "title": "brainyboon/quipu",
+  "author": "brainyboon",
+  "publishedAt": "2026-09-15T13:43:04.000Z",
+  "stars": 0,
+  "score": 1,
+  "description": "Quipu: memory for Claude Code that keeps up when things change. Tied with mem0 on MemConflict at a twentieth of its ingest time. No model on the prompt path.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "claude-code",
+      "claude-code-plugin",
+      "embeddings",
+      "llm-memory",
+      "memory",
+      "sqlite"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-16T05:56:27Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-16T07:00:05.817Z",
+  "statut": "nouveau"
+}

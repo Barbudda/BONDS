@@ -1,0 +1,29 @@
+{
+  "id": "ac07595aaa0b236b27c2ed0ffa6f99a59e8a3e41",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/BrianArfi/id-voice-gate",
+  "title": "BrianArfi/id-voice-gate",
+  "author": "BrianArfi",
+  "publishedAt": "2026-10-02T06:53:23.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Catch AI-written Indonesian that reads like a translation, before it ships. Lint plus a native-ear LLM judge, safe auto-rewrite, fail-closed. CLI and Claude Code skill.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "ai-writing",
+      "bahasa-indonesia",
+      "claude-code",
+      "indonesian",
+      "linter"
+    ],
+    "language": "Python",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-10-02T06:53:40Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-02T07:00:05.032Z",
+  "statut": "nouveau"
+}

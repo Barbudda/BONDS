@@ -1,0 +1,32 @@
+{
+  "id": "d999e9f65d6609ddbda259fbcf4e2170b4909d6a",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/b2bsearch/skills",
+  "title": "b2bsearch/skills",
+  "author": "b2bsearch",
+  "publishedAt": "2026-10-02T06:04:02.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent skills for B2B contact enrichment and people search on Apify: LinkedIn to email and phone, reverse email lookup, decision makers, company employees",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "apify",
+      "b2b",
+      "claude-code",
+      "contact-enrichment",
+      "lead-generation",
+      "linkedin",
+      "mcp"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-10-02T06:04:08Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-02T07:00:05.032Z",
+  "statut": "nouveau"
+}

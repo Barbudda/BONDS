@@ -1,0 +1,35 @@
+{
+  "id": "8f23fad589af4c5916d4eaa674d9b358e7cf95f1",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/gitjburns/inject-file",
+  "title": "gitjburns/inject-file",
+  "author": "gitjburns",
+  "publishedAt": "2026-09-15T03:52:42.000Z",
+  "stars": 1,
+  "score": 4,
+  "description": "Put files into a Claude Code session's context without the agent reading them.",
+  "raw": {
+    "topic": "claude-code-skills",
+    "topics": [
+      "agent-tools",
+      "agentic-coding",
+      "claude-code",
+      "claude-code-skills",
+      "coding-agent",
+      "context-management",
+      "deterministic-ai",
+      "deterministic-execution",
+      "injector-tool",
+      "token-efficiency",
+      "token-optimization"
+    ],
+    "language": "Shell",
+    "license": "MIT",
+    "pushed_at": "2026-09-15T03:53:26Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-16T07:00:05.817Z",
+  "statut": "nouveau"
+}

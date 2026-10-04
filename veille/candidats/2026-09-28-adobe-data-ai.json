@@ -1,0 +1,31 @@
+{
+  "id": "0ab518c9cfaf370dbf24e54bd27085068da2e3ac",
+  "source": "npm",
+  "kind": "skill",
+  "url": "https://www.npmjs.com/package/@adobe/data-ai",
+  "title": "@adobe/data-ai",
+  "author": "krisnye",
+  "publishedAt": "2026-09-28T04:02:27.200Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Cross-agent architecture skills for @adobe/data — installable as a Claude Code plugin or copied into any Agent-Skills-compatible agent (Cursor, Codex).",
+  "raw": {
+    "version": "0.10.21",
+    "repository": null,
+    "homepage": null,
+    "license": "MIT",
+    "keywords": [
+      "adobe",
+      "data",
+      "agent-skills",
+      "claude-code",
+      "cursor",
+      "codex",
+      "skills"
+    ],
+    "downloadsWeekly": 21601,
+    "keyword": "claude-code"
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

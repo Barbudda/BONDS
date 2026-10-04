@@ -1,0 +1,21 @@
+{
+  "id": "18811815aa69588e4bc0ac3494ad8ee1220dc6c9",
+  "source": "hn",
+  "kind": "inconnu",
+  "url": "https://github.com/e6qu/sclaude",
+  "title": "Show HN: Bash sandbox script for Claude and codex CLI",
+  "author": "iwwr",
+  "publishedAt": "2026-09-15T10:51:54.000Z",
+  "stars": 1,
+  "score": -2,
+  "description": "I've been working on and off on this project to have a reasonably easy way to run a docker sandbox on my machine. Recently with claude \"auto mode\" not working as \"automatically\" as before I resurrected this. Hopefully it is of use to you too. Usage: sclaude &#x2F; scodex just like you'd call claude",
+  "raw": {
+    "objectID": "49710493",
+    "hnUrl": "https://news.ycombinator.com/item?id=49710493",
+    "points": 1,
+    "num_comments": 0,
+    "query": "claude code"
+  },
+  "collecteLe": "2026-09-16T07:00:05.817Z",
+  "statut": "nouveau"
+}

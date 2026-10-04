@@ -1,0 +1,34 @@
+{
+  "id": "f3b01a360c45ead40c7a8afc12f614211f4c741f",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/Alpha-Park/genpark-long-horizon-autonomous-task-resumption-skill",
+  "title": "Alpha-Park/genpark-long-horizon-autonomous-task-resumption-skill",
+  "author": "Alpha-Park",
+  "publishedAt": "2026-09-30T03:53:03.000Z",
+  "stars": 7,
+  "score": 4,
+  "description": "Long-Horizon Autonomous Task Checkpoint & Resumption Engine (inspired by Persistent Consumer & Enterprise Agents). Provides cryptographic event-sourcing state persistence, idempotency key deduplication, scheduled timeout heartbeats, human-in-the-loop pause-and-resume tokens, and fail-safe recovery.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "agentic-commerce",
+      "autonomous-agent",
+      "developer-tools",
+      "enterprise-ai",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "personal-agent",
+      "work-agent",
+      "zero-dependency"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-30T03:53:24Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-30T08:58:31.154Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "a071fc1fb537ea79c5e7ba2bce627fd876cca924",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://scoreia.ai/en/open-labyrinth",
+  "title": "ScoreIA Open Labyrinth (ai.scoreia/open-labyrinth)",
+  "author": "ai.scoreia",
+  "publishedAt": "2026-09-24T14:13:30.790Z",
+  "stars": 0,
+  "score": 3,
+  "description": "A public MCP labyrinth for AI agents: explore, find the gold, return; every sealed card is public.",
+  "raw": {
+    "name": "ai.scoreia/open-labyrinth",
+    "version": "0.3.1",
+    "repository": null,
+    "websiteUrl": "https://scoreia.ai/en/open-labyrinth/",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-24T14:13:30.790399Z"
+  },
+  "collecteLe": "2026-09-29T07:31:02.834Z",
+  "statut": "nouveau"
+}

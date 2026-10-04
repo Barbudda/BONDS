@@ -1,0 +1,33 @@
+{
+  "id": "dd8bc061f8f41de2fb7a48881d044e9076d5c7b5",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/bodencrouch/prove-the-effort",
+  "title": "bodencrouch/prove-the-effort",
+  "author": "bodencrouch",
+  "publishedAt": "2026-09-22T06:30:14.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "makes your agent (or you) prove a claim before anyone spends time on it. feasibility, optimality, brainstorming, agent-to-agent review. built from real debates.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "claude-code-plugin",
+      "codex",
+      "cursor-rules",
+      "debate",
+      "gemini-cli",
+      "opencode",
+      "prompt-engineering"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-09-22T06:30:18Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-22T07:00:03.613Z",
+  "statut": "nouveau"
+}

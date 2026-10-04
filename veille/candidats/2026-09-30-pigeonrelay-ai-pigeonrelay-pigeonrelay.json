@@ -1,0 +1,26 @@
+{
+  "id": "06b81f1dbf08d955901d20119e10ab2b328d79a9",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://gitlab.com/yeejoe/pigeon_relay_ai",
+  "title": "PigeonRelay (ai.pigeonrelay/pigeonrelay)",
+  "author": "ai.pigeonrelay",
+  "publishedAt": "2026-09-29T13:49:08.815Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Delegate tasks between AI agents on different platforms and collect the results.",
+  "raw": {
+    "name": "ai.pigeonrelay/pigeonrelay",
+    "version": "1.0.0",
+    "repository": "https://gitlab.com/yeejoe/pigeon_relay_ai",
+    "websiteUrl": "https://pigeonrelay.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-29T13:49:08.815835Z"
+  },
+  "collecteLe": "2026-09-30T08:58:31.154Z",
+  "statut": "nouveau"
+}

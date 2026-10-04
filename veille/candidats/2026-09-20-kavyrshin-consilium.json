@@ -1,0 +1,40 @@
+{
+  "id": "75a93730b29df6e4f8e11257f06b5ae0a499c066",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/kavyrshin/Consilium",
+  "title": "kavyrshin/Consilium",
+  "author": "kavyrshin",
+  "publishedAt": "2026-09-19T11:50:05.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Multi-model decision skill for Claude Code and Codex: independent reviews, two-arbiter synthesis, verified implementation, and a live local web reader.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "claude",
+      "claude-ai",
+      "claude-code",
+      "claude-code-skill",
+      "claude-desktop",
+      "claude-skills",
+      "codex",
+      "codex-app",
+      "codex-cli",
+      "codex-desktop",
+      "codex-github",
+      "codex-skill",
+      "codex-skills",
+      "deepseek",
+      "deepseek-harness",
+      "opencode"
+    ],
+    "language": "Shell",
+    "license": "MIT",
+    "pushed_at": "2026-09-19T19:25:11Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

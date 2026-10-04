@@ -1,0 +1,35 @@
+{
+  "id": "da290e3d020b1ad19904c81f62239fabc20dbff7",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/mvoshell652/playlist",
+  "title": "mvoshell652/playlist",
+  "author": "mvoshell652",
+  "publishedAt": "2026-09-18T21:41:30.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Playlist for Claude Code lets you group your installed skills under one name, then load them all from the slash menu with /playlist:name.",
+  "raw": {
+    "topic": "claude-code-skills",
+    "topics": [
+      "agent-skills",
+      "anthropic",
+      "claude",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-code-skills",
+      "claude-plugin",
+      "claude-skills",
+      "developer-tools",
+      "productivity",
+      "slash-commands"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-18T23:14:46Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

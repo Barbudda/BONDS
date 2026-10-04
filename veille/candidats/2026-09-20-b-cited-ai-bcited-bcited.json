@@ -1,0 +1,27 @@
+{
+  "id": "4167cb65580e834597f879b049f761a414c3b7aa",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/cmunkres/bcited-cf",
+  "title": "b/cited (ai.bcited/bcited)",
+  "author": "ai.bcited",
+  "publishedAt": "2026-09-17T18:08:09.491Z",
+  "stars": 0,
+  "score": -1,
+  "description": "AEO tools: scan any URL for AI-citation readiness, read the public leaderboard and citation panel.",
+  "raw": {
+    "name": "ai.bcited/bcited",
+    "version": "0.6.0",
+    "repository": "https://github.com/cmunkres/bcited-cf",
+    "websiteUrl": "https://bcited.ai/claude-skill",
+    "remotes": [
+      "streamable-http",
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-17T18:08:09.491324Z"
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

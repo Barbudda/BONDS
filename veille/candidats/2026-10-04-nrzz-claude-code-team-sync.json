@@ -1,0 +1,42 @@
+{
+  "id": "5de3f392ca95df33e57c4205fb745655915d966c",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/nrzz/claude-code-team-sync",
+  "title": "nrzz/claude-code-team-sync",
+  "author": "nrzz",
+  "publishedAt": "2026-10-03T17:14:03.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Share Claude Code sessions, notes and team context with coworkers: hand over, load or resume a teammate's session through a git branch, a git repo or a synced folder (OneDrive, SharePoint, Teams, Google Drive).",
+  "raw": {
+    "topic": "claude-code-skills",
+    "topics": [
+      "agentic-coding",
+      "ai-coding",
+      "anthropic",
+      "claude",
+      "claude-code",
+      "claude-code-hooks",
+      "claude-code-skills",
+      "claude-code-toolkit",
+      "cli",
+      "collaboration",
+      "developer-tools",
+      "git",
+      "knowledge-sharing",
+      "llm",
+      "nodejs",
+      "team",
+      "token-optimization",
+      "zero-dependency"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-04T00:09:44Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-04T07:00:05.128Z",
+  "statut": "nouveau"
+}

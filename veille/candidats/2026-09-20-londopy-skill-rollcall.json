@@ -1,0 +1,33 @@
+{
+  "id": "2f8f1d64e7bece79e8d225dad64c76fef3151a20",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Londopy/skill-rollcall",
+  "title": "Londopy/skill-rollcall",
+  "author": "Londopy",
+  "publishedAt": "2026-09-19T21:20:00.000Z",
+  "stars": 1,
+  "score": 5,
+  "description": "Take a roll call of your Claude Code skills - who's here, who's new, who's not going to show up.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-code-skills",
+      "claude-skills",
+      "developer-tools",
+      "linter",
+      "python",
+      "skills"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-19T23:24:22Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

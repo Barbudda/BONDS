@@ -1,0 +1,26 @@
+{
+  "id": "7f906f661b9ef60aabb87b22a26fa1cd0ae0f656",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://api.daystruct.ai/integrations/source-packages",
+  "title": "Daystruct (ai.daystruct.api/daystruct)",
+  "author": "ai.daystruct.api",
+  "publishedAt": "2026-09-22T06:13:14.400Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Find source-package workflows, inspect live prices and evidence, and connect with a scoped key.",
+  "raw": {
+    "name": "ai.daystruct.api/daystruct",
+    "version": "1.2.0",
+    "repository": null,
+    "websiteUrl": "https://api.daystruct.ai/integrations/source-packages",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-22T06:13:14.400184Z"
+  },
+  "collecteLe": "2026-09-22T07:00:03.613Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "7f75996901a6c762e444d8dfb4f368ddbcee92ab",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/scodge-24/mcdx-toolbox",
+  "title": "scodge-24/mcdx-toolbox",
+  "author": "scodge-24",
+  "publishedAt": "2026-09-26T18:43:58.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Let your AI agent write, edit and check Mathcad Prime calculations.",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "claude-code",
+      "claude-plugin",
+      "cli",
+      "engineering",
+      "mathcad",
+      "mathcad-prime",
+      "mcdx",
+      "mcp-server",
+      "model-context-protocol",
+      "python"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-26T21:08:43Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

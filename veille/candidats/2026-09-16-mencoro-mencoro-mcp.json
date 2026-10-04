@@ -1,0 +1,34 @@
+{
+  "id": "9999f0d7202e567faa333bc4e025e86d46657588",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/mencoro/mencoro-mcp",
+  "title": "mencoro/mencoro-mcp",
+  "author": "mencoro",
+  "publishedAt": "2026-09-15T14:29:35.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Public metadata and stdio bridge for the hosted Mencoro MCP server — brand visibility in AI search for Claude, ChatGPT, Cursor and any MCP client.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-search",
+      "ai-visibility",
+      "brand-monitoring",
+      "generative-engine-optimization",
+      "geo",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "share-of-voice",
+      "streamable-http"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-15T21:41:51Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-16T07:00:05.817Z",
+  "statut": "nouveau"
+}

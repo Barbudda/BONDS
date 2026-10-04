@@ -1,0 +1,26 @@
+{
+  "id": "35bfdac07c424394317a7eeae94f4a25d9507605",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/FairMind-Gen-AI-Studio/fairmind-mcp",
+  "title": "FairMind Project Context (ai.fairmind/project-context)",
+  "author": "ai.fairmind",
+  "publishedAt": "2026-09-17T10:43:28.937Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Project memory for coding agents: requirements, decisions, code graph and delivery telemetry.",
+  "raw": {
+    "name": "ai.fairmind/project-context",
+    "version": "1.0.1",
+    "repository": "https://github.com/FairMind-Gen-AI-Studio/fairmind-mcp",
+    "websiteUrl": "https://www.fairmind.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-17T10:43:28.937791Z"
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

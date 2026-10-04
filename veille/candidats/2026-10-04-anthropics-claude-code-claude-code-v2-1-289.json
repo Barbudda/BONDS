@@ -1,0 +1,20 @@
+{
+  "id": "811b330a28e179d4f3865b830476b7a06c4972a5",
+  "source": "atom-feeds",
+  "kind": "cli",
+  "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.289",
+  "title": "anthropics/claude-code — Claude Code v2.1.289",
+  "author": null,
+  "publishedAt": "2026-10-03T23:06:56.000Z",
+  "stars": 0,
+  "score": 7,
+  "description": "• Fixed a deny or ask rule on a nested part of a compound shell command not holding over a user-installed mod's approval on managed machines • Fixed the terminal freezing on short code blocks with many unclosed <script> tags or deeply nested ${ substitutions • Fixed Read deny rules not applying to f",
+  "raw": {
+    "repo": "anthropics/claude-code",
+    "feed": "changelog",
+    "feedUrl": "https://raw.githubusercontent.com/anthropics/claude-code/main/feed.xml",
+    "entryId": "https://github.com/anthropics/claude-code/releases/tag/v2.1.289"
+  },
+  "collecteLe": "2026-10-04T07:00:05.128Z",
+  "statut": "nouveau"
+}

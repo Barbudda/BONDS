@@ -1,0 +1,39 @@
+{
+  "id": "f6480c4227ddc66a002049ec146195ed09d6fe3f",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/atarico/fix-cv-find-job-skill",
+  "title": "atarico/fix-cv-find-job-skill",
+  "author": "atarico",
+  "publishedAt": "2026-09-18T18:55:09.000Z",
+  "stars": 0,
+  "score": 1,
+  "description": "Fixes your CV and finds you a job. A Claude skill that audits your resume like a recruiter, rewrites it ATS-ready, searches job boards, applies for you and triages your inbox. Any industry.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agent",
+      "anthropic",
+      "ats",
+      "career",
+      "claude",
+      "claude-code",
+      "claude-skill",
+      "cover-letter",
+      "cv",
+      "job-application",
+      "job-search",
+      "linkedin",
+      "resume",
+      "resume-builder"
+    ],
+    "language": "Python",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-09-20T04:52:37Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

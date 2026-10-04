@@ -1,0 +1,20 @@
+{
+  "id": "1e838dc85975c074d0b491d34707b3d487fe7a6e",
+  "source": "atom-feeds",
+  "kind": "plugin",
+  "url": "https://github.com/anthropics/claude-plugins-official/commit/ff833bd7231262a8521ab3728c5625dc6c4f4a1d",
+  "title": "anthropics/claude-plugins-official — code-modernization: make rule consolidation auditable and injection-safe",
+  "author": "morganl-ant",
+  "publishedAt": "2026-09-25T04:22:06.000Z",
+  "stars": 0,
+  "score": 7,
+  "description": "code-modernization: make rule consolidation auditable and injection-safe Follow-ups from review of the consolidation pass: - The agent is a restricted type with the same read-only wording as its siblings, and every field on its numbered list is a single bounded line, so a rule name containing",
+  "raw": {
+    "repo": "anthropics/claude-plugins-official",
+    "feed": "commits",
+    "feedUrl": "https://github.com/anthropics/claude-plugins-official/commits.atom",
+    "entryId": "tag:github.com,2008:Grit::Commit/ff833bd7231262a8521ab3728c5625dc6c4f4a1d"
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

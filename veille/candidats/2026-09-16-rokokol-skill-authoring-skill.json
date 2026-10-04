@@ -1,0 +1,42 @@
+{
+  "id": "01e5d9fde68cb54e1592fb038d770e002653aec0",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/rokokol/skill-authoring-skill",
+  "title": "rokokol/skill-authoring-skill",
+  "author": "rokokol",
+  "publishedAt": "2026-09-15T13:28:32.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "How a good skill is written, and the gate that checks it",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "anthropic",
+      "bash",
+      "claude",
+      "claude-code",
+      "claude-skills",
+      "conventions",
+      "developer-tools",
+      "documentation",
+      "linter",
+      "prompt-engineering",
+      "shell",
+      "skill",
+      "skill-authoring",
+      "skill-design",
+      "skill-md",
+      "skills",
+      "skills-sh"
+    ],
+    "language": "Shell",
+    "license": "MIT",
+    "pushed_at": "2026-09-16T06:47:35Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-16T07:00:05.817Z",
+  "statut": "nouveau"
+}

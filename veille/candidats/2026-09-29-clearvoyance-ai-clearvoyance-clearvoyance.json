@@ -1,0 +1,26 @@
+{
+  "id": "4ca45a48b463e9cd8f74cb842ac81a600e843972",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://clearvoyance.ai/aeo",
+  "title": "Clearvoyance (ai.clearvoyance/clearvoyance)",
+  "author": "ai.clearvoyance",
+  "publishedAt": "2026-09-27T01:10:04.484Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Anonymous feedback from real people by voice or text, with an AI report. Flat price per campaign.",
+  "raw": {
+    "name": "ai.clearvoyance/clearvoyance",
+    "version": "1.1.0",
+    "repository": null,
+    "websiteUrl": "https://clearvoyance.ai/aeo#mcp-integration",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-27T01:10:04.484024Z"
+  },
+  "collecteLe": "2026-09-29T07:31:02.834Z",
+  "statut": "nouveau"
+}

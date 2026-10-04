@@ -1,0 +1,30 @@
+{
+  "id": "ff48e9d0b2d21799d001505fcee34bf783bf0914",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/gorocket-company/humanizer-ja-everyticket",
+  "title": "gorocket-company/humanizer-ja-everyticket",
+  "author": "gorocket-company",
+  "publishedAt": "2026-09-20T05:51:50.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "AIが書いた日本語から「AIっぽさ」を消し、事実を変えずに人が書いたように整える Claude Code スキル。旅行・イベント記事、X投稿、アプリ文言向け。",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "ai-writing",
+      "claude-code",
+      "claude-skills",
+      "humanizer",
+      "japanese",
+      "travel"
+    ],
+    "language": "Python",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-09-20T05:52:29Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

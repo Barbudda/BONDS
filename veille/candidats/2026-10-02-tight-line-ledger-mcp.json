@@ -1,0 +1,29 @@
+{
+  "id": "f0fb9eb119bb3c9d022dbd9e26e4a8dd8f72db69",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/Tight-Line/ledger-mcp",
+  "title": "Tight-Line/ledger-mcp",
+  "author": "Tight-Line",
+  "publishedAt": "2026-10-02T00:42:28.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Intuit's QuickBooks Online MCP server, served remotely with OAuth sign-in and an email allowlist",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "accounting",
+      "accounting-software",
+      "accounting-tools",
+      "mcp",
+      "mcp-server"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-02T03:32:00Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-02T07:00:05.032Z",
+  "statut": "nouveau"
+}

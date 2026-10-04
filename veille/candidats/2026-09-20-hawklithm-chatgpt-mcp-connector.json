@@ -1,0 +1,35 @@
+{
+  "id": "7df19d5f310e5dba000a88af69ab209b5db76bc2",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/hawklithm/chatgpt-mcp-connector",
+  "title": "hawklithm/chatgpt-mcp-connector",
+  "author": "hawklithm",
+  "publishedAt": "2026-09-18T16:43:51.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "An Agent Skill that installs, configures and connects Waishnav/devspace to the ChatGPT web UI, end to end.一个基于 Waishnav/devspace 搭建的接入向导：让 AI 自动把 DevSpace 装好、配好，并接入 ChatGPT 网页版，直到它真的能读写你指定的本地目录。",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "agent-skill",
+      "agent-skills",
+      "chatgpt",
+      "claude-skill",
+      "cli",
+      "connector",
+      "devspace",
+      "mcp",
+      "mcp-server",
+      "oauth",
+      "tailscale"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-20T01:36:32Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

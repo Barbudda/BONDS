@@ -1,0 +1,28 @@
+{
+  "id": "7701ac740943cfe5d9713a95e9cdce886e58938e",
+  "source": "npm",
+  "kind": "skill",
+  "url": "https://www.npmjs.com/package/@mdgchamomile/pi-subagent",
+  "title": "@mdgchamomile/pi-subagent",
+  "author": "GitHub Actions",
+  "publishedAt": "2026-09-26T18:05:47.573Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Run bounded, read-only Pi subagents without filling the parent context with intermediate investigation output",
+  "raw": {
+    "version": "0.5.0",
+    "repository": "https://github.com/MDGChamomile/pi-subagent",
+    "homepage": "https://github.com/MDGChamomile/pi-subagent",
+    "license": "MIT",
+    "keywords": [
+      "pi-package",
+      "pi-coding-agent",
+      "agent-skill",
+      "subagent"
+    ],
+    "downloadsWeekly": 594,
+    "keyword": "agent-skill"
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

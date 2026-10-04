@@ -1,0 +1,38 @@
+{
+  "id": "2103df4e5e6939b177e327c96e6e96928982f470",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/g1og1ogo/token-usage-dashboard",
+  "title": "g1og1ogo/token-usage-dashboard",
+  "author": "g1og1ogo",
+  "publishedAt": "2026-09-18T04:36:54.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "WorkBuddy / CodeBuddy Token 消耗看板技能：扫描本机会话日志，按业务主线归因、拆解缓存命中与思考 token，生成单文件离线 HTML 报表。零依赖、只读、不内置价格表。Token usage & cost dashboard Skill for WorkBuddy / CodeBuddy.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-cost",
+      "cache-hit-rate",
+      "claude-code",
+      "codebuddy",
+      "cost-tracking",
+      "llm-observability",
+      "offline-html",
+      "python",
+      "skill",
+      "token-counter",
+      "token-usage",
+      "usage-dashboard",
+      "workbuddy"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-20T03:58:56Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

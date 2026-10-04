@@ -1,0 +1,26 @@
+{
+  "id": "edd1db3ed0d2ed6ed8fef70e8229dd70da2fef07",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://docs.hlix.ai/mcp",
+  "title": "Hlix (ai.hlix/hlix)",
+  "author": "ai.hlix",
+  "publishedAt": "2026-09-29T02:29:24.440Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Build software with your Hlix cloud team: start work, check progress, preview, review and ship.",
+  "raw": {
+    "name": "ai.hlix/hlix",
+    "version": "0.4.0",
+    "repository": null,
+    "websiteUrl": "https://docs.hlix.ai/mcp/",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-29T02:29:24.440029Z"
+  },
+  "collecteLe": "2026-09-29T07:31:02.834Z",
+  "statut": "nouveau"
+}

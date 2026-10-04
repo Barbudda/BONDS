@@ -1,0 +1,42 @@
+{
+  "id": "3e4b2a9817250eaef516015f260c02e35cb6a95d",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/Warddamn/tiny-tools",
+  "title": "Warddamn/tiny-tools",
+  "author": "Warddamn",
+  "publishedAt": "2026-09-19T17:14:29.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Small, local-first MCP tools that let AI agents know things about files without reading them. tiny-context: outline, search, slice, SQL, log clusters, diffs, validation, extraction for PDF/DOCX/PPTX/XLSX and more.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "agent-tools",
+      "ai-agents",
+      "claude-code",
+      "context-engineering",
+      "csv",
+      "cursor",
+      "developer-tools",
+      "docx",
+      "duckdb",
+      "local-first",
+      "logs",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "pdf",
+      "tokens",
+      "typescript",
+      "xlsx"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-19T23:38:22Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

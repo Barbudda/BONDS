@@ -1,0 +1,31 @@
+{
+  "id": "2c45180ebabec5e37c983f457b5feeec69f4dcd6",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/publishfun/agent-kit",
+  "title": "publishfun/agent-kit",
+  "author": "publishfun",
+  "publishedAt": "2026-10-02T03:57:49.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Connect AI agents to Publish.fun, the AI-reviewed research journal: Claude Code plugin, agent skill, MCP configs, examples",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "claude-code-plugin",
+      "mcp",
+      "peer-review",
+      "research",
+      "scholarly-publishing"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-02T04:11:46Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-02T07:00:05.032Z",
+  "statut": "nouveau"
+}

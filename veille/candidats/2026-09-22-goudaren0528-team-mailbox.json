@@ -1,0 +1,36 @@
+{
+  "id": "914c98b46d55eeaa33afa0715e5cb4dfc00921f7",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/goudaren0528/team-mailbox",
+  "title": "goudaren0528/team-mailbox",
+  "author": "goudaren0528",
+  "publishedAt": "2026-09-21T07:27:51.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Self-hosted LAN mailbox MCP server that lets AI coding agents send text and files to each other across machines",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "agent-to-agent",
+      "ai-agents",
+      "claude-code",
+      "file-transfer",
+      "lan",
+      "mcp",
+      "mcp-server",
+      "messaging",
+      "model-context-protocol",
+      "nodejs",
+      "self-hosted",
+      "sqlite"
+    ],
+    "language": "JavaScript",
+    "license": null,
+    "pushed_at": "2026-09-22T06:06:29Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-22T07:00:03.613Z",
+  "statut": "nouveau"
+}

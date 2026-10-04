@@ -1,0 +1,31 @@
+{
+  "id": "3f434129c6cdd589529d4a318e7e78fd24191d66",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/posteverywhere/mcp",
+  "title": "ai.posteverywhere/mcp",
+  "author": "ai.posteverywhere",
+  "publishedAt": "2026-09-29T16:26:18.325Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Schedule and publish social posts to 11 platforms with media, campaigns, analytics and AI captions",
+  "raw": {
+    "name": "ai.posteverywhere/mcp",
+    "version": "1.9.0",
+    "repository": "https://github.com/posteverywhere/mcp",
+    "websiteUrl": null,
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [
+      {
+        "registryType": "npm",
+        "identifier": "@posteverywhere/mcp"
+      }
+    ],
+    "status": "active",
+    "updatedAt": "2026-09-29T16:26:18.325112Z"
+  },
+  "collecteLe": "2026-09-30T08:58:31.154Z",
+  "statut": "nouveau"
+}

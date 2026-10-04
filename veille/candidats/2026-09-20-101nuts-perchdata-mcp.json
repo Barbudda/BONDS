@@ -1,0 +1,31 @@
+{
+  "id": "0ebded4a45123379fb7eaa364ae108dfd9bda7da",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/101NUTS/perchdata-mcp",
+  "title": "101NUTS/perchdata-mcp",
+  "author": "101NUTS",
+  "publishedAt": "2026-09-19T19:37:18.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Perch Data: six data tools for AI agents (Kalshi/Polymarket weather, tennis odds, Nashville permits) as MCP tools via Apify",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "apify",
+      "kalshi",
+      "mcp",
+      "mcp-server",
+      "polymarket",
+      "prediction-markets",
+      "weather"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-09-19T22:42:11Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

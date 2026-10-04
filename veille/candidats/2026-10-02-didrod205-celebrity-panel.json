@@ -1,0 +1,32 @@
+{
+  "id": "27b4b31e30b01521f510ed2f69953873be3408f4",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/didrod205/celebrity-panel",
+  "title": "didrod205/celebrity-panel",
+  "author": "didrod205",
+  "publishedAt": "2026-10-01T05:32:01.000Z",
+  "stars": 1,
+  "score": 4,
+  "description": "유명인 가상 패널이 고민·아이디어·사업 계획을 검토하는 Claude Code·Codex 스킬. 15개 모드, 인물 33명, /postmortem·/pivot·/jury·/wildcard. A virtual celebrity panel skill (Korean).",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "brainstorming",
+      "claude-code",
+      "claude-skills",
+      "codex",
+      "codex-skills",
+      "decision-making",
+      "korean"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-02T02:17:50Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-02T07:00:05.032Z",
+  "statut": "nouveau"
+}

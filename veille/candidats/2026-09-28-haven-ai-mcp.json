@@ -1,0 +1,36 @@
+{
+  "id": "3b3bde778c4d01f92ebf22b60628605956d0fa7a",
+  "source": "npm",
+  "kind": "mcp",
+  "url": "https://www.npmjs.com/package/@haven_ai/mcp",
+  "title": "@haven_ai/mcp",
+  "author": "GitHub Actions",
+  "publishedAt": "2026-09-26T18:43:14.260Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Haven MCP server for local, non-custodial AI-agent payments — pay x402 (HTTP 402) APIs within on-chain-enforced budgets.",
+  "raw": {
+    "version": "0.6.0-alpha.0",
+    "repository": "https://github.com/d-hinders/Haven-AI",
+    "homepage": "https://github.com/d-hinders/Haven-AI",
+    "license": "MIT",
+    "keywords": [
+      "haven",
+      "mcp",
+      "mcp-server",
+      "ai-agent",
+      "agent-payments",
+      "x402",
+      "402",
+      "payments",
+      "spending-limit",
+      "budget",
+      "usdc",
+      "non-custodial"
+    ],
+    "downloadsWeekly": 4908,
+    "keyword": "mcp-server"
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

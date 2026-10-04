@@ -1,0 +1,26 @@
+{
+  "id": "52af136c1deafaea3c4e946f6b6c12939c1065b5",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://machinerelations.ai/machine-relations-index",
+  "title": "Machine Relations Index (ai.machinerelations/mri)",
+  "author": "ai.machinerelations",
+  "publishedAt": "2026-10-02T07:57:01.006Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Which source domains AI answer engines cite, by buyer category and question shape.",
+  "raw": {
+    "name": "ai.machinerelations/mri",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://machinerelations.ai/machine-relations-index",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-02T07:57:01.006798Z"
+  },
+  "collecteLe": "2026-10-04T07:00:05.128Z",
+  "statut": "nouveau"
+}

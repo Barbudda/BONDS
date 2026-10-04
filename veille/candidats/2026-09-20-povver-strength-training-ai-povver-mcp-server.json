@@ -1,0 +1,26 @@
+{
+  "id": "8d5897d01702b4f120411c40727b618eb3b071c1",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/bvatech/povver-mcp",
+  "title": "Povver — Strength Training (ai.povver/mcp-server)",
+  "author": "ai.povver",
+  "publishedAt": "2026-09-17T17:49:24.282Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Your strength-training data for any AI assistant: workouts, progress, muscle volume, routines.",
+  "raw": {
+    "name": "ai.povver/mcp-server",
+    "version": "1.0.0",
+    "repository": "https://github.com/bvatech/povver-mcp",
+    "websiteUrl": "https://mcp.povver.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-17T17:49:24.282825Z"
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

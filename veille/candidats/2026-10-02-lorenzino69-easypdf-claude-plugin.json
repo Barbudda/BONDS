@@ -1,0 +1,32 @@
+{
+  "id": "5a9fe3ef5735b6193bdb8504ca0d95c8fcca1b58",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/Lorenzino69/easypdf-claude-plugin",
+  "title": "Lorenzino69/easypdf-claude-plugin",
+  "author": "Lorenzino69",
+  "publishedAt": "2026-10-01T09:44:41.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "EasyPDF plugin for Claude Code and Cowork: edit PDF text in place, compress under a portal's size limit, build application packets, translate and convert PDFs.",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "anthropic",
+      "claude",
+      "claude-code",
+      "claude-plugin",
+      "compress-pdf",
+      "mcp",
+      "pdf",
+      "pdf-editor"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-10-01T10:09:43Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-02T07:00:05.032Z",
+  "statut": "nouveau"
+}

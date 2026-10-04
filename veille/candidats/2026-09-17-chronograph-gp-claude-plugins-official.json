@@ -1,0 +1,27 @@
+{
+  "id": "319509691d3d8be86f40c740e7b4e0e21332149f",
+  "source": "marketplaces",
+  "kind": "plugin",
+  "url": "https://github.com/chronograph-pe/chronograph-gp-claude-plugin",
+  "title": "chronograph-gp (claude-plugins-official)",
+  "author": "Chronograph",
+  "publishedAt": null,
+  "stars": 0,
+  "score": 8,
+  "description": "Portfolio monitoring, valuations and analytics for private-capital GP teams using the Chronograph connector: portfolio-company one-pagers, fund quarterly review packs, markup/markdown briefs, TVPI attribution and budget-vs-actuals. Requires a Chronograph account and the Chronograph connector.",
+  "raw": {
+    "marketplace": "anthropics/claude-plugins-official",
+    "name": "chronograph-gp",
+    "category": "productivity",
+    "version": null,
+    "homepage": "https://www.chronograph.pe/",
+    "keywords": [],
+    "source": {
+      "source": "url",
+      "url": "https://github.com/chronograph-pe/chronograph-gp-claude-plugin.git",
+      "sha": "35cb3d12cf4e24823c0efca4abe6f13c2fd0e5f5"
+    }
+  },
+  "collecteLe": "2026-09-17T09:22:07.774Z",
+  "statut": "nouveau"
+}

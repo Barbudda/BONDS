@@ -1,0 +1,29 @@
+{
+  "id": "8ef9df5a42872bcae74c95ffabe7625ae665bc7c",
+  "source": "marketplaces",
+  "kind": "plugin",
+  "url": "https://github.com/pendo-io/claude-pendo-plugin/tree/main/plugins/pendo-orchestrate",
+  "title": "pendo-orchestrate (claude-plugins-official)",
+  "author": "Pendo",
+  "publishedAt": null,
+  "stars": 0,
+  "score": 7,
+  "description": "Create, configure and edit draft Pendo Orchestrate email journeys, including multi-email and conditional split flows, via the Pendo connector. Journeys stay in draft; activation happens in the Orchestrate UI.",
+  "raw": {
+    "marketplace": "anthropics/claude-plugins-official",
+    "name": "pendo-orchestrate",
+    "category": "productivity",
+    "version": null,
+    "homepage": "https://github.com/pendo-io/claude-pendo-plugin/tree/main/plugins/pendo-orchestrate",
+    "keywords": [],
+    "source": {
+      "source": "git-subdir",
+      "url": "https://github.com/pendo-io/claude-pendo-plugin.git",
+      "path": "plugins/pendo-orchestrate",
+      "ref": "main",
+      "sha": "a4699be3608ba134d8c7aa4b53e220cfde1c6aac"
+    }
+  },
+  "collecteLe": "2026-09-17T09:22:07.774Z",
+  "statut": "nouveau"
+}

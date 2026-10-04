@@ -1,0 +1,34 @@
+{
+  "id": "ebcc209d97d9511524fd8b1154ea0e5a9b986fb4",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/Buaichilajiao/minecraft-companion",
+  "title": "Buaichilajiao/minecraft-companion",
+  "author": "Buaichilajiao",
+  "publishedAt": "2026-10-01T10:06:12.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "MC 陪伴机器人：mineflayer 身体 + AstrBot/LLM 大脑 + MCP 神经。多客户端、情绪系统、自主技能链、实时视听、图纸建房。",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agent",
+      "astrbot",
+      "chatbot",
+      "llm",
+      "mcp",
+      "mcp-server",
+      "minecraft",
+      "minecraft-automation",
+      "minecraft-bot",
+      "mineflayer"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-01T23:55:55Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-02T07:00:05.032Z",
+  "statut": "nouveau"
+}

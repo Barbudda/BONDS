@@ -1,0 +1,26 @@
+{
+  "id": "93c77fe1180a93386e033e4e481d9548712cc5e2",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/yabbadabbadoo951028-design/bazi-agent-skills",
+  "title": "yabbadabbadoo951028-design/bazi-agent-skills",
+  "author": "yabbadabbadoo951028-design",
+  "publishedAt": "2026-09-18T07:10:46.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Cyber Celestial Path —Offline, reproducible BaZi (Four Pillars) and Huangli Agent Skill with deterministic local calculation and explicit safety boundaries.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "claude-code-skill",
+      "claude-skills"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-20T02:51:09Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "00f221e43323ecbae4a018019a6f228fcc9d8f9d",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/BFLabsAI/bf-waba-expert",
+  "title": "BFLabsAI/bf-waba-expert",
+  "author": "BFLabsAI",
+  "publishedAt": "2026-09-21T23:26:03.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Meta WhatsApp Cloud API (WABA) senior integration expert — direct Graph API v26.0 (zero BSP, zero MCP). Messaging specs, HMAC-SHA256 webhooks, automated diagnostics with --fix, and boilerplates.",
+  "raw": {
+    "topic": "claude-code-skills",
+    "topics": [
+      "agent-skills",
+      "bf-labs",
+      "claude-code-skills",
+      "meta-graph-api",
+      "skills",
+      "waba",
+      "webhooks",
+      "whatsapp",
+      "whatsapp-cloud-api"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-21T23:26:07Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-22T07:00:03.613Z",
+  "statut": "nouveau"
+}

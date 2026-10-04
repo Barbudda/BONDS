@@ -1,0 +1,29 @@
+{
+  "id": "c72e008b17018d3c7445cc0dba1824d248be0aa5",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/taroru5358/tplink-router-mcp",
+  "title": "taroru5358/tplink-router-mcp",
+  "author": "taroru5358",
+  "publishedAt": "2026-09-27T12:02:55.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "MCP server for TP-Link routers (Archer AX/BE/C, Deco, etc.) via tplinkrouterc6u / TP-Link ルータ用 MCP サーバ",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "mcp",
+      "mcp-server",
+      "python",
+      "router",
+      "tp-link"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-28T05:57:04Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

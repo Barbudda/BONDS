@@ -1,0 +1,26 @@
+{
+  "id": "50d4063231ebfd1e9aadddaf6d590cefb4dd3438",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://siert-kt8f7x.mcp.fugentic.ai/",
+  "title": "ai.fugentic/siert-kt8f7x",
+  "author": "ai.fugentic",
+  "publishedAt": "2026-09-17T17:18:05.526Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Fugentic MCP server for siert-kt8f7x",
+  "raw": {
+    "name": "ai.fugentic/siert-kt8f7x",
+    "version": "1.0.2",
+    "repository": null,
+    "websiteUrl": "https://siert-kt8f7x.mcp.fugentic.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-17T17:18:05.526716Z"
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

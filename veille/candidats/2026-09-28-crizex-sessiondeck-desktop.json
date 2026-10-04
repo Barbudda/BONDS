@@ -1,0 +1,29 @@
+{
+  "id": "867dd7a1d775c06f55c6a1b6ccfd8f986bc899d3",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/crizex/sessiondeck-desktop",
+  "title": "crizex/sessiondeck-desktop",
+  "author": "crizex",
+  "publishedAt": "2026-09-27T23:20:00.000Z",
+  "stars": 0,
+  "score": 1,
+  "description": "Desktop app for Claude Code sessions on your server: one tab per tmux session over SSH, question cards, transcript search, timeline, live preview",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "claude-code",
+      "desktop",
+      "electron",
+      "ssh",
+      "terminal"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-28T06:39:33Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

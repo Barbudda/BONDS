@@ -1,0 +1,32 @@
+{
+  "id": "541b3fc59b6bb13e787d1ad22079ff697d3ae728",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Geruyang/GAS-Agent-Skills",
+  "title": "Geruyang/GAS-Agent-Skills",
+  "author": "Geruyang",
+  "publishedAt": "2026-09-29T06:38:09.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "让 AI 团队有章法地协作：集权统一指挥，分权独立制衡，组合内外协同。三种多 Agent 开发 Skills，附架构图、协作协议、任务模板与离线校验。",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-orchestration",
+      "agent-skills",
+      "ai-agents",
+      "ai-governance",
+      "chinese",
+      "codex",
+      "developer-tools",
+      "multi-agent"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-29T07:10:23Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-29T07:31:02.834Z",
+  "statut": "nouveau"
+}

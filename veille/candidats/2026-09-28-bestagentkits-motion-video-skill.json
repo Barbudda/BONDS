@@ -1,0 +1,34 @@
+{
+  "id": "85f7045b1cb1d04522a80f1e5b10207f88ee8664",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/bestagentkits/motion-video-skill",
+  "title": "bestagentkits/motion-video-skill",
+  "author": "bestagentkits",
+  "publishedAt": "2026-09-25T07:35:18.000Z",
+  "stars": 95,
+  "score": 7,
+  "description": "Agent skill that produces beat-synced 1080p motion-graphic videos in HyperFrames (HTML + GSAP) with an AI voice-over, karaoke captions, SFX and generated music. MIT.",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "agent-skills",
+      "beat-sync",
+      "chatgpt-plugins",
+      "claude-code",
+      "claude-plugin",
+      "codex",
+      "gsap",
+      "hyperframes",
+      "motion-graphics",
+      "video"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-25T07:36:40Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

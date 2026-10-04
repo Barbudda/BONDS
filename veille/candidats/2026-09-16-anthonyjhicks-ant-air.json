@@ -1,0 +1,29 @@
+{
+  "id": "f3be9f01a0b139b2319e5bd6c1b8a52511fd0213",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/anthonyjhicks/ant-air",
+  "title": "anthonyjhicks/ant-air",
+  "author": "anthonyjhicks",
+  "publishedAt": "2026-09-15T09:25:36.000Z",
+  "stars": 1,
+  "score": 2,
+  "description": "Self-hosted personal flight log: dashboards, route maps, aircraft registry, badges, AI insights and an MCP server",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "aviation",
+      "flask",
+      "flight-log",
+      "mcp-server",
+      "self-hosted"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-15T13:43:43Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-16T07:00:05.817Z",
+  "statut": "nouveau"
+}

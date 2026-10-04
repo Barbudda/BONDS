@@ -1,0 +1,32 @@
+{
+  "id": "6d34f5db074c65414a08858addcef974ad930835",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/taskin-ai/hire-human-for-a-task",
+  "title": "taskin-ai/hire-human-for-a-task",
+  "author": "taskin-ai",
+  "publishedAt": "2026-09-21T21:04:28.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Recognize when actual human action, evidence, preference, or judgment is required and delegate the bounded step.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "agentic-ai",
+      "ai-agents",
+      "claude-skills",
+      "human-feedback",
+      "human-in-the-loop",
+      "human-judgment",
+      "mcp"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-09-21T21:29:31Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-22T07:00:03.613Z",
+  "statut": "nouveau"
+}

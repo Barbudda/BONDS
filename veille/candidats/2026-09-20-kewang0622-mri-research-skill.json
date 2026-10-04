@@ -1,0 +1,42 @@
+{
+  "id": "5da24c96da3c0889c32f204715da2bd1dbef99b2",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/KeWang0622/mri-research-skill",
+  "title": "KeWang0622/mri-research-skill",
+  "author": "KeWang0622",
+  "publishedAt": "2026-09-19T22:57:45.000Z",
+  "stars": 2,
+  "score": 5,
+  "description": "A curated, verified knowledge hub for MRI research — physics, acquisition, reconstruction, analysis, quantitative MRI, spectroscopy, and hardware. Install: npx skills add KeWang0622/mri-research-skill",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "bart",
+      "compressed-sensing",
+      "computational-imaging",
+      "deep-learning",
+      "diffusion-models",
+      "diffusion-mri",
+      "fmri",
+      "image-reconstruction",
+      "ismrmrd",
+      "k-space",
+      "magnetic-resonance-imaging",
+      "medical-imaging",
+      "mri",
+      "mri-reconstruction",
+      "neuroimaging",
+      "parallel-imaging",
+      "quantitative-mri"
+    ],
+    "language": "Shell",
+    "license": "MIT",
+    "pushed_at": "2026-09-20T06:41:07Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

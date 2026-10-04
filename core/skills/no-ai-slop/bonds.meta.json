@@ -1,0 +1,17 @@
+{
+  "source": "https://github.com/petergyang/no-ai-slop/tree/HEAD/skills/no-ai-slop",
+  "sourceType": "github",
+  "licence": "MIT",
+  "langue": "en",
+  "statut": "non-testé",
+  "runtime": "markdown",
+  "plateformes": [],
+  "tags": [],
+  "categories": [
+    "base"
+  ],
+  "resume_fr": "Supprime plus de 20 patrons d'écriture IA en préservant la voix de l'auteur (base).",
+  "importe_le": "2026-09-09",
+  "derniere_verif": null,
+  "note": "Doublon de hermes-humanizer ; sa liste de patrons peut enrichir audit.mjs. (balayage écosystème du 2026-09-09) Promu en core le 2026-10-04 (volet SEO / optimisation / anti-IA du loadout vitrine-premium)."
+}

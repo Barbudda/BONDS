@@ -1,0 +1,26 @@
+{
+  "id": "3616fe59d4d28431158754c03f75b23aa7c413e1",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://docs.metabind.ai/",
+  "title": "Metabind Docs (ai.metabind/docs)",
+  "author": "ai.metabind",
+  "publishedAt": "2026-09-27T17:11:50.472Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Search and read the Metabind documentation: MCP Apps, BindJS, the SDKs, the CLI, and the APIs.",
+  "raw": {
+    "name": "ai.metabind/docs",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://docs.metabind.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-27T17:11:50.472375Z"
+  },
+  "collecteLe": "2026-09-29T07:31:02.834Z",
+  "statut": "nouveau"
+}

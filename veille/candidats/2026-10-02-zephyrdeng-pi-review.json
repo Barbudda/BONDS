@@ -1,0 +1,32 @@
+{
+  "id": "eb6f6e151eb5247bcedbe61fc57a208554afb496",
+  "source": "npm",
+  "kind": "skill",
+  "url": "https://www.npmjs.com/package/@zephyrdeng/pi-review",
+  "title": "@zephyrdeng/pi-review",
+  "author": "zephyr-deng",
+  "publishedAt": "2026-09-30T12:13:48.762Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Isolated AI-powered code and plan reviews from the command line",
+  "raw": {
+    "version": "0.18.1",
+    "repository": "https://github.com/ZephyrDeng/pi-review",
+    "homepage": "https://github.com/ZephyrDeng/pi-review#readme",
+    "license": "MIT",
+    "keywords": [
+      "pi-package",
+      "pi",
+      "pi-review",
+      "code-review",
+      "plan-review",
+      "ai-review",
+      "agent-skill",
+      "cli"
+    ],
+    "downloadsWeekly": 562,
+    "keyword": "agent-skill"
+  },
+  "collecteLe": "2026-10-02T07:00:05.032Z",
+  "statut": "nouveau"
+}

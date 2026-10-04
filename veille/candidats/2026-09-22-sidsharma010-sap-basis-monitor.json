@@ -1,0 +1,31 @@
+{
+  "id": "bb1d3680a5dd80524b20efc21644a192c8277287",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/SidSharma010/sap-basis-monitor",
+  "title": "SidSharma010/sap-basis-monitor",
+  "author": "SidSharma010",
+  "publishedAt": "2026-09-21T17:42:11.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Claude skill + connector scripts for SAP Basis monitoring - classic ABAP transactions, HANA, and S/4HANA (incl. Fiori-app monitoring), with severity triage and root-cause guidance.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "claude",
+      "claude-skills",
+      "hana",
+      "monitoring",
+      "s4hana",
+      "sap",
+      "sap-basis"
+    ],
+    "language": "Python",
+    "license": null,
+    "pushed_at": "2026-09-21T17:54:29Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-22T07:00:03.613Z",
+  "statut": "nouveau"
+}

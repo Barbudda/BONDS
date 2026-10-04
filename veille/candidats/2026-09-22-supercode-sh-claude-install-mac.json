@@ -1,0 +1,31 @@
+{
+  "id": "548032153456dce819271c6a3ead64423920c915",
+  "source": "npm",
+  "kind": "skill",
+  "url": "https://www.npmjs.com/package/@supercode-sh/claude-install-mac",
+  "title": "@supercode-sh/claude-install-mac",
+  "author": "supercode-sh",
+  "publishedAt": "2026-09-20T20:43:40.092Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Installer for the Supercode Claude Desktop integration on macOS.",
+  "raw": {
+    "version": "0.1.9",
+    "repository": null,
+    "homepage": "https://supercode.sh/en",
+    "license": "UNLICENSED",
+    "keywords": [
+      "anthropic",
+      "claude",
+      "claude-code",
+      "desktop",
+      "installer",
+      "macos",
+      "supercode"
+    ],
+    "downloadsWeekly": 33033,
+    "keyword": "claude-code"
+  },
+  "collecteLe": "2026-09-22T07:00:03.613Z",
+  "statut": "nouveau"
+}

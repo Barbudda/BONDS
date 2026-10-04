@@ -1,0 +1,35 @@
+{
+  "id": "63718f30a69915df39d02ab9de545e4578e0e2ac",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/taketetsu1982/copyeditor",
+  "title": "taketetsu1982/copyeditor",
+  "author": "taketetsu1982",
+  "publishedAt": "2026-09-16T01:08:41.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Your agent writes, a polishing model rewrites, and you confirm the meaning. An MCP server + agent skill for copyediting AI-written text with swappable per-language rules. Japanese first.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "claude-code",
+      "codex",
+      "copyediting",
+      "gemini",
+      "japanese",
+      "llm",
+      "mcp",
+      "mcp-server",
+      "proofreading",
+      "vertex-ai",
+      "writing-assistant"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-09-16T04:42:09Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-16T07:00:05.817Z",
+  "statut": "nouveau"
+}

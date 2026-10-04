@@ -1,0 +1,41 @@
+{
+  "id": "7f3523755c41e2d075412463684a787401a3f7b4",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/comradezephyr/ot-ics-agent-skills",
+  "title": "comradezephyr/ot-ics-agent-skills",
+  "author": "comradezephyr",
+  "publishedAt": "2026-09-15T11:11:10.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Structured OT/ICS security runbooks for AI agents. Mapped to IEC 62443, NIST SP 800-82, and MITRE ATT&CK for ICS.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "ai-skills",
+      "claude-code",
+      "claude-skills",
+      "cline",
+      "cline-skill",
+      "codex",
+      "cybersecurity",
+      "ics-security",
+      "iec-62443",
+      "industrial-security",
+      "mitre-attack-ics",
+      "nist-800-82",
+      "ot-security",
+      "scada",
+      "skills"
+    ],
+    "language": "Python",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-09-15T11:12:18Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-16T07:00:05.817Z",
+  "statut": "nouveau"
+}

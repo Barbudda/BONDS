@@ -1,0 +1,29 @@
+{
+  "id": "58b7d69edf74c1bfc03a3768cf2318174ea1be9d",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://aetherwealth.ai/mcp",
+  "title": "Aether Wealth (ai.aetherwealth/mcp)",
+  "author": "ai.aetherwealth",
+  "publishedAt": "2026-09-20T16:33:06.187Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Aether Wealth MCP for AI assistants: trades, alerts, market data, macro calendar & indicators.",
+  "raw": {
+    "name": "ai.aetherwealth/mcp",
+    "version": "0.2.17",
+    "repository": null,
+    "websiteUrl": "https://aetherwealth.ai/mcp",
+    "remotes": [],
+    "packages": [
+      {
+        "registryType": "npm",
+        "identifier": "@aetherwealth/mcp"
+      }
+    ],
+    "status": "active",
+    "updatedAt": "2026-09-20T16:33:06.187417Z"
+  },
+  "collecteLe": "2026-09-22T07:00:03.613Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "9e3dacd0d76d92ca0e622572b8ce2f3f40388e9f",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/chrisamz/crypto-skills",
+  "title": "chrisamz/crypto-skills",
+  "author": "chrisamz",
+  "publishedAt": "2026-10-03T21:55:46.000Z",
+  "stars": 0,
+  "score": 1,
+  "description": "Claude skills for crypto research: audit backtests, copy-trading results and wallet claims for the statistical traps that fake an edge.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "backtesting",
+      "claude-code",
+      "claude-skills",
+      "crypto",
+      "solana"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-03T22:31:35Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-04T07:00:05.128Z",
+  "statut": "nouveau"
+}

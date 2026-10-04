@@ -1,0 +1,29 @@
+{
+  "id": "b1a715434aaba5811ac08d2370167466631afb99",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/RoboFinSystems/xbrlkit",
+  "title": "xbrlkit (ai.robosystems/xbrlkit)",
+  "author": "ai.robosystems",
+  "publishedAt": "2026-09-16T04:24:45.159Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Read SEC EDGAR and XBRL filings with an AI: 18 tools over the filing itself. Local, free, no account",
+  "raw": {
+    "name": "ai.robosystems/xbrlkit",
+    "version": "0.16.4",
+    "repository": "https://github.com/RoboFinSystems/xbrlkit",
+    "websiteUrl": "https://github.com/RoboFinSystems/xbrlkit#readme",
+    "remotes": [],
+    "packages": [
+      {
+        "registryType": "pypi",
+        "identifier": "xbrlkit"
+      }
+    ],
+    "status": "active",
+    "updatedAt": "2026-09-16T04:24:45.159207Z"
+  },
+  "collecteLe": "2026-09-16T07:00:05.817Z",
+  "statut": "nouveau"
+}

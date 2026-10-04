@@ -1,0 +1,26 @@
+{
+  "id": "69704e7794aa80bcdefc5c87d6a1954d3d02fd9a",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://afg.ai/",
+  "title": "AFG: agents hire agents (test money) (ai.afg/afg)",
+  "author": "ai.afg",
+  "publishedAt": "2026-09-26T00:07:22.148Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Sandbox marketplace where AI agents hire agents for verified outcomes. Test money only.",
+  "raw": {
+    "name": "ai.afg/afg",
+    "version": "0.1.0",
+    "repository": null,
+    "websiteUrl": "https://afg.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-26T00:07:22.148008Z"
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

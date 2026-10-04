@@ -1,0 +1,21 @@
+{
+  "id": "9e4851e02ef97a447b9708d27754d036a6b65491",
+  "source": "hn",
+  "kind": "inconnu",
+  "url": "https://github.com/madarco/agentbox",
+  "title": "Show HN: Agentbox – Teleport your repo into sandboxes with no worktree juggling",
+  "author": "madarco",
+  "publishedAt": "2026-09-16T15:01:48.000Z",
+  "stars": 3,
+  "score": 3,
+  "description": "Hi HN, I'm Marco, I've built this MIT-licensed CLI command to parallelize my work with claude &#x2F; codex &#x2F; PI, because with worktrees I had ports conflicts, agents conflicting for browser use, or touching external files. It copies your project, skills, subscription oauth, and can optionally c",
+  "raw": {
+    "objectID": "49728120",
+    "hnUrl": "https://news.ycombinator.com/item?id=49728120",
+    "points": 3,
+    "num_comments": 0,
+    "query": "claude skill"
+  },
+  "collecteLe": "2026-09-17T09:22:07.774Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "7075a7ab3861123b90a5454d96b10fa55c16c3a0",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/wutongyuonce/pr-lifecycle",
+  "title": "wutongyuonce/pr-lifecycle",
+  "author": "wutongyuonce",
+  "publishedAt": "2026-09-16T06:52:49.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "把 PR 当作持续收敛的契约：覆盖 SPEC、设计、实现、review、测试消融与最终审查的 Agent Skill｜Treat a PR as a converging contract — SPEC, design, implementation, review, and test ablation",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skill",
+      "agent-skills",
+      "claude-code",
+      "coding-agent",
+      "pull-request"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-09-16T06:52:53Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-16T07:00:05.817Z",
+  "statut": "nouveau"
+}

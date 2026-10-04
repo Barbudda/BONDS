@@ -1,0 +1,35 @@
+{
+  "id": "601da014fd077881caa880604335c08b870d86a2",
+  "source": "npm",
+  "kind": "skill",
+  "url": "https://www.npmjs.com/package/@hraness/message-like-me",
+  "title": "@hraness/message-like-me",
+  "author": "GitHub Actions",
+  "publishedAt": "2026-09-28T00:49:31.787Z",
+  "stars": 0,
+  "score": 4,
+  "description": "A local-first CLI and Agent Skill for studying private messaging history and drafting messages that sound like you.",
+  "raw": {
+    "version": "0.8.22",
+    "repository": "https://github.com/hraness/textbutler",
+    "homepage": "https://messagelikeme.com",
+    "license": "MIT",
+    "keywords": [
+      "agent-skill",
+      "beeper",
+      "bun",
+      "cli",
+      "imessage",
+      "local-first",
+      "messaging",
+      "messaging-style",
+      "privacy",
+      "wacli",
+      "whatsapp"
+    ],
+    "downloadsWeekly": 1684,
+    "keyword": "agent-skill"
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

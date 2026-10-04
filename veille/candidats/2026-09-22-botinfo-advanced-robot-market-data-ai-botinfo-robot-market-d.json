@@ -1,0 +1,26 @@
+{
+  "id": "594534a25757d9687eb2f5682b4699e58b1bd651",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://botinfo.ai/",
+  "title": "BotInfo — Advanced Robot Market Data (ai.botinfo/robot-market-data)",
+  "author": "ai.botinfo",
+  "publishedAt": "2026-09-20T20:51:31.317Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Checkout-verified prices, stock, US FCC status and buy routes for humanoid and quadruped robots",
+  "raw": {
+    "name": "ai.botinfo/robot-market-data",
+    "version": "0.1.0",
+    "repository": null,
+    "websiteUrl": "https://botinfo.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-20T20:51:31.317292Z"
+  },
+  "collecteLe": "2026-09-22T07:00:03.613Z",
+  "statut": "nouveau"
+}

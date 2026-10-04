@@ -1,0 +1,31 @@
+{
+  "id": "1947a7e8a2cb0ef2503dd8ee9efd41b9f4962a1d",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/InferIndex/inferindex-plugin",
+  "title": "InferIndex/inferindex-plugin",
+  "author": "InferIndex",
+  "publishedAt": "2026-09-18T15:23:17.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "InferIndex plugin for Claude Code and Codex: live LLM API prices, provider comparison and cost estimates.",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "ai",
+      "claude-code",
+      "claude-plugin",
+      "codex",
+      "llm",
+      "llm-pricing",
+      "mcp"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-09-18T15:26:36Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

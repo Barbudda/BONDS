@@ -1,0 +1,26 @@
+{
+  "id": "a374e959d25f6d57f09067b95d30f304612523f4",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://vuela.ai/mcp",
+  "title": "Vuela (ai.vuela/vuela-mcp)",
+  "author": "ai.vuela",
+  "publishedAt": "2026-09-16T12:22:45.329Z",
+  "stars": 0,
+  "score": 4,
+  "description": "AI video, image, text and audio tools from your vuela.ai account",
+  "raw": {
+    "name": "ai.vuela/vuela-mcp",
+    "version": "0.1.0",
+    "repository": null,
+    "websiteUrl": "https://vuela.ai/mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-16T12:22:45.329469Z"
+  },
+  "collecteLe": "2026-09-17T09:22:07.774Z",
+  "statut": "nouveau"
+}

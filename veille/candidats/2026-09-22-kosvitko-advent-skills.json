@@ -1,0 +1,32 @@
+{
+  "id": "f8959f8f738baf0aa787f4bc734bbb3a0a474ea8",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/kosvitko/advent-skills",
+  "title": "kosvitko/advent-skills",
+  "author": "kosvitko",
+  "publishedAt": "2026-09-22T06:16:11.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent skills for AI-course lectures: Yandex Disk transcription, slide extraction with deck-number gate, assignment intake (ZCode/Cursor/Kodik)",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "cursor",
+      "faster-whisper",
+      "ffmpeg",
+      "slides",
+      "transcription",
+      "yandex-disk",
+      "zcode"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-22T06:17:25Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-22T07:00:03.613Z",
+  "statut": "nouveau"
+}

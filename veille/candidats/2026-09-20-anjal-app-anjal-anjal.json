@@ -1,0 +1,26 @@
+{
+  "id": "8a590dc79566c68b09911e51d54351398c9a7c46",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://anjal.app/",
+  "title": "Anjal (app.anjal/anjal)",
+  "author": "app.anjal",
+  "publishedAt": "2026-09-19T00:24:17.400Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Email inboxes and calendars for AI agents: send, receive, search, draft and schedule.",
+  "raw": {
+    "name": "app.anjal/anjal",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://anjal.app",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-19T00:24:17.400053Z"
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

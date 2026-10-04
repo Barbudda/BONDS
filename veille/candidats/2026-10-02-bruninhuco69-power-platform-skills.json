@@ -1,0 +1,39 @@
+{
+  "id": "b9b2a5570cfc4be0282b48b1e3f13d95de3f3236",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Bruninhuco69/power-platform-skills",
+  "title": "Bruninhuco69/power-platform-skills",
+  "author": "Bruninhuco69",
+  "publishedAt": "2026-10-01T22:37:32.000Z",
+  "stars": 1,
+  "score": 5,
+  "description": "Plugin do Claude Code: da ideia em uma linha ao app Power Apps Canvas + Power Automate publicado, um comando /pp:* guiado por etapa. SQL Server ou Dataverse, subagentes especialistas, componentes prontos para colar e validadores.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "ai-agents",
+      "canvas-apps",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-skills",
+      "dataverse",
+      "gsd",
+      "low-code",
+      "power-apps",
+      "power-automate",
+      "power-fx",
+      "power-platform",
+      "pt-br",
+      "sql-server",
+      "subagents"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-02T05:22:02Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-02T07:00:05.032Z",
+  "statut": "nouveau"
+}

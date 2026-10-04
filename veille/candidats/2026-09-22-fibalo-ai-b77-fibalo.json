@@ -1,0 +1,26 @@
+{
+  "id": "5cb088bac6a51a3d8825b02974aee615974e97d6",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://fibalo.de/",
+  "title": "Fibalo (ai.b77/fibalo)",
+  "author": "ai.b77",
+  "publishedAt": "2026-09-21T17:18:15.860Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Moved to de.fibalo/mcp. Connect to https://mcp.fibalo.de/mcp for Fibalo bookkeeping.",
+  "raw": {
+    "name": "ai.b77/fibalo",
+    "version": "1.1.0",
+    "repository": null,
+    "websiteUrl": "https://fibalo.de",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-21T17:18:15.860309Z"
+  },
+  "collecteLe": "2026-09-22T07:00:03.613Z",
+  "statut": "nouveau"
+}

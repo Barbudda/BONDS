@@ -1,0 +1,37 @@
+{
+  "id": "8afb3512e9d3743e38b66a1dc0e92103308dbc84",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Syogo-Suganoya/kensetsu-trouble-agent",
+  "title": "Syogo-Suganoya/kensetsu-trouble-agent",
+  "author": "Syogo-Suganoya",
+  "publishedAt": "2026-09-19T05:28:28.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "建設・製造・運送の現場トラブル対応をAIが肩代わりするClaude Skills。一言の報告から元請・発注元・荷主への報告文と取引先への依頼文を作ります。",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "ai-agent",
+      "anthropic",
+      "claude-code",
+      "claude-skills",
+      "cli",
+      "construction-tech",
+      "japan",
+      "logistics",
+      "manufacturing",
+      "overtime-tracking",
+      "python",
+      "sqlite",
+      "work-style-reform"
+    ],
+    "language": "Python",
+    "license": null,
+    "pushed_at": "2026-09-19T10:40:35Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

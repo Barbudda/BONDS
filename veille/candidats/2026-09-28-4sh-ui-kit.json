@@ -1,0 +1,35 @@
+{
+  "id": "49225180ebabf93c122b899b0c482d6feefa3d80",
+  "source": "npm",
+  "kind": "mcp",
+  "url": "https://www.npmjs.com/package/@4sh/ui-kit",
+  "title": "@4sh/ui-kit",
+  "author": "GitHub Actions",
+  "publishedAt": "2026-09-25T13:06:24.440Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Headless Angular components from the 4SH Design System: signals + Angular CDK, styled exclusively through design tokens. Ships a companion MCP server exposing the kit catalog and doc to AI coding agents.",
+  "raw": {
+    "version": "0.12.1",
+    "repository": "https://github.com/4sh/starter-angular",
+    "homepage": "https://4sh.github.io/starter-angular/?path=/docs/introduction--docs",
+    "license": "Apache-2.0",
+    "keywords": [
+      "angular",
+      "design-system",
+      "headless",
+      "components",
+      "design-tokens",
+      "ui-kit",
+      "accessibility",
+      "a11y",
+      "mcp",
+      "mcp-server",
+      "ai-agent"
+    ],
+    "downloadsWeekly": 16813,
+    "keyword": "mcp-server"
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

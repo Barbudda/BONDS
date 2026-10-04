@@ -1,0 +1,40 @@
+{
+  "id": "020b9d9a163474ccb9c46253dd7ae246c1ee14cc",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/phillips-jon/cronwatch",
+  "title": "phillips-jon/cronwatch",
+  "author": "phillips-jon",
+  "publishedAt": "2026-09-26T12:07:29.000Z",
+  "stars": 1,
+  "score": 1,
+  "description": "CronWatch records every run of your scheduled jobs in your own database, and speaks up when one is missed, fails, gets stuck, runs slow or costs too much.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "api",
+      "cli",
+      "cron",
+      "cron-job",
+      "cron-jobs",
+      "cronjob",
+      "crontab",
+      "mcp",
+      "mcp-server",
+      "monitor",
+      "monitoring",
+      "monitoring-tool",
+      "scheduled-job",
+      "scheduled-jobs",
+      "typescript",
+      "typescript-library"
+    ],
+    "language": "PHP",
+    "license": "MIT",
+    "pushed_at": "2026-09-28T06:37:43Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

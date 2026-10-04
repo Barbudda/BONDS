@@ -1,0 +1,33 @@
+{
+  "id": "2cee6ff4581c9b484bdfa91dfb2224e025e668e5",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/shimo4228/harness-scope",
+  "title": "shimo4228/harness-scope",
+  "author": "shimo4228",
+  "publishedAt": "2026-10-03T02:15:38.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "A Claude Code Mod that turns your global skills, agents, rules and tools on or off per repo with named profiles.",
+  "raw": {
+    "topic": "claude-code-skills",
+    "topics": [
+      "agent-skills",
+      "anthropic",
+      "claude-code",
+      "claude-code-hooks",
+      "claude-code-mods",
+      "claude-code-plugin",
+      "claude-code-skills",
+      "claude-skills",
+      "context-engineering"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-04T06:13:17Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-04T07:00:05.128Z",
+  "statut": "nouveau"
+}

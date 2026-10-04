@@ -1,0 +1,29 @@
+{
+  "id": "5369df1c5d94e6def5ea100d96a59b6ca9a936d6",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/ewyluda/equity-dd-agent-playbook",
+  "title": "ewyluda/equity-dd-agent-playbook",
+  "author": "ewyluda",
+  "publishedAt": "2026-09-29T03:22:24.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Executable equity due-diligence methodology as agent skills — the playbook layer for multi-agent-market-research's MCP server",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "due-diligence",
+      "equity-research",
+      "llm-agents",
+      "mcp"
+    ],
+    "language": "Shell",
+    "license": "MIT",
+    "pushed_at": "2026-09-29T03:22:29Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-29T07:31:02.834Z",
+  "statut": "nouveau"
+}

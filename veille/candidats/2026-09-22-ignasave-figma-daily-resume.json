@@ -1,0 +1,29 @@
+{
+  "id": "52c08795646569f6be976e0f60cca0fa90e27549",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/ignasave/figma-daily-resume",
+  "title": "ignasave/figma-daily-resume",
+  "author": "ignasave",
+  "publishedAt": "2026-09-21T20:28:53.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Claude Code skill: daily resume of what you changed in Figma (text typed, colors changed, layers added) via version diffs",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "claude-skills",
+      "figma",
+      "figma-api"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-21T20:40:37Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-22T07:00:03.613Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "70718b1d82bb1e3b79f6479e878d05e6b85cfd85",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/fgac-ai/fine_grain_access_control",
+  "title": "FGAC.ai: Multiple Gmail Accounts, Google Sheets & Docs (ai.fgac/fgac)",
+  "author": "ai.fgac",
+  "publishedAt": "2026-09-17T02:28:03.949Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Multiple Gmail accounts, editable Google Sheets & Docs for AI agents. Deny-by-default access rules.",
+  "raw": {
+    "name": "ai.fgac/fgac",
+    "version": "0.1.1",
+    "repository": "https://github.com/fgac-ai/fine_grain_access_control",
+    "websiteUrl": "https://fgac.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-17T02:28:03.949707Z"
+  },
+  "collecteLe": "2026-09-17T09:22:07.774Z",
+  "statut": "nouveau"
+}

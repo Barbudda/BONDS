@@ -1,0 +1,26 @@
+{
+  "id": "d832102b5de7d703174984e88a83cd76758f7dcb",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/LiquidAgent/liquidagentx402",
+  "title": "Liquid Agent (ai.liquidagent.api/liquid-agent)",
+  "author": "ai.liquidagent.api",
+  "publishedAt": "2026-09-29T02:12:58.896Z",
+  "stars": 0,
+  "score": 4,
+  "description": "x402 money tools for agents: one-signature USDC bridge (Base-Arc), tokenized stocks, USDC gas.",
+  "raw": {
+    "name": "ai.liquidagent.api/liquid-agent",
+    "version": "1.0.0",
+    "repository": "https://github.com/LiquidAgent/liquidagentx402",
+    "websiteUrl": "https://api.liquidagent.ai/",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-29T02:12:58.896836Z"
+  },
+  "collecteLe": "2026-09-29T07:31:02.834Z",
+  "statut": "nouveau"
+}

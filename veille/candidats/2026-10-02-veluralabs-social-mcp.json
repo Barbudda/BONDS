@@ -1,0 +1,33 @@
+{
+  "id": "6a10656d991d4e61dd43f4f33055bb833884303c",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/veluralabs/social-mcp",
+  "title": "veluralabs/social-mcp",
+  "author": "veluralabs",
+  "publishedAt": "2026-10-01T07:42:38.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Social MCP by Velura Labs — let Claude, Cursor, Codex, Gemini and other AI agents post to and manage LinkedIn, Facebook and Instagram. 41 tools, runs locally.",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "ai-agents",
+      "claude",
+      "claude-plugin",
+      "facebook",
+      "instagram",
+      "linkedin",
+      "mcp",
+      "model-context-protocol",
+      "social-media"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-01T08:02:52Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-02T07:00:05.032Z",
+  "statut": "nouveau"
+}

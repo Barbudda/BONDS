@@ -1,0 +1,35 @@
+{
+  "id": "50c5aa004f82bfa520c46049f270d9135bb47799",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/MeetVora79/github-analyzer-mcp",
+  "title": "MeetVora79/github-analyzer-mcp",
+  "author": "MeetVora79",
+  "publishedAt": "2026-09-15T11:35:09.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "MCP server exposing GitHub repo data (issues, PRs, diffs, commits) as tools an AI assistant can call. Node.js + Octokit, deployable via stdio or Streamable HTTP.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-tools",
+      "express",
+      "gtihub-api",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "nodejs",
+      "octokit",
+      "render",
+      "stdio-mcp",
+      "streamable-http"
+    ],
+    "language": "JavaScript",
+    "license": null,
+    "pushed_at": "2026-09-15T12:58:06Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-16T07:00:05.817Z",
+  "statut": "nouveau"
+}

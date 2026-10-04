@@ -1,0 +1,29 @@
+{
+  "id": "0af01acd6094a046d1582696377589623e501542",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/Kemosabe1900/release-insights",
+  "title": "Kemosabe1900/release-insights",
+  "author": "Kemosabe1900",
+  "publishedAt": "2026-10-01T23:29:16.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Small, readable MCP server (TypeScript, stdio) for inspecting software releases: list recent, get by id, summarize failures.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "claude-code",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "typescript"
+    ],
+    "language": "TypeScript",
+    "license": null,
+    "pushed_at": "2026-10-02T01:47:12Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-02T07:00:05.032Z",
+  "statut": "nouveau"
+}

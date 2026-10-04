@@ -1,0 +1,21 @@
+{
+  "id": "3d8fc065661c4280a5ce8ce1899c7c8dc8dba3c7",
+  "source": "hn",
+  "kind": "inconnu",
+  "url": "https://news.ycombinator.com/item?id=49916751",
+  "title": "Ask HN: My agent went haywire, does this output mean anything?",
+  "author": "nativeit",
+  "publishedAt": "2026-10-01T01:55:42.000Z",
+  "stars": 1,
+  "score": 2,
+  "description": "I have a relatively fresh Hermes agent that I just provisioned (the text below is from its 3-4 chat session ever) running on a headless Debian server. It's using Z.ai's GLM 5.3 Flash model, and I asked it to print details about its local environment and $PATH. After firing off a few relevant termina",
+  "raw": {
+    "objectID": "49916751",
+    "hnUrl": "https://news.ycombinator.com/item?id=49916751",
+    "points": 1,
+    "num_comments": 0,
+    "query": "claude code"
+  },
+  "collecteLe": "2026-10-02T07:00:05.032Z",
+  "statut": "nouveau"
+}

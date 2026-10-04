@@ -1,0 +1,28 @@
+{
+  "id": "0fac2a125166a9feb89319e0ce5c5a8d456a6c63",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/strumbyte/mcp-writ",
+  "title": "strumbyte/mcp-writ",
+  "author": "strumbyte",
+  "publishedAt": "2026-09-18T06:41:38.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Policy enforcement, OS sandboxing, and JSON-RPC auditing for MCP servers",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "mcp",
+      "mcp-security",
+      "mcp-server",
+      "mcp-servers"
+    ],
+    "language": "Rust",
+    "license": "MIT",
+    "pushed_at": "2026-09-20T07:57:00Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

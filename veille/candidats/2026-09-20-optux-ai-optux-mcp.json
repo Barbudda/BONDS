@@ -1,0 +1,26 @@
+{
+  "id": "835ca4b4dbdf7e3bdf2fd1335466f62add84a1be",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://optux.ai/",
+  "title": "Optux (ai.optux/mcp)",
+  "author": "ai.optux",
+  "publishedAt": "2026-09-19T12:24:52.610Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Create and run A/B tests, patches, split tests and feature flags on your website",
+  "raw": {
+    "name": "ai.optux/mcp",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://optux.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-19T12:24:52.610831Z"
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

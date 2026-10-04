@@ -1,0 +1,32 @@
+{
+  "id": "3154eeaf12b0d7a282a78d1949f2998bb3168b11",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/zuiho-kai/codex-claude-callback",
+  "title": "zuiho-kai/codex-claude-callback",
+  "author": "zuiho-kai",
+  "publishedAt": "2026-10-02T03:34:10.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Run Claude Code agents from Codex Desktop; resume exact Claude sessions and wake the original Codex chat on completion, without model polling.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "agent-orchestration",
+      "callbacks",
+      "claude-code",
+      "codex",
+      "codex-desktop",
+      "codex-skill",
+      "multi-agent",
+      "windows"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-02T05:53:23Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-02T07:00:05.032Z",
+  "statut": "nouveau"
+}

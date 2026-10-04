@@ -1,0 +1,37 @@
+{
+  "id": "e967d43f5cae48cdfed79c5e8de58075183e25a5",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/zecalis/fael",
+  "title": "zecalis/fael",
+  "author": "zecalis",
+  "publishedAt": "2026-09-24T18:12:04.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Git-native memory log for AI coding agents — decisions, bugs and notes live in the repo as append-only JSONL, shared by Claude Code, Codex, OpenCode and any MCP host. No server.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "agent-memory",
+      "ai-agents",
+      "append-only-log",
+      "claude-code",
+      "cli",
+      "codex",
+      "developer-tools",
+      "git",
+      "jsonl",
+      "llm",
+      "mcp",
+      "model-context-protocol",
+      "rust"
+    ],
+    "language": "Rust",
+    "license": "MIT",
+    "pushed_at": "2026-09-28T06:49:48Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

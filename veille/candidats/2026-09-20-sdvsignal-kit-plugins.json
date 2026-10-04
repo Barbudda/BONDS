@@ -1,0 +1,30 @@
+{
+  "id": "4456ba77e707aec580df892b1d3219fee9c40149",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/sdvsignal/kit-plugins",
+  "title": "sdvsignal/kit-plugins",
+  "author": "sdvsignal",
+  "publishedAt": "2026-09-19T19:42:28.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Four small Claude Code plugins: ship check, plain-English diff review, plan-first features, StoreKit pre-flight check. Add as a marketplace in one line.",
+  "raw": {
+    "topic": "claude-code-skills",
+    "topics": [
+      "claude-code",
+      "claude-code-plugin",
+      "claude-code-plugins-marketplace",
+      "claude-code-skills",
+      "mcp",
+      "storekit"
+    ],
+    "language": "Shell",
+    "license": "MIT",
+    "pushed_at": "2026-09-20T04:38:27Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "d326d656b200e2b568ec73ac09edde1617233310",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/galohot/bmkg-edge",
+  "title": "galohot/bmkg-edge",
+  "author": "galohot",
+  "publishedAt": "2026-09-16T03:52:45.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "BMKG Indonesian open data as a typed REST + MCP API, on one Cloudflare Worker. Rust, free tier, no API key.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "bmkg",
+      "cloudflare-workers",
+      "earthquake",
+      "indonesia",
+      "mcp",
+      "mcp-server",
+      "open-data",
+      "rust",
+      "wasm",
+      "weather-api"
+    ],
+    "language": "Rust",
+    "license": "MIT",
+    "pushed_at": "2026-09-16T05:32:59Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-16T07:00:05.817Z",
+  "statut": "nouveau"
+}

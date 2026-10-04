@@ -1,0 +1,30 @@
+{
+  "id": "81756a571046e9bf266ee54cba1065a6fc47cb8b",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/trifactorscalingllc/opera-gx-control",
+  "title": "trifactorscalingllc/opera-gx-control",
+  "author": "trifactorscalingllc",
+  "publishedAt": "2026-09-15T17:17:36.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Give Claude control of Opera GX: GX Control limiters, sidebar, tab bar, themes, presets, tabs and pages. VS Code extension, MCP server and Opera toolbar extension.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "browser-automation",
+      "claude",
+      "mcp",
+      "mcp-server",
+      "opera-gx",
+      "vscode-extension"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-15T17:17:44Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-16T07:00:05.817Z",
+  "statut": "nouveau"
+}

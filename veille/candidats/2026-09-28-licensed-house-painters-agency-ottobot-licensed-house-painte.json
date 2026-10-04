@@ -1,0 +1,26 @@
+{
+  "id": "f1809c37bad2a83d1a18e1b36c9fe7a74c9f53fd",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://registry.modelcontextprotocol.io/v0/servers/agency.ottobot%2Flicensed-house-painters",
+  "title": "Licensed House Painters (agency.ottobot/licensed-house-painters)",
+  "author": "agency.ottobot",
+  "publishedAt": "2026-09-26T14:57:01.113Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Find licensed house painters in 11 US states, with dated license status from state boards.",
+  "raw": {
+    "name": "agency.ottobot/licensed-house-painters",
+    "version": "0.1.2",
+    "repository": "https://github.com/modelcontextprotocol/registry",
+    "websiteUrl": null,
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-26T14:57:01.113801Z"
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "a69fc748fcec099587dd03504c77f5584b6aa2b1",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/6igtree/nit",
+  "title": "6igtree/nit",
+  "author": "6igtree",
+  "publishedAt": "2026-10-02T06:45:29.000Z",
+  "stars": 1,
+  "score": 5,
+  "description": "Your agent, now an English-speaking teammate. A skill for Claude Code and Codex.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "codex",
+      "english",
+      "learning"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-10-02T06:58:27Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-02T07:00:05.032Z",
+  "statut": "nouveau"
+}

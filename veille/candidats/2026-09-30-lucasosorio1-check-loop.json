@@ -1,0 +1,28 @@
+{
+  "id": "460aad452dc8a6d8d0d6855e97d977ab06e4296f",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/LucasOsorio1/check-loop",
+  "title": "LucasOsorio1/check-loop",
+  "author": "LucasOsorio1",
+  "publishedAt": "2026-09-30T04:16:35.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "A Claude skill that grades its own work against four 100-point rubrics and revises until every one clears 95, capped at 4 cycles.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "claude",
+      "claude-skills",
+      "llm-evaluation"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-09-30T04:31:11Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-30T08:58:31.154Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "498577e6a7fb63f8864bc7a02b1594be3c6c8ffa",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/nicuk/did-ai-really-fix-it",
+  "title": "nicuk/did-ai-really-fix-it",
+  "author": "nicuk",
+  "publishedAt": "2026-09-27T03:54:56.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Cairn Verify: a Claude Code skill that checks what your coding agent said it did — fixed, tested, removed, wired — claim by claim, in plain words.",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "ai-agents",
+      "ai-code-review",
+      "cairn",
+      "claude-code",
+      "claude-plugin",
+      "claude-skills",
+      "code-review",
+      "cursor",
+      "dead-code",
+      "developer-tools",
+      "vibe-coding"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-27T07:39:46Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

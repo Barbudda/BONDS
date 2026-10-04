@@ -1,0 +1,32 @@
+{
+  "id": "ea3e45e396584d29ada990f54ae792a2e62429a8",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Joe-Simo/a0",
+  "title": "Joe-Simo/a0",
+  "author": "Joe-Simo",
+  "publishedAt": "2026-10-01T16:12:35.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "A0: the programming language built for AI, not for people. Compiler in TypeScript; programs compile to native code, wasm, JVM, .NET, Metal, and SystemVerilog.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "a0",
+      "ai",
+      "claude-skills",
+      "compiler",
+      "gemini-cli-extension",
+      "mcp",
+      "mcp-server",
+      "programming-language"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-02T06:18:14Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-02T07:00:05.032Z",
+  "statut": "nouveau"
+}

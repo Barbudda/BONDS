@@ -1,0 +1,38 @@
+{
+  "id": "ebef77c902b3c76bec7ef92964ad0b8e00a66a21",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/menma4ever/agentic-team-mcp",
+  "title": "menma4ever/agentic-team-mcp",
+  "author": "menma4ever",
+  "publishedAt": "2026-09-21T18:42:47.000Z",
+  "stars": 2,
+  "score": 4,
+  "description": "Autonomous hierarchical multi-agent team (CEO -> Manager -> Workers) for Model Context Protocol (MCP). Mix Claude Code, Antigravity, Codex & Direct API with persistent SQLite queues and a real-time web UI.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "agentic-workflow",
+      "antigravity",
+      "autonomous-agents",
+      "claude-code",
+      "codex",
+      "gemini",
+      "harness",
+      "mcp",
+      "mcp-apps",
+      "mcp-client",
+      "mcp-server",
+      "model-context-protocol",
+      "multi-agent",
+      "orchestration"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-21T18:42:52Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-22T07:00:03.613Z",
+  "statut": "nouveau"
+}

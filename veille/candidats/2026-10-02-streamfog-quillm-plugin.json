@@ -1,0 +1,31 @@
+{
+  "id": "9cd836605e8a70ea94d39a3b54df6627c11539bb",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/streamfog/quillm-plugin",
+  "title": "streamfog/quillm-plugin",
+  "author": "streamfog",
+  "publishedAt": "2026-10-01T17:57:34.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Connect your agent to Quillm: dashboards, trackers and docs your agents build and keep current. Claude, Cursor, Codex and Grok Build plugin, plus the MCP Registry entry.",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "ai-agents",
+      "claude-plugin",
+      "codex-plugin",
+      "cursor-plugin",
+      "dashboards",
+      "mcp",
+      "mcp-server"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-10-01T17:58:51Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-02T07:00:05.032Z",
+  "statut": "nouveau"
+}

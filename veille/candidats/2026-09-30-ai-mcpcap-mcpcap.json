@@ -1,0 +1,29 @@
+{
+  "id": "06ada8566a14a2c220671d6e9ff86238dd117578",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/mcpcap/mcpcap",
+  "title": "ai.mcpcap/mcpcap",
+  "author": "ai.mcpcap",
+  "publishedAt": "2026-09-30T01:46:50.437Z",
+  "stars": 0,
+  "score": 2,
+  "description": "An MCP server for analyzing PCAP files.",
+  "raw": {
+    "name": "ai.mcpcap/mcpcap",
+    "version": "0.10.0",
+    "repository": "https://github.com/mcpcap/mcpcap",
+    "websiteUrl": null,
+    "remotes": [],
+    "packages": [
+      {
+        "registryType": "pypi",
+        "identifier": "mcpcap"
+      }
+    ],
+    "status": "active",
+    "updatedAt": "2026-09-30T01:46:50.437435Z"
+  },
+  "collecteLe": "2026-09-30T08:58:31.154Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,41 @@
+{
+  "id": "32c06f25b659611f2ce69246bdd51e0f51696b34",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Freakling/SaaSAllTheThings",
+  "title": "Freakling/SaaSAllTheThings",
+  "author": "Freakling",
+  "publishedAt": "2026-10-01T19:56:46.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Build a B2B SaaS from scratch, or turn a working proof of concept or existing app into a mature, multi-tenant SaaS on Azure, with an AI assistant: you own the product, the framework owns and enforces the architecture (event-driven Azure Functions, OIDC with federated identity, Navision / Business Central integrations), the AI builds.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "adr",
+      "agent-skills",
+      "ai-workflow",
+      "azure",
+      "azure-functions",
+      "bicep",
+      "business-central",
+      "claude-code",
+      "claude-code-plugin",
+      "dotnet",
+      "entra-id",
+      "event-driven",
+      "multi-tenant",
+      "navision",
+      "oidc",
+      "saas",
+      "software-architecture"
+    ],
+    "language": "Shell",
+    "license": "MIT",
+    "pushed_at": "2026-10-02T06:55:33Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-02T07:00:05.032Z",
+  "statut": "nouveau"
+}

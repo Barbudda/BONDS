@@ -1,0 +1,30 @@
+{
+  "id": "a09c58d65a49003b4d2d4a9332f2b4bf581f282e",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/alimehr/claude-skill-auditor",
+  "title": "alimehr/claude-skill-auditor",
+  "author": "alimehr",
+  "publishedAt": "2026-09-27T22:24:20.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Review third-party Claude skills for safety before you install them: quarantine, read-only audit, risk report, approval-gated install.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "claude",
+      "claude-code",
+      "claude-skills",
+      "prompt-injection",
+      "security",
+      "supply-chain"
+    ],
+    "language": "Python",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-09-27T22:24:28Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "b3377e53019b3d5da5bf26c2e3f72020567471cb",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/baozoulolw/searchhub",
+  "title": "baozoulolw/searchhub",
+  "author": "baozoulolw",
+  "publishedAt": "2026-09-15T07:26:03.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "多源聚合搜索引擎：NestJS + Vue 前后端一体、单端口部署，支持 REST API 与 MCP 服务（访问密钥鉴权）",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "mcp-server",
+      "meta-search",
+      "nestjs",
+      "search-engine",
+      "typescript",
+      "vue"
+    ],
+    "language": "TypeScript",
+    "license": null,
+    "pushed_at": "2026-09-16T03:04:44Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-16T07:00:05.817Z",
+  "statut": "nouveau"
+}

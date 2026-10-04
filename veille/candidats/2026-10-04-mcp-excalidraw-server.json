@@ -1,0 +1,41 @@
+{
+  "id": "14da94931faac0268a02f673812fa06d12eec911",
+  "source": "npm",
+  "kind": "skill",
+  "url": "https://www.npmjs.com/package/mcp-excalidraw-server",
+  "title": "mcp-excalidraw-server",
+  "author": "yctimlin",
+  "publishedAt": "2026-10-04T06:57:09.529Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Excalidraw toolkit for AI coding agents — agent skill, CLI, and MCP server with a live canvas",
+  "raw": {
+    "version": "2.1.2",
+    "repository": "https://github.com/yctimlin/mcp_excalidraw",
+    "homepage": "https://github.com/yctimlin/mcp_excalidraw#readme",
+    "license": "MIT",
+    "keywords": [
+      "mcp",
+      "mcp-server",
+      "excalidraw",
+      "model-context-protocol",
+      "ai",
+      "drawing",
+      "diagrams",
+      "canvas",
+      "real-time",
+      "websocket",
+      "visualization",
+      "claude",
+      "ai-tools",
+      "claude-skill",
+      "agent-skills",
+      "cli",
+      "ai-agents"
+    ],
+    "downloadsWeekly": 2082,
+    "keyword": "claude-skill"
+  },
+  "collecteLe": "2026-10-04T07:00:05.128Z",
+  "statut": "nouveau"
+}

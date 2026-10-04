@@ -1,0 +1,30 @@
+{
+  "id": "9600e0ac2fe71e92522eee315414fb68d8fb19f0",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/aknopla/public-funding-applications-writing-style",
+  "title": "aknopla/public-funding-applications-writing-style",
+  "author": "aknopla",
+  "publishedAt": "2026-09-20T05:32:05.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "A Claude Agent Skill for writing, rewriting and compliance-checking applications for public or publicly-accountable funding.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "claude-skill",
+      "funding-applications",
+      "grant-writing",
+      "public-funding"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-09-20T05:43:52Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

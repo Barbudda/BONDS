@@ -1,0 +1,29 @@
+{
+  "id": "0c1b15957b5fce864c58da531d58f84d25cf65b2",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/getfacade/mcp",
+  "title": "GetFacade (ai.getfacade/mcp)",
+  "author": "ai.getfacade",
+  "publishedAt": "2026-10-01T17:22:28.447Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Designs a real house exterior on its own photo, prices it line by line and documents it.",
+  "raw": {
+    "name": "ai.getfacade/mcp",
+    "version": "0.2.0",
+    "repository": "https://github.com/getfacade/mcp",
+    "websiteUrl": "https://getfacade.ai/agents",
+    "remotes": [],
+    "packages": [
+      {
+        "registryType": "npm",
+        "identifier": "@getfacade/mcp"
+      }
+    ],
+    "status": "active",
+    "updatedAt": "2026-10-01T17:22:28.447716Z"
+  },
+  "collecteLe": "2026-10-02T07:00:05.032Z",
+  "statut": "nouveau"
+}

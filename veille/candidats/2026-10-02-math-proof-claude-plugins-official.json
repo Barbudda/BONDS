@@ -1,0 +1,23 @@
+{
+  "id": "3c88aaf9b36fb66cbc1493ecfdfa8d7405dab48f",
+  "source": "marketplaces",
+  "kind": "plugin",
+  "url": "https://github.com/anthropics/claude-plugins-official/tree/main/plugins/math-proof",
+  "title": "math-proof (claude-plugins-official)",
+  "author": "Anthropic",
+  "publishedAt": null,
+  "stars": 0,
+  "score": 8,
+  "description": "Two skills for hard mathematics problems, each ending in a self-contained proof.md: /math-proof:solo has the session work the problem itself in stages with a notes file; /math-proof:siege works on it for hours in rounds of judge and worker sub-agents and says plainly what is and is not proved.",
+  "raw": {
+    "marketplace": "anthropics/claude-plugins-official",
+    "name": "math-proof",
+    "category": "math",
+    "version": null,
+    "homepage": "https://github.com/anthropics/claude-plugins-official/tree/main/plugins/math-proof",
+    "keywords": [],
+    "source": "./plugins/math-proof"
+  },
+  "collecteLe": "2026-10-02T07:00:05.032Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "408c10cbfe798fcc81228bd340b32ea4aeff99d2",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Leelaloo/skill-doctor",
+  "title": "Leelaloo/skill-doctor",
+  "author": "Leelaloo",
+  "publishedAt": "2026-09-18T17:14:57.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Pre-flight security audit for Claude Code skills - 46 checks, DO-NOT-INSTALL gate, SVG badges. Free forever",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "claude",
+      "claude-code",
+      "claude-skills",
+      "prompt-injection",
+      "security",
+      "skills"
+    ],
+    "language": "Python",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-09-19T13:05:03Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

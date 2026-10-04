@@ -1,0 +1,30 @@
+{
+  "id": "b98b7036bd4b62b43bee1ef0f34d0e993e74bfb4",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/rephol/wt-pack",
+  "title": "rephol/wt-pack",
+  "author": "rephol",
+  "publishedAt": "2026-09-26T06:16:02.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Plan, build, review and ship tickets with a team of Claude Code agents, each in its own git worktree, all in one control room.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "ai-agents",
+      "claude-code",
+      "developer-tools",
+      "git-worktree",
+      "herdr",
+      "kanban"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-28T07:01:23Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

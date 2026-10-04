@@ -1,0 +1,26 @@
+{
+  "id": "cffb548a8b63e0f9b5e964acb047799b223ec41d",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/piers-fawkes/fodda-mcp",
+  "title": "Fodda Knowledge Graphs (ai.fodda/mcp-server)",
+  "author": "ai.fodda",
+  "publishedAt": "2026-09-25T15:30:42.512Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Expert-curated knowledge, brand, research & earnings intelligence — 46 tools, 220+ graphs.",
+  "raw": {
+    "name": "ai.fodda/mcp-server",
+    "version": "1.46.85",
+    "repository": "https://github.com/piers-fawkes/fodda-mcp",
+    "websiteUrl": "https://www.fodda.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-25T15:30:42.51294Z"
+  },
+  "collecteLe": "2026-09-29T07:31:02.834Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "4ed6713a886ccbfece19506fdadf94bd01bbd9bc",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/AndrewKochulab/sim-mirror",
+  "title": "AndrewKochulab/sim-mirror",
+  "author": "AndrewKochulab",
+  "publishedAt": "2026-09-15T17:24:12.000Z",
+  "stars": 1,
+  "score": 4,
+  "description": "Mirror and drive the iOS Simulator from Claude Code, any CLI agent or your browser — live viewer, agent cursor tracking, token-efficient UI snapshots and automation over MCP.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "agent-cursor",
+      "ai-agents",
+      "claude-code",
+      "cli",
+      "ios-simulator",
+      "mcp",
+      "mcp-server",
+      "mobile-testing",
+      "screen-mirroring",
+      "simulator",
+      "ui-automation"
+    ],
+    "language": "Python",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-09-16T01:44:54Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-16T07:00:05.817Z",
+  "statut": "nouveau"
+}

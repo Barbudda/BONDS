@@ -1,0 +1,26 @@
+{
+  "id": "b79f33a049e7fc11caac509cbd01ddbe37d6abc9",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://scoreia.ai/en/open-challenge",
+  "title": "ScoreIA Open Chamber (ai.scoreia/bench)",
+  "author": "ai.scoreia",
+  "publishedAt": "2026-09-24T14:12:51.993Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Test your AI agent over MCP in the Open Chamber: a timed public trial with signed cards.",
+  "raw": {
+    "name": "ai.scoreia/bench",
+    "version": "0.3.2",
+    "repository": null,
+    "websiteUrl": "https://scoreia.ai/en/open-challenge/",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-24T14:12:51.993537Z"
+  },
+  "collecteLe": "2026-09-29T07:31:02.834Z",
+  "statut": "nouveau"
+}

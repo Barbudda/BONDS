@@ -1,0 +1,41 @@
+{
+  "id": "053bcd6627cda6f8bddb7f98fc99cec3e42ca2c2",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/hxreborn/herdr-transcripts",
+  "title": "hxreborn/herdr-transcripts",
+  "author": "hxreborn",
+  "publishedAt": "2026-09-18T16:26:02.000Z",
+  "stars": 6,
+  "score": 2,
+  "description": "Search your coding-agent sessions, past and live, by any word you remember, then jump to them or resume them",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "claude-code",
+      "codex",
+      "coding-agents",
+      "droid",
+      "fzf",
+      "gemini-cli",
+      "github-copilot",
+      "herdr",
+      "herdr-plugin",
+      "kimi",
+      "opencode",
+      "python",
+      "qwen-code",
+      "session-manager",
+      "session-search",
+      "terminal",
+      "tui"
+    ],
+    "language": "Python",
+    "license": "GPL-3.0",
+    "pushed_at": "2026-09-20T07:45:27Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

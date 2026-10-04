@@ -1,0 +1,20 @@
+{
+  "id": "287cb9c6426fe2adcbe6b8b21c7039806f3aba5f",
+  "source": "atom-feeds",
+  "kind": "cli",
+  "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.287",
+  "title": "anthropics/claude-code — Claude Code v2.1.287",
+  "author": null,
+  "publishedAt": "2026-10-01T17:59:57.000Z",
+  "stars": 0,
+  "score": 8,
+  "description": "• Added Claude Mods: plugins may now modify deeper behavior • Added You should know, a built-in mod where a side agent watches your back and flags things you or Claude might miss. Turn it on with /plugin enable cc-plugin-you-should-know@builtin (for first-party sessions with telemetry on) • Added an",
+  "raw": {
+    "repo": "anthropics/claude-code",
+    "feed": "changelog",
+    "feedUrl": "https://raw.githubusercontent.com/anthropics/claude-code/main/feed.xml",
+    "entryId": "https://github.com/anthropics/claude-code/releases/tag/v2.1.287"
+  },
+  "collecteLe": "2026-10-02T07:00:05.032Z",
+  "statut": "nouveau"
+}

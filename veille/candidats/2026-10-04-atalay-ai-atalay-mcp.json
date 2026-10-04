@@ -1,0 +1,26 @@
+{
+  "id": "d00cbe00346510d46d29447f15c81e4510365b94",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://mcp.atalay.ai/",
+  "title": "Atalay (ai.atalay/mcp)",
+  "author": "ai.atalay",
+  "publishedAt": "2026-10-03T13:47:53.883Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Your business data across Atalay products: sites, domains, mail, invoices, shop and B2B orders, AI.",
+  "raw": {
+    "name": "ai.atalay/mcp",
+    "version": "1.3.0",
+    "repository": null,
+    "websiteUrl": "https://mcp.atalay.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-03T13:47:53.883699Z"
+  },
+  "collecteLe": "2026-10-04T07:00:05.128Z",
+  "statut": "nouveau"
+}

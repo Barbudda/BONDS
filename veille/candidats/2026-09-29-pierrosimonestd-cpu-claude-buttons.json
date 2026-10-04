@@ -1,0 +1,31 @@
+{
+  "id": "76fafec130ae71d9bf1315118556e7ffabc9252a",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/pierrosimonestd-cpu/claude-buttons",
+  "title": "pierrosimonestd-cpu/claude-buttons",
+  "author": "pierrosimonestd-cpu",
+  "publishedAt": "2026-09-29T06:56:45.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "A button bar for the Claude desktop app, filled by Claude itself: ask Claude Code for a button, click it to run the script.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "automation",
+      "claude",
+      "claude-code",
+      "mcp",
+      "mcp-server",
+      "productivity",
+      "windows"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-29T06:58:47Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-29T07:31:02.834Z",
+  "statut": "nouveau"
+}

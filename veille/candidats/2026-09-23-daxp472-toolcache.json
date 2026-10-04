@@ -1,0 +1,31 @@
+{
+  "id": "96d4113eaf074dc86f807f5afbe954e0d1f120d5",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/daxp472/toolcache",
+  "title": "daxp472/toolcache",
+  "author": "daxp472",
+  "publishedAt": "2026-09-23T04:51:56.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Claude Code plugin that deduplicates identical read-only tool calls within a session using hooks and local SQLite",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "cache",
+      "claude-code",
+      "claude-plugin",
+      "deduplication",
+      "developer-tools",
+      "hooks",
+      "sqlite"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-23T05:07:11Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-23T07:00:04.586Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "8fd7240b195bce2a15cb490a11f92bfea37e81e3",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/tonycai/icon-pipeline",
+  "title": "tonycai/icon-pipeline",
+  "author": "tonycai",
+  "publishedAt": "2026-09-29T07:25:57.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "One SVG → favicons, PWA, iOS/Android app icons and OG image. A Claude Code skill built on open-source tools.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "adaptive-icons",
+      "app-icon",
+      "claude-code",
+      "claude-skills",
+      "favicon",
+      "imagemagick",
+      "og-image",
+      "pwa",
+      "resvg"
+    ],
+    "language": "Shell",
+    "license": "MIT",
+    "pushed_at": "2026-09-29T07:26:56Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-29T07:31:02.834Z",
+  "statut": "nouveau"
+}

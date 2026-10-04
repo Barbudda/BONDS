@@ -1,0 +1,43 @@
+{
+  "id": "aec59798b35e6a8ae82bf42d23806111f8a4f319",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/flatmarstheory/inkscape-mcp",
+  "title": "flatmarstheory/inkscape-mcp",
+  "author": "flatmarstheory",
+  "publishedAt": "2026-09-16T00:31:53.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "A self-hosted, Dockerized MCP server that lets Claude (or any MCP client) create and edit SVG documents using inkex (Inkscape's Python extension library) and render/export them with the real Inkscape CLI.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "inkscape",
+      "inkscape-batch-exporter",
+      "inkscape-extension",
+      "inkscape-layers",
+      "inkscape-loader",
+      "inkscape-plugin",
+      "inkscape-svg",
+      "inkscape-symbols",
+      "inkscape-templates",
+      "inkscape-windows",
+      "mcp",
+      "mcp-apps",
+      "mcp-client",
+      "mcp-gateway",
+      "mcp-server",
+      "mcp-servers",
+      "mcp-tools",
+      "vector",
+      "vector-graphics"
+    ],
+    "language": "Python",
+    "license": null,
+    "pushed_at": "2026-09-16T01:54:57Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-16T07:00:05.817Z",
+  "statut": "nouveau"
+}

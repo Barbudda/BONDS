@@ -1,0 +1,26 @@
+{
+  "id": "80c69a58baacf41e1ecf355516a4983b0930241a",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://fukushi.ai/mcp",
+  "title": "障害福祉AI辞典 (Japan Disability Welfare Dictionary) (ai.fukushi/dictionary)",
+  "author": "ai.fukushi",
+  "publishedAt": "2026-09-17T12:18:10.683Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Japan disability welfare (障害福祉) reference: service fees, add-ons, staffing. In Japanese.",
+  "raw": {
+    "name": "ai.fukushi/dictionary",
+    "version": "0.2.0",
+    "repository": null,
+    "websiteUrl": "https://fukushi.ai/mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-17T12:18:10.683818Z"
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

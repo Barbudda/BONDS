@@ -1,0 +1,26 @@
+{
+  "id": "445fd10e44e81d269b7d6a76092af320ffb9c194",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/gondola-ai/gondola-mcp",
+  "title": "Gondola Award Travel Search (ai.gondola/gondola)",
+  "author": "ai.gondola",
+  "publishedAt": "2026-09-16T13:19:13.096Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Compare cash vs points on hotels, flights, and cars. Checkout supported hotels and rental cars.",
+  "raw": {
+    "name": "ai.gondola/gondola",
+    "version": "0.1.6",
+    "repository": "https://github.com/gondola-ai/gondola-mcp",
+    "websiteUrl": "https://www.gondola.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-16T13:19:13.096874Z"
+  },
+  "collecteLe": "2026-09-17T09:22:07.774Z",
+  "statut": "nouveau"
+}

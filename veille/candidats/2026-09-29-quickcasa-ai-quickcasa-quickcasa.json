@@ -1,0 +1,26 @@
+{
+  "id": "54c22606aa59dca147a0530dc3eddd9e82fc0935",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://mcp.quickcasa.ai/",
+  "title": "QuickCasa (ai.quickcasa/quickcasa)",
+  "author": "ai.quickcasa",
+  "publishedAt": "2026-09-27T14:24:37.018Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Run QuickCasa, the AI leasing platform, from any MCP client: leads, follow-ups, inventory, sites.",
+  "raw": {
+    "name": "ai.quickcasa/quickcasa",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://mcp.quickcasa.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-27T14:24:37.018661Z"
+  },
+  "collecteLe": "2026-09-29T07:31:02.834Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "be3465e4bf94d9a147c7821e4363dad8b659d81b",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/veluralabs/zoho-mail-mcp",
+  "title": "veluralabs/zoho-mail-mcp",
+  "author": "veluralabs",
+  "publishedAt": "2026-10-01T05:50:14.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Zoho Mail MCP server by Velura Labs — give Claude, Cursor, Codex, Gemini and other AI agents a Zoho Mail inbox. 33 tools, runs locally.",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "ai-agents",
+      "claude",
+      "claude-plugin",
+      "email",
+      "mcp",
+      "model-context-protocol",
+      "zoho",
+      "zoho-mail"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-01T08:02:55Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-02T07:00:05.032Z",
+  "statut": "nouveau"
+}

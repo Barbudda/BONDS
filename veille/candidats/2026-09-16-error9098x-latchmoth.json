@@ -1,0 +1,36 @@
+{
+  "id": "670cd04f1c8968ea85bd52c086ee8f8929cdd137",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/error9098x/latchmoth",
+  "title": "error9098x/latchmoth",
+  "author": "error9098x",
+  "publishedAt": "2026-09-15T14:19:54.000Z",
+  "stars": 1,
+  "score": 3,
+  "description": "Find the leak. Keep the receipt. A portable AI skill for credential discovery and evidence-based triage.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skill",
+      "agent-skills",
+      "agentic-ai",
+      "agentic-workflow",
+      "bug-bounty",
+      "claude-code-skill",
+      "claude-code-skills",
+      "claude-skills",
+      "cybersecurity",
+      "cybersecurity-tools",
+      "secret-scanning",
+      "skills"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-15T15:31:04Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-16T07:00:05.817Z",
+  "statut": "nouveau"
+}

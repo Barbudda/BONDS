@@ -1,0 +1,30 @@
+{
+  "id": "51d9e4c321f1f9278907977c352fee0c7a9d0831",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/shinyay/natural-japanese-copilot-skill",
+  "title": "shinyay/natural-japanese-copilot-skill",
+  "author": "shinyay",
+  "publishedAt": "2026-09-20T07:37:34.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "GitHub Copilot Agent Skill for natural, meaning-preserving Japanese writing and translation.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "github-copilot",
+      "japanese",
+      "localization",
+      "translation",
+      "writing"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-20T07:47:19Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

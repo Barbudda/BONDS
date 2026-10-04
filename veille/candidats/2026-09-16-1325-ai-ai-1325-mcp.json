@@ -1,0 +1,26 @@
+{
+  "id": "3b808e4d61bbb9fa354ad11f552276bc5ead6b94",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/1325ai/1325ai",
+  "title": "1325.AI (ai.1325/mcp)",
+  "author": "ai.1325",
+  "publishedAt": "2026-09-16T01:24:05.807Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Verified directory of 47,000+ Black-owned U.S. businesses. Search, profiles, maps, rewards.",
+  "raw": {
+    "name": "ai.1325/mcp",
+    "version": "0.1.3",
+    "repository": "https://github.com/1325ai/1325ai",
+    "websiteUrl": "https://1325.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-16T01:24:05.807612Z"
+  },
+  "collecteLe": "2026-09-16T07:00:05.817Z",
+  "statut": "nouveau"
+}

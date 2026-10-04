@@ -1,0 +1,38 @@
+{
+  "id": "4f36ca2e8497be2432909cfc16b2cd6d0afeb7b6",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/kongtou20070406/RDS",
+  "title": "kongtou20070406/RDS",
+  "author": "kongtou20070406",
+  "publishedAt": "2026-09-30T04:11:59.000Z",
+  "stars": 1,
+  "score": 2,
+  "description": "Automate assistance to human research: evidence-driven experiment decisions, execution checks, Advisor, research memory and Lean4 collaboration.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-research",
+      "causal-inference",
+      "cli",
+      "codex",
+      "experiment-design",
+      "formal-verification",
+      "hypothesis-testing",
+      "lean4",
+      "obelisk",
+      "python",
+      "reproducible-research",
+      "research-assistant",
+      "research-workflow"
+    ],
+    "language": "Python",
+    "license": null,
+    "pushed_at": "2026-09-30T08:51:35Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-30T08:58:31.154Z",
+  "statut": "nouveau"
+}

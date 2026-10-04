@@ -1,0 +1,26 @@
+{
+  "id": "2bef7e27b6be806edc5838482532daa1593af532",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://www.cloudworldmodel.ai/",
+  "title": "Cloud World Model (ai.cloudworldmodel/cloud-world-model)",
+  "author": "ai.cloudworldmodel",
+  "publishedAt": "2026-09-28T22:50:48.435Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Simulate cloud architectures before provisioning. 9 free demo tools; an API key unlocks all 62.",
+  "raw": {
+    "name": "ai.cloudworldmodel/cloud-world-model",
+    "version": "1.1.0",
+    "repository": null,
+    "websiteUrl": "https://www.cloudworldmodel.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-28T22:50:48.435781Z"
+  },
+  "collecteLe": "2026-09-29T07:31:02.834Z",
+  "statut": "nouveau"
+}

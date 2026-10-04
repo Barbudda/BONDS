@@ -1,0 +1,32 @@
+{
+  "id": "d74221897bc48b60369ded7c3ce108f522bd45df",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/ZnFr60/xiaozhi-mcp-bridge",
+  "title": "ZnFr60/xiaozhi-mcp-bridge",
+  "author": "ZnFr60",
+  "publishedAt": "2026-10-01T03:20:08.000Z",
+  "stars": 1,
+  "score": 3,
+  "description": "小智AI MCP桥接 - 让小智调用本机文件/搜索/天气/系统命令/代码执行等能力，含Web管理面板",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agent",
+      "automation",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "nodejs",
+      "websocket",
+      "xiaozhi-ai"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-02T06:14:01Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-02T07:00:05.032Z",
+  "statut": "nouveau"
+}

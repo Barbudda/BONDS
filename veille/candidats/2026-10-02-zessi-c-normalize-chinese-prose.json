@@ -1,0 +1,34 @@
+{
+  "id": "e7f8c0dbbd37e8e8269b0857e8f40b889e2ff21d",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Zessi-C/normalize-chinese-prose",
+  "title": "Zessi-C/normalize-chinese-prose",
+  "author": "Zessi-C",
+  "publishedAt": "2026-10-02T06:02:12.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "把任何类型的简体中文文本改成像有经验的写作者写的。三轴审校体系（去欧化/去AI味假想敌/演进尺度），遵循 agents/skills 规范的专业中文写作优化技能",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-writing",
+      "chinese-nlp",
+      "chinese-writing",
+      "claude-code",
+      "codex-skill",
+      "de-ai-tone",
+      "llm-writing",
+      "negative-parallelism",
+      "prose-editing"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-10-02T06:27:02Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-02T07:00:05.032Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "bfd2679e0bebb2ab9d07655340b1d2e23de549b3",
+  "source": "hn",
+  "kind": "inconnu",
+  "url": "https://spens.refwd.ai/",
+  "title": "Show HN: Spens sandboxed, observable coding agents",
+  "author": "floydhead01",
+  "publishedAt": "2026-10-02T13:22:13.000Z",
+  "stars": 1,
+  "score": 3,
+  "description": "Spens is a tool created to standardized sandboxing (good enough) and observability around coding agents. It leverages docker, nono and mitmproxy to create a reproducible sandbox environment for agents, that captures all traffic and helps you understand what your coding agent is doing and when. Right",
+  "raw": {
+    "objectID": "49933266",
+    "hnUrl": "https://news.ycombinator.com/item?id=49933266",
+    "points": 1,
+    "num_comments": 0,
+    "query": "claude code"
+  },
+  "collecteLe": "2026-10-04T07:00:05.128Z",
+  "statut": "nouveau"
+}

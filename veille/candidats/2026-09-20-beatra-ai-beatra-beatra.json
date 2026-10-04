@@ -1,0 +1,26 @@
+{
+  "id": "ed9c8f989c0ebfb128ba02bbad4e070f119bb320",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://beatra.ai/",
+  "title": "Beatra (ai.beatra/beatra)",
+  "author": "ai.beatra",
+  "publishedAt": "2026-09-20T02:54:21.344Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Images, video, music, speech, and public social data for AI agents.",
+  "raw": {
+    "name": "ai.beatra/beatra",
+    "version": "2.8.8",
+    "repository": null,
+    "websiteUrl": "https://beatra.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-20T02:54:21.344955Z"
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

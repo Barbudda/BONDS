@@ -1,0 +1,31 @@
+{
+  "id": "ffc0064ede3313773af6c52db31d229cc67abfc0",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/K-kiron/RageClick",
+  "title": "K-kiron/RageClick",
+  "author": "K-kiron",
+  "publishedAt": "2026-09-23T02:25:31.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Replay impatient-user failures in local web apps. An agent skill with screenshots, recordings, and regression checks.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "browser-automation",
+      "codex",
+      "developer-tools",
+      "playwright",
+      "qa",
+      "regression-testing"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-23T02:39:47Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-23T07:00:04.586Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "077b7668b4cbcd3de623a2de3657ae70c35926f1",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/rseandrse/Family_Finance",
+  "title": "rseandrse/Family_Finance",
+  "author": "rseandrse",
+  "publishedAt": "2026-10-03T15:46:10.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Claude skill that turns bank statements (CSV/XLSX, any bank, any currency) into a family budget dashboard: categories, trips, accounts, monthly review.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "claude",
+      "claude-skills",
+      "dashboard",
+      "family-budget",
+      "personal-finance"
+    ],
+    "language": "HTML",
+    "license": null,
+    "pushed_at": "2026-10-03T16:17:55Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-04T07:00:05.128Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "23372f5d4143f6df813d90bb63f1460ac59e7292",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/raketbizdev/claude-planner",
+  "title": "raketbizdev/claude-planner",
+  "author": "raketbizdev",
+  "publishedAt": "2026-09-18T08:33:50.000Z",
+  "stars": 3,
+  "score": 4,
+  "description": "Two Claude Code skills that separate deciding from doing: /planfirst investigates read-only and stops; /proceed executes only what was approved.",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "claude",
+      "claude-code",
+      "claude-plugin",
+      "planning"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-19T15:42:05Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "fa9508104ae2fd92637cee86fc762fe8fc35aca5",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/EmpirioLabs-AI/mcp",
+  "title": "EmpirioLabs AI (ai.empiriolabs/mcp)",
+  "author": "ai.empiriolabs",
+  "publishedAt": "2026-09-14T16:28:46.328Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Every EmpirioLabs model and platform feature as tools: chat, media, search, jobs, GPU Cloud, agents.",
+  "raw": {
+    "name": "ai.empiriolabs/mcp",
+    "version": "1.2.0",
+    "repository": "https://github.com/EmpirioLabs-AI/mcp",
+    "websiteUrl": "https://docs.empiriolabs.ai/mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-14T16:28:46.328134Z"
+  },
+  "collecteLe": "2026-09-16T07:00:05.817Z",
+  "statut": "nouveau"
+}

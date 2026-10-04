@@ -1,0 +1,38 @@
+{
+  "id": "2e99423f7df6282aa4042091ad2cefb55283a50c",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/purr/weltsuche",
+  "title": "purr/weltsuche",
+  "author": "purr",
+  "publishedAt": "2026-10-03T10:44:06.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "multilingual web search and page reading for Claude Code — search in any language, read pages that wall off plain clients (Reddit, X, YouTube transcripts, etc.), as an MCP server plugin",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "claude",
+      "claude-ai",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-code-skill",
+      "claude-code-skills",
+      "claude-plugin",
+      "claude-skills",
+      "mcp",
+      "mcp-server",
+      "search",
+      "search-engine",
+      "web-scraping",
+      "web-search"
+    ],
+    "language": "Python",
+    "license": null,
+    "pushed_at": "2026-10-03T10:44:17Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-04T07:00:05.128Z",
+  "statut": "nouveau"
+}

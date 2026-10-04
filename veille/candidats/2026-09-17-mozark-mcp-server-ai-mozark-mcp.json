@@ -1,0 +1,26 @@
+{
+  "id": "55f22ab32e4a4d735329940a6409cf1f310f1bec",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://registry.modelcontextprotocol.io/v0/servers/ai.mozark%2Fmcp",
+  "title": "Mozark MCP Server (ai.mozark/mcp)",
+  "author": "ai.mozark",
+  "publishedAt": "2026-09-17T07:53:20.356Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Mozark's MCP server for AI-powered app testing: device access, test automation, and QA insights.",
+  "raw": {
+    "name": "ai.mozark/mcp",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": null,
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-17T07:53:20.356822Z"
+  },
+  "collecteLe": "2026-09-17T09:22:07.774Z",
+  "statut": "nouveau"
+}

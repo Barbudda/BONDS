@@ -1,0 +1,40 @@
+{
+  "id": "82303ed69b871aefc49e8e771c5d3c610f4ba0ca",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/valeryia-piatrova/jsonlogic-skill",
+  "title": "valeryia-piatrova/jsonlogic-skill",
+  "author": "valeryia-piatrova",
+  "publishedAt": "2026-09-21T13:33:25.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Work with JsonLogic business rules — the JSON-based conditional-logic format at jsonlogic.com. Use whenever the user wants to turn a business requirement into a JsonLogic rule, needs an existing JsonLogic expression explained or debugged, asks whether a rule is valid, wants to execute JsonLogic in a specific language (JavaScript, TypeScript, Python",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-tools",
+      "ai-agent-skill",
+      "business-rules",
+      "claude-skills",
+      "java",
+      "javascript",
+      "js",
+      "json-logic",
+      "json-logic-js",
+      "json-rules",
+      "jsonlogic",
+      "mcp-skills",
+      "php",
+      "python",
+      "ruby",
+      "rule-engine"
+    ],
+    "language": "HTML",
+    "license": "MIT",
+    "pushed_at": "2026-09-21T13:49:22Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-22T07:00:03.613Z",
+  "statut": "nouveau"
+}

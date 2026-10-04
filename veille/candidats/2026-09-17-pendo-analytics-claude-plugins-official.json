@@ -1,0 +1,29 @@
+{
+  "id": "78e40e9396b525622f830816dfc86e46c564cfb4",
+  "source": "marketplaces",
+  "kind": "plugin",
+  "url": "https://github.com/pendo-io/claude-pendo-plugin/tree/main/plugins/pendo-analytics",
+  "title": "pendo-analytics (claude-plugins-official)",
+  "author": "Pendo",
+  "publishedAt": null,
+  "stars": 0,
+  "score": 7,
+  "description": "Bring Pendo product analytics into Claude Code: account health, feature adoption, session replay lookup and triage, feedback analysis, and data-informed planning grounded in real usage data. Requires the Pendo connector and a Pendo subscription.",
+  "raw": {
+    "marketplace": "anthropics/claude-plugins-official",
+    "name": "pendo-analytics",
+    "category": "productivity",
+    "version": null,
+    "homepage": "https://github.com/pendo-io/claude-pendo-plugin/tree/main/plugins/pendo-analytics",
+    "keywords": [],
+    "source": {
+      "source": "git-subdir",
+      "url": "https://github.com/pendo-io/claude-pendo-plugin.git",
+      "path": "plugins/pendo-analytics",
+      "ref": "main",
+      "sha": "a4699be3608ba134d8c7aa4b53e220cfde1c6aac"
+    }
+  },
+  "collecteLe": "2026-09-17T09:22:07.774Z",
+  "statut": "nouveau"
+}

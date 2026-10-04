@@ -1,0 +1,26 @@
+{
+  "id": "4053aea87a3864fee892c7f79df6dc4f45f0806e",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/automindz-solutions/hyreflow-plugins",
+  "title": "Hyreflow (ai.hyreflow/hyreflow)",
+  "author": "ai.hyreflow",
+  "publishedAt": "2026-09-16T13:42:53.263Z",
+  "stars": 0,
+  "score": -4,
+  "description": "Recruitment automation: source, enrich, qualify and sequence candidates, push to your ATS.",
+  "raw": {
+    "name": "ai.hyreflow/hyreflow",
+    "version": "1.0.0",
+    "repository": "https://github.com/automindz-solutions/hyreflow-plugins",
+    "websiteUrl": "https://hyreflow.ai/docs/mcp-setup",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-16T13:42:53.263166Z"
+  },
+  "collecteLe": "2026-09-17T09:22:07.774Z",
+  "statut": "nouveau"
+}

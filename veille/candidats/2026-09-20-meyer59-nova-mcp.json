@@ -1,0 +1,32 @@
+{
+  "id": "84b55921403efac15a2631868f7b18bf2997141a",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/meyer59/nova-mcp",
+  "title": "meyer59/nova-mcp",
+  "author": "meyer59",
+  "publishedAt": "2026-09-20T03:16:43.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "MCP server for Laravel Nova: connect AI assistants to Nova resources with existing authorization and per-token permissions.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai",
+      "laravel",
+      "laravel-nova",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "nova",
+      "php"
+    ],
+    "language": "PHP",
+    "license": "MIT",
+    "pushed_at": "2026-09-20T06:53:49Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "113aeb0a5844b619259bf5d23dfb842c20039885",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/DJDeborah/slab-skills",
+  "title": "DJDeborah/slab-skills",
+  "author": "DJDeborah",
+  "publishedAt": "2026-10-02T07:00:32.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Open research and mechanics skills: significance, gap, writing, FEM verification, Abaqus parameter sweeps and beam UI.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "abaqus",
+      "agent-skills",
+      "buckling",
+      "codex",
+      "finite-element-analysis",
+      "mechanics",
+      "metamaterials",
+      "research",
+      "robotics",
+      "scientific-writing"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-02T07:00:51Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-02T07:00:05.032Z",
+  "statut": "nouveau"
+}

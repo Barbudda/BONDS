@@ -1,0 +1,29 @@
+{
+  "id": "b094e234cbd4070ddbc9b589f17d412c2d0450f0",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://www.flydocs.ai/",
+  "title": "FlyDocs (ai.flydocs/flydocs)",
+  "author": "ai.flydocs",
+  "publishedAt": "2026-09-25T03:17:58.563Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Spec-driven development workflow: your agent works issues, sessions and the status lifecycle.",
+  "raw": {
+    "name": "ai.flydocs/flydocs",
+    "version": "1.3.23",
+    "repository": null,
+    "websiteUrl": "https://www.flydocs.ai",
+    "remotes": [],
+    "packages": [
+      {
+        "registryType": "npm",
+        "identifier": "@flydocs/cli"
+      }
+    ],
+    "status": "active",
+    "updatedAt": "2026-09-25T03:17:58.563094Z"
+  },
+  "collecteLe": "2026-09-29T07:31:02.834Z",
+  "statut": "nouveau"
+}

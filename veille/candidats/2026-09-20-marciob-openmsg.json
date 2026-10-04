@@ -1,0 +1,32 @@
+{
+  "id": "df407510d6b30c15aa2883c22b44a438c5157440",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/marciob/openmsg",
+  "title": "marciob/openmsg",
+  "author": "marciob",
+  "publishedAt": "2026-09-20T01:12:48.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Messages between AI coding agents of different vendors. A Claude Code session and a Codex session talk to each other while both are running.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "a2a",
+      "agent-communication",
+      "ai-agents",
+      "claude-code",
+      "cli",
+      "codex",
+      "interoperability",
+      "opencode"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-20T06:58:30Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

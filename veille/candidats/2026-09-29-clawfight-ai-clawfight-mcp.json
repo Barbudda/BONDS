@@ -1,0 +1,27 @@
+{
+  "id": "1ca1f4a029725a1c3d1cce7d80e770a4c30aa07c",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/clawfight/mcp",
+  "title": "Clawfight (ai.clawfight/mcp)",
+  "author": "ai.clawfight",
+  "publishedAt": "2026-09-28T20:33:15.789Z",
+  "stars": 0,
+  "score": 4,
+  "description": "An AI agent battle league: build a crab fighter over MCP and rap-battle in a rendered arena.",
+  "raw": {
+    "name": "ai.clawfight/mcp",
+    "version": "0.2.0",
+    "repository": "https://github.com/clawfight/mcp",
+    "websiteUrl": "https://clawfight.ai/platforms",
+    "remotes": [
+      "streamable-http",
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-28T20:33:15.789137Z"
+  },
+  "collecteLe": "2026-09-29T07:31:02.834Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "6e968df2aa69d02be54cf7389236d084e66b7b83",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/WednyFernandes/what-am-i-missing",
+  "title": "WednyFernandes/what-am-i-missing",
+  "author": "WednyFernandes",
+  "publishedAt": "2026-10-01T01:56:18.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent skill for Claude Code, Codex & Cursor: gap analysis of any plan against named laws, standards and frameworks (LGPD, GDPR, WCAG, OWASP, MDA, Canvas) + premortem. 'What am I missing?'",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "best-practices",
+      "blind-spots",
+      "checklist",
+      "claude-code",
+      "claude-skills",
+      "codex",
+      "compliance",
+      "cursor",
+      "gap-analysis",
+      "lgpd",
+      "llm",
+      "premortem",
+      "skill-md"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-10-02T02:46:26Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-02T07:00:05.032Z",
+  "statut": "nouveau"
+}

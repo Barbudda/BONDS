@@ -1,0 +1,26 @@
+{
+  "id": "fb0cf00de136e58c1c6c66eccdb7000e4135e567",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/TruVerifAI/init",
+  "title": "Panel Review (ai.truverif/panel-review)",
+  "author": "ai.truverif",
+  "publishedAt": "2026-09-14T20:12:10.022Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Guardian agent for AI coding: four frontier models review risky diffs and commits before they ship.",
+  "raw": {
+    "name": "ai.truverif/panel-review",
+    "version": "0.19.45",
+    "repository": "https://github.com/TruVerifAI/init",
+    "websiteUrl": null,
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-14T20:12:10.022992Z"
+  },
+  "collecteLe": "2026-09-16T07:00:05.817Z",
+  "statut": "nouveau"
+}

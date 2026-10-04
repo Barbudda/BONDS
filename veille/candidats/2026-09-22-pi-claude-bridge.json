@@ -1,0 +1,29 @@
+{
+  "id": "a5f7c61a602b32d00f1f66fd866d1a9219dc9803",
+  "source": "npm",
+  "kind": "skill",
+  "url": "https://www.npmjs.com/package/pi-claude-bridge",
+  "title": "pi-claude-bridge",
+  "author": "elidickinson",
+  "publishedAt": "2026-09-21T03:31:37.234Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Pi extension that uses Claude Code (via Agent SDK) as a model provider and adds an AskClaude tool.",
+  "raw": {
+    "version": "0.8.0",
+    "repository": "https://github.com/elidickinson/pi-claude-bridge",
+    "homepage": "https://github.com/elidickinson/pi-claude-bridge#readme",
+    "license": "MIT",
+    "keywords": [
+      "pi-package",
+      "pi",
+      "extension",
+      "claude-code",
+      "claude-agent-sdk"
+    ],
+    "downloadsWeekly": 10580,
+    "keyword": "claude-code"
+  },
+  "collecteLe": "2026-09-22T07:00:03.613Z",
+  "statut": "nouveau"
+}

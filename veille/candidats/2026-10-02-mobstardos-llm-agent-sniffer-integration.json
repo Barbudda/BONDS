@@ -1,0 +1,34 @@
+{
+  "id": "a665f58da1800aaff20e316fb3531075a01d7ea5",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/mobstardos/llm-agent-sniffer-integration",
+  "title": "mobstardos/llm-agent-sniffer-integration",
+  "author": "mobstardos",
+  "publishedAt": "2026-10-01T23:41:23.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "LLM-Agent × UniversalSniffer — интеграция MCP-сниффера (16 tools), агентов и OAC-конвейера + Next.js 16 live-дашборд с демонстрацией перехвата трафика (RU)",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "1c",
+      "ai-agents",
+      "dashboard",
+      "llm-agent",
+      "mcp",
+      "mcp-server",
+      "nextjs",
+      "sniffer",
+      "traffic-analysis",
+      "universalsniffer"
+    ],
+    "language": "Python",
+    "license": null,
+    "pushed_at": "2026-10-02T01:14:59Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-02T07:00:05.032Z",
+  "statut": "nouveau"
+}

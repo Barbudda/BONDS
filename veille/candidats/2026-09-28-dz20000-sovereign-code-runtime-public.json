@@ -1,0 +1,34 @@
+{
+  "id": "9a832656c2218a77ac1d251a0de29e3cfd93b90e",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/DZ20000/sovereign-code-runtime-public",
+  "title": "DZ20000/sovereign-code-runtime-public",
+  "author": "DZ20000",
+  "publishedAt": "2026-09-26T04:05:53.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Local-first Windows MCP runtime with workspace permissions, native approvals, task state, and audit evidence.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "desktop-app",
+      "desktop-automation",
+      "local-first",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "self-hosted",
+      "tauri",
+      "typescript",
+      "windows"
+    ],
+    "language": "TypeScript",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-09-28T06:51:42Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

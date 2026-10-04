@@ -1,0 +1,30 @@
+{
+  "id": "74747c4b4a7596c7349ef9cd4a8a202f0f2614d4",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/plusky/openQA-skill",
+  "title": "plusky/openQA-skill",
+  "author": "plusky",
+  "publishedAt": "2026-09-21T06:54:52.000Z",
+  "stars": 1,
+  "score": 5,
+  "description": "Agent skill for openQA: write os-autoinst tests and review job results",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "openqa",
+      "opensuse",
+      "os-autoinst",
+      "qa",
+      "testing"
+    ],
+    "language": "Python",
+    "license": "GPL-2.0",
+    "pushed_at": "2026-09-22T06:56:23Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-22T07:00:03.613Z",
+  "statut": "nouveau"
+}

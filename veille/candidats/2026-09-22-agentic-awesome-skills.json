@@ -1,0 +1,34 @@
+{
+  "id": "456fb827fba537fcc3a86872dd07e3ea796f4b70",
+  "source": "npm",
+  "kind": "skill",
+  "url": "https://www.npmjs.com/package/agentic-awesome-skills",
+  "title": "agentic-awesome-skills",
+  "author": "sickn33",
+  "publishedAt": "2026-09-22T06:45:39.399Z",
+  "stars": 0,
+  "score": 5,
+  "description": "AAS Core: complete local skill discovery, agent-owned selection, stack validation, and planning, backed by 2,445+ agentic skills.",
+  "raw": {
+    "version": "18.2.0",
+    "repository": "https://github.com/sickn33/agentic-awesome-skills",
+    "homepage": "https://github.com/sickn33/agentic-awesome-skills#readme",
+    "license": "MIT",
+    "keywords": [
+      "aas-core",
+      "mcp",
+      "agent-skill-selection",
+      "agent-stack",
+      "claude-code",
+      "cursor",
+      "gemini-cli",
+      "antigravity",
+      "agentic-skills",
+      "ai-coding"
+    ],
+    "downloadsWeekly": 3698,
+    "keyword": "claude-code"
+  },
+  "collecteLe": "2026-09-22T07:00:03.613Z",
+  "statut": "nouveau"
+}

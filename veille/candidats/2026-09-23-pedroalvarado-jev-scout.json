@@ -1,0 +1,31 @@
+{
+  "id": "1c23e0e074de09351cf2ec57d0b91c875b1d0ccf",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/PedroAlvarado/jev-scout",
+  "title": "PedroAlvarado/jev-scout",
+  "author": "PedroAlvarado",
+  "publishedAt": "2026-09-23T05:35:00.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent Skill that finds where TypeSafe Jev decision models would pay off in a codebase. Works in Claude Code, Codex, Cursor and other Agent Skills hosts.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "claude-skills",
+      "codex",
+      "jev",
+      "llm",
+      "typesafe"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-23T05:35:13Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-23T07:00:04.586Z",
+  "statut": "nouveau"
+}

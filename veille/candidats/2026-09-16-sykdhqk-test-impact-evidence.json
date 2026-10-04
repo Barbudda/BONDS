@@ -1,0 +1,32 @@
+{
+  "id": "2339c9f4f41a4e56e8002c6c8f8132d8837f82b2",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/sykdhqk/test-impact-evidence",
+  "title": "sykdhqk/test-impact-evidence",
+  "author": "sykdhqk",
+  "publishedAt": "2026-09-16T02:41:58.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Evidence-based test planning for Claude Code and AI-assisted changes: audit map freshness, preserve required checks, export JSON/Markdown. 支持 iPolloWork 的测试影响证据 Skill。",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "agentic-coding",
+      "claude-code",
+      "continuous-integration",
+      "ipollowork",
+      "ipollowork-plugin",
+      "test-impact-analysis",
+      "test-selection"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-16T02:47:42Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-16T07:00:05.817Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "020ac4d5cad6ff8900793659ebb01a67c32b6f70",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/logospell/logospell-mcp-server",
+  "title": "logospell/logospell-mcp-server",
+  "author": "logospell",
+  "publishedAt": "2026-09-30T08:11:42.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "AI-agent image generation: cohesive image sets & illustrations. PNG/WebP (optional transparency) or JPEG.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "ai-image-generation",
+      "claude-code",
+      "claude-code-plugin",
+      "cursor-plugin",
+      "design-assets",
+      "game-assets",
+      "gemini-cli",
+      "gemini-cli-extension",
+      "grok-build",
+      "icon-generator",
+      "image-generation",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "remote-mcp",
+      "sprites",
+      "text-to-image"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-09-30T08:11:48Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-30T08:58:31.154Z",
+  "statut": "nouveau"
+}

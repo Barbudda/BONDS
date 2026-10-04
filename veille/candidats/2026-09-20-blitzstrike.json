@@ -1,0 +1,42 @@
+{
+  "id": "0694705d9f44241d2d92b7487ee2d3cbbc7d3cbf",
+  "source": "npm",
+  "kind": "mcp",
+  "url": "https://www.npmjs.com/package/blitzstrike",
+  "title": "blitzstrike",
+  "author": "shinthink",
+  "publishedAt": "2026-09-19T11:28:12.083Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Blitz Strike — a universal MCP security-audit toolbelt. BLITZ sweeps the attack surface, EAGLE-EYE traces source-to-sink, STRIKE verifies live. 57 attack chains, 130-tool catalog, intelligence data layer. One server, every agent.",
+  "raw": {
+    "version": "2.4.92",
+    "repository": "https://github.com/shinthink/blitzstrike",
+    "homepage": "https://github.com/shinthink/blitzstrike",
+    "license": "MIT",
+    "keywords": [
+      "mcp",
+      "mcp-server",
+      "security",
+      "security-tools",
+      "pentest",
+      "bug-bounty",
+      "vulnerability-scanning",
+      "offensive-security",
+      "defensive-security",
+      "red-team",
+      "blue-team",
+      "reconnaissance",
+      "reverse-engineering",
+      "exploit",
+      "nuclei",
+      "payloads",
+      "cve",
+      "active-directory"
+    ],
+    "downloadsWeekly": 24884,
+    "keyword": "mcp-server"
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

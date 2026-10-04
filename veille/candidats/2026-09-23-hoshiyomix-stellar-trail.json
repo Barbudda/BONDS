@@ -1,0 +1,29 @@
+{
+  "id": "052c5511699312a39ede01b33749c288bd99439c",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/hoshiyomiX/stellar-trail",
+  "title": "hoshiyomiX/stellar-trail",
+  "author": "hoshiyomiX",
+  "publishedAt": "2026-09-23T01:18:43.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Unified 6-phase execution discipline + persistent cross-session memory protocol for AI agents (installable via skills.sh)",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "claude-skills",
+      "memory",
+      "openclaw",
+      "protocol"
+    ],
+    "language": "Shell",
+    "license": "MIT-0",
+    "pushed_at": "2026-09-23T02:42:22Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-23T07:00:04.586Z",
+  "statut": "nouveau"
+}

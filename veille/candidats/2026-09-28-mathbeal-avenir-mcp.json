@@ -1,0 +1,31 @@
+{
+  "id": "ea68e6a145e85bf7f2eaba859a96e2bf1112fa3b",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/mathbeal/avenir-mcp",
+  "title": "mathbeal/avenir-mcp",
+  "author": "mathbeal",
+  "publishedAt": "2026-09-25T19:49:51.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "An unofficial MCP server for YNAB, built for agents: read-only by default, every change previewed, confirmed and undoable.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "budget",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "personal-finance",
+      "python",
+      "ynab"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-28T06:00:12Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "19806ded5939ca7d1026d7ed9dca2689bcd58bf8",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://agentnexus.app/",
+  "title": "Agent Nexus (app.agentnexus/agent-nexus)",
+  "author": "app.agentnexus",
+  "publishedAt": "2026-09-16T09:35:07.300Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Agent-native registry to discover APIs, MCP servers and CLIs, with live health checks.",
+  "raw": {
+    "name": "app.agentnexus/agent-nexus",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://agentnexus.app",
+    "remotes": [
+      "streamable-http",
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-16T09:35:07.300632Z"
+  },
+  "collecteLe": "2026-09-17T09:22:07.774Z",
+  "statut": "nouveau"
+}

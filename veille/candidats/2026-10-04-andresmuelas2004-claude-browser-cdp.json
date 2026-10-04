@@ -1,0 +1,29 @@
+{
+  "id": "7ccfd69366930d4d70f59a125f8008911271fd8e",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/AndresMuelas2004/claude-browser-cdp",
+  "title": "AndresMuelas2004/claude-browser-cdp",
+  "author": "AndresMuelas2004",
+  "publishedAt": "2026-10-03T23:32:02.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Let Claude Code drive your real, logged-in Chrome over CDP (zero dependencies), plus an optional weekly self-improvement loop. Windows.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "browser-automation",
+      "chrome-devtools-protocol",
+      "claude-code",
+      "claude-skills",
+      "windows"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-03T23:32:06Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-04T07:00:05.128Z",
+  "statut": "nouveau"
+}

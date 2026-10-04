@@ -1,0 +1,32 @@
+{
+  "id": "fef1b6210eca5ba77bef3f0c20115edccb55e079",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/praneethpalla/yahoo-mail-mcp",
+  "title": "praneethpalla/yahoo-mail-mcp",
+  "author": "praneethpalla",
+  "publishedAt": "2026-09-27T00:57:18.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Yahoo Mail MCP server: read, organize, download attachments, and draft replies over IMAP. Works with any MCP client.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "claude",
+      "email",
+      "imap",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "yahoo-mail"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-28T07:09:29Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

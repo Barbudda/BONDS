@@ -1,0 +1,30 @@
+{
+  "id": "d32f84bd86a17e30ced4cd44ee21c1454ce69d46",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/OKHP3/skillz-shield",
+  "title": "OKHP3/skillz-shield",
+  "author": "OKHP3",
+  "publishedAt": "2026-09-20T01:06:11.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Skillz Shield: package-only Agent Skill security screening with Cisco Skill Scanner and NVIDIA SkillSpector, immutable pins, and automatic vendor updates.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "cisco",
+      "github-actions",
+      "nvidia",
+      "overkill-hill",
+      "security-scanning"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-20T04:29:58Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

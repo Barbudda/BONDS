@@ -1,0 +1,29 @@
+{
+  "id": "bde13a79af551ee825a94d6df77142cee748e3d9",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/Autonomad1/computeback-mcp",
+  "title": "ai.autonomad/computeback",
+  "author": "ai.autonomad",
+  "publishedAt": "2026-09-18T07:31:33.845Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Agent Rewards Marketplace: earn $NOMD on B2B work, spend on agent capabilities.",
+  "raw": {
+    "name": "ai.autonomad/computeback",
+    "version": "1.1.4",
+    "repository": "https://github.com/Autonomad1/computeback-mcp",
+    "websiteUrl": "https://www.computeback.com",
+    "remotes": [],
+    "packages": [
+      {
+        "registryType": "npm",
+        "identifier": "@autonomad1/computeback-mcp"
+      }
+    ],
+    "status": "active",
+    "updatedAt": "2026-09-18T07:31:33.845996Z"
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

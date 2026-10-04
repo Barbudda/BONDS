@@ -1,0 +1,21 @@
+{
+  "id": "53f62e72df042700c8754bb6d9fe191e83e2bcdf",
+  "source": "hn",
+  "kind": "inconnu",
+  "url": "https://skillcrossroads.com/",
+  "title": "Show HN: Linting 216 public Claude Code skills – 69% won't reliably trigger",
+  "author": "sgharlow",
+  "publishedAt": "2026-09-17T18:06:26.000Z",
+  "stars": 3,
+  "score": 3,
+  "description": "I built a linter for Claude Code artifacts (skills, subagents, slash commands, .mcp.json configs, and plugins) and then pointed it at a pile of public repos to see what people actually ship. A few of the numbers surprised me enough that I wrote them up. The one that stuck: across 87 public subagents",
+  "raw": {
+    "objectID": "49744398",
+    "hnUrl": "https://news.ycombinator.com/item?id=49744398",
+    "points": 3,
+    "num_comments": 0,
+    "query": "claude skill"
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

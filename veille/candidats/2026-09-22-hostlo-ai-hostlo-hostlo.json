@@ -1,0 +1,26 @@
+{
+  "id": "2d4d6220ee21dc03a220b364f93743dd17c2a5b4",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://hostlo.ai/",
+  "title": "Hostlo (ai.hostlo/hostlo)",
+  "author": "ai.hostlo",
+  "publishedAt": "2026-09-22T04:05:12.683Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Publish and edit static websites on a free subdomain, just by chatting.",
+  "raw": {
+    "name": "ai.hostlo/hostlo",
+    "version": "0.1.0",
+    "repository": null,
+    "websiteUrl": "https://hostlo.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-22T04:05:12.68345Z"
+  },
+  "collecteLe": "2026-09-22T07:00:03.613Z",
+  "statut": "nouveau"
+}

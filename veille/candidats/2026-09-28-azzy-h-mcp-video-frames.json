@@ -1,0 +1,26 @@
+{
+  "id": "37e2e317f130f569e91eb7d4811825512497d66b",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/Azzy-H/mcp-video-frames",
+  "title": "Azzy-H/mcp-video-frames",
+  "author": "Azzy-H",
+  "publishedAt": "2026-09-24T13:58:40.000Z",
+  "stars": 2,
+  "score": 4,
+  "description": "MCP server that lets image-only models look at video: frames with timecodes, plus measurable video properties.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "mcp",
+      "mcp-server"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-28T05:24:15Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

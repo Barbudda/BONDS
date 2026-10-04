@@ -1,0 +1,34 @@
+{
+  "id": "85bca947386cb61f500b4ac14f141a49fbfa0cee",
+  "source": "npm",
+  "kind": "skill",
+  "url": "https://www.npmjs.com/package/plagiarism-detector-pro",
+  "title": "plagiarism-detector-pro",
+  "author": "subbu1267",
+  "publishedAt": "2026-09-26T03:13:32.924Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Academic text-similarity, citation, writing-pattern, and coaching CLI and MCP server",
+  "raw": {
+    "version": "1.0.5",
+    "repository": "https://github.com/scalesynthai/Plagiarism-Detector-Pro",
+    "homepage": "https://plag.subba.dev",
+    "license": "MIT",
+    "keywords": [
+      "plagiarism-detector",
+      "safeassign",
+      "turnitin",
+      "ai-detector",
+      "academic-writing",
+      "mcp-server",
+      "claude-skill",
+      "codex-skill",
+      "citation-generator",
+      "bibtex"
+    ],
+    "downloadsWeekly": 165,
+    "keyword": "claude-skill"
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

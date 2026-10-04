@@ -1,0 +1,34 @@
+{
+  "id": "21b7e1a971ef1bf9f4eaaeafdfb933c8195d3725",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/chopinfeng/awesome-hardware-skills",
+  "title": "chopinfeng/awesome-hardware-skills",
+  "author": "chopinfeng",
+  "publishedAt": "2026-09-15T06:38:32.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent Skills, MCP servers, simulators and benchmarks for AI agents that build, flash and control hardware — with a verification ladder (L0 static / L1 simulator / L2 real-hardware attestation)",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "awesome",
+      "awesome-list",
+      "claude-code",
+      "embedded",
+      "firmware",
+      "hardware",
+      "iot",
+      "mcp",
+      "robotics"
+    ],
+    "language": "Python",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-09-16T05:33:54Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-16T07:00:05.817Z",
+  "statut": "nouveau"
+}

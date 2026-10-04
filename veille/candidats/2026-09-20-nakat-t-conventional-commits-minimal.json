@@ -1,0 +1,26 @@
+{
+  "id": "232943dfbd8e434ea6970f12c843c7722c744212",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/nakat-t/conventional-commits-minimal",
+  "title": "nakat-t/conventional-commits-minimal",
+  "author": "nakat-t",
+  "publishedAt": "2026-09-20T01:37:30.000Z",
+  "stars": 1,
+  "score": 2,
+  "description": "A minimal subset of Conventional Commits 1.0.0 — just feat, fix, chore, and ! — so you never hesitate over which type or scope to pick, while staying fully compatible with existing Conventional Commits tooling.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "commit-message"
+    ],
+    "language": "PowerShell",
+    "license": "MIT",
+    "pushed_at": "2026-09-20T05:59:56Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

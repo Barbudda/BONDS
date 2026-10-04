@@ -1,0 +1,33 @@
+{
+  "id": "ebd31a2fa6772990ec34cf407a124745f5cf2856",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Enjoyoer/loadout",
+  "title": "Enjoyoer/loadout",
+  "author": "Enjoyoer",
+  "publishedAt": "2026-09-30T08:15:07.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent skills for Claude Code and Codex, a verified fleet sync, and Paseo daemon plugins",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "claude-code",
+      "claude-code-plugin",
+      "codex",
+      "developer-tools",
+      "multi-agent",
+      "paseo",
+      "skills"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-30T08:15:19Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-30T08:58:31.154Z",
+  "statut": "nouveau"
+}

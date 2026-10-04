@@ -1,0 +1,29 @@
+{
+  "id": "aa2976e5904c3a756eab982ff34ee4baeccd4408",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://2kw.ai/",
+  "title": "2kw.ai (ai.2kw/mcp-server)",
+  "author": "ai.2kw",
+  "publishedAt": "2026-10-03T09:22:27.183Z",
+  "stars": 0,
+  "score": 3,
+  "description": "EU-hosted AI platform: OpenAI-compatible LLM gateway, document extraction, transcription, agents.",
+  "raw": {
+    "name": "ai.2kw/mcp-server",
+    "version": "6.3.0",
+    "repository": null,
+    "websiteUrl": "https://2kw.ai",
+    "remotes": [],
+    "packages": [
+      {
+        "registryType": "npm",
+        "identifier": "@2kw/ai-mcp-server"
+      }
+    ],
+    "status": "active",
+    "updatedAt": "2026-10-03T09:22:27.183577Z"
+  },
+  "collecteLe": "2026-10-04T07:00:05.128Z",
+  "statut": "nouveau"
+}

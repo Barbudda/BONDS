@@ -1,0 +1,31 @@
+{
+  "id": "368b2c8da2779c8358e5af505ec1a65be6f02ad9",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/kesslernity/agent-desks",
+  "title": "kesslernity/agent-desks",
+  "author": "kesslernity",
+  "publishedAt": "2026-09-19T12:08:52.000Z",
+  "stars": 1,
+  "score": 4,
+  "description": "Nine desks for Microsoft 365 Copilot and Mistral Vibe. Each one is a role, the skills it uses on either runtime, its scheduled routines, and a gate naming what a person signs.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "ai-governance",
+      "copilot-agents",
+      "microsoft-copilot",
+      "mistral",
+      "mistral-vibe"
+    ],
+    "language": "Python",
+    "license": "CC-BY-SA-4.0",
+    "pushed_at": "2026-09-20T06:06:47Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "be3d2a291df2f2766a97875cb2c95df6a8ba7b05",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/arbelh/perdure",
+  "title": "arbelh/perdure",
+  "author": "arbelh",
+  "publishedAt": "2026-09-16T00:01:19.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Checked memory skills for AI coding agents. Resume anywhere: any task, any session, any model, from a checkout.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "adr",
+      "agent-memory",
+      "agent-skills",
+      "claude-code",
+      "codex",
+      "cursor",
+      "decision-records",
+      "skills"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-16T04:48:26Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-16T07:00:05.817Z",
+  "statut": "nouveau"
+}

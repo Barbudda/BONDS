@@ -1,0 +1,26 @@
+{
+  "id": "b60e06dc2ebb67488bf5deaf9e8d051fdcf1c36d",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://www.partforge.ai/",
+  "title": "PartForge (ai.partforge/partforge)",
+  "author": "ai.partforge",
+  "publishedAt": "2026-10-01T19:12:09.535Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Design 3D-printable parts by chatting: create, edit, render and publish parametric forges.",
+  "raw": {
+    "name": "ai.partforge/partforge",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://www.partforge.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-01T19:12:09.53519Z"
+  },
+  "collecteLe": "2026-10-02T07:00:05.032Z",
+  "statut": "nouveau"
+}

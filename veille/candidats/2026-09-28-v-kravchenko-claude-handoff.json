@@ -1,0 +1,28 @@
+{
+  "id": "99535baaada897aaf49302f8bd0648b47149f881",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/v-kravchenko/claude-handoff",
+  "title": "v-kravchenko/claude-handoff",
+  "author": "v-kravchenko",
+  "publishedAt": "2026-09-26T15:09:34.000Z",
+  "stars": 1,
+  "score": 3,
+  "description": "Save a Claude Code session as a handoff and resume it later with /pickup. Multiple named tasks per project, git-aware staleness checks.",
+  "raw": {
+    "topic": "claude-code-skills",
+    "topics": [
+      "claude-code",
+      "claude-code-plugin",
+      "claude-code-skills",
+      "handoff"
+    ],
+    "language": "Shell",
+    "license": "MIT",
+    "pushed_at": "2026-09-27T11:12:20Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

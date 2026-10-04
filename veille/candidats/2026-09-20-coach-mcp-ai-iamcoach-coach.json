@@ -1,0 +1,26 @@
+{
+  "id": "d900398d4d95f46cb501d7f203dfc70189d674fa",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://www.iamcoach.ai/mcp",
+  "title": "Coach MCP (ai.iamcoach/coach)",
+  "author": "ai.iamcoach",
+  "publishedAt": "2026-09-19T16:51:05.655Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Your endurance training data in your AI assistant: activities, recovery, plan, workout edits.",
+  "raw": {
+    "name": "ai.iamcoach/coach",
+    "version": "1.5.14",
+    "repository": null,
+    "websiteUrl": "https://www.iamcoach.ai/mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-19T16:51:05.65566Z"
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

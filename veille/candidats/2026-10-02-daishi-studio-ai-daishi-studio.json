@@ -1,0 +1,26 @@
+{
+  "id": "787169892c48dc9ecc940b68a5b164818469ec5f",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://daishi.ai/studio",
+  "title": "Daishi Studio (ai.daishi/studio)",
+  "author": "ai.daishi",
+  "publishedAt": "2026-09-30T18:28:39.748Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Run AI agent evaluations on your own model keys, and publish runs others can review and re-run.",
+  "raw": {
+    "name": "ai.daishi/studio",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://daishi.ai/studio",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-30T18:28:39.748602Z"
+  },
+  "collecteLe": "2026-10-02T07:00:05.032Z",
+  "statut": "nouveau"
+}

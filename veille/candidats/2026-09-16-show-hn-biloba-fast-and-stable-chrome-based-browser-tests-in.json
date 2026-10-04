@@ -1,0 +1,21 @@
+{
+  "id": "6393b323bb1e60e62defd7709410ec351a8307c0",
+  "source": "hn",
+  "kind": "inconnu",
+  "url": "https://github.com/onsi/biloba",
+  "title": "Show HN: Biloba: fast and stable Chrome-based browser tests in Go and Vitest",
+  "author": "onsi",
+  "publishedAt": "2026-09-14T16:41:52.000Z",
+  "stars": 9,
+  "score": 3,
+  "description": "I wrote Ginkgo and Gomega over a decade ago. Biloba's the browser-testing library I've always wanted. It's 2-3x faster than playwright and allows you to write expressive parallelizable browser tests and automations in Ginkgo and Gomega (for Go) and Vitest (for TypeScript). Pragmatic atomic Javascrip",
+  "raw": {
+    "objectID": "49699819",
+    "hnUrl": "https://news.ycombinator.com/item?id=49699819",
+    "points": 9,
+    "num_comments": 1,
+    "query": "claude skill"
+  },
+  "collecteLe": "2026-09-16T07:00:05.817Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "e205fbad388a9248d327fde072f738940d5f336c",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/tetecos/antivibecode",
+  "title": "tetecos/antivibecode",
+  "author": "tetecos",
+  "publishedAt": "2026-09-21T19:38:47.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Skill do Claude Code que audita e corrige os sinais de site feito por vibe coding (SEO, produção limpa, robustez) antes de ir a público",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "claude-skills",
+      "seo",
+      "vibe-coding",
+      "web-quality"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-09-21T19:38:52Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-22T07:00:03.613Z",
+  "statut": "nouveau"
+}

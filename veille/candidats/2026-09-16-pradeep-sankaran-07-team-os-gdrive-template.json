@@ -1,0 +1,32 @@
+{
+  "id": "6307c26078d6b8bc91acb8e34ad2905857397392",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/pradeep-sankaran-07/team-os-gdrive-template",
+  "title": "pradeep-sankaran-07/team-os-gdrive-template",
+  "author": "pradeep-sankaran-07",
+  "publishedAt": "2026-09-16T05:49:35.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "A working template for an AI Team OS that runs in a Google Shared Drive: context, skills, routines, a two-group access model, session logging that works without hooks, and an installer that verifies itself.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "claude",
+      "context-engineering",
+      "google-drive",
+      "knowledge-management",
+      "team-os",
+      "template"
+    ],
+    "language": "Shell",
+    "license": "MIT",
+    "pushed_at": "2026-09-16T06:03:56Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-16T07:00:05.817Z",
+  "statut": "nouveau"
+}

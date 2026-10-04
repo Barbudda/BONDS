@@ -1,0 +1,33 @@
+{
+  "id": "8c88522c1518cfbd60654cff0516d042eb588e3c",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/chen2he/agc-connect-mcp",
+  "title": "chen2he/agc-connect-mcp",
+  "author": "chen2he",
+  "publishedAt": "2026-09-24T18:24:07.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "MCP server for Huawei AppGallery Connect (Connect API) + HarmonyOS developer knowledge base — publish apps, manage reviews, export reports and search HarmonyOS docs from any AI agent.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agent",
+      "appgallery-connect",
+      "claude",
+      "cursor",
+      "harmonyos",
+      "huawei",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-28T06:28:00Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

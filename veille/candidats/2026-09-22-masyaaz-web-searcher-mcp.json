@@ -1,0 +1,29 @@
+{
+  "id": "8314b0234f112c7ad08b37abb05f815d6c13dcdb",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/MasYaaz/web-searcher-mcp",
+  "title": "MasYaaz/web-searcher-mcp",
+  "author": "MasYaaz",
+  "publishedAt": "2026-09-22T06:43:43.000Z",
+  "stars": 1,
+  "score": 3,
+  "description": "Make your agent can search and read web without overhead",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "agent-mcp",
+      "fetcher",
+      "mcp",
+      "mcp-server",
+      "mcp-tools"
+    ],
+    "language": "Rust",
+    "license": null,
+    "pushed_at": "2026-09-22T06:44:18Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-22T07:00:03.613Z",
+  "statut": "nouveau"
+}

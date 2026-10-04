@@ -1,0 +1,29 @@
+{
+  "id": "19870d188daa54cbd05ad1bec1d3cd6748bd2a8a",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/Osirisdynasty/ArchitectureGraph",
+  "title": "Osirisdynasty/ArchitectureGraph",
+  "author": "Osirisdynasty",
+  "publishedAt": "2026-09-23T02:40:56.000Z",
+  "stars": 0,
+  "score": 1,
+  "description": "Local code architecture graph for Python and TypeScript: trace events, contracts, dependencies, and change impact with source evidence.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "code-architecture",
+      "codex-plugin",
+      "dependency-graph",
+      "mcp-server",
+      "static-analysis"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-23T03:12:55Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-23T07:00:04.586Z",
+  "statut": "nouveau"
+}

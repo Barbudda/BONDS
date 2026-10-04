@@ -1,0 +1,26 @@
+{
+  "id": "7e789cbd79806e6ef3c40711e64a706ee5d3eeaa",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/DeepLedger/deepledger-plugin",
+  "title": "DeepLedger — AI staff accountant for QuickBooks (ai.deepledger/mcp)",
+  "author": "ai.deepledger",
+  "publishedAt": "2026-09-22T03:09:52.170Z",
+  "stars": 0,
+  "score": 2,
+  "description": "AI staff accountant for QuickBooks: transactions, reports, receivables, payables, month-end close",
+  "raw": {
+    "name": "ai.deepledger/mcp",
+    "version": "1.0.5",
+    "repository": "https://github.com/DeepLedger/deepledger-plugin",
+    "websiteUrl": "https://deepledger.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-22T03:09:52.170754Z"
+  },
+  "collecteLe": "2026-09-22T07:00:03.613Z",
+  "statut": "nouveau"
+}

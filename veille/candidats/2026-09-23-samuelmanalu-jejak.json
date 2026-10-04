@@ -1,0 +1,33 @@
+{
+  "id": "a8d8a1e86cf31f5011841b1a2bfb2fd87e30b46f",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/samuelmanalu/jejak",
+  "title": "samuelmanalu/jejak",
+  "author": "samuelmanalu",
+  "publishedAt": "2026-09-23T07:00:42.000Z",
+  "stars": 0,
+  "score": 1,
+  "description": "Persistent, self-ranking memory for Claude Code — extracts, stores and re-surfaces engineering knowledge as a Neo4j graph.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "ai-agents",
+      "claude-code",
+      "context-engineering",
+      "developer-tools",
+      "hooks",
+      "knowledge-graph",
+      "llm",
+      "memory",
+      "neo4j"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-23T07:00:50Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-23T07:00:04.586Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "d40ff3db0501c78f8e8a1d14c1257842b8c87215",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/vbc1406/flux-os",
+  "title": "vbc1406/flux-os",
+  "author": "vbc1406",
+  "publishedAt": "2026-09-29T05:54:45.000Z",
+  "stars": 0,
+  "score": 1,
+  "description": "Send every LLM request to the cheapest model that can handle it. Drop-in OpenAI + Anthropic compatible router for agents and wrappers.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "ai-agents",
+      "ai-gateway",
+      "anthropic",
+      "claude-code",
+      "langchain",
+      "llm",
+      "llm-router",
+      "openai",
+      "python"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-29T05:56:28Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-29T07:31:02.834Z",
+  "statut": "nouveau"
+}

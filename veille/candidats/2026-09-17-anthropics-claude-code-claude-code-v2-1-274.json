@@ -1,0 +1,20 @@
+{
+  "id": "16ab809693ef9348a9080c7457a055aa05a19e19",
+  "source": "atom-feeds",
+  "kind": "cli",
+  "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.274",
+  "title": "anthropics/claude-code — Claude Code v2.1.274",
+  "author": null,
+  "publishedAt": "2026-09-17T00:11:54.000Z",
+  "stars": 0,
+  "score": 8,
+  "description": "• Added a visible warning when memory usage is critical, with steps to free memory or restart safely • Added CLAUDE_CODE_MCP_STARTUP_WAIT_MS to bound how long the first non-interactive turn waits for connecting MCP servers (0 = don't wait) • Added effort attribute to the claude_code.llm_request Open",
+  "raw": {
+    "repo": "anthropics/claude-code",
+    "feed": "changelog",
+    "feedUrl": "https://raw.githubusercontent.com/anthropics/claude-code/main/feed.xml",
+    "entryId": "https://github.com/anthropics/claude-code/releases/tag/v2.1.274"
+  },
+  "collecteLe": "2026-09-17T09:22:07.774Z",
+  "statut": "nouveau"
+}

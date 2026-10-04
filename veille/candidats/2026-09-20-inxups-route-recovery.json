@@ -1,0 +1,32 @@
+{
+  "id": "e60a08471bee7e27b9841fd3b2a6410a6daaac2a",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/inxups/route-recovery",
+  "title": "inxups/route-recovery",
+  "author": "inxups",
+  "publishedAt": "2026-09-19T12:40:07.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "A skill for long horizon coding tasks, to improve the experience for non-top-tier models.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "claude-skills",
+      "codex",
+      "codex-skill",
+      "deepseek-harness",
+      "opencode",
+      "skill-md",
+      "skills"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-19T13:52:39Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

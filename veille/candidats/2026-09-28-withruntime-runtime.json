@@ -1,0 +1,42 @@
+{
+  "id": "1f1e4058215f00283ca6b6c9e0f1cb57be000748",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/withruntime/runtime",
+  "title": "withruntime/runtime",
+  "author": "withruntime",
+  "publishedAt": "2026-09-26T03:34:41.000Z",
+  "stars": 1,
+  "score": 4,
+  "description": "Sandboxes for AI agents: TypeScript, Python, Go, Java and Ruby SDKs, the runtime CLI, an MCP server, and agent integrations. Firecracker microVMs.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "agent-sandbox",
+      "ai-agents",
+      "cli",
+      "code-execution",
+      "code-interpreter",
+      "daytona-alternative",
+      "e2b-alternative",
+      "firecracker",
+      "langchain",
+      "llm",
+      "mcp",
+      "mcp-server",
+      "microvm",
+      "python",
+      "sandbox",
+      "sdk",
+      "typescript",
+      "vercel-ai-sdk"
+    ],
+    "language": "Python",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-09-28T06:59:40Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

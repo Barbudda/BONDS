@@ -1,0 +1,30 @@
+{
+  "id": "e8df01050b5e4f3ba4ce7656e78177297484ee03",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/mylxsw/cinematic-video-skill",
+  "title": "mylxsw/cinematic-video-skill",
+  "author": "mylxsw",
+  "publishedAt": "2026-09-28T04:33:28.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Claude Code skill: turn a one-line brief into a fact-checked cinematic motion-graphics film with an original score, rendered from code (Remotion + numpy), with automated layout QA.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "claude-code",
+      "claude-skills",
+      "motion-graphics",
+      "music-synthesis",
+      "remotion",
+      "video-generation"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-28T04:33:32Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

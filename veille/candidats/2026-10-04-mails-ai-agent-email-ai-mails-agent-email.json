@@ -1,0 +1,29 @@
+{
+  "id": "fe7afb187fe114099e0974ab92e666dc7eddbb31",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://mails.ai/",
+  "title": "Mails.ai — Agent Email (ai.mails/agent-email)",
+  "author": "ai.mails",
+  "publishedAt": "2026-10-03T13:18:39.345Z",
+  "stars": 0,
+  "score": 4,
+  "description": "A real inbox for AI agents: send, receive and thread email, behind a prompt-injection firewall.",
+  "raw": {
+    "name": "ai.mails/agent-email",
+    "version": "0.2.11",
+    "repository": null,
+    "websiteUrl": "https://mails.ai",
+    "remotes": [],
+    "packages": [
+      {
+        "registryType": "npm",
+        "identifier": "@mailsai/mcp-server"
+      }
+    ],
+    "status": "active",
+    "updatedAt": "2026-10-03T13:18:39.345315Z"
+  },
+  "collecteLe": "2026-10-04T07:00:05.128Z",
+  "statut": "nouveau"
+}

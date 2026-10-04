@@ -1,0 +1,20 @@
+{
+  "id": "9e0ee665c0bc36a3ca3ca124902bb46bb92c95b2",
+  "source": "atom-feeds",
+  "kind": "plugin",
+  "url": "https://github.com/anthropics/claude-plugins-official/commit/fc8adcf13fab336a810a622e8cf7be86be3a183b",
+  "title": "anthropics/claude-plugins-official — code-modernization: fold the same rule found in several files into one",
+  "author": "morganl-ant",
+  "publishedAt": "2026-09-25T04:18:31.000Z",
+  "stars": 0,
+  "score": 6,
+  "description": "code-modernization: fold the same rule found in several files into one A numeric library implemented in C, in a C++ header and in a fixed-point variant produced three \"twiddle factor\" rules, two \"generic butterfly\" rules and two \"factorization\" rules, because the referee's duplicate key is the file",
+  "raw": {
+    "repo": "anthropics/claude-plugins-official",
+    "feed": "commits",
+    "feedUrl": "https://github.com/anthropics/claude-plugins-official/commits.atom",
+    "entryId": "tag:github.com,2008:Grit::Commit/fc8adcf13fab336a810a622e8cf7be86be3a183b"
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

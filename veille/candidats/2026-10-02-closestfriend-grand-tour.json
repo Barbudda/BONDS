@@ -1,0 +1,40 @@
+{
+  "id": "0bb0c9100805778a99ea55ba075730e93a1e5573",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/closestfriend/grand-tour",
+  "title": "closestfriend/grand-tour",
+  "author": "closestfriend",
+  "publishedAt": "2026-10-01T22:28:39.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "A Claude skill that tours a codebase you built with AI until you can explain how it works: traces one real run, names your patterns, makes you say it back. Live tour, print workbook, or grade mode. Companion to explain-diff.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-assisted-development",
+      "claude-code-skill",
+      "claude-code-skills",
+      "claude-skills",
+      "claude-skills-library",
+      "code-comprehension",
+      "codebase-understanding",
+      "developer-education",
+      "developer-tools",
+      "explain-code",
+      "onboarding",
+      "onboarding-tool",
+      "skill-md",
+      "technical-interviews",
+      "vibe-coding"
+    ],
+    "language": "CSS",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-10-01T22:59:26Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-02T07:00:05.032Z",
+  "statut": "nouveau"
+}

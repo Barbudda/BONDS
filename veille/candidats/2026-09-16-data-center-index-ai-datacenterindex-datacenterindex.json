@@ -1,0 +1,26 @@
+{
+  "id": "952addec91fab47df2961afd95c00def5c8f8891",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://datacenterindex.ai/data",
+  "title": "Data Center Index (ai.datacenterindex/datacenterindex)",
+  "author": "ai.datacenterindex",
+  "publishedAt": "2026-09-14T15:06:03.012Z",
+  "stars": 0,
+  "score": -1,
+  "description": "AI infrastructure tracker: data center campuses, power projects, MW and the companies behind them",
+  "raw": {
+    "name": "ai.datacenterindex/datacenterindex",
+    "version": "1.0.1",
+    "repository": null,
+    "websiteUrl": "https://datacenterindex.ai/data",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-14T15:06:03.012788Z"
+  },
+  "collecteLe": "2026-09-16T07:00:05.817Z",
+  "statut": "nouveau"
+}

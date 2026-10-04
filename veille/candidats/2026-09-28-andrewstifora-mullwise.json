@@ -1,0 +1,35 @@
+{
+  "id": "615deda8178dbcf7d48e2d4db24a328b4a8d1390",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/AndrewStifora/mullwise",
+  "title": "AndrewStifora/mullwise",
+  "author": "AndrewStifora",
+  "publishedAt": "2026-09-26T03:32:15.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Mullwise: your random thought organizer. Capture 'subject: detail'; AI connects the dots and suggests clearer subjects. Claude plugin + encrypted local MCP server.",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "claude",
+      "claude-code",
+      "claude-plugin",
+      "local-first",
+      "mcp",
+      "model-context-protocol",
+      "notes",
+      "pkm",
+      "privacy",
+      "second-brain",
+      "typescript"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-26T22:45:46Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

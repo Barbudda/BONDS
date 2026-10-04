@@ -1,0 +1,30 @@
+{
+  "id": "cc149d5952dacc032a360ac20836eb3a69fdd8b5",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/codemoo/hmux",
+  "title": "codemoo/hmux",
+  "author": "codemoo",
+  "publishedAt": "2026-09-16T06:29:26.000Z",
+  "stars": 0,
+  "score": 1,
+  "description": "Run Codex, Claude Code and shells on one host. Access persistent sessions from anywhere through the web and PWA.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "claude-code",
+      "codex",
+      "pwa",
+      "self-hosted",
+      "terminal",
+      "tmux"
+    ],
+    "language": "Go",
+    "license": null,
+    "pushed_at": "2026-09-16T06:42:32Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-16T07:00:05.817Z",
+  "statut": "nouveau"
+}

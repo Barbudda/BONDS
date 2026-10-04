@@ -1,0 +1,31 @@
+{
+  "id": "f8b9b18e5cfc483a1e654fc1aa9b924d0671da6c",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/heliostack-dev/skills",
+  "title": "heliostack-dev/skills",
+  "author": "heliostack-dev",
+  "publishedAt": "2026-09-29T05:12:14.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent skills for building product-grade web apps on Next.js 16 + React 19.3 with five runtime dependencies — customizable design system, Postgres, auth, caching, realtime.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-native",
+      "claude-code",
+      "design-system",
+      "nextjs",
+      "postgres",
+      "react"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-29T05:48:43Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-29T07:31:02.834Z",
+  "statut": "nouveau"
+}

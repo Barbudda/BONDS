@@ -1,0 +1,26 @@
+{
+  "id": "4ed9be242a6644ca24bd719799f40f50ad75b861",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/Adgrowofficial/getlead-mcp",
+  "title": "Getlead (ad.getle/leads)",
+  "author": "ad.getle",
+  "publishedAt": "2026-09-26T12:28:37.779Z",
+  "stars": 0,
+  "score": -4,
+  "description": "Find B2B leads with verified work emails, find and verify emails, and run cold email outreach.",
+  "raw": {
+    "name": "ad.getle/leads",
+    "version": "1.0.0",
+    "repository": "https://github.com/Adgrowofficial/getlead-mcp",
+    "websiteUrl": "https://getle.ad/mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-26T12:28:37.779048Z"
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

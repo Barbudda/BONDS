@@ -1,0 +1,29 @@
+{
+  "id": "5f8944f3c3ececb5835a844501107e0d80df9806",
+  "source": "marketplaces",
+  "kind": "plugin",
+  "url": "https://github.com/linq-lab/linq-alpha-plugin/tree/main/plugins/linq-alpha",
+  "title": "linq-alpha (claude-plugins-official)",
+  "author": "LinqAlpha",
+  "publishedAt": null,
+  "stars": 0,
+  "score": 6,
+  "description": "LinqAlpha financial research in Claude: guided setup for the LinqAlpha connector, capability-based source selection for fundamentals, estimates, transcripts, filings and market data, and an optional, opt-in default-source preference you can remove at any time. Requires a LinqAlpha account.",
+  "raw": {
+    "marketplace": "anthropics/claude-plugins-official",
+    "name": "linq-alpha",
+    "category": "productivity",
+    "version": null,
+    "homepage": "https://www.linqalpha.com",
+    "keywords": [],
+    "source": {
+      "source": "git-subdir",
+      "url": "https://github.com/linq-lab/linq-alpha-plugin.git",
+      "path": "plugins/linq-alpha",
+      "ref": "main",
+      "sha": "42202fdd4bd1cbb373c1f11a4114f173edffc437"
+    }
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

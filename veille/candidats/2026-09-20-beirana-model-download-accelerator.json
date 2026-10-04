@@ -1,0 +1,31 @@
+{
+  "id": "cb965c8ef263d71f3426a353a2c7770c0e6b9394",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Beirana/model-download-accelerator",
+  "title": "Beirana/model-download-accelerator",
+  "author": "Beirana",
+  "publishedAt": "2026-09-20T03:52:13.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "通用大模型并行下载与完整性验收 Agent Skill | Portable, safe, and verifiable model downloads",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "aria2",
+      "claude-code",
+      "codex-skill",
+      "huggingface",
+      "machine-learning",
+      "model-download"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-20T04:21:27Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

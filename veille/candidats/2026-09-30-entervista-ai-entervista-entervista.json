@@ -1,0 +1,26 @@
+{
+  "id": "243466639395b863a6b4680f2ccc2a3637219de9",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://entervista.ai/developers",
+  "title": "Entervista (ai.entervista/entervista)",
+  "author": "ai.entervista",
+  "publishedAt": "2026-09-29T23:29:36.038Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Find and book local service businesses (plumbers, HVAC, detailers) at real prices, with approval.",
+  "raw": {
+    "name": "ai.entervista/entervista",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://entervista.ai/developers",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-29T23:29:36.03839Z"
+  },
+  "collecteLe": "2026-09-30T08:58:31.154Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "a48aad7f90b810150a6af69b65a5185f909fcfd0",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/dsatpm/factory-skills",
+  "title": "dsatpm/factory-skills",
+  "author": "dsatpm",
+  "publishedAt": "2026-09-16T04:00:26.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "A specialized list of agentic skills that are designed to be mostly harness agnostic. Compatible with Claude Code, Codex, and Cursor.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agentic-workflow",
+      "claude-skills",
+      "skills-library",
+      "software-factories",
+      "software-factory"
+    ],
+    "language": "Python",
+    "license": null,
+    "pushed_at": "2026-09-16T06:40:29Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-16T07:00:05.817Z",
+  "statut": "nouveau"
+}

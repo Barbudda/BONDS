@@ -1,0 +1,31 @@
+{
+  "id": "7c35610bc5c225da2d98f5fefe0e90743c792387",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/fouradata/mcp",
+  "title": "ai.foura/mcp",
+  "author": "ai.foura",
+  "publishedAt": "2026-09-16T06:26:23.542Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Reliable web access for AI agents: smart HTTP, rotating proxies, and full-browser rendering.",
+  "raw": {
+    "name": "ai.foura/mcp",
+    "version": "0.7.0",
+    "repository": "https://github.com/fouradata/mcp",
+    "websiteUrl": "https://foura.ai/mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [
+      {
+        "registryType": "npm",
+        "identifier": "@fouradata/mcp"
+      }
+    ],
+    "status": "active",
+    "updatedAt": "2026-09-16T06:26:23.542113Z"
+  },
+  "collecteLe": "2026-09-16T07:00:05.817Z",
+  "statut": "nouveau"
+}

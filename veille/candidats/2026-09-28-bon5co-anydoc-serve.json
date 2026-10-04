@@ -1,0 +1,34 @@
+{
+  "id": "9527c5479127ea82e4c182b883c54ebd3d09bb43",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/bon5co/anydoc-serve",
+  "title": "bon5co/anydoc-serve",
+  "author": "bon5co",
+  "publishedAt": "2026-09-28T03:34:37.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "HTTP + MCP server for firecrawl/anydoc with local OCR (English, Japanese, Thai). Docker, one command.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "anydoc",
+      "document-conversion",
+      "japanese",
+      "markdown",
+      "mcp",
+      "mcp-server",
+      "ocr",
+      "rag",
+      "self-hosted",
+      "thai"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-28T07:10:19Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

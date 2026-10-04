@@ -1,0 +1,31 @@
+{
+  "id": "e0df70d00fcdfaf050ec3e4413fa14fa3d414b5a",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/haijin/tokoo-skills",
+  "title": "haijin/tokoo-skills",
+  "author": "haijin",
+  "publishedAt": "2026-09-30T03:36:13.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent skills and MCP server for the Tokoo API: find real importers, buyers and distributors by HS code and country.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "b2b-leads",
+      "claude-code",
+      "hs-code",
+      "importers",
+      "mcp",
+      "trade-data"
+    ],
+    "language": "Shell",
+    "license": "MIT",
+    "pushed_at": "2026-09-30T08:28:03Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-30T08:58:31.154Z",
+  "statut": "nouveau"
+}

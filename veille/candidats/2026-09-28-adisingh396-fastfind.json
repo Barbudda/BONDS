@@ -1,0 +1,36 @@
+{
+  "id": "63a4e2c829896f5983cf255fddc5f7a267fe9bb5",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/adisingh396/fastfind",
+  "title": "adisingh396/fastfind",
+  "author": "adisingh396",
+  "publishedAt": "2026-09-27T13:39:51.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "MCP server that gives AI coding agents instant, grounded file discovery: one search call returns exact paths from an NTFS $MFT index, instead of burning tokens on ls/grep/find probing.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "claude",
+      "cursor",
+      "developer-tools",
+      "file-search",
+      "filesystem",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "ntfs",
+      "rust",
+      "windows"
+    ],
+    "language": "Rust",
+    "license": "MIT",
+    "pushed_at": "2026-09-28T07:00:27Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

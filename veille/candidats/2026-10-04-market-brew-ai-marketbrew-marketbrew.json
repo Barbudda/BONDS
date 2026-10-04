@@ -1,0 +1,26 @@
+{
+  "id": "ecac7e1068fae493f1ef8932e3a65e9d666b8a16",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://brew.marketbrew.ai/customer-manual.htm",
+  "title": "Market Brew (ai.marketbrew/marketbrew)",
+  "author": "ai.marketbrew",
+  "publishedAt": "2026-10-04T01:36:24.662Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Read-only Market Brew search engine modeling and AI visibility data via OAuth.",
+  "raw": {
+    "name": "ai.marketbrew/marketbrew",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://brew.marketbrew.ai/customer-manual.htm#api-and-chatgpt-read-access",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-04T01:36:24.662967Z"
+  },
+  "collecteLe": "2026-10-04T07:00:05.128Z",
+  "statut": "nouveau"
+}

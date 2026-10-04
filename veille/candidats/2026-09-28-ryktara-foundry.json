@@ -1,0 +1,30 @@
+{
+  "id": "542b6b1c56c9f920aa823b583c1940ee489808c8",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/ryktara/Foundry",
+  "title": "ryktara/Foundry",
+  "author": "ryktara",
+  "publishedAt": "2026-09-25T08:34:28.000Z",
+  "stars": 0,
+  "score": 1,
+  "description": "Foundry — autonomous app engineering for Claude Code: one-line brief → PRD → architecture → design → tickets → tested app. Domain packs for restaurant POS, retail POS, trading.",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "agent-skills",
+      "autonomous-engineering",
+      "claude-code",
+      "claude-plugin",
+      "erp",
+      "pos"
+    ],
+    "language": "Python",
+    "license": null,
+    "pushed_at": "2026-09-25T17:11:27Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

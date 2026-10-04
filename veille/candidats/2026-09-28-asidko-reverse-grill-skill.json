@@ -1,0 +1,29 @@
+{
+  "id": "f7926883e05290dab40437b72ec15ef02bfef729",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/asidko/reverse-grill-skill",
+  "title": "asidko/reverse-grill-skill",
+  "author": "asidko",
+  "publishedAt": "2026-09-26T08:30:52.000Z",
+  "stars": 4,
+  "score": 4,
+  "description": "Explain the design decisions behind existing code well enough that even a PM can judge them without code.",
+  "raw": {
+    "topic": "claude-code-skills",
+    "topics": [
+      "adr",
+      "agent-skills",
+      "claude-code-skills",
+      "code-reviews",
+      "codex-skill"
+    ],
+    "language": null,
+    "license": "Unlicense",
+    "pushed_at": "2026-09-26T19:53:55Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

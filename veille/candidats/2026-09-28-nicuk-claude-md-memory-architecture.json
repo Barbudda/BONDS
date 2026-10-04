@@ -1,0 +1,37 @@
+{
+  "id": "9c5ac8aa89d5755acee3982601557c6f671355a9",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/nicuk/claude-md-memory-architecture",
+  "title": "nicuk/claude-md-memory-architecture",
+  "author": "nicuk",
+  "publishedAt": "2026-09-26T08:00:35.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Cairn Memory: a Claude Code skill that keeps CLAUDE.md and agent memory cheap and true. Stops Claude forgetting, re-reading and redoing research.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-memory",
+      "agents-md",
+      "ai-agents",
+      "cairn",
+      "claude-code",
+      "claude-md",
+      "claude-plugin",
+      "claude-skills",
+      "context-engineering",
+      "developer-tools",
+      "documentation",
+      "llm-memory",
+      "token-optimization"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-28T02:54:29Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

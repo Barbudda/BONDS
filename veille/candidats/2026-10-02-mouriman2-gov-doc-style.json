@@ -1,0 +1,28 @@
+{
+  "id": "ed5d6ba69454c74e4c17914fa921107a5a0e8424",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/mouriman2/gov-doc-style",
+  "title": "mouriman2/gov-doc-style",
+  "author": "mouriman2",
+  "publishedAt": "2026-10-01T21:50:52.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "日本の省庁（霞が関）の資料の型で、ポンチ絵・説明資料・通知文を作る Claude Code の skill。HTML→PNG・PDF に書き出し、実物の公開資料 10 本の測定値と比べて検査する",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "claude-code",
+      "claude-skills",
+      "government-documents",
+      "japanese"
+    ],
+    "language": "HTML",
+    "license": "MIT",
+    "pushed_at": "2026-10-01T21:51:01Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-02T07:00:05.032Z",
+  "statut": "nouveau"
+}

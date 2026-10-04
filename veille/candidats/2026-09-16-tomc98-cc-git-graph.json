@@ -1,0 +1,28 @@
+{
+  "id": "c34c7cf22b035032bcd792abc64964e8f42ef0ea",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/tomc98/cc-git-graph",
+  "title": "tomc98/cc-git-graph",
+  "author": "tomc98",
+  "publishedAt": "2026-09-16T02:37:13.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "A colourful Git graph and repository switcher inside Claude Code. Browse history and ask Claude about commits without leaving your conversation.",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "claude-code",
+      "claude-plugin",
+      "git-graph",
+      "terminal"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-16T02:43:31Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-16T07:00:05.817Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "a5372d14bae4ea76203b5ef9991af1064dc78fd6",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/AgenticBooks/agenticbooks",
+  "title": "AgenticBooks (ai.agenticbooks/books)",
+  "author": "ai.agenticbooks",
+  "publishedAt": "2026-09-20T15:34:07.095Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Startup books from live bank and billing feeds: P&L, balances, approvals, period close.",
+  "raw": {
+    "name": "ai.agenticbooks/books",
+    "version": "0.1.0",
+    "repository": "https://github.com/AgenticBooks/agenticbooks",
+    "websiteUrl": "https://www.agenticbooks.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-20T15:34:07.095403Z"
+  },
+  "collecteLe": "2026-09-22T07:00:03.613Z",
+  "statut": "nouveau"
+}

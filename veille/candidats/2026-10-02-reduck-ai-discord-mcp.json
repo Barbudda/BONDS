@@ -1,0 +1,27 @@
+{
+  "id": "4d5625e25b96836cf0349af3ec91507a4682a1ed",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/reduck-ai/discord-mcp",
+  "title": "reduck-ai/discord-mcp",
+  "author": "reduck-ai",
+  "publishedAt": "2026-10-01T16:39:50.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Discord has no API for your own account: a bot sees only the servers it is invited to, and never your DMs. This Discord MCP server (Model Context Protocol) lets Claude, ChatGPT or Cursor list your servers, read channels and DMs, search history and reply as you, with no bot token and no password.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "mcp",
+      "mcp-server",
+      "model-context-protocol"
+    ],
+    "language": null,
+    "license": null,
+    "pushed_at": "2026-10-02T05:01:03Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-02T07:00:05.032Z",
+  "statut": "nouveau"
+}

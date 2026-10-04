@@ -1,0 +1,26 @@
+{
+  "id": "634054c4dc4e89bcf2a1c76765b963c64811b548",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/klipyai/poc-nextjs-nylas",
+  "title": "ai.klipy/klipy",
+  "author": "ai.klipy",
+  "publishedAt": "2026-09-18T03:46:01.226Z",
+  "stars": 0,
+  "score": -4,
+  "description": "AI CRO for Agencies and MSPs: full automatic CRM; multichannel tracking; draft follow-ups.",
+  "raw": {
+    "name": "ai.klipy/klipy",
+    "version": "1.3.1",
+    "repository": "https://github.com/klipyai/poc-nextjs-nylas",
+    "websiteUrl": null,
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-18T03:46:01.226917Z"
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

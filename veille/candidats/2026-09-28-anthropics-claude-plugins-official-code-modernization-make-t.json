@@ -1,0 +1,20 @@
+{
+  "id": "38ac35cd7db7e33fd1905058fefb8fc22b103302",
+  "source": "atom-feeds",
+  "kind": "plugin",
+  "url": "https://github.com/anthropics/claude-plugins-official/commit/51b1ae9e20486d62b839ed9f37e1cfc7d55bf85c",
+  "title": "anthropics/claude-plugins-official — code-modernization: make the live pane work below 144 columns and sho…",
+  "author": "morganl-ant",
+  "publishedAt": "2026-09-25T03:52:27.000Z",
+  "stars": 0,
+  "score": 6,
+  "description": "code-modernization: make the live pane work below 144 columns and show the proof Found by exercising the pane against the real outputs of finished runs: - Below 144 columns the engine holds an unasked pane back; the pane ignored that, so it drew no pane, no show bar, and the panel command \"hid\"",
+  "raw": {
+    "repo": "anthropics/claude-plugins-official",
+    "feed": "commits",
+    "feedUrl": "https://github.com/anthropics/claude-plugins-official/commits.atom",
+    "entryId": "tag:github.com,2008:Grit::Commit/51b1ae9e20486d62b839ed9f37e1cfc7d55bf85c"
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "151ee6e2e3f3b229e97ab89d54464bdece1a58a6",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/haoran3160-afk/chat_to_notes-skill",
+  "title": "haoran3160-afk/chat_to_notes-skill",
+  "author": "haoran3160-afk",
+  "publishedAt": "2026-09-17T08:28:28.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Turn Codex and ChatGPT conversations into structured study notes. Six fixed styles, reviewable HTML, and PDF bookmarks. 对话转笔记，生成前选风格。",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "chatgpt",
+      "codex",
+      "codex-skill",
+      "conversation-to-notes",
+      "cornell-notes",
+      "goodnotes",
+      "html-to-pdf",
+      "learning",
+      "mathml",
+      "note-taking",
+      "pdf",
+      "python",
+      "study-notes"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-17T08:46:24Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-17T09:22:07.774Z",
+  "statut": "nouveau"
+}

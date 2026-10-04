@@ -1,0 +1,21 @@
+{
+  "id": "a649c6d891a1990760e336c0d685aa0fb9deb5d5",
+  "source": "hn",
+  "kind": "inconnu",
+  "url": "https://github.com/wileai/pi-codex-connectors",
+  "title": "Show HN: Use all Codex Plugins inside Pi",
+  "author": "alexandroskyr",
+  "publishedAt": "2026-10-02T02:49:37.000Z",
+  "stars": 4,
+  "score": 2,
+  "description": "I just realized that codex now exposes local server endpoints for all plugins without extra auth. So you can just use them from any model or harness. Im soooo excited!!! One auth for everything! For Pi: pi install npm:@wileai&#x2F;pi-codex-connector For any harness: npx -y @wileai&#x2F;codex-connect",
+  "raw": {
+    "objectID": "49929381",
+    "hnUrl": "https://news.ycombinator.com/item?id=49929381",
+    "points": 4,
+    "num_comments": 0,
+    "query": "mcp server"
+  },
+  "collecteLe": "2026-10-02T07:00:05.032Z",
+  "statut": "nouveau"
+}

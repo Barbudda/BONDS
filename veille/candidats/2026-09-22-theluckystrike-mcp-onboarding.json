@@ -1,0 +1,36 @@
+{
+  "id": "03ab00a6470b3489040f345eb0581a719e0dac2d",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/theluckystrike/mcp-onboarding",
+  "title": "theluckystrike/mcp-onboarding",
+  "author": "theluckystrike",
+  "publishedAt": "2026-09-22T06:22:19.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Model Context Protocol (MCP) server for a new-hire onboarding planner: hire records, role templates, task owners and due dates. New-hire onboarding as role-based task templates, with a dated checklist per hire that HR and the manager both read. Works with Claude Desktop, Claude Code and Cursor.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai",
+      "claude",
+      "claude-code",
+      "claude-desktop",
+      "cursor",
+      "gemini-cli-extension",
+      "llm",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "nodejs",
+      "typescript"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-22T06:22:31Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-22T07:00:03.613Z",
+  "statut": "nouveau"
+}

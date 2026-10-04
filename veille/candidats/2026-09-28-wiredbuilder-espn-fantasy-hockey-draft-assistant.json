@@ -1,0 +1,40 @@
+{
+  "id": "76e9f16326180749e8a661b801c9f147e22084f0",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/WiredBuilder/espn-fantasy-hockey-draft-assistant",
+  "title": "WiredBuilder/espn-fantasy-hockey-draft-assistant",
+  "author": "WiredBuilder",
+  "publishedAt": "2026-09-26T16:45:49.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Free ESPN fantasy hockey draft assistant that rescores projections for your league, models how each rival owner drafts, and names your next pick during the live draft.",
+  "raw": {
+    "topic": "claude-code-skills",
+    "topics": [
+      "ai-agent",
+      "claude-code",
+      "claude-code-skills",
+      "claude-plugin",
+      "claude-skills",
+      "draft-assistant",
+      "draft-tool",
+      "espn-api",
+      "espn-fantasy-hockey",
+      "fantasy-hockey",
+      "fantasy-hockey-draft",
+      "fantasy-sports",
+      "nhl",
+      "python",
+      "sqlite",
+      "vor"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-26T18:12:17Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

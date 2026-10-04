@@ -1,0 +1,26 @@
+{
+  "id": "91a8e778feb24cf0d640a179306da8647ab770e5",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://epox.ai/",
+  "title": "Epox (ai.epox/mcp)",
+  "author": "ai.epox",
+  "publishedAt": "2026-10-01T10:35:45.510Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Read your Epox catalogue and credits; generate studio and lifestyle product images.",
+  "raw": {
+    "name": "ai.epox/mcp",
+    "version": "1.2.0",
+    "repository": null,
+    "websiteUrl": "https://epox.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-01T10:35:45.510267Z"
+  },
+  "collecteLe": "2026-10-02T07:00:05.032Z",
+  "statut": "nouveau"
+}

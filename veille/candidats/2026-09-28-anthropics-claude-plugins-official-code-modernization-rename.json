@@ -1,0 +1,20 @@
+{
+  "id": "a1829f0f641e04bab6ba4de5fb13bec12496c080",
+  "source": "atom-feeds",
+  "kind": "plugin",
+  "url": "https://github.com/anthropics/claude-plugins-official/commit/28abd83ad92c24a4107803bd03e510387f2014c2",
+  "title": "anthropics/claude-plugins-official — code-modernization: rename the pane's rule review command to /moderni…",
+  "author": "morganl-ant",
+  "publishedAt": "2026-09-25T18:28:51.000Z",
+  "stars": 0,
+  "score": 7,
+  "description": "code-modernization: rename the pane's rule review command to /modernize-review-pane The pane's bare /modernize-review took the name of the plugin's own review command, so typing the short form in a pane-enabled session opened the pane's cards instead of the pop-up review. The pane's version is now",
+  "raw": {
+    "repo": "anthropics/claude-plugins-official",
+    "feed": "commits",
+    "feedUrl": "https://github.com/anthropics/claude-plugins-official/commits.atom",
+    "entryId": "tag:github.com,2008:Grit::Commit/28abd83ad92c24a4107803bd03e510387f2014c2"
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

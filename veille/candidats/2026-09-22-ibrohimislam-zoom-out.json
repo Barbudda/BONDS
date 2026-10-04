@@ -1,0 +1,27 @@
+{
+  "id": "072eecc82a205247dd39cea72ce773bbc02a59dd",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/ibrohimislam/zoom-out",
+  "title": "ibrohimislam/zoom-out",
+  "author": "ibrohimislam",
+  "publishedAt": "2026-09-22T04:22:19.000Z",
+  "stars": 1,
+  "score": 4,
+  "description": "Claude Code skill: is this the whole thing, or one expression of something bigger? Blocks narrow fixes before you call them done.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "ai-agents",
+      "claude-code",
+      "claude-skills"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-22T05:35:16Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-22T07:00:03.613Z",
+  "statut": "nouveau"
+}

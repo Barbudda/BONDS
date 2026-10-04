@@ -1,0 +1,26 @@
+{
+  "id": "3232a574c75b0c0b9ca916c869ebf3a2dc353252",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://prices.brainy.ae/developers.html",
+  "title": "Dubai Cost of Living Prices (ae.brainy/grocery-prices)",
+  "author": "ae.brainy",
+  "publishedAt": "2026-10-02T04:58:59.331Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Dubai cost of living: groceries, schools, fuel, rent, utilities, phone plans, electronics and visas",
+  "raw": {
+    "name": "ae.brainy/grocery-prices",
+    "version": "1.1.0",
+    "repository": null,
+    "websiteUrl": "https://prices.brainy.ae/developers.html",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-02T04:58:59.331523Z"
+  },
+  "collecteLe": "2026-10-02T07:00:05.032Z",
+  "statut": "nouveau"
+}

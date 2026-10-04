@@ -1,0 +1,35 @@
+{
+  "id": "7dc00368d53f0b7423c0ffbf5f430a46c6903846",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Alpha-Park/genpark-contract-net-protocol-task-auctioneer-skill",
+  "title": "Alpha-Park/genpark-contract-net-protocol-task-auctioneer-skill",
+  "author": "Alpha-Park",
+  "publishedAt": "2026-09-28T05:16:18.000Z",
+  "stars": 7,
+  "score": 5,
+  "description": "FIPA Contract Net Protocol (CNP) multi-agent negotiation engine with task announcement, bidding, and award.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-negotiation",
+      "agent-skills",
+      "auction-mechanism",
+      "cnp",
+      "contract-net-protocol",
+      "mcp-server",
+      "model-context-protocol",
+      "multi-agent-systems",
+      "python",
+      "swarm-coordination",
+      "task-allocation"
+    ],
+    "language": "Python",
+    "license": null,
+    "pushed_at": "2026-09-28T05:16:41Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "92d037bbd685a961ca2bf4761a51d67a33fef17e",
+  "source": "npm",
+  "kind": "skill",
+  "url": "https://www.npmjs.com/package/@hraness/soundfish",
+  "title": "@hraness/soundfish",
+  "author": "GitHub Actions",
+  "publishedAt": "2026-10-01T00:21:05.725Z",
+  "stars": 0,
+  "score": 4,
+  "description": "CLI, library, and agent skill for Soundfish: encode, verify, and export MIDI loops and songs, evolve them with ALGAL, and publish albums from a terminal.",
+  "raw": {
+    "version": "0.8.0",
+    "repository": "https://github.com/hraness/soundfish",
+    "homepage": "https://sound.fish/docs",
+    "license": "MIT",
+    "keywords": [
+      "soundfish",
+      "midi",
+      "music",
+      "cli",
+      "bun",
+      "agent-skill",
+      "local-first",
+      "audio-to-midi",
+      "stem-separation",
+      "algal",
+      "library"
+    ],
+    "downloadsWeekly": 2191,
+    "keyword": "agent-skill"
+  },
+  "collecteLe": "2026-10-02T07:00:05.032Z",
+  "statut": "nouveau"
+}

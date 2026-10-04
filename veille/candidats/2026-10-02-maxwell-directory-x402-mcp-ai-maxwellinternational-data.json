@@ -1,0 +1,31 @@
+{
+  "id": "46a49f56f67a9a3c0dfd3509658f4f1ba9ed71bd",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://api.maxwellinternational.ai/llms.txt",
+  "title": "Maxwell Directory (x402 + MCP) (ai.maxwellinternational/data)",
+  "author": "ai.maxwellinternational",
+  "publishedAt": "2026-10-01T11:21:21.570Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Local providers worldwide, plus travel and public data. Free search; paid answers via x402.",
+  "raw": {
+    "name": "ai.maxwellinternational/data",
+    "version": "0.2.0",
+    "repository": null,
+    "websiteUrl": "https://api.maxwellinternational.ai/llms.txt",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [
+      {
+        "registryType": "npm",
+        "identifier": "@maxwellintl/x402-mcp"
+      }
+    ],
+    "status": "active",
+    "updatedAt": "2026-10-01T11:21:21.570081Z"
+  },
+  "collecteLe": "2026-10-02T07:00:05.032Z",
+  "statut": "nouveau"
+}

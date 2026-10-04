@@ -1,0 +1,29 @@
+{
+  "id": "f52b56358734764f94712bfec468f16caf74d411",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/fxmacrodata/claude-plugin-fxmacrodata",
+  "title": "fxmacrodata/claude-plugin-fxmacrodata",
+  "author": "fxmacrodata",
+  "publishedAt": "2026-10-02T07:01:29.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "FXMacroData plugin for Claude Code: official-source FX, macroeconomic and central-bank data",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "claude-code",
+      "claude-plugin",
+      "forex",
+      "macroeconomics",
+      "mcp"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-10-02T07:01:34Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-02T07:00:05.032Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "4fab239b3f72d20f2d68c87760d4292437377bee",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://titleman.ai/docs/claude-connector",
+  "title": "Titleman (ai.titleman/commercial-real-estate)",
+  "author": "ai.titleman",
+  "publishedAt": "2026-09-17T17:49:03.958Z",
+  "stars": 0,
+  "score": -4,
+  "description": "Broker opinions of value, comparables and underwriting for commercial real estate.",
+  "raw": {
+    "name": "ai.titleman/commercial-real-estate",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://titleman.ai/docs/claude-connector",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-17T17:49:03.95836Z"
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

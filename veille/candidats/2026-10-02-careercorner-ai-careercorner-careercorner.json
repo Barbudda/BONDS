@@ -1,0 +1,26 @@
+{
+  "id": "32edb09c08d2b1fd08d6dacc0e22ec814b8179a2",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://careercorner.ai/connect",
+  "title": "CareerCorner (ai.careercorner/careercorner)",
+  "author": "ai.careercorner",
+  "publishedAt": "2026-10-02T02:34:16.491Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Your personal career coach. Scanning jobs for you, daily.",
+  "raw": {
+    "name": "ai.careercorner/careercorner",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://careercorner.ai/connect",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-02T02:34:16.49193Z"
+  },
+  "collecteLe": "2026-10-02T07:00:05.032Z",
+  "statut": "nouveau"
+}

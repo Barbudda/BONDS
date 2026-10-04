@@ -1,0 +1,29 @@
+{
+  "id": "5520b8fd8eb9d79690ce5798b67472db27f27ea6",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/Ekwo-ai/ekwo-os",
+  "title": "Ekwo OS (ai.ekwo/mcp)",
+  "author": "ai.ekwo",
+  "publishedAt": "2026-09-23T04:48:05.370Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Open source accounting data infrastructure on your own Postgres, acting as the user under RLS.",
+  "raw": {
+    "name": "ai.ekwo/mcp",
+    "version": "0.8.0",
+    "repository": "https://github.com/Ekwo-ai/ekwo-os",
+    "websiteUrl": "https://ekwo.ai",
+    "remotes": [],
+    "packages": [
+      {
+        "registryType": "npm",
+        "identifier": "@ekwo-ai/mcp"
+      }
+    ],
+    "status": "active",
+    "updatedAt": "2026-09-23T04:48:05.37032Z"
+  },
+  "collecteLe": "2026-09-23T07:00:04.586Z",
+  "statut": "nouveau"
+}

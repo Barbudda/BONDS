@@ -1,0 +1,33 @@
+{
+  "id": "e17fafdeaa90729f5a66a6f1965be2f2bd2abf46",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/alsoleg89/decide",
+  "title": "alsoleg89/decide",
+  "author": "alsoleg89",
+  "publishedAt": "2026-09-19T18:31:42.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Bulk decisions for AI agents. Jev classifies files and logs; your agent reviews exceptions. Reproducible cost and quality benchmarks.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "classification",
+      "claude-code",
+      "codex",
+      "context-engineering",
+      "jev",
+      "llm-evaluation",
+      "mcp",
+      "mcp-server"
+    ],
+    "language": "Python",
+    "license": null,
+    "pushed_at": "2026-09-20T06:12:23Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

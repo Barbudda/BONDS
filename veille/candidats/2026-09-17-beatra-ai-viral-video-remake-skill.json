@@ -1,0 +1,40 @@
+{
+  "id": "d4626faf754109b6b9756125045adedd1cf0f452",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/beatra-ai/viral-video-remake-skill",
+  "title": "beatra-ai/viral-video-remake-skill",
+  "author": "beatra-ai",
+  "publishedAt": "2026-09-17T04:35:16.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Viral video remake agent skill for Claude Code, Codex & OpenClaw: break a short video that worked into its hook, beats, and call to action, then rebuild it around your own subject as a shot list, beat frames, narration, and a vertical clip or segmented sources. 爆款视频拆解 · 短视频复刻",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "claude-skills",
+      "codex",
+      "image-to-video",
+      "openclaw",
+      "short-form-video",
+      "short-video",
+      "shot-list",
+      "skill-md",
+      "storyboard",
+      "video-script",
+      "video-teardown",
+      "viral-video",
+      "viral-video-remake",
+      "voiceover"
+    ],
+    "language": "Python",
+    "license": "MIT-0",
+    "pushed_at": "2026-09-17T09:15:50Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-17T09:22:07.774Z",
+  "statut": "nouveau"
+}

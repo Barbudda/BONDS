@@ -1,0 +1,31 @@
+{
+  "id": "753dc10fb2b74fcc9493b17fa3d662003120a28f",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/schubergphilis/afas_mcp_server",
+  "title": "schubergphilis/afas_mcp_server",
+  "author": "schubergphilis",
+  "publishedAt": "2026-09-15T07:07:39.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "MCP server that exposes AFAS Profit GetConnectors, UpdateConnectors and metainfo to AI agents. Read-only by default.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "afas",
+      "afas-profit",
+      "ai-agents",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "python"
+    ],
+    "language": "Python",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-09-15T12:51:58Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-16T07:00:05.817Z",
+  "statut": "nouveau"
+}

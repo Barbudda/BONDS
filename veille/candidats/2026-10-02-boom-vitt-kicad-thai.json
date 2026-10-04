@@ -1,0 +1,39 @@
+{
+  "id": "0ec6d49496d67509a68d0310c5c03c9589e71db4",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Boom-Vitt/kicad-thai",
+  "title": "Boom-Vitt/kicad-thai",
+  "author": "Boom-Vitt",
+  "publishedAt": "2026-10-01T17:22:23.000Z",
+  "stars": 1,
+  "score": 4,
+  "description": "KiCad PCB skills for the Thai electronics industry — DRC presets, Gerber/BOM/CPL export for JLCPCB/PCBWay, มอก./กสทช. checklists, Thai silkscreen. Claude Code, Codex, Cursor, Gemini, Copilot.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "claude-skills",
+      "codex",
+      "drc",
+      "eda",
+      "electronics",
+      "gerber",
+      "jlcpcb",
+      "kicad",
+      "pcb",
+      "pcb-design",
+      "pcbway",
+      "thai",
+      "thailand"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-01T19:00:50Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-02T07:00:05.032Z",
+  "statut": "nouveau"
+}

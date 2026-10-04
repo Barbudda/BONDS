@@ -1,0 +1,20 @@
+{
+  "id": "7b6d88f1b6ada7d7146ce2f5dc98a84c204ee97b",
+  "source": "atom-feeds",
+  "kind": "plugin",
+  "url": "https://github.com/anthropics/claude-plugins-official/commit/01f8be9b220b6e993a3c2cb219f28d7cc6fd3d6f",
+  "title": "anthropics/claude-plugins-official — security-guidance: follow the newest Opus instead of a pinned release…",
+  "author": "mhegazy",
+  "publishedAt": "2026-10-02T20:17:39.000Z",
+  "stars": 0,
+  "score": 7,
+  "description": "security-guidance: follow the newest Opus instead of a pinned release (2.0.8 → 2.0.9) The review model was hardcoded to claude-opus-4-7, so the plugin fell behind each time a new Opus shipped. - The diff review asks the configured endpoint (GET /v1/models) for the newest Opus it serves, cached f",
+  "raw": {
+    "repo": "anthropics/claude-plugins-official",
+    "feed": "commits",
+    "feedUrl": "https://github.com/anthropics/claude-plugins-official/commits.atom",
+    "entryId": "tag:github.com,2008:Grit::Commit/01f8be9b220b6e993a3c2cb219f28d7cc6fd3d6f"
+  },
+  "collecteLe": "2026-10-04T07:00:05.128Z",
+  "statut": "nouveau"
+}

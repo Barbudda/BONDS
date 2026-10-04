@@ -1,0 +1,31 @@
+{
+  "id": "f37ccacac049f4dd9705490eb3f746bf8040a052",
+  "source": "npm",
+  "kind": "skill",
+  "url": "https://www.npmjs.com/package/dbx-plugin-skill",
+  "title": "dbx-plugin-skill",
+  "author": "eryajf",
+  "publishedAt": "2026-09-27T15:50:28.148Z",
+  "stars": 0,
+  "score": 5,
+  "description": "DBX 插件开发 skill：覆盖插件创建、开发、调试、打包、发布到 dbx-store 上架的全流程，安装到 DSH / Claude Code / agents 技能目录",
+  "raw": {
+    "version": "0.1.13",
+    "repository": "https://github.com/eryajf/dbx-plugin-skill",
+    "homepage": "https://github.com/eryajf/dbx-plugin-skill#readme",
+    "license": "MIT",
+    "keywords": [
+      "dbx",
+      "dbx-plugin",
+      "plugin",
+      "skill",
+      "agent-skill",
+      "deepseek-harness",
+      "claude-code"
+    ],
+    "downloadsWeekly": 1422,
+    "keyword": "agent-skill"
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

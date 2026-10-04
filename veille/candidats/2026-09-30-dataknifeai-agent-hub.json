@@ -1,0 +1,29 @@
+{
+  "id": "4c929d5162f7f0cffe58d691dee5e1a766206821",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/DataKnifeAI/agent-hub",
+  "title": "DataKnifeAI/agent-hub",
+  "author": "DataKnifeAI",
+  "publishedAt": "2026-09-30T04:17:39.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Front door for DataKnifeAI agent tooling: install skills, plugins, and editor extensions into the tool you use.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-plugins",
+      "agent-skills",
+      "agents",
+      "developer-tools",
+      "mcp"
+    ],
+    "language": "JavaScript",
+    "license": null,
+    "pushed_at": "2026-09-30T04:17:50Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-30T08:58:31.154Z",
+  "statut": "nouveau"
+}

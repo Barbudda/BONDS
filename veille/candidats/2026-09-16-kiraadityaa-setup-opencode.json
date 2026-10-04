@@ -1,0 +1,36 @@
+{
+  "id": "03bf00f075e8081cb46a258e429d6901f4137fa5",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/kiraadityaa/setup-opencode",
+  "title": "kiraadityaa/setup-opencode",
+  "author": "kiraadityaa",
+  "publishedAt": "2026-09-15T15:25:46.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "One-command setup for a fully-featured OpenCode AI coding agent environment: 5 MCP servers, 6 agents, 7 commands, 10+ skills, browser automation — all free.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agent",
+      "automation",
+      "claude",
+      "cli",
+      "devtools",
+      "installer",
+      "mcp",
+      "mcp-server",
+      "opencode",
+      "plugins",
+      "skills",
+      "terminal"
+    ],
+    "language": "Shell",
+    "license": "MIT",
+    "pushed_at": "2026-09-15T16:37:38Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-16T07:00:05.817Z",
+  "statut": "nouveau"
+}

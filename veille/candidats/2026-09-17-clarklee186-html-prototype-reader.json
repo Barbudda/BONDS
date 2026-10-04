@@ -1,0 +1,32 @@
+{
+  "id": "93561ee48f3f52ef8ddaddcf26e1e89aa094cce5",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/clarklee186/html-prototype-reader",
+  "title": "clarklee186/html-prototype-reader",
+  "author": "clarklee186",
+  "publishedAt": "2026-09-17T05:20:50.000Z",
+  "stars": 1,
+  "score": 5,
+  "description": "Read HTML prototypes as rendered facts and verify the restoration — agent skill, CLI, Playwright",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "cli-tool",
+      "design-to-code",
+      "frontend",
+      "html",
+      "html-prototype",
+      "playwright",
+      "visual-diff"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-17T09:21:00Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-17T09:22:07.774Z",
+  "statut": "nouveau"
+}

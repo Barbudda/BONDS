@@ -1,0 +1,36 @@
+{
+  "id": "b2881205d323fc60fc405d25340f494499387f28",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/whatsnew-fyi/skills",
+  "title": "whatsnew-fyi/skills",
+  "author": "whatsnew-fyi",
+  "publishedAt": "2026-09-29T02:45:49.000Z",
+  "stars": 1,
+  "score": 5,
+  "description": "Agent skills that read the release notes before you upgrade: review dependency bumps against breaking-change notes, and audit what an outdated project is missing. Claude Code plugin + MCP.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "breaking-changes",
+      "changelog",
+      "claude-code",
+      "claude-code-plugin",
+      "dependabot",
+      "dependency-management",
+      "mcp",
+      "model-context-protocol",
+      "release-notes",
+      "renovate",
+      "upgrade"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-29T06:45:50Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-29T07:31:02.834Z",
+  "statut": "nouveau"
+}

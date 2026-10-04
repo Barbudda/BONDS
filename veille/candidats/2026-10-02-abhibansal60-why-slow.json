@@ -1,0 +1,29 @@
+{
+  "id": "9c75726d209dc8b1df1c1e5eeefe2dd8281e134b",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/abhibansal60/why-slow",
+  "title": "abhibansal60/why-slow",
+  "author": "abhibansal60",
+  "publishedAt": "2026-10-02T06:48:27.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Agent skill: find out why your Linux machine is slow with read-only checks, then fix it one approved step at a time.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "linux",
+      "performance",
+      "sysadmin"
+    ],
+    "language": "Shell",
+    "license": "MIT",
+    "pushed_at": "2026-10-02T06:48:32Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-02T07:00:05.032Z",
+  "statut": "nouveau"
+}

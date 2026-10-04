@@ -1,0 +1,41 @@
+{
+  "id": "d7b28c56c563b5f483764a84d5fbac28549b4144",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/ShalomObongo/codex-imagegen-mcp",
+  "title": "ShalomObongo/codex-imagegen-mcp",
+  "author": "ShalomObongo",
+  "publishedAt": "2026-09-23T02:05:36.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Codex's image generation in every coding agent: an MCP server + Agent Skill that generates and edits images from opencode, Claude Code, Cursor, VS Code and more, on your ChatGPT plan with no API key.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "chatgpt",
+      "claude-code",
+      "codex",
+      "coding-agents",
+      "cursor",
+      "gpt-image",
+      "image-editing",
+      "image-generation",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "openai-codex",
+      "opencode",
+      "typescript",
+      "vscode"
+    ],
+    "language": "TypeScript",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-09-23T02:07:31Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-23T07:00:04.586Z",
+  "statut": "nouveau"
+}

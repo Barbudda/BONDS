@@ -1,0 +1,29 @@
+{
+  "id": "0b3a9f7a975012d8c5219d2e1a2a944598ab6d36",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/asaf-shitrit/ai-native-sdlc-skills",
+  "title": "asaf-shitrit/ai-native-sdlc-skills",
+  "author": "asaf-shitrit",
+  "publishedAt": "2026-09-18T11:53:08.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Unofficial Claude Code skills adapted from Anthropic's The AI-Native SDLC playbook — the committed-artifact chain from intent.md through spec, plan, self-verifying build, agentic review, and a closed maintenance loop.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agentic-ai",
+      "claude-code",
+      "claude-skills",
+      "developer-workflow",
+      "sdlc"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-09-20T07:35:51Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

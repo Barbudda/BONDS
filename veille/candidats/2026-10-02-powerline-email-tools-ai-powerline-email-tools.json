@@ -1,0 +1,26 @@
+{
+  "id": "2012d0d9843f0b212f90f9867aa73b5e1d627387",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://powerline.ai/tools",
+  "title": "Powerline Email Tools (ai.powerline/email-tools)",
+  "author": "ai.powerline",
+  "publishedAt": "2026-10-02T05:34:20.109Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Email deliverability checks: SPF, DKIM, DMARC, BIMI, MTA-STS, blacklists, headers, spam words",
+  "raw": {
+    "name": "ai.powerline/email-tools",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://powerline.ai/tools/",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-02T05:34:20.10993Z"
+  },
+  "collecteLe": "2026-10-02T07:00:05.032Z",
+  "statut": "nouveau"
+}

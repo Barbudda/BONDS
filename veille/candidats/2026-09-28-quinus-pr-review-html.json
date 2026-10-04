@@ -1,0 +1,28 @@
+{
+  "id": "7d9d7ac8b13e200fee72004fdfdcbda9a1210190",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Quinus/pr-review-html",
+  "title": "Quinus/pr-review-html",
+  "author": "Quinus",
+  "publishedAt": "2026-09-28T07:04:16.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Agent skill: review a git branch and render it as a GitHub PR-style HTML page with inline comments",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "code-review",
+      "codex"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-28T07:04:20Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "1bc2da847bc7994d6d57b5a25ece674400634b74",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/beatra-ai/ai-podcast-voiceover-skill",
+  "title": "beatra-ai/ai-podcast-voiceover-skill",
+  "author": "beatra-ai",
+  "publishedAt": "2026-09-17T03:16:30.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "AI podcast voiceover agent skill for Claude Code, Codex & OpenClaw: turn an article, notes, or a finished script into a solo podcast episode with a consistent host voice, natural pacing, pronunciation control, and a ready-to-publish audio file. AI播客配音 · 文章转播客",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-podcast-voiceover",
+      "ai-voice",
+      "article-to-podcast",
+      "claude-code",
+      "claude-skills",
+      "codex",
+      "openclaw",
+      "podcast",
+      "podcast-generator",
+      "skill-md",
+      "text-to-speech",
+      "tts",
+      "voiceover"
+    ],
+    "language": "Python",
+    "license": "MIT-0",
+    "pushed_at": "2026-09-17T08:57:15Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-17T09:22:07.774Z",
+  "statut": "nouveau"
+}

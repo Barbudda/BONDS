@@ -14,7 +14,9 @@
       "@react-three/fiber",
       "lenis",
       "framer-motion",
-      "motion"
+      "motion",
+      "react",
+      "tailwindcss"
     ],
     "files_any": [],
     "kinds_any": [
@@ -52,7 +54,17 @@
     "gsap-react",
     "gsap-performance",
     "seo-aeo-best-practices",
-    "sheleg-design"
+    "sheleg-design",
+    "seo-landing",
+    "seo-audit-canaux",
+    "seo-technique",
+    "web-performance",
+    "ai-seo",
+    "modern-web-guidance",
+    "copywriting",
+    "ux-writing",
+    "ui-slop-audit",
+    "anti-ui-slop"
   ],
   "agents": [
     "design-craft-expert",

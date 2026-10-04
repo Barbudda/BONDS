@@ -1,0 +1,36 @@
+{
+  "id": "8a3ae337bcd4a045fc9fa8efa10cc28611b31783",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/allfor0/destiny-zen",
+  "title": "allfor0/destiny-zen",
+  "author": "allfor0",
+  "publishedAt": "2026-09-27T02:31:31.000Z",
+  "stars": 1,
+  "score": 3,
+  "description": "MCP for Destiny 2 API. Providing capabilities for live in-game build crafting, loadout management, player lookup, activity tracking, clan rosters, and item/perk resolution via local manifest cache. Built as an MCP for Claude Desktop.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "bungie-api",
+      "bungie-destiny-api",
+      "claude",
+      "claude-ai",
+      "claude-code",
+      "claude-desktop",
+      "destiny-api",
+      "destiny2",
+      "loadout-builder",
+      "mcp-client",
+      "mcp-server",
+      "mcp-tools"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-28T07:03:12Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

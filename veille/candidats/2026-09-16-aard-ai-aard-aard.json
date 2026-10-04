@@ -1,0 +1,26 @@
+{
+  "id": "70b0a4d47113cb3f1fa59aa496f4a554c447b28a",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://aard.ai/mcp",
+  "title": "Aard (ai.aard/aard)",
+  "author": "ai.aard",
+  "publishedAt": "2026-09-15T02:38:30.780Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Official statistics from 170+ publishers, resolved from natural language with provenance.",
+  "raw": {
+    "name": "ai.aard/aard",
+    "version": "0.1.0",
+    "repository": null,
+    "websiteUrl": "https://aard.ai/mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-15T02:38:30.780577Z"
+  },
+  "collecteLe": "2026-09-16T07:00:05.817Z",
+  "statut": "nouveau"
+}

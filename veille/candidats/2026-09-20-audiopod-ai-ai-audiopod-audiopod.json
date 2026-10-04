@@ -1,0 +1,26 @@
+{
+  "id": "a697887de2593fb023b97115996944a61622f938",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/AudiopodAI/audiopod-mcp",
+  "title": "AudioPod AI (ai.audiopod/audiopod)",
+  "author": "ai.audiopod",
+  "publishedAt": "2026-09-19T03:27:45.616Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Audio AI tools: text-to-speech, voice cloning, music generation, stem separation, transcription.",
+  "raw": {
+    "name": "ai.audiopod/audiopod",
+    "version": "2026.9.19",
+    "repository": "https://github.com/AudiopodAI/audiopod-mcp",
+    "websiteUrl": "https://docs.audiopod.ai/sdks/mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-19T03:27:45.61674Z"
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

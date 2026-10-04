@@ -1,0 +1,38 @@
+{
+  "id": "0af5c433c1201364dd417e0114ac06c90645bd12",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/FarhamAghdasi/sheypoor-mcp",
+  "title": "FarhamAghdasi/sheypoor-mcp",
+  "author": "FarhamAghdasi",
+  "publishedAt": "2026-09-19T19:11:24.000Z",
+  "stars": 2,
+  "score": 4,
+  "description": "MCP server for Sheypoor, Iran's classifieds marketplace. Search listings, get product details, manage accounts, bookmarks, chats, and more through Claude, Cursor, or any MCP-compatible AI client.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai",
+      "ai-tools",
+      "automation",
+      "claude-code",
+      "cursor",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "nodejs",
+      "npm",
+      "reverse-engineering",
+      "sheypoor",
+      "typescript",
+      "web-scraping"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-19T20:57:45Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

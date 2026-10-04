@@ -1,0 +1,26 @@
+{
+  "id": "be72ebcaa327c0641c0fdb9b07fda207d1e98268",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://pipeledger.ai/docs/mcp",
+  "title": "PipeLedger (ai.pipeledger/pipeledger)",
+  "author": "ai.pipeledger",
+  "publishedAt": "2026-09-29T01:02:42.482Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Governed financial statements, metrics, and General Ledger detail from QuickBooks and NetSuite.",
+  "raw": {
+    "name": "ai.pipeledger/pipeledger",
+    "version": "0.1.0",
+    "repository": null,
+    "websiteUrl": "https://pipeledger.ai/docs/mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-29T01:02:42.482281Z"
+  },
+  "collecteLe": "2026-09-29T07:31:02.834Z",
+  "statut": "nouveau"
+}

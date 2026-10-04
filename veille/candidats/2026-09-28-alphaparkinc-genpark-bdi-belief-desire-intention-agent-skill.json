@@ -1,0 +1,35 @@
+{
+  "id": "9574564786abc0dc8ae2dea5a49eddd7cae25519",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/alphaparkinc/genpark-bdi-belief-desire-intention-agent-skill",
+  "title": "alphaparkinc/genpark-bdi-belief-desire-intention-agent-skill",
+  "author": "alphaparkinc",
+  "publishedAt": "2026-09-28T05:18:18.000Z",
+  "stars": 7,
+  "score": 6,
+  "description": "Belief-Desire-Intention (BDI) deliberative agent architecture with belief revision and commitment planning.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-deliberation",
+      "agent-skills",
+      "autonomous-agents",
+      "bdi-architecture",
+      "belief-desire-intention",
+      "cognitive-architecture",
+      "mcp-server",
+      "model-context-protocol",
+      "plan-library",
+      "practical-reasoning",
+      "python"
+    ],
+    "language": "Python",
+    "license": null,
+    "pushed_at": "2026-09-28T05:18:46Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

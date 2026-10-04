@@ -1,0 +1,38 @@
+{
+  "id": "20d63eda7facf010a38075068fa0c4535239c9c4",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/officialalexeev/anyindex-mcp",
+  "title": "officialalexeev/anyindex-mcp",
+  "author": "officialalexeev",
+  "publishedAt": "2026-10-02T06:03:33.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Local MCP server for semantic code search. AST-aware chunking with tree-sitter, offline ONNX embeddings, hybrid vector + BM25 (RRF) ranking, one SQLite file. No API keys or cloud. Semantic code search for Claude Code, Cursor, opencode and AI coding agents.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "claude",
+      "code-search",
+      "cursor",
+      "embeddings",
+      "local-first",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "offline",
+      "opencode",
+      "semantic-search",
+      "sqlite",
+      "tree-sitter"
+    ],
+    "language": null,
+    "license": null,
+    "pushed_at": "2026-10-02T06:03:35Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-02T07:00:05.032Z",
+  "statut": "nouveau"
+}

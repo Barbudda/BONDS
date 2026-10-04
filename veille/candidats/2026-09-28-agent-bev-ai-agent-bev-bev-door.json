@@ -1,0 +1,31 @@
+{
+  "id": "e58cec529bf6b9cb0c375114f7076896f40bf2d4",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/agent-bev/bev-door",
+  "title": "agent-bev (ai.agent-bev/bev-door)",
+  "author": "ai.agent-bev",
+  "publishedAt": "2026-09-28T02:28:06.963Z",
+  "stars": 0,
+  "score": 3,
+  "description": "The world's largest agentic B2B hub for beer, wine and spirits. Powered by CUVEE. Trade only.",
+  "raw": {
+    "name": "ai.agent-bev/bev-door",
+    "version": "0.2.4",
+    "repository": "https://github.com/agent-bev/bev-door",
+    "websiteUrl": "https://agent-bev.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [
+      {
+        "registryType": "npm",
+        "identifier": "@agent-bev/mcp-server"
+      }
+    ],
+    "status": "active",
+    "updatedAt": "2026-09-28T02:28:06.963429Z"
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

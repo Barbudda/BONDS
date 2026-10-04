@@ -1,0 +1,30 @@
+{
+  "id": "d442db62f18215220b3f65c2f8bcaf5dd1b1e8b2",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/anatolykoptev/quarryn",
+  "title": "anatolykoptev/quarryn",
+  "author": "anatolykoptev",
+  "publishedAt": "2026-09-25T04:07:36.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Agent-native product search: multi-source scrape → deterministic constraints → LLM match → price watches + order tracking. MCP + REST, self-hosted.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "go",
+      "llm-agent",
+      "mcp-server",
+      "price-tracking",
+      "product-search",
+      "self-hosted"
+    ],
+    "language": "Go",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-09-28T07:09:17Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

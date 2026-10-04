@@ -1,0 +1,26 @@
+{
+  "id": "fdafa76ffcac44712a5bfd2ec20a54be44be05d5",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://elaichi.ai/",
+  "title": "Elaichi (ai.elaichi/mcp)",
+  "author": "ai.elaichi",
+  "publishedAt": "2026-09-18T07:30:26.058Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Governed AI agents for the software your company already runs. 400+ connectors, one endpoint.",
+  "raw": {
+    "name": "ai.elaichi/mcp",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://elaichi.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-18T07:30:26.058918Z"
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

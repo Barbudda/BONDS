@@ -1,0 +1,27 @@
+{
+  "id": "0bca21e294a173cf9d36ff47dfdd5ea642616495",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://profusia.ai/connect",
+  "title": "Profusia (ai.profusia/profusia)",
+  "author": "ai.profusia",
+  "publishedAt": "2026-09-30T01:39:28.383Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Give your AI a place to publish: living pages with live data, shareable links, no deploy pipeline.",
+  "raw": {
+    "name": "ai.profusia/profusia",
+    "version": "0.1.0",
+    "repository": null,
+    "websiteUrl": "https://profusia.ai/connect",
+    "remotes": [
+      "streamable-http",
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-30T01:39:28.383021Z"
+  },
+  "collecteLe": "2026-09-30T08:58:31.154Z",
+  "statut": "nouveau"
+}

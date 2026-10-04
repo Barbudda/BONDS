@@ -1,0 +1,39 @@
+{
+  "id": "640b71cfca40982ad50ceb8971013783c37385f4",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/beatra-ai/ai-voiceover-generator-skill",
+  "title": "beatra-ai/ai-voiceover-generator-skill",
+  "author": "beatra-ai",
+  "publishedAt": "2026-09-17T03:32:14.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "AI voiceover generator agent skill for Claude Code, Codex & OpenClaw: pick or reuse a voice, turn scripts into narration ready for editing, plan long-form or multilingual audio, and create a reusable custom voice. AI配音 · 文字转语音 · 旁白",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-voiceover",
+      "ai-voiceover-generator",
+      "audiobook",
+      "claude-code",
+      "claude-skills",
+      "codex",
+      "multilingual-tts",
+      "narration",
+      "openclaw",
+      "skill-md",
+      "text-to-speech",
+      "tts",
+      "voice-cloning",
+      "voice-generator"
+    ],
+    "language": "Python",
+    "license": "MIT-0",
+    "pushed_at": "2026-09-17T08:57:49Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-17T09:22:07.774Z",
+  "statut": "nouveau"
+}

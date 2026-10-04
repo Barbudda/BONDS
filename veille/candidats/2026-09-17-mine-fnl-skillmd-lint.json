@@ -1,0 +1,40 @@
+{
+  "id": "ddb944fca81baee3d697d3b570984b9c65126bc1",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Mine-FNL/skillmd-lint",
+  "title": "Mine-FNL/skillmd-lint",
+  "author": "Mine-FNL",
+  "publishedAt": "2026-09-17T09:07:24.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Lint and validate SKILL.md files against the open SKILL.md spec. CI-friendly, no API key, works offline.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "agentskills",
+      "anthropic",
+      "ci",
+      "claude",
+      "developer-tools",
+      "github-actions",
+      "lint",
+      "linter",
+      "openai",
+      "pre-commit",
+      "python",
+      "skill-md",
+      "skillmd-lint",
+      "skills",
+      "validator"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-17T09:16:39Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-17T09:22:07.774Z",
+  "statut": "nouveau"
+}

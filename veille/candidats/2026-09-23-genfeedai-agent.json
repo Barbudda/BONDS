@@ -1,0 +1,27 @@
+{
+  "id": "62f26ae3b1e8a06ff53149b2f898035f08adbbef",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/genfeedai/agent",
+  "title": "genfeedai/agent",
+  "author": "genfeedai",
+  "publishedAt": "2026-09-23T06:23:23.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Genfeed for AI agents: skill, MCP connector manifests and install paths for Claude, Codex, Cursor, Gemini CLI and OpenClaw.",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "claude-plugin",
+      "gemini-cli-extension",
+      "mcp"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-09-23T07:00:14Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-23T07:00:04.586Z",
+  "statut": "nouveau"
+}

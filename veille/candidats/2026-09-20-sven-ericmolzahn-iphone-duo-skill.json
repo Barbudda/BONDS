@@ -1,0 +1,33 @@
+{
+  "id": "1e8cb5220cbe077645e9a68e42ed40a2b61cbe5b",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/sven-ericmolzahn/iphone-duo-skill",
+  "title": "sven-ericmolzahn/iphone-duo-skill",
+  "author": "sven-ericmolzahn",
+  "publishedAt": "2026-09-20T07:05:49.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent skill for adapting iOS apps to iPhone Duo (Apple's folding iPhone): SDK-verified APIs, measured metrics, compile-checked samples. Works with Claude Code, Codex and any Agent Skills client.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "claude-skills",
+      "codex",
+      "foldable",
+      "ios",
+      "iphone-duo",
+      "swiftui",
+      "uikit"
+    ],
+    "language": "Swift",
+    "license": "MIT",
+    "pushed_at": "2026-09-20T07:05:53Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

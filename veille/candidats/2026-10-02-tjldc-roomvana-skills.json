@@ -1,0 +1,32 @@
+{
+  "id": "bd8a7b3363ede2fbe9a61fb88cdf7cb0402d254e",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/TJLDC/roomvana-skills",
+  "title": "TJLDC/roomvana-skills",
+  "author": "TJLDC",
+  "publishedAt": "2026-10-02T02:09:32.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent skill for home design: plan a new look for a house, yard, or room and open it in Roomvana (roomvana.ai)",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-skills",
+      "home-design",
+      "interior-design",
+      "landscape-design",
+      "skills"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-02T04:48:11Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-02T07:00:05.032Z",
+  "statut": "nouveau"
+}

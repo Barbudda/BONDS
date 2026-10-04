@@ -1,0 +1,26 @@
+{
+  "id": "db85c1d4176772ce5878b43343d151ebc517c113",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://eml.ai/docs",
+  "title": "em[ai]l (ai.eml/email)",
+  "author": "ai.eml",
+  "publishedAt": "2026-09-28T21:13:52.432Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Read and draft email you forward to a private alias. Agents cannot send or delete mail.",
+  "raw": {
+    "name": "ai.eml/email",
+    "version": "0.1.0",
+    "repository": null,
+    "websiteUrl": "https://eml.ai/docs",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-28T21:13:52.432979Z"
+  },
+  "collecteLe": "2026-09-29T07:31:02.834Z",
+  "statut": "nouveau"
+}

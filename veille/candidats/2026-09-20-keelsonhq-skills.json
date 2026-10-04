@@ -1,0 +1,30 @@
+{
+  "id": "6ba38b33f3a5b99492361ba5f1755e2a4e677fc0",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/keelsonhq/skills",
+  "title": "keelsonhq/skills",
+  "author": "keelsonhq",
+  "publishedAt": "2026-09-19T04:28:45.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent skill for deploying and operating web apps on Keelson (keelson.run) with the Keelson CLI.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "claude-skills",
+      "deployment",
+      "gemini-cli-extension",
+      "gemini-cli-extensions"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-09-19T04:34:56Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

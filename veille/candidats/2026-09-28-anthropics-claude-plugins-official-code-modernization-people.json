@@ -1,0 +1,20 @@
+{
+  "id": "9e50d7c320f2036ae8b65d70d062fcb8f9f60786",
+  "source": "atom-feeds",
+  "kind": "plugin",
+  "url": "https://github.com/anthropics/claude-plugins-official/commit/0c186cf8c54bdf925cb2572e871ec16d04aa8425",
+  "title": "anthropics/claude-plugins-official — code-modernization: people's verdicts on rules reach the build, and s…",
+  "author": "morganl-ant",
+  "publishedAt": "2026-09-25T04:01:36.000Z",
+  "stars": 0,
+  "score": 6,
+  "description": "code-modernization: people's verdicts on rules reach the build, and safer baselines A reviewer's \"this rule is wrong\" never reached the plan or the rewrite: the pane wrote a review ledger that no command read, and without the pane there was no way to write one. /code-modernization:modernize-review",
+  "raw": {
+    "repo": "anthropics/claude-plugins-official",
+    "feed": "commits",
+    "feedUrl": "https://github.com/anthropics/claude-plugins-official/commits.atom",
+    "entryId": "tag:github.com,2008:Grit::Commit/0c186cf8c54bdf925cb2572e871ec16d04aa8425"
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

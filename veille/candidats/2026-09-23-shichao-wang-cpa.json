@@ -1,0 +1,30 @@
+{
+  "id": "3eef90f218bdaf845ce0c533ee305646941b3f5c",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/shichao-wang/cpa",
+  "title": "shichao-wang/cpa",
+  "author": "shichao-wang",
+  "publishedAt": "2026-09-23T02:26:22.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Profile-based launcher for coding agents behind a CLIProxyAPI (CPA) gateway — switch upstreams per invocation without touching your Claude Code config.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "claude-code",
+      "cli-proxy-api",
+      "cpa",
+      "developer-tools",
+      "golang",
+      "llm"
+    ],
+    "language": "Go",
+    "license": "MIT",
+    "pushed_at": "2026-09-23T06:49:03Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-23T07:00:04.586Z",
+  "statut": "nouveau"
+}

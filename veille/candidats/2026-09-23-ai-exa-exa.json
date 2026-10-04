@@ -1,0 +1,26 @@
+{
+  "id": "94a47c21191e41f61576b3f4bdb8de9a090e6acc",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/exa-labs/exa-mcp-server",
+  "title": "ai.exa/exa",
+  "author": "ai.exa",
+  "publishedAt": "2026-09-23T00:29:56.602Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Connect AI agents to Exa for web search, content fetching, and multi-step research.",
+  "raw": {
+    "name": "ai.exa/exa",
+    "version": "3.4.1",
+    "repository": "https://github.com/exa-labs/exa-mcp-server",
+    "websiteUrl": null,
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-23T00:29:56.602357Z"
+  },
+  "collecteLe": "2026-09-23T07:00:04.586Z",
+  "statut": "nouveau"
+}

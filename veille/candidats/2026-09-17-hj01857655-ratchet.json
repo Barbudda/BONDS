@@ -1,0 +1,27 @@
+{
+  "id": "43da596cf6f75e6c0e679d0fb0a070b1113a5de8",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/hj01857655/ratchet",
+  "title": "hj01857655/ratchet",
+  "author": "hj01857655",
+  "publishedAt": "2026-09-17T08:25:37.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "One-way learning loop for coding agents: capture evidence, promote what repeats, verify rules actually held. Rules that regress are caught and re-opened — progress only ratchets forward.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "developer-tools"
+    ],
+    "language": "JavaScript",
+    "license": "MIT-0",
+    "pushed_at": "2026-09-17T09:17:14Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-17T09:22:07.774Z",
+  "statut": "nouveau"
+}

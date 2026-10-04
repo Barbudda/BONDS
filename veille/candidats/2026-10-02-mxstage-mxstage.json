@@ -1,0 +1,34 @@
+{
+  "id": "63ea982eae478c96f32427eb2e142f374652bf07",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/mxstage/mxstage",
+  "title": "mxstage/mxstage",
+  "author": "mxstage",
+  "publishedAt": "2026-10-01T04:40:09.000Z",
+  "stars": 0,
+  "score": 1,
+  "description": "Local-only AI workbench for correcting IBM Maximo data: every change is staged, diffed and approved by a human before it is written to Maximo.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "chatgpt",
+      "claude",
+      "cmms",
+      "data-quality",
+      "eam",
+      "ibm-maximo",
+      "maximo",
+      "maximo-application-suite",
+      "mcp",
+      "mcp-server"
+    ],
+    "language": "TypeScript",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-10-02T06:15:15Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-02T07:00:05.032Z",
+  "statut": "nouveau"
+}

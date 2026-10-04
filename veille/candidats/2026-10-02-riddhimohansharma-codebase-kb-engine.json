@@ -1,0 +1,31 @@
+{
+  "id": "699a1529025a9ea8ef148690cbd11e2eab6e97fb",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/riddhimohansharma/codebase-kb-engine",
+  "title": "riddhimohansharma/codebase-kb-engine",
+  "author": "riddhimohansharma",
+  "publishedAt": "2026-10-01T00:10:54.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Claude Code plugin: read-only, verifiable codebase knowledge base committed at <repo>/.ckb/ in the open CKB format (path:line provenance + confidence on every claim).",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "architecture",
+      "ckb",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-plugin",
+      "documentation",
+      "knowledge-base"
+    ],
+    "language": "Shell",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-10-01T04:15:21Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-02T07:00:05.032Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "e33cac4b243cd6d2b0cd15d259104724da792ed1",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://fala.elav8.ai/developers",
+  "title": "FALA (ai.elav8.fala/fala)",
+  "author": "ai.elav8.fala",
+  "publishedAt": "2026-10-03T12:46:34.820Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Build and install a voice + chat AI receptionist for any business website.",
+  "raw": {
+    "name": "ai.elav8.fala/fala",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://fala.elav8.ai/developers",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-03T12:46:34.820449Z"
+  },
+  "collecteLe": "2026-10-04T07:00:05.128Z",
+  "statut": "nouveau"
+}

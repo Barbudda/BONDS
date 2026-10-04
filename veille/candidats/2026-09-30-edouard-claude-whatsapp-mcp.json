@@ -1,0 +1,36 @@
+{
+  "id": "8d97fcd58618838e74fd91fd64e3b7aff096fe65",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/edouard-claude/whatsapp-mcp",
+  "title": "edouard-claude/whatsapp-mcp",
+  "author": "edouard-claude",
+  "publishedAt": "2026-09-30T08:48:38.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Full-featured WhatsApp MCP server: Rust MCP server + Go whatsmeow bridge. 39 tools, resources, prompts, live notifications, multi-account, full-text search, raw media for your agent.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "claude",
+      "golang",
+      "llm",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "rust",
+      "sqlite",
+      "whatsapp",
+      "whatsapp-api",
+      "whatsmeow"
+    ],
+    "language": "Rust",
+    "license": "MIT",
+    "pushed_at": "2026-09-30T08:50:35Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-30T08:58:31.154Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "867726cd0beb32513edd0a4dccae38d53bfd1196",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/j-acks0n/clipstudio-mcp",
+  "title": "Clip Studio MCP (ai.clipstudio/mcp)",
+  "author": "ai.clipstudio",
+  "publishedAt": "2026-09-20T21:20:31.600Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Hosted MCP for Clip Studio public products — same plan as the website.",
+  "raw": {
+    "name": "ai.clipstudio/mcp",
+    "version": "1.0.0",
+    "repository": "https://github.com/j-acks0n/clipstudio-mcp",
+    "websiteUrl": "https://clipstudio.ai/mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-20T21:20:31.600961Z"
+  },
+  "collecteLe": "2026-09-22T07:00:03.613Z",
+  "statut": "nouveau"
+}

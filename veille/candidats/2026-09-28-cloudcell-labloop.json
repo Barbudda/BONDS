@@ -1,0 +1,41 @@
+{
+  "id": "d16bb4e1c89225cd0c3314a90aa57cfeac89b66e",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/cloudcell/labloop",
+  "title": "cloudcell/labloop",
+  "author": "cloudcell",
+  "publishedAt": "2026-09-25T03:18:48.000Z",
+  "stars": 6,
+  "score": 4,
+  "description": "Secure, reproducible KVM lab for agent-driven ML research: per-user VMs with driver / trusted / hostile zone isolation, plus five standalone scientific-state MCP servers",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "experiment-tracking",
+      "isolation",
+      "kvm",
+      "libvirt",
+      "llm-agents",
+      "machine-learning",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "opencode",
+      "podman",
+      "reproducible-research",
+      "sandbox",
+      "scientific-computing",
+      "security",
+      "virtualization"
+    ],
+    "language": "Python",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-09-28T05:32:55Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

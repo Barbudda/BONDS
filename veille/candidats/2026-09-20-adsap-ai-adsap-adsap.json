@@ -1,0 +1,26 @@
+{
+  "id": "4aea7291357c2a442e2e7c27efbbfc8facc28666",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://adsap.ai/",
+  "title": "Adsap (ai.adsap/adsap)",
+  "author": "ai.adsap",
+  "publishedAt": "2026-09-19T12:13:27.871Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Launch and manage Meta and Google Ads from your AI assistant. You approve every change first.",
+  "raw": {
+    "name": "ai.adsap/adsap",
+    "version": "0.73.0",
+    "repository": null,
+    "websiteUrl": "https://adsap.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-19T12:13:27.871767Z"
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

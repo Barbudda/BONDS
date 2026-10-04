@@ -1,0 +1,29 @@
+{
+  "id": "197b2341826c1cf32132c2f34955d33884557286",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/frod27/overwing-mcp",
+  "title": "Overwing (ai.overwing/mcp)",
+  "author": "ai.overwing",
+  "publishedAt": "2026-09-29T03:07:40.378Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Guardrails for LLM output: pass / fail / review verdicts with calibrated confidence in under 500 ms.",
+  "raw": {
+    "name": "ai.overwing/mcp",
+    "version": "0.7.1",
+    "repository": "https://github.com/frod27/overwing-mcp",
+    "websiteUrl": "https://overwing.ai",
+    "remotes": [],
+    "packages": [
+      {
+        "registryType": "npm",
+        "identifier": "overwing-mcp"
+      }
+    ],
+    "status": "active",
+    "updatedAt": "2026-09-29T03:07:40.378481Z"
+  },
+  "collecteLe": "2026-09-29T07:31:02.834Z",
+  "statut": "nouveau"
+}

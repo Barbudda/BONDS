@@ -1,0 +1,28 @@
+{
+  "id": "18b571a24c77c7c1eac96ed7d1f6ec7e6cd2cdf2",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/tagumasa/aubade",
+  "title": "tagumasa/aubade",
+  "author": "tagumasa",
+  "publishedAt": "2026-09-22T05:40:33.000Z",
+  "stars": 0,
+  "score": 1,
+  "description": "A light-weight symbol-level code intelligence server built on the Language Server Protocol, exposed via the Model Context Protocol.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "agentic",
+      "mcp-server",
+      "odin-lang",
+      "tree-sitter"
+    ],
+    "language": "Odin",
+    "license": "MIT",
+    "pushed_at": "2026-09-22T05:44:41Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-22T07:00:03.613Z",
+  "statut": "nouveau"
+}

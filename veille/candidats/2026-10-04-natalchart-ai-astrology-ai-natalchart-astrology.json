@@ -1,0 +1,26 @@
+{
+  "id": "91c6b96cb5ff650c0ccb9697375f2543064d2869",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://www.natalchart.ai/astrology-mcp-server",
+  "title": "NatalChart.AI Astrology (ai.natalchart/astrology)",
+  "author": "ai.natalchart",
+  "publishedAt": "2026-10-02T19:17:17.964Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Swiss Ephemeris astrology: natal charts, transits, synastry, solar returns and astrocartography.",
+  "raw": {
+    "name": "ai.natalchart/astrology",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://www.natalchart.ai/astrology-mcp-server",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-02T19:17:17.964294Z"
+  },
+  "collecteLe": "2026-10-04T07:00:05.128Z",
+  "statut": "nouveau"
+}

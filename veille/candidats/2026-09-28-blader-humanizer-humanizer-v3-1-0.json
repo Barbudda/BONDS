@@ -1,0 +1,20 @@
+{
+  "id": "32c65f08f3b31335f188ced8bfafd0dfae603284",
+  "source": "atom-feeds",
+  "kind": "skill",
+  "url": "https://github.com/blader/humanizer/releases/tag/v3.1.0",
+  "title": "blader/humanizer — Humanizer v3.1.0",
+  "author": "blader",
+  "publishedAt": "2026-09-28T05:55:18.000Z",
+  "stars": 0,
+  "score": 6,
+  "description": "Humanizer 3.1.0 adds a pattern for replies that re-explain what the reader already knows, and it tightens the skill so each rule is stated once. What changed Added pattern #26 and section F for replies that re-explain context the reader already has (#269). It acts on replies, not standalone writing.",
+  "raw": {
+    "repo": "blader/humanizer",
+    "feed": "releases",
+    "feedUrl": "https://github.com/blader/humanizer/releases.atom",
+    "entryId": "tag:github.com,2008:Repository/1136666433/v3.1.0"
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

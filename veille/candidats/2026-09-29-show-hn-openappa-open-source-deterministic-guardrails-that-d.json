@@ -1,0 +1,21 @@
+{
+  "id": "554f0a739f8896b0cb9dba4399b9e0b785ad8b72",
+  "source": "hn",
+  "kind": "inconnu",
+  "url": "https://www.openappa.com/",
+  "title": "Show HN: OpenAPPA – open-source deterministic guardrails that don't break agents",
+  "author": "motakuk",
+  "publishedAt": "2026-09-28T13:20:44.000Z",
+  "stars": 23,
+  "score": 2,
+  "description": "Hi Hacker News! Matvey, one of the authors, is here. While building enterprise agents, we ran into a problem: the more tools you connect to the AI, the higher the chance it will run out of control and leak sensitive data. Guardrails, in theory, should prevent this, but the situation is worrying: - N",
+  "raw": {
+    "objectID": "49877515",
+    "hnUrl": "https://news.ycombinator.com/item?id=49877515",
+    "points": 23,
+    "num_comments": 12,
+    "query": "claude code"
+  },
+  "collecteLe": "2026-09-29T07:31:02.834Z",
+  "statut": "nouveau"
+}

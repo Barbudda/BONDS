@@ -1,0 +1,31 @@
+{
+  "id": "93ee3ac52d57ea9432094bb990e3d7dda4a6fd08",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/hunainx/startup-naming",
+  "title": "hunainx/startup-naming",
+  "author": "hunainx",
+  "publishedAt": "2026-09-29T01:13:36.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Claude skill that names your startup and never shows a name unless its exact .com is verified free.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "brand-naming",
+      "claude-code",
+      "claude-skills",
+      "domain-availability",
+      "naming",
+      "startup"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-29T01:35:52Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-29T07:31:02.834Z",
+  "statut": "nouveau"
+}

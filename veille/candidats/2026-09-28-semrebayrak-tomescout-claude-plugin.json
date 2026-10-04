@@ -1,0 +1,30 @@
+{
+  "id": "c4f6f951b19246e97e893ed4e8cfea33a96b982d",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/semrebayrak/tomescout-claude-plugin",
+  "title": "semrebayrak/tomescout-claude-plugin",
+  "author": "semrebayrak",
+  "publishedAt": "2026-09-25T21:31:21.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "TomeScout for Claude: Amazon KDP keyword research, keyword boxes, listing checks and royalties (MCP connector + skills)",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "amazon-kdp",
+      "claude",
+      "claude-plugin",
+      "kdp",
+      "mcp",
+      "self-publishing"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-09-26T02:02:01Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

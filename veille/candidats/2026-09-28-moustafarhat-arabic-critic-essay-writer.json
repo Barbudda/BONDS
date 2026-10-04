@@ -1,0 +1,31 @@
+{
+  "id": "015f075e649528aa175dddef03eb327b771cdf2f",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/moustafarhat/arabic-critic-essay-writer",
+  "title": "moustafarhat/arabic-critic-essay-writer",
+  "author": "moustafarhat",
+  "publishedAt": "2026-09-27T20:00:47.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "A reflective Arabic critic's voice as a Claude skill: long-form reviews and essays in formal MSA that read a work as an argument and end on an open question. Built with PersonaWriter.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "arabic",
+      "claude-code",
+      "claude-skills",
+      "criticism",
+      "personawriter",
+      "writing"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-27T20:44:16Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

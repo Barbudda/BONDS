@@ -1,0 +1,36 @@
+{
+  "id": "75c00277b2d93d6d96b37a34b59548a614397c8d",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/AungMinThu1722/subtitle-voiceover",
+  "title": "AungMinThu1722/subtitle-voiceover",
+  "author": "AungMinThu1722",
+  "publishedAt": "2026-09-20T03:55:16.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent Skills that turn a film into a Burmese voice-over: diarized transcription, voice assignment measured from the film audio, an agent-written opening hook, editor-ready subtitles and a music-free stem. Includes skill-forge, the validator/packager for SKILL.md skills.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "assemblyai",
+      "burmese",
+      "claude",
+      "dubbing",
+      "edge-tts",
+      "ffmpeg",
+      "python",
+      "skill-md",
+      "subtitles",
+      "text-to-speech",
+      "voice-over"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-20T03:55:37Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

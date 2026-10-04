@@ -1,0 +1,32 @@
+{
+  "id": "6f8fffe469dc93fe3d5cd96ca708ec43e625034c",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/romanprigodskii/indelible",
+  "title": "romanprigodskii/indelible",
+  "author": "romanprigodskii",
+  "publishedAt": "2026-09-25T14:12:10.000Z",
+  "stars": 1,
+  "score": 3,
+  "description": "A Claude skill for teaching yourself anything: learning that survives the cold test.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "claude",
+      "claude-code",
+      "claude-skills",
+      "education",
+      "learning",
+      "self-study",
+      "spaced-repetition"
+    ],
+    "language": "Python",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-09-27T21:19:11Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

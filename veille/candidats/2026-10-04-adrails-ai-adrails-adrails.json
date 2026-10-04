@@ -1,0 +1,26 @@
+{
+  "id": "601cabe8c7ea352dfa25be6d80836c28d8c69595",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/devthomy/adrails-mcp",
+  "title": "Adrails (ai.adrails/adrails)",
+  "author": "ai.adrails",
+  "publishedAt": "2026-10-04T06:58:31.135Z",
+  "stars": 0,
+  "score": 2,
+  "description": "AI agents that build, test and monitor Meta Ads and Google Ads campaigns from your real data.",
+  "raw": {
+    "name": "ai.adrails/adrails",
+    "version": "1.0.2",
+    "repository": "https://github.com/devthomy/adrails-mcp",
+    "websiteUrl": "https://adrails.ai/mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-04T06:58:31.135506Z"
+  },
+  "collecteLe": "2026-10-04T07:00:05.128Z",
+  "statut": "nouveau"
+}

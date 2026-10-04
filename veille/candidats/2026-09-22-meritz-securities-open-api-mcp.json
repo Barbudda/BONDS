@@ -1,0 +1,35 @@
+{
+  "id": "388cfb4b75ca6e7aa99eab59b4a3870d1c09ed05",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/meritz-securities/open-api-mcp",
+  "title": "meritz-securities/open-api-mcp",
+  "author": "meritz-securities",
+  "publishedAt": "2026-09-21T11:09:21.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "메리츠증권 Open API MCP 서버 — AI 에이전트가 자연어로 시세·계좌·주문을 다룹니다",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agent",
+      "claude",
+      "claude-desktop",
+      "cursor",
+      "fintech",
+      "korea-stock",
+      "mcp",
+      "mcp-server",
+      "mcpb",
+      "meritz",
+      "trading-api"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-22T01:48:12Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-22T07:00:03.613Z",
+  "statut": "nouveau"
+}

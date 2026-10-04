@@ -1,0 +1,35 @@
+{
+  "id": "da66b485eb6331caed788c788aef3d4f977de835",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Ramillax/claude-code-control-room",
+  "title": "Ramillax/claude-code-control-room",
+  "author": "Ramillax",
+  "publishedAt": "2026-09-27T22:56:10.000Z",
+  "stars": 2,
+  "score": 5,
+  "description": "Run several Claude Code sessions in parallel from any browser, phone included: live tmux terminals, per-session state from hooks (working / waiting for your permission), a shared board with hierarchical locks so agents don't collide, and skills that keep what each session learned. No frameworks: bash + Python stdlib.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "ai-agents",
+      "anthropic",
+      "claude",
+      "claude-code",
+      "claude-skills",
+      "developer-tools",
+      "multi-agent",
+      "self-hosted",
+      "terminal",
+      "tmux",
+      "ttyd"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-28T04:36:53Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

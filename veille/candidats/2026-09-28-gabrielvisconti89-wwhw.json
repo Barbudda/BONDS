@@ -1,0 +1,30 @@
+{
+  "id": "703fc0140c609c4396c88e3e7000e5a41e19c591",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/gabrielvisconti89/wwhw",
+  "title": "gabrielvisconti89/wwhw",
+  "author": "gabrielvisconti89",
+  "publishedAt": "2026-09-26T13:11:34.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "A Claude Code skill that turns a plain request into a Who/What/How/Why prompt you approve before anything runs.",
+  "raw": {
+    "topic": "claude-code-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "claude-code-skills",
+      "claude-plugin",
+      "claude-skills",
+      "prompt-engineering"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-09-26T13:11:38Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

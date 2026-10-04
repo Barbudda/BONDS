@@ -1,0 +1,27 @@
+{
+  "id": "eae72c311e86fdccfdcb0aac8283e93a3a9e6ec4",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/jiseong-jang/one-word-steer",
+  "title": "jiseong-jang/one-word-steer",
+  "author": "jiseong-jang",
+  "publishedAt": "2026-09-29T02:30:58.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "A Claude skill that fixes \"close but not quite\" answers with a single word. Shows the criteria behind each answer as tags, then lets you steer it with one-word replies like \"Shorter\" or \"Simpler\".",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "claude",
+      "claude-skills"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-09-29T02:33:25Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-29T07:31:02.834Z",
+  "statut": "nouveau"
+}

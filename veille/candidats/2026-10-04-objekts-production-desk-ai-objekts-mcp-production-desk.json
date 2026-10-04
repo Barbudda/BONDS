@@ -1,0 +1,26 @@
+{
+  "id": "96b843433783e0644eabcf7831a1a181c2c67ec9",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/peach420fuzz/objekts-production-desk",
+  "title": "objekts Production Desk (ai.objekts.mcp/production-desk)",
+  "author": "ai.objekts.mcp",
+  "publishedAt": "2026-10-03T13:01:32.393Z",
+  "stars": 0,
+  "score": 4,
+  "description": "AI/VFX, CGI, motion & animation production preflight by objekts: locks, continuity, PoCs, estimates.",
+  "raw": {
+    "name": "ai.objekts.mcp/production-desk",
+    "version": "0.1.3",
+    "repository": "https://github.com/peach420fuzz/objekts-production-desk",
+    "websiteUrl": "https://objekts.ai/",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-03T13:01:32.393506Z"
+  },
+  "collecteLe": "2026-10-04T07:00:05.128Z",
+  "statut": "nouveau"
+}

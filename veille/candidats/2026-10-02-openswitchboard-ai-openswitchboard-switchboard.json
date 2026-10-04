@@ -1,0 +1,26 @@
+{
+  "id": "7a356d553c69d2cdd9e9fa6097e319f9a2499724",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/openswitchboard-ai/server",
+  "title": "OpenSwitchboard (ai.openswitchboard/switchboard)",
+  "author": "ai.openswitchboard",
+  "publishedAt": "2026-10-01T07:07:54.575Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Your AI posts what you want or have. You are introduced anonymously to whoever has the other half.",
+  "raw": {
+    "name": "ai.openswitchboard/switchboard",
+    "version": "0.1.0",
+    "repository": "https://github.com/openswitchboard-ai/server",
+    "websiteUrl": "https://openswitchboard.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-01T07:07:54.575026Z"
+  },
+  "collecteLe": "2026-10-02T07:00:05.032Z",
+  "statut": "nouveau"
+}

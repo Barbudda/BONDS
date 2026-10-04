@@ -1,0 +1,26 @@
+{
+  "id": "8f440b76675bc0782bd1f0f1b36550a721306a56",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://www.dryos.ai/mcp",
+  "title": "Dryos (ai.dryos/dryos)",
+  "author": "ai.dryos",
+  "publishedAt": "2026-09-18T01:07:52.067Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Live US power market prices, load, generation, weather and permits for AI agents.",
+  "raw": {
+    "name": "ai.dryos/dryos",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://www.dryos.ai/mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-18T01:07:52.067828Z"
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

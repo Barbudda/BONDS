@@ -1,0 +1,34 @@
+{
+  "id": "e30778de020baabcd5af242eb6d5a056ae5510fd",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/Hugelidus/pointcast",
+  "title": "Hugelidus/pointcast",
+  "author": "Hugelidus",
+  "publishedAt": "2026-09-27T16:56:38.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Narrate UI changes while you point at your web app: your coding agent gets the exact elements and the code behind them. Chrome extension + MCP server, Whisper runs locally.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "chrome-extension",
+      "claude-code",
+      "coding-agents",
+      "developer-tools",
+      "mcp",
+      "mcp-server",
+      "transformers-js",
+      "voice",
+      "whisper"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-28T06:18:06Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

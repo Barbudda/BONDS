@@ -1,0 +1,34 @@
+{
+  "id": "21dbe6847d3593d31fd2dd3b258967daaf3cb8a4",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/ihletru/agtmem",
+  "title": "ihletru/agtmem",
+  "author": "ihletru",
+  "publishedAt": "2026-09-15T13:23:39.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Long-term memory for coding agents that you own: Markdown on disk, a disposable SQLite index, zero runtime dependencies.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "agent-memory",
+      "fts5",
+      "llm",
+      "long-term-memory",
+      "markdown",
+      "mcp",
+      "mcp-server",
+      "python",
+      "retrieval",
+      "sqlite"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-15T21:14:33Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-16T07:00:05.817Z",
+  "statut": "nouveau"
+}

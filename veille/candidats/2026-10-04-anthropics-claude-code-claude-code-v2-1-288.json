@@ -1,0 +1,20 @@
+{
+  "id": "21904a5fc055384489a2291cb8ea8eb0c975348a",
+  "source": "atom-feeds",
+  "kind": "cli",
+  "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.288",
+  "title": "anthropics/claude-code — Claude Code v2.1.288",
+  "author": null,
+  "publishedAt": "2026-10-02T20:19:38.000Z",
+  "stars": 0,
+  "score": 8,
+  "description": "• Added $.ui.selection() for mods: returns the text you last selected in fullscreen mode and, when the selection lies within one transcript row, that row • Added a built-in gh api to cloud sessions whose image has no GitHub CLI, and fixed the built-in sending control characters from file names, jq f",
+  "raw": {
+    "repo": "anthropics/claude-code",
+    "feed": "changelog",
+    "feedUrl": "https://raw.githubusercontent.com/anthropics/claude-code/main/feed.xml",
+    "entryId": "https://github.com/anthropics/claude-code/releases/tag/v2.1.288"
+  },
+  "collecteLe": "2026-10-04T07:00:05.128Z",
+  "statut": "nouveau"
+}

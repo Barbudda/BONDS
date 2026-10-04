@@ -1,0 +1,30 @@
+{
+  "id": "b42ab458b6bb0f776b9740c8c55679e9f8e77c96",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/trananhtung/seo-audit-skills",
+  "title": "trananhtung/seo-audit-skills",
+  "author": "trananhtung",
+  "publishedAt": "2026-09-15T08:40:37.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "AI skills for Claude that audit a website's SEO and diagnose organic traffic drops — built on The Art of SEO (4th ed.), with every finding required to cite its evidence",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "ai-agents",
+      "claude-code",
+      "claude-skills",
+      "seo",
+      "seo-audit",
+      "technical-seo"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-09-15T08:40:42Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-16T07:00:05.817Z",
+  "statut": "nouveau"
+}

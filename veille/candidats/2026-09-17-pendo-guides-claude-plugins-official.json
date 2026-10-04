@@ -1,0 +1,29 @@
+{
+  "id": "d7e5e37456aba1a88bb97882d03fb616375b6343",
+  "source": "marketplaces",
+  "kind": "plugin",
+  "url": "https://github.com/pendo-io/claude-pendo-plugin/tree/main/plugins/pendo-guides",
+  "title": "pendo-guides (claude-plugins-official)",
+  "author": "Pendo",
+  "publishedAt": null,
+  "stars": 0,
+  "score": 6,
+  "description": "Create production-ready Pendo in-app guides (walkthroughs, announcements, alerts, polls, promotions) as HTML/CSS/JS from a short intake conversation, using Pendo's guide components.",
+  "raw": {
+    "marketplace": "anthropics/claude-plugins-official",
+    "name": "pendo-guides",
+    "category": "productivity",
+    "version": null,
+    "homepage": "https://github.com/pendo-io/claude-pendo-plugin/tree/main/plugins/pendo-guides",
+    "keywords": [],
+    "source": {
+      "source": "git-subdir",
+      "url": "https://github.com/pendo-io/claude-pendo-plugin.git",
+      "path": "plugins/pendo-guides",
+      "ref": "main",
+      "sha": "a4699be3608ba134d8c7aa4b53e220cfde1c6aac"
+    }
+  },
+  "collecteLe": "2026-09-17T09:22:07.774Z",
+  "statut": "nouveau"
+}

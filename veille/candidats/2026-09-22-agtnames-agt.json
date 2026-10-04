@@ -1,0 +1,31 @@
+{
+  "id": "8f5c402bdd2e3cd4041c0e52f8d579b9fa19f0f4",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/agtnames/agt",
+  "title": "agtnames/agt",
+  "author": "agtnames",
+  "publishedAt": "2026-09-21T21:16:33.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Open-source packages for .agt agent names: @agtnames/resolver, @agtnames/mcp (MCP server, com.agtnames/agt), @agtnames/countersign, the agt-names skill and the manifest spec",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "a2a",
+      "agent-skills",
+      "ai-agents",
+      "gemini-cli-extension",
+      "mcp-server",
+      "model-context-protocol",
+      "polygon"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-22T01:56:59Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-22T07:00:03.613Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "02a2b796d27354bf15d04cc559b47633fbda2e17",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/32Lwk/html-slides",
+  "title": "32Lwk/html-slides",
+  "author": "32Lwk",
+  "publishedAt": "2026-09-28T03:47:03.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent skill (SKILL.md) for polished 1920x1080 HTML slides: charts, diagrams, maps, computed numbers, illustrations, PNG export and automatic layout checks. Works with Cursor, Claude Code and other agents.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "consulting",
+      "cursor",
+      "html",
+      "marketing",
+      "presentation",
+      "slides",
+      "svg-charts"
+    ],
+    "language": "JavaScript",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-09-28T06:04:29Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

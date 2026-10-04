@@ -1,0 +1,26 @@
+{
+  "id": "184a3c1c8f8aa06ce27f212e54db25834677e44b",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/elasistentepepe/outfitmaker-mcp",
+  "title": "ai.outfitmaker/outfit-assistant",
+  "author": "ai.outfitmaker",
+  "publishedAt": "2026-09-14T13:43:42.724Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Ask your AI what to wear: weather-aware outfit suggestions for any city and occasion.",
+  "raw": {
+    "name": "ai.outfitmaker/outfit-assistant",
+    "version": "1.0.0",
+    "repository": "https://github.com/elasistentepepe/outfitmaker-mcp",
+    "websiteUrl": "https://outfitmaker.ai/mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-14T13:43:42.724604Z"
+  },
+  "collecteLe": "2026-09-16T07:00:05.817Z",
+  "statut": "nouveau"
+}

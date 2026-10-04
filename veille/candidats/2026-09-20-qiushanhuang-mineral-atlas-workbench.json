@@ -1,0 +1,32 @@
+{
+  "id": "02ed5bdf6543b11f260c0b67e1ca02775cfad14d",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/QiushanHuang/mineral-atlas-workbench",
+  "title": "QiushanHuang/mineral-atlas-workbench",
+  "author": "QiushanHuang",
+  "publishedAt": "2026-09-20T04:13:41.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Offline crystal-face modeling, Miller-index mapping, photograph alignment and reproducible reports. Browser workbench, CLI, MCP and agent skill.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "codex",
+      "crystallography",
+      "mcp",
+      "miller-indices",
+      "mineralogy",
+      "offline-first",
+      "python"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-20T04:44:13Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

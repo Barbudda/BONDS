@@ -1,0 +1,27 @@
+{
+  "id": "2a05a590848291f16d89a671487c96e6c71197ca",
+  "source": "marketplaces",
+  "kind": "plugin",
+  "url": "https://github.com/wingspanHQ/mcp-claude-plugin",
+  "title": "wingspan (claude-plugins-official)",
+  "author": "Wingspan",
+  "publishedAt": null,
+  "stars": 0,
+  "score": 7,
+  "description": "Ask Claude about the contractors you pay through Wingspan, what you owe them, and what is holding up a payment, then onboard contractors and log payments as drafts, with a preview before anything is written. Requires a Wingspan account; bundles the Wingspan MCP server (OAuth on first use).",
+  "raw": {
+    "marketplace": "anthropics/claude-plugins-official",
+    "name": "wingspan",
+    "category": "productivity",
+    "version": null,
+    "homepage": "https://github.com/wingspanHQ/mcp-claude-plugin",
+    "keywords": [],
+    "source": {
+      "source": "url",
+      "url": "https://github.com/wingspanHQ/mcp-claude-plugin.git",
+      "sha": "b989f3b303a1f605955291e34ed29b755bf436e1"
+    }
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "2aff50cd462b316f56b1d3f0eb080b4a13f5ce7f",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://hostingfor.ai/ai.php",
+  "title": "HostingFor.AI (ai.hostingfor/hosting)",
+  "author": "ai.hostingfor",
+  "publishedAt": "2026-09-25T14:54:29.987Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Publish and manage websites on HostingFor.AI: files, DNS, MySQL, SSL and site checks.",
+  "raw": {
+    "name": "ai.hostingfor/hosting",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://hostingfor.ai/ai.php",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-25T14:54:29.987328Z"
+  },
+  "collecteLe": "2026-09-29T07:31:02.834Z",
+  "statut": "nouveau"
+}

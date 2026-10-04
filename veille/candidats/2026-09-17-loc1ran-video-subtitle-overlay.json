@@ -1,0 +1,32 @@
+{
+  "id": "cf7551825cedeb2930cf6fe34116f6571b581e2b",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/Loc1ran/video-subtitle-overlay",
+  "title": "Loc1ran/video-subtitle-overlay",
+  "author": "Loc1ran",
+  "publishedAt": "2026-09-17T04:21:27.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Local desktop studio for Whisper AI speech transcription, subtitle translation, OCR masking, and FFmpeg burning",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "fastapi",
+      "ffmpeg",
+      "mcp-server",
+      "react",
+      "subtitle-editor",
+      "translation",
+      "video-subtitles",
+      "whisper-ai"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-17T04:48:57Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-17T09:22:07.774Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "7e897d4466660f7324fc94e4ce021a6cc09c3093",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/cvsgireesh/jev-usher",
+  "title": "cvsgireesh/jev-usher",
+  "author": "cvsgireesh",
+  "publishedAt": "2026-09-20T02:08:59.000Z",
+  "stars": 1,
+  "score": 1,
+  "description": "The doorman for Claude’s context window. JEV-powered model routing and recoverable context filtering for Claude Code.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "agents",
+      "claude",
+      "claude-code",
+      "claude-code-plugin",
+      "context-engineering",
+      "context-window",
+      "jev",
+      "llm",
+      "mcp",
+      "model-routing",
+      "token-optimization",
+      "typesafe",
+      "typescript"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-20T07:35:54Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

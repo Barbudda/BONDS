@@ -1,0 +1,21 @@
+{
+  "id": "b9b374fc46afd2766e151f01c17b7968a4efa2db",
+  "source": "hn",
+  "kind": "inconnu",
+  "url": "https://github.com/racetozero/kiss",
+  "title": "Show HN: KISS – A highly performant agent harness inspired off Pi built in Rust",
+  "author": "racetozero",
+  "publishedAt": "2026-09-26T00:05:09.000Z",
+  "stars": 2,
+  "score": 3,
+  "description": "I built myself a highly performant agent harness built in Rust that's quite heavily inspired by Pi with a few extra addons like optional sub-agents, dynamic workflows, MCP, ACP, WebMCP. It also has opt-in Jev support for dynamic compaction and dynamic reasoning&#x2F;effort changing mid-turn. You can",
+  "raw": {
+    "objectID": "49851739",
+    "hnUrl": "https://news.ycombinator.com/item?id=49851739",
+    "points": 2,
+    "num_comments": 2,
+    "query": "mcp server"
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "efd6ac83bf3066b5d673f1a7e30219b6f304d82f",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://contexel.ai/",
+  "title": "Contexel (ai.contexel/contexel)",
+  "author": "ai.contexel",
+  "publishedAt": "2026-09-23T07:09:06.059Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Shared AI memory. ChatGPT, Claude, Cursor and any MCP app read and write the same memory.",
+  "raw": {
+    "name": "ai.contexel/contexel",
+    "version": "0.2.96",
+    "repository": null,
+    "websiteUrl": "https://contexel.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-23T07:09:06.059471Z"
+  },
+  "collecteLe": "2026-09-29T07:31:02.834Z",
+  "statut": "nouveau"
+}

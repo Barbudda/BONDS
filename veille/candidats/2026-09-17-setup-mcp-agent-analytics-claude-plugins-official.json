@@ -1,0 +1,29 @@
+{
+  "id": "875bf54109a82399e447c1ce93123ad29b6ff820",
+  "source": "marketplaces",
+  "kind": "plugin",
+  "url": "https://github.com/pendo-io/claude-pendo-plugin/tree/main/plugins/setup-mcp-agent-analytics",
+  "title": "setup-mcp-agent-analytics (claude-plugins-official)",
+  "author": "Pendo",
+  "publishedAt": null,
+  "stars": 0,
+  "score": 8,
+  "description": "Detect an MCP server's language (Python, TypeScript or Go) and instrument it with the matching Pendo SDK so MCP tool calls flow into Pendo Agent Analytics.",
+  "raw": {
+    "marketplace": "anthropics/claude-plugins-official",
+    "name": "setup-mcp-agent-analytics",
+    "category": "development",
+    "version": null,
+    "homepage": "https://github.com/pendo-io/claude-pendo-plugin/tree/main/plugins/setup-mcp-agent-analytics",
+    "keywords": [],
+    "source": {
+      "source": "git-subdir",
+      "url": "https://github.com/pendo-io/claude-pendo-plugin.git",
+      "path": "plugins/setup-mcp-agent-analytics",
+      "ref": "main",
+      "sha": "a4699be3608ba134d8c7aa4b53e220cfde1c6aac"
+    }
+  },
+  "collecteLe": "2026-09-17T09:22:07.774Z",
+  "statut": "nouveau"
+}

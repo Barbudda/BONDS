@@ -1,0 +1,30 @@
+{
+  "id": "54a63e41b05a605afffa8d6c2338788dfcbad920",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/dcyber-lab/mad",
+  "title": "dcyber-lab/mad",
+  "author": "dcyber-lab",
+  "publishedAt": "2026-09-25T10:07:07.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Run many coding-agent TUIs (Claude Code, Codex, ...) side by side in one terminal, organized by project",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "claude-code",
+      "codex",
+      "coding-agents",
+      "golang",
+      "tmux",
+      "tui"
+    ],
+    "language": "Go",
+    "license": "MIT",
+    "pushed_at": "2026-09-28T06:53:14Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

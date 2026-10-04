@@ -1,0 +1,34 @@
+{
+  "id": "05b677059bf273daf36205538ed0d09fd8191e09",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/abelreqma/modern-threat-model",
+  "title": "abelreqma/modern-threat-model",
+  "author": "abelreqma",
+  "publishedAt": "2026-09-19T17:38:05.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "STRIDE threat-modeling skill for Claude. Turns an idea, diagram, or code repo into a DFD, threat ledger, scored risk register, and mitigations, with every threat mapped to MITRE ATT&CK (and ATLAS for LLM components).",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "appsec",
+      "claude-skills",
+      "dfd",
+      "llm-security",
+      "mitre-atlas",
+      "mitre-attack",
+      "risk-register",
+      "security-review",
+      "stride",
+      "threat-modeling"
+    ],
+    "language": "Python",
+    "license": null,
+    "pushed_at": "2026-09-19T18:44:27Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

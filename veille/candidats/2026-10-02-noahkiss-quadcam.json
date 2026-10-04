@@ -1,0 +1,32 @@
+{
+  "id": "ac4176e140228991a414debc6cd3ba012bdc69ed",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/noahkiss/quadcam",
+  "title": "noahkiss/quadcam",
+  "author": "noahkiss",
+  "publishedAt": "2026-10-01T01:55:16.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "macOS app that imports FPV goggle DVR clips into a dated, verified video library, with CLI & MCP",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "drone",
+      "dvr",
+      "edgetx",
+      "fpv",
+      "macos",
+      "mcp-server",
+      "tauri",
+      "video-library"
+    ],
+    "language": "Rust",
+    "license": "MIT",
+    "pushed_at": "2026-10-02T04:41:52Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-02T07:00:05.032Z",
+  "statut": "nouveau"
+}

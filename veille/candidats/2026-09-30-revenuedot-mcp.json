@@ -1,0 +1,36 @@
+{
+  "id": "2ec356789262f390178207dc065b4cc8d16a8ac5",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/revenuedot/mcp",
+  "title": "revenuedot/mcp",
+  "author": "revenuedot",
+  "publishedAt": "2026-09-30T08:03:38.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "MCP server for RevenueDot: manage in-app subscriptions, entitlements, offerings and customers from Claude, ChatGPT, Cursor and other AI agents. Part of the open-source RevenueCat alternative.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "chatgpt",
+      "claude",
+      "cursor",
+      "entitlements",
+      "in-app-purchase",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "oauth",
+      "revenuecat-alternative",
+      "subscriptions"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-09-30T08:03:59Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-30T08:58:31.154Z",
+  "statut": "nouveau"
+}

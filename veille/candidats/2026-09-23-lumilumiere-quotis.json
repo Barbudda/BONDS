@@ -1,0 +1,34 @@
+{
+  "id": "c1f7894c03326bafa7ae59d56ff42a9f9101dcd8",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/lumilumiere/quotis",
+  "title": "lumilumiere/quotis",
+  "author": "lumilumiere",
+  "publishedAt": "2026-09-23T03:51:11.000Z",
+  "stars": 0,
+  "score": 1,
+  "description": "A tiny floating widget showing your Claude Code, Codex, Copilot, Cursor, Gemini, Qwen Code and opencode usage limits at a glance.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "claude-code",
+      "codex",
+      "cursor",
+      "desktop-widget",
+      "gemini-cli",
+      "github-copilot",
+      "opencode",
+      "qwen-code",
+      "rust",
+      "tauri"
+    ],
+    "language": "Rust",
+    "license": "MIT",
+    "pushed_at": "2026-09-23T05:28:34Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-23T07:00:04.586Z",
+  "statut": "nouveau"
+}

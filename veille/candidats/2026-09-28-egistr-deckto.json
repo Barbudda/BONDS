@@ -1,0 +1,34 @@
+{
+  "id": "3a07cdd58bc6aebbc9b73cbe078315c84a008369",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/EgiStr/deckto",
+  "title": "EgiStr/deckto",
+  "author": "EgiStr",
+  "publishedAt": "2026-09-27T08:04:27.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "AI skills pipeline for professional pitch decks — from rough idea to QA-passed .pptx (storyline, visual-first, insight-per-slide, readable fonts)",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "claude-code",
+      "claude-plugin",
+      "pitch-deck",
+      "pptx",
+      "pptxgenjs",
+      "presentation",
+      "slide-deck",
+      "storyline"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-28T06:41:46Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

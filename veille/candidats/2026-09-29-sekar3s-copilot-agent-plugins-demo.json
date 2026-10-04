@@ -1,0 +1,31 @@
+{
+  "id": "e0f1255cd721d18b9fb5f2b9f5d4a478fa0d5454",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/sekar3s/copilot-agent-plugins-demo",
+  "title": "sekar3s/copilot-agent-plugins-demo",
+  "author": "sekar3s",
+  "publishedAt": "2026-09-29T03:01:11.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent Plugins 1.0 demo marketplace: skills, custom agents, hooks and MCP servers that work across VS Code, the GitHub Copilot app and Copilot CLI",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-plugins",
+      "agent-skills",
+      "copilot-cli",
+      "github-copilot",
+      "hooks",
+      "mcp",
+      "vscode"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-29T03:05:57Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-29T07:31:02.834Z",
+  "statut": "nouveau"
+}

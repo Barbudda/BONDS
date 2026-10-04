@@ -1,0 +1,36 @@
+{
+  "id": "ed6f8c763dda4310231aff050a48a0345ecb5791",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/ucsandman/foldlight",
+  "title": "ucsandman/foldlight",
+  "author": "ucsandman",
+  "publishedAt": "2026-09-19T15:56:18.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "UI identity from a remembered moment: a Claude Code skill that picks the fold, samples the light, sets the type and lints the pixels",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "ai-agents",
+      "anti-slop",
+      "claude-code",
+      "claude-skill",
+      "claude-skills",
+      "design",
+      "design-system",
+      "design-tokens",
+      "frontend-design",
+      "oklch",
+      "typography",
+      "ui-design"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-19T22:27:48Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

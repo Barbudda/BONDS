@@ -1,0 +1,33 @@
+{
+  "id": "3c88204cbedbba3f2faf796ff90cb4ffac9afcb1",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/lotsofsounds/lots-of-sounds-mcp",
+  "title": "lotsofsounds/lots-of-sounds-mcp",
+  "author": "lotsofsounds",
+  "publishedAt": "2026-10-02T00:57:09.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Connect Claude, Cursor and other MCP clients to 12,000+ CC0 sound effects with the hosted Lots of Sounds MCP server.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "audio",
+      "cc0",
+      "claude",
+      "cursor",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "sound-effects"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-02T00:57:20Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-02T07:00:05.032Z",
+  "statut": "nouveau"
+}

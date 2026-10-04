@@ -1,0 +1,30 @@
+{
+  "id": "3d9392cdc7a663f71695aae6ec4893f5f36e8bad",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/GlobalMatchHub/searchlink-lite",
+  "title": "GlobalMatchHub/searchlink-lite",
+  "author": "GlobalMatchHub",
+  "publishedAt": "2026-09-19T17:20:12.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Google Search Console inside Claude, Cursor and any MCP client. Local, read-only, free.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "claude",
+      "cursor",
+      "google-search-console",
+      "mcp",
+      "mcp-server",
+      "seo"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-20T00:09:12Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "5d421898900c3a597455cd465aa7b8456422d779",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/namekart/nameai_mcp",
+  "title": "Name.ai MCP Server (ai.name/nameai-mcp)",
+  "author": "ai.name",
+  "publishedAt": "2026-09-14T12:04:22.638Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Domain availability search, WHOIS lookup, TLD pricing and registry rules from name.ai. Read-only.",
+  "raw": {
+    "name": "ai.name/nameai-mcp",
+    "version": "1.0.1",
+    "repository": "https://github.com/namekart/nameai_mcp",
+    "websiteUrl": "https://name.ai/developers",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-14T12:04:22.638553Z"
+  },
+  "collecteLe": "2026-09-16T07:00:05.817Z",
+  "statut": "nouveau"
+}

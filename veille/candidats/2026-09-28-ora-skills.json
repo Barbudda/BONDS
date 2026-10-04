@@ -1,0 +1,34 @@
+{
+  "id": "e6f72ef2fd14e5f055e4ba414865ae9cd849695b",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/ora/skills",
+  "title": "ora/skills",
+  "author": "ora",
+  "publishedAt": "2026-09-27T20:12:17.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent skills from Ora. Build products agents can find, read, use, and pay. npx skills add ora/skills",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-ready",
+      "agent-skills",
+      "ai-agents",
+      "claude-code",
+      "codex",
+      "cursor",
+      "llms-txt",
+      "mcp",
+      "skills",
+      "skills-sh"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-28T07:10:18Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

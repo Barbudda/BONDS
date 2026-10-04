@@ -1,0 +1,38 @@
+{
+  "id": "45f968a704bb5282fba8211342c9706b4f11645e",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/sebastianhaba/book-to-course-skill",
+  "title": "sebastianhaba/book-to-course-skill",
+  "author": "sebastianhaba",
+  "publishedAt": "2026-10-03T13:36:54.000Z",
+  "stars": 15,
+  "score": 6,
+  "description": "Claude skill that turns a book (EPUB, PDF, HTML, DOCX, Markdown) into an interactive beginner-friendly course: step-by-step lessons, animations, quizzes, chapter tests, flashcards and coding exercises checked by unit tests, with progress saved to files.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "ai",
+      "ai-skill",
+      "ai-skill-file",
+      "ai-skills",
+      "books",
+      "claude",
+      "claude-ai",
+      "claude-code",
+      "claude-skills",
+      "codex",
+      "course",
+      "course-materials",
+      "courses",
+      "hyperskill"
+    ],
+    "language": "Python",
+    "license": null,
+    "pushed_at": "2026-10-03T16:54:41Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-04T07:00:05.128Z",
+  "statut": "nouveau"
+}

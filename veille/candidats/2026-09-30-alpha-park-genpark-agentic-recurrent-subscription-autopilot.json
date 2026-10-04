@@ -1,0 +1,34 @@
+{
+  "id": "9b21f4e561ecc7c4d5176ea10d33379dd7e3c326",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/Alpha-Park/genpark-agentic-recurrent-subscription-autopilot-skill",
+  "title": "Alpha-Park/genpark-agentic-recurrent-subscription-autopilot-skill",
+  "author": "Alpha-Park",
+  "publishedAt": "2026-09-30T03:13:58.000Z",
+  "stars": 7,
+  "score": 4,
+  "description": "Autonomous Agentic Recurring Subscription Governance & Price Hike Autopilot (inspired by Stripe Billing, Mastercard Agent Connect recurring mandates, and SaaS spend optimizers). Detects recurring charges, price creeping, zombie subscriptions, and generates automated cancellation workflows.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "agentic-commerce",
+      "autonomous-agent",
+      "developer-tools",
+      "enterprise-ai",
+      "managed-agents",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "multimodal-ai",
+      "zero-dependency"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-30T03:14:18Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-30T08:58:31.154Z",
+  "statut": "nouveau"
+}

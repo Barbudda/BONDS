@@ -1,0 +1,29 @@
+{
+  "id": "95802cb4dbba1aafd2c72d27017746cd9b5b8c5e",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/RobTar97/gemini-3-8-tts-skill",
+  "title": "RobTar97/gemini-3-8-tts-skill",
+  "author": "RobTar97",
+  "publishedAt": "2026-09-29T06:41:53.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Unofficial agent skill for Gemini 3.8 Flash TTS and Flash-Lite TTS",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "gemini",
+      "skills-sh",
+      "text-to-speech",
+      "tts"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-29T06:41:58Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-29T07:31:02.834Z",
+  "statut": "nouveau"
+}

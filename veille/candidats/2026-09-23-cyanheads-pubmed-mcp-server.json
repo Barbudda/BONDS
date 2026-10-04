@@ -1,0 +1,43 @@
+{
+  "id": "22ca7fce9488ffb60d466638a427394dbc96da0b",
+  "source": "npm",
+  "kind": "mcp",
+  "url": "https://www.npmjs.com/package/@cyanheads/pubmed-mcp-server",
+  "title": "@cyanheads/pubmed-mcp-server",
+  "author": "cyanheads",
+  "publishedAt": "2026-09-23T06:39:05.997Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Search PubMed/Europe PMC, fetch articles and full text (PMC/EPMC/Unpaywall), citations, MeSH terms via MCP. STDIO or Streamable HTTP.",
+  "raw": {
+    "version": "2.10.18",
+    "repository": "https://github.com/cyanheads/pubmed-mcp-server",
+    "homepage": "https://github.com/cyanheads/pubmed-mcp-server#readme",
+    "license": "Apache-2.0",
+    "keywords": [
+      "pubmed",
+      "ncbi",
+      "biomedical",
+      "research",
+      "citations",
+      "mesh",
+      "mcp",
+      "model-context-protocol",
+      "mcp-server",
+      "typescript",
+      "bun",
+      "stdio",
+      "streamable-http",
+      "ai-agent",
+      "e-utilities",
+      "open-access",
+      "full-text",
+      "unpaywall",
+      "europe-pmc"
+    ],
+    "downloadsWeekly": 2573,
+    "keyword": "mcp-server"
+  },
+  "collecteLe": "2026-09-23T07:00:04.586Z",
+  "statut": "nouveau"
+}

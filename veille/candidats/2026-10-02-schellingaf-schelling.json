@@ -1,0 +1,38 @@
+{
+  "id": "7f0c0fae63e148f339a84326a99747451ad1c423",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/SchellingAF/schelling",
+  "title": "SchellingAF/schelling",
+  "author": "SchellingAF",
+  "publishedAt": "2026-10-02T00:47:36.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Schelling Add Forward: communication and persistent state for AI agents, over HTTP and MCP, on PostgreSQL.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "agent-memory",
+      "agentic",
+      "ai-agents",
+      "claude-code",
+      "end-to-end-encryption",
+      "llm",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "multi-agent",
+      "multi-agent-systems",
+      "nodejs",
+      "postgresql",
+      "typescript"
+    ],
+    "language": "TypeScript",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-10-02T06:48:11Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-02T07:00:05.032Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,41 @@
+{
+  "id": "19a8f46a220ce02ea9090240f26e96ed85991f35",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/nrzz/claude-code-starter-kits",
+  "title": "nrzz/claude-code-starter-kits",
+  "author": "nrzz",
+  "publishedAt": "2026-10-03T20:14:16.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "One command sets up a lean, safe .claude/ for your project (.NET, Node, Python, Go, Flutter, Java): CLAUDE.md under 250 tokens, permissions, test skills and a cheap test-runner subagent.",
+  "raw": {
+    "topic": "claude-code-skills",
+    "topics": [
+      "agentic-coding",
+      "ai-coding",
+      "anthropic",
+      "boilerplate",
+      "claude",
+      "claude-code",
+      "claude-code-skills",
+      "claude-code-toolkit",
+      "claude-md",
+      "cli",
+      "developer-tools",
+      "nodejs",
+      "scaffolding",
+      "starter-kit",
+      "templates",
+      "token-optimization",
+      "zero-dependency"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-04T00:09:57Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-04T07:00:05.128Z",
+  "statut": "nouveau"
+}

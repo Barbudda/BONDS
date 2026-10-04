@@ -1,0 +1,26 @@
+{
+  "id": "f530518a4c2bda423b1f9f3ba665c27d3d2f22b2",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/re-manish/keep-pmo",
+  "title": "app.hykeep/keep",
+  "author": "app.hykeep",
+  "publishedAt": "2026-09-14T11:14:53.604Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Keep — AI-first delivery PMO: projects, records, tasks, cycles, requirements, artifacts and time.",
+  "raw": {
+    "name": "app.hykeep/keep",
+    "version": "2.2.0",
+    "repository": "https://github.com/re-manish/keep-pmo",
+    "websiteUrl": null,
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-14T11:14:53.604477Z"
+  },
+  "collecteLe": "2026-09-16T07:00:05.817Z",
+  "statut": "nouveau"
+}

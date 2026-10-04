@@ -1,0 +1,26 @@
+{
+  "id": "0d67f25d1f16727baab089a52599bc4f15e193b0",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://asrm.ai/plugin",
+  "title": "ASRM (AI Search Rank Monitor) (ai.asrm/asrm)",
+  "author": "ai.asrm",
+  "publishedAt": "2026-10-01T22:03:27.105Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Check a website's AI readiness and answer AI visibility and GEO questions from ASRM's guides.",
+  "raw": {
+    "name": "ai.asrm/asrm",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://asrm.ai/plugin",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-01T22:03:27.105253Z"
+  },
+  "collecteLe": "2026-10-02T07:00:05.032Z",
+  "statut": "nouveau"
+}

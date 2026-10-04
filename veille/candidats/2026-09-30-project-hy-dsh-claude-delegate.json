@@ -1,0 +1,29 @@
+{
+  "id": "6aa0a429560f2b512e0d58d0b51ea00701f18868",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/project-hy/dsh-claude-delegate",
+  "title": "project-hy/dsh-claude-delegate",
+  "author": "project-hy",
+  "publishedAt": "2026-09-30T05:33:43.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "DSH 插件：把自包含的编码子任务委派给本机 Claude Code（官方 Agent SDK），后台作业 + 实时输出通道 + 监控面板 + 运行时技能；npm: dsh-claude-delegate",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "agent-sdk",
+      "claude-code",
+      "delegation",
+      "dsh",
+      "dsh-plugin"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-30T08:24:53Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-30T08:58:31.154Z",
+  "statut": "nouveau"
+}

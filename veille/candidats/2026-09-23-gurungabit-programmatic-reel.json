@@ -1,0 +1,30 @@
+{
+  "id": "e21fd5b0e3301530ceaf6b363454bae45a686a3f",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/gurungabit/programmatic-reel",
+  "title": "gurungabit/programmatic-reel",
+  "author": "gurungabit",
+  "publishedAt": "2026-09-23T05:29:35.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Claude Code skill: research a viral topic and render a 30s vertical reel entirely in code (Remotion + local Kokoro TTS + synthesized music) with automated QA",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "claude-code",
+      "claude-skills",
+      "instagram-reels",
+      "remotion",
+      "text-to-speech",
+      "video-generation"
+    ],
+    "language": "TypeScript",
+    "license": null,
+    "pushed_at": "2026-09-23T05:29:42Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-23T07:00:04.586Z",
+  "statut": "nouveau"
+}

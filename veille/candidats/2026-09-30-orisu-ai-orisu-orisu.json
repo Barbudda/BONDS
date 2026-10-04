@@ -1,0 +1,26 @@
+{
+  "id": "8e30ece2540849ca0a542b512f0ca3436d3b7b71",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://orisu.ai/",
+  "title": "Orisu (ai.orisu/orisu)",
+  "author": "ai.orisu",
+  "publishedAt": "2026-09-29T12:36:49.917Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Build and run AI image, video and on-brand ad workflows from chat, with brand kits and share links.",
+  "raw": {
+    "name": "ai.orisu/orisu",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://orisu.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-29T12:36:49.917768Z"
+  },
+  "collecteLe": "2026-09-30T08:58:31.154Z",
+  "statut": "nouveau"
+}

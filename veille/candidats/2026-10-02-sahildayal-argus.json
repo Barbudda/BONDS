@@ -1,0 +1,34 @@
+{
+  "id": "2714a845849285f65be0d635a8af0e87940a7129",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/sahildayal/argus",
+  "title": "sahildayal/argus",
+  "author": "sahildayal",
+  "publishedAt": "2026-10-02T01:21:25.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Eyes for your AI tools across every monitor: a Windows MCP server, CLI and tray app that lets Claude Code, VS Code, Codex, Gemini and other MCP clients see what you're looking at.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "claude",
+      "claude-code",
+      "developer-tools",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "multi-monitor",
+      "ocr",
+      "screenshot",
+      "windows"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-02T02:11:31Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-02T07:00:05.032Z",
+  "statut": "nouveau"
+}

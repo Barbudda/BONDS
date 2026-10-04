@@ -1,0 +1,32 @@
+{
+  "id": "1e6d86437ef9a8832a0cadb77145383bd0b4e08a",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/dlaszlo/llm-school-notes-template",
+  "title": "dlaszlo/llm-school-notes-template",
+  "author": "dlaszlo",
+  "publishedAt": "2026-09-26T10:02:29.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Template for an LLM-maintained school-notes wiki: photograph your notebook, and an AI agent (Claude Code, Codex, Hermes) turns it into clear, curated study pages in Open Knowledge Format. Initialize with an LLM on first run.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "claude-code",
+      "codex",
+      "education",
+      "llm-wiki",
+      "obsidian",
+      "open-knowledge-format",
+      "study-notes",
+      "template"
+    ],
+    "language": "Python",
+    "license": null,
+    "pushed_at": "2026-09-28T06:47:45Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "68821cb05deb1dc90638c137d3926760d5e22d93",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/NAMEWTA/wta-skills-hub",
+  "title": "NAMEWTA/wta-skills-hub",
+  "author": "NAMEWTA",
+  "publishedAt": "2026-09-16T06:53:31.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent skills for Grok, Cursor, Codex, Claude Code, and Pi. Install with npx wta-skills-hub.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "codex",
+      "cursor",
+      "grok",
+      "skills"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-16T06:59:08Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-16T07:00:05.817Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "915986c4bc491218754cd935dfa529392c046757",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/alphaparkinc/genpark-enterprise-spreadsheet-formula-dag-synthesizer-skill",
+  "title": "alphaparkinc/genpark-enterprise-spreadsheet-formula-dag-synthesizer-skill",
+  "author": "alphaparkinc",
+  "publishedAt": "2026-09-30T03:51:31.000Z",
+  "stars": 7,
+  "score": 3,
+  "description": "Enterprise Spreadsheet Financial Model & Formula DAG Synthesizer (inspired by Tencent WorkBuddy Goal-to-Excel Workflows). Synthesizes multi-tab financial models, detects circular references, compiles formula dependency DAGs (SUMIFS, XLOOKUP, CAGR, NPV), and evaluates deterministic preview cell matrices.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "agentic-commerce",
+      "autonomous-agent",
+      "developer-tools",
+      "enterprise-ai",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "personal-agent",
+      "work-agent",
+      "zero-dependency"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-30T03:51:51Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-30T08:58:31.154Z",
+  "statut": "nouveau"
+}

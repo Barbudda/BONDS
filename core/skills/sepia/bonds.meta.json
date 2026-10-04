@@ -1,0 +1,17 @@
+{
+  "source": "https://github.com/Nanako0129/sepia/tree/HEAD/skills/sepia",
+  "sourceType": "github",
+  "licence": "MIT",
+  "langue": "en",
+  "statut": "non-testé",
+  "runtime": "markdown",
+  "plateformes": [],
+  "tags": [],
+  "categories": [
+    "base"
+  ],
+  "resume_fr": "Réécrit ou diagnostique un texte pour effacer la signature IA au niveau de la structure (chaînes causales, explication du thème) et applique des règles par type de document technique, en complément d'hermes-humanizer.",
+  "importe_le": "2026-09-09",
+  "derniere_verif": null,
+  "note": "Le dépôt visé (Nanako0129/sepia, MIT, Markdown, 2,5 k étoiles) dé-IAise la structure d'un texte et les documents techniques (notes de version, PR, post-mortem), un cran au-dessus d'hermes-humanizer qui travaille au niveau des mots. Promu en core le 2026-10-04 (volet SEO / optimisation / anti-IA du loadout vitrine-premium)."
+}

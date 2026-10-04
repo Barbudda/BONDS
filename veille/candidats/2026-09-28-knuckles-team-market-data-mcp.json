@@ -1,0 +1,29 @@
+{
+  "id": "8f68da59a4386db79954fdadf29d5190b7b41b75",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/Knuckles-Team/market-data-mcp",
+  "title": "Knuckles-Team/market-data-mcp",
+  "author": "Knuckles-Team",
+  "publishedAt": "2026-09-28T05:17:53.000Z",
+  "stars": 0,
+  "score": 1,
+  "description": "Crypto discovery/caps (CoinMarketCap), Fed macro series with point-in-time vintages (FRED/ALFRED), and the FOMC decision calendar as an MCP server and agent-connector-sdk source adapters",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "coinmarketcap",
+      "finance",
+      "fred",
+      "mcp-server",
+      "python"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-28T05:51:14Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

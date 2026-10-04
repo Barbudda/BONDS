@@ -1,0 +1,21 @@
+{
+  "id": "ff407be6a09005972875cf4887d945fa28355038",
+  "source": "hn",
+  "kind": "inconnu",
+  "url": "https://ai-rete-rag.com/",
+  "title": "Show HN: AI·rete·RAG – a Rete rule engine decides, RAG explains why",
+  "author": "ZaharaHussain",
+  "publishedAt": "2026-09-22T16:15:06.000Z",
+  "stars": 36,
+  "score": -2,
+  "description": "Hi HN, I built ai·rete·rag because I kept seeing teams put an LLM in charge of decisions that need to be auditable (lending, fraud, clinical triage), then bolt on \"guardrails\" after the fact. It runs the two in series instead: 1. A pure-Python Rete engine evaluates YAML rules against your facts. The",
+  "raw": {
+    "objectID": "49803683",
+    "hnUrl": "https://news.ycombinator.com/item?id=49803683",
+    "points": 36,
+    "num_comments": 3,
+    "query": "claude skill"
+  },
+  "collecteLe": "2026-09-23T07:00:04.586Z",
+  "statut": "nouveau"
+}

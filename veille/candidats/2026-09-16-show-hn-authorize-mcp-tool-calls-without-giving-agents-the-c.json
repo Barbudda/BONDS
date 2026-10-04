@@ -1,0 +1,21 @@
+{
+  "id": "e4b656a6de0cbabed9466a2dddbad25358136f18",
+  "source": "hn",
+  "kind": "inconnu",
+  "url": "https://github.com/keydrisLabs/mcp-auth-keydris-template",
+  "title": "Show HN: Authorize MCP tool calls without giving agents the credentials",
+  "author": "b4timer",
+  "publishedAt": "2026-09-14T11:52:07.000Z",
+  "stars": 7,
+  "score": 3,
+  "description": "Hey HN, Adam here. We built a small MCP example around a single problem: How do you let an agent use a tool that needs credentials without giving the credentials to the agent? The demo has two tools. One is open. One is protected. When the agent calls the protected tool, Keydris checks the policy fi",
+  "raw": {
+    "objectID": "49695295",
+    "hnUrl": "https://news.ycombinator.com/item?id=49695295",
+    "points": 7,
+    "num_comments": 7,
+    "query": "claude code"
+  },
+  "collecteLe": "2026-09-16T07:00:05.817Z",
+  "statut": "nouveau"
+}

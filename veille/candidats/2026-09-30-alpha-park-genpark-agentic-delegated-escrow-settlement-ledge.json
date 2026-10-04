@@ -1,0 +1,34 @@
+{
+  "id": "4c920dc74069c3ce966daa3103b9502433bcb5ec",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/Alpha-Park/genpark-agentic-delegated-escrow-settlement-ledger-skill",
+  "title": "Alpha-Park/genpark-agentic-delegated-escrow-settlement-ledger-skill",
+  "author": "Alpha-Park",
+  "publishedAt": "2026-09-30T03:51:00.000Z",
+  "stars": 7,
+  "score": 4,
+  "description": "Cryptographic Delegated Agentic Commerce Escrow & Settlement Ledger (inspired by Mastercard Agent Connect & Stripe Split-Settlements). Provides multi-party conditional escrow locking, autonomous proof-of-delivery release triggers, referral fee splits, and dispute freeze protection.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "agentic-commerce",
+      "autonomous-agent",
+      "developer-tools",
+      "enterprise-ai",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "personal-agent",
+      "work-agent",
+      "zero-dependency"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-30T03:51:21Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-30T08:58:31.154Z",
+  "statut": "nouveau"
+}

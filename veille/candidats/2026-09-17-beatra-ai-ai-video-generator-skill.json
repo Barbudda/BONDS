@@ -1,0 +1,39 @@
+{
+  "id": "b642c5e3f7b37f52874c6dffecd7ea55760e2b15",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/beatra-ai/ai-video-generator-skill",
+  "title": "beatra-ai/ai-video-generator-skill",
+  "author": "beatra-ai",
+  "publishedAt": "2026-09-17T03:00:44.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "AI video generator agent skill for Claude Code, Codex & OpenClaw: generate, animate, edit, and extend short videos from text, images, or existing clips for ads, product stories, social posts, b-roll, and cinematic concepts. AI视频生成 · 文生视频 · 图生视频",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-video",
+      "ai-video-editing",
+      "ai-video-generator",
+      "b-roll",
+      "claude-code",
+      "claude-skills",
+      "codex",
+      "generative-ai",
+      "image-to-video",
+      "openclaw",
+      "skill-md",
+      "text-to-video",
+      "video-extension",
+      "video-generation"
+    ],
+    "language": "Python",
+    "license": "MIT-0",
+    "pushed_at": "2026-09-17T09:15:18Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-17T09:22:07.774Z",
+  "statut": "nouveau"
+}

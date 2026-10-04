@@ -1,0 +1,36 @@
+{
+  "id": "cf077afe174b9d405c81d916baf50f811afb6360",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Boom-Vitt/tadtor",
+  "title": "Boom-Vitt/tadtor",
+  "author": "Boom-Vitt",
+  "publishedAt": "2026-09-17T05:33:17.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "🎬 Thai-first video editing plugin for Claude Code & Codex — ซับไทย, ตัดช่วงเงียบ/คำว่าเอ่อ, คลิปสั้น 9:16",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "claude-code-plugin",
+      "codex",
+      "codex-plugin",
+      "ffmpeg",
+      "shorts",
+      "subtitles",
+      "thai",
+      "thai-language",
+      "video-editing",
+      "whisper"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-17T07:36:52Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-17T09:22:07.774Z",
+  "statut": "nouveau"
+}

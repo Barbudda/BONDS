@@ -1,0 +1,28 @@
+{
+  "id": "3bde68fdf061cdf9898680b4d5440478db314b2b",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/deathlabs/cookiecutter-mcp-server",
+  "title": "deathlabs/cookiecutter-mcp-server",
+  "author": "deathlabs",
+  "publishedAt": "2026-09-21T18:38:10.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Cookiecutter template for creating Python-based MCP servers.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "cookiecutter",
+      "mcp-server",
+      "python",
+      "template"
+    ],
+    "language": "Makefile",
+    "license": "MIT",
+    "pushed_at": "2026-09-22T02:46:50Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-22T07:00:03.613Z",
+  "statut": "nouveau"
+}

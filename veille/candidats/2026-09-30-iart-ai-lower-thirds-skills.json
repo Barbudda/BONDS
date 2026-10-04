@@ -1,0 +1,34 @@
+{
+  "id": "26c885f8a6cc4e6fffb9b38a18b273c33a957da4",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/iart-ai/lower-thirds-skills",
+  "title": "iart-ai/lower-thirds-skills",
+  "author": "iart-ai",
+  "publishedAt": "2026-09-30T07:14:55.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Animated lower thirds with a real transparent background, made by your AI coding agent: drawn in JavaScript, rendered to WebM alpha (OBS) or ProRes 4444 (Premiere, Resolve, Final Cut).",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "alpha-channel",
+      "claude-skill",
+      "lower-thirds",
+      "motion-graphics",
+      "obs",
+      "prores-4444",
+      "stream-overlay",
+      "transparent-video",
+      "webm"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-30T07:15:30Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-30T08:58:31.154Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "8374bae958cdd5518c3343a9aab48712d4839e33",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/kanto-labs/kanto-labs-mcp",
+  "title": "kanto-labs/kanto-labs-mcp",
+  "author": "kanto-labs",
+  "publishedAt": "2026-09-23T03:55:36.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "MCP server: give Claude, Cursor & VS Code pay-per-result web data tools (tech stack, PDF→Markdown, SEO audit, OCR, domain lookup) via Apify.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "apify",
+      "claude",
+      "cursor",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "ocr",
+      "pdf-to-markdown",
+      "rag",
+      "seo",
+      "web-scraping"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-23T04:05:15Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-23T07:00:04.586Z",
+  "statut": "nouveau"
+}

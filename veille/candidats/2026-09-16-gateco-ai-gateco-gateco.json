@@ -1,0 +1,29 @@
+{
+  "id": "be8cb72e49a32a414fa753961fbf274c25da38ec",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/fortisil/gateco-sdk-python",
+  "title": "Gateco (ai.gateco/gateco)",
+  "author": "ai.gateco",
+  "publishedAt": "2026-09-15T16:28:53.800Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Permission-aware retrieval for AI systems: policy-enforced access to organizational knowledge.",
+  "raw": {
+    "name": "ai.gateco/gateco",
+    "version": "1.11.1",
+    "repository": "https://github.com/fortisil/gateco-sdk-python",
+    "websiteUrl": "https://www.gateco.ai",
+    "remotes": [],
+    "packages": [
+      {
+        "registryType": "pypi",
+        "identifier": "gateco"
+      }
+    ],
+    "status": "active",
+    "updatedAt": "2026-09-15T16:28:53.800984Z"
+  },
+  "collecteLe": "2026-09-16T07:00:05.817Z",
+  "statut": "nouveau"
+}

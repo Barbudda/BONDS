@@ -1,0 +1,38 @@
+{
+  "id": "b3e8017e32a5945799518d77ab0bc88c12db0e31",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/FlyPig23/Codex_ChatGPT_JEV_Switch",
+  "title": "FlyPig23/Codex_ChatGPT_JEV_Switch",
+  "author": "FlyPig23",
+  "publishedAt": "2026-09-24T07:47:17.000Z",
+  "stars": 1,
+  "score": 2,
+  "description": "Fork of codex-with-chatgpt: TypeSafe Jev + deterministic rules decide when Codex hands work to ChatGPT web (plan, debug, review) and when it switches back. 用 Jev 自动决定 Codex 与网页版 ChatGPT 何时切换。",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "chatgpt",
+      "cli",
+      "codex",
+      "coding-agent",
+      "developer-tools",
+      "jev",
+      "llm-routing",
+      "mcp",
+      "model-context-protocol",
+      "openai-codex",
+      "typesafe",
+      "typescript"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-28T06:55:35Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

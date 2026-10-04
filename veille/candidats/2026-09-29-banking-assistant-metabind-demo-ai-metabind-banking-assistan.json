@@ -1,0 +1,26 @@
+{
+  "id": "21f5d71a9246d2c91d86f0b65c5290a4fdf3e6d9",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/metabindai/metabind-demos",
+  "title": "Banking Assistant (Metabind demo) (ai.metabind/banking-assistant)",
+  "author": "ai.metabind",
+  "publishedAt": "2026-09-27T16:24:23.729Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Demo personal-finance MCP App: spending, subscriptions, and net worth as interactive UI.",
+  "raw": {
+    "name": "ai.metabind/banking-assistant",
+    "version": "0.0.17",
+    "repository": "https://github.com/metabindai/metabind-demos",
+    "websiteUrl": "https://www.metabind.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-27T16:24:23.729821Z"
+  },
+  "collecteLe": "2026-09-29T07:31:02.834Z",
+  "statut": "nouveau"
+}

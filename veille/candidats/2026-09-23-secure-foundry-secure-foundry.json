@@ -1,0 +1,34 @@
+{
+  "id": "d8640e5e24fe635362b8757b395f420d33772ce4",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/secure-foundry/secure-foundry",
+  "title": "secure-foundry/secure-foundry",
+  "author": "secure-foundry",
+  "publishedAt": "2026-09-23T01:08:30.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "A Claude Code skill that bootstraps a new project onto a secure, compliant-from-day-one cloud platform: multi-account isolation, gated CI/CD, VPN-only networking, encryption/secrets discipline, and audit-mapped monitoring.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "aws",
+      "azure",
+      "cicd",
+      "claude-code",
+      "compliance",
+      "devsecops",
+      "gcp",
+      "infrastructure-as-code",
+      "security",
+      "terraform"
+    ],
+    "language": "HCL",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-09-23T02:53:11Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-23T07:00:04.586Z",
+  "statut": "nouveau"
+}

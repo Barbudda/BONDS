@@ -1,0 +1,29 @@
+{
+  "id": "01772e2c3f55ce821a70fd2fce4b4f74f1c5a920",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/dinglebear-ai/unraid",
+  "title": "Unraid MCP (ai.dinglebear/unraid-mcp)",
+  "author": "ai.dinglebear",
+  "publishedAt": "2026-09-28T23:53:51.698Z",
+  "stars": 0,
+  "score": 4,
+  "description": "MCP server for Unraid API — provides tools to interact with an Unraid server's GraphQL API.",
+  "raw": {
+    "name": "ai.dinglebear/unraid-mcp",
+    "version": "2.10.2",
+    "repository": "https://github.com/dinglebear-ai/unraid",
+    "websiteUrl": null,
+    "remotes": [],
+    "packages": [
+      {
+        "registryType": "pypi",
+        "identifier": "unraid-mcp"
+      }
+    ],
+    "status": "active",
+    "updatedAt": "2026-09-28T23:53:51.698182Z"
+  },
+  "collecteLe": "2026-09-29T07:31:02.834Z",
+  "statut": "nouveau"
+}

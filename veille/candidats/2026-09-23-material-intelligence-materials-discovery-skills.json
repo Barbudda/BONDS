@@ -1,0 +1,30 @@
+{
+  "id": "f50278a146732df21e2e6172b8d2d96c712f537c",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Material-Intelligence/materials-discovery-skills",
+  "title": "Material-Intelligence/materials-discovery-skills",
+  "author": "Material-Intelligence",
+  "publishedAt": "2026-09-23T02:56:17.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "matdisc: an agent-drivable workflow for generative design, MLIP prescreening and DFT validation of inorganic semiconductors",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "convex-hull",
+      "materials-discovery",
+      "materials-science",
+      "mattergen",
+      "pymatgen"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-23T05:48:18Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-23T07:00:04.586Z",
+  "statut": "nouveau"
+}

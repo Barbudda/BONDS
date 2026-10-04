@@ -1,0 +1,31 @@
+{
+  "id": "0825d94b697ac70d9694ff0c96ea6b1dd386be15",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/EugineKosenko/azure-mcp",
+  "title": "EugineKosenko/azure-mcp",
+  "author": "EugineKosenko",
+  "publishedAt": "2026-09-20T07:25:47.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Read-only Rust MCP server for Azure: actual costs, network resources, MySQL firewall rules, VMs and disks, written as a literate org-babel program",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "azure",
+      "claude-code",
+      "mcp",
+      "model-context-protocol",
+      "org-babel",
+      "org-mode",
+      "rust"
+    ],
+    "language": "Rust",
+    "license": "MIT",
+    "pushed_at": "2026-09-20T07:25:51Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

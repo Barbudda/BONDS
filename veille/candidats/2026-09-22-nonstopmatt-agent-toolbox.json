@@ -1,0 +1,40 @@
+{
+  "id": "4f58e62302edb4e46ad9d051bb66438f36d753dd",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/nonstopmatt/agent-toolbox",
+  "title": "nonstopmatt/agent-toolbox",
+  "author": "nonstopmatt",
+  "publishedAt": "2026-09-22T03:33:00.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Download every AI skill, agent, plugin and MCP server you find without breaking your coding agent. Tools stay parked on a shelf, and each task borrows a small loadout for one session, then logs what worked. Built for Claude Code, works with any agent.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "ai-tools",
+      "automation",
+      "claude",
+      "claude-code",
+      "claude-skills",
+      "coding-agent",
+      "context-window",
+      "developer-tools",
+      "llm-tools",
+      "mcp",
+      "mcp-servers",
+      "model-context-protocol",
+      "productivity",
+      "prompt-engineering"
+    ],
+    "language": "Python",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-09-22T03:33:15Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-22T07:00:03.613Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "a4eff253c9248305560d4fc39c940c79dfc0b488",
+  "source": "hn",
+  "kind": "inconnu",
+  "url": "https://github.com/Cardinal44/corral",
+  "title": "Show HN: Corral kill every command your agent starts",
+  "author": "CG144",
+  "publishedAt": "2026-09-29T00:35:05.000Z",
+  "stars": 2,
+  "score": 3,
+  "description": "This summer I got to intern on the backend of an AI agent and I noticed that it would run commands like tail -f or some random background jobs and exit without terminating any of these. I got curious and looked up how Claude Code handles stuff like this, and it turns out they have similar problems.",
+  "raw": {
+    "objectID": "49886422",
+    "hnUrl": "https://news.ycombinator.com/item?id=49886422",
+    "points": 2,
+    "num_comments": 0,
+    "query": "claude skill"
+  },
+  "collecteLe": "2026-09-29T07:31:02.834Z",
+  "statut": "nouveau"
+}

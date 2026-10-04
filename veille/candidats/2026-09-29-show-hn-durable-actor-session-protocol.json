@@ -1,0 +1,21 @@
+{
+  "id": "67893afd0db31914d743378c557bcc6adc41cd3a",
+  "source": "hn",
+  "kind": "inconnu",
+  "url": "https://dasp-protocol.github.io/dasp",
+  "title": "Show HN: Durable Actor Session Protocol",
+  "author": "mikehostetler",
+  "publishedAt": "2026-09-28T13:00:13.000Z",
+  "stars": 16,
+  "score": 2,
+  "description": "Hey HN I'm the author of Jido, an Elixir Actor & Agent SDK. I was building out an Elixir Durable Actor&#x2F;Agent server and hit a wall regarding communication protocols. I reviewed all the existing protocols; A2A, ACP, AHP and nothing met my needs. I wanted a language agnostic durable actor session",
+  "raw": {
+    "objectID": "49877270",
+    "hnUrl": "https://news.ycombinator.com/item?id=49877270",
+    "points": 16,
+    "num_comments": 7,
+    "query": "mcp server"
+  },
+  "collecteLe": "2026-09-29T07:31:02.834Z",
+  "statut": "nouveau"
+}

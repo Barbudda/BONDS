@@ -1,0 +1,31 @@
+{
+  "id": "d4dd288bcf1bc310d300a316cab863fabd2c8b00",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/JaxonAI/dsail",
+  "title": "DSAIL (ai.jaxon/dsail)",
+  "author": "ai.jaxon",
+  "publishedAt": "2026-09-20T06:18:31.543Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Turn a written policy into rules a program can check, and get the same answer every time.",
+  "raw": {
+    "name": "ai.jaxon/dsail",
+    "version": "1.0.0",
+    "repository": "https://github.com/JaxonAI/dsail",
+    "websiteUrl": "https://docs.agents.jaxon.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [
+      {
+        "registryType": "pypi",
+        "identifier": "dsail"
+      }
+    ],
+    "status": "active",
+    "updatedAt": "2026-09-20T06:18:31.543521Z"
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

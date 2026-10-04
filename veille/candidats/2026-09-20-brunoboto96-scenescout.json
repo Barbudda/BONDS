@@ -1,0 +1,43 @@
+{
+  "id": "d1d5bba7ee6041696ffd65e01359dd93f626dd67",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/brunoboto96/SceneScout",
+  "title": "brunoboto96/SceneScout",
+  "author": "brunoboto96",
+  "publishedAt": "2026-09-18T11:32:02.000Z",
+  "stars": 1,
+  "score": 4,
+  "description": "🔭 Exploratory UI testing for AI coding agents, over MCP. Works with Claude Code, Cursor, VS Code, Codex, Gemini CLI and more: a structured view of a running web app, always-on oracles, a network-level write policy, cross-run memory and a gap-checked report.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "accessibility",
+      "ai-agents",
+      "browser-automation",
+      "claude-code",
+      "codex",
+      "cursor",
+      "e2e-testing",
+      "exploratory-testing",
+      "gemini-cli",
+      "github-copilot",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "playwright",
+      "qa",
+      "testing",
+      "ui-testing",
+      "vscode",
+      "windsurf"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-20T02:03:22Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "a5c4d56bb20f829e50ef6e285bebcc3a64ac8433",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://caybl.ai/",
+  "title": "Caybl (ai.caybl/caybl)",
+  "author": "ai.caybl",
+  "publishedAt": "2026-09-27T21:39:11.939Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Hosted MCP server for GA4, Google Ads and Search Console. Google OAuth, nothing to install.",
+  "raw": {
+    "name": "ai.caybl/caybl",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://caybl.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-27T21:39:11.9391Z"
+  },
+  "collecteLe": "2026-09-29T07:31:02.834Z",
+  "statut": "nouveau"
+}

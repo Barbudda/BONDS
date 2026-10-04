@@ -1,0 +1,43 @@
+{
+  "id": "4bd8caf3758d846f35835c72ba7d9cbc90b72471",
+  "source": "npm",
+  "kind": "mcp",
+  "url": "https://www.npmjs.com/package/@ironbee-ai/cli",
+  "title": "@ironbee-ai/cli",
+  "author": "serkan-ozal",
+  "publishedAt": "2026-09-14T11:18:37.798Z",
+  "stars": 0,
+  "score": 1,
+  "description": "The CLI for IronBee — Verification and Intelligence Layer for Agentic Development",
+  "raw": {
+    "version": "0.43.0",
+    "repository": "https://github.com/ironbee-ai/ironbee-cli",
+    "homepage": "https://github.com/ironbee-ai/ironbee-cli#readme",
+    "license": "Elastic-2.0",
+    "keywords": [
+      "ai",
+      "ai-agent",
+      "verification",
+      "intelligence",
+      "browser-testing",
+      "claude",
+      "claude-code",
+      "cursor",
+      "cursor-ide",
+      "mcp",
+      "mcp-server",
+      "browser-devtools",
+      "coding-agent",
+      "agentic",
+      "devtools",
+      "e2e",
+      "qa",
+      "testing",
+      "automation"
+    ],
+    "downloadsWeekly": 7377,
+    "keyword": "mcp-server"
+  },
+  "collecteLe": "2026-09-16T07:00:05.817Z",
+  "statut": "nouveau"
+}

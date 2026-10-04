@@ -1,0 +1,40 @@
+{
+  "id": "8565674d93eb0b5f99a54d32293643ed121ebdcb",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/pacphi/riverwright",
+  "title": "pacphi/riverwright",
+  "author": "pacphi",
+  "publishedAt": "2026-09-30T03:36:09.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Approval-gated agent toolkit that reproduces bugs in your upstream dependencies, fixes them, proposes the pull request, then watches until the fix ships and helps you drop the workaround. Portable across Claude Code, Codex, Gemini CLI, Cursor, Grok Build and Hermes.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "automation",
+      "claude-code",
+      "codex-cli",
+      "coding-agents",
+      "cursor",
+      "dependency-management",
+      "developer-tools",
+      "gemini-cli",
+      "grok",
+      "hermes-agent",
+      "nodejs",
+      "open-source",
+      "pull-requests",
+      "upstream"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-09-30T04:27:51Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-30T08:58:31.154Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "19ef4df1938d6ddb7144bf7552f108f4a16c42c3",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/SoWhatI/vaultshell",
+  "title": "SoWhatI/vaultshell",
+  "author": "SoWhatI",
+  "publishedAt": "2026-09-30T07:23:16.000Z",
+  "stars": 1,
+  "score": 2,
+  "description": "MCP server that injects secrets into shell commands at exec time — plaintext never reaches the model context",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "secrets",
+      "secrets-management",
+      "security",
+      "typescript"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-30T08:46:15Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-30T08:58:31.154Z",
+  "statut": "nouveau"
+}

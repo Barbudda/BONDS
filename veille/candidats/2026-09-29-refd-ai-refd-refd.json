@@ -1,0 +1,26 @@
+{
+  "id": "a624fec3220cf5a1c4a944fe64115769f045c28a",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/emaitchess/refd",
+  "title": "refd (ai.refd/refd)",
+  "author": "ai.refd",
+  "publishedAt": "2026-09-27T21:16:47.406Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Read AI search visibility, competitors, and citations from refd; manage tracked prompts.",
+  "raw": {
+    "name": "ai.refd/refd",
+    "version": "0.3.0",
+    "repository": "https://github.com/emaitchess/refd",
+    "websiteUrl": "https://refd.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-27T21:16:47.406301Z"
+  },
+  "collecteLe": "2026-09-29T07:31:02.834Z",
+  "statut": "nouveau"
+}

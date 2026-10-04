@@ -1,0 +1,29 @@
+{
+  "id": "60d7eb0270ea6652609f40984e49920fcf7b3693",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/andrewluxem/attacker-audit",
+  "title": "andrewluxem/attacker-audit",
+  "author": "andrewluxem",
+  "publishedAt": "2026-09-29T04:20:47.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Read-only agent skill that audits your web app like an attacker: 23 checks, PASS/FAIL/CAN'T TELL, ranked fix order.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "claude-skills",
+      "nextjs",
+      "security-audit",
+      "supabase"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-09-29T04:20:52Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-29T07:31:02.834Z",
+  "statut": "nouveau"
+}

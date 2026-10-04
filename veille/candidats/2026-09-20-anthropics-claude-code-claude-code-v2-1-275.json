@@ -1,0 +1,20 @@
+{
+  "id": "965bd319e890fadfbef96ac59fd0a0ec04937c85",
+  "source": "atom-feeds",
+  "kind": "cli",
+  "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.275",
+  "title": "anthropics/claude-code — Claude Code v2.1.275",
+  "author": null,
+  "publishedAt": "2026-09-17T22:32:56.000Z",
+  "stars": 0,
+  "score": 7,
+  "description": "• Added the signed-in account to Claude apps gateway sign-in: when the gateway names it, you confirm it before the credential is saved, and /status shows it • Added a send-now key (ctrl+enter, or ctrl+x ctrl+s) that interrupts the current turn and sends all queued messages at once; sent and queued m",
+  "raw": {
+    "repo": "anthropics/claude-code",
+    "feed": "changelog",
+    "feedUrl": "https://raw.githubusercontent.com/anthropics/claude-code/main/feed.xml",
+    "entryId": "https://github.com/anthropics/claude-code/releases/tag/v2.1.275"
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

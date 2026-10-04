@@ -1,0 +1,35 @@
+{
+  "id": "2f07cdcc125d270cab983fece45b1ab1921e9ddc",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/mheilemann/ClaudeUsageMonitor",
+  "title": "mheilemann/ClaudeUsageMonitor",
+  "author": "mheilemann",
+  "publishedAt": "2026-10-01T19:32:06.000Z",
+  "stars": 1,
+  "score": 1,
+  "description": "Tiny native Windows monitor for Claude Code usage, tokens, context window, and Anthropic account limits.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "anthropic",
+      "anthropic-claude",
+      "claude",
+      "claude-code",
+      "claude-desktop",
+      "developer-tools",
+      "usage-monitor",
+      "usage-monitoring",
+      "win32",
+      "windows",
+      "windows-app"
+    ],
+    "language": "C",
+    "license": "MIT",
+    "pushed_at": "2026-10-02T06:02:53Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-02T07:00:05.032Z",
+  "statut": "nouveau"
+}

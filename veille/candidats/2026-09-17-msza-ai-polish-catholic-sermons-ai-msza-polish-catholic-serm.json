@@ -1,0 +1,26 @@
+{
+  "id": "d4d074c6f633ddb9d9db825678c0d2556b0710e5",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://msza.ai/",
+  "title": "msza.ai — Polish Catholic Sermons ✝ (ai.msza/polish-catholic-sermons)",
+  "author": "ai.msza",
+  "publishedAt": "2026-09-16T19:10:53.541Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Search public Polish Catholic sermons, transcripts, Scripture, prayers, churches and daily content.",
+  "raw": {
+    "name": "ai.msza/polish-catholic-sermons",
+    "version": "1.5.0",
+    "repository": null,
+    "websiteUrl": "https://msza.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-16T19:10:53.54101Z"
+  },
+  "collecteLe": "2026-09-17T09:22:07.774Z",
+  "statut": "nouveau"
+}

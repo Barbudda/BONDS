@@ -1,0 +1,20 @@
+{
+  "id": "6bb429782627be3494e1f29f9ca3e3edb14e0a22",
+  "source": "atom-feeds",
+  "kind": "mcp",
+  "url": "https://github.com/punkpeye/awesome-mcp-servers/commit/616326fcc70b033be11929efb6e8ddd585e57833",
+  "title": "punkpeye/awesome-mcp-servers — fix(abapay): correct MCP endpoint domain and ERC-8004 agent ID",
+  "author": "investorphem",
+  "publishedAt": "2026-09-21T04:18:22.000Z",
+  "stars": 0,
+  "score": 7,
+  "description": "fix(abapay): correct MCP endpoint domain and ERC-8004 agent ID The MCP endpoint now resolves at agents.abapays.com (the dedicated agent subdomain) instead of www.abapays.com — same server, cleaner domain separation from the consumer app. ERC-8004 agent ID corrected to 9687 (the registration that ac",
+  "raw": {
+    "repo": "punkpeye/awesome-mcp-servers",
+    "feed": "commits",
+    "feedUrl": "https://github.com/punkpeye/awesome-mcp-servers/commits.atom",
+    "entryId": "tag:github.com,2008:Grit::Commit/616326fcc70b033be11929efb6e8ddd585e57833"
+  },
+  "collecteLe": "2026-09-22T07:00:03.613Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "2df1f34ce83f68d3300d0f1f5726088555824ff3",
+  "source": "hn",
+  "kind": "inconnu",
+  "url": "https://news.ycombinator.com/item?id=49850328",
+  "title": "Is z.ai shipping a different ZCode client than the source?",
+  "author": "leftbehind",
+  "publishedAt": "2026-09-25T21:38:55.000Z",
+  "stars": 3,
+  "score": -2,
+  "description": "Recently got access to Claude CVP at work, decided to ask it to look at zcode and point out any data exfil or whether they were all resolved, it went off on a stupid long tangent burning tokens but raised some red flags that imply the production version of zcode differs from the source repo and&#x2F",
+  "raw": {
+    "objectID": "49850328",
+    "hnUrl": "https://news.ycombinator.com/item?id=49850328",
+    "points": 3,
+    "num_comments": 0,
+    "query": "claude code"
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

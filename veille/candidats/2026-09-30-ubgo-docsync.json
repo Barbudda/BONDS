@@ -1,0 +1,40 @@
+{
+  "id": "e13e5519151bd9fe58cdbb7b8012c6230a9d7935",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/ubgo/docsync",
+  "title": "ubgo/docsync",
+  "author": "ubgo",
+  "publishedAt": "2026-09-30T06:44:32.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Find the sentences in your docs that stopped being true. docsync binds documentation to the code, config and facts it describes, and `ds check` names every sentence whose code changed, moved or vanished, with the diff and the fix. Go CLI and library, MCP server for AI coding agents, LSP, GitHub Action, Hugo and Docusaurus.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "ci",
+      "cli",
+      "developer-tools",
+      "docs-as-code",
+      "documentation",
+      "documentation-drift",
+      "docusaurus",
+      "golang",
+      "hugo",
+      "lsp",
+      "markdown",
+      "mcp",
+      "mcp-server",
+      "stale-docs",
+      "static-analysis"
+    ],
+    "language": "Go",
+    "license": "AGPL-3.0",
+    "pushed_at": "2026-09-30T07:00:24Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-30T08:58:31.154Z",
+  "statut": "nouveau"
+}

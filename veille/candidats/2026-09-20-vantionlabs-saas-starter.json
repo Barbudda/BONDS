@@ -1,0 +1,39 @@
+{
+  "id": "688dadd408e73976c319ba0c4ff7d7ee8bee9704",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/vantionlabs/saas-starter",
+  "title": "vantionlabs/saas-starter",
+  "author": "vantionlabs",
+  "publishedAt": "2026-09-18T11:55:01.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "The agentic engineering workflow, with the product already built — a multi-tenant B2B SaaS on Effect, plus the agent skills, hooks and commands that take it from idea to production.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "agentic-workflow",
+      "better-auth",
+      "claude-code",
+      "effect",
+      "effect-ts",
+      "figma",
+      "multi-tenant",
+      "playwright",
+      "postgres",
+      "row-level-security",
+      "saas-boilerplate",
+      "stripe",
+      "tanstack-start",
+      "typescript"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-20T07:35:52Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

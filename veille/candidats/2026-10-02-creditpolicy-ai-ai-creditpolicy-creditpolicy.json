@@ -1,0 +1,26 @@
+{
+  "id": "1c412becc2b57ff7519b6fa6c59d91ded40f100b",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://creditpolicy.ai/mcp",
+  "title": "CreditPolicy.ai (ai.creditpolicy/creditpolicy)",
+  "author": "ai.creditpolicy",
+  "publishedAt": "2026-10-01T00:54:33.924Z",
+  "stars": 0,
+  "score": -4,
+  "description": "Australian lender credit policy library and client files for mortgage and finance brokers.",
+  "raw": {
+    "name": "ai.creditpolicy/creditpolicy",
+    "version": "1.1.0",
+    "repository": null,
+    "websiteUrl": "https://creditpolicy.ai/mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-01T00:54:33.924541Z"
+  },
+  "collecteLe": "2026-10-02T07:00:05.032Z",
+  "statut": "nouveau"
+}

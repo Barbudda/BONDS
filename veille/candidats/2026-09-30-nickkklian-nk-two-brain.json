@@ -1,0 +1,29 @@
+{
+  "id": "4b4508b6db792933879923780f1999e5b8ed5856",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/NickkkLian/nk-two-brain",
+  "title": "NickkkLian/nk-two-brain",
+  "author": "NickkkLian",
+  "publishedAt": "2026-09-30T04:35:36.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Claude writes the handoff, Codex builds, and a run that did no building judges every claim: supported, not supported or insufficient.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "codex",
+      "delegation",
+      "multi-agent"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-30T05:19:24Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-30T08:58:31.154Z",
+  "statut": "nouveau"
+}

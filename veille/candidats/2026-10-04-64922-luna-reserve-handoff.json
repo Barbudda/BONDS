@@ -1,0 +1,38 @@
+{
+  "id": "09fb8e730d1f7c1046cc52ca21b5a6879bd4bb68",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/64922/luna-reserve-handoff",
+  "title": "64922/luna-reserve-handoff",
+  "author": "64922",
+  "publishedAt": "2026-10-03T14:13:07.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Agent 技能(codex)：5小时额度耗尽、临时额度下无法写交接文件时，把对话整理成可直接复制的交接文本，让下一个智能体无缝接手未完成任务。含阻断项、验证证据与可复制命令。",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "ai-coding-agent",
+      "anthropic",
+      "claude-skills",
+      "codex",
+      "context-engineering",
+      "developer-tools",
+      "handoff",
+      "knowledge-transfer",
+      "llm",
+      "opencode",
+      "prompt-engineering",
+      "session-management"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-10-03T14:52:10Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-04T07:00:05.128Z",
+  "statut": "nouveau"
+}

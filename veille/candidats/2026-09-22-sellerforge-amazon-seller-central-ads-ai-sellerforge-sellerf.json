@@ -1,0 +1,26 @@
+{
+  "id": "4e9183372e9cd98c52a92bf1747601e4703c280b",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://www.sellerforge.ai/mcp",
+  "title": "SellerForge — Amazon Seller Central & Ads (ai.sellerforge/sellerforge)",
+  "author": "ai.sellerforge",
+  "publishedAt": "2026-09-21T16:26:56.298Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Amazon Seller Central and Ads data for AI: sales, profit, ads, inventory, health, gated actions.",
+  "raw": {
+    "name": "ai.sellerforge/sellerforge",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://www.sellerforge.ai/mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-21T16:26:56.298019Z"
+  },
+  "collecteLe": "2026-09-22T07:00:03.613Z",
+  "statut": "nouveau"
+}

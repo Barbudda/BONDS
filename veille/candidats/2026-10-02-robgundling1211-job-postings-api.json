@@ -1,0 +1,33 @@
+{
+  "id": "cd41d7e3e1e268036e5c311c27c5e6c5adabf25b",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/robgundling1211/job-postings-api",
+  "title": "robgundling1211/job-postings-api",
+  "author": "robgundling1211",
+  "publishedAt": "2026-10-02T03:33:39.000Z",
+  "stars": 0,
+  "score": 1,
+  "description": "Job postings API: live US jobs read from employers' own career sites, verified and retired within 36h. An open alternative to the closed Indeed / LinkedIn / Glassdoor job APIs. Free, no key to start.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "indeed-api",
+      "job-data",
+      "job-listings",
+      "job-postings-api",
+      "job-search-api",
+      "jobs-api",
+      "linkedin-jobs-api",
+      "mcp-server",
+      "openapi"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-02T04:22:42Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-02T07:00:05.032Z",
+  "statut": "nouveau"
+}

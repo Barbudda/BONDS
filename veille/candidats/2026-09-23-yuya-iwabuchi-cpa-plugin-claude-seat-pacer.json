@@ -1,0 +1,34 @@
+{
+  "id": "e687031d9ec8d417cd480c4cc5048cd64a0859ee",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/yuya-iwabuchi/cpa-plugin-claude-seat-pacer",
+  "title": "yuya-iwabuchi/cpa-plugin-claude-seat-pacer",
+  "author": "yuya-iwabuchi",
+  "publishedAt": "2026-09-23T01:46:23.000Z",
+  "stars": 0,
+  "score": 1,
+  "description": "Uses up each Claude seat's weekly quota before it resets, and keeps every conversation on one seat so its prompt cache keeps working.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "anthropic",
+      "cgo",
+      "claude",
+      "claude-code",
+      "cliproxyapi",
+      "cliproxyapi-plugin",
+      "go",
+      "load-balancing",
+      "prompt-caching",
+      "rate-limiting"
+    ],
+    "language": "Go",
+    "license": "MIT",
+    "pushed_at": "2026-09-23T06:50:45Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-23T07:00:04.586Z",
+  "statut": "nouveau"
+}

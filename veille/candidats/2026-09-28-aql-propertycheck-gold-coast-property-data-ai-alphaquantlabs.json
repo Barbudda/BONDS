@@ -1,0 +1,26 @@
+{
+  "id": "d72106ac151a5443d7e2afffa1c02e75144eda12",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://agents.alphaquantlabs.ai/",
+  "title": "AQL PropertyCheck - Gold Coast property data (ai.alphaquantlabs/propertycheck)",
+  "author": "ai.alphaquantlabs",
+  "publishedAt": "2026-09-25T06:46:02.658Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Official open data for one Gold Coast address point: planning, flood, bushfire, schools, transport.",
+  "raw": {
+    "name": "ai.alphaquantlabs/propertycheck",
+    "version": "1.4.0",
+    "repository": null,
+    "websiteUrl": "https://agents.alphaquantlabs.ai/",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-25T06:46:02.658003Z"
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

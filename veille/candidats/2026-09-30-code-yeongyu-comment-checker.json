@@ -1,0 +1,30 @@
+{
+  "id": "dc316f49c853adc772aec33d13b2e75c173b48c3",
+  "source": "npm",
+  "kind": "skill",
+  "url": "https://www.npmjs.com/package/@code-yeongyu/comment-checker",
+  "title": "@code-yeongyu/comment-checker",
+  "author": "GitHub Actions",
+  "publishedAt": "2026-09-29T16:30:22.694Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Multi-language comment detection hook for Claude Code/OpenCode. Native binary powered by tree-sitter.",
+  "raw": {
+    "version": "0.8.2",
+    "repository": "https://github.com/code-yeongyu/go-claude-code-comment-checker",
+    "homepage": "https://github.com/code-yeongyu/go-claude-code-comment-checker#readme",
+    "license": "MIT",
+    "keywords": [
+      "comment-checker",
+      "tree-sitter",
+      "claude-code",
+      "opencode",
+      "hook",
+      "linter"
+    ],
+    "downloadsWeekly": 34174,
+    "keyword": "claude-code"
+  },
+  "collecteLe": "2026-09-30T08:58:31.154Z",
+  "statut": "nouveau"
+}

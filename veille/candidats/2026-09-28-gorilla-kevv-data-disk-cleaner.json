@@ -1,0 +1,30 @@
+{
+  "id": "09118721fbaa8d399c4571b984fa69a85d215bf2",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Gorilla-Kevv/data-disk-cleaner",
+  "title": "Gorilla-Kevv/data-disk-cleaner",
+  "author": "Gorilla-Kevv",
+  "publishedAt": "2026-09-28T03:40:15.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Windows data-drive (D:/E:/F:) safe cleanup agent skill: parameterized scan, build-garbage detection, VM-disk safeguarding, batch recycle-bin cleanup. Derived from kunlun-pc-cleaner.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "cleanup",
+      "data-drive",
+      "disk-cleanup",
+      "powershell",
+      "windows"
+    ],
+    "language": "PowerShell",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-09-28T06:35:13Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

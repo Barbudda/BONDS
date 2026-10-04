@@ -1,0 +1,38 @@
+{
+  "id": "c203d6a7e1f2e874ecb19cfa9e9bc7bbf2f987c9",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/BlackHole1/aswap",
+  "title": "BlackHole1/aswap",
+  "author": "BlackHole1",
+  "publishedAt": "2026-09-21T05:28:56.000Z",
+  "stars": 6,
+  "score": 2,
+  "description": "Multi-account switcher for Claude Code and Claude Desktop: claude-swap (cswap) plus a maintained patch series.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "account-management",
+      "account-switcher",
+      "anthropic",
+      "claude",
+      "claude-code",
+      "claude-desktop",
+      "claude-swap",
+      "cli",
+      "cswap",
+      "multi-account",
+      "patches",
+      "pipx",
+      "python",
+      "uv"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-22T06:45:33Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-22T07:00:03.613Z",
+  "statut": "nouveau"
+}

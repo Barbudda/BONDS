@@ -1,0 +1,35 @@
+{
+  "id": "e9555ab3d172aec761731739c92c3a251a9f57d0",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/ryanshahine/agent-temp-mail",
+  "title": "ryanshahine/agent-temp-mail",
+  "author": "ryanshahine",
+  "publishedAt": "2026-09-15T20:42:40.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "API and MCP email inboxes for AI agents, powered by Cloudflare Workers and D1.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "agentic",
+      "ai",
+      "ai-agents",
+      "api",
+      "disposable-email",
+      "email",
+      "mail",
+      "mcp",
+      "mcp-client",
+      "mcp-server",
+      "temporary-email"
+    ],
+    "language": "TypeScript",
+    "license": null,
+    "pushed_at": "2026-09-16T02:16:58Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-16T07:00:05.817Z",
+  "statut": "nouveau"
+}

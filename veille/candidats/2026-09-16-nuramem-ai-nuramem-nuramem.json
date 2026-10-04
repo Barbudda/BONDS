@@ -1,0 +1,26 @@
+{
+  "id": "6a45c7137aea2f871ad6217809de2f86f123aed2",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://nuramem.ai/",
+  "title": "Nuramem (ai.nuramem/nuramem)",
+  "author": "ai.nuramem",
+  "publishedAt": "2026-09-15T17:33:03.547Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Cross-model memory for people and teams: one memory every AI you use loads at session start.",
+  "raw": {
+    "name": "ai.nuramem/nuramem",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://nuramem.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-15T17:33:03.547314Z"
+  },
+  "collecteLe": "2026-09-16T07:00:05.817Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "6c9e920c03c6144eea70d6faa817cdb375299ead",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/4ndychu/vibe-to-spec",
+  "title": "4ndychu/vibe-to-spec",
+  "author": "4ndychu",
+  "publishedAt": "2026-09-21T09:54:45.000Z",
+  "stars": 1,
+  "score": 3,
+  "description": "Audits coding prompts against your actual repo: stale line numbers, miscounts, guesses stated as facts, risky side effects. Drafts new briefs from rough notes. Claude Code + Codex.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-coding",
+      "claude-code",
+      "claude-skills",
+      "codex-skill",
+      "developer-tools",
+      "prompt-engineering"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-09-21T10:05:12Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-22T07:00:03.613Z",
+  "statut": "nouveau"
+}

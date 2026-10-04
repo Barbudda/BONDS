@@ -1,0 +1,32 @@
+{
+  "id": "4e5714f5d65140158d6c6ed76f29087c0852c0b0",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/PatrickCOC/track-repository-progress",
+  "title": "PatrickCOC/track-repository-progress",
+  "author": "PatrickCOC",
+  "publishedAt": "2026-09-30T07:04:17.000Z",
+  "stars": 1,
+  "score": 4,
+  "description": "An evidence-based Agent Skill for tracking GitHub repository progress and updating Google Sheets.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "codex",
+      "cursor",
+      "github",
+      "google-sheets",
+      "project-tracking",
+      "repository-management"
+    ],
+    "language": null,
+    "license": null,
+    "pushed_at": "2026-09-30T07:29:18Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-30T08:58:31.154Z",
+  "statut": "nouveau"
+}

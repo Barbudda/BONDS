@@ -1,0 +1,26 @@
+{
+  "id": "8b8720bf082cfe2959a9d108fe61a35bf912614b",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/tickerscout/tickerscout-mcp",
+  "title": "ai.tickerscout/ticker-scout",
+  "author": "ai.tickerscout",
+  "publishedAt": "2026-09-15T03:37:38.748Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Agent-native SEC filing data: statements assembled, filings read and synthesized. No API key.",
+  "raw": {
+    "name": "ai.tickerscout/ticker-scout",
+    "version": "1.0.2",
+    "repository": "https://github.com/tickerscout/tickerscout-mcp",
+    "websiteUrl": "https://tickerscout.ai/mcp/",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-15T03:37:38.748743Z"
+  },
+  "collecteLe": "2026-09-16T07:00:05.817Z",
+  "statut": "nouveau"
+}

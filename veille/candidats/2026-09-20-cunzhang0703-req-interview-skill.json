@@ -1,0 +1,31 @@
+{
+  "id": "d4d13828ad6a98c160b0773fad800d2c2e3993d7",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Cunzhang0703/req-interview-skill",
+  "title": "Cunzhang0703/req-interview-skill",
+  "author": "Cunzhang0703",
+  "publishedAt": "2026-09-19T14:25:26.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "开发前需求访谈 Agent Skill：分轮问清目标、流程、边界与验收，产出需求简报与需求图示。双宿主版（WorkBuddy / OpenAI Codex），纯提示词、无依赖。",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "chinese",
+      "claude-skills",
+      "codex",
+      "prompt-engineering",
+      "requirements",
+      "workbuddy"
+    ],
+    "language": "Shell",
+    "license": "MIT",
+    "pushed_at": "2026-09-19T15:46:15Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

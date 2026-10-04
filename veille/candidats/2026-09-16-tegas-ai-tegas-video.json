@@ -1,0 +1,26 @@
+{
+  "id": "c5e7d14a31f98aa8e9beabdaa0f55b4900e54896",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/ITtegasai/tegas-mcp",
+  "title": "Tegas (ai.tegas/video)",
+  "author": "ai.tegas",
+  "publishedAt": "2026-09-15T15:08:25.653Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Write, generate and edit short AI videos with voice-over, subtitles and music.",
+  "raw": {
+    "name": "ai.tegas/video",
+    "version": "1.1.0",
+    "repository": "https://github.com/ITtegasai/tegas-mcp",
+    "websiteUrl": "https://docs.tegas.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-15T15:08:25.653331Z"
+  },
+  "collecteLe": "2026-09-16T07:00:05.817Z",
+  "statut": "nouveau"
+}

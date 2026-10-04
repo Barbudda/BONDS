@@ -1,0 +1,34 @@
+{
+  "id": "e604098319d4e339357557b6e6d862495b948722",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/luffy666code/multi-search-engine",
+  "title": "luffy666code/multi-search-engine",
+  "author": "luffy666code",
+  "publishedAt": "2026-09-17T04:07:00.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Cross-platform multi-engine web search skill for AI agents with semantic quality validation, evidence tracking and failure recovery.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agent",
+      "claude-code",
+      "codex",
+      "deepseek",
+      "gemini-cli",
+      "python",
+      "research-agent",
+      "search-engine",
+      "web-search"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-17T07:55:44Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-17T09:22:07.774Z",
+  "statut": "nouveau"
+}

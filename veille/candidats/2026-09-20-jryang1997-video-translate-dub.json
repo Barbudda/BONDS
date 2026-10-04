@@ -1,0 +1,32 @@
+{
+  "id": "87d67de48a4adb81b3ad4162f51ec3c5a84f6ed3",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/jryang1997/video-translate-dub",
+  "title": "jryang1997/video-translate-dub",
+  "author": "jryang1997",
+  "publishedAt": "2026-09-20T05:15:16.000Z",
+  "stars": 1,
+  "score": 5,
+  "description": "100% local English-to-Chinese video localization & voice-cloning dubbing pipeline & Agent Skill for Mac Apple Silicon.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "apple-silicon",
+      "claude-code",
+      "indextts",
+      "tts",
+      "video-translation",
+      "voice-cloning",
+      "whisper"
+    ],
+    "language": "Python",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-09-20T05:26:26Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

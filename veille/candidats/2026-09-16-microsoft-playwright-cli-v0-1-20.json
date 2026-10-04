@@ -1,0 +1,20 @@
+{
+  "id": "e10f0a844e82b93ca5677cf7c8436f5779ae94bb",
+  "source": "atom-feeds",
+  "kind": "cli",
+  "url": "https://github.com/microsoft/playwright-cli/releases/tag/v0.1.20",
+  "title": "microsoft/playwright-cli — v0.1.20",
+  "author": "yury-s",
+  "publishedAt": "2026-09-14T21:26:38.000Z",
+  "stars": 0,
+  "score": 7,
+  "description": "What's New 🎉 New Commands webmcp-list / webmcp-call — List and call the tools a page registers through the WebMCP API, letting the page do the work instead of driving its UI. When a page has WebMCP tools, the page status reports how many are available (#42613). WebMCP is experimental, see WebMCP in",
+  "raw": {
+    "repo": "microsoft/playwright-cli",
+    "feed": "releases",
+    "feedUrl": "https://github.com/microsoft/playwright-cli/releases.atom",
+    "entryId": "tag:github.com,2008:Repository/273562379/v0.1.20"
+  },
+  "collecteLe": "2026-09-16T07:00:05.817Z",
+  "statut": "nouveau"
+}

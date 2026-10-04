@@ -1,0 +1,42 @@
+{
+  "id": "ec46f1e517ecb71cbd622eed20fb14a35972e7d7",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/Shail2403/Claude-Developer-foundations",
+  "title": "Shail2403/Claude-Developer-foundations",
+  "author": "Shail2403",
+  "publishedAt": "2026-09-30T02:48:16.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "A complete generative AI portfolio for the Claude CCDV-F exam. Features production-ready workflows for RAG, memory persistence, managed agents, and Model Context Protocol (MCP) integrations.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "ai-tools",
+      "ai4bharat",
+      "anthropic",
+      "ccdv-f",
+      "ccdv-f-certification",
+      "ccdv-f-study-guide",
+      "claude",
+      "claude-code",
+      "embedding-models",
+      "langchain",
+      "langgraph",
+      "llm-orchestration",
+      "mcp",
+      "mcp-client",
+      "mcp-server",
+      "qdrant-vector-database",
+      "rag"
+    ],
+    "language": "Python",
+    "license": null,
+    "pushed_at": "2026-09-30T02:51:55Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-30T08:58:31.154Z",
+  "statut": "nouveau"
+}

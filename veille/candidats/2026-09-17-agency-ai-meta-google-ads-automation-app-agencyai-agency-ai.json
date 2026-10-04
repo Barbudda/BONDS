@@ -1,0 +1,26 @@
+{
+  "id": "c73784d292e29cca87869a6eab0bc66ebe621f33",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/agency-ai-dev/agency-ai-mcp",
+  "title": "Agency AI – Meta & Google Ads Automation (app.agencyai/agency-ai)",
+  "author": "app.agencyai",
+  "publishedAt": "2026-09-16T12:47:59.418Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Create, launch, and manage Meta + Google ads from Claude and ChatGPT.",
+  "raw": {
+    "name": "app.agencyai/agency-ai",
+    "version": "1.0.0",
+    "repository": "https://github.com/agency-ai-dev/agency-ai-mcp",
+    "websiteUrl": "https://agencyai.app/mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-16T12:47:59.418Z"
+  },
+  "collecteLe": "2026-09-17T09:22:07.774Z",
+  "statut": "nouveau"
+}

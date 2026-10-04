@@ -1,0 +1,33 @@
+{
+  "id": "e22c9670139001db6095595b82eb05847a015d36",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/FutureAtoms/karpathy-ladder",
+  "title": "FutureAtoms/karpathy-ladder",
+  "author": "FutureAtoms",
+  "publishedAt": "2026-10-03T20:00:14.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "The Karpathy Ladder for Claude Code: explain anything as ASD-STE100 prose, a diagram, an engineering-drawing spec sheet or a narrated 3Blue1Brown-style video.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "claude-code",
+      "claude-code-plugin",
+      "claude-skills",
+      "explainer",
+      "karpathy",
+      "llm",
+      "manim",
+      "simplified-technical-english",
+      "ste100"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-03T20:30:11Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-04T07:00:05.128Z",
+  "statut": "nouveau"
+}

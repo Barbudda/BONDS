@@ -1,0 +1,29 @@
+{
+  "id": "06577a93a25e1734cfa290bdaa1085ece6b028d7",
+  "source": "marketplaces",
+  "kind": "plugin",
+  "url": "https://github.com/forcedotcom/informatica-claude-plugins/tree/main/informatica-for-claude-platform",
+  "title": "informatica-for-claude-platform (claude-plugins-official)",
+  "author": "Informatica",
+  "publishedAt": null,
+  "stars": 0,
+  "score": 6,
+  "description": "Governed catalog discovery for Informatica Intelligent Data Management Cloud (CDGC): find tables, columns, files, glossary terms and policies across the enterprise catalog, check ownership, certification, sensitivity and applicable policy, and get safe-usage guidance grounded in catalog metadata before querying any data. Requires an Informatica IDMC tenant and the Informatica Catalog Discovery connector.",
+  "raw": {
+    "marketplace": "anthropics/claude-plugins-official",
+    "name": "informatica-for-claude-platform",
+    "category": "database",
+    "version": null,
+    "homepage": "https://github.com/forcedotcom/informatica-claude-plugins/tree/main/informatica-for-claude-platform",
+    "keywords": [],
+    "source": {
+      "source": "git-subdir",
+      "url": "https://github.com/forcedotcom/informatica-claude-plugins.git",
+      "path": "informatica-for-claude-platform",
+      "ref": "main",
+      "sha": "554d02e0f7f2adafeaeeedbde04435b7bd310a47"
+    }
+  },
+  "collecteLe": "2026-09-16T07:00:05.817Z",
+  "statut": "nouveau"
+}

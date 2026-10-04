@@ -1,0 +1,32 @@
+{
+  "id": "bafbdc6c2350e0a7914f2372bc6e9e6d589a01fa",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/xnjiang/qumg-mcp",
+  "title": "xnjiang/qumg-mcp",
+  "author": "xnjiang",
+  "publishedAt": "2026-09-27T08:29:48.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "MCP server for Qumge — an app store for agents: find and call paid apps, install curated skills, list LLMs. Hosted at qumge.com/mcp, no install.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "claude",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "qumge",
+      "remote-mcp"
+    ],
+    "language": "Shell",
+    "license": "MIT",
+    "pushed_at": "2026-09-28T05:16:18Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "0a946900473e2aa7fcbe4e51007054f203551b3c",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/eddyflores100-lang/marketnow-mcp",
+  "title": "eddyflores100-lang/marketnow-mcp",
+  "author": "eddyflores100-lang",
+  "publishedAt": "2026-09-20T03:05:59.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Free trust layer for AI agents using MCP: verify credentials (8 formats), scam-check domains, fingerprint tools. Remote endpoint: https://www.marketnow.site/api/mcp — 100% free, no API keys, no signup.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "agent-trust",
+      "agent-trust-card",
+      "ai-agents",
+      "atc",
+      "claude",
+      "cline",
+      "cursor",
+      "free",
+      "gemini-cli-extension",
+      "llm-security",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "scam-detection",
+      "trust"
+    ],
+    "language": null,
+    "license": "NOASSERTION",
+    "pushed_at": "2026-09-20T04:37:55Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

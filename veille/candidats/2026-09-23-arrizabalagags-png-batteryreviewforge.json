@@ -1,0 +1,32 @@
+{
+  "id": "b285ed947906575c90aff72c1b0b17d6986b5ba8",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/arrizabalagags-png/BatteryReviewForge",
+  "title": "arrizabalagags-png/BatteryReviewForge",
+  "author": "arrizabalagags-png",
+  "publishedAt": "2026-09-23T04:53:44.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "An evidence-first Codex skill suite for battery review articles, from topic to reviewer response.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "battery",
+      "battery-research",
+      "codex-skills",
+      "electrochemistry",
+      "research-workflow",
+      "review-article",
+      "scientific-writing"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-23T05:39:56Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-23T07:00:04.586Z",
+  "statut": "nouveau"
+}

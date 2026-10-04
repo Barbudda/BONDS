@@ -1,0 +1,26 @@
+{
+  "id": "685c8446f72b0c04a0161e517f092164d2d192dc",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/freejev/skills",
+  "title": "freejev/skills",
+  "author": "freejev",
+  "publishedAt": "2026-09-22T02:46:42.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent skill for FreeJEV: structured text classification, probabilistic decisions, and rubric scoring.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "text-classification"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-09-22T05:27:00Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-22T07:00:03.613Z",
+  "statut": "nouveau"
+}

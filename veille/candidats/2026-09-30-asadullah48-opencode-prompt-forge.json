@@ -1,0 +1,32 @@
+{
+  "id": "376b79ff18b1f2136e9305c6bec231f45dd7f98e",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/asadullah48/opencode-prompt-forge",
+  "title": "asadullah48/opencode-prompt-forge",
+  "author": "asadullah48",
+  "publishedAt": "2026-09-30T05:00:00.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Turn rough coding ideas into scoped, verifiable OpenCode prompts. A provider-neutral skill with three slash commands, an installer, and evaluation cases.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "coding-agent",
+      "developer-tools",
+      "llm",
+      "opencode",
+      "prompt-engineering",
+      "slash-commands"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-30T05:57:02Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-30T08:58:31.154Z",
+  "statut": "nouveau"
+}

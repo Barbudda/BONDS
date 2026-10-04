@@ -1,0 +1,31 @@
+{
+  "id": "e1666f11cdcfac716a1acb333b4953bd4593c640",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Aboudjem/contextify",
+  "title": "Aboudjem/contextify",
+  "author": "Aboudjem",
+  "publishedAt": "2026-09-17T08:16:47.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Tell every coding agent how your repo works. Then prove it is still true.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "agents-md",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-md",
+      "context-engineering",
+      "developer-tools"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-17T09:21:47Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-17T09:22:07.774Z",
+  "statut": "nouveau"
+}

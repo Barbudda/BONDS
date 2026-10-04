@@ -1,0 +1,33 @@
+{
+  "id": "3ce0d86f11e7c16233b6110903940c8b748e69ad",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/awslew/codex-job-orchestrator",
+  "title": "awslew/codex-job-orchestrator",
+  "author": "awslew",
+  "publishedAt": "2026-09-23T00:16:49.000Z",
+  "stars": 1,
+  "score": 4,
+  "description": "Codex-led async MCP job orchestrator: your Codex session dispatches long-running jobs to Claude Code, Codex subagents or DeepSeek Harness, then waits event-driven. Codex 主导的本地异步 MCP 任务编排器：主会话派活给 Claude Code / Codex 子代理 / DeepSeek Harness，事件驱动等待，作业可断线恢复。",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "automation",
+      "claude-code",
+      "codex",
+      "job-queue",
+      "mcp",
+      "mcp-server",
+      "orchestrator",
+      "task-orchestrator",
+      "windows"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-23T05:18:49Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-23T07:00:04.586Z",
+  "statut": "nouveau"
+}

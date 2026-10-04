@@ -1,0 +1,33 @@
+{
+  "id": "ebbe2d22976764c913c37934a1195098d5cb6708",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Netthip/riabroi-ratchakan-typeset",
+  "title": "Netthip/riabroi-ratchakan-typeset",
+  "author": "Netthip",
+  "publishedAt": "2026-09-21T07:14:16.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "ตัดคำและจัดตัวหนังสือเอกสารราชการไทยให้เรียบร้อย · Thai government document typesetting skill for AI assistants — word-boundary line breaks, flush right edge, correct Thai fonts in .docx",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "claude-skills",
+      "docx",
+      "pythainlp",
+      "python-docx",
+      "thai",
+      "thai-language",
+      "thai-language-pack",
+      "typesetting",
+      "word-segmentation"
+    ],
+    "language": "Python",
+    "license": null,
+    "pushed_at": "2026-09-22T06:31:40Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-22T07:00:03.613Z",
+  "statut": "nouveau"
+}

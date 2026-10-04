@@ -1,0 +1,30 @@
+{
+  "id": "6b19fff11d1825d5329b0851376f4318ad24fae8",
+  "source": "npm",
+  "kind": "skill",
+  "url": "https://www.npmjs.com/package/humanizer-ru",
+  "title": "humanizer-ru",
+  "author": "GitHub Actions",
+  "publishedAt": "2026-09-29T23:37:07.281Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Agent skill for DeepSeek Harness: rewrites Russian text to remove 67 markers of AI generation (bureaucratese, calques, ChatGPT fingerprints), with a corpus-calibrated scanner, audit mode and author-voice calibration.",
+  "raw": {
+    "version": "3.31.3",
+    "repository": "https://github.com/ilyautov/humanizer-ru",
+    "homepage": "https://humanizer-ru.aifrontier.tech/",
+    "license": "MIT",
+    "keywords": [
+      "dsh-bundle",
+      "dsh-plugin",
+      "agent-skill",
+      "russian",
+      "humanizer",
+      "ai-text"
+    ],
+    "downloadsWeekly": 869,
+    "keyword": "agent-skill"
+  },
+  "collecteLe": "2026-09-30T08:58:31.154Z",
+  "statut": "nouveau"
+}

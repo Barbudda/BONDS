@@ -1,0 +1,30 @@
+{
+  "id": "0ca0b30873ce18fea68bf90262d011febed14767",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/wei-er582/adaptive-task-router",
+  "title": "wei-er582/adaptive-task-router",
+  "author": "wei-er582",
+  "publishedAt": "2026-09-23T00:08:39.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Codex 原生多模型任务调度插件：对话内持续启用、按需递归委派与证据验收。",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "codex",
+      "codex-plugin",
+      "mit-license",
+      "multi-agent",
+      "task-routing"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-23T00:14:08Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-23T07:00:04.586Z",
+  "statut": "nouveau"
+}

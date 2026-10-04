@@ -1,0 +1,26 @@
+{
+  "id": "b0f81e4ec6c02626d26f7596f1f534ea7d7bb525",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://www.go-rocket.ai/mcp-setup",
+  "title": "Go Rocket (ai.go-rocket/go-rocket)",
+  "author": "ai.go-rocket",
+  "publishedAt": "2026-09-28T10:08:44.168Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Turn a website URL into a 9:16 AI UGC video ad: see a sample, or create finished videos.",
+  "raw": {
+    "name": "ai.go-rocket/go-rocket",
+    "version": "2.0.0",
+    "repository": null,
+    "websiteUrl": "https://www.go-rocket.ai/mcp-setup/",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-28T10:08:44.168659Z"
+  },
+  "collecteLe": "2026-09-29T07:31:02.834Z",
+  "statut": "nouveau"
+}

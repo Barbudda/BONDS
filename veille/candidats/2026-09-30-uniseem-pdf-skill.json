@@ -1,0 +1,33 @@
+{
+  "id": "ce40953a3bd90724a92acba8d1b210c8b7c1017f",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Uniseem/pdf-skill",
+  "title": "Uniseem/pdf-skill",
+  "author": "Uniseem",
+  "publishedAt": "2026-09-30T08:05:46.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent skill: ingest any document into a flat git Markdown library (MinerU + LLM), BM25 search, and layout-preserving PDF translation (retain-pdf).",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "bm25",
+      "claude-code",
+      "llm",
+      "markdown",
+      "mineru",
+      "pdf",
+      "pdf-translation",
+      "rag"
+    ],
+    "language": "Python",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-09-30T08:08:51Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-30T08:58:31.154Z",
+  "statut": "nouveau"
+}

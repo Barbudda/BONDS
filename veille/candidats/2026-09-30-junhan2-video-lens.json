@@ -1,0 +1,31 @@
+{
+  "id": "d92fafbff8722a0a81e4889fc80c192645f52d8e",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Junhan2/video-lens",
+  "title": "Junhan2/video-lens",
+  "author": "Junhan2",
+  "publishedAt": "2026-09-30T05:15:28.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "영상을 눈대중으로 보지 않고 재는 Claude Code 스킬. UI 애니메이션 타이밍을 CSS로, 강의 영상의 장면·글자·음성을 시각과 함께. 모든 처리는 로컬(macOS).",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "animation",
+      "claude-code",
+      "claude-skills",
+      "css",
+      "korean",
+      "macos",
+      "video-analysis"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-30T06:43:56Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-30T08:58:31.154Z",
+  "statut": "nouveau"
+}

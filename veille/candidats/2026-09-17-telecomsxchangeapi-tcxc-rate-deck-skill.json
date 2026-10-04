@@ -1,0 +1,31 @@
+{
+  "id": "e9448949bc20e0635aac34e1ab6f7e23644c5954",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/TelecomsXChangeAPi/tcxc-rate-deck-skill",
+  "title": "TelecomsXChangeAPi/tcxc-rate-deck-skill",
+  "author": "TelecomsXChangeAPi",
+  "publishedAt": "2026-09-17T07:30:11.000Z",
+  "stars": 1,
+  "score": 4,
+  "description": "Claude skill that converts carrier voice rate decks into TelecomsXchange (TCXC) rate upload CSVs",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "claude",
+      "claude-skills",
+      "rate-deck",
+      "tcxc",
+      "telecom",
+      "voip"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-17T07:38:57Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-17T09:22:07.774Z",
+  "statut": "nouveau"
+}

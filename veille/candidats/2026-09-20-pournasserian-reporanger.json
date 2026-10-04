@@ -1,0 +1,40 @@
+{
+  "id": "a1a278df5cf070da20e32d69ff956ff6a4345a97",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/pournasserian/reporanger",
+  "title": "pournasserian/reporanger",
+  "author": "pournasserian",
+  "publishedAt": "2026-09-19T00:01:27.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "A fact base and lenses for any codebase. Zero-LLM-cost indexing, MCP server for coding agents, BYOK.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "code-analysis",
+      "code-review",
+      "codebase-indexing",
+      "developer-tools",
+      "documentation-generator",
+      "dotnet",
+      "graphrag",
+      "llm",
+      "mcp",
+      "mcp-server",
+      "python",
+      "security-audit",
+      "sqlite",
+      "static-analysis",
+      "typescript"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-09-19T21:19:34Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

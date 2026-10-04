@@ -1,0 +1,27 @@
+{
+  "id": "061bc0c13d49dd9b8e187867d7fdd5138586b499",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/culfin/claude-skills-public",
+  "title": "culfin/claude-skills-public",
+  "author": "culfin",
+  "publishedAt": "2026-09-27T11:49:31.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Claude Code Skills: Phasen-Orchestrator mit Quality Gate (/dev), Abhängigkeits-Management (/deps), Bug-Analyse in sieben Linsen",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "claude-code",
+      "claude-skills",
+      "developer-tools"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-27T21:34:25Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

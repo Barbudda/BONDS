@@ -1,0 +1,26 @@
+{
+  "id": "a8f0d7ce6d0dcb8ce8e6b6e95dc917386dbe2013",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://docs.athaus.ai/en/mcp",
+  "title": "Athaus Immobiliensuche (ai.athaus/immobiliensuche)",
+  "author": "ai.athaus",
+  "publishedAt": "2026-10-03T18:34:25.439Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Find a home in Germany: search athaus listings, save searches, send enquiries and book viewings.",
+  "raw": {
+    "name": "ai.athaus/immobiliensuche",
+    "version": "2026.10.1",
+    "repository": null,
+    "websiteUrl": "https://docs.athaus.ai/en/mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-03T18:34:25.43964Z"
+  },
+  "collecteLe": "2026-10-04T07:00:05.128Z",
+  "statut": "nouveau"
+}

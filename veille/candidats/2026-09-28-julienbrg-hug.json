@@ -1,0 +1,32 @@
+{
+  "id": "4bb83911f650561c49181e63bd3268e379ca7b73",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/julienbrg/hug",
+  "title": "julienbrg/hug",
+  "author": "julienbrg",
+  "publishedAt": "2026-09-25T15:06:30.000Z",
+  "stars": 1,
+  "score": 2,
+  "description": "Human-Gated Flow",
+  "raw": {
+    "topic": "claude-code-skills",
+    "topics": [
+      "agentic-coding",
+      "ai-agents",
+      "claude-code-skills",
+      "code-review",
+      "git-workflow",
+      "github-flow",
+      "human-in-the-loop",
+      "specification"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-27T21:02:25Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

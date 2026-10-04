@@ -1,0 +1,34 @@
+{
+  "id": "78c841aff5cdfea5fd1f05a5a5c47b178d96d170",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/yaheng100/idea-worktree-sync",
+  "title": "yaheng100/idea-worktree-sync",
+  "author": "yaheng100",
+  "publishedAt": "2026-09-22T04:25:15.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "同步 IDEA / Maven 项目设置与 Agent 会话记录到新的 Git worktree —— 面向 AI Agent 并行 vibe coding 的配置同步 IDEA 插件",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "ai-agent",
+      "claude-code",
+      "developer-tools",
+      "git-worktree",
+      "ide-plugin",
+      "intellij-idea",
+      "intellij-plugin",
+      "maven",
+      "productivity",
+      "worktree"
+    ],
+    "language": "Java",
+    "license": "MIT",
+    "pushed_at": "2026-09-22T06:19:56Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-22T07:00:03.613Z",
+  "statut": "nouveau"
+}

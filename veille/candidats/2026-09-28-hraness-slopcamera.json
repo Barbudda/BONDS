@@ -1,0 +1,42 @@
+{
+  "id": "615ddd2c32f817a75952a27e849a4a3659127172",
+  "source": "npm",
+  "kind": "skill",
+  "url": "https://www.npmjs.com/package/@hraness/slopcamera",
+  "title": "@hraness/slopcamera",
+  "author": "GitHub Actions",
+  "publishedAt": "2026-09-27T07:30:59.906Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Slopcamera lets your coding agent make images, diagrams, animation, 3D scenes, and video from source files it can keep revising.",
+  "raw": {
+    "version": "3.6.0",
+    "repository": "https://github.com/hraness/slopcamera",
+    "homepage": "https://slopcamera.com/",
+    "license": "MIT",
+    "keywords": [
+      "ai-media-generation",
+      "ai-video-generation",
+      "video-generation",
+      "video-editing",
+      "image-generation",
+      "motion-graphics",
+      "captions",
+      "speech-generation",
+      "transcription",
+      "diagrams",
+      "creative-coding",
+      "coding-agents",
+      "agent-skill",
+      "mcp-server",
+      "cli",
+      "typescript",
+      "bun",
+      "local-first"
+    ],
+    "downloadsWeekly": 1346,
+    "keyword": "agent-skill"
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

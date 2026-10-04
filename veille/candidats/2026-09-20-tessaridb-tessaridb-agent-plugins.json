@@ -1,0 +1,28 @@
+{
+  "id": "e64f41d75db17eb96ca3fa5e68b4c124cac22149",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/tessaridb/tessaridb-agent-plugins",
+  "title": "tessaridb/tessaridb-agent-plugins",
+  "author": "tessaridb",
+  "publishedAt": "2026-09-18T10:22:08.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Plugins that let an agent work with TessariDB. A marketplace index: each entry points at the repository where that plugin lives.",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "agent-memory",
+      "claude-code",
+      "claude-plugin",
+      "tessaridb"
+    ],
+    "language": null,
+    "license": null,
+    "pushed_at": "2026-09-18T10:43:43Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

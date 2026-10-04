@@ -1,0 +1,27 @@
+{
+  "id": "51917dab464c4ee59e2ce130b2f8acdc0b457fd1",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/tomtommyyuan/automated-sde-skill",
+  "title": "tomtommyyuan/automated-sde-skill",
+  "author": "tomtommyyuan",
+  "publishedAt": "2026-09-16T01:37:20.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Claude Code skills for the SDE loop — plan, review, PR, resolve — automated end to end: they commit, push, open PRs and answer review threads without stopping to ask, while keeping senior-engineer guardrails.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "claude-code",
+      "claude-code-skills",
+      "claude-skills"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-09-16T01:38:33Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-16T07:00:05.817Z",
+  "statut": "nouveau"
+}

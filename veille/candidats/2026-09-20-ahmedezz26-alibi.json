@@ -1,0 +1,34 @@
+{
+  "id": "e8d5bb4e3fd14a34ddbf7194325e8a1b1b9e89ec",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/ahmedezz26/alibi",
+  "title": "ahmedezz26/alibi",
+  "author": "ahmedezz26",
+  "publishedAt": "2026-09-19T22:50:01.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "We check whether your agent has an alibi for what it did.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "agent-tracing",
+      "ai-agents",
+      "claude-code",
+      "debugging",
+      "llm",
+      "mcp",
+      "mcp-server",
+      "observability",
+      "root-cause-analysis",
+      "typesafe"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-19T23:44:44Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "c059cdfa3865b1f7373387bbee8904c7a9e6066a",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/poiuyjie/jev_project_context",
+  "title": "poiuyjie/jev_project_context",
+  "author": "poiuyjie",
+  "publishedAt": "2026-09-22T02:52:26.000Z",
+  "stars": 9,
+  "score": 5,
+  "description": "Evidence-first long-term experiment memory skill for AI coding agents, with optional Jev decision-model layers",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "claude-code",
+      "claude-skills",
+      "evidence",
+      "experiment-tracking",
+      "jev",
+      "jev-ai",
+      "jev-api",
+      "llm",
+      "research",
+      "skills",
+      "typesafe"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-22T04:45:20Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-22T07:00:03.613Z",
+  "statut": "nouveau"
+}

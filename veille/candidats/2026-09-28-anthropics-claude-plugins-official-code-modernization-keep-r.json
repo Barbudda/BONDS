@@ -1,0 +1,20 @@
+{
+  "id": "91aac9b5ade85cee757012affb165cc368e684d6",
+  "source": "atom-feeds",
+  "kind": "plugin",
+  "url": "https://github.com/anthropics/claude-plugins-official/commit/9b4b9865f5e6a07ced1f436972dc76d2c4022749",
+  "title": "anthropics/claude-plugins-official — code-modernization: keep rule extraction proportional to the code",
+  "author": "morganl-ant",
+  "publishedAt": "2026-09-25T03:52:33.000Z",
+  "stars": 0,
+  "score": 7,
+  "description": "code-modernization: keep rule extraction proportional to the code On a roughly thousand-line C utility the whole-estate extraction ran four rounds, spawned 223 agents and returned 141 rules (31 of them P0), because a model can always find one more micro-behavior in a small program and the loop only",
+  "raw": {
+    "repo": "anthropics/claude-plugins-official",
+    "feed": "commits",
+    "feedUrl": "https://github.com/anthropics/claude-plugins-official/commits.atom",
+    "entryId": "tag:github.com,2008:Grit::Commit/9b4b9865f5e6a07ced1f436972dc76d2c4022749"
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

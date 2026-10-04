@@ -1,0 +1,37 @@
+{
+  "id": "09f0ea1ebffbba0aa7763651a0634e0480593041",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/dbhq-uk/headwork-skill",
+  "title": "dbhq-uk/headwork-skill",
+  "author": "dbhq-uk",
+  "publishedAt": "2026-09-18T14:17:46.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Think a decision through, one question at a time. Explains the decision in plain English, then asks a single question whose options each carry their justification and a named recommendation - and never a question it could have answered by looking. A free tool by DBHQ.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "agent-tooling",
+      "ai-agents",
+      "claude-code",
+      "claude-skills",
+      "codex",
+      "decision-making",
+      "decision-support",
+      "developer-tools",
+      "productivity",
+      "prompt-engineering",
+      "skills",
+      "unblock"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-19T07:55:05Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

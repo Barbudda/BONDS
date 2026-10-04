@@ -1,0 +1,26 @@
+{
+  "id": "fc33b49ea9eafb787a3008f048078f504f53253b",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://blipsmith.ai/",
+  "title": "Blipsmith Sound Effects (ai.blipsmith/sound-effects)",
+  "author": "ai.blipsmith",
+  "publishedAt": "2026-10-01T10:00:43.584Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Game sound effects from a text prompt: game-ready WAVs with seamless loops and variations.",
+  "raw": {
+    "name": "ai.blipsmith/sound-effects",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://blipsmith.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-01T10:00:43.584444Z"
+  },
+  "collecteLe": "2026-10-02T07:00:05.032Z",
+  "statut": "nouveau"
+}

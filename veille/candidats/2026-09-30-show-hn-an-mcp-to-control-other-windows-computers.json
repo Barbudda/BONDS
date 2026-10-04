@@ -1,0 +1,21 @@
+{
+  "id": "96d60c52ca3c1791e3d1a34e14e0abae28fe7073",
+  "source": "hn",
+  "kind": "inconnu",
+  "url": "https://github.com/boxerbk/phaze-mcp-api-helpdesk-example/blob/main/README.md",
+  "title": "Show HN: An MCP to control other Windows computers",
+  "author": "boxerbk",
+  "publishedAt": "2026-09-29T15:30:14.000Z",
+  "stars": 1,
+  "score": 3,
+  "description": "This an MCP for agents to connect to Windows computers headlessly. For this example repo, Claude is handling IT support tickets while I'm still working on my computer. It then requests my help with a ticket when it's stuck, and I connect right to that computer with Claude. You could also use this as",
+  "raw": {
+    "objectID": "49895028",
+    "hnUrl": "https://news.ycombinator.com/item?id=49895028",
+    "points": 1,
+    "num_comments": 0,
+    "query": "claude skill"
+  },
+  "collecteLe": "2026-09-30T08:58:31.154Z",
+  "statut": "nouveau"
+}

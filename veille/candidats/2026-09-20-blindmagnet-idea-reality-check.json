@@ -1,0 +1,32 @@
+{
+  "id": "91dd50a364422e763484d09ffe20916a3c851af7",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/blindmagnet/idea-reality-check",
+  "title": "blindmagnet/idea-reality-check",
+  "author": "blindmagnet",
+  "publishedAt": "2026-09-19T23:17:56.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "A Claude Skill that audits your idea instead of applauding it",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "ai-agents",
+      "anthropic",
+      "claude",
+      "claude-skills",
+      "idea-validation",
+      "market-research",
+      "startup-validation",
+      "unit-economics"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-19T23:34:08Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

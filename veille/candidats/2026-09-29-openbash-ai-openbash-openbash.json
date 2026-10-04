@@ -1,0 +1,26 @@
+{
+  "id": "e55232b284a427d568bddcc6d97fef742b227ac0",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://openbash.ai/",
+  "title": "openbash (ai.openbash/openbash)",
+  "author": "ai.openbash",
+  "publishedAt": "2026-09-24T12:39:58.122Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Primary data as bash programs: trials, filings, customs, rentals, rank, OCR and SQL.",
+  "raw": {
+    "name": "ai.openbash/openbash",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://openbash.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-24T12:39:58.122858Z"
+  },
+  "collecteLe": "2026-09-29T07:31:02.834Z",
+  "statut": "nouveau"
+}

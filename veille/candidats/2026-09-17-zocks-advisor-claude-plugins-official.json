@@ -1,0 +1,27 @@
+{
+  "id": "d4cb5759dd906eec6a1bfb0bffd0c1249a53b286",
+  "source": "marketplaces",
+  "kind": "plugin",
+  "url": "https://github.com/zocks-communications/zocks-agent-plugins",
+  "title": "zocks-advisor (claude-plugins-official)",
+  "author": "Zocks",
+  "publishedAt": null,
+  "stars": 0,
+  "score": 7,
+  "description": "Seven skills for financial advisors built on Zocks meeting intelligence: client behavioral profiles, attrition-risk ranking, held-away asset radar, client journey dossiers, household review packs, next-best-action analysis and a tax opportunity scan. Requires the Zocks connector and a Zocks account.",
+  "raw": {
+    "marketplace": "anthropics/claude-plugins-official",
+    "name": "zocks-advisor",
+    "category": "productivity",
+    "version": null,
+    "homepage": "https://github.com/zocks-communications/zocks-agent-plugins",
+    "keywords": [],
+    "source": {
+      "source": "url",
+      "url": "https://github.com/zocks-communications/zocks-agent-plugins.git",
+      "sha": "a3e445c139665055c2f22f25c9a9f8721a7c6355"
+    }
+  },
+  "collecteLe": "2026-09-17T09:22:07.774Z",
+  "statut": "nouveau"
+}

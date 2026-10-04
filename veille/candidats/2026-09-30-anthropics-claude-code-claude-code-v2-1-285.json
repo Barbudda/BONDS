@@ -1,0 +1,20 @@
+{
+  "id": "d906990043d7e318f3e25cd2c59c024b42e81a37",
+  "source": "atom-feeds",
+  "kind": "cli",
+  "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.285",
+  "title": "anthropics/claude-code — Claude Code v2.1.285",
+  "author": null,
+  "publishedAt": "2026-09-29T19:27:09.000Z",
+  "stars": 0,
+  "score": 8,
+  "description": "• Added CLAUDE_CODE_DISABLE_WEB_FETCH environment variable to turn off the WebFetch tool • Added claude --desktop to open the Claude desktop app on the current directory, or on a session with --continue / --resume <id> • Added claude plugin configure <plugin> to show a plugin's options and which are",
+  "raw": {
+    "repo": "anthropics/claude-code",
+    "feed": "changelog",
+    "feedUrl": "https://raw.githubusercontent.com/anthropics/claude-code/main/feed.xml",
+    "entryId": "https://github.com/anthropics/claude-code/releases/tag/v2.1.285"
+  },
+  "collecteLe": "2026-09-30T08:58:31.154Z",
+  "statut": "nouveau"
+}

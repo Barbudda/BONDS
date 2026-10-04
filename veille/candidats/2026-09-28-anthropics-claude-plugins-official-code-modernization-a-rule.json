@@ -1,0 +1,20 @@
+{
+  "id": "791d83a7a4c772a0f5919658307dbb5cef726a7c",
+  "source": "atom-feeds",
+  "kind": "plugin",
+  "url": "https://github.com/anthropics/claude-plugins-official/commit/d49ccb3844876e35262a32f145b7b717646da733",
+  "title": "anthropics/claude-plugins-official — code-modernization: a rule is tested only if a test that ran backs it",
+  "author": "morganl-ant",
+  "publishedAt": "2026-09-25T18:28:44.000Z",
+  "stars": 0,
+  "score": 6,
+  "description": "code-modernization: a rule is tested only if a test that ran backs it A rule named only by a skipped or pending test no longer counts as covered. It is listed as \"named, not run\" and fails the rules check. A test-only folder is listed as tooling and gets no verdict. The verify command tries malform",
+  "raw": {
+    "repo": "anthropics/claude-plugins-official",
+    "feed": "commits",
+    "feedUrl": "https://github.com/anthropics/claude-plugins-official/commits.atom",
+    "entryId": "tag:github.com,2008:Grit::Commit/d49ccb3844876e35262a32f145b7b717646da733"
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

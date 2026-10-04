@@ -1,0 +1,20 @@
+{
+  "id": "00e36c8cef2e376042adcc070fe7b8c1e65ce49f",
+  "source": "atom-feeds",
+  "kind": "cli",
+  "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.284",
+  "title": "anthropics/claude-code — Claude Code v2.1.284",
+  "author": null,
+  "publishedAt": "2026-09-28T18:01:46.000Z",
+  "stars": 0,
+  "score": 7,
+  "description": "• Added Claude Sonnet 5.5 (claude-sonnet-5-5), now the default Sonnet model on the Anthropic API — 1M context, $2/$10 per Mtok with $0.20/Mtok cache reads • Added a \"Yes, but ask again next time\" answer to auto mode's prompt before a read outside the working directories, so you can allow that one re",
+  "raw": {
+    "repo": "anthropics/claude-code",
+    "feed": "changelog",
+    "feedUrl": "https://raw.githubusercontent.com/anthropics/claude-code/main/feed.xml",
+    "entryId": "https://github.com/anthropics/claude-code/releases/tag/v2.1.284"
+  },
+  "collecteLe": "2026-09-29T07:31:02.834Z",
+  "statut": "nouveau"
+}

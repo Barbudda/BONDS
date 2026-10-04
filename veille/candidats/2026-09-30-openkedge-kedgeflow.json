@@ -1,0 +1,33 @@
+{
+  "id": "786969f90f9dcd8abfce7b790d9c2b92e4aa5b27",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/openkedge/kedgeflow",
+  "title": "openkedge/kedgeflow",
+  "author": "openkedge",
+  "publishedAt": "2026-09-30T07:16:45.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "KedgeFlow is an open protocol and reference implementation for separating the control plane from the data plane in AI agent systems.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "agent-infrastructure",
+      "agentic-ai",
+      "ai-agents",
+      "control-plane",
+      "distributed-systems",
+      "mcp",
+      "mcp-server",
+      "openkedge",
+      "policy-engine"
+    ],
+    "language": "Python",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-09-30T07:47:46Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-30T08:58:31.154Z",
+  "statut": "nouveau"
+}

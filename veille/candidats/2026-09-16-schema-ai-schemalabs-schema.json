@@ -1,0 +1,26 @@
+{
+  "id": "c38036a93f0fb9786ed9666d64032be5591b23cb",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://docs.schemalabs.ai/mcp",
+  "title": "Schema (ai.schemalabs/schema)",
+  "author": "ai.schemalabs",
+  "publishedAt": "2026-09-14T10:02:07.980Z",
+  "stars": 0,
+  "score": 2,
+  "description": "The AI that understands raw data: Schema over your tables and databases, as MCP tools.",
+  "raw": {
+    "name": "ai.schemalabs/schema",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://docs.schemalabs.ai/mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-14T10:02:07.980897Z"
+  },
+  "collecteLe": "2026-09-16T07:00:05.817Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "8334b283b3f7d69ed6792b90ea7def8a32cca6cd",
+  "source": "atom-feeds",
+  "kind": "plugin",
+  "url": "https://github.com/anthropics/claude-plugins-official/commit/363af43603ecdb1bdbed7303764b6daeeec7c37f",
+  "title": "anthropics/claude-plugins-official — code-modernization: version 1.0.0, usage counts and a README results …",
+  "author": "morganl-ant",
+  "publishedAt": "2026-09-25T18:29:00.000Z",
+  "stars": 0,
+  "score": 7,
+  "description": "code-modernization: version 1.0.0, usage counts and a README results table The plugin now has a version and a changelog. Two hooks record whole-number usage counts (which command ran, how far a system got, how many rules and proofs) through the CLI's own telemetry: counts from 100 up are rounded, n",
+  "raw": {
+    "repo": "anthropics/claude-plugins-official",
+    "feed": "commits",
+    "feedUrl": "https://github.com/anthropics/claude-plugins-official/commits.atom",
+    "entryId": "tag:github.com,2008:Grit::Commit/363af43603ecdb1bdbed7303764b6daeeec7c37f"
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

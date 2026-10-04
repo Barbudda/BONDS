@@ -1,0 +1,35 @@
+{
+  "id": "ebc4188c8149ffaeaa22c15150cea8302e9fd989",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/lsportsltd/arena360-agent-connectors",
+  "title": "lsportsltd/arena360-agent-connectors",
+  "author": "lsportsltd",
+  "publishedAt": "2026-09-27T06:51:03.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Run your whole ARENA360 account in plain language. Manage TRADE ordering and configuration, DEFEND risk controls, ENGAGE content and Coverage Hub, and benchmark coverage, uptime and margin with BOOST. Every change is shown and approved before it is applied. Bundles the hosted LSports ARENA360 MCP server and skills for operator workflows.",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "agent-skills",
+      "arena360",
+      "claude-plugin",
+      "codex-plugin",
+      "cursor-plugin",
+      "lsports",
+      "mcp",
+      "model-context-protocol",
+      "remote-mcp",
+      "remote-mcp-server",
+      "sportsbook"
+    ],
+    "language": "JavaScript",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-09-27T09:57:11Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

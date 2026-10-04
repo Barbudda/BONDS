@@ -1,0 +1,30 @@
+{
+  "id": "433d09899a75758312a370679fe514fe8986e632",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/nagisanzenin/modal-skill",
+  "title": "nagisanzenin/modal-skill",
+  "author": "nagisanzenin",
+  "publishedAt": "2026-09-30T07:30:34.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Modal Skill: field-tested playbook that teaches coding agents to run GPU jobs on Modal detached, bounded and on budget. One skill, native installs on Claude Code, Codex, Antigravity, Pi, Hermes, ZCode, OpenClaw.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "codex",
+      "gpu",
+      "mlops",
+      "modal"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-30T07:30:43Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-30T08:58:31.154Z",
+  "statut": "nouveau"
+}

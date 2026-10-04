@@ -1,0 +1,21 @@
+{
+  "id": "0a8776a84021079da062f2d947965e801cf10457",
+  "source": "hn",
+  "kind": "inconnu",
+  "url": "https://github.com/ceruleane/gpusched",
+  "title": "Show HN: A Simple GPU Job Scheduler",
+  "author": "mothproof",
+  "publishedAt": "2026-09-27T08:08:41.000Z",
+  "stars": 2,
+  "score": -2,
+  "description": "Hi guys, A few months ago, I've been training several simple models as a side hobby. I tried training N models at once on a single GPU, but OOM spikes kept crashing my runs. So I built my own simple way to manage this kind of training. At the time, I also wanted to make some sort of interface that A",
+  "raw": {
+    "objectID": "49864439",
+    "hnUrl": "https://news.ycombinator.com/item?id=49864439",
+    "points": 2,
+    "num_comments": 0,
+    "query": "claude code"
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

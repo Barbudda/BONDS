@@ -1,0 +1,26 @@
+{
+  "id": "6b88f2734eb6cfb50749621aaff446a23af90c30",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://apatero.ai/mcp",
+  "title": "Apatero Studio (ai.apatero/studio)",
+  "author": "ai.apatero",
+  "publishedAt": "2026-09-16T11:53:14.175Z",
+  "stars": 0,
+  "score": 3,
+  "description": "AI image and video generation, talking avatars, consistent characters and photo packs from Claude.",
+  "raw": {
+    "name": "ai.apatero/studio",
+    "version": "0.2.0",
+    "repository": null,
+    "websiteUrl": "https://apatero.ai/mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-16T11:53:14.175458Z"
+  },
+  "collecteLe": "2026-09-17T09:22:07.774Z",
+  "statut": "nouveau"
+}

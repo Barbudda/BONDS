@@ -1,0 +1,41 @@
+{
+  "id": "e391cd83a69c78eb9b19f2b8480ad2604ae7e640",
+  "source": "npm",
+  "kind": "mcp",
+  "url": "https://www.npmjs.com/package/@pome-sh/cli",
+  "title": "@pome-sh/cli",
+  "author": "GitHub Actions",
+  "publishedAt": "2026-09-16T19:53:14.623Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Test mode for your integrations, built for the way agents build. Local, stateful twins of GitHub, Slack, Stripe, Gmail and Linear, over REST and MCP.",
+  "raw": {
+    "version": "0.45.1",
+    "repository": "https://github.com/pome-sh/digital-twins",
+    "homepage": "https://pome.sh",
+    "license": "Apache-2.0",
+    "keywords": [
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "claude-code",
+      "codex",
+      "testing",
+      "test-mode",
+      "sandbox",
+      "api-mocking",
+      "digital-twin",
+      "ai-agents",
+      "github",
+      "slack",
+      "stripe",
+      "gmail",
+      "linear",
+      "cli"
+    ],
+    "downloadsWeekly": 200,
+    "keyword": "mcp-server"
+  },
+  "collecteLe": "2026-09-17T09:22:07.774Z",
+  "statut": "nouveau"
+}

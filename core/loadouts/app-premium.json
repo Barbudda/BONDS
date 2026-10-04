@@ -5,10 +5,22 @@
   "description_fr": "Web app mobile-first au rendu premium et immersif : direction artistique en amont (taste-skill, frontend-design, DESIGN.md), craft React et animation maîtrisée (Emil Kowalski, GSAP, motion), états designés, Impeccable en aval, preuve par captures et Lighthouse.",
   "herite": "base",
   "detect": {
-    "deps_any": ["next", "react"],
-    "files_any": ["src/app/dashboard", "app/dashboard", "src/app/login", "app/login", "src/app/admin", "app/admin", "src/app/(app)", "app/(app)"],
-    "kinds_any": ["frontend"],
-    "priorite": 0
+    "deps_any": [],
+    "files_any": [
+      "src/app/dashboard",
+      "app/dashboard",
+      "src/app/login",
+      "app/login",
+      "src/app/admin",
+      "app/admin",
+      "src/app/(app)",
+      "app/(app)"
+    ],
+    "kinds_any": [
+      "frontend"
+    ],
+    "priorite": 0,
+    "$note": "next et react ne sont PAS des signaux : ils matchent tout projet Next, y compris un site vitrine. Le vrai signal d_une app est la présence de routes dashboard / login / admin (files_any)."
   },
   "skills": [
     "taste-skill",
@@ -39,7 +51,11 @@
     "ecc-frontend-patterns",
     "ecc-backend-patterns",
     "ecc-security-review",
-    "playwright-cli"
+    "playwright-cli",
+    "web-performance",
+    "modern-web-guidance",
+    "ux-writing",
+    "ui-slop-audit"
   ],
   "agents": [
     "design-craft-expert",

@@ -1,0 +1,29 @@
+{
+  "id": "0d6d38cc74b76c17ab21adc1e9c6f9185acd7442",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/clawfetch/clawfetch-mcp",
+  "title": "ai.clawfetch/mcp",
+  "author": "ai.clawfetch",
+  "publishedAt": "2026-09-25T09:01:44.498Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Web intelligence for AI agents: fetch, render, extract, research. x402 micropayments, no API keys.",
+  "raw": {
+    "name": "ai.clawfetch/mcp",
+    "version": "0.3.2",
+    "repository": "https://github.com/clawfetch/clawfetch-mcp",
+    "websiteUrl": null,
+    "remotes": [],
+    "packages": [
+      {
+        "registryType": "npm",
+        "identifier": "@clawfetch/mcp"
+      }
+    ],
+    "status": "active",
+    "updatedAt": "2026-09-25T09:01:44.498836Z"
+  },
+  "collecteLe": "2026-09-29T07:31:02.834Z",
+  "statut": "nouveau"
+}

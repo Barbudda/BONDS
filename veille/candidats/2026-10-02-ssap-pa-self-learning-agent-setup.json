@@ -1,0 +1,42 @@
+{
+  "id": "7dfd627cf3e1522c6468ccbee05f32c92d5c1407",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/ssap-pa/self-learning-agent-setup",
+  "title": "ssap-pa/self-learning-agent-setup",
+  "author": "ssap-pa",
+  "publishedAt": "2026-10-01T00:10:09.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Make your AI agent learn from every approve / edit / reject. Postgres + pgvector schema, Claude Code/Codex prompts, and a browser demo where Postgres, pgvector and the embedding model all run in the tab.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "agent-memory",
+      "ai-agents",
+      "automation",
+      "claude-code",
+      "codex",
+      "cursor",
+      "feedback-loop",
+      "human-in-the-loop",
+      "llm",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "pglite",
+      "pgvector",
+      "postgres",
+      "rag",
+      "supabase",
+      "telegram-bot"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-02T06:26:17Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-02T07:00:05.032Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "bd77368b1d577a8e5f41b4d9b2f1c665d5772b79",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/Softjey/claude-profiler",
+  "title": "Softjey/claude-profiler",
+  "author": "Softjey",
+  "publishedAt": "2026-09-19T21:06:34.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "See where the time went in a Claude Code session: model vs tools vs approvals, per tool, per turn and per subagent — a terminal UI. npx claude-profiler",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "ai-agents",
+      "anthropic",
+      "claude",
+      "claude-code",
+      "cli",
+      "developer-tools",
+      "llm",
+      "npm-package",
+      "observability",
+      "performance",
+      "profiler",
+      "tui"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-20T07:41:00Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

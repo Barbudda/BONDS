@@ -1,0 +1,26 @@
+{
+  "id": "146fcd3a59381b776332c1e7c1907c491c14839b",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/revelara-ai/revelara-plugin",
+  "title": "Revelara (ai.revelara/mcp)",
+  "author": "ai.revelara",
+  "publishedAt": "2026-09-15T02:27:59.028Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Reliability intelligence: production incidents, risk register, controls catalog, knowledge graph.",
+  "raw": {
+    "name": "ai.revelara/mcp",
+    "version": "1.26.0",
+    "repository": "https://github.com/revelara-ai/revelara-plugin",
+    "websiteUrl": "https://revelara.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-15T02:27:59.028709Z"
+  },
+  "collecteLe": "2026-09-16T07:00:05.817Z",
+  "statut": "nouveau"
+}

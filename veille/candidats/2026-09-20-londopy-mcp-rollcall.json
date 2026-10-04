@@ -1,0 +1,28 @@
+{
+  "id": "5ad70731ea74069916fecb33aaf8ccd6172b4ee7",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Londopy/mcp-rollcall",
+  "title": "Londopy/mcp-rollcall",
+  "author": "Londopy",
+  "publishedAt": "2026-09-19T22:48:59.000Z",
+  "stars": 1,
+  "score": 4,
+  "description": "Take a roll call of your MCP servers - which will fail to connect, exactly why (paths, env, ports, the server's own stderr), and what each one costs.",
+  "raw": {
+    "topic": "claude-code-skills",
+    "topics": [
+      "claude-code",
+      "claude-code-plugin",
+      "claude-code-skills",
+      "mcp"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-19T22:57:05Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

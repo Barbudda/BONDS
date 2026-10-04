@@ -1,0 +1,29 @@
+{
+  "id": "579bd60679b25ea283d4d647db31226390e6f439",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/K-kiron/RepoQuest",
+  "title": "K-kiron/RepoQuest",
+  "author": "K-kiron",
+  "publishedAt": "2026-09-23T02:19:42.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Turn reproducible Python bugs into offline debugging mysteries. An installable Agent Skill with evidence, hints, and verified patch reveals.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "debugging",
+      "developer-education",
+      "offline-first",
+      "python"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-23T02:53:51Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-23T07:00:04.586Z",
+  "statut": "nouveau"
+}

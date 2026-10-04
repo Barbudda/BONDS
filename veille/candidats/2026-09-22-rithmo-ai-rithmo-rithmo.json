@@ -1,0 +1,26 @@
+{
+  "id": "7c562988eee444e7743f8bd82d1cb3bc2bf3a4c3",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/Rithmo-Inc/rithmo-mcp-examples",
+  "title": "Rithmo (ai.rithmo/rithmo)",
+  "author": "ai.rithmo",
+  "publishedAt": "2026-09-21T19:10:40.005Z",
+  "stars": 0,
+  "score": 2,
+  "description": "AI agent governance with resolved business context, current decisions, provenance, and supersession.",
+  "raw": {
+    "name": "ai.rithmo/rithmo",
+    "version": "0.1.0",
+    "repository": "https://github.com/Rithmo-Inc/rithmo-mcp-examples",
+    "websiteUrl": "https://rithmo.ai/mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-21T19:10:40.005663Z"
+  },
+  "collecteLe": "2026-09-22T07:00:03.613Z",
+  "statut": "nouveau"
+}

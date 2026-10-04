@@ -1,0 +1,26 @@
+{
+  "id": "508688e3b61f505a230065e6451433bc580b8740",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://docs.nativeport.ai/mcp",
+  "title": "NativePort (ai.nativeport/mcp)",
+  "author": "ai.nativeport",
+  "publishedAt": "2026-09-28T18:10:37.005Z",
+  "stars": 0,
+  "score": 3,
+  "description": "30+ web-access and AI APIs behind one key: search, scraping, browsers, voice, OCR and LLMs.",
+  "raw": {
+    "name": "ai.nativeport/mcp",
+    "version": "1.5.2",
+    "repository": null,
+    "websiteUrl": "https://docs.nativeport.ai/mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-28T18:10:37.00599Z"
+  },
+  "collecteLe": "2026-09-29T07:31:02.834Z",
+  "statut": "nouveau"
+}

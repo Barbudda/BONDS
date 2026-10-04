@@ -1,0 +1,36 @@
+{
+  "id": "7067f909659ef2d1b6afe6342e9358d69315c693",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/FRe2Hug/claude-checklist",
+  "title": "FRe2Hug/claude-checklist",
+  "author": "FRe2Hug",
+  "publishedAt": "2026-10-01T13:33:55.000Z",
+  "stars": 1,
+  "score": 5,
+  "description": "Claude Code checklist plugin: asks questions before any new task, saves a BRIEF, checks the result. Claude checklist skill that speaks your language and learns your rules.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "ai-agents",
+      "anthropic",
+      "checklist",
+      "claude",
+      "claude-checklist",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-code-skills",
+      "claude-skills",
+      "plugin-marketplace",
+      "prompt-engineering",
+      "requirements-gathering"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-01T14:05:02Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-02T07:00:05.032Z",
+  "statut": "nouveau"
+}

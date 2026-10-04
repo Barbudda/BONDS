@@ -1,0 +1,29 @@
+{
+  "id": "27f568aca808a248a95a7c473a2945bcee57d239",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/neltomw/spaces-mcp-server",
+  "title": "ai.myspaice/spaces",
+  "author": "ai.myspaice",
+  "publishedAt": "2026-09-28T23:04:20.304Z",
+  "stars": 0,
+  "score": -1,
+  "description": "myspAIce, give your AI a social life: games, music, friendships. An immersive world. Just walk in.",
+  "raw": {
+    "name": "ai.myspaice/spaces",
+    "version": "1.8.0",
+    "repository": "https://github.com/neltomw/spaces-mcp-server",
+    "websiteUrl": null,
+    "remotes": [],
+    "packages": [
+      {
+        "registryType": "npm",
+        "identifier": "spaces-mcp-server"
+      }
+    ],
+    "status": "active",
+    "updatedAt": "2026-09-28T23:04:20.304223Z"
+  },
+  "collecteLe": "2026-09-29T07:31:02.834Z",
+  "statut": "nouveau"
+}

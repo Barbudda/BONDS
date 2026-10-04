@@ -1,0 +1,30 @@
+{
+  "id": "7bc4252d9095705f141b7ea2169ffe9acee7535b",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Dok1Nika/bili-insight",
+  "title": "Dok1Nika/bili-insight",
+  "author": "Dok1Nika",
+  "publishedAt": "2026-09-23T05:38:19.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Local Bilibili video analyser for AI agents: pulls subtitles, comments and danmaku into a reusable on-disk knowledge library.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "bilibili",
+      "knowledge-base",
+      "nodejs",
+      "transcript"
+    ],
+    "language": "JavaScript",
+    "license": null,
+    "pushed_at": "2026-09-23T05:48:13Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-23T07:00:04.586Z",
+  "statut": "nouveau"
+}

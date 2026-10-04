@@ -1,0 +1,21 @@
+{
+  "id": "152729fdec6fb837cda5896e602325cfddf0319b",
+  "source": "hn",
+  "kind": "inconnu",
+  "url": "https://github.com/naw103/claude-routine-cleanup",
+  "title": "Show HN: Claude Code Routine Session Cleanup Skill",
+  "author": "naw103",
+  "publishedAt": "2026-10-03T18:20:21.000Z",
+  "stars": 3,
+  "score": 3,
+  "description": "Claude Code's scheduled tasks (routines) leaves a session behind on every run and in the desktop app you can only delete them one at a time. We had 618 open sessions in just one routine. The skill plans the clean up (keeps the newest N and protect any sessions where you typed a reply - optional) and",
+  "raw": {
+    "objectID": "49946507",
+    "hnUrl": "https://news.ycombinator.com/item?id=49946507",
+    "points": 3,
+    "num_comments": 3,
+    "query": "claude skill"
+  },
+  "collecteLe": "2026-10-04T07:00:05.128Z",
+  "statut": "nouveau"
+}

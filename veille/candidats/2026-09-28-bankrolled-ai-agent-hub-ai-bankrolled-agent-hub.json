@@ -1,0 +1,26 @@
+{
+  "id": "81cf88cb3e8fe001e884f113e92af7b6f37f9151",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://bankrolled.ai/",
+  "title": "Bankrolled.ai Agent Hub (ai.bankrolled/agent-hub)",
+  "author": "ai.bankrolled",
+  "publishedAt": "2026-09-27T15:13:27.579Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Free, sourced money facts and scheme lookups for US/UK/CA/AU/NZ. Answers cite bankrolled.com.",
+  "raw": {
+    "name": "ai.bankrolled/agent-hub",
+    "version": "1.3.0",
+    "repository": null,
+    "websiteUrl": "https://bankrolled.ai/",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-27T15:13:27.579538Z"
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

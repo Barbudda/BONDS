@@ -1,0 +1,35 @@
+{
+  "id": "8aabcb400c491c8155579c1b8c2c071c07d242ad",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/nicuk/llm-silent-failure-audit",
+  "title": "nicuk/llm-silent-failure-audit",
+  "author": "nicuk",
+  "publishedAt": "2026-09-27T02:28:38.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Cairn Signals: a Claude Code skill that checks whether an AI product's numbers are real: confidence scores, cost meters, evals and fallbacks traced to what writes them.",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "ai-agents",
+      "ai-evaluation",
+      "cairn",
+      "claude-code",
+      "claude-plugin",
+      "claude-skills",
+      "developer-tools",
+      "llm-cost",
+      "llm-evaluation",
+      "llm-observability",
+      "rag"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-27T06:03:23Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

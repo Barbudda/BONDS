@@ -1,0 +1,26 @@
+{
+  "id": "c95a0044d75771599609485d8b7908600c92153d",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://www.perfectmemory.ai/mcp",
+  "title": "Perfect Memory (ai.perfectmemory/perfect-memory)",
+  "author": "ai.perfectmemory",
+  "publishedAt": "2026-09-26T03:04:53.986Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Search what you've seen on screen and heard in meetings, recorded on your own Mac or PC.",
+  "raw": {
+    "name": "ai.perfectmemory/perfect-memory",
+    "version": "1.3.0",
+    "repository": null,
+    "websiteUrl": "https://www.perfectmemory.ai/mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-26T03:04:53.986009Z"
+  },
+  "collecteLe": "2026-09-29T07:31:02.834Z",
+  "statut": "nouveau"
+}

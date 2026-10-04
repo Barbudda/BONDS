@@ -1,0 +1,29 @@
+{
+  "id": "fe79f2e9e851e2051952391dc6f284af47d449bf",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/buchmark/claude-jev",
+  "title": "buchmark/claude-jev",
+  "author": "buchmark",
+  "publishedAt": "2026-09-18T03:27:22.000Z",
+  "stars": 4,
+  "score": 5,
+  "description": "Claude Code plugin that scores review findings, debug hypotheses and design options with TypeSafe's Jev — calibrated probabilities instead of one more opinion.",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "ai",
+      "antrophic",
+      "claude-plugin",
+      "jev",
+      "typesafe"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-18T03:35:30Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

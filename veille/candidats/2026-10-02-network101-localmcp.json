@@ -1,0 +1,33 @@
+{
+  "id": "e9985ef09b8d93f466d88f2cc6d1c5dcff6f9824",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/NETWORK101/localmcp",
+  "title": "NETWORK101/localmcp",
+  "author": "NETWORK101",
+  "publishedAt": "2026-10-02T05:26:35.000Z",
+  "stars": 1,
+  "score": 4,
+  "description": "A local, scoped, read-first browser for AI agents (MCP + CLI). The page itself, not a summary.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "browser",
+      "claude-code",
+      "cursor",
+      "local-first",
+      "markdown",
+      "mcp",
+      "mcp-server",
+      "playwright"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-02T06:35:47Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-02T07:00:05.032Z",
+  "statut": "nouveau"
+}

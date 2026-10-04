@@ -1,0 +1,29 @@
+{
+  "id": "2880f136dc644f48641a544a6e403548b0135b25",
+  "source": "marketplaces",
+  "kind": "plugin",
+  "url": "https://github.com/incident-io/skills/tree/main/plugins/incident-io",
+  "title": "incident-io (claude-plugins-official)",
+  "author": "incident.io",
+  "publishedAt": null,
+  "stars": 0,
+  "score": 8,
+  "description": "Work with incident.io from Claude: respond to and investigate incidents, check on-call schedules and escalations, and author the runbooks, skills and architecture docs that incident.io investigations draw on. Bundles the official incident.io MCP server (OAuth on first use).",
+  "raw": {
+    "marketplace": "anthropics/claude-plugins-official",
+    "name": "incident-io",
+    "category": "monitoring",
+    "version": null,
+    "homepage": "https://incident.io",
+    "keywords": [],
+    "source": {
+      "source": "git-subdir",
+      "url": "https://github.com/incident-io/skills.git",
+      "path": "plugins/incident-io",
+      "ref": "main",
+      "sha": "6d0bbfc9e52256fc39326b9ba6d08f16831b60ae"
+    }
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "bb3cd55d30652b817b3f1d4c12441486e07208ab",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/Trac-Systems/openmayhem-mcp",
+  "title": "OpenMayhem (ai.openmayhem/openmayhem)",
+  "author": "ai.openmayhem",
+  "publishedAt": "2026-09-19T22:43:06.141Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Use OpenMayhem text, embedding and media models with explicit cost controls.",
+  "raw": {
+    "name": "ai.openmayhem/openmayhem",
+    "version": "1.0.0",
+    "repository": "https://github.com/Trac-Systems/openmayhem-mcp",
+    "websiteUrl": "https://openmayhem.ai/docs/mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [
+      {
+        "registryType": "mcpb",
+        "identifier": "https://github.com/Trac-Systems/openmayhem-mcp/releases/download/v1.0.0/openmayhem-mcp-v1.0.0.mcpb"
+      }
+    ],
+    "status": "active",
+    "updatedAt": "2026-09-19T22:43:06.141666Z"
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

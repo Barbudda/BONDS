@@ -1,0 +1,30 @@
+{
+  "id": "174969cd8b3f4fdf582c44fa21c26ca88616c968",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/SoMic520/soil-city-county-chronicle-skill",
+  "title": "SoMic520/soil-city-county-chronicle-skill",
+  "author": "SoMic520",
+  "publishedAt": "2026-09-16T01:37:31.000Z",
+  "stars": 1,
+  "score": 4,
+  "description": "面向第三次全国土壤普查成果编制的市县级土壤志专业工作流，支持市县级自动识别、资料与证据台账、章节编纂、篇幅控制、验收导引排版、质量审查，以及 Codex、Claude Code、WorkBuddy 多平台安装与使用。",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "chinese",
+      "claude-code",
+      "codex",
+      "soil-survey",
+      "workbuddy"
+    ],
+    "language": "Python",
+    "license": null,
+    "pushed_at": "2026-09-16T06:14:44Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-16T07:00:05.817Z",
+  "statut": "nouveau"
+}

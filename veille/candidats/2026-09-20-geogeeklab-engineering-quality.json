@@ -1,0 +1,27 @@
+{
+  "id": "7ed37df8a0f394a057b45c804e481aa6b8b26882",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/GeoGeekLab/engineering-quality",
+  "title": "GeoGeekLab/engineering-quality",
+  "author": "GeoGeekLab",
+  "publishedAt": "2026-09-19T14:04:52.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Evidence-first engineering quality skill for Codex, Claude Code, ChatGPT, and other coding agents.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "code-quality",
+      "engineering-quality"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-20T08:07:34Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

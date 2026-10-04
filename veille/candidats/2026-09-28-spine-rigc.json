@@ -1,0 +1,41 @@
+{
+  "id": "6d72f2d62ed35c10ba8cde8371c2748c70e9e676",
+  "source": "npm",
+  "kind": "skill",
+  "url": "https://www.npmjs.com/package/spine-rigc",
+  "title": "spine-rigc",
+  "author": "GitHub Actions",
+  "publishedAt": "2026-09-28T05:50:49.058Z",
+  "stars": 0,
+  "score": 3,
+  "description": "AI-authored Spine 2D rigging and animation, verified before it is written. rigc compiles a rig spec into Spine 4.3 skeleton data, round-trips it through spine-core and named assertions, and emits nothing that fails. Output imports into the Spine editor. S",
+  "raw": {
+    "version": "1.5.0",
+    "repository": "https://github.com/firejune/rigc",
+    "homepage": "https://github.com/firejune/rigc#readme",
+    "license": "MIT",
+    "keywords": [
+      "spine",
+      "spine2d",
+      "skeletal-animation",
+      "rig",
+      "compiler",
+      "skeleton-json",
+      "atlas",
+      "validator",
+      "codegen",
+      "ai-agents",
+      "cli",
+      "spine-2d",
+      "ai",
+      "animation",
+      "rigging",
+      "agent-skill",
+      "claude"
+    ],
+    "downloadsWeekly": 3014,
+    "keyword": "agent-skill"
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

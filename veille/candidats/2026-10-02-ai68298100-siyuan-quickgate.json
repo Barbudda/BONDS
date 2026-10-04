@@ -1,0 +1,32 @@
+{
+  "id": "e426364d501832b730334c786ccf9b4d397cd3bc",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/ai68298100/siyuan-quickgate",
+  "title": "ai68298100/siyuan-quickgate",
+  "author": "ai68298100",
+  "publishedAt": "2026-10-01T17:13:06.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Lv QuickGate (小驴快门): SiYuan ecosystem hub & external gateway — 23-op public contract over 3 channels (NDJSON bridge / kernel sync route / broadcast fast path), MCP server for AI assistants, audit & confirm-gated",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-tools",
+      "automation",
+      "bridge",
+      "json-rpc",
+      "mcp-server",
+      "quicker",
+      "siyuan",
+      "siyuan-plugin"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-02T01:52:29Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-02T07:00:05.032Z",
+  "statut": "nouveau"
+}

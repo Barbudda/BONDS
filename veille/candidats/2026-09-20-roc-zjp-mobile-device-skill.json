@@ -1,0 +1,34 @@
+{
+  "id": "eb65a8dc42e92993c9bfefeed4de35aac8598294",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/roc-zjp/mobile-device-skill",
+  "title": "roc-zjp/mobile-device-skill",
+  "author": "roc-zjp",
+  "publishedAt": "2026-09-20T07:18:08.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "One command for Android and iOS devices — screenshot, record, mirror, install apps, stream logs, read crash reports. Works as a standalone CLI and as a Claude Code skill.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "adb",
+      "agent-skill",
+      "android",
+      "claude-code",
+      "cli",
+      "developer-tools",
+      "ios",
+      "mobile-development",
+      "screenshot",
+      "simctl"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-20T07:52:54Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

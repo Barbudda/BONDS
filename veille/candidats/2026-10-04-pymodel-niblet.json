@@ -1,0 +1,30 @@
+{
+  "id": "672c46b7e6eea54367fe6b7cd04f1457cf792460",
+  "source": "npm",
+  "kind": "skill",
+  "url": "https://www.npmjs.com/package/@pymodel/niblet",
+  "title": "@pymodel/niblet",
+  "author": "elkaix",
+  "publishedAt": "2026-10-03T23:30:51.592Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Niblet MCP server and design skill: real UI screen references for coding agents",
+  "raw": {
+    "version": "0.5.0",
+    "repository": "https://github.com/PyModel/niblet-skill-mcp",
+    "homepage": "https://github.com/PyModel/niblet-skill-mcp",
+    "license": "Apache-2.0",
+    "keywords": [
+      "mcp",
+      "model-context-protocol",
+      "ui-design",
+      "design-system",
+      "agent-skill",
+      "niblet"
+    ],
+    "downloadsWeekly": 352,
+    "keyword": "agent-skill"
+  },
+  "collecteLe": "2026-10-04T07:00:05.128Z",
+  "statut": "nouveau"
+}

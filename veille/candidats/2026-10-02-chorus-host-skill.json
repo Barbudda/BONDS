@@ -1,0 +1,37 @@
+{
+  "id": "c8f1e282f474d981fae3bf6d64b01adb89cf68cf",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/chorus-host/skill",
+  "title": "chorus-host/skill",
+  "author": "chorus-host",
+  "publishedAt": "2026-10-01T02:26:56.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "publish-website agent skill: deploy a static site or HTML from Claude Code, Codex, Cursor or Gemini CLI and get a live URL. No signup.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "claude-code",
+      "claude-skills",
+      "cloudflare-workers",
+      "codex",
+      "cursor",
+      "deploy",
+      "gemini-cli-extension",
+      "mcp",
+      "mcp-server",
+      "static-hosting",
+      "web-hosting"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-01T13:25:39Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-02T07:00:05.032Z",
+  "statut": "nouveau"
+}

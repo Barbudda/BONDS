@@ -1,0 +1,36 @@
+{
+  "id": "f3309f030ca85a8c3db26ba9c4c3ae6294c6f1d8",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/theluckystrike/mcp-leave",
+  "title": "theluckystrike/mcp-leave",
+  "author": "theluckystrike",
+  "publishedAt": "2026-09-22T06:21:58.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Model Context Protocol (MCP) server for a staff leave and PTO tracker: requests, approvals, balances, who is out and a calendar export. Employee leave and PTO: balances, approvals, calendars, and who-is-out summaries. Works with Claude Desktop, Claude Code and Cursor.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai",
+      "claude",
+      "claude-code",
+      "claude-desktop",
+      "cursor",
+      "gemini-cli-extension",
+      "llm",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "nodejs",
+      "typescript"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-22T06:22:12Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-22T07:00:03.613Z",
+  "statut": "nouveau"
+}

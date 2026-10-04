@@ -1,0 +1,38 @@
+{
+  "id": "ba3efb536c229ad51612d56f7304479b3afaaeaf",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/slovozaslovo/lesslop",
+  "title": "slovozaslovo/lesslop",
+  "author": "slovozaslovo",
+  "publishedAt": "2026-09-19T12:50:00.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Claude Code plugin: every claim the agent writes carries [proof: path:line] or {unverified} — a UserPromptSubmit hook, re-injected each turn. Codex and Cursor too.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "agentskills",
+      "ai-agents",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-skills",
+      "codex",
+      "codex-skills",
+      "cursor",
+      "evidence",
+      "hallucination",
+      "hooks",
+      "skill-md",
+      "verification"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-19T22:28:09Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

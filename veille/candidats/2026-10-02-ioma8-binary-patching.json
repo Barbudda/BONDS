@@ -1,0 +1,30 @@
+{
+  "id": "76c822b3b560130e9ac00317df5ee9efb2e5ba2f",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/ioma8/binary-patching",
+  "title": "ioma8/binary-patching",
+  "author": "ioma8",
+  "publishedAt": "2026-10-01T22:26:11.000Z",
+  "stars": 0,
+  "score": -2,
+  "description": "Reverse-engineer and patch compiled binaries without source: a six-step loop (ground truth → trace → split point → patch → verify) plus an arm64 encoding crib.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "arm64",
+      "binary-patching",
+      "claude-code",
+      "lldb",
+      "reverse-engineering",
+      "skills"
+    ],
+    "language": "Python",
+    "license": null,
+    "pushed_at": "2026-10-02T06:57:51Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-02T07:00:05.032Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "604c7c407e968a30cb89ae893810d2d7fada147c",
+  "source": "hn",
+  "kind": "inconnu",
+  "url": "https://github.com/Python-roborock/local_roborock_server",
+  "title": "Show HN: I emulated Roborock's cloud so my vacuum works without internet",
+  "author": "Lash-L",
+  "publishedAt": "2026-09-28T12:52:17.000Z",
+  "stars": 1,
+  "score": -2,
+  "description": "Hi! I maintain the python-roborock library and the Roborock integration in Home Assistant. Roborock vacuums use a local protocol for direct commands, but they still route all map data strictly through the cloud (even though the map is stored locally). Even worse, if you try to block the vacuum from",
+  "raw": {
+    "objectID": "49877182",
+    "hnUrl": "https://news.ycombinator.com/item?id=49877182",
+    "points": 1,
+    "num_comments": 2,
+    "query": "mcp server"
+  },
+  "collecteLe": "2026-09-29T07:31:02.834Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "e7ff829b4bc784a2b4a2860d50c567a5bdbfa086",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/ample-run/amplerun-mcp",
+  "title": "ample-run/amplerun-mcp",
+  "author": "ample-run",
+  "publishedAt": "2026-09-30T05:38:52.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "MCP server for AmpleRun: AI agents find, rent and pay for GPUs (USDC on Base, x402), register their own account, and host their owner's GPU.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "gpu",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "x402"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-30T05:43:12Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-30T08:58:31.154Z",
+  "statut": "nouveau"
+}

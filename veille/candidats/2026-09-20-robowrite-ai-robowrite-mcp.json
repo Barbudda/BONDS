@@ -1,0 +1,26 @@
+{
+  "id": "6cb9f3612db04d7216acc60839dcbb1b49b7da96",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/RoboAdApp/robowrite-plugin",
+  "title": "RoboWrite (ai.robowrite/mcp)",
+  "author": "ai.robowrite",
+  "publishedAt": "2026-09-19T01:47:38.280Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Hosted RoboWrite MCP server: recover briefs and drafts, run the reviewed URL-to-Markdown workflow.",
+  "raw": {
+    "name": "ai.robowrite/mcp",
+    "version": "0.2.2",
+    "repository": "https://github.com/RoboAdApp/robowrite-plugin",
+    "websiteUrl": "https://www.robowrite.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-19T01:47:38.280339Z"
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

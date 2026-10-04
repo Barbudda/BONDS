@@ -1,0 +1,32 @@
+{
+  "id": "268dcfe0b42070f4e0177a16f76abb461c0cc27a",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/Jaikin-SASU/claude-plugin-software-buyer",
+  "title": "Jaikin-SASU/claude-plugin-software-buyer",
+  "author": "Jaikin-SASU",
+  "publishedAt": "2026-09-24T16:56:00.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Claude plugin: buy custom software in France — price benchmarks (DECP + verified private data), spec, quote and contract review, vendor questions",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "claude-code",
+      "claude-plugin",
+      "decp",
+      "erp",
+      "france",
+      "mcp",
+      "odoo",
+      "procurement"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-26T23:01:20Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

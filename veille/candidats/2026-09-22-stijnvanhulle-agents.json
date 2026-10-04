@@ -1,0 +1,31 @@
+{
+  "id": "0598efcfd49256f3f0fd827707b1a28c8d29b69c",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/stijnvanhulle/agents",
+  "title": "stijnvanhulle/agents",
+  "author": "stijnvanhulle",
+  "publishedAt": "2026-09-21T11:13:33.000Z",
+  "stars": 1,
+  "score": 5,
+  "description": "Shared skills, rules, commands, subagents, and output styles for Claude Code, Cursor, and Codex.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "claude",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-plugin",
+      "claude-skills",
+      "codex",
+      "cursor"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-21T17:35:41Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-22T07:00:03.613Z",
+  "statut": "nouveau"
+}

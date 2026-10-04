@@ -1,0 +1,26 @@
+{
+  "id": "1ace5081eb94cf988b5790b27b1887a6f0118bdd",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/analyticslegends/analytics-legends-mcp",
+  "title": "Analytics Legends — SAP Analytics Intelligence (ai.analyticslegends/sap-analytics)",
+  "author": "ai.analyticslegends",
+  "publishedAt": "2026-10-01T07:46:09.029Z",
+  "stars": 0,
+  "score": 2,
+  "description": "AI agent for SAP analytics: firms, day rates, contract radar, news, concepts, studies",
+  "raw": {
+    "name": "ai.analyticslegends/sap-analytics",
+    "version": "1.0.8",
+    "repository": "https://github.com/analyticslegends/analytics-legends-mcp",
+    "websiteUrl": "https://analyticslegends.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-01T07:46:09.029192Z"
+  },
+  "collecteLe": "2026-10-02T07:00:05.032Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "dc85fb763ea75741c0bcea592fa7d1915d6566b8",
+  "source": "hn",
+  "kind": "inconnu",
+  "url": "https://github.com/ctxrs/figma-server",
+  "title": "Show HN: figma-server, the solution to Figma's hostility towards agents",
+  "author": "ripped_britches",
+  "publishedAt": "2026-10-02T21:11:27.000Z",
+  "stars": 2,
+  "score": 3,
+  "description": "There's been a lot of drama lately about using the Figma MCP. You don't need it! Just use figma-server. It gives your agent full control over Figma via CDP. The latest generation of frontier models (GPT-6, Opus-5.5, Fable-5.1) are really good at Figma stuff.",
+  "raw": {
+    "objectID": "49938648",
+    "hnUrl": "https://news.ycombinator.com/item?id=49938648",
+    "points": 2,
+    "num_comments": 1,
+    "query": "mcp server"
+  },
+  "collecteLe": "2026-10-04T07:00:05.128Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "1f5315a3de6fb20fe45d45b379085aaf4729f824",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://infrabase.ai/mcp",
+  "title": "Infrabase (ai.infrabase/directory)",
+  "author": "ai.infrabase",
+  "publishedAt": "2026-10-02T07:41:28.931Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Hand-verified AI infrastructure directory: tools, alternatives, EU providers, LLM API prices.",
+  "raw": {
+    "name": "ai.infrabase/directory",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://infrabase.ai/mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-02T07:41:28.931314Z"
+  },
+  "collecteLe": "2026-10-04T07:00:05.128Z",
+  "statut": "nouveau"
+}

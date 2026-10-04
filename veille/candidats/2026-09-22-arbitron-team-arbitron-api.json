@@ -1,0 +1,32 @@
+{
+  "id": "a2c68bb38f67dfbb9c83106afe5cab0d3a5f201f",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/arbitron-team/arbitron-api",
+  "title": "arbitron-team/arbitron-api",
+  "author": "arbitron-team",
+  "publishedAt": "2026-09-22T01:11:01.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Arbitron public API and MCP server: OpenAPI document, MCP registry manifest, client configs and examples",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "arbitrage",
+      "crypto",
+      "funding-rates",
+      "market-data",
+      "mcp",
+      "mcp-server",
+      "openapi",
+      "perpetual-futures"
+    ],
+    "language": "Shell",
+    "license": "MIT",
+    "pushed_at": "2026-09-22T05:21:54Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-22T07:00:03.613Z",
+  "statut": "nouveau"
+}

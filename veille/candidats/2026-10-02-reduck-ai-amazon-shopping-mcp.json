@@ -1,0 +1,27 @@
+{
+  "id": "2e5a9071495e0997ffdc24e04f2c3dad5df8718b",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/reduck-ai/amazon-shopping-mcp",
+  "title": "reduck-ai/amazon-shopping-mcp",
+  "author": "reduck-ai",
+  "publishedAt": "2026-10-01T17:31:51.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Amazon has no API for what you do signed in: reading product reviews, filling your cart, checking out, cancelling an order. This Amazon MCP server (Model Context Protocol) lets Claude, ChatGPT or any MCP client do it as you, in your own Chrome, with no API key.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "mcp",
+      "mcp-server",
+      "model-context-protocol"
+    ],
+    "language": null,
+    "license": null,
+    "pushed_at": "2026-10-02T05:00:51Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-02T07:00:05.032Z",
+  "statut": "nouveau"
+}

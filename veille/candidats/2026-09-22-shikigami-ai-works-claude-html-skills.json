@@ -1,0 +1,30 @@
+{
+  "id": "4e4646df3263d8f621ce31be3ae3632131c6738f",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/shikigami-ai-works/claude-html-skills",
+  "title": "shikigami-ai-works/claude-html-skills",
+  "author": "shikigami-ai-works",
+  "publishedAt": "2026-09-21T03:13:24.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Claude Code 用の Skill 集。設計の解説ページ、路線図、業務フローとER図の設計図、背景付きPDF、挿絵入りA4冊子を HTML で作り、ヘッドレス Chrome で描画を確かめてから渡す。",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "claude-code",
+      "claude-skills",
+      "html",
+      "japanese",
+      "mermaid",
+      "pdf"
+    ],
+    "language": "Python",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-09-21T07:03:45Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-22T07:00:03.613Z",
+  "statut": "nouveau"
+}

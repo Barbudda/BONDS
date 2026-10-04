@@ -1,0 +1,31 @@
+{
+  "id": "551f732cfaaaaa235d42490ef735d3d26ddfa10e",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/OneGTM/gtm-skills",
+  "title": "OneGTM/gtm-skills",
+  "author": "OneGTM",
+  "publishedAt": "2026-09-30T04:59:46.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Open-source Claude Code skills for GTM engineering: Instantly, HeyReach, Blitz API, campaign analysis, TAM scoring. By OneGTM.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "claude-skills",
+      "cold-email",
+      "gtm",
+      "gtm-engineering",
+      "outbound"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-30T04:59:49Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-30T08:58:31.154Z",
+  "statut": "nouveau"
+}

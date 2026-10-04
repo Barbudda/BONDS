@@ -1,0 +1,34 @@
+{
+  "id": "dc5398bbe417f02200eea21859d3eeafa953ab23",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/alphaparkinc/genpark-agent-rate-limit-token-bucket-regulator-skill",
+  "title": "alphaparkinc/genpark-agent-rate-limit-token-bucket-regulator-skill",
+  "author": "alphaparkinc",
+  "publishedAt": "2026-09-29T00:58:16.000Z",
+  "stars": 7,
+  "score": 4,
+  "description": "Multi-provider token-bucket and sliding-window rate limiter preventing TPM/RPM throttling across LLM APIs with predictive token consumption budgeting.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "agent-skills",
+      "agent-tools",
+      "ai-agent",
+      "claude-desktop",
+      "cursor",
+      "developer-tools",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "zero-dependency"
+    ],
+    "language": "Python",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-09-29T00:58:37Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-29T07:31:02.834Z",
+  "statut": "nouveau"
+}

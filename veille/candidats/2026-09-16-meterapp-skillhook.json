@@ -1,0 +1,33 @@
+{
+  "id": "8e362577cc282ca9b4b695ec042454b57e7e136d",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/MeterApp/skillhook",
+  "title": "MeterApp/skillhook",
+  "author": "MeterApp",
+  "publishedAt": "2026-09-16T03:24:36.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Webhook in, agent out. Turn your Mac into a permanent, secure webhook endpoint that runs Agent Skills with Claude Code or Codex (Tailscale Funnel, MCP server, CLI).",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "automation",
+      "claude-code",
+      "codex",
+      "mcp",
+      "mcp-server",
+      "tailscale",
+      "webhook"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-16T03:25:50Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-16T07:00:05.817Z",
+  "statut": "nouveau"
+}

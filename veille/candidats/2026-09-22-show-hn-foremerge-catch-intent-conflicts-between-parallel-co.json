@@ -1,0 +1,21 @@
+{
+  "id": "74913b77197ea1964ee9566029e76d0e00d71ba0",
+  "source": "hn",
+  "kind": "inconnu",
+  "url": "https://github.com/naw103/foremerge",
+  "title": "Show HN: Foremerge – Catch intent conflicts between parallel coding agents",
+  "author": "naw103",
+  "publishedAt": "2026-09-21T16:22:06.000Z",
+  "stars": 41,
+  "score": 3,
+  "description": "At, GPTree, we run several coding agents across our team on one repo using parallel worktrees. Apart from wasted time reviewing and fixing conflicts at PR time, the failures that hurt the most are when multiple plans or tickets cause architecture changes that cannot both be true. Ex. one agent repla",
+  "raw": {
+    "objectID": "49789356",
+    "hnUrl": "https://news.ycombinator.com/item?id=49789356",
+    "points": 41,
+    "num_comments": 12,
+    "query": "claude skill"
+  },
+  "collecteLe": "2026-09-22T07:00:03.613Z",
+  "statut": "nouveau"
+}

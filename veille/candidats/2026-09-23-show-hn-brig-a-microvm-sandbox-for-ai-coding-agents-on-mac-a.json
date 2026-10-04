@@ -1,0 +1,21 @@
+{
+  "id": "9f34fa784a8f5502e6b59ea38875c1ee1c3f2843",
+  "source": "hn",
+  "kind": "inconnu",
+  "url": "https://news.ycombinator.com/item?id=49802729",
+  "title": "Show HN: Brig – A MicroVM sandbox for AI coding agents on Mac and Linux",
+  "author": "spirosoik",
+  "publishedAt": "2026-09-22T15:16:18.000Z",
+  "stars": 7,
+  "score": 2,
+  "description": "Hi HN, I’m Spiros from NOFire AI. We’ve open-sourced Brig under Apache 2.0. Brig runs AI coding agents inside a microVM on Mac (Apple Silicon) and Linux (x86_64&#x2F;ARM). It came out of our work on controlled autonomy for production remediation. The same isolation is useful when running coding agen",
+  "raw": {
+    "objectID": "49802729",
+    "hnUrl": "https://news.ycombinator.com/item?id=49802729",
+    "points": 7,
+    "num_comments": 1,
+    "query": "claude code"
+  },
+  "collecteLe": "2026-09-23T07:00:04.586Z",
+  "statut": "nouveau"
+}

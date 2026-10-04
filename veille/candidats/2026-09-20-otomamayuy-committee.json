@@ -1,0 +1,35 @@
+{
+  "id": "980f05ae4ae95f1f681d616bb7ad54c1361243be",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/otomamaYuY/committee",
+  "title": "otomamaYuY/committee",
+  "author": "otomamaYuY",
+  "publishedAt": "2026-09-19T13:19:21.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Conventional Commits, Branch, Comments and SemVer for repositories where Claude Code and Codex write most of the commits — a knowledge layer agents read, and hooks plus CI that do not depend on them reading it.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "claude-code",
+      "codex",
+      "commitlint",
+      "conventional-branch",
+      "conventional-comments",
+      "conventional-commits",
+      "developer-tools",
+      "git-hooks",
+      "semver"
+    ],
+    "language": "Shell",
+    "license": "MIT",
+    "pushed_at": "2026-09-20T06:35:42Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

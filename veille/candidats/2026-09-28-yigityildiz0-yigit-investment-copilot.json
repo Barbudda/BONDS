@@ -1,0 +1,38 @@
+{
+  "id": "ecd234253ec357c76b9a54958383d146d22e0a44",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/yigityildiz0/yigit-investment-copilot",
+  "title": "yigityildiz0/yigit-investment-copilot",
+  "author": "yigityildiz0",
+  "publishedAt": "2026-09-28T05:51:49.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "AI research desk for Borsa İstanbul: scans all BIST stocks, fundamental + technical + KAP + macro analysis, bull-vs-bear committee, trade plans. Skill for ChatGPT, Claude, OpenCode, Codex. Not investment advice.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "backtesting",
+      "bist",
+      "borsa-istanbul",
+      "chatgpt",
+      "claude-code",
+      "codex",
+      "investing",
+      "kap",
+      "opencode",
+      "risk-management",
+      "stock-screener",
+      "technical-analysis",
+      "turkey-finance"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-28T05:57:51Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

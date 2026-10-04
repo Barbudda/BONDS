@@ -1,0 +1,29 @@
+{
+  "id": "4ce04d30a8c4f10d44bb5c79e8ce677cdc47a312",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/xuhan242/deliverable-qa",
+  "title": "xuhan242/deliverable-qa",
+  "author": "xuhan242",
+  "publishedAt": "2026-09-30T04:39:39.000Z",
+  "stars": 1,
+  "score": 3,
+  "description": "交付物质检:排版 / AI 腔 / 敏感内容三线检查,面向 AI 协作产出的中文文档。Deliverable QA for Chinese documents: typography, AI-tone and sensitive-content checks.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "chinese",
+      "document-quality",
+      "dsh-plugin",
+      "linter"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-30T04:46:07Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-30T08:58:31.154Z",
+  "statut": "nouveau"
+}

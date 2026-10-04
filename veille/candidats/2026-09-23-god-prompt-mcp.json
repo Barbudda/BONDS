@@ -1,0 +1,42 @@
+{
+  "id": "40f548178c334f231bc9afab5adc57e0bbf87417",
+  "source": "npm",
+  "kind": "skill",
+  "url": "https://www.npmjs.com/package/god-prompt-mcp",
+  "title": "god-prompt-mcp",
+  "author": "GitHub Actions",
+  "publishedAt": "2026-09-23T01:39:29.440Z",
+  "stars": 0,
+  "score": 5,
+  "description": "GodPrompt MCP server + portable Agent Skill for coding agents — TDD, debugging, verification gates, task routing, and progressive disclosure.",
+  "raw": {
+    "version": "1.0.26",
+    "repository": "https://github.com/AKzar1el/god-prompt-mcp",
+    "homepage": "https://tomiseregi.si/projects/god-prompt",
+    "license": "MIT",
+    "keywords": [
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "god-prompt",
+      "agent-skill",
+      "agent-skills",
+      "coding-agents",
+      "prompt-engineering",
+      "system-prompt",
+      "coding-assistant",
+      "ai-agent",
+      "claude-code",
+      "codex",
+      "cursor",
+      "tdd",
+      "debugging",
+      "verification",
+      "software-engineering"
+    ],
+    "downloadsWeekly": 2705,
+    "keyword": "agent-skill"
+  },
+  "collecteLe": "2026-09-23T07:00:04.586Z",
+  "statut": "nouveau"
+}

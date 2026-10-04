@@ -1,0 +1,31 @@
+{
+  "id": "300c4ba7fb2a3f98925ab97be2dc27848e823318",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/BlackAngel242/skill-market",
+  "title": "BlackAngel242/skill-market",
+  "author": "BlackAngel242",
+  "publishedAt": "2026-10-01T18:26:40.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent skills marketplace: install via 'market install' or 'npx skills add'. Global install, tool detection, versioned updates.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "claude-code",
+      "claude-skills",
+      "cursor",
+      "developer-tools",
+      "marketplace"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-01T19:58:21Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-02T07:00:05.032Z",
+  "statut": "nouveau"
+}

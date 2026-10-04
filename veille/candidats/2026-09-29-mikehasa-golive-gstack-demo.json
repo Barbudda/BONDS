@@ -1,0 +1,30 @@
+{
+  "id": "d033dc1948edc8ce73eb0d5384dfcaf3ed1b2abf",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/mikehasa/golive-gstack-demo",
+  "title": "mikehasa/golive-gstack-demo",
+  "author": "mikehasa",
+  "publishedAt": "2026-09-29T02:31:39.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Disposable fixture for the GoLive x gstack deploy-handoff walkthrough",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "deployment",
+      "golive",
+      "gstack",
+      "vercel"
+    ],
+    "language": "HTML",
+    "license": "MIT",
+    "pushed_at": "2026-09-29T04:24:16Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-29T07:31:02.834Z",
+  "statut": "nouveau"
+}

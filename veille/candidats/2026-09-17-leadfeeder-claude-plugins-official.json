@@ -1,0 +1,27 @@
+{
+  "id": "a3c5dde4814341de84fed041408f1d778c53f908",
+  "source": "marketplaces",
+  "kind": "plugin",
+  "url": "https://github.com/Leadfeeder/leadfeeder-mcp-plugin",
+  "title": "leadfeeder (claude-plugins-official)",
+  "author": "Leadfeeder",
+  "publishedAt": null,
+  "stars": 0,
+  "score": 6,
+  "description": "Turn website visitor signals into pipeline with Leadfeeder: daily visitor briefs, visitor company research, buyer and contact discovery, personalised outreach drafts, and adding companies to your Leadfeeder lists, via the Leadfeeder connector. Requires a Leadfeeder account.",
+  "raw": {
+    "marketplace": "anthropics/claude-plugins-official",
+    "name": "leadfeeder",
+    "category": "productivity",
+    "version": null,
+    "homepage": "https://www.leadfeeder.com",
+    "keywords": [],
+    "source": {
+      "source": "url",
+      "url": "https://github.com/Leadfeeder/leadfeeder-mcp-plugin.git",
+      "sha": "f344f4383363199963c34a0c353e09d26596d501"
+    }
+  },
+  "collecteLe": "2026-09-17T09:22:07.774Z",
+  "statut": "nouveau"
+}

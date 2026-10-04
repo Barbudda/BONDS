@@ -1,0 +1,30 @@
+{
+  "id": "f654762ac6a8ec7c45bb62ed26d910a529da3bbb",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/getquaiint/quaiint",
+  "title": "getquaiint/quaiint",
+  "author": "getquaiint",
+  "publishedAt": "2026-10-03T00:03:27.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Find out who you still know. A free Agent Skill that finds the people you've drifted from and cleans up your contacts. No server; you decide; every change logged.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "claude-skills",
+      "contacts",
+      "networking",
+      "skill-md"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-03T18:03:18Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-04T07:00:05.128Z",
+  "statut": "nouveau"
+}

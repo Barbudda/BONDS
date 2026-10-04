@@ -1,0 +1,30 @@
+{
+  "id": "c9cb02d66cc7ffb5ba6ef991d16d854d8181d75a",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/iscream2124/evidence-report",
+  "title": "iscream2124/evidence-report",
+  "author": "iscream2124",
+  "publishedAt": "2026-09-22T06:20:02.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Portable Agent Skill for official-source, page-verified DOCX reports",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "codex",
+      "docx",
+      "evidence",
+      "research"
+    ],
+    "language": "Python",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-09-22T06:28:34Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-22T07:00:03.613Z",
+  "statut": "nouveau"
+}

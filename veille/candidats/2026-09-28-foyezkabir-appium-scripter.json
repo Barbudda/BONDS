@@ -1,0 +1,29 @@
+{
+  "id": "d4c86dfc7064dafb53ae356b154705c0816e8b38",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/foyezkabir/Appium-Scripter",
+  "title": "foyezkabir/Appium-Scripter",
+  "author": "foyezkabir",
+  "publishedAt": "2026-09-25T13:23:10.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Claude Code skill for Appium mobile UI automation: generates Appium 3 + WebdriverIO + Jest/TypeScript suites for Android and iOS (native, React Native, Flutter, hybrid) using a 4-tier Locators/Pages/Data/Specs model, with a stage gate that enforces finished, verified modules.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "appium",
+      "claude-code",
+      "mobile-testing",
+      "test-automation",
+      "webdriverio"
+    ],
+    "language": "JavaScript",
+    "license": null,
+    "pushed_at": "2026-09-28T07:08:54Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

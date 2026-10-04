@@ -1,0 +1,27 @@
+{
+  "id": "c57ababfd6bf7a5c0fe57f7b81c657946455695c",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/hostkey-cloud-ru/mcp-server-ru",
+  "title": "hostkey-cloud-ru/mcp-server-ru",
+  "author": "hostkey-cloud-ru",
+  "publishedAt": "2026-09-15T06:55:39.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "MCP сервер для автоматического создания и развертывания",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "hostkey",
+      "mcp-server",
+      "model-context-protocol"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-15T14:32:50Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-16T07:00:05.817Z",
+  "statut": "nouveau"
+}

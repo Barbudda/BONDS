@@ -1,0 +1,31 @@
+{
+  "id": "3099c4cf23a811f6a184839c0010080e09a47f9e",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/shibbirweb/mcp-mysql-read-only",
+  "title": "shibbirweb/mcp-mysql-read-only",
+  "author": "shibbirweb",
+  "publishedAt": "2026-09-17T06:40:48.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Read-only MySQL MCP server with runtime-switchable connections",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "database",
+      "mcp",
+      "mcp-server",
+      "mcp-servers",
+      "mysql",
+      "mysql-connector",
+      "mysql-server"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-17T08:20:50Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-17T09:22:07.774Z",
+  "statut": "nouveau"
+}

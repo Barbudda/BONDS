@@ -1,0 +1,40 @@
+{
+  "id": "d3cdfdbd9459d09416cd46f622bad8f7ad3080d2",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/idk-arsh/schema-guard",
+  "title": "idk-arsh/schema-guard",
+  "author": "idk-arsh",
+  "publishedAt": "2026-09-29T01:42:28.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Stop AI agents from writing SQL against tables and columns that do not exist. Schema snapshot + Claude Code hook + MCP server + CI check. 0 false blocks on 1,034 Spider queries.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "bigquery",
+      "claude-code",
+      "claude-code-plugin",
+      "data-engineering",
+      "databricks",
+      "dbt",
+      "duckdb",
+      "hallucination",
+      "mcp",
+      "mcp-server",
+      "pre-commit",
+      "snowflake",
+      "sql",
+      "sqlglot",
+      "text-to-sql"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-29T01:42:46Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-29T07:31:02.834Z",
+  "statut": "nouveau"
+}

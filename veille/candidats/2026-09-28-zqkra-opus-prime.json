@@ -1,0 +1,30 @@
+{
+  "id": "9d197ed104b08ffdba6871352e041a07e9507677",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/zqkra/opus-prime",
+  "title": "zqkra/opus-prime",
+  "author": "zqkra",
+  "publishedAt": "2026-09-28T06:59:24.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "A senior-engineer output style for Claude Opus 5.5 in Claude Code: answer first, strict scope, no early stops. Works in terminal, IDE, desktop, Agent SDK and Zeron.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "anthropic",
+      "claude",
+      "claude-code",
+      "opus",
+      "output-style",
+      "prompt-engineering"
+    ],
+    "language": "Shell",
+    "license": "MIT",
+    "pushed_at": "2026-09-28T06:59:28Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

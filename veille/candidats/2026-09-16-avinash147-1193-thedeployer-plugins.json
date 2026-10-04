@@ -1,0 +1,30 @@
+{
+  "id": "6fffbbad1fc8ab39a69e170e84cb862d489b87e1",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Avinash147-1193/thedeployer-plugins",
+  "title": "Avinash147-1193/thedeployer-plugins",
+  "author": "Avinash147-1193",
+  "publishedAt": "2026-09-15T16:03:53.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Skills, a Claude Code plugin, a Cursor plugin and an MCP server that check, deploy and migrate apps into your own cloud.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code-plugin",
+      "cursor-plugin",
+      "deployment",
+      "gemini-cli-extension",
+      "mcp"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-16T03:47:23Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-16T07:00:05.817Z",
+  "statut": "nouveau"
+}

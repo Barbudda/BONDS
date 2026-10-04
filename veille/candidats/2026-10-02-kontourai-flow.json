@@ -1,0 +1,33 @@
+{
+  "id": "13528b16c1d4092361845097d0ff12767eb8d42b",
+  "source": "npm",
+  "kind": "skill",
+  "url": "https://www.npmjs.com/package/@kontourai/flow",
+  "title": "@kontourai/flow",
+  "author": "GitHub Actions",
+  "publishedAt": "2026-10-01T07:33:53.722Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Process transparency for agentic work.",
+  "raw": {
+    "version": "5.1.2",
+    "repository": "https://github.com/kontourai/flow",
+    "homepage": "https://github.com/kontourai/flow#readme",
+    "license": "Apache-2.0",
+    "keywords": [
+      "agents",
+      "ai-agents",
+      "workflow",
+      "process-transparency",
+      "evidence",
+      "gates",
+      "audit-trail",
+      "claude-code",
+      "ci"
+    ],
+    "downloadsWeekly": 51360,
+    "keyword": "claude-code"
+  },
+  "collecteLe": "2026-10-02T07:00:05.032Z",
+  "statut": "nouveau"
+}

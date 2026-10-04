@@ -1,0 +1,42 @@
+{
+  "id": "5a2d4bd036e87b9b43deb9e3ca104212ed384c1a",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/MohammadHijjawi97/since-cutoff",
+  "title": "MohammadHijjawi97/since-cutoff",
+  "author": "MohammadHijjawi97",
+  "publishedAt": "2026-09-25T20:40:05.000Z",
+  "stars": 4,
+  "score": 4,
+  "description": "Find which of your exact dependency versions your coding agent writes wrong, and fix it with a small AGENTS.md note verified by a type checker.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "agents-md",
+      "ai-agents",
+      "api-changes",
+      "breaking-changes",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-skills",
+      "coding-agents",
+      "deprecation",
+      "developer-tools",
+      "knowledge-cutoff",
+      "llm",
+      "mcp-server",
+      "model-context-protocol",
+      "pre-commit-hook",
+      "python",
+      "static-analysis"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-28T04:47:17Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

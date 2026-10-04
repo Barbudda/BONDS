@@ -1,0 +1,26 @@
+{
+  "id": "9779c49fe7ccd9d6e66c08828998009466741305",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://fastinsight.ai/docs/mcp",
+  "title": "Fast Insight (ai.fastinsight/fast-insight)",
+  "author": "ai.fastinsight",
+  "publishedAt": "2026-09-24T01:15:09.685Z",
+  "stars": 0,
+  "score": 2,
+  "description": "AI-moderated voice and video interviews with a real consumer panel in 56 countries.",
+  "raw": {
+    "name": "ai.fastinsight/fast-insight",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://fastinsight.ai/docs/mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-24T01:15:09.685604Z"
+  },
+  "collecteLe": "2026-09-29T07:31:02.834Z",
+  "statut": "nouveau"
+}

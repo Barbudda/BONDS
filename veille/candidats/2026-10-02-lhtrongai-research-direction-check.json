@@ -1,0 +1,29 @@
+{
+  "id": "85f6c9ba6f293f6bff0d1e360c5b085834e1c910",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/lhtrongai/research-direction-check",
+  "title": "lhtrongai/research-direction-check",
+  "author": "lhtrongai",
+  "publishedAt": "2026-10-02T01:53:09.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Pre-commit review for robot learning research plans: checks prior art, confounded comparisons, sample size and claim scope before you start. An Agent Skill (SKILL.md).",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "claude-skills",
+      "research-tools",
+      "robot-learning",
+      "vla"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-10-02T07:01:21Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-02T07:00:05.032Z",
+  "statut": "nouveau"
+}

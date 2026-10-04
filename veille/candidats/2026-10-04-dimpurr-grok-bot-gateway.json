@@ -1,0 +1,28 @@
+{
+  "id": "e00097e0837655b1fc053c55ef7262d101c138ef",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/dimpurr/grok-bot-gateway",
+  "title": "dimpurr/grok-bot-gateway",
+  "author": "dimpurr",
+  "publishedAt": "2026-10-03T13:26:38.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Grok Bot's official external channel gateway, with a return path you choose.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "claude-skills",
+      "grok-bot",
+      "webhook"
+    ],
+    "language": "Python",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-10-03T13:59:54Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-04T07:00:05.128Z",
+  "statut": "nouveau"
+}

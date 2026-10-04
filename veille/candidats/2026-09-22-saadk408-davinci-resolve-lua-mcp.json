@@ -1,0 +1,32 @@
+{
+  "id": "4155f7c5096c8046a6f293d00e75eb63f59d5e47",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/saadk408/davinci-resolve-lua-mcp",
+  "title": "saadk408/davinci-resolve-lua-mcp",
+  "author": "saadk408",
+  "publishedAt": "2026-09-21T20:36:57.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Control the free edition of DaVinci Resolve 21.1 from Claude through a Lua script that runs inside Resolve.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "blackmagic",
+      "claude-desktop",
+      "davinci-resolve",
+      "lua",
+      "mcp",
+      "mcp-server",
+      "mcpb",
+      "video-editing"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-22T04:41:52Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-22T07:00:03.613Z",
+  "statut": "nouveau"
+}

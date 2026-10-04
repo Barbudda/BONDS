@@ -1,0 +1,31 @@
+{
+  "id": "5393b11478f8222125aa14131da41ac1c1e06d2c",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/signado-io/signado-skills",
+  "title": "signado-io/signado-skills",
+  "author": "signado-io",
+  "publishedAt": "2026-10-03T13:58:17.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Agent Skills for Signado: LinkedIn warm lead workflows through the Signado MCP server.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-skills",
+      "lead-generation",
+      "linkedin",
+      "mcp"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-10-03T15:10:28Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-04T07:00:05.128Z",
+  "statut": "nouveau"
+}

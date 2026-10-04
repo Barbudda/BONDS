@@ -1,0 +1,36 @@
+{
+  "id": "26a8e1ec4cdcff30c65a9007312d03e15066792c",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/warrendeanlangeveldt/context-graph",
+  "title": "warrendeanlangeveldt/context-graph",
+  "author": "warrendeanlangeveldt",
+  "publishedAt": "2026-10-01T12:22:20.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Gives AI coding agents the why behind your code, and makes them keep it: file cards, rules and decisions in git, delivered before every edit. Claude Code and Codex.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "agentic-coding",
+      "ai-agents",
+      "architecture-decision-records",
+      "claude-code",
+      "claude-code-plugin",
+      "codex",
+      "coding-agents",
+      "context-engineering",
+      "developer-tools",
+      "knowledge-graph",
+      "mcp",
+      "mcp-server"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-02T00:07:52Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-02T07:00:05.032Z",
+  "statut": "nouveau"
+}

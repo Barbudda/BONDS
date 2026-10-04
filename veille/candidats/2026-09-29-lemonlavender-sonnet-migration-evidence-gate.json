@@ -1,0 +1,31 @@
+{
+  "id": "2f23d156e1003deca7998f65861e704ab9ad039f",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/lemonlavender/sonnet-migration-evidence-gate",
+  "title": "lemonlavender/sonnet-migration-evidence-gate",
+  "author": "lemonlavender",
+  "publishedAt": "2026-09-29T02:22:15.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Evaluate Claude Sonnet model migrations with paired workload evidence, critical quality gates, normalized token costs, compatibility checks, and reversible rollout plans.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "anthropic",
+      "claude-sonnet-5-5",
+      "ipollowork",
+      "ipollowork-plugin",
+      "llm-migration",
+      "model-evaluation"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-29T02:25:47Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-29T07:31:02.834Z",
+  "statut": "nouveau"
+}

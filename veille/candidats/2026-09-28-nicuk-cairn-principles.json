@@ -1,0 +1,30 @@
+{
+  "id": "aa292163c0ecb0bb148203e1bb70f73424174c27",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/nicuk/cairn-principles",
+  "title": "nicuk/cairn-principles",
+  "author": "nicuk",
+  "publishedAt": "2026-09-27T04:39:57.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Cairn: the principles, evidence and design decisions behind three Claude Code plugins that check the claims AI systems make.",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "ai-agents",
+      "cairn",
+      "claude-code",
+      "claude-plugin",
+      "claude-skills",
+      "developer-tools"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-27T07:39:59Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

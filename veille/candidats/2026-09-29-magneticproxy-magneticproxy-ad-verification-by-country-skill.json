@@ -1,0 +1,33 @@
+{
+  "id": "b79e4e94abb14a470335aaacfc4069438b3a6350",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/MagneticProxy/magneticproxy-ad-verification-by-country-skill",
+  "title": "MagneticProxy/magneticproxy-ad-verification-by-country-skill",
+  "author": "MagneticProxy",
+  "publishedAt": "2026-09-29T01:58:28.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Ad Verification by Country and Landing Page QA with Magnetic Proxy. Installable agent skill with examples, output templates and product guidance.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "ad-verification",
+      "agent-skill",
+      "agent-skills",
+      "ai-agents",
+      "browser-automation",
+      "geo-qa",
+      "geo-testing",
+      "residential-proxies",
+      "residential-proxy"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-29T02:32:00Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-29T07:31:02.834Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "49f4dc7183dbcee268d61683e4ce5c24fe0ec8bd",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/bislink360/styled-markdown",
+  "title": "bislink360/styled-markdown",
+  "author": "bislink360",
+  "publishedAt": "2026-09-27T02:59:23.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Styled Markdown (.smd): Markdown for developers, PMs and AI agents — callouts, colors, diagrams, decisions, risks, APIs, KPIs. VS Code extension, CLI and agent skills with token-efficient agent views.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "ai-agents",
+      "claude-skills",
+      "documentation",
+      "llm",
+      "markdown",
+      "mermaid",
+      "vscode-extension"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-28T06:18:28Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

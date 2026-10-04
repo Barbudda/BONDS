@@ -1,0 +1,32 @@
+{
+  "id": "9dcb6791c92b999a9e62d7b4cf678f3c57ea5963",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/bhupenderlost/scout",
+  "title": "bhupenderlost/scout",
+  "author": "bhupenderlost",
+  "publishedAt": "2026-09-21T20:14:54.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Scout explores your codebase so you don't have to.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "claude-code",
+      "claude-code-skill",
+      "claude-skills",
+      "cli",
+      "docs",
+      "documentation",
+      "javascript",
+      "typescript"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-21T20:17:29Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-22T07:00:03.613Z",
+  "statut": "nouveau"
+}

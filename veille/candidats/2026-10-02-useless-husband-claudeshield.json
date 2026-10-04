@@ -1,0 +1,34 @@
+{
+  "id": "a9017f0aec4383abe419a7cbc30f428cfa0271e6",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/useless-husband/claudeshield",
+  "title": "useless-husband/claudeshield",
+  "author": "useless-husband",
+  "publishedAt": "2026-10-02T01:20:21.000Z",
+  "stars": 0,
+  "score": 1,
+  "description": "Hand sensitive files to Claude Code without the sensitive values leaving your machine: masking hooks, pinned-TLS preflight, encrypted transcript vault, egress control, extension audit",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "claude-code",
+      "data-masking",
+      "go",
+      "hooks",
+      "macos",
+      "pii",
+      "privacy",
+      "sandbox",
+      "security",
+      "taiwan"
+    ],
+    "language": "Go",
+    "license": "MIT",
+    "pushed_at": "2026-10-02T06:23:28Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-02T07:00:05.032Z",
+  "statut": "nouveau"
+}

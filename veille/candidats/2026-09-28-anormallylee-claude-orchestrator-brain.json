@@ -1,0 +1,29 @@
+{
+  "id": "716ae1f6820e5916f372f3aea4081bce076a2756",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Anormallylee/claude-orchestrator-brain",
+  "title": "Anormallylee/claude-orchestrator-brain",
+  "author": "Anormallylee",
+  "publishedAt": "2026-09-24T05:04:38.000Z",
+  "stars": 1,
+  "score": 3,
+  "description": "让一个 Claude Code 会话当主脑：派活、独立验收、合入、记账，调度多个并行开发会话（非官方）",
+  "raw": {
+    "topic": "claude-code-skills",
+    "topics": [
+      "claude-code",
+      "claude-code-plugin",
+      "claude-code-skills",
+      "multi-agent",
+      "orchestration"
+    ],
+    "language": "Shell",
+    "license": "MIT",
+    "pushed_at": "2026-09-26T07:57:27Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

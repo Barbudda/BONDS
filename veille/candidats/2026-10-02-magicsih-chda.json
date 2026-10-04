@@ -1,0 +1,37 @@
+{
+  "id": "1ba23e3ba7d239e1fe552b91ce7ed9b1540fd2f2",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/magicsih/chda",
+  "title": "magicsih/chda",
+  "author": "magicsih",
+  "publishedAt": "2026-10-01T01:43:47.000Z",
+  "stars": 1,
+  "score": 1,
+  "description": "Terminal with a git worktree sidebar and a live status board for Claude Code and Codex. Ghostty core, Rust, GPUI.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "claude-code",
+      "codex",
+      "coding-agents",
+      "ghostty",
+      "git-worktree",
+      "gpui",
+      "libghostty",
+      "llm",
+      "macos",
+      "rust",
+      "terminal",
+      "terminal-emulator",
+      "worktree"
+    ],
+    "language": "Rust",
+    "license": "MIT",
+    "pushed_at": "2026-10-02T06:22:08Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-02T07:00:05.032Z",
+  "statut": "nouveau"
+}

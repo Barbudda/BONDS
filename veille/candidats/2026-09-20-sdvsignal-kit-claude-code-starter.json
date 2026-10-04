@@ -1,0 +1,30 @@
+{
+  "id": "0cd100532335ca7beef42f134019fa556ad1daf6",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/sdvsignal/kit-claude-code-starter",
+  "title": "sdvsignal/kit-claude-code-starter",
+  "author": "sdvsignal",
+  "publishedAt": "2026-09-19T19:01:02.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Claude Code setup for any repo in ~15 min: CLAUDE.md example, .claude/settings.json permission allowlist, 3 skills, mcp.json example. MIT.",
+  "raw": {
+    "topic": "claude-code-skills",
+    "topics": [
+      "claude-code",
+      "claude-code-plugin",
+      "claude-code-skills",
+      "claude-md",
+      "developer-tools",
+      "mcp"
+    ],
+    "language": "Shell",
+    "license": "MIT",
+    "pushed_at": "2026-09-20T03:36:34Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "adc3fe04515c9f60a8e0fec42b0d3a494ce0c46c",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/autosubtitles/skills",
+  "title": "autosubtitles/skills",
+  "author": "autosubtitles",
+  "publishedAt": "2026-09-21T10:43:09.000Z",
+  "stars": 1,
+  "score": 5,
+  "description": "Add styled, burned-in captions to a video from the command line or an AI agent. Renders locally in your own Chrome.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "captions",
+      "claude-code-skills",
+      "claude-skills",
+      "cli",
+      "codex-skills",
+      "gemini-cli-skills",
+      "subtitles",
+      "video"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-21T21:09:13Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-22T07:00:03.613Z",
+  "statut": "nouveau"
+}

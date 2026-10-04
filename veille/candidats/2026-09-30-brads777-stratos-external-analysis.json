@@ -1,0 +1,34 @@
+{
+  "id": "47630dfca30466812a024f119038f5b13de7c981",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Brads777/stratos-external-analysis",
+  "title": "Brads777/stratos-external-analysis",
+  "author": "Brads777",
+  "publishedAt": "2026-09-30T05:39:49.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Eight Claude skills that run an evidence-backed industry and competitor analysis — 10-K-seeded PESTEL, Porter's Five Forces, trending influence factors, two-tier KSF scorecards, 36-vector strategic maps with blue-ocean whitespace — and deliver a cited research report plus an executive PowerPoint.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "blue-ocean-strategy",
+      "business-education",
+      "claude",
+      "claude-skills",
+      "competitive-analysis",
+      "key-success-factors",
+      "pestel",
+      "porters-five-forces",
+      "strategic-management",
+      "strategy"
+    ],
+    "language": "Python",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-09-30T06:17:34Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-30T08:58:31.154Z",
+  "statut": "nouveau"
+}

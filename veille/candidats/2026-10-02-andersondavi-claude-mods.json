@@ -1,0 +1,29 @@
+{
+  "id": "91377d2a4ec40b52bfc505d9bd5ffbbf7556e05a",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/AndersonDavi/claude-mods",
+  "title": "AndersonDavi/claude-mods",
+  "author": "AndersonDavi",
+  "publishedAt": "2026-10-01T21:21:43.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Mods for Claude Code. usage-weather: a weather forecast for your usage — context, cost, cache and plan limits above the prompt. 8 languages, any time zone.",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "claude-code",
+      "claude-code-mod",
+      "claude-code-mods",
+      "claude-code-plugin",
+      "claude-plugin"
+    ],
+    "language": "TypeScript",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-10-01T22:36:57Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-02T07:00:05.032Z",
+  "statut": "nouveau"
+}

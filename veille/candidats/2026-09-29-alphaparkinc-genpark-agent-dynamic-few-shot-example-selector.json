@@ -1,0 +1,34 @@
+{
+  "id": "c749c704f9f074e9fe84ba2d33fc16f4db92421c",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/alphaparkinc/genpark-agent-dynamic-few-shot-example-selector-skill",
+  "title": "alphaparkinc/genpark-agent-dynamic-few-shot-example-selector-skill",
+  "author": "alphaparkinc",
+  "publishedAt": "2026-09-29T00:54:22.000Z",
+  "stars": 7,
+  "score": 4,
+  "description": "Dynamic few-shot in-context exemplar selector utilizing semantic token overlap, cosine similarity and Maximal Marginal Relevance (MMR) diversity ranking for prompt optimization.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "agent-skills",
+      "agent-tools",
+      "ai-agent",
+      "claude-desktop",
+      "cursor",
+      "developer-tools",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "zero-dependency"
+    ],
+    "language": "Python",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-09-29T00:54:45Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-29T07:31:02.834Z",
+  "statut": "nouveau"
+}

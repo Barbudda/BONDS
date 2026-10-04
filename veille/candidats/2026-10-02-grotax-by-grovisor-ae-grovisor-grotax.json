@@ -1,0 +1,26 @@
+{
+  "id": "159a7df9196f9894fbeb704ba4fce4fe227b4c2a",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://grovisor.ae/tools",
+  "title": "groTAX by Grovisor (ae.grovisor/grotax)",
+  "author": "ae.grovisor",
+  "publishedAt": "2026-10-02T03:01:23.583Z",
+  "stars": 0,
+  "score": -1,
+  "description": "UAE Corporate Tax: CT computation, SBR, penalties, free zone test, TP and health-check.",
+  "raw": {
+    "name": "ae.grovisor/grotax",
+    "version": "1.2.0",
+    "repository": null,
+    "websiteUrl": "https://grovisor.ae/tools",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-02T03:01:23.583792Z"
+  },
+  "collecteLe": "2026-10-02T07:00:05.032Z",
+  "statut": "nouveau"
+}

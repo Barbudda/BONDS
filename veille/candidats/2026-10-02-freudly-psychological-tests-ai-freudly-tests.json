@@ -1,0 +1,26 @@
+{
+  "id": "4dd9edf1e6abb6450fc9578b034a91a78b4ffe8b",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://freudly.ai/",
+  "title": "Freudly psychological tests (ai.freudly/tests)",
+  "author": "ai.freudly",
+  "publishedAt": "2026-10-01T09:45:12.388Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Find psychological self-assessment tests in English, Spanish and Russian, with links to take them.",
+  "raw": {
+    "name": "ai.freudly/tests",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://freudly.ai/",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-01T09:45:12.388089Z"
+  },
+  "collecteLe": "2026-10-02T07:00:05.032Z",
+  "statut": "nouveau"
+}

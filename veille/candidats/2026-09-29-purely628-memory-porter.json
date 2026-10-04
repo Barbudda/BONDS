@@ -1,0 +1,29 @@
+{
+  "id": "b97a1124002f6f2dd84b6538344fe010a9cb53df",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/purely628/memory-porter",
+  "title": "purely628/memory-porter",
+  "author": "purely628",
+  "publishedAt": "2026-09-29T03:07:04.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "跨项目记忆搬运工：把常用提示沉淀成 markdown 记忆库，新会话一句「按老规矩来」直接续上",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "codex",
+      "deepseek-harness",
+      "zcode"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-09-29T03:07:24Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-29T07:31:02.834Z",
+  "statut": "nouveau"
+}

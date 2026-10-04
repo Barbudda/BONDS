@@ -1,0 +1,35 @@
+{
+  "id": "a5e27d87c43651399eef853b19f86378f3e9511a",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Skt329/senior-engineer",
+  "title": "Skt329/senior-engineer",
+  "author": "Skt329",
+  "publishedAt": "2026-10-01T19:07:04.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Claude Code plugin that makes Claude work like a senior engineer. It plans before coding, asks before subagents, and never touches your git history.",
+  "raw": {
+    "topic": "claude-code-skills",
+    "topics": [
+      "ai-agents",
+      "anthropic",
+      "anthropic-ai",
+      "anthropic-claude",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-code-skills",
+      "developer-tools",
+      "developer-tools-ai-agent",
+      "hooks",
+      "subagents"
+    ],
+    "language": "PowerShell",
+    "license": "MIT",
+    "pushed_at": "2026-10-01T21:10:18Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-02T07:00:05.032Z",
+  "statut": "nouveau"
+}

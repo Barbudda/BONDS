@@ -1,0 +1,35 @@
+{
+  "id": "59f7f7117d42e867af475f6af9dc76f824cc0db1",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/Alpha-Park/genpark-blackboard-architecture-shared-memory-skill",
+  "title": "Alpha-Park/genpark-blackboard-architecture-shared-memory-skill",
+  "author": "Alpha-Park",
+  "publishedAt": "2026-09-28T05:13:56.000Z",
+  "stars": 7,
+  "score": 4,
+  "description": "Blackboard pattern architecture for multi-agent coordination with Knowledge Sources and prioritized agenda controller.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "agenda-controller",
+      "agent-skills",
+      "blackboard-pattern",
+      "coordination",
+      "knowledge-sources",
+      "mcp-server",
+      "model-context-protocol",
+      "multi-agent",
+      "python",
+      "shared-memory",
+      "swarm-orchestration"
+    ],
+    "language": "Python",
+    "license": null,
+    "pushed_at": "2026-09-28T05:14:18Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

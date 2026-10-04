@@ -1,0 +1,39 @@
+{
+  "id": "4e2adf0d09874a78115eab17900939c1436f3423",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/B0yko/go-public",
+  "title": "B0yko/go-public",
+  "author": "B0yko",
+  "publishedAt": "2026-09-29T06:56:56.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Audit a private git repo before you open-source it: scans every ref, commit, message, author and binary for secrets, personal data, organisation identifiers, local paths, file metadata and licence history, then writes a clean export and re-scans it. CLI and Claude Code plugin.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "claude-code",
+      "claude-code-plugin",
+      "cli",
+      "devsecops",
+      "exif",
+      "git",
+      "git-history",
+      "metadata-removal",
+      "open-source",
+      "pii-detection",
+      "privacy",
+      "python",
+      "secret-scanning",
+      "secrets-detection",
+      "security-tools"
+    ],
+    "language": "Python",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-09-29T07:03:35Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-29T07:31:02.834Z",
+  "statut": "nouveau"
+}

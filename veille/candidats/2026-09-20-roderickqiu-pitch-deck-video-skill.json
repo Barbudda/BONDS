@@ -1,0 +1,32 @@
+{
+  "id": "b191308e213cd8d7dba893d53fd74d6a8886ccce",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/RoderickQiu/pitch-deck-video-skill",
+  "title": "RoderickQiu/pitch-deck-video-skill",
+  "author": "RoderickQiu",
+  "publishedAt": "2026-09-20T06:35:27.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "A Claude Code skill that generates a narrated product demo video by driving your real app in a browser, then re-cuts it in ~2 minutes when the UI changes. Nothing in the edit is hand-timed: scene lengths come from measured narration, footage stretches to fit, camera moves from live element bounds.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "claude-code",
+      "claude-skill",
+      "demo-video",
+      "playwright",
+      "product-demo",
+      "remotion",
+      "screencast",
+      "video-generation"
+    ],
+    "language": "JavaScript",
+    "license": null,
+    "pushed_at": "2026-09-20T07:06:06Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

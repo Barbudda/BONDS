@@ -1,0 +1,27 @@
+{
+  "id": "8ff91a522d75cdc0096b7b1f6d38b9a6d9efa4bf",
+  "source": "marketplaces",
+  "kind": "plugin",
+  "url": "https://github.com/Vanguard-oss/vanguard-advisor-tools",
+  "title": "vanguard-advisor-tools (claude-plugins-official)",
+  "author": "Vanguard",
+  "publishedAt": null,
+  "stars": 0,
+  "score": 6,
+  "description": "Vanguard Advisor Tools for financial professionals: research and compare funds and ETFs across the industry and prepare for client conversations, using Vanguard's advisor connector in Claude.",
+  "raw": {
+    "marketplace": "anthropics/claude-plugins-official",
+    "name": "vanguard-advisor-tools",
+    "category": "productivity",
+    "version": null,
+    "homepage": "https://advisors.vanguard.com",
+    "keywords": [],
+    "source": {
+      "source": "url",
+      "url": "https://github.com/Vanguard-oss/vanguard-advisor-tools.git",
+      "sha": "328fe9f61fe7a375b87a6492e265b4a5a955b0ce"
+    }
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

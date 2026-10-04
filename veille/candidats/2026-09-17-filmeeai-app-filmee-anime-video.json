@@ -1,0 +1,26 @@
+{
+  "id": "6dd2feda8d8a70f6cdb1ea39b485a1ce942b955f",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://filmee.app/developers",
+  "title": "FilmeeAi (app.filmee/anime-video)",
+  "author": "app.filmee",
+  "publishedAt": "2026-09-17T00:27:05.818Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Turn a one-line story idea into a narrated anime video with BGM and subtitles, from any AI agent.",
+  "raw": {
+    "name": "app.filmee/anime-video",
+    "version": "1.1.1",
+    "repository": null,
+    "websiteUrl": "https://filmee.app/developers",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-17T00:27:05.818431Z"
+  },
+  "collecteLe": "2026-09-17T09:22:07.774Z",
+  "statut": "nouveau"
+}

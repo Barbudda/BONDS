@@ -1,0 +1,29 @@
+{
+  "id": "44882824f8041cd82805f2a21adb4e5bb0c78dab",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/tesslagoblin/screenwriting-craft-bank",
+  "title": "tesslagoblin/screenwriting-craft-bank",
+  "author": "tesslagoblin",
+  "publishedAt": "2026-09-27T19:56:01.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "A Claude skill that turns 'that scene was great' into a reusable technique card, with your raw reaction kept word for word",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "claude",
+      "claude-skills",
+      "notion",
+      "screenwriting",
+      "tv-writing"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-27T20:11:38Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

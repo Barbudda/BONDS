@@ -1,0 +1,32 @@
+{
+  "id": "a0842fca139410304ba48ec8c49ec349b6bc89bc",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/blaze-apps/appdrift",
+  "title": "blaze-apps/appdrift",
+  "author": "blaze-apps",
+  "publishedAt": "2026-10-01T23:08:21.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "AppDrift MCP server: app-store keyword observations and reviewable listing drafts for Claude, Cursor and other MCP clients (npm: appdrift-mcp)",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "app-store",
+      "app-store-optimization",
+      "aso",
+      "google-play",
+      "keyword-research",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-01T23:08:25Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-02T07:00:05.032Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "50dd10d27a645ea9f2ba844b6db921e292178e70",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://lightdrift.ai/",
+  "title": "Lightdrift Images MCP (ai.lightdrift/images)",
+  "author": "ai.lightdrift",
+  "publishedAt": "2026-09-22T04:19:38.423Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Search images with text, reference images, or both via Voyage, with source licenses and attribution.",
+  "raw": {
+    "name": "ai.lightdrift/images",
+    "version": "1.1.0",
+    "repository": null,
+    "websiteUrl": "https://lightdrift.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-22T04:19:38.423239Z"
+  },
+  "collecteLe": "2026-09-22T07:00:03.613Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "f3be87e9aeef28814fafa0cc29818a611df05224",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/alphaparkinc/genpark-task-dag-critical-path-scheduler-skill",
+  "title": "alphaparkinc/genpark-task-dag-critical-path-scheduler-skill",
+  "author": "alphaparkinc",
+  "publishedAt": "2026-09-28T05:14:32.000Z",
+  "stars": 7,
+  "score": 3,
+  "description": "Directed Acyclic Graph (DAG) task scheduling engine implementing Critical Path Method (CPM) and slack computation.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "agent-skills",
+      "cpm",
+      "critical-path-method",
+      "dag-scheduler",
+      "mcp-server",
+      "model-context-protocol",
+      "project-planning",
+      "python",
+      "task-dag",
+      "topological-sort",
+      "workflow-orchestration"
+    ],
+    "language": "Python",
+    "license": null,
+    "pushed_at": "2026-09-28T05:14:58Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "229a8babbca805a4dc1e09e8fb7817ca24ad9b9d",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/beatra-ai/ai-storyboard-generator-skill",
+  "title": "beatra-ai/ai-storyboard-generator-skill",
+  "author": "beatra-ai",
+  "publishedAt": "2026-09-17T05:38:18.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "AI storyboard generator agent skill for Claude Code, Codex & OpenClaw: turn a script, scene, or ad brief into a practical shot list and a few storyboard key-frame images for film, ads, animation, and social video. AI分镜生成 · 分镜表",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-storyboard-generator",
+      "claude-code",
+      "claude-skills",
+      "codex",
+      "filmmaking",
+      "image-generation",
+      "keyframes",
+      "openclaw",
+      "script-to-storyboard",
+      "shot-list",
+      "skill-md",
+      "storyboard",
+      "storyboard-generator",
+      "text-to-image"
+    ],
+    "language": "Python",
+    "license": "MIT-0",
+    "pushed_at": "2026-09-17T08:55:14Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-17T09:22:07.774Z",
+  "statut": "nouveau"
+}

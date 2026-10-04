@@ -1,0 +1,26 @@
+{
+  "id": "cd73ff8cd7444dc3b1159d4875be26471367816b",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://connie.ai/docs/mcp",
+  "title": "Connie (ai.connie/connie)",
+  "author": "ai.connie",
+  "publishedAt": "2026-09-28T12:16:49.866Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Search and update Records and Lists, import and export CSVs, and run enrichment in Connie.",
+  "raw": {
+    "name": "ai.connie/connie",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://connie.ai/docs/mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-28T12:16:49.866821Z"
+  },
+  "collecteLe": "2026-09-29T07:31:02.834Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "316b7002dffeb5f18a67511db4c642b9d774696b",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/nandnijaiswal/saferun",
+  "title": "nandnijaiswal/saferun",
+  "author": "nandnijaiswal",
+  "publishedAt": "2026-10-01T14:07:33.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Safety layer for AI coding agents. Every command, edit, install, MCP call and deploy checked before it runs: ALLOW / REVIEW / BLOCK. One-line Claude Code plugin.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "ai-agents",
+      "ai-safety",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-skills",
+      "devtools",
+      "guardrails",
+      "hooks",
+      "security"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-01T14:07:54Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-02T07:00:05.032Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "fa26f9f874fecdb007c7e586e0262b82b00e9fde",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/sharkusmanch/retroachievements-mcp",
+  "title": "sharkusmanch/retroachievements-mcp",
+  "author": "sharkusmanch",
+  "publishedAt": "2026-09-30T02:23:54.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Token-efficient MCP server for the RetroAchievements Web API — all 38 endpoints in 15 read-only tools, stdio + Streamable HTTP, attested multi-arch image",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "achievements",
+      "ai-tools",
+      "claude",
+      "docker",
+      "emulation",
+      "homelab",
+      "llm",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "nodejs",
+      "retro-gaming",
+      "retroachievements",
+      "slsa",
+      "typescript"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-30T03:26:28Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-30T08:58:31.154Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "cad873cd051cff2b7d993b8128591768d88dafa1",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/ctaxnagomi/dgui-hypermem",
+  "title": "ctaxnagomi/dgui-hypermem",
+  "author": "ctaxnagomi",
+  "publishedAt": "2026-09-19T06:16:17.000Z",
+  "stars": 1,
+  "score": 2,
+  "description": "DGUI-HyperMem (DeckerGUI HyperMemory) - self-hosted hybrid memory MCP server on Cloudflare Workers with a JEV (Choice/Noul/Score) reasoning layer and a HuggingFace training-brain flywheel.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "cloudflare-workers",
+      "d1",
+      "deckergui",
+      "jev",
+      "long-term-memory",
+      "mcp",
+      "mcp-server",
+      "memory",
+      "system-one",
+      "typesafe",
+      "vectorize"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-20T07:44:54Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

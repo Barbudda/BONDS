@@ -1,0 +1,29 @@
+{
+  "id": "720e2284300088046eb1903293ad2ceb712cfb59",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/meganemura/pull-request-pane",
+  "title": "meganemura/pull-request-pane",
+  "author": "meganemura",
+  "publishedAt": "2026-09-15T14:06:44.000Z",
+  "stars": 0,
+  "score": -2,
+  "description": "A Claude Mod that shows the session's GitHub pull requests in a pane beside the transcript: quote a description into the prompt box, watch checks and review status",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "claude-code",
+      "claude-code-plugin",
+      "claude-mods",
+      "github-cli",
+      "typescript"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-16T06:49:38Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-16T07:00:05.817Z",
+  "statut": "nouveau"
+}

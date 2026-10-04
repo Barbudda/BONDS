@@ -1,0 +1,34 @@
+{
+  "id": "a034b088591d09caa192047e2f4f1b93c4dfb085",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/alphaparkinc/genpark-agent-multimodal-document-table-extractor-skill",
+  "title": "alphaparkinc/genpark-agent-multimodal-document-table-extractor-skill",
+  "author": "alphaparkinc",
+  "publishedAt": "2026-09-29T00:56:21.000Z",
+  "stars": 7,
+  "score": 4,
+  "description": "Heuristic multi-column document and tabular markdown extractor converting ASCII/OCR text dumps, aligned spacing, and CSV/TSV into clean GitHub Flavored Markdown and typed JSON.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "agent-skills",
+      "agent-tools",
+      "ai-agent",
+      "claude-desktop",
+      "cursor",
+      "developer-tools",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "zero-dependency"
+    ],
+    "language": "Python",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-09-29T00:56:40Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-29T07:31:02.834Z",
+  "statut": "nouveau"
+}

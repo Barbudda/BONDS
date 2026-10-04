@@ -1,0 +1,21 @@
+{
+  "id": "1bb36016806907311ae6c7685036562fb97c2de4",
+  "source": "hn",
+  "kind": "inconnu",
+  "url": "https://www.forensicdbg.com/",
+  "title": "Show HN: I built a post-mortem debugger for native Windows x64/x86 crashes",
+  "author": "Loren_SL",
+  "publishedAt": "2026-09-23T19:15:55.000Z",
+  "stars": 37,
+  "score": -2,
+  "description": "Hello HN! I've spent years debugging Windows crashes with tools that were either friendly but limited (e.g. Visual Studio) or powerful but archaic (e.g. WinDbg). I developed patterns and methods for understanding what was going on, and decided to build it into a much more effective debugging tool ca",
+  "raw": {
+    "objectID": "49821086",
+    "hnUrl": "https://news.ycombinator.com/item?id=49821086",
+    "points": 37,
+    "num_comments": 7,
+    "query": "mcp server"
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

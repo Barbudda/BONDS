@@ -1,0 +1,34 @@
+{
+  "id": "cb9f6689c1d127340f6de5fba7d2a384682aab52",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/alphaparkinc/genpark-enterprise-slide-deck-narrative-compiler-skill",
+  "title": "alphaparkinc/genpark-enterprise-slide-deck-narrative-compiler-skill",
+  "author": "alphaparkinc",
+  "publishedAt": "2026-09-30T03:49:26.000Z",
+  "stars": 7,
+  "score": 3,
+  "description": "Enterprise Presentation & Slide Deck Narrative Structure Compiler (inspired by Tencent WorkBuddy Goal-to-PPT Workflows). Transforms raw enterprise documents, meeting transcripts, and KPI metrics into structured executive slide decks with layout templates, card callouts, speaker notes, and timing budgets.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "agentic-commerce",
+      "autonomous-agent",
+      "developer-tools",
+      "enterprise-ai",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "personal-agent",
+      "work-agent",
+      "zero-dependency"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-30T03:49:48Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-30T08:58:31.154Z",
+  "statut": "nouveau"
+}

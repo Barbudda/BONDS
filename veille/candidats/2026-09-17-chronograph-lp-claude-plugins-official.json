@@ -1,0 +1,27 @@
+{
+  "id": "305e4eb33051e4242c2521f82f0a2a903c787d11",
+  "source": "marketplaces",
+  "kind": "plugin",
+  "url": "https://github.com/chronograph-pe/chronograph-lp-claude-plugin",
+  "title": "chronograph-lp (claude-plugins-official)",
+  "author": "Chronograph",
+  "publishedAt": null,
+  "stars": 0,
+  "score": 7,
+  "description": "Portfolio monitoring and analytics for private-capital LP teams using the Chronograph connector: cashflow forecasting, commitment pacing, look-through exposure scans and GP-meeting prep. Requires a Chronograph account and the Chronograph connector.",
+  "raw": {
+    "marketplace": "anthropics/claude-plugins-official",
+    "name": "chronograph-lp",
+    "category": "productivity",
+    "version": null,
+    "homepage": "https://www.chronograph.pe/",
+    "keywords": [],
+    "source": {
+      "source": "url",
+      "url": "https://github.com/chronograph-pe/chronograph-lp-claude-plugin.git",
+      "sha": "322b2d3fbd4db0a2eeed117e3b3c31522408ae6f"
+    }
+  },
+  "collecteLe": "2026-09-17T09:22:07.774Z",
+  "statut": "nouveau"
+}

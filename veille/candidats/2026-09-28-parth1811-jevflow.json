@@ -1,0 +1,38 @@
+{
+  "id": "c01e43f36945f82194d889cbfb830e6325989a9d",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Parth1811/JevFlow",
+  "title": "Parth1811/JevFlow",
+  "author": "Parth1811",
+  "publishedAt": "2026-09-24T14:17:06.000Z",
+  "stars": 6,
+  "score": 6,
+  "description": "A Claude Code plugin that keeps your AI agents honest. Claude plans tasks as phases with checks, and when it tries to stop, Jevflow runs them and asks Jev if the work is really done. Many agents, one plan, with a live viewer to watch it all.",
+  "raw": {
+    "topic": "claude-code-skills",
+    "topics": [
+      "claude",
+      "claude-code",
+      "claude-code-hooks",
+      "claude-code-marketplace",
+      "claude-code-plugin",
+      "claude-code-plugins",
+      "claude-code-plugins-marketplace",
+      "claude-code-skill",
+      "claude-code-skills",
+      "claude-code-subagents",
+      "jev",
+      "jev-ai",
+      "typesafe-ai",
+      "typesafe-jev"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-27T22:30:35Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

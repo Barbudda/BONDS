@@ -1,0 +1,35 @@
+{
+  "id": "b222707bc2648565fac3cc0ccf5109a085d2ba5f",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/btschwertfeger/Corvee",
+  "title": "btschwertfeger/Corvee",
+  "author": "btschwertfeger",
+  "publishedAt": "2026-09-18T06:04:14.000Z",
+  "stars": 1,
+  "score": 3,
+  "description": "A local, multi-agent-aware CLI task tracker and fact store for AI coding agents, with humans as a secondary user.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "agentic-ai",
+      "agentic-coding",
+      "agentic-development",
+      "agentic-engineering",
+      "agentic-workflows",
+      "ai-agents",
+      "fact-checking",
+      "mcp",
+      "mcp-server",
+      "productivity",
+      "task-manager"
+    ],
+    "language": "Python",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-09-20T07:59:17Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

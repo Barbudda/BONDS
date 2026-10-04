@@ -1,0 +1,26 @@
+{
+  "id": "cf4fc42adc7edfd3d2f25faf99e09a3b9afc6e30",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://kyras.ai/fonctionnalites/serveur-mcp",
+  "title": "Kyras (ai.kyras/kyras)",
+  "author": "ai.kyras",
+  "publishedAt": "2026-10-03T06:11:00.412Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Marketing analytics from your real data: GA4, Piano, Matomo, Shopify, Google Ads, Meta Ads.",
+  "raw": {
+    "name": "ai.kyras/kyras",
+    "version": "0.1.0",
+    "repository": null,
+    "websiteUrl": "https://kyras.ai/fonctionnalites/serveur-mcp/",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-03T06:11:00.412792Z"
+  },
+  "collecteLe": "2026-10-04T07:00:05.128Z",
+  "statut": "nouveau"
+}

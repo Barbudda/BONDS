@@ -1,0 +1,39 @@
+{
+  "id": "ff12de574800b32a7966e1f993c632d41356ea01",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/beatra-ai/ecommerce-product-images-skill",
+  "title": "beatra-ai/ecommerce-product-images-skill",
+  "author": "beatra-ai",
+  "publishedAt": "2026-09-17T02:29:17.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Ecommerce product images agent skill for Claude Code, Codex & OpenClaw: turn real product photos and confirmed SKU facts into a matching listing image set with a hero image, feature visuals, lifestyle scenes, size views, and in-box images. 电商上架套图 · 商品主图 · 卖点图",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "claude-skills",
+      "codex",
+      "ecommerce",
+      "ecommerce-product-images",
+      "image-editing",
+      "image-generation",
+      "lifestyle-images",
+      "listing-images",
+      "openclaw",
+      "product-image-set",
+      "product-images",
+      "product-photography",
+      "skill-md"
+    ],
+    "language": "Python",
+    "license": "MIT-0",
+    "pushed_at": "2026-09-17T08:53:16Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-17T09:22:07.774Z",
+  "statut": "nouveau"
+}

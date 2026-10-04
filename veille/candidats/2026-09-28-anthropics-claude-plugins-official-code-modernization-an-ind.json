@@ -1,0 +1,20 @@
+{
+  "id": "45ca4dfbfa19a92474e62d984c67640e4a28cccc",
+  "source": "atom-feeds",
+  "kind": "plugin",
+  "url": "https://github.com/anthropics/claude-plugins-official/commit/2efd715aeb081a965df3b2c871706c3577210e98",
+  "title": "anthropics/claude-plugins-official — code-modernization: an independent proof step with one verdict per mo…",
+  "author": "morganl-ant",
+  "publishedAt": "2026-09-25T04:01:25.000Z",
+  "stars": 0,
+  "score": 6,
+  "description": "code-modernization: an independent proof step with one verdict per module /code-modernization:modernize-verify re-checks a finished build instead of trusting the notes it left behind, and a script (not the model) computes one verdict per module: PROVEN, PARTLY PROVEN or NOT PROVEN, with the rules w",
+  "raw": {
+    "repo": "anthropics/claude-plugins-official",
+    "feed": "commits",
+    "feedUrl": "https://github.com/anthropics/claude-plugins-official/commits.atom",
+    "entryId": "tag:github.com,2008:Grit::Commit/2efd715aeb081a965df3b2c871706c3577210e98"
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

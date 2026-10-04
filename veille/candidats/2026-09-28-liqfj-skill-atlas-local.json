@@ -1,0 +1,28 @@
+{
+  "id": "e83794e02a00ab873573da28c71a2dc10bb7941f",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/liqfj/skill-atlas-local",
+  "title": "liqfj/skill-atlas-local",
+  "author": "liqfj",
+  "publishedAt": "2026-09-24T05:49:31.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Local-first catalog for SKILL.md agent skills: search across directories, organize skill packages, and track changes without executing skills.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "local-first",
+      "nodejs",
+      "skill-catalog"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-28T05:48:57Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

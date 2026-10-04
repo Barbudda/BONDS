@@ -1,0 +1,30 @@
+{
+  "id": "f5ff3b3690bfb1d998c1028b57b9131432ed4474",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Hasegos/keelkit",
+  "title": "Hasegos/keelkit",
+  "author": "Hasegos",
+  "publishedAt": "2026-10-01T06:57:49.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Claude Code 플러그인. /keelkit:init 한 줄로 CLAUDE.md, .claude/, docs/ 뼈대를 설치하고 프로젝트에 맞게 채운다. 기존 파일은 지우지 않고 합친다.",
+  "raw": {
+    "topic": "claude-code-skills",
+    "topics": [
+      "claude-code",
+      "claude-code-marketplace",
+      "claude-code-plugin",
+      "claude-code-skills",
+      "korean",
+      "scaffold"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-02T01:48:26Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-02T07:00:05.032Z",
+  "statut": "nouveau"
+}

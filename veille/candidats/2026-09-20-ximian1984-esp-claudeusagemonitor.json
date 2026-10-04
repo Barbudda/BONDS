@@ -1,0 +1,37 @@
+{
+  "id": "1486e126656a53578bfb1256ee3068d6dcb49c0c",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/ximian1984/ESP-ClaudeUsageMonitor",
+  "title": "ximian1984/ESP-ClaudeUsageMonitor",
+  "author": "ximian1984",
+  "publishedAt": "2026-09-19T19:31:05.000Z",
+  "stars": 0,
+  "score": -2,
+  "description": "ESP32 firmware showing your Claude / ChatGPT / Gemini / Grok usage quota on a small display over WiFi — no middleman server. Vibecoded end-to-end with Claude.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "ai-generated",
+      "arduino",
+      "cheap-yellow-display",
+      "claude",
+      "claude-code",
+      "esp32",
+      "esp32-s3",
+      "iot",
+      "oauth2",
+      "platformio",
+      "t-dongle-s3",
+      "tft-espi",
+      "vibecoding"
+    ],
+    "language": "C++",
+    "license": "MIT",
+    "pushed_at": "2026-09-20T08:07:47Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

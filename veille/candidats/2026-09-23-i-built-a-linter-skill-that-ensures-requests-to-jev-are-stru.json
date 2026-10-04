@@ -1,0 +1,21 @@
+{
+  "id": "2518d6e889dda6deaede3609a7913dbfa03add62",
+  "source": "hn",
+  "kind": "inconnu",
+  "url": "https://news.ycombinator.com/item?id=49803473",
+  "title": "I built a linter/skill that ensures requests to jev are structured correctly",
+  "author": "suraj_phanindra",
+  "publishedAt": "2026-09-22T16:02:02.000Z",
+  "stars": 1,
+  "score": 3,
+  "description": "i built wellposed as a plugin&#x2F;skill which works with any agent (https:&#x2F;&#x2F;github.com&#x2F;suraj-phanindra&#x2F;wellposed) to ensure your agent understands how to choose the right kind of jev request and format it correctly not just for syntax but for completeness and correctness. it is",
+  "raw": {
+    "objectID": "49803473",
+    "hnUrl": "https://news.ycombinator.com/item?id=49803473",
+    "points": 1,
+    "num_comments": 0,
+    "query": "agent skills"
+  },
+  "collecteLe": "2026-09-23T07:00:04.586Z",
+  "statut": "nouveau"
+}

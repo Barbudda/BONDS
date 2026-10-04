@@ -1,0 +1,34 @@
+{
+  "id": "1f981abe3e4f8b9573a8abae8f76d9224a62ddaa",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/tifyr/gimp3-mcp",
+  "title": "tifyr/gimp3-mcp",
+  "author": "tifyr",
+  "publishedAt": "2026-09-16T05:31:00.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "MCP server for GIMP 3: let AI assistants paint, edit and export images in a running GIMP.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "claude",
+      "claude-code",
+      "gimp",
+      "gimp-plugin",
+      "gimp3",
+      "image-editing",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol"
+    ],
+    "language": "Python",
+    "license": "GPL-3.0",
+    "pushed_at": "2026-09-16T06:32:41Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-16T07:00:05.817Z",
+  "statut": "nouveau"
+}

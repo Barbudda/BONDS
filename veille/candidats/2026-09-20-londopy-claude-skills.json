@@ -1,0 +1,29 @@
+{
+  "id": "bfff59d3843795f9d2239686665a99ae953c92eb",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Londopy/claude-skills",
+  "title": "Londopy/claude-skills",
+  "author": "Londopy",
+  "publishedAt": "2026-09-19T23:18:53.000Z",
+  "stars": 1,
+  "score": 5,
+  "description": "Londopy's Claude Code skills in one install: skill-rollcall, mcp-rollcall, settings-effective, git-attribution - tools that make what Claude Code does silently legible.",
+  "raw": {
+    "topic": "claude-code-skills",
+    "topics": [
+      "claude-code",
+      "claude-code-plugin",
+      "claude-code-skills",
+      "mcp",
+      "skills"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-19T23:29:11Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

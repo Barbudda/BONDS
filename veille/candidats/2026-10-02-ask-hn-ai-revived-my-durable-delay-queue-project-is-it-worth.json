@@ -1,0 +1,21 @@
+{
+  "id": "67de5552ea6e29fff6b659ac242ee59717a88105",
+  "source": "hn",
+  "kind": "inconnu",
+  "url": "https://news.ycombinator.com/item?id=49912969",
+  "title": "Ask HN: AI revived my durable delay queue project. Is it worth building on?",
+  "author": "souravray",
+  "publishedAt": "2026-09-30T19:05:34.000Z",
+  "stars": 1,
+  "score": -5,
+  "description": "Most backends eventually need to do something once at a specific time. Revoke a trial after 30 days. Expire an offer. Retry a payment in 30 minutes. A few months ago I was consulting for a logistics platform. Their freight bidding workflow had a lot of timed steps. Every minute a cron queries all pe",
+  "raw": {
+    "objectID": "49912969",
+    "hnUrl": "https://news.ycombinator.com/item?id=49912969",
+    "points": 1,
+    "num_comments": 0,
+    "query": "claude code"
+  },
+  "collecteLe": "2026-10-02T07:00:05.032Z",
+  "statut": "nouveau"
+}

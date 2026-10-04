@@ -1,0 +1,32 @@
+{
+  "id": "36320fc4fe7cb6dfc859d768134dec08045f4929",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/gorock007/superset-jarvis",
+  "title": "gorock007/superset-jarvis",
+  "author": "gorock007",
+  "publishedAt": "2026-09-17T05:19:41.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Jarvis: one lead agent you talk to, a fleet of workers that builds. A Superset plugin with usage-aware model routing across Claude Code, Codex and OpenCode.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "claude-code",
+      "claude-skills",
+      "codex",
+      "multi-agent",
+      "orchestration",
+      "superset"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-09-17T05:57:39Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-17T09:22:07.774Z",
+  "statut": "nouveau"
+}

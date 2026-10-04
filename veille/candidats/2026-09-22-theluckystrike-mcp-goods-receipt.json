@@ -1,0 +1,36 @@
+{
+  "id": "dd3c99b1a826c83a28b4a31e38969c457e24148e",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/theluckystrike/mcp-goods-receipt",
+  "title": "theluckystrike/mcp-goods-receipt",
+  "author": "theluckystrike",
+  "publishedAt": "2026-09-22T06:21:32.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Model Context Protocol (MCP) server for goods receipt notes against purchase orders: units received, damaged and short, with a discrepancy report. The receiving record for purchase orders: what arrived, against which line, in what quantity and condition. Works with Claude Desktop, Claude Code and Cursor.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai",
+      "claude",
+      "claude-code",
+      "claude-desktop",
+      "cursor",
+      "gemini-cli-extension",
+      "llm",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "nodejs",
+      "typescript"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-22T06:21:46Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-22T07:00:03.613Z",
+  "statut": "nouveau"
+}

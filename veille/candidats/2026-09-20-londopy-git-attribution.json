@@ -1,0 +1,28 @@
+{
+  "id": "cff90d48b12864799ce3f04c63610552247eaa19",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Londopy/git-attribution",
+  "title": "Londopy/git-attribution",
+  "author": "Londopy",
+  "publishedAt": "2026-09-19T22:27:24.000Z",
+  "stars": 1,
+  "score": 3,
+  "description": "Find and remove AI co-author attribution from your git history - is Claude Code still adding it, which commits carry it, scrub them, and block it from coming back.",
+  "raw": {
+    "topic": "claude-code-skills",
+    "topics": [
+      "claude-code",
+      "claude-code-plugin",
+      "claude-code-skills",
+      "git"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-19T22:57:01Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

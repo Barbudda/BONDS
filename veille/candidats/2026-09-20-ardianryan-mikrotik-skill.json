@@ -1,0 +1,36 @@
+{
+  "id": "ef91978b5c4015a56fddcd89535d17798fbcbf0d",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/ardianryan/MikroTik-Skill",
+  "title": "ardianryan/MikroTik-Skill",
+  "author": "ardianryan",
+  "publishedAt": "2026-09-18T14:42:33.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Production-grade MikroTik RouterOS v7 automation skill, CLI toolkit, and MCP server for network engineers and AI agents.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "antigravity",
+      "cake-qos",
+      "cli",
+      "mcp",
+      "mcp-server",
+      "mikrotik",
+      "networking",
+      "radius",
+      "routeros",
+      "routeros-v7",
+      "security-audit",
+      "wireguard"
+    ],
+    "language": "TypeScript",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-09-20T03:03:03Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

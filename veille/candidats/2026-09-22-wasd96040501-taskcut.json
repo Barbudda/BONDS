@@ -1,0 +1,30 @@
+{
+  "id": "9ea7a8729f07cc0501977fb3e1e3292a98f9b211",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/wasd96040501/taskcut",
+  "title": "wasd96040501/taskcut",
+  "author": "wasd96040501",
+  "publishedAt": "2026-09-22T03:06:05.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Claude Code plugin that compacts the conversation at sub-task boundaries instead of at the context limit",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "claude-code",
+      "claude-code-plugin",
+      "context-management",
+      "developer-tools",
+      "llm-agents",
+      "typescript"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-22T06:55:08Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-22T07:00:03.613Z",
+  "statut": "nouveau"
+}

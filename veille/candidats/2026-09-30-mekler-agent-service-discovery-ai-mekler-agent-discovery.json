@@ -1,0 +1,26 @@
+{
+  "id": "61e5f60a6270375555c37270a96bc4ae24462e45",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://registry.modelcontextprotocol.io/v0/servers/ai.mekler%2Fagent-discovery",
+  "title": "Mekler Agent Service Discovery (ai.mekler/agent-discovery)",
+  "author": "ai.mekler",
+  "publishedAt": "2026-09-30T03:11:32.090Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Discover paid CSV and spec validation, citation overlap, and web page extraction for agents.",
+  "raw": {
+    "name": "ai.mekler/agent-discovery",
+    "version": "0.1.0",
+    "repository": null,
+    "websiteUrl": null,
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-30T03:11:32.090108Z"
+  },
+  "collecteLe": "2026-09-30T08:58:31.154Z",
+  "statut": "nouveau"
+}

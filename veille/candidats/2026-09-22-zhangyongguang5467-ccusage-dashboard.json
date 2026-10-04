@@ -1,0 +1,35 @@
+{
+  "id": "f94e7fd8c1bfc69b81426072ea56a481e23474cf",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/ZhangYongguang5467/ccusage-dashboard",
+  "title": "ZhangYongguang5467/ccusage-dashboard",
+  "author": "ZhangYongguang5467",
+  "publishedAt": "2026-09-22T05:54:30.000Z",
+  "stars": 0,
+  "score": 1,
+  "description": "Self-hosted dashboard for your local Claude Code token usage and estimated cost. Static page + cron, no backend.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "anthropic",
+      "ccusage",
+      "chartjs",
+      "claude",
+      "claude-code",
+      "cost-tracking",
+      "dashboard",
+      "llm-observability",
+      "nginx",
+      "self-hosted",
+      "token-usage"
+    ],
+    "language": "HTML",
+    "license": "MIT",
+    "pushed_at": "2026-09-22T06:28:54Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-22T07:00:03.613Z",
+  "statut": "nouveau"
+}

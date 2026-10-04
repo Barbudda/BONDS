@@ -1,0 +1,31 @@
+{
+  "id": "615ffac53350defb7534fbc191cae218c059e4a5",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/panosru/jev-agent-toolkit",
+  "title": "panosru/jev-agent-toolkit",
+  "author": "panosru",
+  "publishedAt": "2026-09-28T07:02:21.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Jev-powered model routing, skill picking and per-message overrides for Claude Code and the OpenAI Codex CLI",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "ai-agents",
+      "claude-code",
+      "codex-cli",
+      "hooks",
+      "jev",
+      "model-routing",
+      "openrouter"
+    ],
+    "language": "Python",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-09-28T07:02:28Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

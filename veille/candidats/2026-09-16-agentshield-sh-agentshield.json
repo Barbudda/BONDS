@@ -1,0 +1,31 @@
+{
+  "id": "807103ec5e0ccbcca0e5c955006d4ec87ed3d8e4",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/agentshield-sh/agentshield",
+  "title": "agentshield-sh/agentshield",
+  "author": "agentshield-sh",
+  "publishedAt": "2026-09-16T05:17:33.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "The security audit for your AI agents: exposed secrets, risky agent and MCP config, untrusted skills, open ports, and npm package risk on the machine they run on.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "claude-code",
+      "cli",
+      "mcp",
+      "secrets-detection",
+      "security"
+    ],
+    "language": "JavaScript",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-09-16T05:30:31Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-16T07:00:05.817Z",
+  "statut": "nouveau"
+}

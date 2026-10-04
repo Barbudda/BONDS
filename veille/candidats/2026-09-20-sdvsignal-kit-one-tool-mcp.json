@@ -1,0 +1,29 @@
+{
+  "id": "ce49223a484803af72a91a91e8c733587e20f727",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/sdvsignal/kit-one-tool-mcp",
+  "title": "sdvsignal/kit-one-tool-mcp",
+  "author": "sdvsignal",
+  "publishedAt": "2026-09-19T23:16:30.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "One-tool MCP server sample in TypeScript: described schema, unhappy paths handled, 15 tests that run with no API key. MIT.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "claude-code",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "typescript"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-20T03:39:03Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

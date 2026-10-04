@@ -1,0 +1,29 @@
+{
+  "id": "a7632fb8c0c3b75efc3afce70aff3e52f0f46530",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/alvaro-francisco-gil/agent-plans",
+  "title": "alvaro-francisco-gil/agent-plans",
+  "author": "alvaro-francisco-gil",
+  "publishedAt": "2026-09-21T11:39:47.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "A lifecycle convention for plan documents, packaged as a skill for Claude Code, Codex, Cursor and Gemini.",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "claude-code",
+      "claude-plugin",
+      "planning"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-21T11:59:20Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-22T07:00:03.613Z",
+  "statut": "nouveau"
+}

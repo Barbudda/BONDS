@@ -1,0 +1,26 @@
+{
+  "id": "98e099c02e65eb981a2531bc6656890d6c6a9c88",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://govrelations.ai/ai",
+  "title": "Gov Relations (ai.govrelations/govrelations)",
+  "author": "ai.govrelations",
+  "publishedAt": "2026-10-01T23:50:51.678Z",
+  "stars": 0,
+  "score": -1,
+  "description": "U.S. lobbying records: who lobbies for whom, fees, bills, agencies and states, from lda.gov.",
+  "raw": {
+    "name": "ai.govrelations/govrelations",
+    "version": "1.1.0",
+    "repository": null,
+    "websiteUrl": "https://govrelations.ai/ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-01T23:50:51.678026Z"
+  },
+  "collecteLe": "2026-10-02T07:00:05.032Z",
+  "statut": "nouveau"
+}

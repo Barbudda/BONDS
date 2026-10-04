@@ -1,0 +1,21 @@
+{
+  "id": "e6655d41894d50bf121a8711f0a04bbc21945517",
+  "source": "hn",
+  "kind": "inconnu",
+  "url": "https://github.com/dommar04/ai-coding-gateway",
+  "title": "Show HN: I built a Tooling gateway for Claude Code that manages Approvals for me",
+  "author": "apichap",
+  "publishedAt": "2026-09-24T13:43:21.000Z",
+  "stars": 2,
+  "score": 3,
+  "description": "Sooner or later I auto-approve every tool call in my Claude Code session. Still a strange feeling to basically give the AI Agent the full power of doing whatever on my PC. So I started to build an AI Coding Tool Gateway that intercepts any tool call from my Claude Code Sessions and matches it with a",
+  "raw": {
+    "objectID": "49830471",
+    "hnUrl": "https://news.ycombinator.com/item?id=49830471",
+    "points": 2,
+    "num_comments": 0,
+    "query": "claude skill"
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

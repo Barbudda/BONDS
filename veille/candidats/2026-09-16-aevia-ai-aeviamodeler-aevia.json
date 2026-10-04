@@ -1,0 +1,26 @@
+{
+  "id": "8a079b33d48582892d7abc3d671acf2292794606",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://aeviamodeler.ai/mcp?src=mcp-registry",
+  "title": "Aevia (ai.aeviamodeler/aevia)",
+  "author": "ai.aeviamodeler",
+  "publishedAt": "2026-09-15T15:36:29.139Z",
+  "stars": 0,
+  "score": -1,
+  "description": "AI-powered life cycle assessment and modelling: connect to LCA databases, build and analyze systems",
+  "raw": {
+    "name": "ai.aeviamodeler/aevia",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://aeviamodeler.ai/mcp?src=mcp-registry",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-15T15:36:29.139616Z"
+  },
+  "collecteLe": "2026-09-16T07:00:05.817Z",
+  "statut": "nouveau"
+}

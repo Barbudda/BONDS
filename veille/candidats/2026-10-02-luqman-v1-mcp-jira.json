@@ -1,0 +1,34 @@
+{
+  "id": "b029f2080ddd56a3ceca83fe32fab29410c707d1",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/luqman-v1/mcp-jira",
+  "title": "luqman-v1/mcp-jira",
+  "author": "luqman-v1",
+  "publishedAt": "2026-10-02T02:23:35.000Z",
+  "stars": 0,
+  "score": 0,
+  "description": "High-performance Model Context Protocol (MCP) server for Atlassian Jira running over stdio",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agent",
+      "atlassian",
+      "claude",
+      "cursor",
+      "developer-tools",
+      "golang",
+      "jira",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol"
+    ],
+    "language": "Go",
+    "license": "MIT",
+    "pushed_at": "2026-10-02T02:35:06Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-02T07:00:05.032Z",
+  "statut": "nouveau"
+}

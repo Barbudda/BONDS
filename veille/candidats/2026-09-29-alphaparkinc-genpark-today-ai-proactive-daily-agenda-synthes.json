@@ -1,0 +1,34 @@
+{
+  "id": "b33a3ae694d28fc9002434656449f0cd933a4fb0",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/alphaparkinc/genpark-today-ai-proactive-daily-agenda-synthesizer-skill",
+  "title": "alphaparkinc/genpark-today-ai-proactive-daily-agenda-synthesizer-skill",
+  "author": "alphaparkinc",
+  "publishedAt": "2026-09-29T01:48:39.000Z",
+  "stars": 7,
+  "score": 4,
+  "description": "Proactive daily agenda and cognitive briefing synthesizer for personal agents (inspired by Today.ai), orchestrating circadian energy focus blocks, asynchronous task triage, and meeting prep.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "agent-skills",
+      "ai-agent",
+      "autonomous-agent",
+      "manus-ai",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "personal-agent",
+      "today-ai",
+      "zero-dependency"
+    ],
+    "language": "Python",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-09-29T01:49:08Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-29T07:31:02.834Z",
+  "statut": "nouveau"
+}

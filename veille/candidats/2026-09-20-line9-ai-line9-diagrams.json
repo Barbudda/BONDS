@@ -1,0 +1,26 @@
+{
+  "id": "c19a9727bf99c660d4eda2277cd694c5fca94fa2",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://line9.ai/mcp",
+  "title": "Line9 (ai.line9/diagrams)",
+  "author": "ai.line9",
+  "publishedAt": "2026-09-17T21:07:01.500Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Render Mermaid with Line9 layout in your assistant.",
+  "raw": {
+    "name": "ai.line9/diagrams",
+    "version": "0.4.4",
+    "repository": null,
+    "websiteUrl": "https://line9.ai/mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-17T21:07:01.500511Z"
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

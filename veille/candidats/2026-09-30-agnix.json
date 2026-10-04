@@ -1,0 +1,36 @@
+{
+  "id": "123c35c959461f9fb9fab93c9a0f8842d9584077",
+  "source": "npm",
+  "kind": "skill",
+  "url": "https://www.npmjs.com/package/agnix",
+  "title": "agnix",
+  "author": "avifenesh",
+  "publishedAt": "2026-09-29T22:36:04.668Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Linter for AI agent configurations. Validates SKILL.md, CLAUDE.md, hooks, MCP, and more.",
+  "raw": {
+    "version": "0.56.0",
+    "repository": "https://github.com/agent-sh/agnix",
+    "homepage": "https://github.com/agent-sh/agnix",
+    "license": "MIT OR Apache-2.0",
+    "keywords": [
+      "agent",
+      "linter",
+      "claude",
+      "claude-code",
+      "mcp",
+      "model-context-protocol",
+      "skills",
+      "validation",
+      "cursor",
+      "copilot",
+      "codex",
+      "ai"
+    ],
+    "downloadsWeekly": 10984,
+    "keyword": "claude-code"
+  },
+  "collecteLe": "2026-09-30T08:58:31.154Z",
+  "statut": "nouveau"
+}

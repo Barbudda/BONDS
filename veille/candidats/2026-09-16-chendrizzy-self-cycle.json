@@ -1,0 +1,30 @@
+{
+  "id": "f9e790022416d55dc5635663bc5966693f601f8f",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/chendrizzy/self-cycle",
+  "title": "chendrizzy/self-cycle",
+  "author": "chendrizzy",
+  "publishedAt": "2026-09-15T21:41:50.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Claude Code skills that let a session compact or restart itself in a cmux pane and automatically resume its work",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "ai-agents",
+      "automation",
+      "claude-code",
+      "claude-skills",
+      "cmux",
+      "terminal"
+    ],
+    "language": "Shell",
+    "license": "MIT",
+    "pushed_at": "2026-09-15T21:41:54Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-16T07:00:05.817Z",
+  "statut": "nouveau"
+}

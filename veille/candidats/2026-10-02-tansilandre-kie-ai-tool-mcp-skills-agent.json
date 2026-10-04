@@ -1,0 +1,35 @@
+{
+  "id": "c818cc4ccd4aa47b3ee01d7d01b3b1bda115ebfd",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/tansilandre/kie-ai-tool-mcp-skills-agent",
+  "title": "tansilandre/kie-ai-tool-mcp-skills-agent",
+  "author": "tansilandre",
+  "publishedAt": "2026-10-02T04:56:13.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Open-source kie.ai toolkit: CLI, MCP server, agent skills and a ready-made video/image agent for Claude Code, Codex, Cursor and any MCP client. Built on felores/kie-cli-mcp.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-image",
+      "ai-video",
+      "claude-code",
+      "cli",
+      "codex",
+      "cursor",
+      "generative-ai",
+      "kie-ai",
+      "mcp",
+      "mcp-server"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-02T06:57:47Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-02T07:00:05.032Z",
+  "statut": "nouveau"
+}

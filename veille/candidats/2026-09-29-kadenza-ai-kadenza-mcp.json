@@ -1,0 +1,26 @@
+{
+  "id": "8e3a3a55220aa746289c732a03946a24fc61ae14",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://kadenza.ai/",
+  "title": "Kadenza (ai.kadenza/mcp)",
+  "author": "ai.kadenza",
+  "publishedAt": "2026-09-25T06:55:03.985Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Personal branding app for LinkedIn, Instagram and YouTube, connected to your own AI.",
+  "raw": {
+    "name": "ai.kadenza/mcp",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://kadenza.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-25T06:55:03.985728Z"
+  },
+  "collecteLe": "2026-09-29T07:31:02.834Z",
+  "statut": "nouveau"
+}

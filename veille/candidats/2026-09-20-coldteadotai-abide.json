@@ -1,0 +1,35 @@
+{
+  "id": "3f1144fbfe9837abb13f323b1ff9b10d727cc3a2",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/coldteadotai/abide",
+  "title": "coldteadotai/abide",
+  "author": "coldteadotai",
+  "publishedAt": "2026-09-18T10:41:48.000Z",
+  "stars": 171,
+  "score": 6,
+  "description": "Make your coding agent abide by all your project rules",
+  "raw": {
+    "topic": "claude-code-skills",
+    "topics": [
+      "claude-code",
+      "claude-code-hooks",
+      "claude-code-plugin",
+      "claude-code-plugins",
+      "claude-code-skill",
+      "claude-code-skills",
+      "codex-plugin",
+      "codex-skill",
+      "opencode",
+      "opencode-plugin",
+      "opencode-skills"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-20T08:04:47Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

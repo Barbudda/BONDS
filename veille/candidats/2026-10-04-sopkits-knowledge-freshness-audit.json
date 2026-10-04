@@ -1,0 +1,30 @@
+{
+  "id": "7778632cee3f06b14f72d3380531a849da536801",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/sopkits/knowledge-freshness-audit",
+  "title": "sopkits/knowledge-freshness-audit",
+  "author": "sopkits",
+  "publishedAt": "2026-10-04T02:44:52.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Free Claude skill: find outdated, conflicting, and duplicate docs before your AI chatbot does.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "ai-agents",
+      "chatbot",
+      "claude",
+      "claude-skills",
+      "documentation",
+      "knowledge-base"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-10-04T02:54:33Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-04T07:00:05.128Z",
+  "statut": "nouveau"
+}

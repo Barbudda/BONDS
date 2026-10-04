@@ -1,0 +1,26 @@
+{
+  "id": "ca36a488503f2e897e4f879a3682b19f4ad3db84",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://mypenny.ai/",
+  "title": "MyPenny (ai.mypenny/mypenny)",
+  "author": "ai.mypenny",
+  "publishedAt": "2026-09-26T16:49:18.724Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Portable AI memory you own. Keep memories and notes across Claude, ChatGPT, and other AI tools.",
+  "raw": {
+    "name": "ai.mypenny/mypenny",
+    "version": "0.4.2",
+    "repository": null,
+    "websiteUrl": "https://mypenny.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-26T16:49:18.724383Z"
+  },
+  "collecteLe": "2026-09-29T07:31:02.834Z",
+  "statut": "nouveau"
+}

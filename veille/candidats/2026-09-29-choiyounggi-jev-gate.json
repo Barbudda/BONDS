@@ -1,0 +1,38 @@
+{
+  "id": "bf3ebb0b8a3ec0811d0e35efe730563ca1cf43f7",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/choiyounggi/jev-gate",
+  "title": "choiyounggi/jev-gate",
+  "author": "choiyounggi",
+  "publishedAt": "2026-09-29T00:55:07.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Local Jev-compatible decision model as a Claude Code assistant — Bash risk gate, Stop evidence gate, decide MCP tool, measured eval harness. Zero tokens, ~0.75 s per judgment, never the decider.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "agent-safety",
+      "claude-code",
+      "claude-code-plugin",
+      "decision-model",
+      "developer-tools",
+      "guardrails",
+      "hooks",
+      "jev",
+      "llm-agents",
+      "mcp",
+      "ollaya",
+      "plugin",
+      "system-one",
+      "typesafe"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-29T06:46:09Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-29T07:31:02.834Z",
+  "statut": "nouveau"
+}

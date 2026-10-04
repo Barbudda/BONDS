@@ -1,0 +1,28 @@
+{
+  "id": "35bbe9ef9e4c5f3c74229e547a63ee8d889cfbd5",
+  "source": "npm",
+  "kind": "skill",
+  "url": "https://www.npmjs.com/package/linke-cli",
+  "title": "linke-cli",
+  "author": "chuhanmodel",
+  "publishedAt": "2026-09-16T08:43:04.412Z",
+  "stars": 0,
+  "score": 3,
+  "description": "林课 CLI：把山财教务能力（课表/成绩只读查询）封装为本机命令行工具，供用户 agent 通过 shell 调用。登录请求从本机直发教务系统，验证码识别调用林课云端无状态 OCR 接口。",
+  "raw": {
+    "version": "1.15.0",
+    "repository": "https://github.com/ChuHanModel/linke-cli",
+    "homepage": "https://github.com/ChuHanModel/linke-cli#readme",
+    "license": "MIT",
+    "keywords": [
+      "sdufe",
+      "jw",
+      "cli",
+      "agent-skill"
+    ],
+    "downloadsWeekly": 633,
+    "keyword": "agent-skill"
+  },
+  "collecteLe": "2026-09-17T09:22:07.774Z",
+  "statut": "nouveau"
+}

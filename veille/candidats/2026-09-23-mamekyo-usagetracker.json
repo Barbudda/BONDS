@@ -1,0 +1,34 @@
+{
+  "id": "c909f63c3135588906ae5d4ad19c626e58d041bb",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/mamekyo/UsageTracker",
+  "title": "mamekyo/UsageTracker",
+  "author": "mamekyo",
+  "publishedAt": "2026-09-23T04:33:04.000Z",
+  "stars": 0,
+  "score": -2,
+  "description": "Android app and home-screen widget that tracks remaining OpenAI (ChatGPT/Codex) and Claude subscription usage limits and reset times across multiple accounts, with alerts. All data stays on the device.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "android",
+      "android-widget",
+      "chatgpt",
+      "claude",
+      "claude-code",
+      "codex",
+      "glance",
+      "jetpack-compose",
+      "kotlin",
+      "usage-tracker"
+    ],
+    "language": "Kotlin",
+    "license": "MIT",
+    "pushed_at": "2026-09-23T06:38:55Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-23T07:00:04.586Z",
+  "statut": "nouveau"
+}

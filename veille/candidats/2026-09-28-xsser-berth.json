@@ -1,0 +1,32 @@
+{
+  "id": "424564d0551c448c58b211e322e7bb1fe83444b0",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/xsser/berth",
+  "title": "xsser/berth",
+  "author": "xsser",
+  "publishedAt": "2026-09-27T15:13:40.000Z",
+  "stars": 1,
+  "score": 3,
+  "description": "A GPU terminal that never loses your agent's work — sessions outlive the window, with an agent-aware sidebar for Claude Code and Codex CLI. 面向 AI coding agent 的 GPU 原生终端。",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "ai-agents",
+      "claude-code",
+      "gpu",
+      "macos",
+      "rust",
+      "terminal",
+      "terminal-emulator",
+      "wgpu"
+    ],
+    "language": "Rust",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-09-28T06:48:26Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

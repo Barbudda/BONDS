@@ -1,0 +1,32 @@
+{
+  "id": "60b66c335eca3a5c08edce3b1d032557f4b553d7",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/hanshs474/saymaker-mcp",
+  "title": "hanshs474/saymaker-mcp",
+  "author": "hanshs474",
+  "publishedAt": "2026-09-17T03:13:50.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "MCP server for SayMaker (saymaker.ai): generate and edit images and video on Veo 3.1, Kling 3.0, Seedance 2.0, Nano Banana 2 and more",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-image-generator",
+      "ai-video-generator",
+      "kling",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "seedance",
+      "veo"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-17T03:45:32Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-17T09:22:07.774Z",
+  "statut": "nouveau"
+}

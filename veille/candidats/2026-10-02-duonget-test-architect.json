@@ -1,0 +1,39 @@
+{
+  "id": "146cb1f6eca4307af955ec232f2fea3616cff44f",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/duonget/test-architect",
+  "title": "duonget/test-architect",
+  "author": "duonget",
+  "publishedAt": "2026-10-02T02:47:43.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Vendor-neutral testing skills and tools for AI coding agents. Test matrices, minimal mocking, mutation checks, and reproducible benchmarks across agent platforms.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "claude-code",
+      "cline",
+      "codex",
+      "cursor",
+      "github-copilot",
+      "google-antigravity",
+      "mutation-testing",
+      "opencode",
+      "quality-engineering",
+      "roo-code",
+      "software-testing",
+      "test-automation",
+      "windsurf"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-02T06:25:13Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-02T07:00:05.032Z",
+  "statut": "nouveau"
+}

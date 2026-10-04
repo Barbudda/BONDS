@@ -1,0 +1,31 @@
+{
+  "id": "85418ab243245803c19f5a8a4735e4fc754f1f43",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/aimentiontracker/mcp",
+  "title": "AIMentionTracker (ai.aimentiontracker/mcp)",
+  "author": "ai.aimentiontracker",
+  "publishedAt": "2026-09-30T22:12:41.984Z",
+  "stars": 0,
+  "score": 2,
+  "description": "How often ChatGPT, Claude, Gemini and Perplexity name and cite your brand, with the evidence.",
+  "raw": {
+    "name": "ai.aimentiontracker/mcp",
+    "version": "0.1.2",
+    "repository": "https://github.com/aimentiontracker/mcp",
+    "websiteUrl": "https://aimentiontracker.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [
+      {
+        "registryType": "npm",
+        "identifier": "@aimentiontracker/mcp"
+      }
+    ],
+    "status": "active",
+    "updatedAt": "2026-09-30T22:12:41.984881Z"
+  },
+  "collecteLe": "2026-10-02T07:00:05.032Z",
+  "statut": "nouveau"
+}

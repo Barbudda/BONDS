@@ -1,0 +1,32 @@
+{
+  "id": "275a3dc78a24826602672df098a24e61ab8709be",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/WarmerlyApp/claude-plugin",
+  "title": "WarmerlyApp/claude-plugin",
+  "author": "WarmerlyApp",
+  "publishedAt": "2026-09-25T16:47:40.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Official Warmerly plugin for Claude: cold email outreach, deliverability and reply triage over MCP",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "claude",
+      "claude-code",
+      "claude-plugin",
+      "cold-email",
+      "email-deliverability",
+      "email-warmup",
+      "mcp",
+      "model-context-protocol"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-26T06:39:51Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

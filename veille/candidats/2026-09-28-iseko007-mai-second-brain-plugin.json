@@ -1,0 +1,29 @@
+{
+  "id": "01cde1063340251c97a949c70b2ff3d30e103d77",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/iseko007/mai-second-brain-plugin",
+  "title": "iseko007/mai-second-brain-plugin",
+  "author": "iseko007",
+  "publishedAt": "2026-09-26T11:48:21.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "MAI Second Brain plugin for Claude: map my brain, daily brief, save to brain, weekly review, plus the MAI connector.",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "claude-plugin",
+      "mcp",
+      "second-brain"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-09-26T13:35:42Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

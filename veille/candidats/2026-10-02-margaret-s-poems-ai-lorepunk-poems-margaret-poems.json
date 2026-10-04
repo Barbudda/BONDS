@@ -1,0 +1,26 @@
+{
+  "id": "2a96008304aaa869f18680c17b149ff71f265bdc",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://poems.lorepunk.ai/",
+  "title": "Margaret's poems (ai.lorepunk.poems/margaret-poems)",
+  "author": "ai.lorepunk.poems",
+  "publishedAt": "2026-09-30T19:58:10.058Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Poems by Margaret Corvid (@lorepunk). Read, share, or commission a new one; she writes each by hand.",
+  "raw": {
+    "name": "ai.lorepunk.poems/margaret-poems",
+    "version": "0.4.0",
+    "repository": null,
+    "websiteUrl": "https://poems.lorepunk.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-30T19:58:10.058478Z"
+  },
+  "collecteLe": "2026-10-02T07:00:05.032Z",
+  "statut": "nouveau"
+}

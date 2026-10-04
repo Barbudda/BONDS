@@ -1,0 +1,26 @@
+{
+  "id": "cf55e8353f74ec3d6daa728c5e44541e936f164b",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://www.jackhamr.ai/docs/mcp",
+  "title": "JackHamr (ai.jackhamr/jackhamr)",
+  "author": "ai.jackhamr",
+  "publishedAt": "2026-10-02T20:24:09.943Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Hand tasks to your JackHamr AI agents, each with its own cloud machine, and get results back.",
+  "raw": {
+    "name": "ai.jackhamr/jackhamr",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://www.jackhamr.ai/docs/mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-02T20:24:09.943854Z"
+  },
+  "collecteLe": "2026-10-04T07:00:05.128Z",
+  "statut": "nouveau"
+}

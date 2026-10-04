@@ -1,0 +1,28 @@
+{
+  "id": "03d59ae49bb4c8b743a1ff6fd4cf6fc517882b5a",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/NuclearKAI/github-connector",
+  "title": "NuclearKAI/github-connector",
+  "author": "NuclearKAI",
+  "publishedAt": "2026-09-15T14:12:27.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Qoder plugin: connect GitHub through your local gh CLI — PR review & merge, issue triage, repo analysis, Actions/CI and releases. Zero-dependency MCP connector.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "gh-cli",
+      "github-connector",
+      "mcp-server",
+      "qoder-plugin"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-15T14:12:57Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-16T07:00:05.817Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "9a4c4a28ee83aee17f9aa9d4de3e7a1c44f8c575",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/beatra-ai/multilingual-voiceover-skill",
+  "title": "beatra-ai/multilingual-voiceover-skill",
+  "author": "beatra-ai",
+  "publishedAt": "2026-09-17T03:47:59.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Multilingual voiceover agent skill for Claude Code, Codex & OpenClaw: create voice-over audio for each language from your own scripts, with voices cast per market, pronunciation and timing pilots, and delivery by language and segment. AI多语言配音 · 多语言旁白",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-voiceover",
+      "claude-code",
+      "claude-skills",
+      "codex",
+      "localization",
+      "multilingual-narration",
+      "multilingual-voiceover",
+      "openclaw",
+      "skill-md",
+      "text-to-speech",
+      "tts",
+      "voice-casting",
+      "voiceover"
+    ],
+    "language": "Python",
+    "license": "MIT-0",
+    "pushed_at": "2026-09-17T08:58:24Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-17T09:22:07.774Z",
+  "statut": "nouveau"
+}

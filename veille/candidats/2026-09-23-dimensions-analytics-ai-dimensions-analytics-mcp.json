@@ -1,0 +1,29 @@
+{
+  "id": "d45f3788e9f003d557030062bbeec69f8dc214ff",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/digital-science/dimensions-analytics-mcp",
+  "title": "Dimensions Analytics (ai.dimensions/analytics-mcp)",
+  "author": "ai.dimensions",
+  "publishedAt": "2026-09-22T13:40:18.113Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Search and analyze Dimensions research data: publications, grants, researchers, patents, trials",
+  "raw": {
+    "name": "ai.dimensions/analytics-mcp",
+    "version": "1.4.2",
+    "repository": "https://github.com/digital-science/dimensions-analytics-mcp",
+    "websiteUrl": "https://github.com/digital-science/dimensions-analytics-mcp#readme",
+    "remotes": [],
+    "packages": [
+      {
+        "registryType": "npm",
+        "identifier": "@digital-science-dsl/dimensions-analytics-mcp"
+      }
+    ],
+    "status": "active",
+    "updatedAt": "2026-09-22T13:40:18.113882Z"
+  },
+  "collecteLe": "2026-09-23T07:00:04.586Z",
+  "statut": "nouveau"
+}

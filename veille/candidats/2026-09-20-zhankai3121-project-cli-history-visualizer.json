@@ -1,0 +1,38 @@
+{
+  "id": "1c8e7b5d78d9045bf12ea1126b70500180fd2938",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/zhankai3121/project-cli-history-visualizer",
+  "title": "zhankai3121/project-cli-history-visualizer",
+  "author": "zhankai3121",
+  "publishedAt": "2026-09-18T06:39:22.000Z",
+  "stars": 0,
+  "score": 1,
+  "description": "跨專案檢視 Claude Code 的歷史 prompt 與實際進度 —— 在 transcript 被 30 天自動清除前蒸餾進本機 SQLite。本機執行，零外部依賴。",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "anthropic",
+      "claude",
+      "claude-code",
+      "dashboard",
+      "developer-tools",
+      "fastapi",
+      "fts5",
+      "full-text-search",
+      "local-first",
+      "prompt-history",
+      "python",
+      "self-hosted",
+      "sqlite",
+      "visualization"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-20T08:01:21Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "a920e820f6eff0dbb5804b2bed0d33b4edc9d64c",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://services.coldstate.ai/",
+  "title": "ColdState — Deterministic Knowledge Infrastructure (ai.coldstate/knowledge)",
+  "author": "ai.coldstate",
+  "publishedAt": "2026-09-30T18:52:07.272Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Deterministic knowledge for AI agents: search, fetch, cite and verify a 48M-entry knowledge base.",
+  "raw": {
+    "name": "ai.coldstate/knowledge",
+    "version": "0.1.0",
+    "repository": null,
+    "websiteUrl": "https://services.coldstate.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-30T18:52:07.272967Z"
+  },
+  "collecteLe": "2026-10-02T07:00:05.032Z",
+  "statut": "nouveau"
+}

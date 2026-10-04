@@ -1,0 +1,41 @@
+{
+  "id": "41b574e066dfb86f1858fb05977c301bbd47e21e",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/apu242007/power-automate-sharepoint-skills",
+  "title": "apu242007/power-automate-sharepoint-skills",
+  "author": "apu242007",
+  "publishedAt": "2026-09-24T13:56:35.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent skill: let your AI agent (Claude Code, Copilot, Codex, Cursor) create and change Power Automate flows as code with pac and write to SharePoint from your PC. Tested run, 78 documented errors, dated Microsoft Learn sources.",
+  "raw": {
+    "topic": "claude-code-skills",
+    "topics": [
+      "agent-skill",
+      "agent-skills",
+      "ai-agents",
+      "claude-code",
+      "claude-code-skills",
+      "codex",
+      "cursor",
+      "dataverse",
+      "flows-as-code",
+      "github-copilot",
+      "pac-cli",
+      "power-automate",
+      "power-platform",
+      "power-platform-cli",
+      "pwa",
+      "sharepoint",
+      "sharepoint-online"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-24T21:16:00Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

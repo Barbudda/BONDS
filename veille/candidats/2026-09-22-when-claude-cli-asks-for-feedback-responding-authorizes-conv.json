@@ -1,0 +1,21 @@
+{
+  "id": "8d998ba1a2b0c21fd4d250c0d0d54739e8a7df69",
+  "source": "hn",
+  "kind": "inconnu",
+  "url": "https://news.ycombinator.com/item?id=49787069",
+  "title": "When Claude CLI asks for feedback, responding authorizes conversation capture",
+  "author": "mmaunder",
+  "publishedAt": "2026-09-21T13:31:06.000Z",
+  "stars": 19,
+  "score": -2,
+  "description": "Just an FYI. I had a funny feeling that when I don't dismiss the often appearing prompt to provide feedback on claude CLI's performance, I'm giving it authorization to capture the conversation. So I went and looked, and sure enough, it's in their terms. I went and looked because that prompt would ap",
+  "raw": {
+    "objectID": "49787069",
+    "hnUrl": "https://news.ycombinator.com/item?id=49787069",
+    "points": 19,
+    "num_comments": 2,
+    "query": "claude code"
+  },
+  "collecteLe": "2026-09-22T07:00:03.613Z",
+  "statut": "nouveau"
+}

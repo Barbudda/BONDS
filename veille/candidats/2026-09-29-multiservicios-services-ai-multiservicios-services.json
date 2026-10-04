@@ -1,0 +1,26 @@
+{
+  "id": "99ec59ba10bef893e3f50b11759695379cb65cdd",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://mcp.multiservicios.ai/doc",
+  "title": "Multiservicios services (ai.multiservicios/services)",
+  "author": "ai.multiservicios",
+  "publishedAt": "2026-09-28T15:19:44.125Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Lists Multiservicios services and leaves a request to be contacted. Does not quote, sell or issue.",
+  "raw": {
+    "name": "ai.multiservicios/services",
+    "version": "1.7.0",
+    "repository": null,
+    "websiteUrl": "https://mcp.multiservicios.ai/doc",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-28T15:19:44.125948Z"
+  },
+  "collecteLe": "2026-09-29T07:31:02.834Z",
+  "statut": "nouveau"
+}

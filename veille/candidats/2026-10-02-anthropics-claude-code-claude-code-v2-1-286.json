@@ -1,0 +1,20 @@
+{
+  "id": "efce1daa2ff1cddf70512b5ea664d439c8211487",
+  "source": "atom-feeds",
+  "kind": "cli",
+  "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.286",
+  "title": "anthropics/claude-code — Claude Code v2.1.286",
+  "author": null,
+  "publishedAt": "2026-09-30T19:09:53.000Z",
+  "stars": 0,
+  "score": 8,
+  "description": "• Added a count such as \"2 of 5\" to the permission prompt when several permission requests stack up • Added mouse support for the \"N more\" rows of lists in fullscreen mode: click one to jump to that end of the list, with hover and pressed states • Fixed several Claude Code processes and IDE extensio",
+  "raw": {
+    "repo": "anthropics/claude-code",
+    "feed": "changelog",
+    "feedUrl": "https://raw.githubusercontent.com/anthropics/claude-code/main/feed.xml",
+    "entryId": "https://github.com/anthropics/claude-code/releases/tag/v2.1.286"
+  },
+  "collecteLe": "2026-10-02T07:00:05.032Z",
+  "statut": "nouveau"
+}

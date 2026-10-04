@@ -1,0 +1,27 @@
+{
+  "id": "423e063e18706e7ee3119f0a7a4330c0f466bee3",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://point11.ai/",
+  "title": "Point11 (ai.point11/point11)",
+  "author": "ai.point11",
+  "publishedAt": "2026-10-01T02:40:31.204Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Run Point11 operations for your organization: Inspector, Discovery, Alpha, Research, and more.",
+  "raw": {
+    "name": "ai.point11/point11",
+    "version": "1.1.0",
+    "repository": null,
+    "websiteUrl": "https://point11.ai",
+    "remotes": [
+      "streamable-http",
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-01T02:40:31.204675Z"
+  },
+  "collecteLe": "2026-10-02T07:00:05.032Z",
+  "statut": "nouveau"
+}

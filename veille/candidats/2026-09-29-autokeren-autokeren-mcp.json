@@ -1,0 +1,32 @@
+{
+  "id": "da416cc6a5cea1073c4b4c40fe0f4ca794bb0b01",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/autokeren/autokeren-mcp",
+  "title": "autokeren/autokeren-mcp",
+  "author": "autokeren",
+  "publishedAt": "2026-09-29T07:30:02.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "AI Video Studio for Agents — 40 MCP tools: script → images → voice → 1080p MP4, verified YouTube footage, Gemini QA, Remotion renders. mcp.autokeren.com",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "agent-tools",
+      "ai-video",
+      "cloudflare-workers",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "video-generation",
+      "youtube"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-09-29T07:30:07Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-29T07:31:02.834Z",
+  "statut": "nouveau"
+}

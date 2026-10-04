@@ -1,0 +1,27 @@
+{
+  "id": "f1e0fc8d2c627c212117eecc9f9a3799381696d3",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/eantoniomota/aidoo-mcp",
+  "title": "Aidoo for Odoo (ai.aidoo/aidoo)",
+  "author": "ai.aidoo",
+  "publishedAt": "2026-09-22T16:55:46.749Z",
+  "stars": 0,
+  "score": -4,
+  "description": "Query and update your Odoo ERP in plain language, under your own Odoo access rules.",
+  "raw": {
+    "name": "ai.aidoo/aidoo",
+    "version": "1.0.0",
+    "repository": "https://github.com/eantoniomota/aidoo-mcp",
+    "websiteUrl": "https://aidoo.ai",
+    "remotes": [
+      "streamable-http",
+      "sse"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-22T16:55:46.749657Z"
+  },
+  "collecteLe": "2026-09-23T07:00:04.586Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "fef193a7e2e477109ab89a4987596ebeeb54da68",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/mushitaro/matrix-tsunagi",
+  "title": "mushitaro/matrix-tsunagi",
+  "author": "mushitaro",
+  "publishedAt": "2026-09-30T08:50:05.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "TSUNAGI///Matrix — the BMW E46 M3 tools' calculations as a library, CLI and MCP server: MSS54HP BIN + Testo log → VE and rf_korr corrections, locally. MIT",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "alpha-n",
+      "bmw",
+      "csl",
+      "dme",
+      "e46",
+      "e46-m3",
+      "ecu-tuning",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "mss54",
+      "mss54hp",
+      "s54",
+      "testo",
+      "tsunagi-matrix"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-30T08:52:15Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-30T08:58:31.154Z",
+  "statut": "nouveau"
+}

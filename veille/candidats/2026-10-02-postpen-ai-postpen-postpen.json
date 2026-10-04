@@ -1,0 +1,26 @@
+{
+  "id": "d3b2881ad706619e5c769823b097fab96a853b24",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://postpen.ai/",
+  "title": "PostPen (ai.postpen/postpen)",
+  "author": "ai.postpen",
+  "publishedAt": "2026-10-01T17:51:38.987Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Schedule and publish LinkedIn posts to profiles and company pages from AI agents.",
+  "raw": {
+    "name": "ai.postpen/postpen",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://postpen.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-01T17:51:38.987963Z"
+  },
+  "collecteLe": "2026-10-02T07:00:05.032Z",
+  "statut": "nouveau"
+}

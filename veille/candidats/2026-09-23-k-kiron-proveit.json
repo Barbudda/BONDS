@@ -1,0 +1,30 @@
+{
+  "id": "62223bb24429074337ab6f77be1ceb5c70f41972",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/K-kiron/ProveIt",
+  "title": "K-kiron/ProveIt",
+  "author": "K-kiron",
+  "publishedAt": "2026-09-23T02:19:34.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "A regression test should fail without the fix. Check it with reproducible pytest evidence.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "codex",
+      "developer-tools",
+      "pytest",
+      "regression-testing",
+      "test-validation"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-23T02:32:37Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-23T07:00:04.586Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "a1b4c4d6e86b15e9c148391fb5e30f4b7ae877b7",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/pigottk4/finops-cost-management-azure",
+  "title": "pigottk4/finops-cost-management-azure",
+  "author": "pigottk4",
+  "publishedAt": "2026-09-25T14:13:28.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Deploy Terraform to implement Azure FinOps with management groups, budgets, and policy guardrails that prevent cloud overspending.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai",
+      "automation",
+      "azure",
+      "cloud-cost-management",
+      "cloud-cost-optimization",
+      "cosmos-db",
+      "dotnet",
+      "finops",
+      "finops-foundation",
+      "management-groups",
+      "mcp",
+      "nodejs",
+      "skill-md",
+      "terraform"
+    ],
+    "language": "HCL",
+    "license": null,
+    "pushed_at": "2026-09-28T05:48:37Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

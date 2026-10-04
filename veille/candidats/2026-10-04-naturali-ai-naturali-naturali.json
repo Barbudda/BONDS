@@ -1,0 +1,26 @@
+{
+  "id": "7b8d4f50194dfeba58b94efceb333ad9ca8e0338",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://docs.naturali.ai/",
+  "title": "naturali (ai.naturali/naturali)",
+  "author": "ai.naturali",
+  "publishedAt": "2026-10-03T23:33:22.961Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Configure AI agents, give them knowledge and tools, and read back every generation they run.",
+  "raw": {
+    "name": "ai.naturali/naturali",
+    "version": "0.176.0",
+    "repository": null,
+    "websiteUrl": "https://docs.naturali.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-03T23:33:22.961066Z"
+  },
+  "collecteLe": "2026-10-04T07:00:05.128Z",
+  "statut": "nouveau"
+}

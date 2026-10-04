@@ -1,0 +1,26 @@
+{
+  "id": "b64f07bc5e2275b20e5158e35761d1077630b56e",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://buildersinfintech.ai/mcp",
+  "title": "Builders in Fintech (ai.buildersinfintech/fintech-data)",
+  "author": "ai.buildersinfintech",
+  "publishedAt": "2026-10-01T09:59:23.641Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Fintech funding rounds, companies, investors and podcast knowledge. Free, keyless, CC BY 4.0.",
+  "raw": {
+    "name": "ai.buildersinfintech/fintech-data",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://buildersinfintech.ai/mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-01T09:59:23.641009Z"
+  },
+  "collecteLe": "2026-10-02T07:00:05.032Z",
+  "statut": "nouveau"
+}

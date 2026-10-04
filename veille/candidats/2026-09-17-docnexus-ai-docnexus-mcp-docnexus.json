@@ -1,0 +1,26 @@
+{
+  "id": "42988bef46e48847e29e39b473f086d80af647da",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/docnexusai/docnexus-mcp",
+  "title": "DocNexus (ai.docnexus.mcp/docnexus)",
+  "author": "ai.docnexus.mcp",
+  "publishedAt": "2026-09-16T13:05:48.371Z",
+  "stars": 0,
+  "score": 2,
+  "description": "US provider, KOL, executive and organization search over de-identified claims data.",
+  "raw": {
+    "name": "ai.docnexus.mcp/docnexus",
+    "version": "1.1.0",
+    "repository": "https://github.com/docnexusai/docnexus-mcp",
+    "websiteUrl": "https://mcp.docnexus.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-16T13:05:48.371461Z"
+  },
+  "collecteLe": "2026-09-17T09:22:07.774Z",
+  "statut": "nouveau"
+}

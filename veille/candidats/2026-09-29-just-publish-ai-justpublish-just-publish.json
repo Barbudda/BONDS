@@ -1,0 +1,26 @@
+{
+  "id": "fac564909c26ae9b03a4c4477c8c3c799442c100",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/just-done/just-publish-mcp",
+  "title": "Just Publish (ai.justpublish/just-publish)",
+  "author": "ai.justpublish",
+  "publishedAt": "2026-09-24T10:08:53.170Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Publish the website you built with AI to a live public URL, straight from chat, with no setup.",
+  "raw": {
+    "name": "ai.justpublish/just-publish",
+    "version": "0.1.12",
+    "repository": "https://github.com/just-done/just-publish-mcp",
+    "websiteUrl": "https://justpublish.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-24T10:08:53.170614Z"
+  },
+  "collecteLe": "2026-09-29T07:31:02.834Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "43b824dcc7b29bf3f0822b7fe5272cc79b40f6d5",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/PedramMadani/spec-gate",
+  "title": "PedramMadani/spec-gate",
+  "author": "PedramMadani",
+  "publishedAt": "2026-09-16T06:11:48.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "A gate that refuses to let an AI agent start on an underspecified request, and a committed record of what was missing. Reference implementation of RSGA (IEEE RE 2026).",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "ai-governance",
+      "llm",
+      "mcp",
+      "mcp-server",
+      "requirements-engineering"
+    ],
+    "language": "TypeScript",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-09-16T06:53:49Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-16T07:00:05.817Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "bc93ec43601f4baada16bfdeebb77bc30b87c399",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/briannasywa/sdr-skills",
+  "title": "briannasywa/sdr-skills",
+  "author": "briannasywa",
+  "publishedAt": "2026-09-16T06:11:11.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "In-depth Software Defined Radio (SDR) agent skill: DSP, modulation, hardware, GNU Radio, protocol decoding, signal identification, IQ/SigMF, antennas, regulations, and 8 runnable Python tools.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "dsp",
+      "gnuradio",
+      "hackrf",
+      "radio-frequency",
+      "rtl-sdr",
+      "sdr",
+      "signal-processing",
+      "software-defined-radio"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-16T06:18:57Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-16T07:00:05.817Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "c6b5f376472ed69bc6d9aa8d61446369b525c761",
+  "source": "hn",
+  "kind": "inconnu",
+  "url": "https://github.com/CommanderTvis/thinkrail",
+  "title": "Show HN: I forked JetBrains' new agent IDE to host Claude Code",
+  "author": "CommanderTvis",
+  "publishedAt": "2026-09-17T15:00:32.000Z",
+  "stars": 2,
+  "score": 3,
+  "description": "ThinkRail is JetBrains' open-source IDE shell for AI coding agents: worktree-per-tab, chat + file tree + terminal, but hardwired to one agent (Pi). My fork adds a plugin API so it can host others too, starting with Claude Code running in the same UI. What's new over upstream: - A prototype of real p",
+  "raw": {
+    "objectID": "49741832",
+    "hnUrl": "https://news.ycombinator.com/item?id=49741832",
+    "points": 2,
+    "num_comments": 0,
+    "query": "claude code"
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

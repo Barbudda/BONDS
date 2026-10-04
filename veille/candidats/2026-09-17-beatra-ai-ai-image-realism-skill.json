@@ -1,0 +1,38 @@
+{
+  "id": "635ef21e513f6fcedc36669ccbeb62782496b495",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/beatra-ai/ai-image-realism-skill",
+  "title": "beatra-ai/ai-image-realism-skill",
+  "author": "beatra-ai",
+  "publishedAt": "2026-09-17T05:22:33.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "AI image realism agent skill for Claude Code, Codex & OpenClaw: make AI portraits, product images, and marketing visuals look more natural by fixing plastic skin, malformed hands and faces, repeated textures, and inconsistent lighting. 去AI味 · AI图片修复",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-artifacts",
+      "ai-image-humanizer",
+      "ai-image-realism",
+      "claude-code",
+      "claude-skills",
+      "codex",
+      "fix-ai-hands",
+      "image-editing",
+      "image-retouching",
+      "image-to-image",
+      "openclaw",
+      "photorealism",
+      "skill-md"
+    ],
+    "language": "Python",
+    "license": "MIT-0",
+    "pushed_at": "2026-09-17T08:54:16Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-17T09:22:07.774Z",
+  "statut": "nouveau"
+}

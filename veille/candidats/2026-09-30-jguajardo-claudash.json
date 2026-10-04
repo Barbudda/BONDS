@@ -1,0 +1,30 @@
+{
+  "id": "64e1823f74b8098cdc72ebfb325920c4e1a34148",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/jguajardo/claudash",
+  "title": "jguajardo/claudash",
+  "author": "jguajardo",
+  "publishedAt": "2026-09-30T05:36:05.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Unofficial terminal dashboard for Claude Code: sessions, MCP server health and context usage",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "claude-code",
+      "dashboard",
+      "mcp",
+      "ratatui",
+      "rust",
+      "tui"
+    ],
+    "language": "Rust",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-09-30T08:20:54Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-30T08:58:31.154Z",
+  "statut": "nouveau"
+}

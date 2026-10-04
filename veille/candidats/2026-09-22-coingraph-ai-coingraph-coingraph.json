@@ -1,0 +1,26 @@
+{
+  "id": "cc0eb7c47163e2548497007cdc02d2764a617e60",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/eventgraphai/coingraph",
+  "title": "CoinGraph (ai.coingraph/coingraph)",
+  "author": "ai.coingraph",
+  "publishedAt": "2026-09-20T19:38:51.306Z",
+  "stars": 0,
+  "score": -4,
+  "description": "Pre-trade crypto intelligence: survival rating, order-book depth, unlocks and contract flags.",
+  "raw": {
+    "name": "ai.coingraph/coingraph",
+    "version": "1.0.0",
+    "repository": "https://github.com/eventgraphai/coingraph",
+    "websiteUrl": "https://coingraph.ai/mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-20T19:38:51.306026Z"
+  },
+  "collecteLe": "2026-09-22T07:00:03.613Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "eadf6430c0316f8e66578cd915fa0606e84d13fc",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/lanternsmith/sessport",
+  "title": "lanternsmith/sessport",
+  "author": "lanternsmith",
+  "publishedAt": "2026-09-16T05:49:44.000Z",
+  "stars": 1,
+  "score": 2,
+  "description": "Move AI coding-agent sessions between Claude Code, Codex CLI and Gemini CLI — list, search, hand off, and resume natively.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "ai-agents",
+      "claude-code",
+      "cli",
+      "codex",
+      "codex-cli",
+      "developer-tools",
+      "gemini-cli",
+      "nodejs"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-16T05:50:52Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-16T07:00:05.817Z",
+  "statut": "nouveau"
+}

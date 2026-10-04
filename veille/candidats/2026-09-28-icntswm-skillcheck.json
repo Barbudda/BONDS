@@ -1,0 +1,33 @@
+{
+  "id": "8647db0ba4600cafee5ea5889e68e21e9d7f71b6",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/icntswm/skillcheck",
+  "title": "icntswm/skillcheck",
+  "author": "icntswm",
+  "publishedAt": "2026-09-27T17:35:31.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Regression tests for Claude Code skills: check that every request still loads the right skill",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "claude-skills",
+      "cli",
+      "github-actions",
+      "llm-testing",
+      "regression-testing",
+      "skills",
+      "testing"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-27T23:40:50Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

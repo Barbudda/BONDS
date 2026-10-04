@@ -1,0 +1,28 @@
+{
+  "id": "a410e80b835ac9a80a42ff216f5079713c9e125c",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/cratestack/cratestack-skills",
+  "title": "cratestack/cratestack-skills",
+  "author": "cratestack",
+  "publishedAt": "2026-09-16T03:36:03.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent skills for CrateStack — install with npx skills add cratestack/cratestack-skills",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "cratestack",
+      "rust"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-16T04:26:05Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-16T07:00:05.817Z",
+  "statut": "nouveau"
+}

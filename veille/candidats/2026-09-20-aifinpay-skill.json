@@ -1,0 +1,38 @@
+{
+  "id": "93652c798b4baf6458c2c365f3329fc0202ea15b",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/AiFinPay/skill",
+  "title": "AiFinPay/skill",
+  "author": "AiFinPay",
+  "publishedAt": "2026-09-18T14:55:34.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "AiFinPay agent skills: pay for x402-gated APIs as an agent (aifinpay) and charge agents for your API as a merchant (aifinpay-merchant).",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-payments",
+      "ai-agent",
+      "ai-agent-skill",
+      "ai-agent-skills",
+      "ai-agents",
+      "aifinpay",
+      "api-monetization",
+      "claude-code-plugin",
+      "claude-skills",
+      "http-402",
+      "mcp",
+      "paywall",
+      "stablecoin-payments",
+      "x402"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-19T17:13:18Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

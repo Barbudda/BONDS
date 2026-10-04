@@ -1,0 +1,36 @@
+{
+  "id": "bb4003814e426500332be2d85fd6e481accd532e",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/KiaroSama/Numera-Image-Gen-MCP",
+  "title": "KiaroSama/Numera-Image-Gen-MCP",
+  "author": "KiaroSama",
+  "publishedAt": "2026-10-01T23:16:45.000Z",
+  "stars": 1,
+  "score": 4,
+  "description": "Local TypeScript MCP server for provider-independent image generation and editing, with OmniRoute, 9router, native image APIs, and ComfyUI adapters.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "9router",
+      "comfyui",
+      "gemini",
+      "image-editing",
+      "image-generation",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "omniroute",
+      "openai",
+      "openrouter",
+      "typescript"
+    ],
+    "language": "TypeScript",
+    "license": "GPL-3.0",
+    "pushed_at": "2026-10-02T01:14:40Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-02T07:00:05.032Z",
+  "statut": "nouveau"
+}

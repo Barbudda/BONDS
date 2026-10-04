@@ -1,0 +1,39 @@
+{
+  "id": "1949e9889ae18ff779f0fea94c8ceaebaa1d94ca",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/slowernet/dietpowers",
+  "title": "slowernet/dietpowers",
+  "author": "slowernet",
+  "publishedAt": "2026-09-25T01:55:00.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "An opinionated test-first development flow plugin for Claude Code, inspired by Superpowers [WIP]",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "adversarial-review",
+      "agent-skills",
+      "claude",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-code-skills",
+      "claude-skills",
+      "code-review",
+      "developer-workflow",
+      "sdlc",
+      "skills",
+      "spec-driven-development",
+      "superpowers",
+      "tdd",
+      "test-driven-development"
+    ],
+    "language": "Shell",
+    "license": "MIT",
+    "pushed_at": "2026-09-28T00:36:54Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

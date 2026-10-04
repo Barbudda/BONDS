@@ -1,0 +1,21 @@
+{
+  "id": "f789de96994a98ed4a8f57a61e27d4aeccab5567",
+  "source": "hn",
+  "kind": "inconnu",
+  "url": "https://github.com/hmijail/ObsSyncBugHunt",
+  "title": "Show HN: A semantic fuzzer for Obsidian Sync... in spite of Claude",
+  "author": "hmijail",
+  "publishedAt": "2026-09-30T11:26:09.000Z",
+  "stars": 1,
+  "score": -2,
+  "description": "The Obsidian forum has threads reporting Sync data loss for over 2 years. To help reproduce bugs, I built a fuzzer that runs Obsidian instances in containers, makes them edit notes while cutting off their network, and documents the failure rates. The fuzzer finds amusingly short sequences that cause",
+  "raw": {
+    "objectID": "49907352",
+    "hnUrl": "https://news.ycombinator.com/item?id=49907352",
+    "points": 1,
+    "num_comments": 0,
+    "query": "claude code"
+  },
+  "collecteLe": "2026-10-02T07:00:05.032Z",
+  "statut": "nouveau"
+}

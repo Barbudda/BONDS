@@ -1,0 +1,29 @@
+{
+  "id": "ff47b518ae5725b672d24799cb559522e2328697",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/KHAEntertainment/jev-skill",
+  "title": "KHAEntertainment/jev-skill",
+  "author": "KHAEntertainment",
+  "publishedAt": "2026-09-23T05:33:53.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent skill: decide when and how to integrate TypeSafe's Jev decision model (OpenRouter, TypeSafe, Vercel AI SDK, harness patterns, calibration). Claude Code plugin + npx skills.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code-plugin",
+      "jev",
+      "openrouter",
+      "typesafe"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-23T05:35:09Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-23T07:00:04.586Z",
+  "statut": "nouveau"
+}

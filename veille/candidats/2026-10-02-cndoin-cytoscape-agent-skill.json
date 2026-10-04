@@ -1,0 +1,31 @@
+{
+  "id": "c4a0acae70c7ad8437f799886b71614ad992eecd",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/cndoin/cytoscape-agent-skill",
+  "title": "cndoin/cytoscape-agent-skill",
+  "author": "cndoin",
+  "publishedAt": "2026-10-02T05:34:20.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Drive the original Cytoscape Desktop engine from AI agents via CyREST, Commands API, and MCP.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "bioinformatics",
+      "cytoscape",
+      "graph-visualization",
+      "mcp",
+      "network-analysis"
+    ],
+    "language": "Python",
+    "license": "LGPL-2.1",
+    "pushed_at": "2026-10-02T05:50:21Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-02T07:00:05.032Z",
+  "statut": "nouveau"
+}

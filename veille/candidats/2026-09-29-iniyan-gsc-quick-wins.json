@@ -1,0 +1,30 @@
+{
+  "id": "91e4789ec23cf93a020a9cd455907fee1b3f3b8a",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/iniyan/gsc-quick-wins",
+  "title": "iniyan/gsc-quick-wins",
+  "author": "iniyan",
+  "publishedAt": "2026-09-29T01:38:59.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "No new articles. More traffic. An Agent Skill that finds your Google Search Console keywords stuck in positions 4–20 and writes the exact fixes.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "claude-skills",
+      "ctr-optimization",
+      "google-search-console",
+      "seo"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-29T05:33:08Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-29T07:31:02.834Z",
+  "statut": "nouveau"
+}

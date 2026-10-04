@@ -1,0 +1,32 @@
+{
+  "id": "3d1ebc543bff365d55b45e32a41466c5b698a789",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/Jaikin-SASU/claude-plugin-erp-upgrade",
+  "title": "Jaikin-SASU/claude-plugin-erp-upgrade",
+  "author": "Jaikin-SASU",
+  "publishedAt": "2026-09-24T18:14:38.000Z",
+  "stars": 0,
+  "score": 1,
+  "description": "Claude plugin: Odoo 20 migration readiness (sourced checklist + read-only scanners), fit-gap, 5-year cost and integrator quote review",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "claude-code",
+      "claude-plugin",
+      "erp",
+      "fit-gap",
+      "migration",
+      "oca",
+      "odoo",
+      "odoo-20"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-26T23:01:27Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

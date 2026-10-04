@@ -1,0 +1,26 @@
+{
+  "id": "6d84f70b92d0082aa1d87b12fb129cce3a162e2a",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/snaphost-ai/snaphost",
+  "title": "SnapHost (ai.snaphost/snaphost)",
+  "author": "ai.snaphost",
+  "publishedAt": "2026-09-22T19:19:49.419Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Publish a page or site as a private, shareable live website with a stable link.",
+  "raw": {
+    "name": "ai.snaphost/snaphost",
+    "version": "1.3.0",
+    "repository": "https://github.com/snaphost-ai/snaphost",
+    "websiteUrl": "https://snaphost.ai/docs/mcp-server",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-22T19:19:49.419293Z"
+  },
+  "collecteLe": "2026-09-23T07:00:04.586Z",
+  "statut": "nouveau"
+}

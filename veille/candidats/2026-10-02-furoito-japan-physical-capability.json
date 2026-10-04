@@ -1,0 +1,35 @@
+{
+  "id": "ebfa5f92ca3d2275f023ce18e1e1608296daf19b",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/furoito/japan-physical-capability",
+  "title": "furoito/japan-physical-capability",
+  "author": "furoito",
+  "publishedAt": "2026-10-01T09:29:28.000Z",
+  "stars": 0,
+  "score": -1,
+  "description": "AI-discoverable external execution in Japan: human tasks, logistics, calls, local actions, and physical verification via MCP.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "agent-capability",
+      "ai-agent",
+      "external-execution",
+      "human-in-the-loop",
+      "japan",
+      "logistics",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "physical-world",
+      "remote-mcp"
+    ],
+    "language": "TypeScript",
+    "license": null,
+    "pushed_at": "2026-10-02T01:17:44Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-02T07:00:05.032Z",
+  "statut": "nouveau"
+}

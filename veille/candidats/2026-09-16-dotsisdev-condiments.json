@@ -1,0 +1,34 @@
+{
+  "id": "a1b2e0de850104afeb11ec6600a7e196d69e3a1e",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/DotsIsDev/condiments",
+  "title": "DotsIsDev/condiments",
+  "author": "DotsIsDev",
+  "publishedAt": "2026-09-15T04:32:07.000Z",
+  "stars": 1,
+  "score": 3,
+  "description": "Token-efficiency controls for Codex CLI, Claude Code, Cursor, and OpenClaw.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai",
+      "claude-code",
+      "codex",
+      "cursor",
+      "developer-tools",
+      "llm",
+      "openclaw",
+      "prompt-compression",
+      "token-efficiency"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-16T04:00:15Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-16T07:00:05.817Z",
+  "statut": "nouveau"
+}

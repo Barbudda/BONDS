@@ -1,0 +1,29 @@
+{
+  "id": "44fd8e90de997038b895b5f821ceafbee65db372",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/datavidence/datavidence-financials-mcp",
+  "title": "Datavidence Financials (ai.datavidence/datavidence-financials)",
+  "author": "ai.datavidence",
+  "publishedAt": "2026-09-17T16:25:25.232Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Normalized US-GAAP financial statements & fundamentals from SEC EDGAR, as MCP tools for LLM agents.",
+  "raw": {
+    "name": "ai.datavidence/datavidence-financials",
+    "version": "0.1.2",
+    "repository": "https://github.com/datavidence/datavidence-financials-mcp",
+    "websiteUrl": "https://financials.datavidence.ai",
+    "remotes": [],
+    "packages": [
+      {
+        "registryType": "pypi",
+        "identifier": "datavidence-financials"
+      }
+    ],
+    "status": "active",
+    "updatedAt": "2026-09-17T16:25:25.232573Z"
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

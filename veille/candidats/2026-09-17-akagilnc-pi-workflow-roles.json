@@ -1,0 +1,39 @@
+{
+  "id": "58bd12f62a2653d42711f73d5aa98fe7ed9a4ac9",
+  "source": "npm",
+  "kind": "skill",
+  "url": "https://www.npmjs.com/package/@akagilnc/pi-workflow-roles",
+  "title": "@akagilnc/pi-workflow-roles",
+  "author": "GitHub Actions",
+  "publishedAt": "2026-09-17T04:35:58.135Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Soul-bound workflow roles for Pi",
+  "raw": {
+    "version": "0.1.4518",
+    "repository": "https://github.com/Akagilnc/ak-pi-workflow-roles",
+    "homepage": "https://github.com/Akagilnc/ak-pi-workflow-roles#readme",
+    "license": "Apache-2.0",
+    "keywords": [
+      "pi-package",
+      "ai-agents",
+      "agents",
+      "agentic",
+      "multi-agent",
+      "agent-framework",
+      "agent-orchestration",
+      "ai-governance",
+      "human-in-the-loop",
+      "claude-code",
+      "codex",
+      "code-review",
+      "llm",
+      "ai",
+      "typescript"
+    ],
+    "downloadsWeekly": 11634,
+    "keyword": "claude-code"
+  },
+  "collecteLe": "2026-09-17T09:22:07.774Z",
+  "statut": "nouveau"
+}

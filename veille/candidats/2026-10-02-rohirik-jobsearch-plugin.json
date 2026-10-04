@@ -1,0 +1,35 @@
+{
+  "id": "d149e0e3eff3ef5e806bb99c25d0468f9a97a788",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/RohiRIK/jobsearch-plugin",
+  "title": "RohiRIK/jobsearch-plugin",
+  "author": "RohiRIK",
+  "publishedAt": "2026-10-01T19:01:37.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Evidence-grounded job-application agent plugin for Claude Code, Hermes, OpenCode, OpenClaw and Pi — agent-first CLI, MCP server, market-aware CV templates and an ATS shipping gate.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "ai-agents",
+      "ats",
+      "bun",
+      "claude-code",
+      "cover-letter",
+      "cv",
+      "job-search",
+      "mcp",
+      "resume",
+      "typescript",
+      "typst"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-02T06:02:25Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-02T07:00:05.032Z",
+  "statut": "nouveau"
+}

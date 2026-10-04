@@ -1,0 +1,32 @@
+{
+  "id": "856325108e4b0675a3409feea577317a12e01f10",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/ecosyste-ms/science-mcp",
+  "title": "ecosyste-ms/science-mcp",
+  "author": "ecosyste-ms",
+  "publishedAt": "2026-09-21T17:06:10.000Z",
+  "stars": 1,
+  "score": 3,
+  "description": "MCP server for ecosyste.ms Science software metadata, with local SQLite lookup and live API context.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "claude",
+      "codex",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "python",
+      "research-software",
+      "software-metadata"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-21T18:21:44Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-22T07:00:03.613Z",
+  "statut": "nouveau"
+}

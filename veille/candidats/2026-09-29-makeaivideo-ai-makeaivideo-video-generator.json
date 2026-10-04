@@ -1,0 +1,31 @@
+{
+  "id": "bfe13394274a9ed39d98198b9278984a97a26fed",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/makeaivideo-ai/mcp",
+  "title": "MakeAIVideo (ai.makeaivideo/video-generator)",
+  "author": "ai.makeaivideo",
+  "publishedAt": "2026-09-25T19:45:48.796Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Create finished AI videos (script, voiceover, scenes, captions, music) for TikTok, Reels and Shorts.",
+  "raw": {
+    "name": "ai.makeaivideo/video-generator",
+    "version": "1.3.0",
+    "repository": "https://github.com/makeaivideo-ai/mcp",
+    "websiteUrl": "https://makeaivideo.ai/docs/mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [
+      {
+        "registryType": "npm",
+        "identifier": "@makeaivideo/mcp"
+      }
+    ],
+    "status": "active",
+    "updatedAt": "2026-09-25T19:45:48.796249Z"
+  },
+  "collecteLe": "2026-09-29T07:31:02.834Z",
+  "statut": "nouveau"
+}

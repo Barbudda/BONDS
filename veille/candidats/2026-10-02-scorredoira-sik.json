@@ -1,0 +1,31 @@
+{
+  "id": "d68363d9f851c48802269fe87fe84780cdcf75ae",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/scorredoira/sik",
+  "title": "scorredoira/sik",
+  "author": "scorredoira",
+  "publishedAt": "2026-10-01T18:07:23.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "A native IDE for working with coding agents: every task is a git worktree with its code, its changes and its Claude Code session, locally or over SSH. Rust + GPUI.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "claude-code",
+      "git-worktree",
+      "gpui",
+      "ide",
+      "macos",
+      "rust",
+      "terminal"
+    ],
+    "language": "Rust",
+    "license": "GPL-3.0",
+    "pushed_at": "2026-10-02T06:30:55Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-02T07:00:05.032Z",
+  "statut": "nouveau"
+}

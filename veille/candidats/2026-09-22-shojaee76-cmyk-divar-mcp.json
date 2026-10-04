@@ -1,0 +1,35 @@
+{
+  "id": "db0e31140e40501217ac9a493adfe8ac7a0774c8",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/shojaee76-cmyk/divar-mcp",
+  "title": "shojaee76-cmyk/divar-mcp",
+  "author": "shojaee76-cmyk",
+  "publishedAt": "2026-09-21T21:40:38.000Z",
+  "stars": 2,
+  "score": 3,
+  "description": "MCP server for divar.ir: search Iranian classifieds, read posts, value an item against live listings.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "classifieds",
+      "claude",
+      "cursor",
+      "divar",
+      "iran",
+      "llm",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "scraper"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-21T23:56:29Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-22T07:00:03.613Z",
+  "statut": "nouveau"
+}

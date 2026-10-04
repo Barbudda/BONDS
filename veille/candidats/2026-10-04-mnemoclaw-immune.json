@@ -1,0 +1,34 @@
+{
+  "id": "9f4f9ad21ff6ab59272bc31e183e4b8b4b12a0d4",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Mnemoclaw/immune",
+  "title": "Mnemoclaw/immune",
+  "author": "Mnemoclaw",
+  "publishedAt": "2026-10-03T22:20:47.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Hybrid adaptive memory system for Claude Code — Cheatsheet (positive patterns) + Immune (negative patterns)",
+  "raw": {
+    "topic": "claude-code-skills",
+    "topics": [
+      "adaptive-memory",
+      "agent-skills",
+      "automated-code-review",
+      "claude-code",
+      "claude-code-skills",
+      "code-quality",
+      "error-detection",
+      "learning-system",
+      "llm-optimization",
+      "prompt-engineering"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-03T22:25:52Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-04T07:00:05.128Z",
+  "statut": "nouveau"
+}

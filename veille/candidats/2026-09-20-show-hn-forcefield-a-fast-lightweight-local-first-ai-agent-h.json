@@ -1,0 +1,21 @@
+{
+  "id": "559c2d86e2c0333bd2ed1fbcbb5a209689a72ba9",
+  "source": "hn",
+  "kind": "inconnu",
+  "url": "https://github.com/fabledruns/forcefield",
+  "title": "Show HN: Forcefield: A fast, lightweight local-first AI agent harness",
+  "author": "jehoshuam",
+  "publishedAt": "2026-09-18T15:35:03.000Z",
+  "stars": 4,
+  "score": 3,
+  "description": "I spent the last 3 months building my own AI agent harness, fully written in Go. It's called Forcefield, and I primarily built it because I had trouble using local AI models with agent harnesses like Claude Code. I found the configuration needed to get local models working frustrating, and I wanted",
+  "raw": {
+    "objectID": "49755908",
+    "hnUrl": "https://news.ycombinator.com/item?id=49755908",
+    "points": 4,
+    "num_comments": 0,
+    "query": "claude code"
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

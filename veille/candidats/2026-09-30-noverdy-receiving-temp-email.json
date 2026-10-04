@@ -1,0 +1,29 @@
+{
+  "id": "ae3702d727869ffb0d3ed0c4007ea6603eaff9cd",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/noverdy/receiving-temp-email",
+  "title": "noverdy/receiving-temp-email",
+  "author": "noverdy",
+  "publishedAt": "2026-09-30T07:48:24.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent skill that gives an AI agent a disposable inbox (Mail.tm, with Maildrop as backup).",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "disposable-email",
+      "mail-tm",
+      "temp-email"
+    ],
+    "language": null,
+    "license": null,
+    "pushed_at": "2026-09-30T07:50:13Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-30T08:58:31.154Z",
+  "statut": "nouveau"
+}

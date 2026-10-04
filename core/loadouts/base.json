@@ -22,7 +22,10 @@
     "hermes-humanizer",
     "grill-me",
     "zero-slop",
-    "clear-writing"
+    "clear-writing",
+    "no-ai-slop",
+    "sepia",
+    "avoid-ai-writing"
   ],
   "agents": [
     "qa-test-expert"

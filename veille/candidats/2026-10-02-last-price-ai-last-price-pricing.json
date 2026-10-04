@@ -1,0 +1,26 @@
+{
+  "id": "5df68f49e69f1886d5ee5959189581ec5afdd582",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://last-price.ai/",
+  "title": "Last Price (ai.last-price/pricing)",
+  "author": "ai.last-price",
+  "publishedAt": "2026-10-01T21:08:59.632Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Compute and verify prices from an agent, metered per call. Works keyless on a demo tenant.",
+  "raw": {
+    "name": "ai.last-price/pricing",
+    "version": "0.1.1",
+    "repository": null,
+    "websiteUrl": "https://last-price.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-01T21:08:59.632832Z"
+  },
+  "collecteLe": "2026-10-02T07:00:05.032Z",
+  "statut": "nouveau"
+}

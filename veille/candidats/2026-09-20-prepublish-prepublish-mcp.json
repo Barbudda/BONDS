@@ -1,0 +1,30 @@
+{
+  "id": "3c1d71d54ead8384d769d0af53c11a6cb0a3889a",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/prepublish/prepublish-mcp",
+  "title": "prepublish/prepublish-mcp",
+  "author": "prepublish",
+  "publishedAt": "2026-09-19T12:17:06.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "stdio bridge and conformance tests for the hosted Prepublish MCP server: YouTube script QA before recording",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "creator-tools",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "script",
+      "youtube"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-19T22:46:58Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

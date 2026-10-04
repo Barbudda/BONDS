@@ -1,0 +1,39 @@
+{
+  "id": "c659daf19cfc680a124b89bffd3487ebb65f13e1",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/cyanheads/inaturalist-mcp-server",
+  "title": "cyanheads/inaturalist-mcp-server",
+  "author": "cyanheads",
+  "publishedAt": "2026-09-19T21:19:48.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Search wildlife sightings, read identification threads, rank species by area, chart phenology, and find look-alike taxa from iNaturalist via MCP. STDIO or Streamable HTTP.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "ai-tools",
+      "biodiversity",
+      "bun",
+      "citizen-science",
+      "cyanheads",
+      "inaturalist",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "natural-history",
+      "observations",
+      "species",
+      "typescript",
+      "wildlife"
+    ],
+    "language": "TypeScript",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-09-20T04:33:32Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

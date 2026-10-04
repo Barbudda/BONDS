@@ -1,0 +1,30 @@
+{
+  "id": "8367cba32df815494bdc0224b395b6078c111f99",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Atingaii/keelson",
+  "title": "Atingaii/keelson",
+  "author": "Atingaii",
+  "publishedAt": "2026-09-19T07:42:52.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "An engineering collaboration layer for coding agents on long-lived projects. Specs as truth, decisions and open questions recorded, work/verification/release kept apart, evidence with fingerprints, handoffs, guided mode for learners. Init once, then just talk.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "codex",
+      "coding-agents",
+      "software-engineering",
+      "spec-driven"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-20T06:00:43Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

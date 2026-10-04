@@ -1,0 +1,26 @@
+{
+  "id": "ee5a7e9bcb6894dc4dd18029ba6a7e3fc6c60dba",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/CUSTOM-DOMAIN-APP/customdomain-mcp",
+  "title": "CustomDomain™ (ai.customdomain/mcp)",
+  "author": "ai.customdomain",
+  "publishedAt": "2026-10-03T13:53:52.281Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Custom domains for SaaS and AI agents: search, buy, connect DNS, verify ownership and issue HTTPS.",
+  "raw": {
+    "name": "ai.customdomain/mcp",
+    "version": "0.5.0",
+    "repository": "https://github.com/CUSTOM-DOMAIN-APP/customdomain-mcp",
+    "websiteUrl": "https://customdomain.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-03T13:53:52.281043Z"
+  },
+  "collecteLe": "2026-10-04T07:00:05.128Z",
+  "statut": "nouveau"
+}

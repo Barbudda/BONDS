@@ -1,0 +1,26 @@
+{
+  "id": "620b3cb486102e05397fa01d61655851830f5013",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://sacs.ai/developers",
+  "title": "SACS.ai MCP — California School District Financial Data (ai.sacs/sacs-mcp)",
+  "author": "ai.sacs",
+  "publishedAt": "2026-09-28T16:32:47.674Z",
+  "stars": 0,
+  "score": 3,
+  "description": "SACS California school finance: public district financial data, CDE filings, comparisons, briefings.",
+  "raw": {
+    "name": "ai.sacs/sacs-mcp",
+    "version": "0.1.1",
+    "repository": null,
+    "websiteUrl": "https://sacs.ai/developers",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-28T16:32:47.674973Z"
+  },
+  "collecteLe": "2026-09-29T07:31:02.834Z",
+  "statut": "nouveau"
+}

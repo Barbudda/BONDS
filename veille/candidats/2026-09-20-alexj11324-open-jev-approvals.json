@@ -1,0 +1,32 @@
+{
+  "id": "976fd72d54f4a7f8e92d79b7a6b7c762147cbf14",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/alexj11324/open-jev-approvals",
+  "title": "alexj11324/open-jev-approvals",
+  "author": "alexj11324",
+  "publishedAt": "2026-09-20T05:17:00.000Z",
+  "stars": 0,
+  "score": 1,
+  "description": "Approval hooks for Codex and Claude Code — every tool call judged by JEV, allow or deny.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "agentic-ai",
+      "ai-safety",
+      "claude-code",
+      "codex",
+      "golang",
+      "hooks",
+      "llm-security",
+      "policy-engine"
+    ],
+    "language": "Go",
+    "license": "MIT",
+    "pushed_at": "2026-09-20T08:10:06Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

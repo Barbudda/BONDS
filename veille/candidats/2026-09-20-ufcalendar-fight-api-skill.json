@@ -1,0 +1,35 @@
+{
+  "id": "ae29687823f480069dc38f34eb21fe2f3e2935c9",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/UFCalendar/fight-api-skill",
+  "title": "UFCalendar/fight-api-skill",
+  "author": "UFCalendar",
+  "publishedAt": "2026-09-19T01:03:45.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Agent skill for the UFCalendar Fight API and MMA MCP server — UFC MCP, MMA API, fight schedules, results, stats, rankings, judges' scorecards (UFC, PFL, OKTAGON, BKFC, RIZIN). Install: npx skills add UFCalendar/fight-api-skill",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "agent-skill",
+      "claude-code",
+      "cursor",
+      "fight-api",
+      "mcp",
+      "mcp-server",
+      "mma",
+      "mma-api",
+      "skills",
+      "ufc",
+      "ufc-api"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-09-20T03:14:38Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

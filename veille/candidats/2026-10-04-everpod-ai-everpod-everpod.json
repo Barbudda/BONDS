@@ -1,0 +1,26 @@
+{
+  "id": "9856aaec9ea78402a8be10d5396a2a4ac913e2ea",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/everpod-ai/mcp",
+  "title": "Everpod (ai.everpod/everpod)",
+  "author": "ai.everpod",
+  "publishedAt": "2026-10-04T04:08:55.235Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Managed hosting for open-source AI agents: see your pods and start a new one from your own agent.",
+  "raw": {
+    "name": "ai.everpod/everpod",
+    "version": "0.1.0",
+    "repository": "https://github.com/everpod-ai/mcp",
+    "websiteUrl": "https://everpod.ai/docs/api",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-04T04:08:55.235342Z"
+  },
+  "collecteLe": "2026-10-04T07:00:05.128Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "cf48f1a7a8fbfd6ae4d8d49d771830429db6ec02",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/Masry-code/context-guard",
+  "title": "Masry-code/context-guard",
+  "author": "Masry-code",
+  "publishedAt": "2026-09-18T12:50:43.000Z",
+  "stars": 0,
+  "score": 1,
+  "description": "Claude Code hooks that measure live context, warn as it grows, and force a detailed handoff note before a long chat gets expensive.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "ai-agents",
+      "anthropic",
+      "claude",
+      "claude-code",
+      "claude-code-hooks",
+      "context-management",
+      "cost-optimization",
+      "developer-tools",
+      "llm",
+      "productivity",
+      "python",
+      "token-optimization"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-20T07:36:45Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "df1768120a745b25f5e22c73866874ec8b226108",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/beatra-ai/ai-audiobook-generator-skill",
+  "title": "beatra-ai/ai-audiobook-generator-skill",
+  "author": "beatra-ai",
+  "publishedAt": "2026-09-17T05:06:47.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "AI audiobook generator agent skill for Claude Code, Codex & OpenClaw: turn a final manuscript or course text into ordered chapter audio with one consistent narrator, a representative sample chapter, and focused pronunciation fixes. AI有声书制作 · 文字转有声书",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-audiobook-generator",
+      "ai-voice",
+      "audiobook",
+      "audiobook-narration",
+      "claude-code",
+      "claude-skills",
+      "codex",
+      "long-form-audio",
+      "narration",
+      "openclaw",
+      "skill-md",
+      "text-to-speech",
+      "tts"
+    ],
+    "language": "Python",
+    "license": "MIT-0",
+    "pushed_at": "2026-09-17T08:59:33Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-17T09:22:07.774Z",
+  "statut": "nouveau"
+}

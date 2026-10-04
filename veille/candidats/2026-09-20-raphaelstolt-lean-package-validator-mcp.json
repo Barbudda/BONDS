@@ -1,0 +1,27 @@
+{
+  "id": "f1686106668557a7f9cc465c01adcacf0e57b879",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/raphaelstolt/lean-package-validator-mcp",
+  "title": "raphaelstolt/lean-package-validator-mcp",
+  "author": "raphaelstolt",
+  "publishedAt": "2026-09-18T15:41:48.000Z",
+  "stars": 1,
+  "score": 3,
+  "description": "A MCP server exposing lean-package-validator commands as tools.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "lean-package-validator",
+      "mcp-server",
+      "php"
+    ],
+    "language": "PHP",
+    "license": "MIT",
+    "pushed_at": "2026-09-19T21:18:38Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

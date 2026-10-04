@@ -1,0 +1,38 @@
+{
+  "id": "cccbf20a082ce27a862df03e7bd73bade8ff66d4",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/proskillpacks/shopify-store-skills",
+  "title": "proskillpacks/shopify-store-skills",
+  "author": "proskillpacks",
+  "publishedAt": "2026-10-03T23:03:47.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Free, tested Agent Skills for Shopify store owners: image alt text, policy audit, title cleanup, review replies and an AI-agent readiness check.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "accessibility",
+      "agent-skills",
+      "alt-text",
+      "claude-code-marketplace",
+      "claude-code-plugin",
+      "claude-code-skill",
+      "claude-skills",
+      "csv",
+      "ecommerce",
+      "product-titles",
+      "return-policy",
+      "review-replies",
+      "shopify",
+      "skill-md"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-04T03:35:10Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-04T07:00:05.128Z",
+  "statut": "nouveau"
+}

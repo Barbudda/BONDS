@@ -1,0 +1,31 @@
+{
+  "id": "712251074b02f401c3d5d1208c0d93f71c8dd438",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/WRM-FW/persona-luoxiang",
+  "title": "WRM-FW/persona-luoxiang",
+  "author": "WRM-FW",
+  "publishedAt": "2026-09-22T01:21:54.000Z",
+  "stars": 1,
+  "score": 4,
+  "description": "罗翔Skill：基于公开 B 站字幕物料的人物风格/表达研究实验，构建于 titanwings/distilly 与 alchaincyf/nuwa-skill（均 MIT）管线之上；未获罗翔本人授权或认可",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-skill",
+      "character-distillation",
+      "digital-persona",
+      "llm",
+      "persona",
+      "prompt-engineering"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-22T04:52:36Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-22T07:00:03.613Z",
+  "statut": "nouveau"
+}

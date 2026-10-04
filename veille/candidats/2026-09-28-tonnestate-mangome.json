@@ -1,0 +1,43 @@
+{
+  "id": "9f6f8e773c11b406a9d81295f70bfc2f93fe5461",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/tonnestate/MangoMe",
+  "title": "tonnestate/MangoMe",
+  "author": "tonnestate",
+  "publishedAt": "2026-09-24T05:35:15.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Persistent multi-agent work graph and document-state machine for contracts, specs, slices, evidence, verification, handoffs, and cost-aware AI execution.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "agent-handoffs",
+      "agent-state",
+      "agentic-ai",
+      "ai-agents",
+      "ai-observability",
+      "context-engineering",
+      "contract-management",
+      "cost-tracking",
+      "document-store",
+      "llm-agents",
+      "mcp",
+      "mcp-server",
+      "mongodb",
+      "multi-agent-coordination",
+      "multi-agent-systems",
+      "project-management",
+      "provenance",
+      "state-machine",
+      "work-graph"
+    ],
+    "language": "Python",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-09-28T05:52:02Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

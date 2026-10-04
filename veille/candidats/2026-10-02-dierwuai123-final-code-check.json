@@ -1,0 +1,34 @@
+{
+  "id": "26c9a64b79617a9f21b6fe311a453847ff6e5f25",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/dierwuai123/final-code-check",
+  "title": "dierwuai123/final-code-check",
+  "author": "dierwuai123",
+  "publishedAt": "2026-10-02T04:21:48.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "上线前测试+审查终审套件: 独立code review + 安全渗透实测 + 生产一致性, 对照 ISO 25010 / OWASP ASVS",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "claude-code",
+      "code-review",
+      "owasp",
+      "penetration-testing",
+      "qa",
+      "release-checklist",
+      "sast",
+      "security"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-02T06:40:56Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-02T07:00:05.032Z",
+  "statut": "nouveau"
+}

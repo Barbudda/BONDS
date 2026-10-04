@@ -1,0 +1,31 @@
+{
+  "id": "21f4b548308655378031160c297ef99d684b790e",
+  "source": "npm",
+  "kind": "mcp",
+  "url": "https://www.npmjs.com/package/@microsoft/workiq",
+  "title": "@microsoft/workiq",
+  "author": "microsoft1es",
+  "publishedAt": "2026-09-24T22:12:48.551Z",
+  "stars": 0,
+  "score": 2,
+  "description": "MCP server for Microsoft 365 Copilot",
+  "raw": {
+    "version": "1.0.1",
+    "repository": "https://github.com/microsoft/work-iq",
+    "homepage": "https://github.com/microsoft/work-iq#readme",
+    "license": "SEE EULA",
+    "keywords": [
+      "copilot",
+      "m365",
+      "mcp",
+      "mcp-server",
+      "ai",
+      "agents",
+      "workiq"
+    ],
+    "downloadsWeekly": 11119,
+    "keyword": "mcp-server"
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

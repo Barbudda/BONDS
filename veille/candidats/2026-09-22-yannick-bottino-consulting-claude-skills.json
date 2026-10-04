@@ -1,0 +1,28 @@
+{
+  "id": "4533664d6b3de5562b5732c7b09036c5d34803ac",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/yannick-bottino/consulting-claude-skills",
+  "title": "yannick-bottino/consulting-claude-skills",
+  "author": "yannick-bottino",
+  "publishedAt": "2026-09-21T10:53:19.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Client-agnostic Claude Code skills for management consulting: competitive benchmarks, deep research, project memory, deliverable QA, prompt engineering.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "ai-agents",
+      "claude-code",
+      "claude-skills",
+      "consulting"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-21T11:03:00Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-22T07:00:03.613Z",
+  "statut": "nouveau"
+}

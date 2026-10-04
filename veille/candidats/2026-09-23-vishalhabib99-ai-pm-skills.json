@@ -1,0 +1,30 @@
+{
+  "id": "8d5379e5e752c7eb3bfb72e38cd6b2758e25ff18",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/vishalhabib99/ai-pm-skills",
+  "title": "vishalhabib99/ai-pm-skills",
+  "author": "vishalhabib99",
+  "publishedAt": "2026-09-23T00:11:16.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Claude Code skills for AI product managers: /build-or-not, /eval-plan, /agent-trust-review. Each tested with evals, failures included.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "ai-product-management",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-skills",
+      "decision-making",
+      "product-management"
+    ],
+    "language": "Shell",
+    "license": "MIT",
+    "pushed_at": "2026-09-23T01:54:31Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-23T07:00:04.586Z",
+  "statut": "nouveau"
+}

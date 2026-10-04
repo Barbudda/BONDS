@@ -1,0 +1,26 @@
+{
+  "id": "985cc84f42cf13b39bb576e76514e1a9131d641e",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/Agentic-Private-Office/fo-kg-door",
+  "title": "Family Office Knowledge Graph (ai.familyofficeknowledgegraph/fo-kg)",
+  "author": "ai.familyofficeknowledgegraph",
+  "publishedAt": "2026-09-17T15:25:14.154Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Family Office Knowledge Graph: read-only MCP door over the public record. Agentic KG Holdings.",
+  "raw": {
+    "name": "ai.familyofficeknowledgegraph/fo-kg",
+    "version": "0.19.13",
+    "repository": "https://github.com/Agentic-Private-Office/fo-kg-door",
+    "websiteUrl": "https://familyofficeknowledgegraph.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-17T15:25:14.154296Z"
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "ecfc4f4e331daeba683aa57ce509165bf308cd64",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/signal8ai/signal8-mcp",
+  "title": "Signal8 (ai.signal8/mcp)",
+  "author": "ai.signal8",
+  "publishedAt": "2026-09-19T05:29:43.697Z",
+  "stars": 0,
+  "score": 3,
+  "description": "SEC filings, dilution, insider & institutional ownership, and political-trade data for AI agents.",
+  "raw": {
+    "name": "ai.signal8/mcp",
+    "version": "0.16.0",
+    "repository": "https://github.com/signal8ai/signal8-mcp",
+    "websiteUrl": "https://signal8.ai/mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [
+      {
+        "registryType": "npm",
+        "identifier": "@signal8ai/mcp"
+      }
+    ],
+    "status": "active",
+    "updatedAt": "2026-09-19T05:29:43.697279Z"
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

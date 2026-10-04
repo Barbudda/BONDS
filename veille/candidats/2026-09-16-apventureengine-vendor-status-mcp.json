@@ -1,0 +1,39 @@
+{
+  "id": "db93a0f9b0b40078c79b29e6246124d425138cc0",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/APVentureEngine/vendor-status-mcp",
+  "title": "APVentureEngine/vendor-status-mcp",
+  "author": "APVentureEngine",
+  "publishedAt": "2026-09-16T03:54:49.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "MCP server over 1,100+ SaaS/cloud vendor status pages: current state, incident history, resolution times, feed URLs. Polled daily. No key, no dependencies.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "claude",
+      "cursor",
+      "devops",
+      "incidents",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "monitoring",
+      "open-data",
+      "outages",
+      "python",
+      "saas",
+      "sre",
+      "status-page",
+      "statuspage"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-16T04:56:16Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-16T07:00:05.817Z",
+  "statut": "nouveau"
+}

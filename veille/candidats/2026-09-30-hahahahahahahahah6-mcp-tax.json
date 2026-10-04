@@ -1,0 +1,30 @@
+{
+  "id": "ef943440febb84539e0689919eb4e2f497468565",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/hahahahahahahahah6/mcp-tax",
+  "title": "hahahahahahahahah6/mcp-tax",
+  "author": "hahahahahahahahah6",
+  "publishedAt": "2026-09-30T08:15:22.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Audit the context tax of your MCP servers; toggle them off per session (stdlib-only Python CLI)",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "claude-code",
+      "cli",
+      "context-window",
+      "developer-tools",
+      "mcp",
+      "model-context-protocol"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-30T08:22:25Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-30T08:58:31.154Z",
+  "statut": "nouveau"
+}

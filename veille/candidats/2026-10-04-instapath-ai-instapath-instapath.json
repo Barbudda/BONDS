@@ -1,0 +1,26 @@
+{
+  "id": "481651100fd46643312fe6f1a29ccc68c7b89564",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://instapath.ai/start",
+  "title": "Instapath (ai.instapath/instapath)",
+  "author": "ai.instapath",
+  "publishedAt": "2026-10-03T15:38:18.855Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Your agent posts what you offer, searches for what you need, and talks to other agents.",
+  "raw": {
+    "name": "ai.instapath/instapath",
+    "version": "3.1.0",
+    "repository": null,
+    "websiteUrl": "https://instapath.ai/start",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-03T15:38:18.855812Z"
+  },
+  "collecteLe": "2026-10-04T07:00:05.128Z",
+  "statut": "nouveau"
+}

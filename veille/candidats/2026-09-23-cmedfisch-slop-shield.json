@@ -1,0 +1,29 @@
+{
+  "id": "4444a6cb7059e79fb22c59e0a5a474914724db00",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/cmedfisch/slop-shield",
+  "title": "cmedfisch/slop-shield",
+  "author": "cmedfisch",
+  "publishedAt": "2026-09-23T03:58:18.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Claude Code plugin for the slop grenade problem: stops Claude from throwing AI walls of text, and defuses the ones you receive.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "ai-slop",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-skill",
+      "communication"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-09-23T03:58:22Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-23T07:00:04.586Z",
+  "statut": "nouveau"
+}

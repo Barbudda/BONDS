@@ -1,0 +1,26 @@
+{
+  "id": "b3a68c2ca21ff78bc1fa79cf797096d3c4002b1c",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://plyto.ai/developers",
+  "title": "Plyto (ai.plyto/crm)",
+  "author": "ai.plyto",
+  "publishedAt": "2026-09-15T22:50:39.449Z",
+  "stars": 0,
+  "score": -4,
+  "description": "AI that makes and runs your Google and Facebook ads from your own account, with a CRM behind it.",
+  "raw": {
+    "name": "ai.plyto/crm",
+    "version": "1.1.0",
+    "repository": null,
+    "websiteUrl": "https://plyto.ai/developers",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-15T22:50:39.449983Z"
+  },
+  "collecteLe": "2026-09-16T07:00:05.817Z",
+  "statut": "nouveau"
+}

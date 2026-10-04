@@ -1,0 +1,36 @@
+{
+  "id": "c6fd7346022fed85639c46ad753033266f669737",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Spirounkempt95/snifftest",
+  "title": "Spirounkempt95/snifftest",
+  "author": "Spirounkempt95",
+  "publishedAt": "2026-09-25T09:28:49.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Sniff your Markdown drafts against house rules with local regex checks and optional AI judgment calls.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "ai-writing",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-skills",
+      "github-action",
+      "jev",
+      "linter",
+      "markdown",
+      "pre-commit",
+      "prose",
+      "typesafe",
+      "writing"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-28T05:48:32Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

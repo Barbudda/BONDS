@@ -1,0 +1,32 @@
+{
+  "id": "d4413f16706f12e788632beded9fca1e5572c7c0",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/eabz/tirith",
+  "title": "eabz/tirith",
+  "author": "eabz",
+  "publishedAt": "2026-09-15T23:04:15.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "The tower of guard for parallel coding agents. Keeps parallel coding agents from stepping on each other. Claims, contracts and change notices over MCP.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "claude-code",
+      "coding-agents",
+      "developer-tools",
+      "mcp",
+      "mcp-server",
+      "multi-agent",
+      "orchestration"
+    ],
+    "language": "Rust",
+    "license": "MIT",
+    "pushed_at": "2026-09-16T04:51:40Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-16T07:00:05.817Z",
+  "statut": "nouveau"
+}

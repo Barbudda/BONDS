@@ -1,0 +1,20 @@
+{
+  "id": "48fe4ccec053b75d1af1a8645371a92032ce9582",
+  "source": "atom-feeds",
+  "kind": "plugin",
+  "url": "https://github.com/anthropics/claude-plugins-official/commit/caac6735d95bddeb8c8bbe3ddc9d6c01787fc8e1",
+  "title": "anthropics/claude-plugins-official — code-modernization: pane wording, attention items and docs that match…",
+  "author": "morganl-ant",
+  "publishedAt": "2026-09-25T04:07:24.000Z",
+  "stars": 0,
+  "score": 6,
+  "description": "code-modernization: pane wording, attention items and docs that match the code The pane's button reads \"put in prompt\" (it never runs the command), the refresh button is gone (the pane already refreshes after writes, at turn end and every 20 seconds while idle), the summary line fits a 120-column b",
+  "raw": {
+    "repo": "anthropics/claude-plugins-official",
+    "feed": "commits",
+    "feedUrl": "https://github.com/anthropics/claude-plugins-official/commits.atom",
+    "entryId": "tag:github.com,2008:Grit::Commit/caac6735d95bddeb8c8bbe3ddc9d6c01787fc8e1"
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

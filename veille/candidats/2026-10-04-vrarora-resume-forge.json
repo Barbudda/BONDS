@@ -1,0 +1,39 @@
+{
+  "id": "941cd1a9c7c4adf633f7cc1406348faf442794ed",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/vrarora/resume-forge",
+  "title": "vrarora/resume-forge",
+  "author": "vrarora",
+  "publishedAt": "2026-10-03T17:12:06.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent skill that builds impact-first resumes for any field. Works with Claude Code, Codex, Gemini CLI, Cursor and Copilot. Researches your market, verifies every claim, renders ATS PDF, designed PDF, DOCX and LinkedIn copy.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ats",
+      "career",
+      "claude-code",
+      "claude-skills",
+      "codex",
+      "cursor",
+      "cv",
+      "gemini-cli",
+      "github-copilot",
+      "job-search",
+      "linkedin",
+      "resume",
+      "resume-builder",
+      "skill-md"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-03T17:37:47Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-04T07:00:05.128Z",
+  "statut": "nouveau"
+}

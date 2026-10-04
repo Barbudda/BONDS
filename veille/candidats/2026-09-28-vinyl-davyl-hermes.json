@@ -1,0 +1,40 @@
+{
+  "id": "0bd45c721b5f7283753f06742ea503a7e06e78a0",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/Vinyl-Davyl/hermes",
+  "title": "Vinyl-Davyl/hermes",
+  "author": "Vinyl-Davyl",
+  "publishedAt": "2026-09-26T04:43:39.000Z",
+  "stars": 12,
+  "score": 3,
+  "description": "Local-first handoff CLI that packs unfinished work on your disk and hands it to the next coding agent: Claude, Cursor, Codex, Antigravity, and more. No plugin. No cloud.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "ai-agents",
+      "antigravity",
+      "claude-code",
+      "cline",
+      "codex",
+      "context-handoff",
+      "copilot-cli",
+      "cursor",
+      "cursor-ai",
+      "deepseek",
+      "developer-tools",
+      "kimi",
+      "open-code",
+      "pi-agent",
+      "session-handoff",
+      "session-history"
+    ],
+    "language": "Go",
+    "license": "MIT",
+    "pushed_at": "2026-09-28T07:10:05Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

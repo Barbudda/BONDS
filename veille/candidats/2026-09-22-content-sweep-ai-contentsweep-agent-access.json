@@ -1,0 +1,26 @@
+{
+  "id": "c97de29ba9906132d69f73ad3ad2f064fefff27d",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://contentsweep.ai/developers/agents",
+  "title": "Content Sweep (ai.contentsweep/agent-access)",
+  "author": "ai.contentsweep",
+  "publishedAt": "2026-09-21T18:57:50.265Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Prepaid copyright investigation and authorized enforcement, with a free agent sandbox.",
+  "raw": {
+    "name": "ai.contentsweep/agent-access",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://contentsweep.ai/developers/agents",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-21T18:57:50.265753Z"
+  },
+  "collecteLe": "2026-09-22T07:00:03.613Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,41 @@
+{
+  "id": "0649c82f62394cdc4f00d73ac49c54650b75c354",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/Dusi-burg/AI.POC-OrderToCash",
+  "title": "Dusi-burg/AI.POC-OrderToCash",
+  "author": "Dusi-burg",
+  "publishedAt": "2026-09-19T15:38:21.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Agentic Order-to-Cash in .NET 10 + Aspire: multi-agent handoff over two MCP servers, human-in-the-loop approval.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "agentic-ai",
+      "ai-agents",
+      "anthropic",
+      "claude",
+      "crm",
+      "csharp",
+      "dotnet",
+      "dotnet-aspire",
+      "erp",
+      "human-in-the-loop",
+      "mcp",
+      "mcp-server",
+      "microsoft-agent-framework",
+      "model-context-protocol",
+      "multi-agent",
+      "ollama",
+      "opentelemetry"
+    ],
+    "language": "C#",
+    "license": "MIT",
+    "pushed_at": "2026-09-20T06:14:13Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

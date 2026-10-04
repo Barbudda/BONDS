@@ -1,0 +1,30 @@
+{
+  "id": "6784c5d119b7c5bed0a94d7caee1927e11453335",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/dormitivegit/session-handoff",
+  "title": "dormitivegit/session-handoff",
+  "author": "dormitivegit",
+  "publishedAt": "2026-09-23T04:30:07.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Agent skill for AI session handoff: carries context, decisions, authority and lessons to the next session so it does not lose context, re-ask settled questions, or act on stale state. Includes an advisory lint and self-verifying tests.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "context-engineering",
+      "handoff",
+      "llm",
+      "session-handoff"
+    ],
+    "language": "Python",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-09-23T04:56:34Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-23T07:00:04.586Z",
+  "statut": "nouveau"
+}

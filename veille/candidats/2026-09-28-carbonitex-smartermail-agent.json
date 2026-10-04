@@ -1,0 +1,31 @@
+{
+  "id": "f3926d5e8eb40c5f9b4508291ebbc8576c0efbee",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/Carbonitex/smartermail-agent",
+  "title": "Carbonitex/smartermail-agent",
+  "author": "Carbonitex",
+  "publishedAt": "2026-09-28T03:02:02.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Browser chat agent and MCP servers (stdio + HTTP) for SmarterMail. Unofficial community project.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agent",
+      "dotnet",
+      "email",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "smartermail"
+    ],
+    "language": "C#",
+    "license": "MIT",
+    "pushed_at": "2026-09-28T06:38:24Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "0f12c9357f102a4e2b3cb5dc1a797bf7dbb6ca4b",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/boundlessend/ru-science-search",
+  "title": "boundlessend/ru-science-search",
+  "author": "boundlessend",
+  "publishedAt": "2026-09-25T21:37:57.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Плагин Claude Code: поиск научных статей в КиберЛенинке (журналы ВАК) и OpenAlex",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "academic-search",
+      "agent-skills",
+      "anthropic",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-plugin",
+      "claude-skill",
+      "cyberleninka",
+      "literature-search",
+      "openalex",
+      "python",
+      "russian",
+      "scientific-literature"
+    ],
+    "language": "Python",
+    "license": "BSD-3-Clause",
+    "pushed_at": "2026-09-26T16:19:10Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

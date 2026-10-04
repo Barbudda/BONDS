@@ -1,0 +1,31 @@
+{
+  "id": "5acc4e6ec9e79b766b04faf24685ed3ee0ba8f48",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/jumpersun/framecraft-skills",
+  "title": "jumpersun/framecraft-skills",
+  "author": "jumpersun",
+  "publishedAt": "2026-09-29T04:54:08.000Z",
+  "stars": 1,
+  "score": 3,
+  "description": "用 Codex 制作可编辑的水彩动画、歌词 MV 与动态排版短片，附晴天 40 秒完整案例、提示词和复现教程。",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "animation",
+      "codex",
+      "ffmpeg",
+      "kinetic-typography",
+      "p5js",
+      "video-generation"
+    ],
+    "language": "JavaScript",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-09-29T04:55:30Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-29T07:31:02.834Z",
+  "statut": "nouveau"
+}

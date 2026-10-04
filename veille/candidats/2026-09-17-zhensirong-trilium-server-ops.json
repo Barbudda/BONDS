@@ -1,0 +1,32 @@
+{
+  "id": "2e0ea88887d6b62d5f520aa20042cf57a4f53333",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/ZhenSiRong/trilium-server-ops",
+  "title": "ZhenSiRong/trilium-server-ops",
+  "author": "ZhenSiRong",
+  "publishedAt": "2026-09-17T06:12:11.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Agent skill: deploy, automate & troubleshoot a self-hosted TriliumNext Notes server - systemd, ETAPI v0.95 quirks, firewall debugging, SSH tunneling",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "claude-skills",
+      "etapi",
+      "notes",
+      "self-hosted",
+      "systemd",
+      "trilium",
+      "triliumnext"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-17T06:13:17Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-17T09:22:07.774Z",
+  "statut": "nouveau"
+}

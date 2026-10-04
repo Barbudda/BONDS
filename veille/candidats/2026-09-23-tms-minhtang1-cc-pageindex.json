@@ -1,0 +1,39 @@
+{
+  "id": "d1e7bf6f235aa7f3d7056c561bcdd46bf900a338",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/tms-minhtang1/cc-pageindex",
+  "title": "tms-minhtang1/cc-pageindex",
+  "author": "tms-minhtang1",
+  "publishedAt": "2026-09-23T02:55:51.000Z",
+  "stars": 0,
+  "score": 1,
+  "description": "Ask questions about long documents inside Claude Code. PageIndex builds a section tree once; each question is ranked locally with no model call, so only the few relevant sections are read. Reads PDF, Word, PowerPoint, Markdown, plain text and AsciiDoc. No LLM API key required.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "anthropic",
+      "asciidoc",
+      "claude-code",
+      "claude-skill",
+      "document-parsing",
+      "document-qa",
+      "document-retrieval",
+      "docx",
+      "pageindex",
+      "pdf",
+      "pptx",
+      "python",
+      "rag",
+      "retrieval-augmented-generation",
+      "vectorless-rag"
+    ],
+    "language": "HTML",
+    "license": null,
+    "pushed_at": "2026-09-23T04:22:20Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-23T07:00:04.586Z",
+  "statut": "nouveau"
+}

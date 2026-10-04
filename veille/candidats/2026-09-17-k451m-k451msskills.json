@@ -1,0 +1,36 @@
+{
+  "id": "b7dfe0b8115d9419ee5ab0c937b6d2c066bd9483",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/K451m/K451msSkills",
+  "title": "K451m/K451msSkills",
+  "author": "K451m",
+  "publishedAt": "2026-09-17T07:17:33.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Production-tested Agent Skills for Claude Code, Codex, Cursor, Copilot and Gemini CLI: 7-line module headers that cut AI coding token use by ~80%, plus strict natural-writing guardrails.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-coding",
+      "ai-native",
+      "claude-code",
+      "codex",
+      "cursor",
+      "developer-productivity",
+      "gemini-cli",
+      "github-copilot",
+      "skill-md",
+      "software-architecture",
+      "token-efficiency"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-17T07:42:34Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-17T09:22:07.774Z",
+  "statut": "nouveau"
+}

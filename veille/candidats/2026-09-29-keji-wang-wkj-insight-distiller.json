@@ -1,0 +1,31 @@
+{
+  "id": "c6b8cc2ef4657b08ceb76c15245fe5cc56700c2f",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Keji-Wang/wkj-insight-distiller",
+  "title": "Keji-Wang/wkj-insight-distiller",
+  "author": "Keji-Wang",
+  "publishedAt": "2026-09-29T04:03:40.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Insight Distiller · 访谈内容洞察 — Agent Skill: source-grounded insight memos from interviews, meeting notes & transcripts. 区分原话/解读/已验证/开放假设，多人材料先确认说话人再解读。",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "chinese",
+      "interviews",
+      "knowledge-management",
+      "llm",
+      "meeting-notes",
+      "prompt-engineering"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-09-29T04:46:14Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-29T07:31:02.834Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "df8f04e1d17dc149902178be547d9e1cd80e715a",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://morelike.ai/",
+  "title": "MoreLike (ai.morelike/morelike)",
+  "author": "ai.morelike",
+  "publishedAt": "2026-09-18T21:30:47.941Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Track the TV and films you watch, and find more like them, by talking to your own AI.",
+  "raw": {
+    "name": "ai.morelike/morelike",
+    "version": "0.114.0",
+    "repository": null,
+    "websiteUrl": "https://morelike.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-18T21:30:47.941838Z"
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

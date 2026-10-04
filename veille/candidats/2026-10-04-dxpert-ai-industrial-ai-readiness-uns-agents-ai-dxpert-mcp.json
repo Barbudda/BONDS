@@ -1,0 +1,29 @@
+{
+  "id": "ecde44aa6ce76ad15cb704628a16aa319f12744a",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/dxpert-ai/dxpert-mcp",
+  "title": "dxpert.ai — industrial AI-readiness & UNS agents (ai.dxpert/mcp)",
+  "author": "ai.dxpert",
+  "publishedAt": "2026-10-04T04:46:16.125Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Industrial AI-readiness diagnostics, UNS design, and UNS agents for MCP clients.",
+  "raw": {
+    "name": "ai.dxpert/mcp",
+    "version": "0.1.2",
+    "repository": "https://github.com/dxpert-ai/dxpert-mcp",
+    "websiteUrl": "https://dxpert.ai",
+    "remotes": [],
+    "packages": [
+      {
+        "registryType": "npm",
+        "identifier": "@dxpert/mcp"
+      }
+    ],
+    "status": "active",
+    "updatedAt": "2026-10-04T04:46:16.12528Z"
+  },
+  "collecteLe": "2026-10-04T07:00:05.128Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "f13c5027d312ea5602807c7145b9c129f57a878a",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/luka-yugen/vakbrein",
+  "title": "luka-yugen/vakbrein",
+  "author": "luka-yugen",
+  "publishedAt": "2026-09-21T13:02:18.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Skill die al je vakmateriaal omzet in een studiebrein volgens Karpathy's LLM Wiki-methode, met examenmodus en studiepagina.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "llm-wiki",
+      "obsidian",
+      "second-brain",
+      "studeren"
+    ],
+    "language": "HTML",
+    "license": "MIT",
+    "pushed_at": "2026-09-22T06:58:01Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-22T07:00:03.613Z",
+  "statut": "nouveau"
+}

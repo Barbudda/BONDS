@@ -1,0 +1,28 @@
+{
+  "id": "f8f1c98c307f43d39bbaf48ecd3cb7680ba26201",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/wotjr1649/devflow",
+  "title": "wotjr1649/devflow",
+  "author": "wotjr1649",
+  "publishedAt": "2026-10-01T00:20:59.000Z",
+  "stars": 1,
+  "score": 4,
+  "description": "Issue-driven development loop for Claude Code and Codex, shipped as one plugin",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "codex",
+      "developer-workflow"
+    ],
+    "language": "JavaScript",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-10-02T05:10:31Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-02T07:00:05.032Z",
+  "statut": "nouveau"
+}

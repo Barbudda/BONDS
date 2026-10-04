@@ -1,0 +1,27 @@
+{
+  "id": "82494e5a45c76a655b036cfd48b210f8cd28e0b4",
+  "source": "marketplaces",
+  "kind": "plugin",
+  "url": "https://github.com/amzn/selling-partner-agentic-toolkit",
+  "title": "amazon-selling-partner (claude-plugins-official)",
+  "author": "Amazon",
+  "publishedAt": null,
+  "stars": 0,
+  "score": 7,
+  "description": "Connect your Amazon Seller Central account to Claude. Ask about sales, inventory, and listing performance and get recommendations grounded in your own data, then review and approve every listing, inventory or FBA action before it runs. Bundles the Amazon Selling Partner MCP server (Seller Central OAuth on first use). Currently in beta.",
+  "raw": {
+    "marketplace": "anthropics/claude-plugins-official",
+    "name": "amazon-selling-partner",
+    "category": "productivity",
+    "version": null,
+    "homepage": "https://github.com/amzn/selling-partner-agentic-toolkit",
+    "keywords": [],
+    "source": {
+      "source": "url",
+      "url": "https://github.com/amzn/selling-partner-agentic-toolkit.git",
+      "sha": "10573bac239b7062a476667eaa574d400335c70e"
+    }
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

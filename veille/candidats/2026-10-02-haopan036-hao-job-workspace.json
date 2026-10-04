@@ -1,0 +1,30 @@
+{
+  "id": "2d4eddca1e88e055e77050e6208170a0e2715089",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/HaoPan036/hao-job-workspace",
+  "title": "HaoPan036/hao-job-workspace",
+  "author": "HaoPan036",
+  "publishedAt": "2026-10-02T03:03:30.000Z",
+  "stars": 2,
+  "score": 2,
+  "description": "给 Codex 用的求职工作流包：找岗位、核对经历、改简历、经独立审查后投递、记录结果和准备面试。包含资料模板与检查工具，Obsidian 可选；早期版本，建议先用虚构资料试用。",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "codex",
+      "interview-preparation",
+      "job-search",
+      "obsidian",
+      "resume"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-02T04:28:40Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-02T07:00:05.032Z",
+  "statut": "nouveau"
+}

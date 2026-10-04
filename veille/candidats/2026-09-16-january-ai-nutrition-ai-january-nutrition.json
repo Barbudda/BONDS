@@ -1,0 +1,26 @@
+{
+  "id": "7d9401c4ff1d506aed4d17b7fe0ca9ca8a85b2bd",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://docs.january.ai/docs/mcp-server?utm_source=mcp-registry&utm_medium=directory",
+  "title": "January AI Nutrition (ai.january/nutrition)",
+  "author": "ai.january",
+  "publishedAt": "2026-09-15T00:02:32.023Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Food photo recognition, nutrition search, meal logging and glucose prediction for health apps",
+  "raw": {
+    "name": "ai.january/nutrition",
+    "version": "0.1.0",
+    "repository": null,
+    "websiteUrl": "https://docs.january.ai/docs/mcp-server?utm_source=mcp-registry&utm_medium=directory",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-15T00:02:32.023532Z"
+  },
+  "collecteLe": "2026-09-16T07:00:05.817Z",
+  "statut": "nouveau"
+}

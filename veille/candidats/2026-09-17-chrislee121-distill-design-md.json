@@ -1,0 +1,27 @@
+{
+  "id": "223f7de02083722aa4f78d60790969e66f64117f",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/chrislee121/distill-design-md",
+  "title": "chrislee121/distill-design-md",
+  "author": "chrislee121",
+  "publishedAt": "2026-09-17T07:20:35.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent Skill：从风格目录和截图蒸馏独立的 Google design.md alpha 文稿，并审核克隆模板。",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "cursor-skill",
+      "design-md"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-17T07:38:07Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-17T09:22:07.774Z",
+  "statut": "nouveau"
+}

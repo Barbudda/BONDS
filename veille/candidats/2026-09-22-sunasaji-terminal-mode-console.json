@@ -1,0 +1,35 @@
+{
+  "id": "b74e271ba1c9bce7507aa9dc02e8c268701bc97a",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/sunasaji/terminal-mode-console",
+  "title": "sunasaji/terminal-mode-console",
+  "author": "sunasaji",
+  "publishedAt": "2026-09-21T04:51:20.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "A multi-device console for coding agents on the Even Realities G2. An independent, Terminal Mode-compatible server plus WebUI and CLI: drive one shared Claude Code / Codex / local-LLM session from PC, phone, glasses, and terminal simultaneously. Zero core dependencies. Unaffiliated with Even Realities.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "agent",
+      "claude-code",
+      "cli",
+      "codex",
+      "even-g2",
+      "even-realities",
+      "lm-studio",
+      "local-llm",
+      "ollama",
+      "sse",
+      "terminal-mode"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-22T06:49:51Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-22T07:00:03.613Z",
+  "statut": "nouveau"
+}

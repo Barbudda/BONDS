@@ -1,0 +1,31 @@
+{
+  "id": "4c3e67b6e494061f283d6046675ca8dfb12d67d6",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/MaxPrehoda/motif",
+  "title": "MaxPrehoda/motif",
+  "author": "MaxPrehoda",
+  "publishedAt": "2026-09-16T05:48:17.000Z",
+  "stars": 1,
+  "score": 5,
+  "description": "Ten agent skills that plan, build and enforce a design system, then keep your agent inside it.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "claude-code",
+      "design-system",
+      "design-tokens",
+      "skill-md",
+      "tailwindcss"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-16T05:58:39Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-16T07:00:05.817Z",
+  "statut": "nouveau"
+}

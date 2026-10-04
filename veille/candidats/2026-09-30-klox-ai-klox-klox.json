@@ -1,0 +1,26 @@
+{
+  "id": "97d571c9900976d28a3ba8efb64ff0e99951ea50",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://klox.ai/agent",
+  "title": "Klox (ai.klox/klox)",
+  "author": "ai.klox",
+  "publishedAt": "2026-09-29T11:27:07.407Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Build and edit AI videos on Klox canvases: script, storyboard, shots and final cut.",
+  "raw": {
+    "name": "ai.klox/klox",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://klox.ai/agent",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-29T11:27:07.40741Z"
+  },
+  "collecteLe": "2026-09-30T08:58:31.154Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "920788e2fb2ddb8b88f71a72422e900a829238bc",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://docs.korala.ai/ai-agents",
+  "title": "Korala (ai.korala/mcp)",
+  "author": "ai.korala",
+  "publishedAt": "2026-09-20T20:25:47.255Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Document signing: draft agreements, prepare signing requests, send them and track who has signed.",
+  "raw": {
+    "name": "ai.korala/mcp",
+    "version": "0.3.1",
+    "repository": null,
+    "websiteUrl": "https://docs.korala.ai/ai-agents",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [
+      {
+        "registryType": "npm",
+        "identifier": "@korala/mcp"
+      }
+    ],
+    "status": "active",
+    "updatedAt": "2026-09-20T20:25:47.255795Z"
+  },
+  "collecteLe": "2026-09-22T07:00:03.613Z",
+  "statut": "nouveau"
+}

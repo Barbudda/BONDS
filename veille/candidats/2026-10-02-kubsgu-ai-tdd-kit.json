@@ -1,0 +1,30 @@
+{
+  "id": "fe5328b7887ae2514c3bb86bb8e8d1d0a186ca17",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/KubsGU/ai-tdd-kit",
+  "title": "KubsGU/ai-tdd-kit",
+  "author": "KubsGU",
+  "publishedAt": "2026-10-01T09:01:18.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Verified AI TDD for Claude Code: separate test author and implementer, deterministic RED/GREEN gates, independent review and resume.",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "ai-agents",
+      "atdd",
+      "claude-code",
+      "claude-plugin",
+      "developer-tools",
+      "tdd"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-01T17:07:05Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-02T07:00:05.032Z",
+  "statut": "nouveau"
+}

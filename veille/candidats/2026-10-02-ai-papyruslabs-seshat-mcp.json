@@ -1,0 +1,29 @@
+{
+  "id": "83828aa821fc6814d34f84e03ca4bc0308b09162",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/papyruslabs-ai/seshat-mcp",
+  "title": "ai.papyruslabs/seshat-mcp",
+  "author": "ai.papyruslabs",
+  "publishedAt": "2026-10-02T01:44:52.814Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Structural code intelligence for AI agents: real call graphs, blast radius, and change history.",
+  "raw": {
+    "name": "ai.papyruslabs/seshat-mcp",
+    "version": "0.20.2",
+    "repository": "https://github.com/papyruslabs-ai/seshat-mcp",
+    "websiteUrl": "https://seshat.papyruslabs.ai",
+    "remotes": [],
+    "packages": [
+      {
+        "registryType": "npm",
+        "identifier": "@papyruslabsai/seshat-mcp"
+      }
+    ],
+    "status": "active",
+    "updatedAt": "2026-10-02T01:44:52.814305Z"
+  },
+  "collecteLe": "2026-10-02T07:00:05.032Z",
+  "statut": "nouveau"
+}

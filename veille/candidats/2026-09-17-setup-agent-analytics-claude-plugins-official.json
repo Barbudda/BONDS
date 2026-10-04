@@ -1,0 +1,29 @@
+{
+  "id": "1420f86d5e7a3f36904bd5e35d357fb8e36eadea",
+  "source": "marketplaces",
+  "kind": "plugin",
+  "url": "https://github.com/pendo-io/claude-pendo-plugin/tree/main/plugins/setup-agent-analytics",
+  "title": "setup-agent-analytics (claude-plugins-official)",
+  "author": "Pendo",
+  "publishedAt": null,
+  "stars": 0,
+  "score": 8,
+  "description": "Detect AI agents in your codebase and instrument them with Pendo Agent Analytics via the best-fit path: Python SDK, TypeScript SDK, client-side trackAgent(), or the Conversations API.",
+  "raw": {
+    "marketplace": "anthropics/claude-plugins-official",
+    "name": "setup-agent-analytics",
+    "category": "development",
+    "version": null,
+    "homepage": "https://github.com/pendo-io/claude-pendo-plugin/tree/main/plugins/setup-agent-analytics",
+    "keywords": [],
+    "source": {
+      "source": "git-subdir",
+      "url": "https://github.com/pendo-io/claude-pendo-plugin.git",
+      "path": "plugins/setup-agent-analytics",
+      "ref": "main",
+      "sha": "a4699be3608ba134d8c7aa4b53e220cfde1c6aac"
+    }
+  },
+  "collecteLe": "2026-09-17T09:22:07.774Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "1a3267298e2a94f840dba22ceb6de8624429ff51",
+  "source": "hn",
+  "kind": "inconnu",
+  "url": "https://github.com/tzafrir/whats-agent-doing",
+  "title": "Show HN: What's Agent Doing – a Claude Code UI mod that explains each step",
+  "author": "tzafrir",
+  "publishedAt": "2026-10-02T14:51:12.000Z",
+  "stars": 2,
+  "score": 3,
+  "description": "I built this because with latest coding models, Claude goes into deep-work mode with obscure commands so that I never know anymore what it's up to. This is a mod (a plugin using Claude Code's new function hooks) that draws one line above the prompt: - the current step, using the description Claude w",
+  "raw": {
+    "objectID": "49934165",
+    "hnUrl": "https://news.ycombinator.com/item?id=49934165",
+    "points": 2,
+    "num_comments": 0,
+    "query": "claude code"
+  },
+  "collecteLe": "2026-10-04T07:00:05.128Z",
+  "statut": "nouveau"
+}

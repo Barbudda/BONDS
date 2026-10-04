@@ -1,0 +1,39 @@
+{
+  "id": "a1243939be8caee84b5e2fdf69e9815fb6b47332",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/beatra-ai/wechat-article-cover-skill",
+  "title": "beatra-ai/wechat-article-cover-skill",
+  "author": "beatra-ai",
+  "publishedAt": "2026-09-17T05:54:03.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "WeChat article cover agent skill for Claude Code, Codex & OpenClaw: turn an article title, topic, or reference image into an Official Account cover, article hero image, or supporting visual with headline-safe space. 公众号封面生成 · 文章首图 · 推文封面",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "article-cover",
+      "claude-code",
+      "claude-skills",
+      "codex",
+      "cover-generator",
+      "cover-image",
+      "image-generation",
+      "openclaw",
+      "skill-md",
+      "text-to-image",
+      "wechat",
+      "wechat-article-cover",
+      "wechat-official-account",
+      "weixin"
+    ],
+    "language": "Python",
+    "license": "MIT-0",
+    "pushed_at": "2026-09-17T08:55:42Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-17T09:22:07.774Z",
+  "statut": "nouveau"
+}

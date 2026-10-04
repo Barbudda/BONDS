@@ -1,0 +1,30 @@
+{
+  "id": "d942ba2d619efbd212e9de7c277e8004cc27a33c",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/indiabiyori/seo-operator",
+  "title": "indiabiyori/seo-operator",
+  "author": "indiabiyori",
+  "publishedAt": "2026-09-26T07:39:18.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "日本語サイト向けの SEO スキル（Claude Code プラグイン）。手元にないデータは推測で埋めず、どこから取るかを指示する。サイト監査と Search Console の CSV 分析のスクリプト付き",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "claude-code-plugin",
+      "google-search-console",
+      "japanese",
+      "seo"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-28T06:14:02Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "2dcade626ba46a06560f8a73698ad6b4cdcd29d6",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/NextFormAI/oceantoken-plugins",
+  "title": "OceanToken (ai.oceantoken/mcp)",
+  "author": "ai.oceantoken",
+  "publishedAt": "2026-09-30T08:25:59.282Z",
+  "stars": 0,
+  "score": 4,
+  "description": "500+ AI models in one account: find and price models, make images, video, speech and text.",
+  "raw": {
+    "name": "ai.oceantoken/mcp",
+    "version": "1.0.0",
+    "repository": "https://github.com/NextFormAI/oceantoken-plugins",
+    "websiteUrl": "https://oceantoken.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-30T08:25:59.282196Z"
+  },
+  "collecteLe": "2026-09-30T08:58:31.154Z",
+  "statut": "nouveau"
+}

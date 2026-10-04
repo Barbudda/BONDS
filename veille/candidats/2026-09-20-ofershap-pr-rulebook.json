@@ -1,0 +1,39 @@
+{
+  "id": "71bfde055e449a887a8d0c9c01560610934bbb75",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/ofershap/pr-rulebook",
+  "title": "ofershap/pr-rulebook",
+  "author": "ofershap",
+  "publishedAt": "2026-09-20T05:35:54.000Z",
+  "stars": 0,
+  "score": 1,
+  "description": "Compile your team's implicit code-review rules from accepted GitHub PR feedback into a rulebook for Cursor, Claude Code and CodeRabbit. Local-first, evidence included.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "agents-md",
+      "agentsmd",
+      "ai-coding",
+      "claude",
+      "claude-code",
+      "cli",
+      "coderabbit",
+      "coderabbitai",
+      "context-engineering",
+      "core-review",
+      "cursor",
+      "developer-tools",
+      "llm",
+      "pr-feedback",
+      "typescript"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-20T07:37:50Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

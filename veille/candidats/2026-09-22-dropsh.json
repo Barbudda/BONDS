@@ -1,0 +1,31 @@
+{
+  "id": "9bfe38fd0e7b614cfef168933a311ebadf133a24",
+  "source": "npm",
+  "kind": "skill",
+  "url": "https://www.npmjs.com/package/dropsh",
+  "title": "dropsh",
+  "author": "christianwiedemann",
+  "publishedAt": "2026-09-21T21:31:21.115Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Entity-agnostic helper CLI for Drupal 11 JSON:API, used by the dropsh Claude skill for editorial publishing workflows.",
+  "raw": {
+    "version": "0.7.1",
+    "repository": "https://github.com/pen-drop/dropsh",
+    "homepage": "https://github.com/pen-drop/dropsh#readme",
+    "license": "(MIT OR GPL-2.0-or-later)",
+    "keywords": [
+      "drupal",
+      "drupal11",
+      "jsonapi",
+      "cli",
+      "claude",
+      "claude-skill",
+      "editorial"
+    ],
+    "downloadsWeekly": 854,
+    "keyword": "claude-skill"
+  },
+  "collecteLe": "2026-09-22T07:00:03.613Z",
+  "statut": "nouveau"
+}

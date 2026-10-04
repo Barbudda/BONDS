@@ -1,0 +1,35 @@
+{
+  "id": "7510c330a3af9b513f58bec8eb2b62e40d3e13f9",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/aresjoydev/audit-my-deeplinks",
+  "title": "aresjoydev/audit-my-deeplinks",
+  "author": "aresjoydev",
+  "publishedAt": "2026-09-28T04:17:59.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "\"카톡에서 앱이 안 열려요\" — 딥링크를 curl로 직접 측정해 5개 영역 스코어카드를 내는 Claude Code 스킬. Universal Links·App Links·카카오톡/Threads 인앱 브라우저 점검. Deep link audit skill for Claude Code.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "app-links",
+      "apple-app-site-association",
+      "assetlinks",
+      "claude-code",
+      "claude-skills",
+      "deep-linking",
+      "deferred-deep-linking",
+      "in-app-browser",
+      "kakaotalk",
+      "korea",
+      "universal-links"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-09-28T04:18:04Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

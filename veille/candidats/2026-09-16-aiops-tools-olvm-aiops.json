@@ -1,0 +1,30 @@
+{
+  "id": "84129b0012935576368bc2c0439b00679297ca2d",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/AIops-tools/OLVM-AIops",
+  "title": "AIops-tools/OLVM-AIops",
+  "author": "AIops-tools",
+  "publishedAt": "2026-09-15T04:39:19.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Governed OLVM / oVirt 4.5 ops — 17 MCP tools: inventory, health, capacity, diagnosis; audited.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-ops",
+      "mcp",
+      "olvm",
+      "ovirt",
+      "virtualization"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-16T05:13:27Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-16T07:00:05.817Z",
+  "statut": "nouveau"
+}

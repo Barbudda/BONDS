@@ -1,0 +1,30 @@
+{
+  "id": "df19139e20405b6fa27d6171f986e6f031793f13",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/dimitritholen/proudhuman",
+  "title": "dimitritholen/proudhuman",
+  "author": "dimitritholen",
+  "publishedAt": "2026-09-21T13:46:41.000Z",
+  "stars": 1,
+  "score": 4,
+  "description": "Claude Code plugin: map the human's role in a PR from the session transcripts that produced it. Developer-facing self-review.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "claude",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-code-skills",
+      "claude-plugin",
+      "claude-skills"
+    ],
+    "language": "HTML",
+    "license": null,
+    "pushed_at": "2026-09-21T18:16:53Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-22T07:00:03.613Z",
+  "statut": "nouveau"
+}

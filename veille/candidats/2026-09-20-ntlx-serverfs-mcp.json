@@ -1,0 +1,36 @@
+{
+  "id": "aca209f11af8c51ca61cd9c0d576b8c00d0ca449",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/NTLx/ServerFS_MCP",
+  "title": "NTLx/ServerFS_MCP",
+  "author": "NTLx",
+  "publishedAt": "2026-09-18T00:32:07.000Z",
+  "stars": 1,
+  "score": 4,
+  "description": "Read-only MCP server that exposes selected Linux directories to ChatGPT/OpenAI agents via Secure MCP Tunnel — list, find, search, read. No write, no shell, no escape.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "chatgpt",
+      "docker",
+      "filesystem",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "openai",
+      "python",
+      "read-only",
+      "security",
+      "self-hosted"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-20T03:18:11Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

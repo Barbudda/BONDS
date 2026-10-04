@@ -1,0 +1,33 @@
+{
+  "id": "19d3e4dc5bed3a3835b715d02ec8faf1d9014eac",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Scorpio69t/technical-design-doc",
+  "title": "Scorpio69t/technical-design-doc",
+  "author": "Scorpio69t",
+  "publishedAt": "2026-09-17T06:00:16.000Z",
+  "stars": 1,
+  "score": 5,
+  "description": "Portable Agent Skill for human-readable software design docs and professional architecture diagrams",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "architecture",
+      "claude-code",
+      "codex",
+      "cursor",
+      "mermaid",
+      "plantuml",
+      "structurizr",
+      "technical-writing"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-17T06:50:19Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-17T09:22:07.774Z",
+  "statut": "nouveau"
+}

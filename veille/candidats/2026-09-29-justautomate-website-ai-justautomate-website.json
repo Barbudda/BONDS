@@ -1,0 +1,26 @@
+{
+  "id": "dae871e6d4f934d2bd8523f29b474ac6e1b60d09",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://justautomate.ai/",
+  "title": "JustAutomate website (ai.justautomate/website)",
+  "author": "ai.justautomate",
+  "publishedAt": "2026-09-27T23:12:40.636Z",
+  "stars": 0,
+  "score": 2,
+  "description": "JustAutomate, AI agents and process automation agency: site search, pages, workshop price, contact.",
+  "raw": {
+    "name": "ai.justautomate/website",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://justautomate.ai/",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-27T23:12:40.636233Z"
+  },
+  "collecteLe": "2026-09-29T07:31:02.834Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "77e9c5824946861e9061e8adc4c1f6ec1ea751c4",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/sarmate/prestashop-mcp-connector",
+  "title": "sarmate/prestashop-mcp-connector",
+  "author": "sarmate",
+  "publishedAt": "2026-09-30T05:43:54.000Z",
+  "stars": 0,
+  "score": 1,
+  "description": "PrestaShop MCP connector: let Claude, ChatGPT or any MCP assistant query a PrestaShop store (orders, invoices, unpaid orders, customers, stock) and prepare quotes.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "claude",
+      "ecommerce",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "prestashop"
+    ],
+    "language": null,
+    "license": null,
+    "pushed_at": "2026-09-30T06:21:06Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-30T08:58:31.154Z",
+  "statut": "nouveau"
+}

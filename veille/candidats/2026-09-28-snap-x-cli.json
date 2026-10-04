@@ -1,0 +1,35 @@
+{
+  "id": "20e6973688cf0ca9f29876f2c0ace9f97b46c21c",
+  "source": "npm",
+  "kind": "skill",
+  "url": "https://www.npmjs.com/package/@snap-x/cli",
+  "title": "@snap-x/cli",
+  "author": "GitHub Actions",
+  "publishedAt": "2026-09-27T19:32:11.799Z",
+  "stars": 0,
+  "score": 4,
+  "description": "The snap-x command: render and check design files into platform-ready PNGs (thumbnails, covers, banners, store graphics, OG cards and more). Exact sizes, safe-zone guides, no browser.",
+  "raw": {
+    "version": "0.2.1",
+    "repository": "https://github.com/ravikovind/snap-x",
+    "homepage": "https://github.com/ravikovind/snap-x#readme",
+    "license": "MIT",
+    "keywords": [
+      "branded-graphics",
+      "social-images",
+      "og-image",
+      "youtube-thumbnail",
+      "linkedin-banner",
+      "app-store-screenshots",
+      "play-store",
+      "satori",
+      "snap-x",
+      "claude-skill",
+      "cli"
+    ],
+    "downloadsWeekly": 378,
+    "keyword": "claude-skill"
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "cec1900ade49419c797f80989b47a651cef43d51",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://ugc.africa/",
+  "title": "UGC, the Human Ad Network (africa.ugc/ugc)",
+  "author": "africa.ugc",
+  "publishedAt": "2026-10-03T16:28:09.054Z",
+  "stars": 0,
+  "score": -1,
+  "description": "The Human Ad Network. Campaigns, clipping, and Clip Studio from chat.",
+  "raw": {
+    "name": "africa.ugc/ugc",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://ugc.africa",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-03T16:28:09.054327Z"
+  },
+  "collecteLe": "2026-10-04T07:00:05.128Z",
+  "statut": "nouveau"
+}

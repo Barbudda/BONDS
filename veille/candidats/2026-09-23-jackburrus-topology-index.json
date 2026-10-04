@@ -1,0 +1,39 @@
+{
+  "id": "a277ee677e0e9f9e540e75540a5846fd9692307d",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/jackburrus/topology-index",
+  "title": "jackburrus/topology-index",
+  "author": "jackburrus",
+  "publishedAt": "2026-09-23T00:22:57.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Multi-agent topology patterns for AI agents: orchestrator-worker, planner-executor, evaluator-optimizer, map-reduce, router, debate, swarm. Mirror of topologyindex.com + Agent Skill.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-orchestration",
+      "agent-skills",
+      "agentic-ai",
+      "ai-agents",
+      "autogen",
+      "claude-code",
+      "claude-code-plugin",
+      "crewai",
+      "langgraph",
+      "llm-agents",
+      "mcp",
+      "mcp-server",
+      "multi-agent",
+      "multi-agent-systems",
+      "orchestration-patterns"
+    ],
+    "language": "Shell",
+    "license": "CC-BY-4.0",
+    "pushed_at": "2026-09-23T03:11:05Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-23T07:00:04.586Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "e6d1ff48812ca347d676e694ecf106f1b0406eab",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/morfiade-app/morfiade-mcp",
+  "title": "morfiade-app/morfiade-mcp",
+  "author": "morfiade-app",
+  "publishedAt": "2026-09-16T01:09:29.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "MCP server for local Google Chrome profiles on Windows — 18 tools over Morfiade's local API",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "antidetect",
+      "browser-automation",
+      "chrome-profiles",
+      "mcp-server",
+      "model-context-protocol",
+      "multi-account",
+      "windows"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-16T03:53:55Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-16T07:00:05.817Z",
+  "statut": "nouveau"
+}

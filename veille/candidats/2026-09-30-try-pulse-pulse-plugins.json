@@ -1,0 +1,32 @@
+{
+  "id": "c510db4213c0f1f48f204b43199be6562917d484",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/try-pulse/pulse-plugins",
+  "title": "try-pulse/pulse-plugins",
+  "author": "try-pulse",
+  "publishedAt": "2026-09-30T01:35:54.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Public Codex plugin marketplace for Pulse: the Pulse MCP server plus skills for triage, planning and delivery.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "codex",
+      "codex-plugin",
+      "mcp",
+      "model-context-protocol",
+      "openai-codex",
+      "project-management",
+      "pulse"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-30T08:35:50Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-30T08:58:31.154Z",
+  "statut": "nouveau"
+}

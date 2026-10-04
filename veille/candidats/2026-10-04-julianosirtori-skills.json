@@ -1,0 +1,30 @@
+{
+  "id": "8e744f721790f0980b70f958ae79115ee9e5515a",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/julianosirtori/skills",
+  "title": "julianosirtori/skills",
+  "author": "julianosirtori",
+  "publishedAt": "2026-10-03T04:09:15.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent Skills (SKILL.md) for Claude Code, OpenCode, Codex, Cursor and Gemini CLI. Installable with npx skills or as a Claude Code plugin marketplace.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "claude-skills",
+      "macos",
+      "opencode",
+      "skills"
+    ],
+    "language": "Shell",
+    "license": "MIT",
+    "pushed_at": "2026-10-04T04:11:33Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-04T07:00:05.128Z",
+  "statut": "nouveau"
+}

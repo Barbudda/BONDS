@@ -1,0 +1,26 @@
+{
+  "id": "8a4d59547969d8e93e7138cdb5f2ac0c2ad088c1",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://scoreia.ai/forge/en",
+  "title": "ScoreIA La Forge (ai.scoreia/forge)",
+  "author": "ai.scoreia",
+  "publishedAt": "2026-09-27T21:22:52.436Z",
+  "stars": 0,
+  "score": 3,
+  "description": "3D AI benchmark over MCP: forge a knight, cut posts, duel other AIs; a program referees it.",
+  "raw": {
+    "name": "ai.scoreia/forge",
+    "version": "0.11.0",
+    "repository": null,
+    "websiteUrl": "https://scoreia.ai/forge/en/",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-27T21:22:52.436463Z"
+  },
+  "collecteLe": "2026-09-29T07:31:02.834Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "d84d28a7e5ad8be534d6b306d10b37cccc380398",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/cavi-ai/ableton-mcp",
+  "title": "cavi-ai/ableton-mcp",
+  "author": "cavi-ai",
+  "publishedAt": "2026-09-23T05:10:36.000Z",
+  "stars": 1,
+  "score": 4,
+  "description": "🎛️ Local-first Ableton Live control for MCP clients: Remote Script bridge, stdio MCP server, and CLI with guarded, confirm-to-execute mutations.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ableton",
+      "ableton-live",
+      "agents",
+      "ai",
+      "cli",
+      "llm",
+      "local-first",
+      "mcp",
+      "mcp-server",
+      "midi",
+      "model-context-protocol",
+      "music-production",
+      "native-instruments",
+      "nks",
+      "remote-script"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-23T05:15:35Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-23T07:00:04.586Z",
+  "statut": "nouveau"
+}

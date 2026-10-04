@@ -1,0 +1,33 @@
+{
+  "id": "cc8c798a38720d6f4ade1ae37e5ea7910743d45c",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/sebin-gg/article-sweeper",
+  "title": "sebin-gg/article-sweeper",
+  "author": "sebin-gg",
+  "publishedAt": "2026-09-18T14:13:26.000Z",
+  "stars": 1,
+  "score": 4,
+  "description": "Agent skill: summarize open article tabs in Thorium, Chromium, Chrome, Brave, Edge and Firefox, append to a dated file, close only summarized tabs",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "ai-agents",
+      "browser-automation",
+      "chromium",
+      "claude-skills",
+      "firefox",
+      "opencode",
+      "summarization",
+      "tab-management",
+      "thorium"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-20T03:50:39Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

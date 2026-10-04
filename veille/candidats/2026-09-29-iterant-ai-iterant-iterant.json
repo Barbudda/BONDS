@@ -1,0 +1,26 @@
+{
+  "id": "39b1bf95674c2e78deeeb889737dc5416b64c66f",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://iterant.ai/docs/developers/mcp-server",
+  "title": "Iterant (ai.iterant/iterant)",
+  "author": "ai.iterant",
+  "publishedAt": "2026-09-25T14:45:04.374Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Read a brand's pages, opportunities, performance and AI visibility; put Iterant to work.",
+  "raw": {
+    "name": "ai.iterant/iterant",
+    "version": "0.1.0",
+    "repository": null,
+    "websiteUrl": "https://iterant.ai/docs/developers/mcp-server",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-25T14:45:04.374841Z"
+  },
+  "collecteLe": "2026-09-29T07:31:02.834Z",
+  "statut": "nouveau"
+}

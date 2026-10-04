@@ -1,0 +1,26 @@
+{
+  "id": "d55bf3aff771e803842503f11b6e06f00f417388",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://duskly.ai/mcp-server",
+  "title": "Duskly (ai.duskly/duskly)",
+  "author": "ai.duskly",
+  "publishedAt": "2026-09-25T02:28:09.915Z",
+  "stars": 0,
+  "score": -1,
+  "description": "MLS compliance for edited listing photos: classify edits, write disclosures, verify provenance.",
+  "raw": {
+    "name": "ai.duskly/duskly",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://duskly.ai/mcp-server",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-25T02:28:09.915809Z"
+  },
+  "collecteLe": "2026-09-29T07:31:02.834Z",
+  "statut": "nouveau"
+}

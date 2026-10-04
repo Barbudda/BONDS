@@ -1,0 +1,26 @@
+{
+  "id": "1de06e1fbc347b27a26785faa1c65c2b65118381",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://fabeo.ai/mcp",
+  "title": "Fabeo (ai.fabeo/fabeo)",
+  "author": "ai.fabeo",
+  "publishedAt": "2026-10-02T12:28:22.019Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Make AI videos from chat: write, edit and render multi-scene branded videos with your Fabeo account.",
+  "raw": {
+    "name": "ai.fabeo/fabeo",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://fabeo.ai/mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-02T12:28:22.019515Z"
+  },
+  "collecteLe": "2026-10-04T07:00:05.128Z",
+  "statut": "nouveau"
+}

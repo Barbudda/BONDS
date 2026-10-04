@@ -1,0 +1,21 @@
+{
+  "id": "cbaab7c0b21021c1fc516d3d53480a4fcce4a4bd",
+  "source": "hn",
+  "kind": "inconnu",
+  "url": "https://github.com/ideaconnect/wsl-tray",
+  "title": "Show HN: Tray indicator for WSL2: on/off, CPU and memory, one-click shutdown",
+  "author": "bpacholek",
+  "publishedAt": "2026-09-16T10:48:15.000Z",
+  "stars": 2,
+  "score": 1,
+  "description": "When using my PC for private stuff like gaming or video editing I wanted an direct way (without calling wsl --shutdown) of turning WSL2 off. Created (with a help of Claude, it is 2026...) a small tray tool which barely uses resources and provides also resources usage info. Grey means the VM is off.",
+  "raw": {
+    "objectID": "49724577",
+    "hnUrl": "https://news.ycombinator.com/item?id=49724577",
+    "points": 2,
+    "num_comments": 0,
+    "query": "claude code"
+  },
+  "collecteLe": "2026-09-17T09:22:07.774Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "90527c9215cc9bcefea8c0c8d61ffe044615c5ba",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/hamir-app/mcp",
+  "title": "hamir (app.hamir/mcp)",
+  "author": "app.hamir",
+  "publishedAt": "2026-09-15T18:44:58.037Z",
+  "stars": 0,
+  "score": 2,
+  "description": "News search, article lookup, story coverage and save links for hamir's RSS catalogue",
+  "raw": {
+    "name": "app.hamir/mcp",
+    "version": "0.1.0",
+    "repository": "https://github.com/hamir-app/mcp",
+    "websiteUrl": "https://hamir.app",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-15T18:44:58.037317Z"
+  },
+  "collecteLe": "2026-09-16T07:00:05.817Z",
+  "statut": "nouveau"
+}

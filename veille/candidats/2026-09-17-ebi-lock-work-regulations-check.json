@@ -1,0 +1,33 @@
+{
+  "id": "5132d6dc662dc7daf76f770aa0a36b221e8f8534",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Ebi-lock/work-regulations-check",
+  "title": "Ebi-lock/work-regulations-check",
+  "author": "Ebi-lock",
+  "publishedAt": "2026-09-17T06:40:31.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "日本の就業規則を労働基準法などの法令に照らして点検する Claude Code プラグイン。e-Gov法令検索と厚生労働省の資料から根拠を取得します。",
+  "raw": {
+    "topic": "claude-code-skills",
+    "topics": [
+      "claude-code",
+      "claude-code-plugin",
+      "claude-code-skill",
+      "claude-code-skills",
+      "egov",
+      "hr",
+      "japan",
+      "law",
+      "regulations"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-17T09:09:06Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-17T09:22:07.774Z",
+  "statut": "nouveau"
+}

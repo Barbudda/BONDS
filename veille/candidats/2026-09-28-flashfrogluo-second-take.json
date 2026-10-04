@@ -1,0 +1,43 @@
+{
+  "id": "e9ccec3de2e674a5693457477e33e6d9436f44d5",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/flashfrogluo/second-take",
+  "title": "flashfrogluo/second-take",
+  "author": "flashfrogluo",
+  "publishedAt": "2026-09-27T18:26:49.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Second Take — 当 AI 给的答案不满意，说一句\"再来一条\"，带上诊断好的重拍单，让原 AI 直接给出更好的最终答案。A meta-skill for diagnosing and re-shooting weak AI reasoning.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "agentic",
+      "chain-of-thought",
+      "claude-code",
+      "claude-skills",
+      "deepseek",
+      "evaluation",
+      "llm-agent",
+      "llm-evaluation",
+      "multi-agent",
+      "multimodal",
+      "prompt-engineering",
+      "prompt-optimization",
+      "quality-assurance",
+      "reasoning",
+      "rubric",
+      "second-take",
+      "skill",
+      "workflow"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-28T04:26:01Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

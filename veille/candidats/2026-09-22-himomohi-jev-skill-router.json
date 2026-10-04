@@ -1,0 +1,33 @@
+{
+  "id": "ac8ed17e312fc3c82ab6d2f18316ff4b3e9528e3",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/himomohi/jev-skill-router",
+  "title": "himomohi/jev-skill-router",
+  "author": "himomohi",
+  "publishedAt": "2026-09-22T04:02:08.000Z",
+  "stars": 1,
+  "score": 5,
+  "description": "Keep skill catalogs outside the main LLM context. Jev selects relevant skills through one read-only MCP tool.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "codex",
+      "context-engineering",
+      "jev",
+      "llm",
+      "mcp",
+      "python",
+      "typesafe"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-22T06:50:17Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-22T07:00:03.613Z",
+  "statut": "nouveau"
+}

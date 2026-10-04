@@ -1,0 +1,34 @@
+{
+  "id": "d3cc471fd43a8042b6446e40250b32ebd614ba2c",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/Feedspace/feedspace-mcp-server",
+  "title": "Feedspace/feedspace-mcp-server",
+  "author": "Feedspace",
+  "publishedAt": "2026-09-28T05:18:41.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Official remote MCP server for Feedspace. Connect your customer reviews, testimonials, Wall of Love pages, widgets and collection forms to Claude, ChatGPT, Cursor, VS Code and other AI tools using OAuth 2.1.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "chatgpt",
+      "claude",
+      "cursor",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "remote-mcp",
+      "reviews",
+      "testimonials",
+      "wall-of-love"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-09-28T05:47:00Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

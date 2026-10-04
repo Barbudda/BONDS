@@ -1,0 +1,35 @@
+{
+  "id": "d06204add6216163f8fb113a17ec05d8aada1a0f",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/blueaisecurity/claude-skills",
+  "title": "blueaisecurity/claude-skills",
+  "author": "blueaisecurity",
+  "publishedAt": "2026-09-27T23:38:30.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Free Claude skills: yt-notes turns long YouTube videos into short study PDFs, and skill-audit checks a skill for security risks before you install it.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai",
+      "ai-security",
+      "claude",
+      "claude-code",
+      "pdf",
+      "prompt-injection",
+      "security",
+      "study-notes",
+      "supply-chain-security",
+      "youtube"
+    ],
+    "language": "HTML",
+    "license": "MIT",
+    "pushed_at": "2026-09-28T06:50:23Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

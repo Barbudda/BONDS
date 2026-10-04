@@ -1,0 +1,35 @@
+{
+  "id": "a953af738d252b607b4ab617d2ca760ae15c14af",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/RogueCultivators/ssha-broker",
+  "title": "RogueCultivators/ssha-broker",
+  "author": "RogueCultivators",
+  "publishedAt": "2026-09-29T06:38:09.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "SSH broker for AI agents: it holds the credentials, enforces per-host policy and records a tamper-evident audit log. MCP server, CLI and Agent Skill in one static Go binary.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "audit",
+      "bastion",
+      "cli",
+      "devops",
+      "golang",
+      "mcp",
+      "model-context-protocol",
+      "security",
+      "ssh"
+    ],
+    "language": "Go",
+    "license": "MIT",
+    "pushed_at": "2026-09-29T07:26:33Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-29T07:31:02.834Z",
+  "statut": "nouveau"
+}

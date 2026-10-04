@@ -1,0 +1,34 @@
+{
+  "id": "7231f91d3384f74977bd538b77750bdc4d2723e9",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Ray0907/explain-ladder",
+  "title": "Ray0907/explain-ladder",
+  "author": "Ray0907",
+  "publishedAt": "2026-10-02T04:13:15.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent skill: explain any topic as STE text, a one-sheet diagram, an interactive page, or a narrated video. Every format ships with a machine check.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "claude-skill",
+      "codex",
+      "developer-tools",
+      "explainer",
+      "pi",
+      "simplified-technical-english",
+      "ste",
+      "text-to-video"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-02T04:15:03Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-02T07:00:05.032Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "e826f191ffa890bcefa3fc15083f8344962883a3",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/MarketTrace/markettrace-agent-feed",
+  "title": "MarketTrace agent-feed (ai.markettrace/agent-feed)",
+  "author": "ai.markettrace",
+  "publishedAt": "2026-09-27T11:51:14.407Z",
+  "stars": 0,
+  "score": 1,
+  "description": "Crypto perps data for AI agents: funding rates, open interest, liquidations, order book, CVD.",
+  "raw": {
+    "name": "ai.markettrace/agent-feed",
+    "version": "1.6.0",
+    "repository": "https://github.com/MarketTrace/markettrace-agent-feed",
+    "websiteUrl": "https://markettrace.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-27T11:51:14.407883Z"
+  },
+  "collecteLe": "2026-09-29T07:31:02.834Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "dcc04031997d7d1420db4ce0245a68531fd59b29",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/elji222/israel-privacy-skills",
+  "title": "elji222/israel-privacy-skills",
+  "author": "elji222",
+  "publishedAt": "2026-09-28T07:02:39.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "AI agent skill for Israeli privacy compliance under Amendment 13 (תיקון 13 לחוק הגנת הפרטיות): DPO, database registration, sensitive data, notices, fines, and code review. Works in Claude, Cursor, Codex.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "amendment-13",
+      "claude-code",
+      "claude-skills",
+      "compliance",
+      "cursor-skills",
+      "data-protection",
+      "israel",
+      "privacy"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-28T07:06:11Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

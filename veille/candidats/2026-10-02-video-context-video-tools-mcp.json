@@ -1,0 +1,36 @@
+{
+  "id": "f93b33d436b6ec5e8e61baee7f4d8bf4f092d420",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/video-context/video-tools-mcp",
+  "title": "video-context/video-tools-mcp",
+  "author": "video-context",
+  "publishedAt": "2026-10-02T02:54:02.000Z",
+  "stars": 1,
+  "score": 4,
+  "description": "An MCP server that gives AI agents local video tools: metadata, shot detection, frame extraction, and keyframe checks. Runs FFmpeg on your machine. No API key.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "claude",
+      "ffmpeg",
+      "keyframes",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "scene-detection",
+      "shot-detection",
+      "typescript",
+      "video",
+      "video-understanding"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-02T03:02:56Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-02T07:00:05.032Z",
+  "statut": "nouveau"
+}

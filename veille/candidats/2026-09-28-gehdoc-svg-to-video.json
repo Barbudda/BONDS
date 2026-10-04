@@ -1,0 +1,42 @@
+{
+  "id": "d06b5f7b78f1bef02d8dfd39ed48982be0733756",
+  "source": "npm",
+  "kind": "skill",
+  "url": "https://www.npmjs.com/package/@gehdoc/svg-to-video",
+  "title": "@gehdoc/svg-to-video",
+  "author": "GitHub Actions",
+  "publishedAt": "2026-09-27T01:43:32.888Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Professional animated SVG to Video (MP4/WebM/MKV/MOV) and Animated Image (aPNG/GIF) converter featuring frame-accurate rendering, CLI automation, and a serverless Web Studio.",
+  "raw": {
+    "version": "0.27.5",
+    "repository": "https://github.com/GehDoc/svg-to-video",
+    "homepage": "https://gehdoc.github.io/svg-to-video/",
+    "license": "MIT",
+    "keywords": [
+      "animation",
+      "css",
+      "video",
+      "svg",
+      "convert",
+      "mp4",
+      "webm",
+      "apng",
+      "gif",
+      "gifenc",
+      "metadata",
+      "transparency",
+      "alpha-channel",
+      "web-animations-api",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "agent-skill"
+    ],
+    "downloadsWeekly": 1975,
+    "keyword": "agent-skill"
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

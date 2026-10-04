@@ -1,0 +1,33 @@
+{
+  "id": "dc346c3cd65d325f41f6e7451ed960f8813af0b5",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/youssefaltai/docket",
+  "title": "youssefaltai/docket",
+  "author": "youssefaltai",
+  "publishedAt": "2026-09-25T01:15:31.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "A nano issue tracker with a web UI for humans and an MCP server for agents. Bun + SQLite, self-hosted.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "bun",
+      "claude",
+      "issue-tracker",
+      "mcp",
+      "mcp-server",
+      "project-management",
+      "self-hosted",
+      "sqlite"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-28T06:02:25Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

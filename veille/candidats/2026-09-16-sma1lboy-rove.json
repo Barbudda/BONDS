@@ -1,0 +1,38 @@
+{
+  "id": "9a5e8f251e6fcac2264aaac06edde0dcac01d1d8",
+  "source": "npm",
+  "kind": "skill",
+  "url": "https://www.npmjs.com/package/@sma1lboy/rove",
+  "title": "@sma1lboy/rove",
+  "author": "sma1lboy",
+  "publishedAt": "2026-09-15T02:38:00.277Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Rove — the agent multiplexer for your terminal. Run coding agents on parallel tasks with isolated worktrees and persistent sessions.",
+  "raw": {
+    "version": "0.9.201",
+    "repository": "https://github.com/Sma1lboy/rove",
+    "homepage": "https://rove.run",
+    "license": null,
+    "keywords": [
+      "terminal",
+      "tui",
+      "cli",
+      "multiplexer",
+      "ai-agents",
+      "coding-agent",
+      "ai-coding-assistant",
+      "agentic-ai",
+      "parallel-agents",
+      "git-worktree",
+      "claude-code",
+      "codex",
+      "llm",
+      "developer-tools"
+    ],
+    "downloadsWeekly": 7765,
+    "keyword": "claude-code"
+  },
+  "collecteLe": "2026-09-16T07:00:05.817Z",
+  "statut": "nouveau"
+}

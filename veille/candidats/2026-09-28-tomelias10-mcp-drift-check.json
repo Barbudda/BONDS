@@ -1,0 +1,43 @@
+{
+  "id": "6a2a93892cc295f3b151c7ad3345bbb199e57da2",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/tomelias10/mcp-drift-check",
+  "title": "tomelias10/mcp-drift-check",
+  "author": "tomelias10",
+  "publishedAt": "2026-09-25T06:22:47.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Zero-execution MCP security preflight + GitHub Action. Detect mutable package references before AI agents run them. Try any public repo in the browser.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "agent-security",
+      "ai-agent-security",
+      "ai-security",
+      "claude-code",
+      "code-scanning",
+      "cursor",
+      "dependency-security",
+      "devsecops",
+      "github-actions",
+      "mcp",
+      "mcp-security",
+      "mcpsecurity",
+      "model-context-protocol",
+      "python",
+      "python-cli",
+      "sarif",
+      "security",
+      "supply-chain-security",
+      "windsurf"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-28T07:02:10Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

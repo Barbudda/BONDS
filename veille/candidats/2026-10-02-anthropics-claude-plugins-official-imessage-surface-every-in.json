@@ -1,0 +1,20 @@
+{
+  "id": "8231889c485e44c230cb6e8cc6f29dd1e36e4a1f",
+  "source": "atom-feeds",
+  "kind": "plugin",
+  "url": "https://github.com/anthropics/claude-plugins-official/commit/b6041c772138cdb3408fb4d93accd770f0ec56a1",
+  "title": "anthropics/claude-plugins-official — imessage: surface every inbound image, not just the first",
+  "author": "dltn",
+  "publishedAt": "2026-09-30T19:34:53.000Z",
+  "stars": 0,
+  "score": 8,
+  "description": "imessage: surface every inbound image, not just the first An iMessage with several photos arrived with only the first one in the channel tag: handleInbound took the first image attachment and stopped. Collect every image attachment instead (same filters as before) and pass each path in the notifica",
+  "raw": {
+    "repo": "anthropics/claude-plugins-official",
+    "feed": "commits",
+    "feedUrl": "https://github.com/anthropics/claude-plugins-official/commits.atom",
+    "entryId": "tag:github.com,2008:Grit::Commit/b6041c772138cdb3408fb4d93accd770f0ec56a1"
+  },
+  "collecteLe": "2026-10-02T07:00:05.032Z",
+  "statut": "nouveau"
+}

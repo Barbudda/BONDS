@@ -1,0 +1,31 @@
+{
+  "id": "384fd9fb3a4c2275ea628c21aa31963878ec4450",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/jamielmccormick/actl",
+  "title": "jamielmccormick/actl",
+  "author": "jamielmccormick",
+  "publishedAt": "2026-09-29T03:27:29.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "actl (pronounced \"actual\"): the actual state of your coding agents. Instructions, skills, MCP servers, plugins and sign-ins, kept at parity across Claude Code and Codex.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "agents-md",
+      "claude-code",
+      "codex",
+      "developer-tools",
+      "macos",
+      "mcp"
+    ],
+    "language": "Swift",
+    "license": "MIT",
+    "pushed_at": "2026-09-29T05:20:41Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-29T07:31:02.834Z",
+  "statut": "nouveau"
+}

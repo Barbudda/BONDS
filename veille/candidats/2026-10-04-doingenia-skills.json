@@ -1,0 +1,31 @@
+{
+  "id": "de135b819d66ef50157fbe0d8d5bd8fc47f17835",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/doingenia/skills",
+  "title": "doingenia/skills",
+  "author": "doingenia",
+  "publishedAt": "2026-10-03T12:03:49.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Skills Claude de Do Ingenia : extraire l'expertise, la rendre citable par les IA, mesurer ce qu'elles disent de vous.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "claude-skills",
+      "francais",
+      "geo",
+      "llm",
+      "seo"
+    ],
+    "language": "Shell",
+    "license": "CC-BY-4.0",
+    "pushed_at": "2026-10-03T15:06:34Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-04T07:00:05.128Z",
+  "statut": "nouveau"
+}

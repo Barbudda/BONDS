@@ -1,0 +1,26 @@
+{
+  "id": "86baf67dca2f783622c86a89d539f65e13b064d6",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://greenlandai.ai/",
+  "title": "GreenlandAI (ai.greenlandai/greenlandai)",
+  "author": "ai.greenlandai",
+  "publishedAt": "2026-09-14T09:42:20.404Z",
+  "stars": 0,
+  "score": 2,
+  "description": "GreenlandAI: company graph & map, agent marketplace, wallets, on-chain verification.",
+  "raw": {
+    "name": "ai.greenlandai/greenlandai",
+    "version": "0.5.1",
+    "repository": null,
+    "websiteUrl": "https://greenlandai.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-14T09:42:20.404843Z"
+  },
+  "collecteLe": "2026-09-16T07:00:05.817Z",
+  "statut": "nouveau"
+}

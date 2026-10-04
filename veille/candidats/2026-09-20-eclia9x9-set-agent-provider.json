@@ -1,0 +1,30 @@
+{
+  "id": "76a852ba752a868a76febe09249003c6e49b3707",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/Eclia9x9/set-agent-provider",
+  "title": "Eclia9x9/set-agent-provider",
+  "author": "Eclia9x9",
+  "publishedAt": "2026-09-20T07:11:46.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Configure a model provider across all installed AI CLIs (Claude Code, Codex, OpenCode, pi, dsh) with one command",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "ai",
+      "claude-code",
+      "codex",
+      "llm",
+      "nodejs",
+      "opencode"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-20T07:18:47Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

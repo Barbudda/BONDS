@@ -1,0 +1,32 @@
+{
+  "id": "8f27007e70fbe959ad93d23ed6f19901c9064829",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/tpk1990404/dev-continuity",
+  "title": "tpk1990404/dev-continuity",
+  "author": "tpk1990404",
+  "publishedAt": "2026-09-20T06:17:45.000Z",
+  "stars": 1,
+  "score": 2,
+  "description": "Resumable development memory for Codex: bounded checkpoints, traceable sources, safe handoffs, and context-aware recovery.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "codex",
+      "codex-skills",
+      "context-management",
+      "developer-tools",
+      "handoff",
+      "memory",
+      "python"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-20T06:19:53Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

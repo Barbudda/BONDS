@@ -1,0 +1,26 @@
+{
+  "id": "d84f25d874fa36a3f29c9488aed32d44cc712629",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://divinci.ai/",
+  "title": "Divinci AI (ai.divinci/divinci)",
+  "author": "ai.divinci",
+  "publishedAt": "2026-09-29T15:58:00.754Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Release management and QA for custom AI assistants: RAG, releases, scored QA, signed TrustBench runs",
+  "raw": {
+    "name": "ai.divinci/divinci",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://divinci.ai/",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-29T15:58:00.754793Z"
+  },
+  "collecteLe": "2026-09-30T08:58:31.154Z",
+  "statut": "nouveau"
+}

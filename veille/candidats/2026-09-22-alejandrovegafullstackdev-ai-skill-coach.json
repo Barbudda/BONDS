@@ -1,0 +1,32 @@
+{
+  "id": "6fcb179af02f8e87e4cd355575215befebbc8152",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/AlejandroVegaFullstackDev/ai-skill-coach",
+  "title": "AlejandroVegaFullstackDev/ai-skill-coach",
+  "author": "AlejandroVegaFullstackDev",
+  "publishedAt": "2026-09-22T05:20:19.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Tutor persistente que vive en un repositorio: mide tu nivel con evidencia, se entrena con tus PDFs y con la web, y no te vuelve a ensenar lo que ya dominas. Caso de referencia: ingles B1 a B2.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "claude-code",
+      "english-learning",
+      "language-learning",
+      "learning-tools",
+      "self-hosted",
+      "spaced-repetition"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-09-22T06:03:46Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-22T07:00:03.613Z",
+  "statut": "nouveau"
+}

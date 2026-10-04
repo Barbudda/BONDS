@@ -1,0 +1,35 @@
+{
+  "id": "14ae500efdb67174a52d9f562f1709256e6b7a6d",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/SW-Vincent/Homebrew-Claude-skills",
+  "title": "SW-Vincent/Homebrew-Claude-skills",
+  "author": "SW-Vincent",
+  "publishedAt": "2026-09-21T13:51:46.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Homebrew Claude skills, mostly for Web Analytics purposes.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "analytics",
+      "analytics-audit",
+      "claude-skills",
+      "google-tag-manager",
+      "gtm",
+      "marketing-analytics",
+      "matomo-tag-manager",
+      "tag-commander",
+      "tag-management",
+      "tracking",
+      "web-analytics"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-21T14:06:35Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-22T07:00:03.613Z",
+  "statut": "nouveau"
+}

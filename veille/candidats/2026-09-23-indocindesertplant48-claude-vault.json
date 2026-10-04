@@ -1,0 +1,40 @@
+{
+  "id": "6b86c6a7c112f897db6eec07024526a2b6156777",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/indocindesertplant48/claude-vault",
+  "title": "indocindesertplant48/claude-vault",
+  "author": "indocindesertplant48",
+  "publishedAt": "2026-09-23T03:42:02.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Back up and preserve your Claude Desktop and Code conversations locally so account switches never cost you your work.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "agents",
+      "claude-code",
+      "claude-commands",
+      "claude-memory",
+      "claude-plugin",
+      "claude-skills",
+      "conversation-history",
+      "fts5",
+      "karpathy-llm-wiki",
+      "note-taking",
+      "persistent-memory",
+      "productivity",
+      "skillsmp",
+      "sqlite",
+      "template"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-23T05:45:13Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-23T07:00:04.586Z",
+  "statut": "nouveau"
+}

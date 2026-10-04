@@ -1,0 +1,30 @@
+{
+  "id": "35b152d0b698a5e505c30b7ef4ee4718f598d4ed",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/prab-hub/revexos-invoice-parser",
+  "title": "prab-hub/revexos-invoice-parser",
+  "author": "prab-hub",
+  "publishedAt": "2026-10-03T08:29:17.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Parse invoice PDFs and images into structured data inside Claude: a Claude skill/plugin plus the RevExOS MCP connector",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "accounts-payable",
+      "claude",
+      "claude-skills",
+      "invoice-ocr",
+      "invoice-parser",
+      "mcp"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-03T09:16:46Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-04T07:00:05.128Z",
+  "statut": "nouveau"
+}

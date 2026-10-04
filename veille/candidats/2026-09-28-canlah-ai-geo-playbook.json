@@ -1,0 +1,36 @@
+{
+  "id": "04d5e760bda3d8e67071303af0228ceb6fe7ecf4",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Canlah-AI/geo-playbook",
+  "title": "Canlah-AI/geo-playbook",
+  "author": "Canlah-AI",
+  "publishedAt": "2026-09-24T12:47:14.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "GEO Playbook agent skill: audit and improve a website's visibility in AI answers (ChatGPT, Google AI Overviews/AI Mode, Perplexity). Field-tested, CC BY 4.0. Full playbook: canlah.ai/playbook",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-search",
+      "answer-engine-optimization",
+      "chatgpt",
+      "claude-code",
+      "claude-skills",
+      "generative-engine-optimization",
+      "geo",
+      "google-ai-overviews",
+      "llm-seo",
+      "seo",
+      "singapore"
+    ],
+    "language": "Python",
+    "license": "CC-BY-4.0",
+    "pushed_at": "2026-09-28T02:03:23Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

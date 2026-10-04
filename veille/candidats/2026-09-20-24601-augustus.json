@@ -1,0 +1,43 @@
+{
+  "id": "f97cd6329631e3fc26beb7272ea42a8c5867007a",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/24601/Augustus",
+  "title": "24601/Augustus",
+  "author": "24601",
+  "publishedAt": "2026-09-18T05:02:27.000Z",
+  "stars": 4,
+  "score": 5,
+  "description": "Agent skill: design judgment-assisted systems with TypeSafe Jev (System One). Maps Choice/Score/Noul onto decision theory, reranking, and routing. Composition algebra, question design, validation gates. MIT.",
+  "raw": {
+    "topic": "claude-code-skills",
+    "topics": [
+      "agent-skills",
+      "agent-workflows",
+      "ai-agents",
+      "calibrated-confidence",
+      "claude-code",
+      "claude-code-skills",
+      "codex-skills",
+      "cursor-skills",
+      "decision-systems",
+      "decision-theory",
+      "jev",
+      "llm",
+      "python",
+      "reranking",
+      "structured-output",
+      "system-one",
+      "system-one-models",
+      "typesafe",
+      "typesafe-ai"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-20T07:57:45Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "275972840f0bb6d0b0595b5651d3ad342fe323f0",
+  "source": "hn",
+  "kind": "inconnu",
+  "url": "https://github.com/ivankovic/codediff",
+  "title": "Show HN: CodeDiff – Fast (<100ms), robust (99.95%) syntax-aware code diff",
+  "author": "FabCH",
+  "publishedAt": "2026-09-29T12:22:44.000Z",
+  "stars": 5,
+  "score": -2,
+  "description": "Hi folks! Because of AI, there is more code to review. I don't know about you, but I get annoyed when the default git diff doesn't match something \"obvious\". I built CodeDiff to help. It's a syntax-aware, careful implementation in Rust of all current research in code diffing. It parses 24 languages",
+  "raw": {
+    "objectID": "49891989",
+    "hnUrl": "https://news.ycombinator.com/item?id=49891989",
+    "points": 5,
+    "num_comments": 0,
+    "query": "claude code"
+  },
+  "collecteLe": "2026-09-30T08:58:31.154Z",
+  "statut": "nouveau"
+}

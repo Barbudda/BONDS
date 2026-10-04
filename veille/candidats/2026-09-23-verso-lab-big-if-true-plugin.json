@@ -1,0 +1,28 @@
+{
+  "id": "ade3784d6c935dd11713ca9410d6cbb0c9262224",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/Verso-Lab/big-if-true-plugin",
+  "title": "Verso-Lab/big-if-true-plugin",
+  "author": "Verso-Lab",
+  "publishedAt": "2026-09-23T03:26:05.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Big If True: a claim-by-claim fact-checking plugin for Claude, by Verso",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "claude-plugin",
+      "claude-skill",
+      "fact-checking",
+      "journalism"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-23T04:56:52Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-23T07:00:04.586Z",
+  "statut": "nouveau"
+}

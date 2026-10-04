@@ -1,0 +1,20 @@
+{
+  "id": "11e6cde0711250a77573b071888f4d8adf22acae",
+  "source": "atom-feeds",
+  "kind": "cli",
+  "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.280",
+  "title": "anthropics/claude-code — Claude Code v2.1.280",
+  "author": null,
+  "publishedAt": "2026-09-22T16:37:53.000Z",
+  "stars": 0,
+  "score": 8,
+  "description": "• Added Claude Opus 5.5 (claude-opus-5-5), now the default Opus model — 1M context, $4/$20 per Mtok with $0.20/Mtok cache reads • Added mouse support to more lists in fullscreen mode: the wheel scrolls the /skills list, and a skill's state options in /plugin can be clicked • Added CLAUDE_CODE_MAX_MC",
+  "raw": {
+    "repo": "anthropics/claude-code",
+    "feed": "changelog",
+    "feedUrl": "https://raw.githubusercontent.com/anthropics/claude-code/main/feed.xml",
+    "entryId": "https://github.com/anthropics/claude-code/releases/tag/v2.1.280"
+  },
+  "collecteLe": "2026-09-23T07:00:04.586Z",
+  "statut": "nouveau"
+}

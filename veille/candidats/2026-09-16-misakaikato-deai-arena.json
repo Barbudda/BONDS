@@ -1,0 +1,38 @@
+{
+  "id": "6f5b819907efb2f05e5d4c6c969fa45c4efe49b4",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/misakaikato/deai-arena",
+  "title": "misakaikato/deai-arena",
+  "author": "misakaikato",
+  "publishedAt": "2026-09-15T05:20:18.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "两个中文 skill（AI 痕迹审计 + 去 AI 味改写）和一个让它们互相对抗的实验台，重点测误杀率",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "adversarial-evaluation",
+      "agent-skills",
+      "ai-text-detection",
+      "ai-writing-detection",
+      "benchmark",
+      "chinese-nlp",
+      "claude-code",
+      "claude-skills",
+      "false-positive-rate",
+      "humanizer",
+      "llm-evaluation",
+      "prompt-engineering",
+      "text-analysis",
+      "writing-tools"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-15T07:10:06Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-16T07:00:05.817Z",
+  "statut": "nouveau"
+}

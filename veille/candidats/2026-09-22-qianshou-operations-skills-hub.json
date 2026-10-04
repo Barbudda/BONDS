@@ -1,0 +1,30 @@
+{
+  "id": "26a07a2397c2c3893534286560d5635e9492d735",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Qianshou-Operations/skills-hub",
+  "title": "Qianshou-Operations/skills-hub",
+  "author": "Qianshou-Operations",
+  "publishedAt": "2026-09-21T04:41:11.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Qianshou 的 coding agent skill 集合：代码双轴评审、多语言安全最佳实践、ADHD 友好输出。",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "ai-agents",
+      "claude-code",
+      "claude-skills",
+      "codex",
+      "cursor",
+      "developer-tools"
+    ],
+    "language": "Shell",
+    "license": null,
+    "pushed_at": "2026-09-21T10:15:46Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-22T07:00:03.613Z",
+  "statut": "nouveau"
+}

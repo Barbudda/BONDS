@@ -1,0 +1,39 @@
+{
+  "id": "fe78b693abb9156bdc2a81898b6b2ecf2aae27f7",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/beatra-ai/photo-to-anime-skill",
+  "title": "beatra-ai/photo-to-anime-skill",
+  "author": "beatra-ai",
+  "publishedAt": "2026-09-17T04:19:31.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Photo to anime agent skill for Claude Code, Codex & OpenClaw: restyle a photo as anime, manga, cartoon, watercolor, clay, or character art while people, pets, and products stay recognizable, with one look reused across a set. 照片转漫画 · 动漫风 · AI转绘",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-photo-restyle",
+      "anime-filter",
+      "cartoonizer",
+      "claude-code",
+      "claude-skills",
+      "codex",
+      "image-editing",
+      "image-to-image",
+      "openclaw",
+      "photo-to-anime",
+      "photo-to-cartoon",
+      "photo-to-illustration",
+      "skill-md",
+      "style-transfer"
+    ],
+    "language": "Python",
+    "license": "MIT-0",
+    "pushed_at": "2026-09-17T08:53:47Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-17T09:22:07.774Z",
+  "statut": "nouveau"
+}

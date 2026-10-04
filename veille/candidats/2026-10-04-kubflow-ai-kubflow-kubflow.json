@@ -1,0 +1,26 @@
+{
+  "id": "2c28f59f55358fc9b468f15bbec0d8cb7068b30b",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://kubflow.ai/mcp",
+  "title": "Kubflow (ai.kubflow/kubflow)",
+  "author": "ai.kubflow",
+  "publishedAt": "2026-10-03T21:45:12.040Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Create AI images, videos and audio with Veo, Kling, Seedance, Nano Banana, Suno and more.",
+  "raw": {
+    "name": "ai.kubflow/kubflow",
+    "version": "1.0.1",
+    "repository": null,
+    "websiteUrl": "https://kubflow.ai/mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-03T21:45:12.040484Z"
+  },
+  "collecteLe": "2026-10-04T07:00:05.128Z",
+  "statut": "nouveau"
+}

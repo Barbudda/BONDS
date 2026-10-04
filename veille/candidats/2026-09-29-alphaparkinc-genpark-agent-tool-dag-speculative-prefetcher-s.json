@@ -1,0 +1,34 @@
+{
+  "id": "6d48791d1b5049657f5851eddbd02575caf5cf17",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/alphaparkinc/genpark-agent-tool-dag-speculative-prefetcher-skill",
+  "title": "alphaparkinc/genpark-agent-tool-dag-speculative-prefetcher-skill",
+  "author": "alphaparkinc",
+  "publishedAt": "2026-09-29T00:55:28.000Z",
+  "stars": 7,
+  "score": 5,
+  "description": "Topological tool dependency DAG scheduler and speculative prefetcher resolving agent tool execution graphs with parallel batching and speculative argument evaluation.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "agent-skills",
+      "agent-tools",
+      "ai-agent",
+      "claude-desktop",
+      "cursor",
+      "developer-tools",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "zero-dependency"
+    ],
+    "language": "Python",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-09-29T00:55:44Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-29T07:31:02.834Z",
+  "statut": "nouveau"
+}

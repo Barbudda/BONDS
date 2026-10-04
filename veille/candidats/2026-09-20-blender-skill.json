@@ -1,0 +1,34 @@
+{
+  "id": "0f2cb6eacd2b122b66ffa667c1b27ed087dfe62f",
+  "source": "npm",
+  "kind": "skill",
+  "url": "https://www.npmjs.com/package/blender-skill",
+  "title": "blender-skill",
+  "author": "kajisho5",
+  "publishedAt": "2026-09-19T00:49:47.587Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent Skill that gives coding agents (Claude Code, Cursor, Codex) a local 3D asset pipeline: inspect, convert, optimize, render, bake and validate glb/gltf/fbx/obj/stl/usd/usdz/ply/abc/.blend files via headless Blender. No API keys, no cloud, no pip depen",
+  "raw": {
+    "version": "0.31.0",
+    "repository": "https://github.com/kajisho5/blender-skill",
+    "homepage": "https://github.com/kajisho5/blender-skill#readme",
+    "license": "MIT",
+    "keywords": [
+      "blender",
+      "3d",
+      "gltf",
+      "fbx",
+      "agent-skill",
+      "claude-code",
+      "cursor",
+      "codex",
+      "mcp",
+      "skill"
+    ],
+    "downloadsWeekly": 3113,
+    "keyword": "agent-skill"
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

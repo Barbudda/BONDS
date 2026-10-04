@@ -1,0 +1,32 @@
+{
+  "id": "7f583c9bbddcd88afa0baa9e604c253b72a115c4",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/clickshn/multiagent-research-lab",
+  "title": "clickshn/multiagent-research-lab",
+  "author": "clickshn",
+  "publishedAt": "2026-09-15T01:59:48.000Z",
+  "stars": 0,
+  "score": -2,
+  "description": "외부 LLM 벤더에 의존하지 않는 멀티에이전트 리서치 시스템 — LangGraph + 자체 호스팅 vLLM, 출처 추적, 인젝션 방어 실측, AWS ECS Fargate 배포. ADR 17건.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "architecture-decision-records",
+      "claude-code",
+      "ecs-fargate",
+      "langgraph",
+      "llm-security",
+      "multi-agent",
+      "rag",
+      "terraform"
+    ],
+    "language": "Python",
+    "license": null,
+    "pushed_at": "2026-09-16T07:01:07Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-16T07:00:05.817Z",
+  "statut": "nouveau"
+}

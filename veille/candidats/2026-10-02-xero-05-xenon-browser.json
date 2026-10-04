@@ -1,0 +1,33 @@
+{
+  "id": "8f743dadf210f14a6e66ccec8b927a313cb3a105",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/Xero-05/xenon-browser",
+  "title": "Xero-05/xenon-browser",
+  "author": "Xero-05",
+  "publishedAt": "2026-10-02T00:41:41.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "A Windows Chromium browser for parallel MCP agents, isolated workspaces and seamless live-tab handoff.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "browser",
+      "cef",
+      "chromium",
+      "cpp",
+      "mcp",
+      "mcp-server",
+      "typescript",
+      "windows"
+    ],
+    "language": "C++",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-10-02T04:47:26Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-02T07:00:05.032Z",
+  "statut": "nouveau"
+}

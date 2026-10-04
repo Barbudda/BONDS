@@ -1,0 +1,31 @@
+{
+  "id": "3e2b5f7d4f90de7a6937e732b3e4025dcdeacfc4",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/mixelpixx/Nimrod",
+  "title": "Nimrod (ai.orchis/nimrod)",
+  "author": "ai.orchis",
+  "publishedAt": "2026-10-02T02:48:28.407Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Web search with quality scores; web pages are read on your computer by the local server.",
+  "raw": {
+    "name": "ai.orchis/nimrod",
+    "version": "2.0.0",
+    "repository": "https://github.com/mixelpixx/Nimrod",
+    "websiteUrl": "https://nimrod.orchis.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [
+      {
+        "registryType": "mcpb",
+        "identifier": "https://github.com/mixelpixx/Nimrod/releases/download/v2.0.0/nimrod.mcpb"
+      }
+    ],
+    "status": "active",
+    "updatedAt": "2026-10-02T02:48:28.407762Z"
+  },
+  "collecteLe": "2026-10-02T07:00:05.032Z",
+  "statut": "nouveau"
+}

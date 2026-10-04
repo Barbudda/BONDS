@@ -1,0 +1,30 @@
+{
+  "id": "3b9e4ff0a8bff9f313c3ea1a8a199134eaa65410",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/alexlivre/pagespeed-optimizer-alexlivre",
+  "title": "alexlivre/pagespeed-optimizer-alexlivre",
+  "author": "alexlivre",
+  "publishedAt": "2026-09-19T20:26:46.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Universal AI agent skill for optimizing web applications to 100/100 on PageSpeed Insights, Lighthouse 13+, Core Web Vitals, and GEO.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code-skill",
+      "claude-skills",
+      "core-web-vitals",
+      "lighthouse",
+      "pagespeed-insights"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-19T21:33:00Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

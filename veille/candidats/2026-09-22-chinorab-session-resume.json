@@ -1,0 +1,28 @@
+{
+  "id": "7c87dc0c6830710355e143ba05997c533027bba9",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Chinorab/session-resume",
+  "title": "Chinorab/session-resume",
+  "author": "Chinorab",
+  "publishedAt": "2026-09-21T12:15:30.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Claude Code skill: resume a project where it stopped after a token limit or new session, backed by a PROGRESS.md per project",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "ai-agents",
+      "claude-code",
+      "claude-skills",
+      "skill"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-09-21T12:15:34Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-22T07:00:03.613Z",
+  "statut": "nouveau"
+}

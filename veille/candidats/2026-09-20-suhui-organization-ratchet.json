@@ -1,0 +1,35 @@
+{
+  "id": "4c36b233f0bed4dba203bfd7a76847b5d9993440",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/suhui-organization/ratchet",
+  "title": "suhui-organization/ratchet",
+  "author": "suhui-organization",
+  "publishedAt": "2026-09-18T16:45:06.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Compile a least-privilege policy from what your AI agents can actually reach - then hand over evidence the recipient verifies without trusting you.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "agent-security",
+      "ai-agents",
+      "ai-security",
+      "cli",
+      "golang",
+      "least-privilege",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "permissions",
+      "supply-chain-security"
+    ],
+    "language": "Go",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-09-20T07:37:09Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "7f93c77143c0f8d947c7dd400d37486d486d4116",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/AY0-design/product-qa",
+  "title": "AY0-design/product-qa",
+  "author": "AY0-design",
+  "publishedAt": "2026-09-30T07:17:21.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Senior QA skill for Claude: risk-based testing, failure-path tests, bug reports and release-readiness verdicts.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code-plugin",
+      "claude-skills",
+      "qa",
+      "testing"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-09-30T07:57:00Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-30T08:58:31.154Z",
+  "statut": "nouveau"
+}

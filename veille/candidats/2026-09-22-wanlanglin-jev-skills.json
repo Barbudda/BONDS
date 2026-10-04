@@ -1,0 +1,39 @@
+{
+  "id": "0eae447e58da08287bbf7def9337c2d705f70152",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/WanLanglin/jev-skills",
+  "title": "WanLanglin/jev-skills",
+  "author": "WanLanglin",
+  "publishedAt": "2026-09-21T13:20:23.000Z",
+  "stars": 1,
+  "score": 5,
+  "description": "Claude Code & Codex skills powered by Jev, TypeSafe's System One model. 256 calibrated judgements for $0.0005 in 0.72s — 360x cheaper than Claude Opus 5. Includes the first published Jev calibration curve, measured on 4,995 real agent decisions.",
+  "raw": {
+    "topic": "claude-code-skills",
+    "topics": [
+      "agent-skills",
+      "agent-tools",
+      "ai-agents",
+      "calibration",
+      "claude",
+      "claude-code",
+      "claude-code-skills",
+      "codex",
+      "coding-agent",
+      "cost-optimization",
+      "jev",
+      "llm",
+      "system-one",
+      "token-optimization",
+      "typesafe"
+    ],
+    "language": "Python",
+    "license": null,
+    "pushed_at": "2026-09-21T15:50:05Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-22T07:00:03.613Z",
+  "statut": "nouveau"
+}

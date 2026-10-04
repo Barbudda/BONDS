@@ -1,0 +1,31 @@
+{
+  "id": "499784d064b16bac928952b27895b5164c6ce999",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/awslew/continuity-orchestrator",
+  "title": "awslew/continuity-orchestrator",
+  "author": "awslew",
+  "publishedAt": "2026-09-23T00:26:41.000Z",
+  "stars": 1,
+  "score": 4,
+  "description": "Read explicitly shared local project files from any MCP chat client - real paths, line numbers, search results. No API key, no browser driver, no local model quota. 让 MCP 客户端读取你明确共享的本地项目源码；另含实验性的 Codex 额度接力。",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "api-client",
+      "claude-code",
+      "developer-tools",
+      "local-first",
+      "mcp",
+      "mcp-client",
+      "mcp-server"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-23T05:19:16Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-23T07:00:04.586Z",
+  "statut": "nouveau"
+}

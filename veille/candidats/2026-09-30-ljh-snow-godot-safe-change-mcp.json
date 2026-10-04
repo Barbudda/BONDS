@@ -1,0 +1,30 @@
+{
+  "id": "6fdf5e69f7fc8b7cda247512de15d8445f579d36",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/LJH-snow/godot-safe-change-mcp",
+  "title": "LJH-snow/godot-safe-change-mcp",
+  "author": "LJH-snow",
+  "publishedAt": "2026-09-30T04:28:57.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "MCP server for reviewable and verifiable Godot project changes: preview, confirm, apply via UndoRedo, run and diagnose.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "godot",
+      "godot-plugin",
+      "mcp",
+      "mcp-server",
+      "typescript"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-30T07:57:58Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-30T08:58:31.154Z",
+  "statut": "nouveau"
+}

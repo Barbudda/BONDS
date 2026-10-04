@@ -1,0 +1,29 @@
+{
+  "id": "11f24107b587e5035315be8661fb1b1397d5c9be",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/Trusty-Squire/trusty-squire",
+  "title": "Trusty Squire (ai.trustysquire/trusty-squire)",
+  "author": "ai.trustysquire",
+  "publishedAt": "2026-09-15T21:40:53.303Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Provision, ship, and pay from your coding agent — keys and cards never leave the vault.",
+  "raw": {
+    "name": "ai.trustysquire/trusty-squire",
+    "version": "1.1.14-rc.31",
+    "repository": "https://github.com/Trusty-Squire/trusty-squire",
+    "websiteUrl": null,
+    "remotes": [],
+    "packages": [
+      {
+        "registryType": "npm",
+        "identifier": "@trusty-squire/mcp"
+      }
+    ],
+    "status": "active",
+    "updatedAt": "2026-09-15T21:40:53.303587Z"
+  },
+  "collecteLe": "2026-09-16T07:00:05.817Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "12dd7c8c40cd0fdfedf277971162f0e415a54354",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/brookcs3/jev--system-one-for-claude",
+  "title": "brookcs3/jev--system-one-for-claude",
+  "author": "brookcs3",
+  "publishedAt": "2026-10-02T04:07:07.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Jev: TypeSafe's System One model as a Claude Code tool. Evidence-backed calibrated odds, typed judgments at scale (classify, search, rerank, score, guard, cite, route, extract), and a corpus → set → run → eval → train loop around fixed weights. Unofficial.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "calibration",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-plugin",
+      "jev",
+      "llm-evaluation",
+      "typesafe"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-02T04:07:12Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-02T07:00:05.032Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "e441ed5aabb3737ebce88786cc11905bf046bce0",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://theautomators.ai/mcp",
+  "title": "The Automators (ai.theautomators/mcp)",
+  "author": "ai.theautomators",
+  "publishedAt": "2026-09-19T16:00:49.511Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Read-only MCP server for The Automators: services, pricing, industries, case studies, calculators.",
+  "raw": {
+    "name": "ai.theautomators/mcp",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://theautomators.ai/mcp/",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-19T16:00:49.511084Z"
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

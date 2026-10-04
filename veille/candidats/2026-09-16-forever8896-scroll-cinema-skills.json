@@ -1,0 +1,29 @@
+{
+  "id": "1ef14d9c163976a4e77fe473b79ac6252e496147",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/forever8896/scroll-cinema-skills",
+  "title": "forever8896/scroll-cinema-skills",
+  "author": "forever8896",
+  "publishedAt": "2026-09-15T09:51:26.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Two Claude Code skills for scroll-driven cinematic sections: Venice AI asset generation, frame-chained films, and the front end.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "claude-code",
+      "claude-skills",
+      "ffmpeg",
+      "scroll-animation",
+      "venice-ai"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-15T09:51:30Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-16T07:00:05.817Z",
+  "statut": "nouveau"
+}

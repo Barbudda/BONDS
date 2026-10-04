@@ -1,0 +1,30 @@
+{
+  "id": "53cdd5f3f4c9b46dc7ed992ccc72db931074649a",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/opum-ai/test-skills",
+  "title": "opum-ai/test-skills",
+  "author": "opum-ai",
+  "publishedAt": "2026-09-26T16:34:38.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Sustainable test suites for agentic engineering: test constitution with rigor profiles, lean test planning, mutation-kill-matrix audits, certified test-suite reduction, CI gates, provable coverage. Claude Code plugin.",
+  "raw": {
+    "topic": "claude-code-skills",
+    "topics": [
+      "ci",
+      "claude-code-plugin",
+      "claude-code-skills",
+      "mutation-testing",
+      "tdd",
+      "testing"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-27T14:58:26Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

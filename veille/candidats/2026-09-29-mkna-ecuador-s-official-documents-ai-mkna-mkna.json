@@ -1,0 +1,26 @@
+{
+  "id": "66b3d2b47028d6faf780c305c92e7cd95b18fdb2",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://mkna.ai/",
+  "title": "mkna: Ecuador's official documents (ai.mkna/mkna)",
+  "author": "ai.mkna",
+  "publishedAt": "2026-09-24T03:24:01.722Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Search and quote every law, decree, resolution, ruling and ordinance Ecuador publishes.",
+  "raw": {
+    "name": "ai.mkna/mkna",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://mkna.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-24T03:24:01.722695Z"
+  },
+  "collecteLe": "2026-09-29T07:31:02.834Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "d3813f2022ef1ecfa467df6b47c5f369ad20ca1a",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://prome.ai/care-core/connect.html",
+  "title": "PROME Care Core (ai.prome/care-core)",
+  "author": "ai.prome",
+  "publishedAt": "2026-09-16T20:06:19.590Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Check actions against fixed values using supplied numeric facts. Never authorizes or executes.",
+  "raw": {
+    "name": "ai.prome/care-core",
+    "version": "5.0.1",
+    "repository": null,
+    "websiteUrl": "https://prome.ai/care-core/connect.html",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-16T20:06:19.590665Z"
+  },
+  "collecteLe": "2026-09-17T09:22:07.774Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "8fa6cfdd50837f8c85d24c693431b86fb7039684",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://futureinfra.ai/",
+  "title": "FutureInfra (ai.futureinfra/futureinfra)",
+  "author": "ai.futureinfra",
+  "publishedAt": "2026-10-01T13:42:42.293Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Korean cloud for AI agents — create servers, deploy Docker apps, manage domains, call 300+ AI models",
+  "raw": {
+    "name": "ai.futureinfra/futureinfra",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://futureinfra.ai/",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-01T13:42:42.29396Z"
+  },
+  "collecteLe": "2026-10-02T07:00:05.032Z",
+  "statut": "nouveau"
+}

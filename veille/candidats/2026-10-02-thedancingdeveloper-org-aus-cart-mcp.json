@@ -1,0 +1,36 @@
+{
+  "id": "cf47a894be26592a908c7397a4e16e26edd6d96d",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/TheDancingDeveloper-org/aus-cart-mcp",
+  "title": "TheDancingDeveloper-org/aus-cart-mcp",
+  "author": "TheDancingDeveloper-org",
+  "publishedAt": "2026-10-02T04:21:08.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "MCP server for AI assistants to search Australian retailers and manage your own online cart. Woolworths supported; Coles, Amazon AU, Kmart, BIG W planned.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "australia",
+      "ecommerce",
+      "grocery",
+      "llm-tools",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "python",
+      "shopping",
+      "shopping-cart",
+      "woolworths"
+    ],
+    "language": "Python",
+    "license": "AGPL-3.0",
+    "pushed_at": "2026-10-02T06:24:02Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-02T07:00:05.032Z",
+  "statut": "nouveau"
+}

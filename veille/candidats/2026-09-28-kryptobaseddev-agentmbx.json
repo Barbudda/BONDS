@@ -1,0 +1,32 @@
+{
+  "id": "ba1368d33767cfe2ff68da997b74aa78a771ea78",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/kryptobaseddev/agentmbx",
+  "title": "kryptobaseddev/agentmbx",
+  "author": "kryptobaseddev",
+  "publishedAt": "2026-09-26T10:50:57.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "AgentMBX: a signed mailbox for AI coding agents (Claude Code, Codex, OpenCode, Kimi, Hermes) on one machine and across your LAN, with idle-session wake-ups and verifiable owner authority.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "agent-messaging",
+      "ai-agents",
+      "claude-code",
+      "codex",
+      "mcp",
+      "model-context-protocol",
+      "multi-agent",
+      "opencode"
+    ],
+    "language": "TypeScript",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-09-28T07:08:32Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

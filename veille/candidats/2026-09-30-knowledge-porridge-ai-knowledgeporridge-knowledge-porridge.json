@@ -1,0 +1,26 @@
+{
+  "id": "5043a4d054f647331e809bb34c7a8eb4ca40a3c1",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://knowledgeporridge.ai/connect",
+  "title": "Knowledge Porridge (ai.knowledgeporridge/knowledge-porridge)",
+  "author": "ai.knowledgeporridge",
+  "publishedAt": "2026-09-29T17:37:11.081Z",
+  "stars": 0,
+  "score": -1,
+  "description": "A sourced learning map your AI places you on: finds gaps you can't name, teaches step by step.",
+  "raw": {
+    "name": "ai.knowledgeporridge/knowledge-porridge",
+    "version": "0.1.0",
+    "repository": null,
+    "websiteUrl": "https://knowledgeporridge.ai/connect",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-29T17:37:11.08168Z"
+  },
+  "collecteLe": "2026-09-30T08:58:31.154Z",
+  "statut": "nouveau"
+}

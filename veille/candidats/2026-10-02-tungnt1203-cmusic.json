@@ -1,0 +1,30 @@
+{
+  "id": "458f522aa67b3ed48b88532303e6b7b1cbdd545b",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/tungnt1203/cmusic",
+  "title": "tungnt1203/cmusic",
+  "author": "tungnt1203",
+  "publishedAt": "2026-10-01T04:28:47.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "🎵 Background music for Claude Code — play YouTube audio with /music, or let Claude pick songs for your mood",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "claude-code",
+      "claude-code-plugin",
+      "claude-skills",
+      "mpv",
+      "music",
+      "youtube"
+    ],
+    "language": "Shell",
+    "license": "MIT",
+    "pushed_at": "2026-10-02T04:28:45Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-02T07:00:05.032Z",
+  "statut": "nouveau"
+}

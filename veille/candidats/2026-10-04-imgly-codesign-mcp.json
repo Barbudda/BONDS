@@ -1,0 +1,40 @@
+{
+  "id": "a6a4a016c4975f2a37a796905a8f7e588f79f7cb",
+  "source": "npm",
+  "kind": "mcp",
+  "url": "https://www.npmjs.com/package/@imgly/codesign-mcp",
+  "title": "@imgly/codesign-mcp",
+  "author": "GitHub Actions",
+  "publishedAt": "2026-10-02T13:30:18.696Z",
+  "stars": 0,
+  "score": 4,
+  "description": "A real design engine for your AI agent: generate designs, print-ready PDFs and videos with audio, over MCP.",
+  "raw": {
+    "version": "0.4.1",
+    "repository": "https://github.com/imgly/imgly-codesign",
+    "homepage": "https://img.ly/codesign",
+    "license": "SEE LICENSE IN LICENSE.md",
+    "keywords": [
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "ai-agent",
+      "design",
+      "graphic-design",
+      "design-automation",
+      "pdf",
+      "print",
+      "svg",
+      "video",
+      "mp4",
+      "audio",
+      "animation",
+      "cesdk",
+      "imgly"
+    ],
+    "downloadsWeekly": 8022,
+    "keyword": "mcp-server"
+  },
+  "collecteLe": "2026-10-04T07:00:05.128Z",
+  "statut": "nouveau"
+}

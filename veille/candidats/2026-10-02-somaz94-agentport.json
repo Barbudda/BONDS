@@ -1,0 +1,30 @@
+{
+  "id": "509fe45a36a02df8885f9a71330adf3fefe9e362",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/somaz94/agentport",
+  "title": "somaz94/agentport",
+  "author": "somaz94",
+  "publishedAt": "2026-10-01T06:23:21.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Convert Claude Code skills, slash commands and subagents to OpenAI Codex and Google Antigravity formats, with a field-by-field loss report",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "antigravity",
+      "claude-code",
+      "cli",
+      "openai-codex"
+    ],
+    "language": "Go",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-10-02T06:32:23Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-02T07:00:05.032Z",
+  "statut": "nouveau"
+}

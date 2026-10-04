@@ -1,0 +1,29 @@
+{
+  "id": "632a83f134ed5ee0c38d42068bf015b2735fb008",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/BrianArfi/gdoc-surgical",
+  "title": "BrianArfi/gdoc-surgical",
+  "author": "BrianArfi",
+  "publishedAt": "2026-09-22T06:18:08.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Edit a Google Doc in place without overwriting it. Surgical paragraph, table and cell edits that preserve hand edits, comments and sharing.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "cli",
+      "google-docs",
+      "google-docs-api"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-22T06:18:13Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-22T07:00:03.613Z",
+  "statut": "nouveau"
+}

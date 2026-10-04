@@ -1,0 +1,34 @@
+{
+  "id": "3135919fce66e46c862a96df300a6b609362a873",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/Alpha-Park/genpark-managed-agent-fleet-lifecycle-supervisor-skill",
+  "title": "Alpha-Park/genpark-managed-agent-fleet-lifecycle-supervisor-skill",
+  "author": "Alpha-Park",
+  "publishedAt": "2026-09-30T03:10:44.000Z",
+  "stars": 7,
+  "score": 5,
+  "description": "Enterprise Managed Agent Fleet Lifecycle Supervisor (inspired by Tencent WorkBuddy & Anthropic Managed Agents). Orchestrates worker agent registration, capability-based task dispatch, continuous heartbeat telemetry, automated circuit breakers, and state checkpoint recovery.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "agentic-commerce",
+      "autonomous-agent",
+      "developer-tools",
+      "enterprise-ai",
+      "managed-agents",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "multimodal-ai",
+      "zero-dependency"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-30T03:11:04Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-30T08:58:31.154Z",
+  "statut": "nouveau"
+}

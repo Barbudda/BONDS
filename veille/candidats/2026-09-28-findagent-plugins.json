@@ -1,0 +1,36 @@
+{
+  "id": "23ac028cc31f5852c74749491891e8643dd881b1",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/FindAgent/plugins",
+  "title": "FindAgent/plugins",
+  "author": "FindAgent",
+  "publishedAt": "2026-09-27T17:38:37.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "FindAgent agents as plugins for Claude, GitHub Copilot, VS Code, Codex and Cursor — a generated mirror of the reviewed FindAgent catalog.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-plugins",
+      "agent-skills",
+      "ai-agents",
+      "claude-code",
+      "claude-plugins",
+      "codex",
+      "cross-llm",
+      "cursor",
+      "findagent",
+      "github-copilot",
+      "mcp",
+      "plugin-marketplace"
+    ],
+    "language": null,
+    "license": null,
+    "pushed_at": "2026-09-28T06:54:12Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

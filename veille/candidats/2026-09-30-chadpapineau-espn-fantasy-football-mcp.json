@@ -1,0 +1,39 @@
+{
+  "id": "6b793f1924af35d335b976fc02354a65fbdac741",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/ChadPapineau/espn-fantasy-football-mcp",
+  "title": "ChadPapineau/espn-fantasy-football-mcp",
+  "author": "ChadPapineau",
+  "publishedAt": "2026-09-30T02:49:30.000Z",
+  "stars": 0,
+  "score": 1,
+  "description": "MCP server for ESPN Fantasy Football: format-aware, deeply reasoned start/sit, waiver, trade and roster recommendations grounded in your league's real scoring, roster and playoff rules, cross-referenced with NFL usage, injury, betting and news context. Read-only by default. Ships with expert Skills. Node/TypeScript.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agent",
+      "claude",
+      "claude-code",
+      "espn",
+      "espn-fantasy",
+      "espn-fantasy-football",
+      "fantasy-football",
+      "fantasy-sports",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "nfl",
+      "nfl-analytics",
+      "nodejs",
+      "typescript"
+    ],
+    "language": null,
+    "license": null,
+    "pushed_at": "2026-09-30T06:44:13Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-30T08:58:31.154Z",
+  "statut": "nouveau"
+}

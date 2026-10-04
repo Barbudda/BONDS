@@ -1,0 +1,38 @@
+{
+  "id": "33c16fd0f3e6b3c6cf27e708a8b188d973147d57",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/cyanheads/cisa-cybersecurity-mcp-server",
+  "title": "cyanheads/cisa-cybersecurity-mcp-server",
+  "author": "cyanheads",
+  "publishedAt": "2026-09-19T21:23:11.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "CISA Known Exploited Vulnerabilities with BOD 26-04 deadlines, SSVC prioritization, and the full ICS advisory corpus (CSAF). Keyless.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "ai-tools",
+      "cisa",
+      "csaf",
+      "cyanheads",
+      "ics-security",
+      "kev",
+      "known-exploited-vulnerabilities",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "ssvc",
+      "typescript",
+      "vulnerability-management"
+    ],
+    "language": "TypeScript",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-09-20T03:38:28Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

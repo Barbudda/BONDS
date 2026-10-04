@@ -1,0 +1,29 @@
+{
+  "id": "5014d663e62478fa859088b981f3ed94d7af5573",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/elfa-ai/mcp",
+  "title": "ai.elfa/mcp",
+  "author": "ai.elfa",
+  "publishedAt": "2026-09-23T06:53:20.294Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Crypto social intelligence from X and Telegram, plus the Elfa Auto condition engine",
+  "raw": {
+    "name": "ai.elfa/mcp",
+    "version": "4.2.0",
+    "repository": "https://github.com/elfa-ai/mcp",
+    "websiteUrl": "https://docs.elfa.ai",
+    "remotes": [],
+    "packages": [
+      {
+        "registryType": "npm",
+        "identifier": "@elfa-ai/mcp"
+      }
+    ],
+    "status": "active",
+    "updatedAt": "2026-09-23T06:53:20.294261Z"
+  },
+  "collecteLe": "2026-09-23T07:00:04.586Z",
+  "statut": "nouveau"
+}

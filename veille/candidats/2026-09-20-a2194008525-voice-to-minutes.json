@@ -1,0 +1,32 @@
+{
+  "id": "2de93aeb92cc0264ec74508bbfc9f7f3e0348be0",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/A2194008525/voice-to-minutes",
+  "title": "A2194008525/voice-to-minutes",
+  "author": "A2194008525",
+  "publishedAt": "2026-09-18T15:52:15.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "语音转会议纪要全流程：本地离线转写（说话人分离/字幕/纠错）+ AI Agent 结构化纪要技能，两个 SKILL.md 技能组合 | Voice-to-minutes pipeline: offline transcription + meeting minutes skills for AI agents",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "claude-skills",
+      "funasr",
+      "llm",
+      "meeting-notes",
+      "offline",
+      "speaker-diarization",
+      "speech-to-text"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-20T05:16:46Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

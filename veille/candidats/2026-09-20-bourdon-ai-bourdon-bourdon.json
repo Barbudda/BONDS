@@ -1,0 +1,33 @@
+{
+  "id": "d7b2262341f601240f6546869dca3d15dbb3420f",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://bourdon.ai/",
+  "title": "Bourdon (ai.bourdon/bourdon)",
+  "author": "ai.bourdon",
+  "publishedAt": "2026-09-18T08:05:29.746Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Recognition-first cross-agent memory federation. One shared memory across all your agents.",
+  "raw": {
+    "name": "ai.bourdon/bourdon",
+    "version": "0.24.0",
+    "repository": null,
+    "websiteUrl": "https://bourdon.ai",
+    "remotes": [],
+    "packages": [
+      {
+        "registryType": "pypi",
+        "identifier": "bourdon"
+      },
+      {
+        "registryType": "npm",
+        "identifier": "@getbourdon/mcp-server"
+      }
+    ],
+    "status": "active",
+    "updatedAt": "2026-09-18T08:05:29.746863Z"
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

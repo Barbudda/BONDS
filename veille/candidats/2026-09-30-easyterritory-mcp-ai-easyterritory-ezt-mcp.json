@@ -1,0 +1,26 @@
+{
+  "id": "e544cb82b0abc665f639c2c587922bd12b62d43c",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://easyterritory.ai/",
+  "title": "EasyTerritory MCP (ai.easyterritory/ezt-mcp)",
+  "author": "ai.easyterritory",
+  "publishedAt": "2026-09-29T16:03:31.246Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Build, balance, realign and analyze sales/service territories; geocode, route, schedule, live map.",
+  "raw": {
+    "name": "ai.easyterritory/ezt-mcp",
+    "version": "0.1.0",
+    "repository": null,
+    "websiteUrl": "https://easyterritory.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-29T16:03:31.246014Z"
+  },
+  "collecteLe": "2026-09-30T08:58:31.154Z",
+  "statut": "nouveau"
+}

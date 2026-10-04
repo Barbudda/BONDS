@@ -1,0 +1,26 @@
+{
+  "id": "8dfc7d2ccb7e8c9d96097a7963ae9e60d3de336a",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/megalens/mcp",
+  "title": "MegaLens (ai.megalens/mcp)",
+  "author": "ai.megalens",
+  "publishedAt": "2026-09-22T19:22:44.503Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Code review by AI models from different companies, usually two. Shows where they agree and disagree.",
+  "raw": {
+    "name": "ai.megalens/mcp",
+    "version": "1.0.0",
+    "repository": "https://github.com/megalens/mcp",
+    "websiteUrl": "https://megalens.ai/integrations",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-22T19:22:44.503218Z"
+  },
+  "collecteLe": "2026-09-23T07:00:04.586Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "a01800bc5e7b819120210989e43b119344171e99",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/nickmeron/Azure-MCP-Server",
+  "title": "nickmeron/Azure-MCP-Server",
+  "author": "nickmeron",
+  "publishedAt": "2026-09-29T05:46:32.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Talk to Azure in plain English — MCP server with 202 tools across 25 modules for full Azure CRUD, scoped by your own Entra ID/RBAC permissions.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "azure",
+      "claude",
+      "claude-code",
+      "entra-id",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-29T05:46:37Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-29T07:31:02.834Z",
+  "statut": "nouveau"
+}

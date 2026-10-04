@@ -1,0 +1,33 @@
+{
+  "id": "e946d7cedba5d3a62a053d9fb8894bf48c8f906b",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/awslew/web-search-mcp",
+  "title": "awslew/web-search-mcp",
+  "author": "awslew",
+  "publishedAt": "2026-09-23T00:24:28.000Z",
+  "stars": 1,
+  "score": 4,
+  "description": "Free multi-engine web search & content extraction MCP server for AI coding agents - no API key required. 免费多引擎联网检索与正文抽取 MCP 服务器：中文走国内引擎融合，英文走国际链，含 RRF 融合排序与结果缓存。",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "llm",
+      "mcp",
+      "mcp-server",
+      "no-api-key",
+      "rag",
+      "rrf",
+      "search-engine",
+      "web-scraping",
+      "web-search"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-23T03:43:57Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-23T07:00:04.586Z",
+  "statut": "nouveau"
+}

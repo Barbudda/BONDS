@@ -1,0 +1,31 @@
+{
+  "id": "63179689cb5c1647a626f97bc24bb25a43b40d76",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://www.picsha.ai/docs/mcp",
+  "title": "Picsha AI (ai.picsha/picsha)",
+  "author": "ai.picsha",
+  "publishedAt": "2026-09-29T20:25:53.382Z",
+  "stars": 0,
+  "score": 2,
+  "description": "AI-native digital asset management: semantic search, generative image edits, and CDN delivery.",
+  "raw": {
+    "name": "ai.picsha/picsha",
+    "version": "1.0.2",
+    "repository": null,
+    "websiteUrl": "https://www.picsha.ai/docs/mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [
+      {
+        "registryType": "npm",
+        "identifier": "@picsha-ai/mcp-server"
+      }
+    ],
+    "status": "active",
+    "updatedAt": "2026-09-29T20:25:53.382437Z"
+  },
+  "collecteLe": "2026-09-30T08:58:31.154Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "f1987b48d6497a465d9b7a38caa2b9bc0f03dae0",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://acornonaut.app/",
+  "title": "Acornonaut (app.acornonaut/mcp)",
+  "author": "app.acornonaut",
+  "publishedAt": "2026-09-14T18:48:11.893Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Turn YouTube playlists into AI flashcards and learn with spaced repetition.",
+  "raw": {
+    "name": "app.acornonaut/mcp",
+    "version": "3.1.4",
+    "repository": null,
+    "websiteUrl": "https://acornonaut.app",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-14T18:48:11.893525Z"
+  },
+  "collecteLe": "2026-09-16T07:00:05.817Z",
+  "statut": "nouveau"
+}

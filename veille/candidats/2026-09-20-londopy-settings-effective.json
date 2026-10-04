@@ -1,0 +1,27 @@
+{
+  "id": "05f8e390bdb583310c594e203c269629ba1a75ac",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Londopy/settings-effective",
+  "title": "Londopy/settings-effective",
+  "author": "Londopy",
+  "publishedAt": "2026-09-19T22:48:49.000Z",
+  "stars": 1,
+  "score": 3,
+  "description": "The Claude Code settings actually in effect - every key, which file decided it, and why the one you set isn't applying.",
+  "raw": {
+    "topic": "claude-code-skills",
+    "topics": [
+      "claude-code",
+      "claude-code-plugin",
+      "claude-code-skills"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-19T22:57:04Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

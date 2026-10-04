@@ -1,0 +1,41 @@
+{
+  "id": "96b2b6efbbf61a78bb7f940320180d475c793af4",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/momtoom/workbench",
+  "title": "momtoom/workbench",
+  "author": "momtoom",
+  "publishedAt": "2026-09-19T14:13:22.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "에이전트가 만든 화면을 캔버스에서 그대로 고치는 로컬 저작 도구 · Local visual editor that edits real React (.tsx) source with your own AI coding agent",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "claude-code",
+      "codex",
+      "design-systems",
+      "design-tokens",
+      "design-tools",
+      "figma",
+      "local-first",
+      "mcp",
+      "mcp-server",
+      "react",
+      "source-available",
+      "tailwindcss",
+      "tsx",
+      "typescript",
+      "visual-editor",
+      "vite"
+    ],
+    "language": "TypeScript",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-09-20T07:44:34Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

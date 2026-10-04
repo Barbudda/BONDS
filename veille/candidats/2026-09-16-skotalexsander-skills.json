@@ -1,0 +1,30 @@
+{
+  "id": "c47993bb45468e9c92417a6dc9288d6b53ef115e",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/SkotAlexsander/skills",
+  "title": "SkotAlexsander/skills",
+  "author": "SkotAlexsander",
+  "publishedAt": "2026-09-16T03:04:14.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Seis skills em portugues para o Claude Code — cinco de aprendizado (estudar com revisao espacada, ler repositorio em quarentena, desenhar sistema, treinar algoritmo medindo, construir do zero) e o portao do Figma. Mais o Guia das Skills: 223 skills medidas em tokens, com nivel de custo de uso de 1 a 5.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "aprendizado",
+      "claude-code",
+      "claude-skills",
+      "portugues",
+      "spaced-repetition"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-16T03:25:57Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-16T07:00:05.817Z",
+  "statut": "nouveau"
+}

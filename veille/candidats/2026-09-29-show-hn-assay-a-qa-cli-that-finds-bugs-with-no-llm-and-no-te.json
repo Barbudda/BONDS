@@ -1,0 +1,21 @@
+{
+  "id": "3bcea124372cad3cf6bd619e0d3293306759397a",
+  "source": "hn",
+  "kind": "inconnu",
+  "url": "https://github.com/awss1i/assay",
+  "title": "Show HN: Assay – a QA CLI that finds bugs with no LLM and no tests written",
+  "author": "awss1i",
+  "publishedAt": "2026-09-28T16:09:31.000Z",
+  "stars": 1,
+  "score": 1,
+  "description": "I've always found it odd there was no deterministic QA tools with zero baseline needed, especially after so long. It's always been either (1) playwright or cypress that require written tests, dependant on the tests YOU write, or (2), asking the LLM to find and test bugs in your code, which has 2 con",
+  "raw": {
+    "objectID": "49880278",
+    "hnUrl": "https://news.ycombinator.com/item?id=49880278",
+    "points": 1,
+    "num_comments": 0,
+    "query": "claude skill"
+  },
+  "collecteLe": "2026-09-29T07:31:02.834Z",
+  "statut": "nouveau"
+}

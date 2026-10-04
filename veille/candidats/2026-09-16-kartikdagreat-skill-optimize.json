@@ -1,0 +1,27 @@
+{
+  "id": "e02344b5e131cc9fe85024ab7b92aa4ce2e9b430",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/KartikDaGreat/skill-optimize",
+  "title": "KartikDaGreat/skill-optimize",
+  "author": "KartikDaGreat",
+  "publishedAt": "2026-09-15T15:14:00.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Claude Code plugin that finds the best skill for your task, asks before installing, does the task, and reports tokens per phase.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "claude-skills"
+    ],
+    "language": "Shell",
+    "license": null,
+    "pushed_at": "2026-09-15T16:19:13Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-16T07:00:05.817Z",
+  "statut": "nouveau"
+}

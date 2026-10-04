@@ -1,0 +1,29 @@
+{
+  "id": "65cc3b4cf37685eef19c1e93e8b6224d618ba0f9",
+  "source": "npm",
+  "kind": "mcp",
+  "url": "https://www.npmjs.com/package/@currents/mcp",
+  "title": "@currents/mcp",
+  "author": "GitHub Actions",
+  "publishedAt": "2026-09-15T19:08:19.116Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Currents MCP server",
+  "raw": {
+    "version": "2.5.0",
+    "repository": "https://github.com/currents-dev/currents-mcp",
+    "homepage": "https://currents.dev",
+    "license": "Apache-2.0",
+    "keywords": [
+      "currents",
+      "mcp-server",
+      "playwright",
+      "dashboard",
+      "reporting"
+    ],
+    "downloadsWeekly": 25685,
+    "keyword": "mcp-server"
+  },
+  "collecteLe": "2026-09-16T07:00:05.817Z",
+  "statut": "nouveau"
+}

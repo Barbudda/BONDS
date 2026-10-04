@@ -1,0 +1,20 @@
+{
+  "id": "4fcb38ae696015fbb5ad3efb78ee183667ed5c09",
+  "source": "atom-feeds",
+  "kind": "plugin",
+  "url": "https://github.com/anthropics/claude-plugins-official/commit/fbe07fb6ce7d51d8e86ca6efdf050059894cdb80",
+  "title": "anthropics/claude-plugins-official — Exempt command sources from scope guard source.url check (#6296)",
+  "author": "tobinsouth",
+  "publishedAt": "2026-09-28T13:14:38.000Z",
+  "stars": 0,
+  "score": 6,
+  "description": "Exempt command sources from scope guard source.url check (#6296) * Exempt command sources from scope guard source.url check Command sources have no repo URL to validate, so the guard no longer fails a non-member PR that adds one. Remote-Dev: homespace * Flag unvalidated command sources in scope",
+  "raw": {
+    "repo": "anthropics/claude-plugins-official",
+    "feed": "commits",
+    "feedUrl": "https://github.com/anthropics/claude-plugins-official/commits.atom",
+    "entryId": "tag:github.com,2008:Grit::Commit/fbe07fb6ce7d51d8e86ca6efdf050059894cdb80"
+  },
+  "collecteLe": "2026-09-29T07:31:02.834Z",
+  "statut": "nouveau"
+}

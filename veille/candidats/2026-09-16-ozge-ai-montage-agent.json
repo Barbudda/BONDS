@@ -1,0 +1,33 @@
+{
+  "id": "7c47273a5266ba38ba941f44e4d59cd08ee10a80",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/OZGE-ai/montage-agent",
+  "title": "OZGE-ai/montage-agent",
+  "author": "OZGE-ai",
+  "publishedAt": "2026-09-15T21:09:02.000Z",
+  "stars": 0,
+  "score": 1,
+  "description": "ИИ-агент монтажа интервью и видеоуроков: синхронизация камер, чистка речи, выбор камеры по взгляду, перебивка в стиле DOAC (Ozge media, AI Alem)",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "ai-agent",
+      "claude-code",
+      "ffmpeg",
+      "hackathon",
+      "kazakhstan",
+      "mediapipe",
+      "multicam",
+      "video-editing",
+      "whisper"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-16T06:15:16Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-16T07:00:05.817Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "6ff95a950d80df62f3fb375555f2d123548a3dd8",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Giovannyengamba/Otopcy-Softstart",
+  "title": "Giovannyengamba/Otopcy-Softstart",
+  "author": "Giovannyengamba",
+  "publishedAt": "2026-09-30T07:34:28.000Z",
+  "stars": 1,
+  "score": 2,
+  "description": "Le socle technique d'un SaaS qui encaisse de l'argent réel : architecture, sécurité, paiements, administration, performance.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "french",
+      "nextjs",
+      "payments",
+      "playbook",
+      "postgresql",
+      "prisma",
+      "security",
+      "security-audit",
+      "starter-kit",
+      "webhooks"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-30T08:07:13Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-30T08:58:31.154Z",
+  "statut": "nouveau"
+}

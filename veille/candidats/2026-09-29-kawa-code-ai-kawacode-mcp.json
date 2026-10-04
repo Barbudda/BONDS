@@ -1,0 +1,29 @@
+{
+  "id": "81273634dc96b8c61baef59c4c65c7ec390a1de1",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/kawacode-ai/kawa.mcp",
+  "title": "Kawa Code (ai.kawacode/mcp)",
+  "author": "ai.kawacode",
+  "publishedAt": "2026-09-25T04:35:16.725Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Team-aware memory: intent, decisions, real-time conflicts for AI coding assistants.",
+  "raw": {
+    "name": "ai.kawacode/mcp",
+    "version": "8.1.1",
+    "repository": "https://github.com/kawacode-ai/kawa.mcp",
+    "websiteUrl": "https://kawacode.ai",
+    "remotes": [],
+    "packages": [
+      {
+        "registryType": "npm",
+        "identifier": "@kawacode/mcp"
+      }
+    ],
+    "status": "active",
+    "updatedAt": "2026-09-25T04:35:16.725742Z"
+  },
+  "collecteLe": "2026-09-29T07:31:02.834Z",
+  "statut": "nouveau"
+}

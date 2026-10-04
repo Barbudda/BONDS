@@ -1,0 +1,26 @@
+{
+  "id": "dca48af3420b3eca2834b8169cd690d50676c2cd",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://huntboard.ai/mcp",
+  "title": "HuntBoard (ai.huntboard/huntboard)",
+  "author": "ai.huntboard",
+  "publishedAt": "2026-09-17T18:11:52.516Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Search real, recent job postings from company career pages and ATS boards, scored for fit.",
+  "raw": {
+    "name": "ai.huntboard/huntboard",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://huntboard.ai/mcp/",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-17T18:11:52.516578Z"
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

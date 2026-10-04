@@ -1,0 +1,34 @@
+{
+  "id": "d9cafd5f87d106aae38e6bfedd48954cfd2666f6",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/pjazdzyk/energy-flow-x-mcp",
+  "title": "pjazdzyk/energy-flow-x-mcp",
+  "author": "pjazdzyk",
+  "publishedAt": "2026-09-25T07:09:52.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Official EnergyFlowX plugin and skills for Claude: validated properties for 29 fluids, pipe and duct sizing, AHU processes, and hydraulic networks of liquids, gases and steam with pumps, compressors with heat recovery, heat exchangers, storage tanks and receivers, solved steady or over time, over MCP.",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "claude-plugin",
+      "engineering",
+      "fluid-properties",
+      "hvac",
+      "hydraulics",
+      "mcp",
+      "model-context-protocol",
+      "thermodynamics"
+    ],
+    "language": "Python",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-09-25T17:16:19Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

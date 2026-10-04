@@ -1,0 +1,29 @@
+{
+  "id": "e0b5dbdf624dd13b0da45a08431f1aec3099b0e7",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/elkinegor/linkbit-mcp",
+  "title": "elkinegor/linkbit-mcp",
+  "author": "elkinegor",
+  "publishedAt": "2026-09-29T06:37:04.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "MCP server for LinkBit URL shortener: shorten links, bulk create, and get click analytics from Claude, ChatGPT, Cursor and n8n.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "link-shortener",
+      "linkbit",
+      "mcp",
+      "mcp-server",
+      "url-shortener"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-29T07:16:30Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-29T07:31:02.834Z",
+  "statut": "nouveau"
+}

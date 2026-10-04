@@ -1,0 +1,30 @@
+{
+  "id": "ece820dfed06dc17c0c75606665fd4b443a87b3e",
+  "source": "npm",
+  "kind": "skill",
+  "url": "https://www.npmjs.com/package/@the-brotherhood-of-scu/scu-cli",
+  "title": "@the-brotherhood-of-scu/scu-cli",
+  "author": "GitHub Actions",
+  "publishedAt": "2026-09-16T05:05:00.945Z",
+  "stars": 0,
+  "score": 2,
+  "description": "四川大学校园服务命令行工具（教务/微服务/缴费/体测/第二课堂），面向 AI 代理与脚本设计",
+  "raw": {
+    "version": "0.5.1",
+    "repository": "https://github.com/The-Brotherhood-of-SCU/SCU-CLI",
+    "homepage": "https://github.com/The-Brotherhood-of-SCU/SCU-CLI",
+    "license": "AGPL-3.0-only",
+    "keywords": [
+      "scu",
+      "sichuan-university",
+      "四川大学",
+      "cli",
+      "ai-agent",
+      "claude-skill"
+    ],
+    "downloadsWeekly": 7,
+    "keyword": "claude-skill"
+  },
+  "collecteLe": "2026-09-16T07:00:05.817Z",
+  "statut": "nouveau"
+}

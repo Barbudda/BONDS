@@ -1,0 +1,31 @@
+{
+  "id": "440f9ffba4f0ad79c12f2c0b5ffe67f4f81614ee",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/tomkabel/claude-select",
+  "title": "tomkabel/claude-select",
+  "author": "tomkabel",
+  "publishedAt": "2026-09-23T05:28:03.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent skill for Claude Code and Hermes Agent: pick winners from AI-generated options in a local web UI.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "claude-code-plugin",
+      "hermes-agent",
+      "human-in-the-loop",
+      "localhost",
+      "python"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-23T06:44:52Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-23T07:00:04.586Z",
+  "statut": "nouveau"
+}

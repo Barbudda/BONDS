@@ -1,0 +1,42 @@
+{
+  "id": "a834d979839890a6d8352af52e096b5c53e66336",
+  "source": "npm",
+  "kind": "mcp",
+  "url": "https://www.npmjs.com/package/apple-notes-mcp",
+  "title": "apple-notes-mcp",
+  "author": "GitHub Actions",
+  "publishedAt": "2026-09-26T16:05:14.460Z",
+  "stars": 0,
+  "score": 3,
+  "description": "MCP server for Apple Notes - read, search, create, edit, organize, and export notes on macOS via Claude and other AI assistants",
+  "raw": {
+    "version": "2.9.31",
+    "repository": "https://github.com/sweetrb/apple-notes-mcp",
+    "homepage": "https://github.com/sweetrb/apple-notes-mcp#readme",
+    "license": "MIT",
+    "keywords": [
+      "mcp",
+      "apple-notes",
+      "claude",
+      "codex",
+      "ai",
+      "applescript",
+      "macos",
+      "notes",
+      "model-context-protocol",
+      "mcp-server",
+      "apple",
+      "notes-app",
+      "claude-code",
+      "claude-desktop",
+      "shortcuts",
+      "markdown",
+      "note-taking",
+      "icloud"
+    ],
+    "downloadsWeekly": 15327,
+    "keyword": "mcp-server"
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

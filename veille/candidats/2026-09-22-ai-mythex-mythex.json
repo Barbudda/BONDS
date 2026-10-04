@@ -1,0 +1,26 @@
+{
+  "id": "dffd0ab39b8344f6f29062ffd1435dcb434b79d5",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://mythex.ai/",
+  "title": "ai.mythex/mythex",
+  "author": "ai.mythex",
+  "publishedAt": "2026-09-20T09:37:36.106Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Build and publish web apps from your AI client: live preview, Postgres, storage, public URL.",
+  "raw": {
+    "name": "ai.mythex/mythex",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://mythex.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-20T09:37:36.10684Z"
+  },
+  "collecteLe": "2026-09-22T07:00:03.613Z",
+  "statut": "nouveau"
+}

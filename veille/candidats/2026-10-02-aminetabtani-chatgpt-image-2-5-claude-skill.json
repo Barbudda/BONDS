@@ -1,0 +1,29 @@
+{
+  "id": "2a59be5ab8471768342e0b234d49d7ad96b4491a",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/AmineTabtani/chatgpt-Image-2.5-claude-skill",
+  "title": "AmineTabtani/chatgpt-Image-2.5-claude-skill",
+  "author": "AmineTabtani",
+  "publishedAt": "2026-10-01T14:09:20.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "A skill that generates and edits images with ChatGPT Images 2.5, using your own ChatGPT login through the Codex CLI. No OpenAI API key needed. Unofficial community project. Not affiliated with, endorsed by, or sponsored by OpenAI or Anthropic.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "claude-code",
+      "claude-code-skill",
+      "claude-skills",
+      "codex",
+      "image-generation"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-01T14:09:51Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-02T07:00:05.032Z",
+  "statut": "nouveau"
+}

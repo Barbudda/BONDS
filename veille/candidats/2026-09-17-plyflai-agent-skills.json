@@ -1,0 +1,31 @@
+{
+  "id": "6270f093223c0e48dec8ab8815446146bea6c6c1",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/plyflai/agent-skills",
+  "title": "plyflai/agent-skills",
+  "author": "plyflai",
+  "publishedAt": "2026-09-17T06:22:05.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "通用型 Agent Skills 集合 —— 与 harness 解耦，把问题问清楚、把决定交还给人",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "claude-code",
+      "claude-skills",
+      "deepseek-harness",
+      "llm",
+      "prompt-engineering"
+    ],
+    "language": "Shell",
+    "license": "MIT",
+    "pushed_at": "2026-09-17T07:01:55Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-17T09:22:07.774Z",
+  "statut": "nouveau"
+}

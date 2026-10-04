@@ -1,0 +1,31 @@
+{
+  "id": "3d4374ea12fda6e7d4d3dbc27d226cceee1c5f7c",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/Instant-Expert/instant-expert-plugins",
+  "title": "Instant-Expert/instant-expert-plugins",
+  "author": "Instant-Expert",
+  "publishedAt": "2026-10-02T02:53:30.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Install Instant Expert in Claude, Cowork, Claude Code, Cursor, Gemini CLI and other MCP clients",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "claude-plugin",
+      "cursor-plugin",
+      "customer-discovery",
+      "gemini-cli-extension",
+      "mcp",
+      "mcp-server",
+      "sales-outreach"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-10-02T03:01:24Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-02T07:00:05.032Z",
+  "statut": "nouveau"
+}

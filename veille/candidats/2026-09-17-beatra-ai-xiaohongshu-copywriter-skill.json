@@ -1,0 +1,39 @@
+{
+  "id": "538e77a5345c3812c68af2339407071a3d9f89a5",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/beatra-ai/xiaohongshu-copywriter-skill",
+  "title": "beatra-ai/xiaohongshu-copywriter-skill",
+  "author": "beatra-ai",
+  "publishedAt": "2026-09-17T06:25:35.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Xiaohongshu copywriter agent skill for Claude Code, Codex & OpenClaw: turn a product, experience, topic, or audience brief into note titles, a readable body, cover text, hashtags, and a natural comment starter. 小红书文案 · 种草笔记 · 话题标签",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-copywriter",
+      "claude-code",
+      "claude-skills",
+      "codex",
+      "content-marketing",
+      "copywriting",
+      "hashtag-generator",
+      "openclaw",
+      "rednote",
+      "skill-md",
+      "social-media-copy",
+      "title-generator",
+      "xiaohongshu",
+      "xiaohongshu-copywriter"
+    ],
+    "language": "Python",
+    "license": "MIT-0",
+    "pushed_at": "2026-09-17T08:56:43Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-17T09:22:07.774Z",
+  "statut": "nouveau"
+}

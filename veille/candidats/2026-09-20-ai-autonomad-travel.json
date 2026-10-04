@@ -1,0 +1,31 @@
+{
+  "id": "4f21cd388b7f0692c040097e569dea0476e16d51",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/Autonomad1/autonomad1",
+  "title": "ai.autonomad/travel",
+  "author": "ai.autonomad",
+  "publishedAt": "2026-09-18T07:30:50.001Z",
+  "stars": 0,
+  "score": 2,
+  "description": "AI travel agent — book flights, hotels, activities, and events worldwide via autonomad.ai.",
+  "raw": {
+    "name": "ai.autonomad/travel",
+    "version": "1.4.4",
+    "repository": "https://github.com/Autonomad1/autonomad1",
+    "websiteUrl": "https://www.autonomad.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [
+      {
+        "registryType": "npm",
+        "identifier": "autonomad-travel"
+      }
+    ],
+    "status": "active",
+    "updatedAt": "2026-09-18T07:30:50.001784Z"
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

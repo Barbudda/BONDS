@@ -1,0 +1,39 @@
+{
+  "id": "1621f27ca5041ff5d8eb8cfa808e6407970789bc",
+  "source": "npm",
+  "kind": "mcp",
+  "url": "https://www.npmjs.com/package/trace-mcp",
+  "title": "trace-mcp",
+  "author": "GitHub Actions",
+  "publishedAt": "2026-09-15T21:05:05.315Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Framework-aware code intelligence MCP server — 88 framework integrations, 81 languages, 72.7% fewer input tokens to review a pull request, comprehension at parity",
+  "raw": {
+    "version": "3.26.1",
+    "repository": "https://github.com/nikolai-vysotskyi/trace-mcp",
+    "homepage": "https://trace-mcp.com",
+    "license": "MIT",
+    "keywords": [
+      "mcp-server",
+      "claude-code",
+      "cursor",
+      "ai-agents",
+      "code-graph",
+      "dependency-graph",
+      "token-optimization",
+      "mcp",
+      "code-intelligence",
+      "laravel",
+      "vue",
+      "nuxt",
+      "inertia",
+      "framework-aware",
+      "static-analysis"
+    ],
+    "downloadsWeekly": 2317,
+    "keyword": "mcp-server"
+  },
+  "collecteLe": "2026-09-16T07:00:05.817Z",
+  "statut": "nouveau"
+}

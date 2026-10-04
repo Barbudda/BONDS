@@ -1,0 +1,26 @@
+{
+  "id": "40bb801b10627d007e78640358a2cf6241578d88",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://usegigi.ai/connect-claude?ref=mcp-registry",
+  "title": "Gigi AI (ai.usegigi/gigi)",
+  "author": "ai.usegigi",
+  "publishedAt": "2026-09-18T16:57:03.594Z",
+  "stars": 0,
+  "score": -1,
+  "description": "LinkedIn outreach from Claude with a human veto: review, approve and send drafts, triage replies.",
+  "raw": {
+    "name": "ai.usegigi/gigi",
+    "version": "1.5.1",
+    "repository": null,
+    "websiteUrl": "https://usegigi.ai/connect-claude?ref=mcp-registry",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-18T16:57:03.594688Z"
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

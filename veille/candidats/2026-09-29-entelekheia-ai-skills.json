@@ -1,0 +1,30 @@
+{
+  "id": "2c82cedfc2ff43bde982f77758b83bb5c710a91a",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/entelekheia-ai/skills",
+  "title": "entelekheia-ai/skills",
+  "author": "entelekheia-ai",
+  "publishedAt": "2026-09-29T01:39:55.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Claude Code plugins and Agent Skills: delegation routing, unattended plan runs, publishing your own skills, npm release channels, machine upkeep",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "claude-code-plugins",
+      "codex",
+      "skills",
+      "subagents"
+    ],
+    "language": "JavaScript",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-09-29T06:30:03Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-29T07:31:02.834Z",
+  "statut": "nouveau"
+}

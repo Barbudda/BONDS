@@ -1,0 +1,30 @@
+{
+  "id": "2a759d3cbcd29c63a5b364b54a2bb42dc8074d26",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Metamorfiles/plugin",
+  "title": "Metamorfiles/plugin",
+  "author": "Metamorfiles",
+  "publishedAt": "2026-09-18T20:56:05.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Metamorfiles Studio plugin for Claude, Codex, Cursor, Gemini and Grok: on-brand social posts, ads and variants, rendered on your computer.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code-plugin",
+      "codex-plugin",
+      "cursor-plugin",
+      "gemini-cli-extension",
+      "mcp"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-20T07:03:22Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-20T08:08:55.899Z",
+  "statut": "nouveau"
+}

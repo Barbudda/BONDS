@@ -1,0 +1,29 @@
+{
+  "id": "e831e78edc3f844f5e2ef5edffb2468ea0555ac3",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/namayasai/threejs-to-godot-skill",
+  "title": "namayasai/threejs-to-godot-skill",
+  "author": "namayasai",
+  "publishedAt": "2026-10-02T03:04:29.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent skill: port a three.js scene or game to Godot 4 (GDScript) and prove the port matches",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "gdscript",
+      "godot",
+      "threejs"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-02T05:20:38Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-02T07:00:05.032Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "0eac5d4002bf13f95c7430d4790ce71814dfd76e",
+  "source": "npm",
+  "kind": "skill",
+  "url": "https://www.npmjs.com/package/@squinch/core",
+  "title": "@squinch/core",
+  "author": "jquatier",
+  "publishedAt": "2026-09-23T01:11:59.847Z",
+  "stars": 0,
+  "score": 4,
+  "description": "The Squinch engine: parse, model, layout and deterministic rendering for architecture diagrams as code, exported as SVG, PNG or interactive HTML — the engine behind the agent skill, the CLI and the playground.",
+  "raw": {
+    "version": "0.10.1",
+    "repository": "https://github.com/jquatier/squinch",
+    "homepage": "https://squinch.cc/",
+    "license": "Apache-2.0",
+    "keywords": [
+      "architecture",
+      "architecture-diagrams",
+      "diagrams",
+      "diagrams-as-code",
+      "c4",
+      "system-design",
+      "svg",
+      "aws",
+      "azure",
+      "kubernetes",
+      "ai",
+      "llm",
+      "agents",
+      "agent-skill",
+      "claude-code",
+      "codex"
+    ],
+    "downloadsWeekly": 338,
+    "keyword": "agent-skill"
+  },
+  "collecteLe": "2026-09-23T07:00:04.586Z",
+  "statut": "nouveau"
+}

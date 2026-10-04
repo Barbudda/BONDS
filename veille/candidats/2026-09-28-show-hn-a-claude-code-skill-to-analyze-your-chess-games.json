@@ -1,0 +1,21 @@
+{
+  "id": "48a4a9c4535ae91b6c13e1de090d8c50254c41f2",
+  "source": "hn",
+  "kind": "inconnu",
+  "url": "https://github.com/brumar/chess-postmortem-skills",
+  "title": "Show HN: A Claude Code skill to analyze your chess games",
+  "author": "brumar",
+  "publishedAt": "2026-09-26T15:34:53.000Z",
+  "stars": 75,
+  "score": 2,
+  "description": "Hello HN, It started as an experiment: can Claude play chess properly if it uses vision instead of PGN notation? Somehow it can. The next experiment was to see whether Claude + Stockfish could explain a game. Somehow it can too. A few sessions later, I had a system that takes my live audio notes (or",
+  "raw": {
+    "objectID": "49857528",
+    "hnUrl": "https://news.ycombinator.com/item?id=49857528",
+    "points": 75,
+    "num_comments": 55,
+    "query": "claude skill"
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

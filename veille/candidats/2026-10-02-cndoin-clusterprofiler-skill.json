@@ -1,0 +1,31 @@
+{
+  "id": "04981d873978af129dd54efb17fba94b1d1a667f",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/cndoin/clusterprofiler-skill",
+  "title": "cndoin/clusterprofiler-skill",
+  "author": "cndoin",
+  "publishedAt": "2026-10-02T04:55:35.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Cross-agent skill for reliable R bioinformatics workflows across 38 YuLab-SMU ecosystem packages.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "bioinformatics",
+      "claude-code",
+      "clusterprofiler",
+      "codex",
+      "r",
+      "yulab-smu"
+    ],
+    "language": "R",
+    "license": "MIT",
+    "pushed_at": "2026-10-02T04:55:54Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-02T07:00:05.032Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "03ecc2567a73bea264e4a9096c1715952a21990f",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://waiter24.ai/en/features/ai-assistants",
+  "title": "ai.waiter24/mcp",
+  "author": "ai.waiter24",
+  "publishedAt": "2026-09-16T14:00:09.340Z",
+  "stars": 0,
+  "score": 0,
+  "description": "Per-restaurant MCP servers: menu, hours, delivery terms; live example below",
+  "raw": {
+    "name": "ai.waiter24/mcp",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://waiter24.ai/en/features/ai-assistants",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-16T14:00:09.340779Z"
+  },
+  "collecteLe": "2026-09-17T09:22:07.774Z",
+  "statut": "nouveau"
+}

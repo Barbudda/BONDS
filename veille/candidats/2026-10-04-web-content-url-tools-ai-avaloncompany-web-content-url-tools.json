@@ -1,0 +1,26 @@
+{
+  "id": "e409e08c1c035c5768c74ef37faa12579213a5ab",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/avaloncompany/web-content-mcp-server",
+  "title": "Web Content & URL Tools (ai.avaloncompany/web-content-url-tools)",
+  "author": "ai.avaloncompany",
+  "publishedAt": "2026-10-03T14:09:40.783Z",
+  "stars": 0,
+  "score": 2,
+  "description": "26 tools: web pages to Markdown, metadata, tech stack, SSL, SEO, domains, email auth and SSO checks.",
+  "raw": {
+    "name": "ai.avaloncompany/web-content-url-tools",
+    "version": "1.0.0",
+    "repository": "https://github.com/avaloncompany/web-content-mcp-server",
+    "websiteUrl": "https://apify.com/avalonai/web-content-url-tools-mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-03T14:09:40.783985Z"
+  },
+  "collecteLe": "2026-10-04T07:00:05.128Z",
+  "statut": "nouveau"
+}

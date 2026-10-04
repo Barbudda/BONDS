@@ -1,0 +1,26 @@
+{
+  "id": "9ac68283487faa54abe34bfda750a18e5bc5997a",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://contentmaschine.ai/",
+  "title": "ContentMaschine (ai.contentmaschine/contentmaschine)",
+  "author": "ai.contentmaschine",
+  "publishedAt": "2026-10-01T12:20:34.719Z",
+  "stars": 0,
+  "score": 3,
+  "description": "AI image, video, audio and text tools for creators. Pay per use with credits.",
+  "raw": {
+    "name": "ai.contentmaschine/contentmaschine",
+    "version": "1.1.0",
+    "repository": null,
+    "websiteUrl": "https://contentmaschine.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-01T12:20:34.719247Z"
+  },
+  "collecteLe": "2026-10-02T07:00:05.032Z",
+  "statut": "nouveau"
+}

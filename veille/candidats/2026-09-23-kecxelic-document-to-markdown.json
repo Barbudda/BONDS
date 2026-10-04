@@ -1,0 +1,32 @@
+{
+  "id": "665b8b0a3d2bc0b2159e1f6442664fb1e53f97c6",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Kecxelic/document-to-markdown",
+  "title": "Kecxelic/document-to-markdown",
+  "author": "Kecxelic",
+  "publishedAt": "2026-09-23T02:44:42.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent skill: PDF/EPUB/DOCX → clean, navigable Markdown (tool first-pass + agent review) / 文档统一转 Markdown 的 agent skill",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "docx",
+      "epub",
+      "markdown",
+      "mineru",
+      "obsidian",
+      "pandoc",
+      "pdf"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-23T02:44:53Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-23T07:00:04.586Z",
+  "statut": "nouveau"
+}

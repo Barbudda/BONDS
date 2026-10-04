@@ -1,0 +1,33 @@
+{
+  "id": "4bd6ea09524ff7b5cdc7ae5bf51af6e48123ea30",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/dincho-kostadinov/invest-tracker-mvp",
+  "title": "dincho-kostadinov/invest-tracker-mvp",
+  "author": "dincho-kostadinov",
+  "publishedAt": "2026-09-17T09:05:43.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Invest Tracker** — a multi-user web app that unifies a person's investments that live across different platforms (funds, physical gold, and later stocks) into one portfolio, and shows how it performs over time.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "ai-agents",
+      "claude-code",
+      "claude-skills",
+      "fastapi",
+      "nextjs",
+      "postgresql",
+      "python",
+      "shadcn-ui",
+      "spec-driven-development"
+    ],
+    "language": null,
+    "license": null,
+    "pushed_at": "2026-09-17T09:06:21Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-17T09:22:07.774Z",
+  "statut": "nouveau"
+}

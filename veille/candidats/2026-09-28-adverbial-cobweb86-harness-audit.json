@@ -1,0 +1,43 @@
+{
+  "id": "d84ff6227b45c20c75c2b83c28021ea534106ed7",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/Adverbial-cobweb86/harness-audit",
+  "title": "Adverbial-cobweb86/harness-audit",
+  "author": "Adverbial-cobweb86",
+  "publishedAt": "2026-09-25T03:55:18.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Cut, map, and audit your coding agent's harness—CLAUDE.md, AGENTS.md, rules, and docs—so every session starts lean and stays that way.",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "agent-evaluation",
+      "ai",
+      "ai-agent",
+      "claude-code",
+      "claude-plugin",
+      "code-agent",
+      "codex-plugin",
+      "copilot",
+      "deepseek-harness",
+      "evaluation-harness",
+      "gui",
+      "harness",
+      "human-in-the-loop",
+      "lint",
+      "long-horizon",
+      "loop-engineering",
+      "mcp",
+      "opencode",
+      "python"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-28T05:48:27Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

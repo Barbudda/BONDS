@@ -1,0 +1,39 @@
+{
+  "id": "cd5ddd47f91b53c8916e19f2c65f6ff64c89c69c",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/beatra-ai/ai-headshot-generator-skill",
+  "title": "beatra-ai/ai-headshot-generator-skill",
+  "author": "beatra-ai",
+  "publishedAt": "2026-09-17T04:51:02.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "AI headshot generator agent skill for Claude Code, Codex & OpenClaw: turn a casual selfie into a professional headshot with a new background, business attire, and studio lighting for resumes, company sites, and profiles. AI形象照 · AI职业照",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-headshot",
+      "ai-headshot-generator",
+      "ai-portrait",
+      "background-replacement",
+      "claude-code",
+      "claude-skills",
+      "codex",
+      "headshot-generator",
+      "image-editing",
+      "image-to-image",
+      "openclaw",
+      "professional-headshot",
+      "profile-picture",
+      "skill-md"
+    ],
+    "language": "Python",
+    "license": "MIT-0",
+    "pushed_at": "2026-09-17T08:54:44Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-17T09:22:07.774Z",
+  "statut": "nouveau"
+}

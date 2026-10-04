@@ -1,0 +1,26 @@
+{
+  "id": "943e625c702dced270b863603a59dc6b923cb08a",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/playdrop-ai/playdrop-plugin",
+  "title": "PlayDrop (ai.playdrop/mcp)",
+  "author": "ai.playdrop",
+  "publishedAt": "2026-09-25T19:46:17.433Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Publish, test and share browser games on PlayDrop from your AI agent.",
+  "raw": {
+    "name": "ai.playdrop/mcp",
+    "version": "1.0.7",
+    "repository": "https://github.com/playdrop-ai/playdrop-plugin",
+    "websiteUrl": "https://www.playdrop.ai/docs/connectors",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-25T19:46:17.433787Z"
+  },
+  "collecteLe": "2026-09-29T07:31:02.834Z",
+  "statut": "nouveau"
+}

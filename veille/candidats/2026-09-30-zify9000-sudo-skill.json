@@ -1,0 +1,30 @@
+{
+  "id": "0fcdbc9b413e343840cfac76e57e33feab64c809",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/zify9000/sudo-skill",
+  "title": "zify9000/sudo-skill",
+  "author": "zify9000",
+  "publishedAt": "2026-09-30T04:00:13.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent skill: password-authenticated sudo over SSH without exposing secrets — companion to ssh-skill v4",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "codex",
+      "devops",
+      "ssh",
+      "sudo"
+    ],
+    "language": "Shell",
+    "license": "MIT",
+    "pushed_at": "2026-09-30T04:32:31Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-30T08:58:31.154Z",
+  "statut": "nouveau"
+}

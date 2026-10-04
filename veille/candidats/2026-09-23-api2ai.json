@@ -1,0 +1,32 @@
+{
+  "id": "ad799aced3dd7a81750b12a7ebd807f708ed7201",
+  "source": "npm",
+  "kind": "mcp",
+  "url": "https://www.npmjs.com/package/api2ai",
+  "title": "api2ai",
+  "author": "vtempest",
+  "publishedAt": "2026-09-22T08:31:33.233Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Generate production-ready MCP servers from any OpenAPI specification using the highly-used and convenient [mcp-use](https://mcp-use.com) framework",
+  "raw": {
+    "version": "0.2.99",
+    "repository": "https://github.com/OpenSourceAGI/dev-tools-starter-agent",
+    "homepage": "https://github.com/OpenSourceAGI/dev-tools-starter-agent/tree/master/packages/api2ai-mcp-generator",
+    "license": "rights.institute/prosper",
+    "keywords": [
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "openapi",
+      "api",
+      "ai",
+      "code-generator",
+      "zod"
+    ],
+    "downloadsWeekly": 2680,
+    "keyword": "mcp-server"
+  },
+  "collecteLe": "2026-09-23T07:00:04.586Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "dbf6862c5799506d2430e2232f858e86263ca122",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/hahahahahahahahah6/edit-guard",
+  "title": "hahahahahahahahah6/edit-guard",
+  "author": "hahahahahahahahah6",
+  "publishedAt": "2026-09-30T08:32:09.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "A Claude Code PreToolUse hook that blocks stale concurrent edits across agent sessions",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "agents",
+      "claude-code",
+      "concurrency",
+      "developer-tools",
+      "hooks"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-30T08:32:21Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-30T08:58:31.154Z",
+  "statut": "nouveau"
+}

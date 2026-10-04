@@ -1,0 +1,20 @@
+{
+  "id": "b9e3cf989fdeaec1d3eaabd4aa88231885f8586d",
+  "source": "atom-feeds",
+  "kind": "plugin",
+  "url": "https://github.com/anthropics/claude-plugins-official/commit/f45794fa4831636e7ae55f8081769c8ebf3f58c6",
+  "title": "anthropics/claude-plugins-official — code-modernization: an uplift is not proven by a typed baseline or ed…",
+  "author": "morganl-ant",
+  "publishedAt": "2026-09-25T04:18:46.000Z",
+  "stars": 0,
+  "score": 6,
+  "description": "code-modernization: an uplift is not proven by a typed baseline or edited tests Three ways a same-technology uplift could come out PROVEN too easily: - The baseline came from a table someone typed. It now counts as measured only when the script can read per-test results (JUnit or TRX XML, a runn",
+  "raw": {
+    "repo": "anthropics/claude-plugins-official",
+    "feed": "commits",
+    "feedUrl": "https://github.com/anthropics/claude-plugins-official/commits.atom",
+    "entryId": "tag:github.com,2008:Grit::Commit/f45794fa4831636e7ae55f8081769c8ebf3f58c6"
+  },
+  "collecteLe": "2026-09-28T07:09:06.043Z",
+  "statut": "nouveau"
+}

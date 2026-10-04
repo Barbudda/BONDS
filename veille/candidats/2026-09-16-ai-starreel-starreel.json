@@ -1,0 +1,29 @@
+{
+  "id": "c27098fa80c4df3e391210c5f291f77105a2cb6d",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/starreel/starreel-mcp",
+  "title": "ai.starreel/starreel",
+  "author": "ai.starreel",
+  "publishedAt": "2026-09-14T20:23:05.191Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Turn a script into a finished, downloadable short-drama episode — via MCP or REST.",
+  "raw": {
+    "name": "ai.starreel/starreel",
+    "version": "0.1.64",
+    "repository": "https://github.com/starreel/starreel-mcp",
+    "websiteUrl": "https://starreel.ai",
+    "remotes": [],
+    "packages": [
+      {
+        "registryType": "npm",
+        "identifier": "@starreel/mcp"
+      }
+    ],
+    "status": "active",
+    "updatedAt": "2026-09-14T20:23:05.191409Z"
+  },
+  "collecteLe": "2026-09-16T07:00:05.817Z",
+  "statut": "nouveau"
+}

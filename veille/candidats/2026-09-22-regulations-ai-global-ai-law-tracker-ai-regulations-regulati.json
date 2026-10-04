@@ -1,0 +1,26 @@
+{
+  "id": "08aa29ccbc05344f6791e184ea750dab59bb83de",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/martinsmitcom/regulationsai",
+  "title": "Regulations.ai — Global AI Law Tracker (ai.regulations/regulations-ai)",
+  "author": "ai.regulations",
+  "publishedAt": "2026-09-20T16:10:49.615Z",
+  "stars": 0,
+  "score": -1,
+  "description": "AI laws from 110+ countries, enforcement actions and a 3,900-term glossary. Free, no API key.",
+  "raw": {
+    "name": "ai.regulations/regulations-ai",
+    "version": "1.0.0",
+    "repository": "https://github.com/martinsmitcom/regulationsai",
+    "websiteUrl": "https://regulations.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-20T16:10:49.615315Z"
+  },
+  "collecteLe": "2026-09-22T07:00:03.613Z",
+  "statut": "nouveau"
+}

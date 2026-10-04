@@ -1,0 +1,26 @@
+{
+  "id": "4e09fc50792f3e93f97dd0495f92527585cb82dd",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/EdgePlat/edgepedia-mcp",
+  "title": "Edgepedia (ai.edgechat/edgepedia)",
+  "author": "ai.edgechat",
+  "publishedAt": "2026-10-02T15:00:41.913Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Search and read Edgepedia, a free and growing encyclopedia with citations. No key.",
+  "raw": {
+    "name": "ai.edgechat/edgepedia",
+    "version": "1.0.1",
+    "repository": "https://github.com/EdgePlat/edgepedia-mcp",
+    "websiteUrl": "https://www.edgechat.ai/developers",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-02T15:00:41.913247Z"
+  },
+  "collecteLe": "2026-10-04T07:00:05.128Z",
+  "statut": "nouveau"
+}

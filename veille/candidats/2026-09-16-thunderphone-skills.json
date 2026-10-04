@@ -1,0 +1,32 @@
+{
+  "id": "008c72c52a0b359011b0a1b300cfbac0c98991b5",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/thunderphone/skills",
+  "title": "thunderphone/skills",
+  "author": "thunderphone",
+  "publishedAt": "2026-09-16T00:43:38.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent Skills, MCP config and plugin manifests for building ThunderPhone voice agents from Claude Code, Codex, Cursor and other coding agents.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "codex",
+      "cursor",
+      "mcp",
+      "thunderphone",
+      "voice-agents",
+      "voice-ai"
+    ],
+    "language": "Shell",
+    "license": "MIT",
+    "pushed_at": "2026-09-16T05:41:52Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-16T07:00:05.817Z",
+  "statut": "nouveau"
+}

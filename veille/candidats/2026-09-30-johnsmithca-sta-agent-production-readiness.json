@@ -1,0 +1,32 @@
+{
+  "id": "a427baad4072c62438c959b7f327ec0d6dc4879b",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/johnsmithCA-sta/agent-production-readiness",
+  "title": "johnsmithCA-sta/agent-production-readiness",
+  "author": "johnsmithCA-sta",
+  "publishedAt": "2026-09-30T02:19:30.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent/Skill production-readiness review — 8-dimension scoring + M1-M4 veto gates + evidence grades. Answers one question: dare to ship?",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agent",
+      "code-review",
+      "devsecops",
+      "harness-engineering",
+      "llm-agent",
+      "production-readiness",
+      "skill-eval"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-09-30T06:53:42Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-30T08:58:31.154Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "14b66a5130f5519cba23c8b92388e4559a504551",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/cdmx-in/gatehouse",
+  "title": "cdmx-in/gatehouse",
+  "author": "cdmx-in",
+  "publishedAt": "2026-09-30T07:16:26.000Z",
+  "stars": 0,
+  "score": 1,
+  "description": "Self-hosted policy and audit proxy for Claude Code: block secrets and denied paths before they reach the model, with a dashboard of who did what.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "ai-governance",
+      "claude-code",
+      "golang",
+      "llm-gateway"
+    ],
+    "language": "Go",
+    "license": "MIT",
+    "pushed_at": "2026-09-30T07:38:30Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-30T08:58:31.154Z",
+  "statut": "nouveau"
+}

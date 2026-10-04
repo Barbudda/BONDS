@@ -1,0 +1,20 @@
+{
+  "id": "10df20daaceb06112a9cf7397fc1744d8f4712e5",
+  "source": "atom-feeds",
+  "kind": "cli",
+  "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.273",
+  "title": "anthropics/claude-code — Claude Code v2.1.273",
+  "author": null,
+  "publishedAt": "2026-09-15T20:22:55.000Z",
+  "stars": 0,
+  "score": 8,
+  "description": "• Added x-claude-code-request-class, x-claude-code-agent-type, x-claude-code-prev-tool-durations, x-claude-code-compaction and x-claude-code-context-compacted request headers for LLM gateways; opt in with CLAUDE_CODE_GATEWAY_HINT_HEADERS=1 • Added a notification when an MCP server disconnects mid-se",
+  "raw": {
+    "repo": "anthropics/claude-code",
+    "feed": "changelog",
+    "feedUrl": "https://raw.githubusercontent.com/anthropics/claude-code/main/feed.xml",
+    "entryId": "https://github.com/anthropics/claude-code/releases/tag/v2.1.273"
+  },
+  "collecteLe": "2026-09-16T07:00:05.817Z",
+  "statut": "nouveau"
+}

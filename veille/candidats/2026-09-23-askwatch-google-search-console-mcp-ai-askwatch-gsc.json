@@ -1,0 +1,26 @@
+{
+  "id": "de538b00e1b51cf0f476bcee5bf65d7c91a869b4",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://askwatch.ai/free-tools/google-search-console-mcp",
+  "title": "AskWatch Google Search Console MCP (ai.askwatch/gsc)",
+  "author": "ai.askwatch",
+  "publishedAt": "2026-09-22T17:02:07.800Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Ask Google Search Console in plain language. Hosted, free, no Google Cloud project.",
+  "raw": {
+    "name": "ai.askwatch/gsc",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://askwatch.ai/free-tools/google-search-console-mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-22T17:02:07.800881Z"
+  },
+  "collecteLe": "2026-09-23T07:00:04.586Z",
+  "statut": "nouveau"
+}

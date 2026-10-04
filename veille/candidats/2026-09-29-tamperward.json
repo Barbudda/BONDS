@@ -1,0 +1,37 @@
+{
+  "id": "b15f899bc87a292a647fc16de4c1b33d7acb700a",
+  "source": "npm",
+  "kind": "skill",
+  "url": "https://www.npmjs.com/package/tamperward",
+  "title": "tamperward",
+  "author": "GitHub Actions",
+  "publishedAt": "2026-09-28T09:15:14.461Z",
+  "stars": 0,
+  "score": 3,
+  "description": "The deterministic agent-integrity gate. One ruleset, evaluated on the actual diff/commands as a verdict, enforced everywhere a change can be made.",
+  "raw": {
+    "version": "2.39.13",
+    "repository": "https://github.com/hexrift/tamperward",
+    "homepage": "https://github.com/hexrift/tamperward#readme",
+    "license": "Apache-2.0",
+    "keywords": [
+      "ai-agents",
+      "claude-code",
+      "coding-agents",
+      "agent-safety",
+      "reward-hacking",
+      "code-integrity",
+      "guardrails",
+      "test-integrity",
+      "pre-commit",
+      "ci",
+      "hooks",
+      "llm",
+      "devsecops"
+    ],
+    "downloadsWeekly": 5223,
+    "keyword": "claude-code"
+  },
+  "collecteLe": "2026-09-29T07:31:02.834Z",
+  "statut": "nouveau"
+}

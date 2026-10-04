@@ -1,0 +1,26 @@
+{
+  "id": "ab67c730ac755174b05903f6b951faa71c6c37b3",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://www.feedboss.ai/docs/api/connected-assistants",
+  "title": "FeedBoss (ai.feedboss/feedboss)",
+  "author": "ai.feedboss",
+  "publishedAt": "2026-10-03T04:40:54.317Z",
+  "stars": 0,
+  "score": -1,
+  "description": "LinkedIn content team: writes in your voice, makes brand visuals, schedules posts, tracks results.",
+  "raw": {
+    "name": "ai.feedboss/feedboss",
+    "version": "1.0.1",
+    "repository": null,
+    "websiteUrl": "https://www.feedboss.ai/docs/api/connected-assistants",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-03T04:40:54.317968Z"
+  },
+  "collecteLe": "2026-10-04T07:00:05.128Z",
+  "statut": "nouveau"
+}

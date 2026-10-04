@@ -1,0 +1,36 @@
+{
+  "id": "cfae8fde311a03cd1a4b9c3b46e8df93b6334177",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/Berpiztu/wslc-ai-agent",
+  "title": "Berpiztu/wslc-ai-agent",
+  "author": "Berpiztu",
+  "publishedAt": "2026-09-30T00:56:31.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Local agent and MCP server for WSLC (Windows Subsystem for Linux Containers): a web dashboard, Windows and Android clients, and a skill for Claude, Hermes, OpenClaw and other AI agents.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "blazor",
+      "claude",
+      "containers",
+      "dotnet",
+      "dotnet-maui",
+      "mcp",
+      "mcp-server",
+      "mudblazor",
+      "windows",
+      "wsl",
+      "wslc"
+    ],
+    "language": "HTML",
+    "license": "MIT",
+    "pushed_at": "2026-09-30T04:33:52Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-30T08:58:31.154Z",
+  "statut": "nouveau"
+}

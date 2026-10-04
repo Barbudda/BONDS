@@ -1,0 +1,30 @@
+{
+  "id": "d24571a3c4161dac02d6741044d127406cdbeab9",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/ZephyrDeng/ego-jev",
+  "title": "ZephyrDeng/ego-jev",
+  "author": "ZephyrDeng",
+  "publishedAt": "2026-09-21T03:35:05.000Z",
+  "stars": 3,
+  "score": 5,
+  "description": "Jev (TypeSafe System One) inner loop for ego-browser — one ~0.4s typed decision per DOM step instead of an LLM turn. Agent skill for ego lite.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "browser-automation",
+      "claude-skills",
+      "codex-skills",
+      "skill-md"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-09-21T07:05:05Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-22T07:00:03.613Z",
+  "statut": "nouveau"
+}

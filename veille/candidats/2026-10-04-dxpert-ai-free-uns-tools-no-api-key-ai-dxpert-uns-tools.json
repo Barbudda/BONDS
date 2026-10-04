@@ -1,0 +1,29 @@
+{
+  "id": "e9aca8fd5e4ba6aa4dc28d3f1150c78ccc2dbfc6",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/dxpert-ai/uns-tools",
+  "title": "dxpert.ai — free UNS tools (no API key) (ai.dxpert/uns-tools)",
+  "author": "ai.dxpert",
+  "publishedAt": "2026-10-04T04:46:16.598Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Free Sparkplug B topic linting, UNS naming checks and AI-readiness screening. No API key.",
+  "raw": {
+    "name": "ai.dxpert/uns-tools",
+    "version": "0.1.2",
+    "repository": "https://github.com/dxpert-ai/uns-tools",
+    "websiteUrl": "https://dxpert.ai",
+    "remotes": [],
+    "packages": [
+      {
+        "registryType": "npm",
+        "identifier": "@dxpert/uns-tools"
+      }
+    ],
+    "status": "active",
+    "updatedAt": "2026-10-04T04:46:16.598051Z"
+  },
+  "collecteLe": "2026-10-04T07:00:05.128Z",
+  "statut": "nouveau"
+}

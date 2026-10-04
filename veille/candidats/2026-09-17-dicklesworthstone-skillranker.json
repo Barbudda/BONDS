@@ -1,0 +1,35 @@
+{
+  "id": "f03bb399d225f4fff76c8de5862d9aabb24d9ced",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Dicklesworthstone/skillranker",
+  "title": "Dicklesworthstone/skillranker",
+  "author": "Dicklesworthstone",
+  "publishedAt": "2026-09-17T06:58:19.000Z",
+  "stars": 1,
+  "score": 5,
+  "description": "Rust CLI powered by Jev from TypeSafe.ai that ranks agent skills for the next step using live session context. Includes Claude Code hooks, structured JSON, abstention, and local feedback. Requires a TypeSafe API key.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "asupersync",
+      "claude-code",
+      "cli",
+      "developer-tools",
+      "frankentui",
+      "jev",
+      "rust",
+      "skill-selection",
+      "typesafe-ai"
+    ],
+    "language": null,
+    "license": "NOASSERTION",
+    "pushed_at": "2026-09-17T08:47:20Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-09-17T09:22:07.774Z",
+  "statut": "nouveau"
+}

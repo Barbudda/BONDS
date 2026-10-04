@@ -1,0 +1,31 @@
+{
+  "id": "1f90e58c0255f4d1afd5d1dc82550bb6dc0981b0",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://fenbs.ai/docs/mcp",
+  "title": "fenbs (ai.fenbs/fenbs)",
+  "author": "ai.fenbs",
+  "publishedAt": "2026-09-28T16:40:08.416Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Project board where people and AI assistants are members with roles. Every change is signed.",
+  "raw": {
+    "name": "ai.fenbs/fenbs",
+    "version": "0.1.0",
+    "repository": null,
+    "websiteUrl": "https://fenbs.ai/docs/mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [
+      {
+        "registryType": "npm",
+        "identifier": "fenbs-mcp"
+      }
+    ],
+    "status": "active",
+    "updatedAt": "2026-09-28T16:40:08.416476Z"
+  },
+  "collecteLe": "2026-09-29T07:31:02.834Z",
+  "statut": "nouveau"
+}

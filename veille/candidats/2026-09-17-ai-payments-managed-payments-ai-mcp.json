@@ -1,0 +1,26 @@
+{
+  "id": "34ec063b1cff790c0c97d9dab133177e7c36be44",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://payments.ai/mor",
+  "title": "ai.payments.managed/payments-ai-mcp",
+  "author": "ai.payments.managed",
+  "publishedAt": "2026-09-17T07:54:33.837Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Launch products and branded checkouts on Payments AI, the Merchant of Record for AI-built apps.",
+  "raw": {
+    "name": "ai.payments.managed/payments-ai-mcp",
+    "version": "1.11.1",
+    "repository": null,
+    "websiteUrl": "https://payments.ai/mor",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-17T07:54:33.837796Z"
+  },
+  "collecteLe": "2026-09-17T09:22:07.774Z",
+  "statut": "nouveau"
+}

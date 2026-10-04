@@ -1,0 +1,26 @@
+{
+  "id": "6187861b9498257f2ecdd957ed3d94517425deae",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/Ludo-AI/ludo-mcp",
+  "title": "Ludo AI Game Assets (ai.ludo/game-assets)",
+  "author": "ai.ludo",
+  "publishedAt": "2026-09-28T12:27:58.022Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Generate game assets with AI: sprites, animations, 3D models with rigging, video, music, SFX, voices",
+  "raw": {
+    "name": "ai.ludo/game-assets",
+    "version": "0.15.0",
+    "repository": "https://github.com/Ludo-AI/ludo-mcp",
+    "websiteUrl": "https://ludo.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-09-28T12:27:58.022052Z"
+  },
+  "collecteLe": "2026-09-29T07:31:02.834Z",
+  "statut": "nouveau"
+}

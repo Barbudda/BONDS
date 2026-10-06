@@ -1,0 +1,30 @@
+{
+  "id": "490b67dba2fdcfdd307e8dcb033117a640a22a9a",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/rankinbc/RecursiveResearch",
+  "title": "rankinbc/RecursiveResearch",
+  "author": "rankinbc",
+  "publishedAt": "2026-10-05T05:28:04.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "A Claude skill for deep research: Claude researches a subject to a chosen depth and leaves a structured, source-tagged knowledge base. Packaged as a Claude Code plugin.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "ai-agents",
+      "claude",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-skill",
+      "research"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-05T06:38:11Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-05T07:00:05.378Z",
+  "statut": "nouveau"
+}

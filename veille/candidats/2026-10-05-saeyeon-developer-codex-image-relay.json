@@ -1,0 +1,30 @@
+{
+  "id": "0bb2118f79bbc13b321826dbe6d18f225b0dc149",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Saeyeon-developer/codex-image-relay",
+  "title": "Saeyeon-developer/codex-image-relay",
+  "author": "Saeyeon-developer",
+  "publishedAt": "2026-10-05T06:42:09.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Give any AI agent (Claude Code, etc.) image generation via the Codex desktop app's built-in GPT image tool — ChatGPT login, no API key, lean mode (-84% tokens). Windows.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "claude-code",
+      "codex",
+      "gpt-image",
+      "image-generation"
+    ],
+    "language": "PowerShell",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-10-05T06:42:14Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-05T07:00:05.378Z",
+  "statut": "nouveau"
+}

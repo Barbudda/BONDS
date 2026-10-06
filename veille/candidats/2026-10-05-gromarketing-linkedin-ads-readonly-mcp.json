@@ -1,0 +1,34 @@
+{
+  "id": "9e0371234cccdf71c32366b1842119b1e2bcda2c",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/GroMarketing/linkedin-ads-readonly-mcp",
+  "title": "GroMarketing/linkedin-ads-readonly-mcp",
+  "author": "GroMarketing",
+  "publishedAt": "2026-10-05T00:32:09.000Z",
+  "stars": 0,
+  "score": 1,
+  "description": "Read-only LinkedIn Ads (Marketing API) MCP server and CLI: accounts, campaigns, performance, demographics, creatives, lead form counts and targeting, for AI agents and the terminal. Runs locally with your own token.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ads",
+      "analytics",
+      "b2b",
+      "claude-code",
+      "cli",
+      "linkedin",
+      "linkedin-ads",
+      "marketing",
+      "mcp",
+      "mcp-server"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-05T00:33:32Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-05T07:00:05.378Z",
+  "statut": "nouveau"
+}

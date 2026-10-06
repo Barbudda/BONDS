@@ -1,0 +1,30 @@
+{
+  "id": "d901c29e52c5a7fb4d6c02ed3a5fe844cc709a17",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/AgentiLoop/qrcode-pub-mcp",
+  "title": "AgentiLoop/qrcode-pub-mcp",
+  "author": "AgentiLoop",
+  "publishedAt": "2026-10-05T01:29:53.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "MCP server for QRCode.Pub tools: free QR code images, paid page→Markdown, page metadata and file hosting via x402 (no API key). Stdio bridge to https://qrcode.pub/mcp",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "markdown",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "qr-code",
+      "x402"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-05T01:31:25Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-05T07:00:05.378Z",
+  "statut": "nouveau"
+}

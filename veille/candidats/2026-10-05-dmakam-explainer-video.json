@@ -1,0 +1,28 @@
+{
+  "id": "717aef701f5707247a62a360a064e99c7c25c797",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/dmakam/explainer-video",
+  "title": "dmakam/explainer-video",
+  "author": "dmakam",
+  "publishedAt": "2026-10-05T02:34:52.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Turn a product page into a narrated, captioned explainer video. Free local AI voice, one JSON file. Works as a Claude skill.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "claude-skills",
+      "explainer-video",
+      "kokoro",
+      "text-to-speech"
+    ],
+    "language": "HTML",
+    "license": "MIT",
+    "pushed_at": "2026-10-05T02:46:27Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-05T07:00:05.378Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "64dc0363843570463b95ab756b8cc0665e3a0599",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/colorcatalyst/catalyst-mcp",
+  "title": "Catalyst evidence graph (ai.catalystproject/evidence-graph)",
+  "author": "ai.catalystproject",
+  "publishedAt": "2026-10-04T20:43:24.132Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Findings on what compounds and supplements do in the body, with evidence strength, quote and paper.",
+  "raw": {
+    "name": "ai.catalystproject/evidence-graph",
+    "version": "0.2.0",
+    "repository": "https://github.com/colorcatalyst/catalyst-mcp",
+    "websiteUrl": "https://catalystproject.ai/connect",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-04T20:43:24.132127Z"
+  },
+  "collecteLe": "2026-10-05T07:00:05.378Z",
+  "statut": "nouveau"
+}

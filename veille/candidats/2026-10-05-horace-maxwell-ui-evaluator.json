@@ -1,0 +1,38 @@
+{
+  "id": "dfd7160030a727ff952f229563dd961238cc3a24",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Horace-Maxwell/UI-Evaluator",
+  "title": "Horace-Maxwell/UI-Evaluator",
+  "author": "Horace-Maxwell",
+  "publishedAt": "2026-10-05T01:23:32.000Z",
+  "stars": 1,
+  "score": 5,
+  "description": "Build, audit and fix web interfaces to a bar you can check. Agent Skill + Claude Code plugin: WCAG 2.2 AA, a craft floor, zero AI tells, isolated evaluators, assurance levels L1–L4.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "a11y",
+      "accessibility",
+      "agent-skills",
+      "claude-code",
+      "claude-code-plugin",
+      "design-review",
+      "frontend",
+      "heuristic-evaluation",
+      "playwright",
+      "ui",
+      "ui-design",
+      "usability",
+      "ux",
+      "wcag"
+    ],
+    "language": "JavaScript",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-10-05T03:24:25Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-05T07:00:05.378Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "0158d46fe78580cff2aaecfc61546db35a9e6253",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/chillerno1/kskills",
+  "title": "chillerno1/kskills",
+  "author": "chillerno1",
+  "publishedAt": "2026-10-05T00:26:33.000Z",
+  "stars": 1,
+  "score": 4,
+  "description": "Agent skills: vid (narrated explainer, tutorial and marketing videos) and pstack",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "claude-skills",
+      "playwright"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-05T00:42:57Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-05T07:00:05.378Z",
+  "statut": "nouveau"
+}

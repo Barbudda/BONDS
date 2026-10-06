@@ -1,0 +1,33 @@
+{
+  "id": "aac8f15472f1edf163a6e81a4569deb1d17ab471",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/imsungbin/covi",
+  "title": "imsungbin/covi",
+  "author": "imsungbin",
+  "publishedAt": "2026-10-05T02:16:26.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Understand, explain, demonstrate, and review code changes. Agent skills for Claude Code and Codex, a CLI, narrated review videos, and GitHub Actions and GitLab CI integrations.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "claude-code-plugin",
+      "code-review",
+      "codex",
+      "coding-agents",
+      "developer-tools",
+      "github-actions",
+      "gitlab-ci"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-05T04:26:30Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-05T07:00:05.378Z",
+  "statut": "nouveau"
+}

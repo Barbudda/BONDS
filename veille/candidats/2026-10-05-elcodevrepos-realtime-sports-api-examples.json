@@ -1,0 +1,40 @@
+{
+  "id": "f7abc68a21ffde3ce1bbce7dd9e44d1d8211acb6",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/ElcoDevRepos/realtime-sports-api-examples",
+  "title": "ElcoDevRepos/realtime-sports-api-examples",
+  "author": "ElcoDevRepos",
+  "publishedAt": "2026-10-05T01:59:11.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Runnable examples for the Realtime Sports API: curl, JavaScript, Python, MCP configs (Claude, Cursor, VS Code, Cline, ChatGPT), a Discord score bot and an LED scoreboard.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "discord-bot",
+      "javascript",
+      "led-matrix",
+      "live-scores",
+      "mcp",
+      "mcp-server",
+      "mlb-api",
+      "nba-api",
+      "nfl-api",
+      "nhl-api",
+      "python",
+      "soccer-api",
+      "sports-api",
+      "sports-data",
+      "webhooks",
+      "websocket"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-05T02:01:18Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-05T07:00:05.378Z",
+  "statut": "nouveau"
+}

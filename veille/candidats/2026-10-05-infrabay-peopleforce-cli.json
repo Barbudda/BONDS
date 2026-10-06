@@ -1,0 +1,31 @@
+{
+  "id": "a73fbf67d246c822ed69007319371772dc5b81ee",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/infrabay/peopleforce-cli",
+  "title": "infrabay/peopleforce-cli",
+  "author": "infrabay",
+  "publishedAt": "2026-10-05T04:43:47.000Z",
+  "stars": 1,
+  "score": 3,
+  "description": "CLI for the PeopleForce HR API, built for AI agents and humans",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "claude-code",
+      "cli",
+      "golang",
+      "hr",
+      "peopleforce"
+    ],
+    "language": "Go",
+    "license": "MIT",
+    "pushed_at": "2026-10-05T05:06:16Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-05T07:00:05.378Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "2b36dcb297378fffb848973c4182e64bb5e442a3",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/EngMarchG/agent-bridge",
+  "title": "EngMarchG/agent-bridge",
+  "author": "EngMarchG",
+  "publishedAt": "2026-10-05T04:23:44.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "MCP server that lets Claude and Codex steer each other's chats. Read chats, send steers, control Codex goals for agent orchestration natively.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "agent-orchestration",
+      "ai-agents",
+      "claude",
+      "claude-code",
+      "codex",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "mult-agent",
+      "python",
+      "ui-automation",
+      "windows"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-05T04:41:58Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-05T07:00:05.378Z",
+  "statut": "nouveau"
+}

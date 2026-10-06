@@ -1,0 +1,36 @@
+{
+  "id": "ef3e48365dbe36579f7ac14e0a35ee8ce77aa6cd",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/LucasYanzy/DAshi",
+  "title": "LucasYanzy/DAshi",
+  "author": "LucasYanzy",
+  "publishedAt": "2026-10-05T05:17:53.000Z",
+  "stars": 1,
+  "score": 3,
+  "description": "大师 DAshi — 确定性排盘引擎 + 按需加载古籍知识库的中国命理 Claude Skills：八字/紫微斗数/六爻/梅花/奇门/大六壬等 11 体系，零依赖 Python",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "bazi",
+      "chinese-astrology",
+      "chinese-calendar",
+      "claude-code",
+      "claude-skills",
+      "divination",
+      "fortune-telling",
+      "iching",
+      "llm",
+      "python",
+      "qimen",
+      "ziwei"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-05T05:22:37Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-05T07:00:05.378Z",
+  "statut": "nouveau"
+}

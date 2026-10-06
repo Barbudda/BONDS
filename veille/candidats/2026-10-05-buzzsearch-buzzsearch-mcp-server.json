@@ -1,0 +1,39 @@
+{
+  "id": "b4f242c293888eeda4d494fcbbdd3cf20e7ae885",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/buzzsearch/buzzsearch-mcp-server",
+  "title": "buzzsearch/buzzsearch-mcp-server",
+  "author": "buzzsearch",
+  "publishedAt": "2026-10-05T03:39:13.000Z",
+  "stars": 1,
+  "score": 3,
+  "description": "MCP server for social listening: search Reddit, TikTok, YouTube, and Facebook comments for customer quotes, pain points, and ad hooks",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ad-copy",
+      "ai-agents",
+      "audience-research",
+      "claude",
+      "copywriting",
+      "cursor",
+      "customer-research",
+      "market-research",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "reddit",
+      "social-listening",
+      "tiktok",
+      "youtube-comments"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-05T03:40:56Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-05T07:00:05.378Z",
+  "statut": "nouveau"
+}

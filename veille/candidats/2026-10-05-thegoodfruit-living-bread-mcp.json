@@ -1,0 +1,32 @@
+{
+  "id": "e108088c65ebf605e7a45170391ce3ad8ed32014",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/thegoodfruit/living-bread-mcp",
+  "title": "thegoodfruit/living-bread-mcp",
+  "author": "thegoodfruit",
+  "publishedAt": "2026-10-05T01:08:05.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Remote MCP server for The Living Bread: Scripture from a stored text, verses for a need, real churches and gatherings, and the prayers real people prayed over you. mcp.living-bread.org",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "bible",
+      "christian",
+      "church",
+      "cloudflare-workers",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "prayer"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-05T03:21:00Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-05T07:00:05.378Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "7507663824def17819f81d7bf645e208d1e23654",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/djfksjd/lupus",
+  "title": "djfksjd/lupus",
+  "author": "djfksjd",
+  "publishedAt": "2026-10-05T05:02:53.000Z",
+  "stars": 0,
+  "score": 1,
+  "description": "Local supervisor that makes Claude Code and Codex CLI finish verifiable work: evidence-only completion, frozen tests, budgets, crash recovery and Claude<->Codex handoff",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "agent-orchestration",
+      "ai-agents",
+      "claude-code",
+      "codex",
+      "developer-tools",
+      "knowledge-graph",
+      "python",
+      "supervisor"
+    ],
+    "language": "Python",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-10-05T05:47:00Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-05T07:00:05.378Z",
+  "statut": "nouveau"
+}

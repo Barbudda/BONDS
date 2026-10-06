@@ -1,0 +1,38 @@
+{
+  "id": "635eb85a4d5a198f590dcab7ee4fc14f325e7c65",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/anjijava16/jev-multiagent-retail",
+  "title": "anjijava16/jev-multiagent-retail",
+  "author": "anjijava16",
+  "publishedAt": "2026-10-05T01:26:23.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "A retail multi-agent system where TypeSafe's Jev acts as the System One decision layer inside a LangGraph orchestrator it will multiple agents using A2A Servers, Google ADK, Langgraph, Claude Agent sdk and Microsoft agent sdk",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent",
+      "agent-framework",
+      "agent-memory",
+      "agent-orchestration",
+      "agent-skill",
+      "agent-skills",
+      "agentic",
+      "agentic-ai",
+      "agentic-workflow",
+      "agents",
+      "jev",
+      "jev-ai",
+      "jev-api",
+      "jev-model"
+    ],
+    "language": "Python",
+    "license": null,
+    "pushed_at": "2026-10-05T04:33:57Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-05T07:00:05.378Z",
+  "statut": "nouveau"
+}

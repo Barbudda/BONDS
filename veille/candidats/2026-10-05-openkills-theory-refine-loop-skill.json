@@ -1,0 +1,30 @@
+{
+  "id": "452e3e67b1ea6c40c06cc38422ee7e4dbec6f64d",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/openkills/theory-refine-loop-skill",
+  "title": "openkills/theory-refine-loop-skill",
+  "author": "openkills",
+  "publishedAt": "2026-10-05T01:55:44.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent skill: review-fix-recheck loop with math-proof-reviewer until the theory passes, with a detailed failure report if it cannot hold",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "deepseek-harness",
+      "math-proof-reviewer",
+      "opencode",
+      "zcode",
+      "zcode-skill"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-10-05T01:56:01Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-05T07:00:05.378Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "e050490f0caba7d4a36311f7b898e60c97b47264",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/hwl668/Agentcheckpoint",
+  "title": "hwl668/Agentcheckpoint",
+  "author": "hwl668",
+  "publishedAt": "2026-10-05T03:02:02.000Z",
+  "stars": 2,
+  "score": 2,
+  "description": "Verifiable, restorable execution checkpoints for coding agents. agentck freezes git state + test evidence + agent claims separately, detects drift and stale results, and hands off safely across Claude / Codex / GLM.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "ai-agents",
+      "checkpoint",
+      "claude-code",
+      "cli",
+      "codex",
+      "developer-tools",
+      "git",
+      "glm",
+      "handoff",
+      "llm",
+      "python",
+      "verification"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-05T05:23:32Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-05T07:00:05.378Z",
+  "statut": "nouveau"
+}

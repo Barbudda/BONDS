@@ -1,0 +1,33 @@
+{
+  "id": "8267e5b896756317b1a72fea1c25f9bdb69d902f",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Kkirbyc/Canvas-Assistant",
+  "title": "Kkirbyc/Canvas-Assistant",
+  "author": "Kkirbyc",
+  "publishedAt": "2026-10-05T06:26:45.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Canvas 小助手：面向 Windows 的通用 AI 学习技能，整理 Canvas 课程资料并生成带原图的离线 HTML 复习手册。",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "canvas-lms",
+      "claude-code",
+      "codex",
+      "offline-html",
+      "openclaw",
+      "playwright",
+      "study-assistant",
+      "windows"
+    ],
+    "language": "HTML",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-10-05T06:55:58Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-05T07:00:05.378Z",
+  "statut": "nouveau"
+}

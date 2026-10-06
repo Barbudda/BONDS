@@ -1,0 +1,39 @@
+{
+  "id": "efa68b23a1ba9d3833f19745430ae43a273abc1c",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/sparewise/sparewise",
+  "title": "sparewise/sparewise",
+  "author": "sparewise",
+  "publishedAt": "2026-10-05T02:17:00.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "See why your Windows drive is full and free space safely: developer and AI tool caches, local AI models, Docker and WSL disks. Undo for everything, no telemetry, MCP server for AI assistants.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "cache",
+      "cli",
+      "developer-tools",
+      "disk-cleanup",
+      "disk-space",
+      "docker",
+      "huggingface",
+      "mcp",
+      "mcp-server",
+      "npm",
+      "ollama",
+      "storage",
+      "windows",
+      "wsl"
+    ],
+    "language": null,
+    "license": "NOASSERTION",
+    "pushed_at": "2026-10-05T03:10:04Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-05T07:00:05.378Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "f852e5a6a5b45dc4e239cf58e3bcd699fc16c024",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/f4de01/topcap",
+  "title": "f4de01/topcap",
+  "author": "f4de01",
+  "publishedAt": "2026-10-05T04:21:38.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "把抖音、B站视频批量转成完整文案的 Markdown，归档进 Obsidian。本地 SenseVoice 语音识别，agent skill + CLI。Douyin/Bilibili video → full transcript Markdown → Obsidian.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "asr",
+      "bilibili",
+      "claude-code",
+      "douyin",
+      "markdown",
+      "obsidian",
+      "sensevoice",
+      "sherpa-onnx",
+      "speech-to-text",
+      "tikhub",
+      "transcription"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-05T05:44:26Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-05T07:00:05.378Z",
+  "statut": "nouveau"
+}

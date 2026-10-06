@@ -1,0 +1,26 @@
+{
+  "id": "deebec1488e0656e12d6ff0326a75b2d44f67dc8",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/cloudcrane-dev/cloudcrane-mcp",
+  "title": "CloudCrane workspace (ai.cloudcrane/workspace)",
+  "author": "ai.cloudcrane",
+  "publishedAt": "2026-10-04T16:43:57.990Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Read and build a CloudCrane workspace: datasets, field contracts, review queue, receipts, runs.",
+  "raw": {
+    "name": "ai.cloudcrane/workspace",
+    "version": "1.0.0",
+    "repository": "https://github.com/cloudcrane-dev/cloudcrane-mcp",
+    "websiteUrl": "https://cloudcrane.ai/docs/build-mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-04T16:43:57.990952Z"
+  },
+  "collecteLe": "2026-10-05T07:00:05.378Z",
+  "statut": "nouveau"
+}

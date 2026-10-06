@@ -1,0 +1,26 @@
+{
+  "id": "003be6dd9906b8009960537ffa598a6cfee717cf",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://askatria.ai/api",
+  "title": "Atria (ai.askatria/atria)",
+  "author": "ai.askatria",
+  "publishedAt": "2026-10-04T15:01:54.367Z",
+  "stars": 0,
+  "score": 2,
+  "description": "US site diligence for agents: parcels, power, flood, zoning rules and more, each with its source.",
+  "raw": {
+    "name": "ai.askatria/atria",
+    "version": "1.2.0",
+    "repository": null,
+    "websiteUrl": "https://askatria.ai/api",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-04T15:01:54.367203Z"
+  },
+  "collecteLe": "2026-10-05T07:00:05.378Z",
+  "statut": "nouveau"
+}

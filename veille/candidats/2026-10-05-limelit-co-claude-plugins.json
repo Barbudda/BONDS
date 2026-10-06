@@ -1,0 +1,33 @@
+{
+  "id": "3f0cc060bbecc8a4ade1bbea35c66aacee198e57",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/limelit-co/claude-plugins",
+  "title": "limelit-co/claude-plugins",
+  "author": "limelit-co",
+  "publishedAt": "2026-10-05T03:59:18.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Limelit skills and plugins for Claude: free AI crawler and llms.txt audits, plus Limelit Cloud and Limelit Open connected to Claude (GEO / AEO).",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "aeo",
+      "ai-search",
+      "claude-code-plugin",
+      "claude-code-skill",
+      "claude-plugins",
+      "claude-skills",
+      "geo",
+      "llms-txt",
+      "mcp"
+    ],
+    "language": null,
+    "license": "Apache-2.0",
+    "pushed_at": "2026-10-05T03:59:21Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-05T07:00:05.378Z",
+  "statut": "nouveau"
+}

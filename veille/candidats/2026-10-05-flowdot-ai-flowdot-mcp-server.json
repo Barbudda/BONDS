@@ -1,0 +1,29 @@
+{
+  "id": "2f70c649555d10480b388d50032fec5f109cf641",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/flowdot-llc/mcp-server",
+  "title": "FlowDot (ai.flowdot/mcp-server)",
+  "author": "ai.flowdot",
+  "publishedAt": "2026-10-04T20:11:47.164Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Build and run AI workflows, apps, toolkits and knowledge bases on FlowDot from any MCP client.",
+  "raw": {
+    "name": "ai.flowdot/mcp-server",
+    "version": "1.3.21",
+    "repository": "https://github.com/flowdot-llc/mcp-server",
+    "websiteUrl": "https://flowdot.ai/mcp",
+    "remotes": [],
+    "packages": [
+      {
+        "registryType": "npm",
+        "identifier": "@flowdot.ai/mcp-server"
+      }
+    ],
+    "status": "active",
+    "updatedAt": "2026-10-04T20:11:47.164915Z"
+  },
+  "collecteLe": "2026-10-05T07:00:05.378Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "f232d3193e9ee72f69f2678762f3ad635e3ad9dc",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/mike7418/Adobe_Premiere_Pro_MCP",
+  "title": "mike7418/Adobe_Premiere_Pro_MCP",
+  "author": "mike7418",
+  "publishedAt": "2026-10-05T04:38:21.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "283 Premiere tools behind search_tools / invoke_tool, 13 context resources, and 10 guided prompts for Codex, Claude Code, Claude Desktop, and other MCP clients. CEP is the supported production bridge; UXP remains experimental.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai",
+      "ai-agent",
+      "chatgpt",
+      "fastapi",
+      "llm-agents",
+      "llms",
+      "mcp",
+      "mcp-client",
+      "mcp-server",
+      "python",
+      "rag",
+      "typescript"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-05T04:40:14Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-05T07:00:05.378Z",
+  "statut": "nouveau"
+}

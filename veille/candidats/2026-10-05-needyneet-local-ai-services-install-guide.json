@@ -1,0 +1,33 @@
+{
+  "id": "15138417fef79d502fb9733a3cf84e1ce1e7f79a",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/NeedyNeet/local-ai-services-install-guide",
+  "title": "NeedyNeet/local-ai-services-install-guide",
+  "author": "NeedyNeet",
+  "publishedAt": "2026-10-05T02:53:29.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "在 Windows 上安装并接入四套本地 AI 能力服务：Everything 文件检索、WizTree 磁盘分析、Beyond Compare 比较/同步（三套标准 MCP 服务器），以及 browser-skill 浏览器自动化。含前置条件、宿主无关配置、实测排错与踩坑记录。",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "beyond-compare",
+      "browser-automation",
+      "deepseek-harness",
+      "everything",
+      "install-guide",
+      "mcp",
+      "mcp-server",
+      "windows",
+      "wiztree"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-10-05T02:53:37Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-05T07:00:05.378Z",
+  "statut": "nouveau"
+}

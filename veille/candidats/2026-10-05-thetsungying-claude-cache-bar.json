@@ -1,0 +1,29 @@
+{
+  "id": "1006885b1e46a1bc39918db90526d515efd7c9f6",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/TheTsungYing/claude-cache-bar",
+  "title": "TheTsungYing/claude-cache-bar",
+  "author": "TheTsungYing",
+  "publishedAt": "2026-10-05T05:42:56.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Claude Code mod showing prompt cache TTL, hit rate and cache breaks, with keep-warm. 顯示 Claude Code 快取倒數、命中率與失效提醒。",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "anthropic",
+      "claude",
+      "claude-code",
+      "claude-code-plugin",
+      "prompt-caching"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-05T06:39:03Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-05T07:00:05.378Z",
+  "statut": "nouveau"
+}

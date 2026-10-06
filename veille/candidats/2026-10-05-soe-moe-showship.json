@@ -1,0 +1,34 @@
+{
+  "id": "a28b70670f5052314fbe7229c45007bcfd224e50",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Soe-Moe/showship",
+  "title": "Soe-Moe/showship",
+  "author": "Soe-Moe",
+  "publishedAt": "2026-10-05T06:27:44.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Showship — show what you shipped. Turns GitHub activity plus Jira, Linear, Asana, ClickUp & Lark tasks into a plain-language progress deck (PPTX) for your boss or client to understand weekly, sprint or monthly. Agent skill for ClaudeCode, Codex & Antigravity.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "antigravity",
+      "claude-code",
+      "codex",
+      "jira",
+      "pptx",
+      "progress-report",
+      "showship",
+      "sprint-report",
+      "weekly-report"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-05T06:27:57Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-05T07:00:05.378Z",
+  "statut": "nouveau"
+}

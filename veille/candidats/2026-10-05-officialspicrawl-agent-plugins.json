@@ -1,0 +1,31 @@
+{
+  "id": "45fba375541ef48f65777e4279fdecc18ecbae12",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/OfficialSpicrawl/agent-plugins",
+  "title": "OfficialSpicrawl/agent-plugins",
+  "author": "OfficialSpicrawl",
+  "publishedAt": "2026-10-05T06:45:48.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Spicrawl plugins for AI coding agents: Claude Code, Codex, Cursor, Gemini CLI, OpenCode, Copilot CLI, Factory Droid, Devin",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code-plugin",
+      "gemini-cli-extension",
+      "mcp",
+      "mcp-server",
+      "opencode-plugin",
+      "web-scraping"
+    ],
+    "language": "JavaScript",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-10-05T06:49:56Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-05T07:00:05.378Z",
+  "statut": "nouveau"
+}

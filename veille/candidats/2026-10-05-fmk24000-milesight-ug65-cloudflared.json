@@ -1,0 +1,33 @@
+{
+  "id": "f25221d21848128463c20d48df7afbaca5a94ea2",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/fmk24000/milesight-ug65-cloudflared",
+  "title": "fmk24000/milesight-ug65-cloudflared",
+  "author": "fmk24000",
+  "publishedAt": "2026-10-05T06:32:41.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent skills: deploy Cloudflare Tunnel on a Milesight UG65/UG56/UG67 LoRaWAN gateway, and turn a sub gateway into a Gateway Fleet agent - admin account only, no root password.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "cloudflare-tunnel",
+      "cloudflared",
+      "lorawan",
+      "milesight",
+      "openwrt",
+      "ug56",
+      "ug65",
+      "ug67"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-05T06:34:55Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-05T07:00:05.378Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "9b16fa5eaa5a65f5186ca494bf344864ad6a24b0",
+  "source": "npm",
+  "kind": "skill",
+  "url": "https://www.npmjs.com/package/mosaic-headless",
+  "title": "mosaic-headless",
+  "author": "GitHub Actions",
+  "publishedAt": "2026-10-05T02:33:57.068Z",
+  "stars": 0,
+  "score": 4,
+  "description": "AI-agent skill: build Mosaic Pro (Nextend) WordPress sites by writing the underlying data model directly - 23 custom tables, no visual editor, no DOM. Every node type, style property and node property swept against a live install and asserted on the deliv",
+  "raw": {
+    "version": "1.29.2",
+    "repository": "https://github.com/Moksa1123/mosaic-headless",
+    "homepage": "https://github.com/Moksa1123/mosaic-headless#readme",
+    "license": "MIT",
+    "keywords": [
+      "wordpress",
+      "mosaic",
+      "mosaic-pro",
+      "nextend",
+      "page-builder",
+      "claude-code",
+      "agent-skill",
+      "ai-agent",
+      "headless",
+      "woocommerce",
+      "wp-cli"
+    ],
+    "downloadsWeekly": 660,
+    "keyword": "agent-skill"
+  },
+  "collecteLe": "2026-10-05T07:00:05.378Z",
+  "statut": "nouveau"
+}

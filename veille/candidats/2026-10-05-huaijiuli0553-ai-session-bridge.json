@@ -1,0 +1,31 @@
+{
+  "id": "4374edbf4f36bcedfe9c1dd2fa2d7d202688e571",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/huaijiuli0553/ai-session-bridge",
+  "title": "huaijiuli0553/ai-session-bridge",
+  "author": "huaijiuli0553",
+  "publishedAt": "2026-10-05T06:58:34.000Z",
+  "stars": 0,
+  "score": 1,
+  "description": "AI 编码助手会话互通工具：把 Claude Code 的本地对话历史同步进 DeepSeek Harness（后续规划 Codex 三向互通）",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "ai-cli",
+      "claude-code",
+      "conversation-history",
+      "deepseek",
+      "python",
+      "session-migration",
+      "zstd"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-05T06:58:41Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-05T07:00:05.378Z",
+  "statut": "nouveau"
+}

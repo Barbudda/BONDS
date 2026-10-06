@@ -1,0 +1,26 @@
+{
+  "id": "81c8276f5a8b634e4ed868e4280519eb0f1f1366",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://auteng.ai/",
+  "title": "AutEng Docs — Agent Document Workspace & Publishing (ai.auteng/docs)",
+  "author": "ai.auteng",
+  "publishedAt": "2026-10-04T19:01:30.935Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Agent document workspace with wallet auth. Create, update and share markdown docs. By AutEng.ai",
+  "raw": {
+    "name": "ai.auteng/docs",
+    "version": "1.2.1",
+    "repository": null,
+    "websiteUrl": "https://auteng.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-04T19:01:30.935975Z"
+  },
+  "collecteLe": "2026-10-05T07:00:05.378Z",
+  "statut": "nouveau"
+}

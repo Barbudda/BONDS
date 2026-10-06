@@ -1,0 +1,32 @@
+{
+  "id": "519455feadb71a2ebe1318c0ecff7c44d87d679e",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/DanielAndrews43/saas-rfp-agent",
+  "title": "DanielAndrews43/saas-rfp-agent",
+  "author": "DanielAndrews43",
+  "publishedAt": "2026-10-05T02:51:32.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Connect AI agents to SaaS RFP: remote MCP server, Claude Code plugin, Gemini extension, Agent Skill",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code-plugin",
+      "gemini-cli-extension",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "procurement",
+      "saas"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-10-05T02:52:03Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-05T07:00:05.378Z",
+  "statut": "nouveau"
+}

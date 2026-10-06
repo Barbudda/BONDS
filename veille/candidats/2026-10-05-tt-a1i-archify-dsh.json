@@ -1,0 +1,28 @@
+{
+  "id": "1b47e620be1e2602fdba6fa2e681d74936f2bc12",
+  "source": "npm",
+  "kind": "skill",
+  "url": "https://www.npmjs.com/package/@tt-a1i/archify-dsh",
+  "title": "@tt-a1i/archify-dsh",
+  "author": "tt-a1i",
+  "publishedAt": "2026-10-04T17:10:03.047Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Opt-in DeepSeek Harness Skill-only bundle for the Archify architecture-diagram skill.",
+  "raw": {
+    "version": "1.0.0",
+    "repository": "https://github.com/tt-a1i/archify",
+    "homepage": "https://github.com/tt-a1i/archify/tree/main/integrations/deepseek-harness",
+    "license": "MIT",
+    "keywords": [
+      "dsh-plugin",
+      "deepseek-harness",
+      "agent-skill",
+      "architecture-diagram"
+    ],
+    "downloadsWeekly": 6247,
+    "keyword": "agent-skill"
+  },
+  "collecteLe": "2026-10-05T07:00:05.378Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "0eb0d29a2506d8742c4d700dc018c05c18831d99",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/basitalisandhu/ways-of-working-skills",
+  "title": "basitalisandhu/ways-of-working-skills",
+  "author": "basitalisandhu",
+  "publishedAt": "2026-10-05T04:46:05.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Claude Code skills for ways of working, from files already on disk: change requests from a Terraform plan or PR export, an action ledger across meeting notes, a security exception register, RFC lifecycle lint, a decision log, weekly status notes, a private 1:1 ledger, focus time from a calendar export, a risk register refresh. Offline.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "calendar",
+      "change-management",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-skills",
+      "decision-log",
+      "engineering-management",
+      "hacktoberfest",
+      "meeting-notes",
+      "one-on-ones",
+      "productivity",
+      "python",
+      "rfc",
+      "risk-register",
+      "security-exceptions",
+      "status-reports",
+      "terraform",
+      "ways-of-working"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-05T04:47:06Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-05T07:00:05.378Z",
+  "statut": "nouveau"
+}

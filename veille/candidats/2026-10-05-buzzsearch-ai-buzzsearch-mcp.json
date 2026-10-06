@@ -1,0 +1,26 @@
+{
+  "id": "2c2cd524cbd5ad9252684b3d8b8e2c0b22aa6c5a",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://buzzsearch.ai/mcp",
+  "title": "BuzzSearch (ai.buzzsearch/mcp)",
+  "author": "ai.buzzsearch",
+  "publishedAt": "2026-10-05T03:08:07.499Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Search Reddit, TikTok, YouTube, and Facebook comments for exact customer quotes for ad copy.",
+  "raw": {
+    "name": "ai.buzzsearch/mcp",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://buzzsearch.ai/mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-05T03:08:07.499846Z"
+  },
+  "collecteLe": "2026-10-05T07:00:05.378Z",
+  "statut": "nouveau"
+}

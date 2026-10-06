@@ -1,0 +1,36 @@
+{
+  "id": "d6c2ec5a3cc89c4291a5ffdbffaee8e2ea07083d",
+  "source": "npm",
+  "kind": "skill",
+  "url": "https://www.npmjs.com/package/crewly",
+  "title": "crewly",
+  "author": "GitHub Actions",
+  "publishedAt": "2026-10-05T06:10:05.364Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Multi-agent orchestration platform for AI coding teams — coordinates Claude Code, Gemini CLI, and Codex agents with a real-time web dashboard",
+  "raw": {
+    "version": "1.20.226",
+    "repository": "https://github.com/stevehuang0115/crewly",
+    "homepage": "https://github.com/stevehuang0115/crewly#readme",
+    "license": "MIT",
+    "keywords": [
+      "ai-agents",
+      "multi-agent",
+      "claude-code",
+      "gemini-cli",
+      "codex",
+      "orchestration",
+      "developer-tools",
+      "team-coordination",
+      "real-time-dashboard",
+      "pty",
+      "automation",
+      "mcp"
+    ],
+    "downloadsWeekly": 13324,
+    "keyword": "claude-code"
+  },
+  "collecteLe": "2026-10-05T07:00:05.378Z",
+  "statut": "nouveau"
+}

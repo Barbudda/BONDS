@@ -1,0 +1,30 @@
+{
+  "id": "b38347021aaefe1dad80842aa55a72858b0eff97",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/krajgh/plumbline",
+  "title": "krajgh/plumbline",
+  "author": "krajgh",
+  "publishedAt": "2026-10-05T04:22:02.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "A typed, adversarial build pipeline for Claude Code, defined as data: separate agents plan, test, build, verify and review, with hooks that enforce their limits and gates that measure.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "ai-agents",
+      "claude-code",
+      "claude-code-plugin",
+      "code-review",
+      "developer-tools",
+      "tdd"
+    ],
+    "language": "Python",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-10-05T05:14:09Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-05T07:00:05.378Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "fd28fef21d9866db90d96f7107b26fe7bf221c0e",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://iceshore.ai/",
+  "title": "IceShore (ai.iceshore/iceshore)",
+  "author": "ai.iceshore",
+  "publishedAt": "2026-10-05T00:23:18.861Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Make your AI better at system maintenance. Prompts your AI to organize use cases behind each system.",
+  "raw": {
+    "name": "ai.iceshore/iceshore",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://iceshore.ai/",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-05T00:23:18.861389Z"
+  },
+  "collecteLe": "2026-10-05T07:00:05.378Z",
+  "statut": "nouveau"
+}

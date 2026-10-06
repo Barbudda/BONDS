@@ -1,0 +1,38 @@
+{
+  "id": "c6e1656603b5f200244501e01cfff2cb62cebfe7",
+  "source": "npm",
+  "kind": "mcp",
+  "url": "https://www.npmjs.com/package/yahoo-finance2",
+  "title": "yahoo-finance2",
+  "author": "GitHub Actions",
+  "publishedAt": "2026-10-04T10:05:52.547Z",
+  "stars": 0,
+  "score": 1,
+  "description": "JS API for Yahoo Finance",
+  "raw": {
+    "version": "4.0.3",
+    "repository": "https://github.com/gadicc/yahoo-finance2",
+    "homepage": "https://github.com/gadicc/yahoo-finance2#readme",
+    "license": "MIT",
+    "keywords": [
+      "yahoo",
+      "finance",
+      "financial",
+      "data",
+      "stock",
+      "price",
+      "quote",
+      "historical",
+      "eod",
+      "end-of-day",
+      "client",
+      "library",
+      "agent-skill",
+      "mcp-server"
+    ],
+    "downloadsWeekly": 522912,
+    "keyword": "mcp-server"
+  },
+  "collecteLe": "2026-10-05T07:00:05.378Z",
+  "statut": "nouveau"
+}

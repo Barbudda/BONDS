@@ -1,0 +1,26 @@
+{
+  "id": "53a2840d45836eba9126e88a2366c75492d3c588",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Yash-Kavaiya/latex-beamer-deck-creator",
+  "title": "Yash-Kavaiya/latex-beamer-deck-creator",
+  "author": "Yash-Kavaiya",
+  "publishedAt": "2026-10-05T06:34:32.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Agent skill: designed LaTeX Beamer decks with the Triad theme.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "claude-code-skill",
+      "claude-skills"
+    ],
+    "language": "TeX",
+    "license": "MIT",
+    "pushed_at": "2026-10-05T06:34:40Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-05T07:00:05.378Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "003faafd94ef223836f7232a386455e5fb7b7c9b",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/ajaxray/pi-htmldoc",
+  "title": "ajaxray/pi-htmldoc",
+  "author": "ajaxray",
+  "publishedAt": "2026-10-05T06:09:55.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Pi package: publish a local HTML or Markdown file to an htmldoc.space share link, sign-in included",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "htmldoc",
+      "pi",
+      "pi-package"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-05T06:10:03Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-05T07:00:05.378Z",
+  "statut": "nouveau"
+}

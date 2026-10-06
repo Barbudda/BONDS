@@ -1,0 +1,26 @@
+{
+  "id": "ed37464600a600ac32bf6332bfbf3f8afe4e512b",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/JoxoAI/joxo",
+  "title": "Joxo (ai.joxo/joxo)",
+  "author": "ai.joxo",
+  "publishedAt": "2026-10-04T11:46:22.349Z",
+  "stars": 0,
+  "score": 2,
+  "description": "One shared project for a team's coding agents: decisions, a task board and handoffs.",
+  "raw": {
+    "name": "ai.joxo/joxo",
+    "version": "0.2.45",
+    "repository": "https://github.com/JoxoAI/joxo",
+    "websiteUrl": "https://joxo.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-04T11:46:22.349445Z"
+  },
+  "collecteLe": "2026-10-05T07:00:05.378Z",
+  "statut": "nouveau"
+}

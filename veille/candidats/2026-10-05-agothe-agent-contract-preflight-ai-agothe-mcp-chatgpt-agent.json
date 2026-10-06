@@ -1,0 +1,26 @@
+{
+  "id": "483488055e7ec3a982bb3a31e52d84a44295b04e",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://registry.modelcontextprotocol.io/v0/servers/ai.agothe.mcp-chatgpt%2Fagent-contract-preflight",
+  "title": "Agothe Agent Contract Preflight (ai.agothe.mcp-chatgpt/agent-contract-preflight)",
+  "author": "ai.agothe.mcp-chatgpt",
+  "publishedAt": "2026-10-05T02:57:09.099Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Deterministic MCP, JSON Schema, and SemVer preflight via Agothe's public MUV scope.",
+  "raw": {
+    "name": "ai.agothe.mcp-chatgpt/agent-contract-preflight",
+    "version": "0.2.0",
+    "repository": null,
+    "websiteUrl": null,
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-05T02:57:09.099626Z"
+  },
+  "collecteLe": "2026-10-05T07:00:05.378Z",
+  "statut": "nouveau"
+}

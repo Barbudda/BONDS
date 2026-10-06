@@ -1,0 +1,30 @@
+{
+  "id": "56f491165e8fd599309640d41a3119102c5677d7",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/MartinOlivero/proof-first",
+  "title": "MartinOlivero/proof-first",
+  "author": "MartinOlivero",
+  "publishedAt": "2026-10-05T03:41:41.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Proof-First Development for Claude Code: never trust the agent's report, only an artifact observable from outside the agent.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "ai-agents",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-skills",
+      "verification",
+      "vibe-coding"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-05T03:41:50Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-05T07:00:05.378Z",
+  "statut": "nouveau"
+}

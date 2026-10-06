@@ -1,0 +1,30 @@
+{
+  "id": "07586400b24c386689e5a42b1dae72cdadab57d6",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/AgentiLoop/skills",
+  "title": "AgentiLoop/skills",
+  "author": "AgentiLoop",
+  "publishedAt": "2026-10-05T01:04:55.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent Skills (SKILL.md) for AI coding agents: QR code images with one HTTP GET, x402 pay-per-call web tools and MCP server at qrcode.pub",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "mcp",
+      "qr-code",
+      "skills",
+      "x402"
+    ],
+    "language": null,
+    "license": "NOASSERTION",
+    "pushed_at": "2026-10-05T01:08:23Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-05T07:00:05.378Z",
+  "statut": "nouveau"
+}

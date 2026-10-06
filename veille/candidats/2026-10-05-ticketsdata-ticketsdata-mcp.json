@@ -1,0 +1,33 @@
+{
+  "id": "e734f3feffcf679753d13d95b1e51e53204d8e32",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/ticketsdata/ticketsdata-mcp",
+  "title": "ticketsdata/ticketsdata-mcp",
+  "author": "ticketsdata",
+  "publishedAt": "2026-10-05T01:11:41.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "MCP server for live ticket listings, prices and fees. Connect Claude, Cursor or any AI assistant to real-time ticket marketplace data.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "api",
+      "claude",
+      "cursor",
+      "event-data",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "ticket-data",
+      "ticketing"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-10-05T01:26:27Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-05T07:00:05.378Z",
+  "statut": "nouveau"
+}

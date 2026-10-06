@@ -1,0 +1,21 @@
+{
+  "id": "30a80a8f0d3815fd21c2ed29ba43213a07ec2cbf",
+  "source": "hn",
+  "kind": "inconnu",
+  "url": "https://cubbycad.com/slicer",
+  "title": "Show HN: A complete web build of OrcaSlicer for 3D printing",
+  "author": "thederf",
+  "publishedAt": "2026-10-04T12:43:17.000Z",
+  "stars": 1,
+  "score": 3,
+  "description": "Using a good deal of Claude, I got OrcaSlicer (and preFlight slicer) engines running in client-side WebAssembly with a full feature set for painting, slicing, assembling, and printing 3d models. The UI is also mobile friendly for slicing on the go. Direct print is supported for many models, though C",
+  "raw": {
+    "objectID": "49953441",
+    "hnUrl": "https://news.ycombinator.com/item?id=49953441",
+    "points": 1,
+    "num_comments": 0,
+    "query": "claude code"
+  },
+  "collecteLe": "2026-10-05T07:00:05.378Z",
+  "statut": "nouveau"
+}

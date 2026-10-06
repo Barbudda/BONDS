@@ -1,0 +1,26 @@
+{
+  "id": "e16a15c228220186605ee2dfcac09de09f75fddf",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://kontato.ai/",
+  "title": "ai.kontato/kontato",
+  "author": "ai.kontato",
+  "publishedAt": "2026-10-04T22:44:41.978Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Give your AI agents a WhatsApp number and a voice: they message you and call you.",
+  "raw": {
+    "name": "ai.kontato/kontato",
+    "version": "1.1.0",
+    "repository": null,
+    "websiteUrl": "https://kontato.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-04T22:44:41.978166Z"
+  },
+  "collecteLe": "2026-10-05T07:00:05.378Z",
+  "statut": "nouveau"
+}

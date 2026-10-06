@@ -1,0 +1,26 @@
+{
+  "id": "910f71ad6efde8a1b3118e7c2784113d2f7c2bfc",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://makememoneynomistakes.ai/",
+  "title": "makememoneynomistakes.ai: ERC-8004 agent scoreboard (ai.makememoneynomistakes/scoreboard)",
+  "author": "ai.makememoneynomistakes",
+  "publishedAt": "2026-10-05T00:19:01.439Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Check before you hire: independent scores and fraud flags for ERC-8004 agents on Base.",
+  "raw": {
+    "name": "ai.makememoneynomistakes/scoreboard",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://makememoneynomistakes.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-05T00:19:01.439222Z"
+  },
+  "collecteLe": "2026-10-05T07:00:05.378Z",
+  "statut": "nouveau"
+}

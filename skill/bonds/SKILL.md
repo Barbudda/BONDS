@@ -47,10 +47,12 @@ Sans argument, demande à Hugo laquelle il veut.
    Le script n'écrit que dans `.claude/`, `.mcp.json` (`.bak` une seule fois), `CLAUDE.md` (bloc
    `<!-- bonds:start -->` … `<!-- bonds:end -->`) et `bonds-lock.json`. Il n'écrase rien sans `--force`
    et ne supprime jamais.
-5. Après l'installation, rappelle que **les serveurs MCP ne sont chargés qu'au prochain démarrage de
+5. Génère l'inventaire commenté : `node "<BONDS>/scripts/inventaire.mjs" "<cwd>"` → `docs/ARSENAL-BONDS.md`,
+   qui explique en français chaque skill, agent et serveur MCP installé. Dis à Hugo qu'il est là.
+6. Après l'installation, rappelle que **les serveurs MCP ne sont chargés qu'au prochain démarrage de
    session**, que les secrets `${VAR}` doivent exister dans l'environnement, et que le `CLAUDE.md` écrit
    n'est relu par Claude Code qu'après `/clear`, `/compact` ou un redémarrage de session.
-6. Si le loadout est `vitrine-premium` : propose une graine de `DESIGN.md` à partir d'un fichier de
+7. Si le loadout est `vitrine-premium` : propose une graine de `DESIGN.md` à partir d'un fichier de
    `.claude/design-md/` (lis l'index, propose 2-3 références proches du ton voulu, demande à Hugo) ; la
    direction se fait ensuite avec `taste-skill` en amont et Impeccable en aval.
 
@@ -64,6 +66,7 @@ message tel quel et propose la correction (`npm run manifest` dans BONDS, autre 
 2. Montre le diff à Hugo. Sur validation : `… --update --force` (écrase les copies modifiées, ajoute les
    nouvelles, actualise le lock). Jamais de suppression : un asset retiré du core reste dans le projet
    tant que Hugo ne l'enlève pas lui-même.
+3. Régénère ensuite l'inventaire : `node "<BONDS>/scripts/inventaire.mjs" "<cwd>"`.
 
 ## audit
 

@@ -1,0 +1,32 @@
+{
+  "id": "419042da67e71315ba4b75115c7bccf9d7bd5857",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/jeon-jihyeon/meltify",
+  "title": "jeon-jihyeon/meltify",
+  "author": "jeon-jihyeon",
+  "publishedAt": "2026-10-05T05:53:43.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Melt files of any format into prompt-ready text where every line cites its source",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "llm",
+      "ocr",
+      "pdf",
+      "prompt",
+      "python",
+      "transcription"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-05T06:45:01Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-05T07:00:05.378Z",
+  "statut": "nouveau"
+}

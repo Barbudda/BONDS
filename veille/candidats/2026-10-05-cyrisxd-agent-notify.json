@@ -1,0 +1,37 @@
+{
+  "id": "e10d679523f06a3677d26de54c09aca6b3d4a893",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/CyrisXD/agent-notify",
+  "title": "CyrisXD/agent-notify",
+  "author": "CyrisXD",
+  "publishedAt": "2026-10-05T01:02:31.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Let Claude, ChatGPT, Grok Bot and any MCP agent email you when something needs your attention. Private, free, one-click deploy to Cloudflare Workers.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent",
+      "agent-skills",
+      "claude",
+      "claude-code",
+      "cloudflare",
+      "cloudflare-workers",
+      "codex",
+      "email",
+      "grok",
+      "grokbot",
+      "mcp",
+      "mcp-server",
+      "openai"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-05T06:34:50Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-05T07:00:05.378Z",
+  "statut": "nouveau"
+}

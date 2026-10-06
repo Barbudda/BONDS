@@ -1,0 +1,31 @@
+{
+  "id": "7eabf56f202a0b910300696f5dd049561689602e",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/runyan-co/loom-context",
+  "title": "runyan-co/loom-context",
+  "author": "runyan-co",
+  "publishedAt": "2026-10-05T00:13:20.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Turn Loom recordings into agent-readable context: aligned transcripts, de-duplicated screenshots, timelines, and structured summaries for Claude Code and Codex.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "claude",
+      "claude-ai",
+      "claude-code",
+      "claude-code-skill",
+      "claude-skills",
+      "context-extraction",
+      "loom"
+    ],
+    "language": "PHP",
+    "license": "AGPL-3.0",
+    "pushed_at": "2026-10-05T03:22:27Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-05T07:00:05.378Z",
+  "statut": "nouveau"
+}

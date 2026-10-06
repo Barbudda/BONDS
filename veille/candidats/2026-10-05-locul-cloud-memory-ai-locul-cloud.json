@@ -1,0 +1,26 @@
+{
+  "id": "f7f3cea2989d8bcb328ece53623ddad43487e819",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://locul.ai/",
+  "title": "Locul Cloud Memory (ai.locul/cloud)",
+  "author": "ai.locul",
+  "publishedAt": "2026-10-04T19:38:25.647Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Recall memories, entity profiles and source notes from your Locul cloud brain in any AI chat.",
+  "raw": {
+    "name": "ai.locul/cloud",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://locul.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-04T19:38:25.647265Z"
+  },
+  "collecteLe": "2026-10-05T07:00:05.378Z",
+  "statut": "nouveau"
+}

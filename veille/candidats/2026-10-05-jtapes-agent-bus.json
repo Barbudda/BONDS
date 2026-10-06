@@ -1,0 +1,28 @@
+{
+  "id": "5e853584bc0edaaa31a5b82a5a65da4c2e400f2e",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/jtapes/agent-bus",
+  "title": "jtapes/agent-bus",
+  "author": "jtapes",
+  "publishedAt": "2026-10-05T05:20:22.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Message bus for AI agents across programs and providers: shared feed, inboxes, background wake-up, schedules, task board, web UI. Claude Code plugin.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "ai-agents",
+      "claude-code",
+      "message-bus",
+      "multi-agent"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-05T05:50:46Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-05T07:00:05.378Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "9cd15c80d3592eb8774859e5090f954411d58dc0",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/techdou/techdou-cli",
+  "title": "techdou/techdou-cli",
+  "author": "techdou",
+  "publishedAt": "2026-10-05T06:21:52.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "TechDou open-source Agent Skill management CLI: discover, install, verify, update and remove skills.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "cli",
+      "nodejs",
+      "skill-manager"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-05T06:28:14Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-05T07:00:05.378Z",
+  "statut": "nouveau"
+}

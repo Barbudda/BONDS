@@ -47,6 +47,12 @@
   Windows toujours entre guillemets. Préférer le Bash tool aux commandes PowerShell.
 - **`npx` uniquement** (pas d'`uvx`, `pipx`, `bun`). Python 3 présent, **stdlib seulement**
   (pas de `pip`).
+- **Serveur de test** : `TaskStop` ne tue pas `next start` sous Windows ; libérer le port en tuant le
+  PID qui l'écoute, après avoir lu sa ligne de commande. Tester sur `127.0.0.1` : le navigateur de
+  Playwright garde l'ancienne page en cache sous `localhost` (retour R54).
+- **`grep -c` sans résultat sort en code 1** et coupe une chaîne `&&` (retour R55).
+- **Rapports d'agents** : un fait signalé « faux » ou « non sourcé » se vérifie à la source avant de
+  toucher aux pages existantes (retour R56).
 
 ## Convention française
 

@@ -1,0 +1,549 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>RushPilot, animation de promotion</title>
+<!--
+  Animation de promotion RushPilot, muette, 1920 x 1080.
+  Tout est piloté par le temps : window.__render(t) pose chaque style à l'instant t (en secondes),
+  sans transition ni animation CSS. C'est ce qui permet à render.mjs de capturer chaque image
+  exactement, et à l'aperçu (ouvrir ce fichier dans un navigateur) de rejouer la même chose.
+  Direction artistique du site (DESIGN.md) : crème, bloc marine arrondi, accent orange,
+  Cabinet Grotesk pour les titres, Onest pour le texte. Photos : uniquement les CC0 du site.
+-->
+<style>
+  @font-face { font-family: "Cabinet"; src: url("../app/fonts/cabinet-grotesk-900.woff2") format("woff2"); font-weight: 900; }
+  @font-face { font-family: "Cabinet"; src: url("../app/fonts/cabinet-grotesk-800.woff2") format("woff2"); font-weight: 800; }
+  @font-face { font-family: "Onest"; src: url("fonts/onest-latin.woff2") format("woff2"); font-weight: 400 700; }
+
+  :root {
+    --cream: #f8f2e8; --navy: #0f172a; --white: #ffffff; --surface-2: #fbf6ee;
+    --ink-2: #475569; --ink-3: #5b6577; --line: rgba(15, 23, 42, 0.09);
+    --accent: #ff7a45; --accent-strong: #e8590c; --accent-text: #b4410e; --accent-soft: #ffe8dc;
+    --ok: #15803d; --ok-soft: #e3f3e8; --warn: #b45309; --warn-soft: #fbefd9;
+    --n-surface: #1e293b; --n-ink-2: #cbd5e1; --n-ink-3: #94a3b8;
+    --shadow: 0 30px 70px -30px rgba(15, 23, 42, 0.45);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { background: #2a2a2a; }
+  body { font-family: "Onest", system-ui, sans-serif; color: var(--navy); -webkit-font-smoothing: antialiased; }
+  body.render { background: var(--cream); overflow: hidden; }
+
+  #stage { position: relative; width: 1920px; height: 1080px; overflow: hidden; background: var(--cream); transform-origin: 0 0; }
+  .abs { position: absolute; }
+  .layer { position: absolute; inset: 0; }
+  [data-o] { will-change: transform, opacity; }
+
+  .display { font-family: "Cabinet", sans-serif; font-weight: 900; letter-spacing: -0.035em; line-height: 0.96; }
+  .eyebrow { font-size: 22px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: var(--accent-text); }
+  .hot { color: var(--accent-strong); }
+  .night .hot { color: var(--accent); }
+
+  /* Révélation des mots : chaque mot glisse dans sa propre fenêtre. */
+  .w { display: inline-block; overflow: hidden; vertical-align: top; padding-bottom: 0.08em; margin-bottom: -0.08em; }
+  .wi { display: inline-block; }
+
+  /* --- Scène 1 : la pile de clips ------------------------------------------------------- */
+  .thumb { position: absolute; width: 248px; height: 140px; border-radius: 18px; overflow: hidden; background: #ccc; box-shadow: var(--shadow); }
+  .thumb .img { position: absolute; inset: -12% -18%; background-size: cover; background-position: center; }
+  .thumb .scrim { position: absolute; inset: 0; background: linear-gradient(to top, rgba(15,23,42,0.55), rgba(15,23,42,0) 55%); }
+  .thumb .name { position: absolute; left: 14px; bottom: 11px; font-size: 15px; font-weight: 600; color: #fff; letter-spacing: 0.02em; }
+  .thumb .dur { position: absolute; right: 12px; top: 10px; font-size: 13px; font-weight: 600; color: #fff; background: rgba(15,23,42,0.55); padding: 3px 8px; border-radius: 999px; font-variant-numeric: tabular-nums; }
+
+  /* --- Scène 2 : les règles des agences ------------------------------------------------- */
+  .rule { position: absolute; width: 500px; height: 236px; background: var(--white); border-radius: 28px; box-shadow: var(--shadow); padding: 34px 36px; border: 1px solid var(--line); }
+  .rule h3 { font-family: "Cabinet"; font-weight: 800; font-size: 38px; letter-spacing: -0.02em; margin-bottom: 22px; }
+  .rule li { list-style: none; font-size: 25px; color: var(--ink-2); padding-left: 30px; position: relative; margin-bottom: 12px; }
+  .rule li::before { content: ""; position: absolute; left: 0; top: 11px; width: 12px; height: 12px; border-radius: 50%; background: var(--accent); }
+
+  /* --- Bloc marine ------------------------------------------------------------------------ */
+  #night { background: var(--navy); color: #f8fafc; }
+  #night .glow { position: absolute; inset: 0; background:
+      radial-gradient(60% 55% at 85% 0%, rgba(255, 122, 69, 0.26), rgba(255, 122, 69, 0) 70%),
+      radial-gradient(45% 45% at 0% 100%, rgba(255, 122, 69, 0.12), rgba(255, 122, 69, 0) 70%); }
+  .grain { position: absolute; inset: 0; pointer-events: none; opacity: 0.06; mix-blend-mode: overlay;
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>"); }
+
+  /* --- Fenêtre de l'application ------------------------------------------------------------ */
+  .win { position: absolute; left: 110px; top: 236px; width: 1700px; height: 768px; background: var(--white); color: var(--navy); border-radius: 28px; overflow: hidden; box-shadow: 0 40px 90px -30px rgba(0,0,0,0.6); }
+  .bar { height: 60px; display: flex; align-items: center; gap: 14px; padding: 0 26px; border-bottom: 1px solid var(--line); background: var(--surface-2); }
+  .bar .file { font-size: 18px; font-weight: 600; }
+  .bar .sep { color: var(--ink-3); font-size: 18px; }
+  .bar .crumb { font-size: 18px; color: var(--ink-3); }
+  .pill { display: inline-flex; align-items: center; gap: 8px; border-radius: 999px; font-weight: 600; }
+  .bar .beta { margin-left: auto; font-size: 14px; padding: 6px 14px; background: var(--accent-soft); color: var(--accent-text); letter-spacing: 0.06em; text-transform: uppercase; }
+
+  .clip { position: absolute; left: 28px; top: 88px; width: 940px; height: 529px; border-radius: 18px; overflow: hidden; background: #9aa; }
+  .clip .img { position: absolute; inset: 0 -16% 0 -16%; background: url("../public/photos/misty-lake-1280.webp") center / cover; }
+  .corner { position: absolute; width: 46px; height: 46px; border-color: rgba(255,255,255,0.95); border-style: solid; border-width: 0; filter: drop-shadow(0 1px 3px rgba(15,23,42,0.55)); }
+  .tc { position: absolute; left: 20px; bottom: 18px; font-size: 17px; font-weight: 600; color: #fff; background: rgba(15,23,42,0.6); padding: 6px 12px; border-radius: 999px; font-variant-numeric: tabular-nums; }
+  .rec { position: absolute; right: 20px; top: 18px; display: flex; align-items: center; gap: 8px; font-size: 15px; font-weight: 700; color: #fff; letter-spacing: 0.1em; }
+  .rec i { width: 12px; height: 12px; border-radius: 50%; background: var(--accent); display: block; }
+  .sweep { position: absolute; top: 0; bottom: 0; width: 3px; background: var(--accent); box-shadow: 0 0 24px 6px rgba(255,122,69,0.55); }
+  .frames { position: absolute; left: 28px; top: 637px; width: 940px; height: 100px; display: flex; gap: 19px; }
+  .frame { position: relative; width: 173px; height: 97px; border-radius: 12px; overflow: hidden; background: url("../public/photos/misty-lake-600.webp") 0% center / 260% auto; outline: 3px solid transparent; outline-offset: -3px; }
+  .frame span { position: absolute; left: 8px; bottom: 6px; font-size: 13px; font-weight: 600; color: #fff; background: rgba(15,23,42,0.55); padding: 2px 7px; border-radius: 999px; }
+
+  .side { position: absolute; left: 1000px; top: 88px; width: 672px; }
+  .label { font-size: 15px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-3); margin-bottom: 10px; display: flex; gap: 12px; align-items: baseline; }
+  .label b { color: var(--accent-text); font-weight: 700; letter-spacing: 0.06em; }
+  .field { border: 1.5px solid var(--line); border-radius: 16px; padding: 16px 18px; font-size: 24px; line-height: 1.35; min-height: 104px; background: var(--white); }
+  .caret { display: inline-block; width: 3px; height: 28px; background: var(--accent); vertical-align: -5px; margin-left: 2px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 9px; height: 196px; align-content: flex-start; }
+  .chip { font-size: 18px; padding: 7px 14px; border-radius: 999px; background: var(--surface-2); border: 1px solid var(--line); color: var(--navy); font-weight: 500; }
+  .chip.top { background: var(--accent-soft); border-color: rgba(232, 89, 12, 0.25); color: var(--accent-text); font-weight: 600; }
+  .chip.top em { font-style: normal; opacity: 0.7; margin-right: 6px; font-variant-numeric: tabular-nums; }
+  .checks { display: grid; gap: 8px; }
+  .check { display: flex; align-items: center; gap: 14px; font-size: 21px; height: 36px; }
+  .check .ico { position: relative; width: 30px; height: 30px; flex: none; }
+  .check .ring { position: absolute; inset: 0; border-radius: 50%; border: 3px solid rgba(15,23,42,0.12); border-top-color: var(--accent); }
+  .check .ok { position: absolute; inset: 0; border-radius: 50%; background: var(--ok); display: grid; place-items: center; }
+  .check .val { margin-left: auto; color: var(--ink-3); font-size: 18px; font-variant-numeric: tabular-nums; }
+  .status { position: absolute; left: 1000px; top: 690px; font-size: 20px; padding: 12px 20px; background: var(--ok-soft); color: var(--ok); }
+
+  /* --- Scène 5 : lot et envoi -------------------------------------------------------------- */
+  .batch { position: absolute; left: 28px; top: 88px; width: 780px; }
+  .row { display: flex; align-items: center; gap: 16px; height: 84px; padding: 0 20px; border-radius: 16px; border: 1px solid var(--line); margin-bottom: 10px; background: var(--white); }
+  .row .mini { width: 92px; height: 52px; border-radius: 9px; background-size: cover; background-position: center; flex: none; }
+  .row .fn { font-size: 20px; font-weight: 600; }
+  .row .meta { font-size: 16px; color: var(--ink-3); }
+  .row .st { margin-left: auto; font-size: 16px; padding: 6px 13px; }
+  .st.ok { background: var(--ok-soft); color: var(--ok); }
+  .st.warn { background: var(--warn-soft); color: var(--warn); }
+  .more { font-size: 18px; color: var(--ink-3); padding: 8px 20px; }
+  .lanes { position: absolute; left: 860px; top: 88px; width: 812px; display: grid; gap: 22px; }
+  .lane { border-radius: 22px; padding: 30px 32px; background: var(--surface-2); border: 1px solid var(--line); }
+  .lane .head { display: flex; align-items: baseline; justify-content: space-between; margin-bottom: 18px; }
+  .lane h4 { font-family: "Cabinet"; font-weight: 800; font-size: 32px; letter-spacing: -0.02em; }
+  .lane .count { font-size: 20px; font-weight: 600; color: var(--ink-2); font-variant-numeric: tabular-nums; }
+  .track { height: 14px; border-radius: 999px; background: rgba(15,23,42,0.08); overflow: hidden; }
+  .fill { height: 100%; width: 100%; border-radius: 999px; background: var(--accent); transform-origin: 0 50%; }
+  .lane .done { margin-top: 14px; font-size: 18px; color: var(--ok); font-weight: 600; display: flex; align-items: center; gap: 8px; }
+
+  /* --- Scène 6 : fin ---------------------------------------------------------------------- */
+  .btn { display: inline-flex; align-items: center; height: 84px; padding: 0 44px; border-radius: 999px; background: var(--accent); color: var(--navy); font-weight: 700; font-size: 26px; letter-spacing: 0.08em; text-transform: uppercase; }
+
+  /* Barre de lecture de l'aperçu (absente du rendu). */
+  #ui { position: fixed; left: 0; right: 0; bottom: 0; display: flex; gap: 12px; align-items: center; padding: 10px 16px; background: #111; color: #ddd; font: 14px system-ui; }
+  #ui input { flex: 1; }
+  body.render #ui { display: none; }
+</style>
+</head>
+<body>
+<div id="stage">
+
+  <!-- Scène 1 -->
+  <div class="abs eyebrow" id="s1-eye" style="left:160px; top:150px">/ After the shoot</div>
+  <h1 class="abs display" id="s1-title" style="left:156px; top:196px; font-size:150px">You shot <span class="hot"><span id="count">120</span>&nbsp;clips.</span></h1>
+  <div class="layer" id="thumbs"></div>
+
+  <!-- Scène 2 -->
+  <h2 class="abs display" id="s2-title" style="left:156px; top:130px; font-size:104px">Each one needs a title, keywords<br />and a <span class="hot">rejection check.</span></h2>
+  <div class="rule" id="r1" style="left:160px; top:430px"><h3>Shutterstock</h3><ul><li>Description in English</li><li>7 to 50 keywords</li></ul></div>
+  <div class="rule" id="r2" style="left:710px; top:430px"><h3>Adobe Stock</h3><ul><li>Up to 49 keywords</li><li>The 10 that matter first</li></ul></div>
+  <div class="rule" id="r3" style="left:1260px; top:430px"><h3>Pond5</h3><ul><li>English title</li><li>40 to 80 characters</li></ul></div>
+  <div class="abs display" id="s2-hours" style="left:156px; top:752px; font-size:84px">At 10 minutes a clip, that is <span class="hot"><span id="hours">20</span>&nbsp;hours.</span></div>
+
+  <!-- Bloc marine (scènes 3 à 5) -->
+  <div class="layer night" id="night">
+    <div class="glow"></div>
+    <div class="grain"></div>
+
+    <!-- Scène 3 : la marque -->
+    <svg id="mark" class="abs" style="left:810px; top:300px" width="300" height="300" viewBox="0 0 24 24" fill="none">
+      <path id="mark-corners" d="M3 8V5a2 2 0 012-2h3M16 3h3a2 2 0 012 2v3M21 16v3a2 2 0 01-2 2h-3M8 21H5a2 2 0 01-2-2v-3" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round" pathLength="100" stroke-dasharray="100" />
+      <circle id="mark-dot" cx="12" cy="12" r="3.5" fill="#ff7a45" />
+    </svg>
+    <div class="abs display" id="s3-name" style="left:0; width:1920px; text-align:center; top:640px; font-size:150px">RushPilot</div>
+    <div class="abs" id="s3-sub" style="left:0; width:1920px; text-align:center; top:810px; font-size:38px; color:var(--n-ink-2)">It writes, checks and uploads your stock footage metadata.</div>
+
+    <!-- Légendes des scènes 4 et 5 -->
+    <div class="abs display" id="c1" style="left:110px; top:96px; font-size:84px">It reads a few frames <span class="hot">of each clip.</span></div>
+    <div class="abs display" id="c2" style="left:110px; top:96px; font-size:84px">Then writes the title <span class="hot">and the keywords.</span></div>
+    <div class="abs display" id="c3" style="left:110px; top:96px; font-size:84px">Checks the usual <span class="hot">rejection reasons.</span></div>
+    <div class="abs display" id="c4" style="left:110px; top:96px; font-size:84px">And uploads <span class="hot">to each agency.</span></div>
+
+    <!-- Scène 4 : la fenêtre de l'application -->
+    <div class="win" id="win">
+      <div class="bar">
+        <svg width="30" height="30" viewBox="0 0 24 24" fill="none"><path d="M3 8V5a2 2 0 012-2h3M16 3h3a2 2 0 012 2v3M21 16v3a2 2 0 01-2 2h-3M8 21H5a2 2 0 01-2-2v-3" stroke="#0f172a" stroke-width="2" stroke-linecap="round" /><circle cx="12" cy="12" r="3.5" fill="#ff7a45" /></svg>
+        <span class="file">DJI_0412.MP4</span><span class="sep">/</span><span class="crumb">4K · 25 fps · 12.0 s</span>
+        <span class="pill beta">Private beta</span>
+      </div>
+      <div class="clip" id="clip">
+        <div class="img" id="clip-img"></div>
+        <div class="corner" style="left:22px; top:22px; border-left-width:4px; border-top-width:4px; border-top-left-radius:14px"></div>
+        <div class="corner" style="right:22px; top:22px; border-right-width:4px; border-top-width:4px; border-top-right-radius:14px"></div>
+        <div class="corner" style="left:22px; bottom:22px; border-left-width:4px; border-bottom-width:4px; border-bottom-left-radius:14px"></div>
+        <div class="corner" style="right:22px; bottom:22px; border-right-width:4px; border-bottom-width:4px; border-bottom-right-radius:14px"></div>
+        <div class="sweep" id="sweep"></div>
+        <div class="tc" id="tc">00:00 / 00:12</div>
+      </div>
+      <div class="frames" id="frames"></div>
+      <div class="side">
+        <div class="label">Title</div>
+        <div class="field" id="title-field"><span id="title-text"></span><span class="caret" id="caret"></span></div>
+        <div class="label" style="margin-top:22px">Keywords <b id="kw-count">18</b> <b>· most relevant first</b></div>
+        <div class="chips" id="chips"></div>
+        <div class="label" style="margin-top:8px">Checks</div>
+        <div class="checks" id="checks"></div>
+      </div>
+      <div class="pill status" id="status">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /></svg>
+        Ready for Shutterstock, Adobe Stock and Pond5
+      </div>
+    </div>
+
+    <!-- Scène 5 : lot et envoi -->
+    <div class="win" id="win2" style="height:700px">
+      <div class="bar">
+        <svg width="30" height="30" viewBox="0 0 24 24" fill="none"><path d="M3 8V5a2 2 0 012-2h3M16 3h3a2 2 0 012 2v3M21 16v3a2 2 0 01-2 2h-3M8 21H5a2 2 0 01-2-2v-3" stroke="#0f172a" stroke-width="2" stroke-linecap="round" /><circle cx="12" cy="12" r="3.5" fill="#ff7a45" /></svg>
+        <span class="file">Batch</span><span class="sep">/</span><span class="crumb">120 clips · 1 flagged before upload</span>
+        <span class="pill beta">Private beta</span>
+      </div>
+      <div class="batch" id="batch"></div>
+      <div class="lanes" id="lanes"></div>
+    </div>
+  </div>
+
+  <!-- Scène 6 : fin -->
+  <div class="layer" id="end">
+    <svg class="abs" id="end-mark" style="left:160px; top:196px" width="84" height="84" viewBox="0 0 24 24" fill="none"><path d="M3 8V5a2 2 0 012-2h3M16 3h3a2 2 0 012 2v3M21 16v3a2 2 0 01-2 2h-3M8 21H5a2 2 0 01-2-2v-3" stroke="#0f172a" stroke-width="2" stroke-linecap="round" /><circle cx="12" cy="12" r="3.5" fill="#ff7a45" /></svg>
+    <div class="abs display" id="end-brand" style="left:262px; top:212px; font-size:56px; letter-spacing:-0.02em">RushPilot</div>
+    <h2 class="abs display" id="end-title" style="left:156px; top:356px; font-size:118px">Keywords, checks and uploads<br /><span class="hot">for stock video.</span></h2>
+    <div class="abs" id="end-sub" style="left:160px; top:632px; font-size:36px; color:var(--ink-2)">A desktop app for Shutterstock, Adobe Stock and Pond5 contributors.</div>
+    <div class="abs" id="end-cta" style="left:160px; top:752px; display:flex; align-items:center; gap:40px">
+      <span class="btn">Join the waitlist</span>
+      <span class="display" style="font-size:52px; font-weight:800; letter-spacing:-0.02em">rush-pilot.com</span>
+      <span class="pill" style="font-size:20px; padding:10px 18px; background:var(--accent-soft); color:var(--accent-text); letter-spacing:0.08em; text-transform:uppercase">Private beta</span>
+    </div>
+  </div>
+</div>
+
+<div id="ui"><button id="play">Pause</button><input id="scrub" type="range" min="0" max="33" step="0.01" value="0" /><span id="clock">0.00 s</span></div>
+
+<script>
+/* ---------- Outils de temps ---------------------------------------------------------------- */
+const DURATION = 33;
+
+// Courbes de Bézier cubiques résolues par Newton puis dichotomie (même résultat que CSS).
+function bezier(x1, y1, x2, y2) {
+  const ax = 3 * x1 - 3 * x2 + 1, bx = 3 * x2 - 6 * x1, cx = 3 * x1;
+  const ay = 3 * y1 - 3 * y2 + 1, by = 3 * y2 - 6 * y1, cy = 3 * y1;
+  const sx = (t) => ((ax * t + bx) * t + cx) * t;
+  const sy = (t) => ((ay * t + by) * t + cy) * t;
+  const dx = (t) => (3 * ax * t + 2 * bx) * t + cx;
+  return (x) => {
+    if (x <= 0) return 0;
+    if (x >= 1) return 1;
+    let t = x;
+    for (let i = 0; i < 8; i++) { const e = sx(t) - x; const d = dx(t); if (Math.abs(e) < 1e-6) return sy(t); if (Math.abs(d) < 1e-6) break; t -= e / d; }
+    let lo = 0, hi = 1; t = x;
+    while (hi - lo > 1e-6) { const v = sx(t); if (v < x) lo = t; else hi = t; t = (lo + hi) / 2; }
+    return sy(t);
+  };
+}
+// Courbes imposées par la charte d'animation : entrée franche, déplacement à l'écran, linéaire.
+const OUT = bezier(0.23, 1, 0.32, 1);
+const INOUT = bezier(0.77, 0, 0.175, 1);
+const LIN = (x) => Math.min(1, Math.max(0, x));
+
+const clamp = (v, a, b) => Math.min(b, Math.max(a, v));
+const lerp = (a, b, k) => a + (b - a) * k;
+/** Avancement de 0 à 1 d'un mouvement qui commence à `start` et dure `dur`. */
+const p = (t, start, dur, ease = OUT) => ease(clamp((t - start) / dur, 0, 1));
+const $ = (id) => document.getElementById(id);
+
+/** Pose opacité et transformation ; masque l'élément quand il est invisible (moins de travail). */
+function S(el, { o = 1, x = 0, y = 0, s = 1, r = 0 } = {}) {
+  el.style.opacity = o.toFixed(4);
+  el.style.visibility = o <= 0.001 ? "hidden" : "visible";
+  el.style.transform = `translate3d(${x.toFixed(2)}px, ${y.toFixed(2)}px, 0) scale(${s.toFixed(4)}) rotate(${r.toFixed(3)}deg)`;
+}
+
+/** Découpe un titre en mots enveloppés, en gardant les <span class="hot"> et les <br>. */
+function splitWords(el) {
+  const words = [];
+  const walk = (node) => {
+    for (const child of [...node.childNodes]) {
+      if (child.nodeType === 3) {
+        const frag = document.createDocumentFragment();
+        child.textContent.split(/(\s+)/).forEach((part) => {
+          if (!part) return;
+          if (/^\s+$/.test(part)) { frag.appendChild(document.createTextNode(" ")); return; }
+          const w = document.createElement("span"); w.className = "w";
+          const wi = document.createElement("span"); wi.className = "wi"; wi.textContent = part;
+          w.appendChild(wi); frag.appendChild(w); words.push(wi);
+        });
+        child.replaceWith(frag);
+      } else if (child.nodeType === 1 && child.tagName !== "BR" && !child.id) {
+        walk(child);
+      } else if (child.nodeType === 1 && child.id) {
+        // Compteur animé : un seul mot, mis à jour à chaque image.
+        const w = document.createElement("span"); w.className = "w";
+        const wi = document.createElement("span"); wi.className = "wi";
+        child.replaceWith(w); wi.appendChild(child); w.appendChild(wi); words.push(wi);
+      }
+    }
+  };
+  walk(el);
+  return words;
+}
+const SPLIT = {};
+/** Mots qui montent dans leur fenêtre (entrée) puis repartent vers le haut (sortie). */
+function words(id, t, inAt, outAt, stagger = 0.045) {
+  const list = SPLIT[id];
+  const el = $(id);
+  const visible = t >= inAt - 0.01 && (outAt == null || t <= outAt + 0.9);
+  el.style.visibility = visible ? "visible" : "hidden";
+  if (!visible) return;
+  list.forEach((wi, i) => {
+    const k = p(t, inAt + i * stagger, 0.8, OUT);
+    let y = lerp(112, 0, k);
+    if (outAt != null) y -= p(t, outAt + i * stagger * 0.6, 0.55, INOUT) * 112;
+    wi.style.transform = `translate3d(0, ${y.toFixed(2)}%, 0)`;
+  });
+}
+
+/* ---------- Construction ----------------------------------------------------------------- */
+const PH = (slug, w = 640) => `url('../public/photos/${slug}-${w}.webp')`;
+// Uniquement les photos CC0 du site (aucun crédit obligatoire dans une vidéo).
+const CLIPS = [
+  ["lofoten-aurora", "DJI_0398.MP4", "00:14"], ["mirror-lake", "C0071.MP4", "00:21"], ["forest-aerial", "DJI_0402.MP4", "00:09"],
+  ["beach-sunset", "C0074.MP4", "00:17"], ["rough-ocean", "C0079.MP4", "00:12"], ["tokyo-dusk", "DJI_0405.MP4", "00:24"],
+  ["ocean-waves", "DJI_0407.MP4", "00:11"], ["cloud-sea", "DJI_0409.MP4", "00:19"], ["mountain-lake", "C0083.MP4", "00:15"],
+  ["misty-lake", "DJI_0412.MP4", "00:12"], ["forest-aerial", "DJI_0415.MP4", "00:08"], ["beach-sunset", "C0087.MP4", "00:22"],
+];
+const thumbs = CLIPS.map(([slug, name, dur], i) => {
+  const d = document.createElement("div"); d.className = "thumb";
+  const col = i % 6, row = Math.floor(i / 6);
+  d.style.left = `${160 + col * 268}px`; d.style.top = `${478 + row * 162}px`;
+  const w = slug === "misty-lake" ? 800 : 640;
+  d.innerHTML = `<div class="img" style="background-image:${PH(slug, w)}"></div><div class="scrim"></div><span class="name">${name}</span><span class="dur">${dur}</span>`;
+  $("thumbs").appendChild(d);
+  return d;
+});
+
+const KF = ["00:01", "00:03", "00:06", "00:09", "00:11"];
+const frames = KF.map((tc, i) => {
+  const f = document.createElement("div"); f.className = "frame";
+  f.style.backgroundPosition = `${i * 25}% center`;
+  f.innerHTML = `<span>${tc}</span>`;
+  $("frames").appendChild(f);
+  return f;
+});
+
+const TITLE = "Low clouds drifting over a mountain lake and pine forest, slow pan";
+const KEYWORDS = ["low clouds", "mist", "mountain lake", "pine forest", "slow pan", "alpine", "mountains", "moody", "overcast", "wilderness",
+  "conifers", "cloudscape", "turquoise water", "nobody", "nature", "landscape", "tranquil", "4K"];
+const chips = KEYWORDS.map((k, i) => {
+  const c = document.createElement("span"); c.className = i < 10 ? "chip top" : "chip";
+  c.innerHTML = i < 10 ? `<em>${i + 1}</em>${k}` : k;
+  $("chips").appendChild(c);
+  return c;
+});
+
+const CHECKS = [["Resolution", "3840 × 2160"], ["Duration", "12.0 s"], ["No logos or brands", "0 found"], ["Not upscaled", "Native 4K"]];
+const OKSVG = `<svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+const checks = CHECKS.map(([label, val]) => {
+  const r = document.createElement("div"); r.className = "check";
+  r.innerHTML = `<span class="ico"><span class="ring"></span><span class="ok">${OKSVG}</span></span><span>${label}</span><span class="val">${val}</span>`;
+  $("checks").appendChild(r);
+  return { row: r, ring: r.querySelector(".ring"), ok: r.querySelector(".ok"), val: r.querySelector(".val") };
+});
+
+const BATCH = [
+  ["mirror-lake", "C0071.MP4", "4K · 21 s", "Ready", "ok"],
+  ["forest-aerial", "DJI_0402.MP4", "4K · 9 s", "Ready", "ok"],
+  ["mountain-lake", "C0083.MP4", "4K · 15 s", "Ready", "ok"],
+  ["beach-sunset", "C0087.MP4", "4K · 22 s", "Logo at 00:07", "warn"],
+  ["cloud-sea", "DJI_0409.MP4", "4K · 19 s", "Ready", "ok"],
+];
+const rows = BATCH.map(([slug, fn, meta, st, tone]) => {
+  const r = document.createElement("div"); r.className = "row";
+  r.innerHTML = `<span class="mini" style="background-image:${PH(slug, 400)}"></span><span><div class="fn">${fn}</div><div class="meta">${meta}</div></span><span class="pill st ${tone}">${st}</span>`;
+  $("batch").appendChild(r);
+  return r;
+});
+const more = document.createElement("div"); more.className = "more"; more.textContent = "+ 115 more clips";
+$("batch").appendChild(more);
+
+const LANES = [["Shutterstock", 23.0, 2.6], ["Adobe Stock", 23.2, 3.0], ["Pond5", 23.4, 3.4]];
+const lanes = LANES.map(([name]) => {
+  const l = document.createElement("div"); l.className = "lane";
+  l.innerHTML = `<div class="head"><h4>${name}</h4><span class="count">0 / 119</span></div><div class="track"><div class="fill"></div></div><div class="done">${OKSVG.replace('#fff', '#15803d')} Uploaded</div>`;
+  $("lanes").appendChild(l);
+  return { lane: l, count: l.querySelector(".count"), fill: l.querySelector(".fill"), done: l.querySelector(".done") };
+});
+
+["s1-title", "s2-title", "s2-hours", "s3-name", "s3-sub", "c1", "c2", "c3", "c4", "end-title", "end-brand"].forEach((id) => (SPLIT[id] = splitWords($(id))));
+
+/* ---------- Rendu à l'instant t ---------------------------------------------------------- */
+function render(t) {
+  // Scène 1 : « You shot 120 clips. » et la pile de clips.
+  S($("s1-eye"), { o: p(t, 0.1, 0.6) * (1 - p(t, 3.9, 0.4, INOUT)), y: lerp(16, 0, p(t, 0.1, 0.8)) });
+  words("s1-title", t, 0.25, 3.95);
+  $("count").textContent = String(Math.round(lerp(0, 120, p(t, 0.55, 1.6, OUT))));
+  thumbs.forEach((d, i) => {
+    const k = p(t, 0.7 + i * 0.06, 0.9);
+    const leave = p(t, 3.8 + (i % 6) * 0.04, 0.8, INOUT);
+    S(d, { o: k * (1 - leave), y: lerp(48, 0, k) + leave * 380, s: lerp(0.96, 1, k) });
+    // Lent panoramique dans chaque vignette, pour qu'elles se lisent comme des vidéos.
+    d.firstChild.style.transform = `translate3d(${(Math.sin(t * 0.5 + i) * 3).toFixed(2)}%, 0, 0) scale(1.06)`;
+  });
+
+  // Scène 2 : les règles de chaque agence, puis le temps passé.
+  words("s2-title", t, 4.5, 8.35);
+  [$("r1"), $("r2"), $("r3")].forEach((el, i) => {
+    const k = p(t, 4.95 + i * 0.12, 0.9);
+    const leave = p(t, 8.3 + i * 0.05, 0.6, INOUT);
+    S(el, { o: k * (1 - leave), y: lerp(60, 0, k) - leave * 40, s: lerp(0.97, 1, k) });
+  });
+  words("s2-hours", t, 6.3, 8.4);
+  $("hours").textContent = String(Math.round(lerp(0, 20, p(t, 6.9, 1.2, OUT))));
+
+  // Scène 3 : le bloc marine s'ouvre depuis le centre, la marque se dessine.
+  const night = $("night");
+  const open = p(t, 8.75, 0.95, INOUT);
+  const close = p(t, 27.0, 0.9, INOUT);
+  const amt = open * (1 - close);
+  const insetY = lerp(540, 24, amt), insetX = lerp(960, 24, amt);
+  night.style.visibility = amt <= 0.001 ? "hidden" : "visible";
+  night.style.clipPath = `inset(${insetY.toFixed(1)}px ${insetX.toFixed(1)}px round ${lerp(24, 44, amt).toFixed(1)}px)`;
+
+  const markIn = p(t, 9.3, 0.9, INOUT);
+  const s3out = p(t, 11.3, 0.6, INOUT);
+  $("mark-corners").style.strokeDashoffset = String(100 - markIn * 100);
+  const dot = p(t, 9.9, 0.6);
+  $("mark-dot").style.opacity = dot.toFixed(3);
+  $("mark-dot").style.transformOrigin = "12px 12px";
+  $("mark-dot").style.transform = `scale(${lerp(0.6, 1, dot) * (1 + 0.06 * Math.sin(t * 5.2) * dot)})`;
+  S($("mark"), { o: (t < 9.2 ? 0 : 1) * (1 - s3out), y: -s3out * 60 });
+  words("s3-name", t, 10.05, 11.2);
+  words("s3-sub", t, 10.35, 11.25, 0.02);
+
+  // Scène 4 : la fenêtre de l'application.
+  const winIn = p(t, 11.75, 0.9);
+  // Passage au lot : la fenêtre du clip part à gauche, celle du lot arrive de la droite.
+  const winOut = p(t, 21.7, 0.75, INOUT);
+  S($("win"), { o: winIn * (1 - winOut), y: lerp(90, 0, winIn), x: -winOut * 260, s: lerp(0.97, 1, winIn) });
+  words("c1", t, 11.9, 14.55);
+  words("c2", t, 14.95, 17.85);
+  words("c3", t, 18.2, 21.55);
+  words("c4", t, 21.9, 26.55);
+
+  // Panoramique lent dans le clip et code temporel.
+  const clipT = clamp((t - 11.75) / 9.6, 0, 1);
+  $("clip-img").style.transform = `translate3d(${lerp(9, -9, clipT).toFixed(2)}%, 0, 0)`;
+  const sec = Math.floor(clipT * 12);
+  $("tc").textContent = `00:${String(sec).padStart(2, "0")} / 00:12`;
+
+  // Lecture des images clés : un trait balaie le clip, chaque image apparaît à son passage.
+  const sweepK = p(t, 12.7, 1.9, LIN);
+  const sw = $("sweep");
+  sw.style.opacity = (sweepK > 0 && sweepK < 1 ? 1 : 0).toString();
+  sw.style.transform = `translate3d(${(sweepK * 937).toFixed(1)}px, 0, 0)`;
+  frames.forEach((f, i) => {
+    const at = 12.7 + (i / 4) * 1.9;
+    const k = p(t, at, 0.6);
+    S(f, { o: k, y: lerp(18, 0, k), s: lerp(0.95, 1, k) });
+    const hl = clamp(1 - (t - at) / 0.9, 0, 1) * (t >= at ? 1 : 0);
+    f.style.outlineColor = `rgba(255, 122, 69, ${hl.toFixed(3)})`;
+  });
+
+  // Titre écrit lettre par lettre, curseur qui clignote.
+  const typed = Math.round(lerp(0, TITLE.length, p(t, 15.1, 1.7, LIN)));
+  $("title-text").textContent = TITLE.slice(0, typed);
+  const typing = t > 15.1 && t < 16.8;
+  $("caret").style.opacity = t < 14.9 ? "0" : typing ? "1" : (Math.floor(t * 2.2) % 2 === 0 ? "1" : "0");
+
+  // Mots-clés : les dix plus importants d'abord, puis les autres.
+  chips.forEach((c, i) => {
+    const k = p(t, 16.55 + i * 0.065, 0.55);
+    S(c, { o: k, y: lerp(14, 0, k), s: lerp(0.94, 1, k) });
+  });
+  $("kw-count").textContent = String(Math.round(lerp(0, 18, p(t, 16.55, 1.2, LIN))));
+
+  // Contrôles : anneau qui tourne, puis coche verte.
+  checks.forEach((c, i) => {
+    const start = 18.45 + i * 0.5;
+    const spin = t >= start - 0.25 && t < start + 0.35;
+    const done = p(t, start + 0.35, 0.4);
+    S(c.row, { o: p(t, start - 0.3, 0.5), y: lerp(10, 0, p(t, start - 0.3, 0.5)) });
+    c.ring.style.opacity = spin ? "1" : "0";
+    c.ring.style.transform = `rotate(${(t * 540) % 360}deg)`;
+    S(c.ok, { o: done, s: lerp(0.7, 1, done) });
+    c.val.style.opacity = done.toFixed(3);
+  });
+  const st = p(t, 20.55, 0.7);
+  S($("status"), { o: st, y: lerp(20, 0, st), s: lerp(0.96, 1, st) });
+
+  // Scène 5 : le lot, puis l'envoi vers les trois agences.
+  const w2In = p(t, 22.1, 0.8, INOUT);
+  const w2Out = p(t, 26.7, 0.6, INOUT);
+  S($("win2"), { o: w2In * (1 - w2Out), x: lerp(260, 0, w2In), y: w2Out * 30 });
+  rows.forEach((r, i) => {
+    const k = p(t, 22.35 + i * 0.07, 0.7);
+    S(r, { o: k, x: lerp(-24, 0, k) });
+  });
+  S(more, { o: p(t, 22.8, 0.6) });
+  lanes.forEach((l, i) => {
+    const [, start, dur] = LANES[i];
+    const k = p(t, 22.45 + i * 0.08, 0.7);
+    S(l.lane, { o: k, y: lerp(24, 0, k) });
+    const prog = p(t, start, dur, LIN);
+    l.fill.style.transform = `scaleX(${prog.toFixed(4)})`;
+    l.count.textContent = `${Math.round(prog * 119)} / 119`;
+    const done = p(t, start + dur, 0.45);
+    S(l.done, { o: done, y: lerp(8, 0, done) });
+  });
+
+  // Scène 6 : retour au crème, la promesse et l'adresse.
+  const endIn = (at) => p(t, at, 0.8);
+  S($("end-mark"), { o: endIn(27.55), y: lerp(20, 0, endIn(27.55)) });
+  words("end-brand", t, 27.6, null);
+  words("end-title", t, 27.75, null, 0.06);
+  S($("end-sub"), { o: endIn(28.55), y: lerp(24, 0, endIn(28.55)) });
+  S($("end-cta"), { o: endIn(28.85), y: lerp(30, 0, endIn(28.85)), s: lerp(0.97, 1, endIn(28.85)) });
+  $("end").style.visibility = t > 27.3 ? "visible" : "hidden";
+}
+
+/* ---------- Aperçu interactif ou rendu image par image ----------------------------------- */
+const params = new URLSearchParams(location.search);
+window.__render = render;
+window.__duration = DURATION;
+// Prêt quand les trois polices et toutes les photos (y compris en arrière-plan CSS) sont décodées.
+const urls = new Set();
+document.querySelectorAll("*").forEach((el) => {
+  const bg = getComputedStyle(el).backgroundImage;
+  for (const m of bg.matchAll(/url\("?([^")]+)"?\)/g)) if (!m[1].startsWith("data:")) urls.add(m[1]);
+});
+window.__ready = Promise.all([
+  document.fonts.load('900 100px "Cabinet"'),
+  document.fonts.load('800 100px "Cabinet"'),
+  document.fonts.load('400 20px "Onest"'),
+  document.fonts.load('600 20px "Onest"'),
+  ...[...urls].map((u) => { const img = new Image(); img.src = u; return img.decode().catch(() => null); }),
+]).then(() => document.fonts.ready).then(() => true);
+
+if (params.has("render")) {
+  document.body.classList.add("render");
+  render(0);
+} else {
+  // Aperçu : mise à l'échelle de la fenêtre, lecture en boucle, barre de défilement.
+  const stage = $("stage");
+  const fit = () => { const k = Math.min(innerWidth / 1920, (innerHeight - 50) / 1080); stage.style.transform = `scale(${k})`; document.body.style.height = `${1080 * k + 50}px`; };
+  addEventListener("resize", fit); fit();
+  let playing = true, t0 = performance.now(), cur = 0;
+  const scrub = $("scrub"), clock = $("clock");
+  $("play").onclick = () => { playing = !playing; $("play").textContent = playing ? "Pause" : "Lecture"; t0 = performance.now() - cur * 1000; };
+  scrub.oninput = () => { cur = +scrub.value; t0 = performance.now() - cur * 1000; render(cur); clock.textContent = cur.toFixed(2) + " s"; };
+  const loop = (now) => {
+    if (playing) { cur = ((now - t0) / 1000) % DURATION; scrub.value = cur; clock.textContent = cur.toFixed(2) + " s"; render(cur); }
+    requestAnimationFrame(loop);
+  };
+  requestAnimationFrame(loop);
+}
+</script>
+</body>
+</html>

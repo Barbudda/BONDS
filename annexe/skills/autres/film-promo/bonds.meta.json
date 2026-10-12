@@ -1,0 +1,28 @@
+{
+  "source": "local:RushPilot/promo",
+  "sourceType": "local",
+  "licence": null,
+  "langue": "fr",
+  "statut": "vérifié",
+  "runtime": "node",
+  "plateformes": [
+    "windows"
+  ],
+  "tags": [
+    "video",
+    "animation",
+    "motion-design",
+    "promo",
+    "ffmpeg",
+    "playwright",
+    "landing"
+  ],
+  "categories": [
+    "vitrine-premium",
+    "saas-webapp"
+  ],
+  "resume_fr": "Film de présentation muet (MP4 1080p) écrit en HTML piloté par le temps aux couleurs du site, rendu image par image sans dépendance (Chromium de Playwright + ffmpeg), puis ruban d'aperçu qui s'agrandit en plein écran au clic.",
+  "importe_le": "2026-10-12",
+  "derniere_verif": "2026-10-12",
+  "note": "Doublon de video-promo-muette (core, né de Terouva le même jour) : utiliser celui-là par défaut. Apports propres à garder sous la main : moteur render.mjs sans aucun paquet (protocole DevTools par le WebSocket natif de Node, au lieu de playwright-core), composant React du ruban qui s'agrandit en plein écran par FLIP (references/ruban-plein-ecran.md), film RushPilot complet en exemple. Vérifié dans RushPilot : film de 33 s rendu à 60 i/s, ruban en ligne sur rush-pilot.com."
+}

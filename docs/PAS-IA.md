@@ -14,6 +14,8 @@
   trace perf, émulation), `hermes-humanizer` (réécriture du texte), `git log`.
 - « Signal n » renvoie à la table « Les 30 signaux « vibecodé » » plus bas. Le skill core
   `signaux-vibecodes` la porte dans les projets, avec le pourquoi et les alternatives.
+- « Retour Rn » renvoie à `docs/RETOURS.md`, la mémoire de terrain : l'incident qui a fait
+  naître le critère y est raconté, avec le projet et la date.
 
 ## Visuel
 
@@ -23,9 +25,11 @@
 | BLOQUANT | Zéro Lorem Ipsum, zéro « Titre ici », zéro image de remplissage, zéro témoignage inventé (signal 12) | `scripts/audit.mjs` (grep, n° 12) |
 | BLOQUANT | Pas de hero à dégradé violent ni de texte arc-en-ciel (signaux 1, 4), pas de look shadcn par défaut (card blanche, bouton bleu, emojis en guise d'icônes : signal 7) | `/impeccable critique` + captures `playwright-cli` + `audit.mjs` n° 1, 4, 7 |
 | BLOQUANT | Un seul point focal par écran ; on sait où regarder en une seconde | captures desktop / tablette / mobile, revue humaine |
+| BLOQUANT | Toute image qui n'est pas de l'auteur porte son crédit visible (auteur, licence, lien) sous elle, et une légende dès que c'est une archive ou une vue d'un autre lieu (retour R28) | relecture des pages + licence relevée à la source |
 | BLOQUANT | États vide, chargement, erreur, succès designés (pas « Loading… ») ; squelettes de chargement dans une app à données (signal 21) | parcours `playwright-cli` + `audit.mjs` n° 21 |
 | AVERTISSEMENT | Stance tenue partout : 2 polices, 1 accent, un mot de ton, une densité ; aucun défaut de starter gardé sans décision écrite dans `DESIGN.md` (lucide brut, blanc pur, Inter / Geist / Space Grotesk, violet-noir, néon, pastels Tailwind : signaux 2, 3, 10, 20, 29, 30) | `/impeccable audit`, `DESIGN.md`, `audit.mjs` |
 | AVERTISSEMENT | Mise en page et décor choisis, pas hérités du template : trois cartes, bande gauche, bento, trois tarifs, arrondis mous, ombres lourdes, verre dépoli, orbes, trame de points, fausse fenêtre terminal (signaux 5, 6, 8, 11, 13, 14, 17, 19, 22, 23) ; démo réelle du produit dans un hero SaaS (signal 18) | `audit.mjs` détecteurs + revue visuelle des captures |
+| AVERTISSEMENT | Aucun chiffre mis en avant sans la phrase qui l'explique, aucun bloc de données posé pour remplir : un repère suivi d'une phrase vaut mieux que quatre nombres nus (retour R23) | revue visuelle des captures |
 | AVERTISSEMENT | Responsive élégant, pas seulement « ça ne casse pas » | captures aux trois formats |
 | AVERTISSEMENT | Hover, curseur, transitions entre sections soignés et utiles : pas de `hover:scale` ni de flèche animée sur tout (signaux 25, 28) | revue des captures et du parcours + `audit.mjs` n° 25, 28 |
 
@@ -37,6 +41,8 @@
 | BLOQUANT | Aucun tic d'IA de la liste FR/EN d'`audit.mjs` (« plongeons », « dans un monde où », « il est important de noter », « en somme », « delve », « seamless », « leverage », « robust », « tapestry », « elevate », « unlock », « game-changer »…), ni le motif « ce n'est pas X, c'est Y » / « it's not X, it's Y » (signal 15) | `scripts/audit.mjs` (grep, n° 15) |
 | BLOQUANT | Zéro emoji et zéro tiret cadratin dans le texte visible : interface, titres, boutons, README (signaux 7, 9) | `scripts/audit.mjs` n° 7, 9 |
 | BLOQUANT | Contenu réel et spécifique au projet, pas de phrase valable pour n'importe quel site | relecture |
+| BLOQUANT | Aucune date, aucun chiffre et aucun nom propre inventé pour combler un trou. Le trou reste visible, et il est écrit en commentaire d'en-tête du fichier de contenu (retour R29) | relecture + commentaires des fichiers de contenu |
+| BLOQUANT | Aucune donnée d'un tiers publiée sans accord : comptes d'une entreprise d'accueil, nom d'une personne privée, document source non destiné au web. Vérifier par une requête réelle que le document n'est pas servi (retour R27) | relecture + `curl` sur les chemins sensibles en production |
 | AVERTISSEMENT | Pas de listes de trois systématiques ni de listes en coches par réflexe (signal 16) ; le ton correspond au mot de direction choisi dans `DESIGN.md` | relecture + `audit.mjs` n° 16 |
 
 ## Code et historique git
@@ -77,8 +83,34 @@
 | BLOQUANT | `.env` git-ignoré, `.env.example` présent et documenté | `scripts/audit.mjs` |
 | BLOQUANT si formulaire, newsletter, analytics ou paiement ; sinon AVERTISSEMENT | CGU et politique de confidentialité présentes, réelles, rédigées pour ce site et liées depuis le pied de page (signaux 26, 27) | `scripts/audit.mjs` n° 26, 27 + relecture |
 | AVERTISSEMENT | Bloc BONDS de `CLAUDE.md` à jour ; `bonds-lock.json` cohérent avec le manifeste | `/bonds status`, `/bonds update` |
+| AVERTISSEMENT | Les pièges rencontrés pendant le projet sont remontés dans `docs/RETOURS.md` de BONDS, et les assets qui ont vraiment tourné sont passés `vérifié` | relecture de `RETOURS.md`, `npm run manifest` |
 | AVERTISSEMENT | README et doc reflètent l'état réel (commandes qui marchent, captures récentes) | relecture, exécution des commandes citées |
 | AVERTISSEMENT | Pas de dépendance native, `npx` seulement, rien qui casse sous Windows + OneDrive | `package.json`, `npm run doctor` côté BONDS |
+
+## Mise en ligne et référencement
+
+Ces critères ne s'appliquent qu'à un site réellement publié. Ils viennent de Terouva (2026-10),
+où chacun a correspondu à un défaut trouvé sur un site qu'on croyait propre : retours R35 à R40.
+
+| Niveau | Critère | Vérification |
+|---|---|---|
+| BLOQUANT | Le site ne répond que sur **une** adresse : les autres hôtes (sous-domaine de la plateforme, `www`) redirigent en 301 vers le domaine canonique | `curl -I` sur chaque hôte |
+| BLOQUANT | La canonique **réellement servie** sur le domaine pointe vers ce domaine, pas vers l'adresse de la plateforme (retour R35) | `node parcourir.mjs https://domaine` |
+| BLOQUANT | Aucun lien mort, aucune page sans `<title>`, sans description, sans canonique, ni avec zéro ou plusieurs `h1` | `node parcourir.mjs` (skill `verif-site-en-ligne`) |
+| BLOQUANT | Les données structurées décrivent ce qui existe : pas de prix annoncé si le prix n'est pas arrêté, pas de note ni d'avis inventés (retour R39) | relecture du JSON-LD |
+| AVERTISSEMENT | Titres ≤ 60 signes suffixe compris, descriptions entre 70 et 160, tenus par un test (retour R38) | test du catalogue de pages |
+| AVERTISSEMENT | Plan du site, `robots.txt` et flux construits depuis **une seule** source, pour qu'une page publiée ne puisse pas en être absente | relecture du catalogue |
+| AVERTISSEMENT | Cibles tactiles ≥ 24 px, mesurées par script : aucun outil automatique ne le contrôle (retour R49) | script de mesure sur `button, a, input, select` |
+| AVERTISSEMENT | Une alerte de performance est reproduite sous bridage avant d'être corrigée ; une première mesure sur cache froid n'en est pas une (retour R40) | trace avec 4G lente et processeur bridé |
+
+## Honnêteté d'un produit pas encore sorti
+
+| Niveau | Critère | Vérification |
+|---|---|---|
+| BLOQUANT | Aucun témoignage, avis ou logo client inventé, en particulier sur une page qui récolte des adresses (signal 12, retour R50) | relecture |
+| BLOQUANT | Les chiffres affichés sont des faits vérifiables du produit, pas des statistiques d'usage inventées (retour R51) | relecture, source de chaque chiffre |
+| BLOQUANT | Ce que la page promet existe : une capture, une démonstration ou une animation montre le produit réel, jamais une maquette présentée comme tel | relecture croisée page / produit |
+| AVERTISSEMENT | Un texte généré par le produit a été relu avec **plusieurs profils**, pas seulement celui de la démonstration (retour R53) | essai manuel du générateur |
 
 ## Les 30 signaux « vibecodé »
 

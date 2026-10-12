@@ -1,0 +1,24 @@
+{
+  "source": "local",
+  "sourceType": "local",
+  "licence": null,
+  "langue": "fr",
+  "statut": "vérifié",
+  "runtime": "node",
+  "plateformes": ["win32", "darwin", "linux"],
+  "tags": [
+    "video",
+    "animation",
+    "marketing",
+    "outillage"
+  ],
+  "categories": [
+    "vitrine-premium",
+    "app-premium",
+    "saas-webapp"
+  ],
+  "resume_fr": "Fabriquer une vidéo de promotion muette (MP4, 16:9 et 1:1) depuis une page HTML pilotée par le temps : storyboard muet, rendu image par image déterministe, assemblage ffmpeg sans fichiers intermédiaires, et intégration du lecteur en ruban avec plein écran.",
+  "importe_le": "2026-10-12",
+  "derniere_verif": "2026-10-12",
+  "note": "vérifié dans Terouva : deux animations de 29 s produites (1920×1080 et 1080×1080, 1,4 et 1,2 Mo), lecteur en ruban mis en ligne sur terouva.com. Dépend de ffmpeg installé sur la machine et d'un Chromium déjà présent (playwright-core, aucun téléchargement)."
+}

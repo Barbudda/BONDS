@@ -1,0 +1,24 @@
+{
+  "source": "local",
+  "sourceType": "local",
+  "licence": null,
+  "langue": "fr",
+  "statut": "vérifié",
+  "runtime": "node",
+  "plateformes": ["win32", "darwin", "linux"],
+  "tags": [
+    "seo",
+    "audit",
+    "outillage",
+    "mise-en-ligne"
+  ],
+  "categories": [
+    "vitrine-premium",
+    "app-premium",
+    "saas-webapp"
+  ],
+  "resume_fr": "Deux scripts Node sans dépendance : un parcours du site en ligne qui détecte liens morts, titres et descriptions hors limites, canoniques hors domaine, h1 manquants et images sans alt ; et une soumission IndexNow (Bing, Yandex, Seznam, Naver).",
+  "importe_le": "2026-10-12",
+  "derniere_verif": "2026-10-12",
+  "note": "vérifié dans Terouva : le parcours a trouvé sept défauts réels sur un site qu'on croyait propre (titres jusqu'à 93 signes, descriptions jusqu'à 190) puis, au branchement du domaine, des canoniques pointant encore vers l'ancienne adresse. IndexNow a soumis les neuf pages, HTTP 200. Complète seo-technique, qui donne la méthode : ici ce sont des outils qui rendent un verdict."
+}

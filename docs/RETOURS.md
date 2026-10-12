@@ -1,0 +1,449 @@
+# RETOURS — ce que les projets ont appris à BONDS
+
+> Les pièges qui ont coûté du temps dans un vrai projet, et la règle à appliquer la prochaine fois.
+> Ni une checklist de livraison (c'est `docs/PAS-IA.md`), ni un protocole d'admission d'asset
+> (c'est `docs/ADMISSION.md`) : une mémoire de terrain, écrite après coup, pour que la même heure
+> ne soit pas reperdue deux fois.
+
+## Comment s'en servir
+
+- Chaque entrée est numérotée et datée, et nomme le projet d'où elle vient. On y renvoie depuis
+  `docs/PAS-IA.md` et depuis les templates `CLAUDE.md` par son numéro, sous la forme `retour R12`.
+- Une entrée décrit **ce qui s'est passé**, puis **la règle**. Pas de conseil sans incident derrière.
+- Une entrée qui se généralise assez pour bloquer une livraison monte dans `docs/PAS-IA.md`.
+  Une entrée qui se généralise assez pour tenir dans tous les projets d'une catégorie monte dans
+  le template `CLAUDE.md` correspondant. Elle reste ici dans les deux cas, avec son histoire.
+- On n'efface pas une entrée devenue fausse, on la corrige et on date la correction.
+
+## Projets pris en compte
+
+| Projet | Catégorie | Période | Pile |
+|---|---|---|---|
+| Portfolio Hugo | `vitrine-premium` | septembre à octobre 2026 | Next 16 App Router, React 19, Tailwind v4, GSAP et Lenis, Three.js, Vercel |
+| Terouva | `app-premium` | septembre à octobre 2026 | Monorepo Next 15 (site + app local-first), Tauri 2, extension MV3, Tailwind v4, Vercel |
+| RushPilot | `saas-webapp` | octobre 2026 | Next 16 App Router, Tailwind v4, Drizzle, Neon via Vercel, Resend, Vercel |
+
+---
+
+## Tailwind v4 et Lightning CSS
+
+**R1. Ne jamais écrire de préfixe constructeur à la main.** *(Portfolio Hugo, 2026-09)*
+Lightning CSS, qui compile Tailwind v4, considère qu'une propriété déjà écrite en version préfixée
+est prise en charge par l'auteur et supprime la version standard. Un `-webkit-backdrop-filter`
+ajouté par prudence a fait disparaître `backdrop-filter` du CSS produit : tout le verre du site est
+devenu opaque, sans erreur nulle part.
+**Règle** : écrire la propriété standard seule. Le compilateur préfixe mieux que nous.
+
+**R2. Tout CSS de composant vit dans `@layer components`.** *(Portfolio Hugo, 2026-09)*
+Hors couche, une classe de composant déclarée après les utilitaires les bat à spécificité égale.
+Un `.cannele { position: relative }` a battu `.absolute` de Tailwind : les panneaux de verre
+tombaient à une hauteur nulle et le flou ne se voyait plus.
+**Règle** : `@layer components { … }` autour de tout fichier CSS maison, sans exception.
+
+**R3. Une propriété personnalisée se déclare à un seul endroit, celui du thème.** *(Portfolio Hugo, 2026-10)*
+Deux fois de suite, des variables ont été modifiées dans le fichier de composants alors qu'elles
+vivaient dans le fichier de thème. Une `var()` non définie rend la déclaration entière invalide, et
+`opacity: var(--inconnue)` retombe à `1`, c'est-à-dire au pire cas visuel. Le symptôme ressemble à
+un réglage trop fort, pas à une variable manquante, d'où la perte de temps.
+**Règle** : chercher la déclaration avant de régler une valeur, et la régler là où elle est déclarée.
+
+## Next 16
+
+**R4. `middleware.ts` s'appelle `proxy.ts`, et il doit être dans `src/`.** *(Portfolio Hugo, 2026-09)*
+Next 16 a renommé le fichier et son export (`export function proxy`). Posé à la racine d'un projet
+qui utilise un dossier `src/`, il est ignoré en silence : la redirection de langue ne se faisait pas
+et `/` renvoyait un 404 du framework.
+**Règle** : avec un dossier `src/`, le proxy est dans `src/`. Vérifier la redirection par une requête
+réelle, pas par la présence du fichier.
+
+**R5. Le matcher d'un proxy s'écrit « tout chemin sans point ».** *(Portfolio Hugo, 2026-09)*
+Une liste nommée des dossiers publics à exclure oublie toujours un dossier. Ici `photo/` manquait et
+toutes les images du dossier renvoyaient un 307 vers la version localisée.
+**Règle** : exclure les fichiers par la présence d'un point dans le chemin, pas par énumération.
+
+**R6. Lire la doc embarquée avant d'écrire.** *(Portfolio Hugo, 2026-09)*
+`next dev` écrit lui-même un `AGENTS.md` qui pointe vers `node_modules/next/dist/docs/`. Les
+conventions de la version installée y sont, et elles diffèrent de ce qu'on croit savoir.
+**Règle** : sur un framework qui bouge vite, la doc du paquet installé prime sur la mémoire et même
+sur context7 pour les conventions de fichiers.
+
+## Scroll-cinéma par capture d'images
+
+**R7. Encoder en JPEG, pas en WebP.** *(Portfolio Hugo, 2026-09)*
+Mesuré sur cette machine, en 1440×810 : 18 ms par image en JPEG contre 108 ms en WebP depuis un
+canvas hors écran. Sur une séquence capturée au chargement, c'est 5 s au lieu de 30 s.
+**Règle** : JPEG pour une séquence capturée à la volée. WebP reste meilleur pour les images servies.
+
+**R8. Ne pas garder les `ImageBitmap` décodés.** *(Portfolio Hugo, 2026-09)*
+263 images décodées simultanément occupaient plus de 400 Mo. Un décodage paresseux avec un cache
+LRU de quelques images tient en 5 Mo pour le même rendu.
+**Règle** : stocker les images encodées, décoder à la demande, libérer derrière.
+
+**R9. `video.playbackRate` accélère la capture.** *(Portfolio Hugo, 2026-09)*
+Avec `requestVideoFrameCallback`, lire la source à 2 ou 3 fois la vitesse ne perd aucune image et
+divise d'autant le temps de préparation.
+
+**R10. L'affiche d'une séquence est l'image zéro.** *(Portfolio Hugo, 2026-09)*
+Une affiche prise à 0,8 s alors que le canvas démarrait à l'image 0 montrait deux positions
+différentes pendant le fondu. Le défaut se lit comme un flou de basse définition, pas comme un
+décalage, ce qui le rend difficile à diagnostiquer.
+
+**R11. `minterpolate` fabrique des fantômes.** *(Portfolio Hugo, 2026-09)*
+L'interpolation de mouvement de ffmpeg dédouble les sujets sur les plans à forte parallaxe. Le
+défaut était absent au milieu du plan et flagrant au début, là où personne n'avait regardé.
+**Règle** : vérifier le début, le milieu et la fin d'un plan retravaillé. Et préférer moins d'images
+réelles à plus d'images fabriquées.
+
+## Performance et couleur, mesurées
+
+**R12. Animer `top` au scroll produit un décalage de mise en page par image.** *(Portfolio Hugo, 2026-10)*
+Un élément décoratif piloté au scroll par sa propriété `top` a porté le CLS de la page à 0,20.
+Passé en `translate3d`, CLS à 0 sans rien changer d'autre.
+
+**R13. Sur fond quasi noir, `soft-light` éclaircit.** *(Portfolio Hugo, 2026-10)*
+Le mode de fusion a été choisi sur son nom, en attendant qu'il neutralise. Sur une base sombre, la
+formule lève énormément dès que la couche dépasse le gris moyen.
+**Règle** : choisir un mode de fusion par un balayage mesuré de la luminance, pas par son nom.
+
+**R14. Le voile d'une barre de navigation se calcule.** *(Portfolio Hugo, 2026-09)*
+Une barre posée sur une vidéo claire tombait à 1,53:1. Pour tenir 4,5:1 avec un texte clair, le fond
+doit descendre sous 0,158 de luminance relative, soit un voile à 0,67 d'opacité au minimum. Après
+calcul et dégradé à deux arrêts, le pire pixel est passé à 7,17:1.
+**Règle** : calculer le voile depuis la luminance du pire pixel réel, relevé sur une capture.
+
+## Playwright et vérification visuelle
+
+**R15. Playwright n'a pas besoin d'être installé par projet.** *(Portfolio Hugo, 2026-10)*
+Le paquet global `@playwright/cli` embarque `playwright` dans son propre `node_modules`. On
+l'importe depuis un script de session sans rien ajouter au projet :
+`createRequire("<…>/npm/node_modules/@playwright/cli/")` puis `require("playwright")`.
+
+**R16. Utiliser le canal `chrome`, pas Chromium.** *(Portfolio Hugo, 2026-09)*
+Chromium n'embarque pas H.264 : les vidéos MP4 du site ne se lisent pas et les captures sont noires.
+
+**R17. Une capture d'élément peut attraper une image avant sa peinture.** *(Portfolio Hugo, 2026-10)*
+Prise juste après `scrollIntoViewIfNeeded`, une capture a rendu un cadre vide là où une image
+`loading="lazy"` était pourtant chargée. Diagnostiqué en relevant `complete` et `naturalWidth`.
+**Règle** : faire défiler toute la page d'abord, attendre, puis capturer. Et vérifier l'état des
+images dans la page avant de conclure à un bug de rendu.
+
+**R18. Regarder les captures.** *(Portfolio Hugo, 2026-09 et 2026-10)*
+Trois défauts livrés dans le projet ont été vus à l'œil sur une capture et par rien d'autre : les
+vignettes absentes sous 640 px, la barre de navigation qui recouvrait le texte hors page d'accueil,
+et deux images illustrées qui retombaient du même côté. Aucun outil déterministe ne les signalait.
+
+## Windows, OneDrive et outillage de session
+
+**R19. `next build` échoue en EPERM sur `.next`.** *(Portfolio Hugo, 2026-10)*
+`EPERM: operation not permitted, unlink .next/static/<id>` quand OneDrive tient le dossier ou qu'un
+`next start` d'une session précédente tourne encore.
+**Règle** : supprimer le dossier d'identifiant de build périmé, et tuer le processus qui écoute sur
+le port avant de reconstruire. `netstat -ano | grep ":<port>.*LISTENING"` donne le PID.
+
+**R20. Les heredocs longs passés au Bash tool échouent en silence.** *(Portfolio Hugo, 2026-09 et 2026-10)*
+Au-delà de quelques dizaines de lignes, on obtient « unexpected EOF ». Pire, même en heredoc cité,
+les antislashs d'une expression régulière peuvent être mangés, ce qui produit un motif invalide loin
+du point d'écriture.
+**Règle** : écrire tout script d'une certaine longueur avec l'outil Write, puis l'exécuter par son
+chemin. Ne jamais passer une expression régulière à antislashs dans un heredoc.
+
+**R21. `python -c` en une ligne casse sur les apostrophes et les accents.** *(Portfolio Hugo, 2026-10)*
+Les apostrophes françaises des chaînes à remplacer entrent en conflit avec les guillemets du shell,
+et la sortie console en `cp1252` lève une `UnicodeEncodeError` sur un caractère accentué.
+**Règle** : passer par un fichier `.py`, lire et écrire en `encoding="utf-8"` explicite, et
+reconfigurer la sortie (`sys.stdout.reconfigure(encoding="utf-8", errors="replace")`).
+
+**R22. Un éditeur ou un formateur touche les fichiers entre lecture et écriture.** *(Portfolio Hugo, 2026-10)*
+L'outil Write refuse alors d'écrire (« file has been modified since read »). Contourner par une
+réécriture en Python depuis un script est plus sûr que de relire en boucle.
+
+## Contenu, mise en page et éthique éditoriale
+
+**R23. Un chiffre mis en avant sans phrase autour ne dit rien.** *(Portfolio Hugo, 2026-10)*
+Chaque étude de cas affichait quatre nombres en gros, avec une étiquette de quatre mots. Retour
+d'Hugo, mot pour mot : « c'est que dalle, c'est rien ». Et c'était juste : « 1897 » renseigne sur
+l'âge d'un chantier naval, pas sur ce que le stagiaire y a fait.
+**Règle** : préférer un déroulé, c'est-à-dire un repère court en typographie de titre suivi d'une
+phrase qui dit ce qui s'est passé. Garder un chiffre seulement s'il concerne le travail de l'auteur
+et s'il est expliqué dans la phrase qui le suit.
+
+**R24. Le côté d'une image alterne selon le rang des sections illustrées.** *(Portfolio Hugo, 2026-10)*
+L'alternance était calculée sur l'index de la section. Deux sections de texte intercalées faisaient
+donc retomber deux images de suite du même côté, et la page se mettait à bégayer.
+**Règle** : compter les sections illustrées, pas toutes les sections.
+
+**R25. Une section sans image laisse un tiers de cadre vide.** *(Portfolio Hugo, 2026-10)*
+**Règle** : y déplacer l'encadré, ou rééquilibrer la grille. Un cadre de verre à moitié vide se voit
+plus qu'un cadre plus étroit.
+
+**R26. Une étude de cas doit dire ce qui a été appris, pas seulement ce qui a été fait.** *(Portfolio Hugo, 2026-10)*
+La première version du dossier Couach ne listait que des tâches. Hugo a corrigé : ce qu'il avait
+retenu, c'était le fonctionnement d'une entreprise, l'autonomie, la vie d'équipe, le savoir-être.
+**Règle** : prévoir dans le type de données un bloc « ce que ça m'a fait travailler », chaque
+compétence suivie de sa preuve en une phrase. Jamais une compétence déclarée seule.
+
+**R27. Ne jamais publier les données d'un tiers.** *(Portfolio Hugo, 2026-10)*
+Écartés volontairement d'un rapport de stage : les comptes de l'entreprise d'accueil sur trois
+exercices, et le nom du tuteur, personne privée qui n'a donné aucun accord. Le document source
+lui-même n'est pas servi par le site, ce qui a été vérifié par une requête en production.
+**Règle** : afficher le raisonnement d'exclusion en commentaire dans le fichier de contenu, pour que
+la décision survive à la session qui l'a prise.
+
+**R28. Une image réutilisée porte son crédit sous elle.** *(Portfolio Hugo, 2026-10)*
+Les photos libres de Wikimedia Commons sont sous CC BY-SA : l'attribution est une condition, pas une
+politesse. Et une photo d'archive placée près d'un paragraphe récent se lit comme une photo
+d'aujourd'hui tant qu'une légende ne dit pas ce qu'elle montre.
+**Règle** : prévoir dans le type de données un crédit (auteur, licence, lien) et une légende
+facultative, affichés sous l'image. Écarter les vues d'architecte et les images filigranées, qui
+portent des droits de tiers malgré leur dépôt.
+
+**R29. Laisser un trou plutôt qu'inventer une date.** *(Portfolio Hugo, 2026-10)*
+Deux fiches ont été livrées sans dates précises parce que l'auteur ne les avait pas données. Une
+date inventée est exactement ce qu'un lecteur vérifie en deux minutes.
+**Règle** : écrire le trou dans le fichier, en commentaire d'en-tête, et le redemander. Ne jamais le
+combler par une estimation plausible.
+
+**R30. Les questions à l'auteur se posent en prose.** *(Portfolio Hugo, 2026-10)*
+Demande explicite d'Hugo : pas d'outil à choix multiples pour recueillir du contenu. Il répond en
+dictant de longs paragraphes, et un choix fermé perd tout ce qu'il aurait raconté autour. Sur un
+portfolio, c'est précisément cet « autour » qui fait le contenu.
+**Règle** : poser toutes les questions d'un coup, groupées par thème, en disant qu'on peut répondre
+en vrac et sauter ce qu'on ne sait plus.
+
+**R31. Une fin d'entreprise se raconte, si elle est publique.** *(Portfolio Hugo, 2026-10)*
+L'une des entreprises du portfolio a été liquidée après le stage. Le fait est public et largement
+couvert, et il donne une vraie fin à l'étude de cas, puisque l'auteur décrivait déjà de l'intérieur
+ce qui l'a emportée.
+**Règle** : sourcer dans le fichier de contenu, écrire au factuel avec les dates, et laisser la
+décision finale à l'auteur en la lui signalant explicitement.
+
+## Fabriquer du code depuis le shell
+
+**R32. Ne jamais construire du code source par remplacement de chaîne depuis `node -e`.** *(Terouva, 2026-10)*
+Une expression régulière devait contenir `\b`. Passée par `node -e "…"` entre guillemets doubles,
+la séquence a été écrite dans le fichier comme un **vrai caractère de retour arrière** (U+0008).
+`grep` ne l'affiche pas, l'éditeur non plus, le code compile, les types passent — et la condition
+ne correspond jamais. Le test qui en dépendait échouait sans que rien n'explique pourquoi, et il a
+fallu relire les octets du fichier pour le voir.
+**Règle** : écrire le code avec un outil d'édition de fichier, jamais par `replace()` depuis le
+shell dès qu'il y a une échappée. En cas de symptôme inexplicable, chercher les caractères de
+contrôle dans les sources avant de douter de la logique.
+
+**R33. Les accents graves mangent le contenu dans une commande entre guillemets doubles.** *(Terouva, 2026-10)*
+Plusieurs fois, un texte contenant du code entre accents graves a été écrit via une commande
+`node -e "…"`. Le shell a exécuté la substitution de commande et le passage a disparu du fichier
+livré, sans erreur. Le symptôme arrive plus tard, à la relecture, quand une phrase n'a plus de sens.
+**Règle** : tout texte contenant des accents graves passe par un fichier écrit avec l'outil
+d'édition, jamais par une chaîne entre guillemets doubles. Même chose pour les `heredoc` longs :
+une seule apostrophe mal placée fait échouer la commande entière.
+
+**R34. Vérifier qu'on parle bien à son propre serveur.** *(Terouva, 2026-10)*
+Un `next start` a échoué silencieusement parce que le port était déjà pris, et le `curl` de
+contrôle a reçu un 307 vers `/fr` — d'un autre serveur, inconnu, qui tournait là. Pendant quelques
+minutes, les vérifications portaient sur un site qui n'était pas le nôtre.
+**Règle** : choisir un port libre par balayage, puis confirmer l'identité du serveur par une chaîne
+attendue de la page avant toute mesure.
+
+## Référencement, domaine et mise en ligne
+
+**R35. Un domaine neuf ne sert à rien tant que les canoniques pointent ailleurs.** *(Terouva, 2026-10)*
+Le domaine servait le site, mais chaque page y déclarait encore l'adresse `*.vercel.app` comme
+canonique, parce que l'URL du site était déduite de la variable Vercel par défaut. Les moteurs
+auraient indexé le sous-domaine, et tous les liens reçus se seraient répartis entre deux adresses
+au lieu de s'additionner.
+**Règle** : le jour où un domaine est branché, poser `NEXT_PUBLIC_SITE_URL`, rediriger l'ancien
+hôte en 301, et **vérifier la canonique réellement servie**, pas la configuration.
+
+**R36. La Search Console n'attend pas la même chose selon le type de propriété.** *(Terouva, 2026-10)*
+Sur une propriété « Domaine », le champ du plan du site est vide et veut l'**adresse complète** ;
+le chemin seul donne « chemin invalide ». Et l'inspection d'URL refuse toute adresse hors du
+préfixe exact de la propriété — une propriété posée sur `www.` ne verra jamais un site qui redirige
+le `www` vers l'apex.
+**Règle** : recommander la propriété « Domaine », donner les adresses **complètes**, et vérifier le
+sélecteur de propriété avant de conclure que les URL sont en cause.
+
+**R37. « Impossible de récupérer » sur un plan du site fraîchement soumis est normal.** *(Terouva, 2026-10)*
+Le robot passe plus tard. Avant d'y voir un défaut, on a vérifié que Googlebot recevait bien 200,
+le bon type, zéro redirection, et que `robots.txt` l'autorisait.
+**Règle** : contrôler ces quatre points une fois, puis attendre 48 h. Ne pas supprimer et
+resoumettre : ça remet le compteur à zéro sans rien accélérer.
+
+**R38. Un titre trop long perd son argument dans les résultats.** *(Terouva, 2026-10)*
+Un parcours automatique du site en ligne a trouvé des titres jusqu'à 93 signes et des descriptions
+jusqu'à 190. Le titre affiché en haut d'une page et le titre destiné aux moteurs ne sont pas le
+même objet : le premier peut être long et éditorial, le second est coupé.
+**Règle** : deux champs distincts dans le catalogue de pages, et un test qui tient les longueurs
+(60 signes suffixe compris, description entre 70 et 160).
+
+**R39. Un balisage faux se paie, même s'il est flatteur.** *(Terouva, 2026-10)*
+La page déclarait un prix de zéro en données structurées pour un produit qui sera un abonnement.
+**Règle** : pas de bloc `offers` tant que le prix n'est pas arrêté. Un balisage doit décrire ce qui
+existe, pas ce qu'on aimerait annoncer.
+
+**R40. Mesurer deux fois avant de corriger une alerte de performance.** *(Terouva, 2026-10)*
+Lighthouse a signalé un décalage de mise en page (CLS 0,146) deux fois, chaque fois sur la première
+mesure après une mise en ligne. Reproduit à la main — cache vide, 4G lente, processeur bridé 4×,
+viewport et résolution de Lighthouse — le décalage ne se produit pas, trois fois sur trois.
+**Règle** : avant de changer une police ou une mise en page pour un chiffre, le reproduire sous
+bridage. Une première mesure sur un cache de périphérie froid n'est pas une mesure.
+
+## Vidéo fabriquée depuis une page
+
+**R41. Capturer image par image, ne pas enregistrer l'écran.** *(Terouva, 2026-10)*
+Une animation de présentation a été produite depuis une page HTML où **tout est fonction du
+temps** : une seule fonction `rendre(t)` place chaque élément, et le script de capture l'appelle
+pour chaque image. Aucun `setTimeout`, aucune animation CSS. Résultat : exactement 30 images par
+seconde, aucune image sautée, et deux rendus donnent le même fichier.
+**Règle** : pour fabriquer une vidéo depuis une page, piloter le temps depuis le script. Un
+enregistrement d'écran dépend de la charge de la machine et ne se rejoue pas à l'identique.
+
+**R42. Envoyer les images directement dans ffmpeg.** *(Terouva, 2026-10)*
+Vingt-quatre secondes en 1920×1080 font près d'un gigaoctet de PNG intermédiaires, sur une machine
+dont le disque était à 98 %. Les images partent dans l'entrée standard de ffmpeg (`-f image2pipe`),
+rien ne touche le disque sauf le fichier final, qui pèse 1,4 Mo.
+**Règle** : lancer ffmpeg en processus, écrire chaque capture dans son entrée standard, et attendre
+l'événement de vidage quand le tampon est plein.
+
+**R43. `playwright-core` plutôt que `playwright`.** *(Terouva, 2026-10)*
+Le paquet `playwright` télécharge 150 Mo de navigateurs à l'installation. La machine en avait déjà
+trois, d'autres versions, et plus de place. `playwright-core` expose la même API sans rien
+télécharger ; on lui passe le chemin d'un Chromium déjà présent, trouvé en balayant le dossier
+`ms-playwright` de l'utilisateur.
+**Règle** : dans un script d'outillage, `playwright-core` plus détection du navigateur local.
+
+## Mise en page et mouvement, pièges mesurés
+
+**R44. Un élément de grille ne descend pas sous la largeur minimale de son contenu.** *(Terouva, 2026-10)*
+Le passage de l'accueil en deux colonnes a fait déborder la page sur téléphone. La cause : un titre
+de carte tronqué, donc en `white-space: nowrap`, imposait 394 px de largeur minimale à toute la
+grille, via le `min-width: auto` implicite des éléments de grille. Le symptôme ressemble à un
+problème de marges, pas à un problème de contenu.
+**Règle** : `min-w-0` sur toute colonne de grille qui contient une surface produit ou du texte
+tronqué. Et diagnostiquer un débordement en mesurant la largeur minimale réelle des descendants,
+pas en tâtonnant sur les marges.
+
+**R45. Une capture pleine page ment quand le site utilise des animations au défilement.** *(Terouva, 2026-10)*
+Avec `animation-timeline: view()`, une capture pleine page rend les blocs non encore entrés dans
+leur plage, donc invisibles. On a cru à une page cassée alors qu'elle était correcte.
+**Règle** : vérifier ces pages par captures de fenêtre à plusieurs positions de défilement, et
+contrôler par script qu'aucun bloc ne reste invisible une fois arrivé en bas de page.
+
+**R46. Une révélation au défilement sans JavaScript doit prouver qu'elle ne cache rien.** *(Terouva, 2026-10)*
+`animation-timeline: view()` évite tout script, donc aucun bloc ne peut rester invisible à cause
+d'une erreur de code. Mais un bloc trop grand, ou en fin de page, peut ne jamais atteindre la fin
+de sa plage. Deux autres pièges : `overflow: hidden` sur un parent en fait un conteneur de
+défilement et neutralise l'effet ; la règle doit vivre dans `@supports` et sous
+`prefers-reduced-motion: no-preference`.
+**Règle** : après mise en place, dérouler jusqu'en bas et vérifier par script que tous les blocs
+concernés sont à opacité 1.
+
+**R47. Une transition de vue ne convient pas quand les deux états n'ont pas le même format.** *(Terouva, 2026-10)*
+Faire grandir une bande de 112 px de haut jusqu'à une vidéo plein écran en 16:9 déforme l'image
+pendant toute la transition. L'effet, excellent entre deux états de même proportion, devenait l'un
+des défauts les plus visibles de la page.
+**Règle** : réserver `startViewTransition` aux morphes entre géométries proches. Sinon, une
+ouverture franche en 300 ms vaut mieux.
+
+**R48. Une barre de commandes sombre sur une vidéo claire fait une bande grise.** *(Terouva, 2026-10)*
+Le dégradé sombre classique d'un lecteur suppose une image sombre. Sur une animation à fond blanc,
+il pose un bandeau sale en bas de l'image.
+**Règle** : accorder les commandes à la dominante de la vidéo, ou les sortir de l'image, dans la
+zone noire laissée par le format.
+
+**R49. La taille des cibles tactiles n'est contrôlée par aucun outil automatique.** *(Terouva, 2026-10)*
+Lighthouse donnait 100 en accessibilité alors que des boutons faisaient 40 px et des liens de pied
+de page 19 px, sous le minimum de 24 px du critère « taille de cible » (WCAG 2.5.8).
+**Règle** : mesurer soi-même, par script, la hauteur de tout `button`, `a`, `input`, `select`, et
+exclure les liens en ligne dans un paragraphe, qui sont dispensés.
+
+## Honnêteté d'un produit pas encore sorti
+
+**R50. Refuser les faux témoignages, et livrer l'équivalent honnête.** *(Terouva, 2026-10)*
+Demande explicite d'un bandeau d'avis clients défilants sur une page d'avant-lancement qui récolte
+des adresses e-mail. Inventer des avis pour un produit sans utilisateur trompe précisément les gens
+à qui on demande leur adresse — et c'est le signal vibecodé n° 12.
+**Règle** : dire non en deux phrases, puis livrer **le même format animé** rempli avec ce que le
+produit fabrique réellement. Montrer le travail convainc mieux qu'un compliment fabriqué.
+
+**R51. Les chiffres clés d'un produit non sorti sont des faits, pas des statistiques.** *(Terouva, 2026-10)*
+Le gabarit demandait un bloc de chiffres. Sans utilisateur, les seuls chiffres vrais étaient : zéro
+compte à créer, zéro serveur, trois tons de message, une note sur cent. Deux valent zéro, et c'est
+justement l'argument du produit.
+**Règle** : chercher les faits vérifiables du produit avant d'écarter la section. Un zéro assumé
+vaut mieux qu'un nombre d'utilisateurs inventé.
+
+**R52. Un texte généré ne récite pas à son destinataire ce qu'il a lui-même écrit.** *(Terouva, 2026-10)*
+Le générateur de messages de candidature ouvrait chaque texte par la fiche de l'annonce : surface,
+quartier, code postal, loyer. La personne qui reçoit le message a écrit l'annonce. Cette ouverture
+ne prouve rien, allonge le texte, et se reconnaît d'un message à l'autre.
+**Règle** : un texte généré commence par ce que le destinataire **ne sait pas encore**. Et il ne
+promet que ce qui existe pour la personne : pas de bulletins de salaire à un indépendant, pas de
+contrat de travail à un étudiant.
+
+**R53. Les accords entre parenthèses signent le texte à trous.** *(Terouva, 2026-10)*
+« intéressé(e) », « ravi(e) » : on ne connaît pas le genre de l'utilisateur, et ces parenthèses se
+repèrent en une seconde. Trois autres fautes du même générateur ont été trouvées en le remplissant
+avec un profil autre que celui d'exemple : « professeure en fonctionnaire », « mon garant est mes
+parents », « les annexes retient mon attention ».
+**Règle** : écrire des tournures sans accord de genre, et **tester le générateur avec plusieurs
+profils**, pas seulement celui de la démonstration.
+
+## RushPilot : session, agents et mise en ligne
+
+**R54. Arrêter la tâche ne libère pas le port.** *(RushPilot, 2026-10)*
+Un `next start` lancé en arrière-plan puis arrêté par `TaskStop` continuait d'écouter sous Windows :
+le serveur suivant échouait sur un port pris, et la page servie était l'ancienne. En plus, le
+navigateur de Playwright gardait l'ancienne page en cache sous `localhost` alors que `curl` voyait
+la nouvelle. Complète R34.
+**Règle** : tuer le PID qui écoute le port, après avoir lu sa ligne de commande (ne jamais tuer un
+serveur qu'on n'a pas lancé) ; tester sur `127.0.0.1` avec un paramètre de requête unique.
+
+**R55. `grep -c` sans résultat sort en code 1.** *(RushPilot, 2026-10)*
+Un contrôle « zéro tiret cadratin » placé en tête d'une chaîne `&&` a coupé la suite… sauf les
+ajouts à `.gitignore`, qui ont fini par être écrits deux fois au second essai.
+**Règle** : un contrôle qui peut ne rien trouver se met à part, ou se termine par `|| true`.
+
+**R56. Un agent qui crie « non sourcé » peut se tromper.** *(RushPilot, 2026-10)*
+Deux agents de rédaction ont signalé comme absents des sources un délai FTPS de 72 heures et une
+règle « au moins cinq mots ». Trois pages ont été corrigées sur leur parole, puis remises : les deux
+faits étaient écrits dans d'autres articles du même centre d'aide, que l'agent n'avait pas lus.
+**Règle** : une correction signalée par un agent se vérifie à la source, dans tout le centre d'aide,
+avant de toucher aux pages existantes. Une omission dans une nouvelle page est sans danger ; une
+suppression dans une page publiée ne l'est pas.
+
+**R57. La CLI Vercel sous Windows et Node 24.** *(RushPilot, 2026-10)*
+Lancer `npx.cmd` depuis Node sans shell donne `EINVAL` ; `vercel env add <nom> preview` attend
+`--value` (l'entrée standard ne passe pas) ; `vercel domains add` ne prend qu'un argument ; le DNS
+d'un domaine acheté chez Vercel se règle avec `vercel dns add <domaine> @ TXT "<valeur>"`.
+**Règle** : depuis un script, appeler `dist/index.js` de la CLI avec `process.execPath` ; depuis le
+Bash tool, `npx --yes vercel …` suffit. Vérifier le registrar avec `vercel domains inspect` avant de
+dire au propriétaire où se trouve son DNS.
+
+**R58. Neon par la place de marché Vercel.** *(RushPilot, 2026-10)*
+La région de Paris n'était pas proposée (prendre `fra1`), l'identifiant de l'offre gratuite était
+`free_v3` et non `free`, et l'acceptation des conditions de Neon est un engagement du propriétaire.
+**Règle** : lire les offres et régions disponibles avant de choisir ; faire accepter les conditions
+par le propriétaire, jamais par l'agent.
+
+**R59. « Le domaine est privé » : vérifier avant de le croire.** *(RushPilot, 2026-10)*
+Le propriétaire demandait de remettre de faux avis et un faux nombre d'inscrits « puisque le site
+n'est que pour lui ». Le site était public et venait d'être soumis à Google. Les données de démo
+ont été servies sur un déploiement de preview Vercel, protégé par connexion, ce qui répondait
+exactement à son intention ; la production est restée propre, et la décision lui a été laissée.
+**Règle** : dire le fait (public, indexé), proposer l'endroit réellement privé (preview protégée),
+ne pas trancher à sa place.
+
+**R60. Un outil d'analytique n'est pas du référencement.** *(RushPilot, 2026-10)*
+On avait présenté PostHog au propriétaire comme une aide au référencement. Il ne fait monter aucun
+site ; sur un domaine neuf sans trafic, il n'a même rien à mesurer, et il ajoute un script et une
+ligne de politique de confidentialité.
+**Règle** : Search Console d'abord ; l'analytique quand il y a du trafic à comprendre.
+
+**R61. Deux pièges de la vidéo fabriquée depuis une page.** *(RushPilot, 2026-10)*
+`document.fonts.load` rejette (`NetworkError`) quand le fichier de police manque, ce qui bloquait
+tout le rendu ; et `style="background-image:url("…")"` injecté par `innerHTML` coupe l'attribut au
+premier guillemet, d'où des vignettes grises. Complète R41 à R43.
+**Règle** : attraper l'échec de chaque police avec un avertissement ; écrire `url('…')` dans un
+style injecté. Et ne pas montrer un lien vidéo minuscule : un ruban d'aperçu vivant qui s'agrandit
+en plein écran au clic se voit, sans s'imposer (voir `video-promo-muette`).
+

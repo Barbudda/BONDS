@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "genere_le": "2026-10-04T10:04:35.360Z",
-  "bondsCommit": "069d0bd8cf342411ab3777cc0431e1d658af9ad1",
+  "genere_le": "2026-10-12T20:24:55.415Z",
+  "bondsCommit": "d815e234f8f45ef7d19a9db281e77a0445e7013c",
   "compte": {
-    "core": 115,
-    "annexe": 752
+    "core": 118,
+    "annexe": 753
   },
   "assets": [
     {
@@ -514,8 +514,8 @@
       ],
       "resume_fr": "CLI Playwright pilotée depuis le terminal (open, goto, click, snapshot, screenshot, pdf, traces, mocks réseau) qui sert de preuve visuelle desktop/tablette/mobile ; le skill documente les commandes pour l'agent.",
       "importe_le": "2026-09-08",
-      "derniere_verif": "2026-09-08",
-      "note": "Skill généré par `playwright-cli install --skills=claude` (@playwright/cli 0.1.19, dépôt github.com/microsoft/playwright-cli) dans un dossier temporaire puis copié tel quel. Prérequis : `npm install -g @playwright/cli@latest` (fait sur cette machine, `playwright-cli --version` → 0.1.19, code de sortie 0 ; un message libuv « Assertion failed » s'affiche après la version sur Windows, sans effet). Chrome local détecté et utilisé par défaut ; sinon `playwright-cli install-browser` à lancer une fois (téléchargement lourd, non fait). Dans un projet : `playwright-cli install --skills=claude` recrée le skill et le dossier .playwright-cli/ (git-ignoré)."
+      "derniere_verif": "2026-10-10",
+      "note": "Skill généré par `playwright-cli install --skills=claude` (@playwright/cli 0.1.19, dépôt github.com/microsoft/playwright-cli) dans un dossier temporaire puis copié tel quel. Prérequis : `npm install -g @playwright/cli@latest` (fait sur cette machine, `playwright-cli --version` → 0.1.19, code de sortie 0 ; un message libuv « Assertion failed » s'affiche après la version sur Windows, sans effet). Chrome local détecté et utilisé par défaut ; sinon `playwright-cli install-browser` à lancer une fois (téléchargement lourd, non fait). Dans un projet : `playwright-cli install --skills=claude` recrée le skill et le dossier .playwright-cli/ (git-ignoré). Reverifie le 2026-10-10 sur Portfolio Hugo, ou il a servi de preuve visuelle a chaque tache (captures desktop et mobile, captures d'element, mesure CLS et temps d'image). Trois points de terrain : utiliser le canal `chrome` et non Chromium, sinon pas de H.264 et les videos MP4 restent noires ; depuis un script de session, importer la bibliotheque sans rien installer dans le projet via createRequire pointe sur le paquet global @playwright/cli, qui embarque playwright ; une capture d'element prise juste apres scrollIntoViewIfNeeded peut attraper une image lazy avant sa peinture, donc faire defiler toute la page avant de capturer. Voir docs/RETOURS.md, R15 a R17."
     },
     {
       "id": "design-md:airbnb",
@@ -2853,13 +2853,13 @@
       "name": "scroll-cinema",
       "path": "core/skills/scroll-cinema",
       "description": "Construire un site scroll-cinéma premium (façon EMBER/OSCILLA/VANTA/RIFT/MERIDIAN de Jonah) — un seul objet/scène héros verrouillé image-par-image au scroll. Clip rendu une fois, décodé en séquence d'images, peint par un canvas en lock-step avec la scrollbar. PAS une vidéo sur minuteur, PAS du CSS qui bouge des PNG.",
-      "hash": "fcf12cd19ca8764254a74ca5948d7627307186bf",
+      "hash": "ed13d9c7b4ee995e3d3903a77564a816da8c4242",
       "tools": [],
       "source": "second:Second/.claude/skills/creative-web/scroll-cinema",
       "sourceType": "second",
       "licence": null,
       "langue": "fr",
-      "statut": "non-testé",
+      "statut": "vérifié",
       "runtime": "node",
       "plateformes": [],
       "tags": [
@@ -2870,8 +2870,8 @@
       ],
       "resume_fr": "Site scroll-cinéma premium : une scène héros verrouillée image par image au scroll, avec clip rendu et narration.",
       "importe_le": "2026-09-09",
-      "derniere_verif": null,
-      "note": ""
+      "derniere_verif": "2026-10-10",
+      "note": "Tourné en production sur Portfolio Hugo (vitrine-premium) de septembre à octobre 2026, sur deux séquences de 43 et 359 images. Deux défauts du composant d'origine engine/frame-stage.tsx y ont été constatés et mesurés : encodage WebP à 108 ms par image contre 18 ms en JPEG (1440x810), et décodage de toutes les images en ImageBitmap, plus de 400 Mo pour 263 images. Le moteur corrigé a été versé dans engine/sequence.ts : capture ordonnée, JPEG, cache IndexedDB, décodage paresseux à fenêtre glissante (5 Mo mesurés), aucun rendu React par image. C'est celui-là qu'on copie. frame-stage.tsx reste comme référence de câblage. Détail et autres pièges du format : docs/RETOURS.md, retours R7 à R11."
     },
     {
       "id": "skill:scroll-craft",
@@ -3046,6 +3046,41 @@
         "catalog_summary": "Crawlability, indexability, rendering, schema, page experience",
         "display_order": 2
       }
+    },
+    {
+      "id": "skill:seo-vagues-sourcees",
+      "type": "skill",
+      "tier": "core",
+      "name": "seo-vagues-sourcees",
+      "path": "core/skills/seo-vagues-sourcees",
+      "description": "Méthode pour faire monter un site sans budget publicitaire, dans Google et dans les réponses des assistants IA - registre unique des pages, vagues de 10 à 30 pages écrites par des agents en parallèle avec un brief commun, chaque fait vérifié à la source et daté, pages produit par plateforme et comparatifs, llms.txt, pricing.md, robots IA nommés, IndexNow, puis guides clic par clic pour le propriétaire (Search Console, Bing, profils, liens). À utiliser quand on demande du « SEO », du contenu pour se faire connaître, une vague de pages ou d'articles, de la visibilité dans ChatGPT ou Perplexity.",
+      "hash": "ba61329e001bf1581ebadac0078af0317640c2d2",
+      "tools": [],
+      "source": "local:RushPilot",
+      "sourceType": "local",
+      "licence": null,
+      "langue": "fr",
+      "statut": "vérifié",
+      "runtime": "node",
+      "plateformes": [],
+      "tags": [
+        "seo",
+        "geo",
+        "aeo",
+        "contenu",
+        "agents",
+        "llms-txt",
+        "indexnow",
+        "search-console"
+      ],
+      "categories": [
+        "vitrine-premium",
+        "saas-webapp"
+      ],
+      "resume_fr": "Faire monter un site sans budget pub, dans Google et dans les assistants IA : registre unique des pages, vagues écrites par des agents en parallèle avec faits sourcés et datés, pages produit par plateforme, llms.txt, pricing.md, robots IA, IndexNow, et guides pour le propriétaire.",
+      "importe_le": "2026-10-12",
+      "derniere_verif": "2026-10-12",
+      "note": "rédigé pour BONDS d'après RushPilot (stratégie de fanclaw.ai) ; vérifié dans RushPilot : 125 pages EN et FR, RankForge 97, Search Console et Bing branchés, IndexNow 200."
     },
     {
       "id": "skill:sepia",
@@ -3470,6 +3505,42 @@
       "note": "Audit anti-slop substantiel (findings observé → impact → preuve → correction) sans dépendance, installeur Python stdlib facultatif, mais dépôt tout neuf à 0 étoile qui recouvre impeccable /audit : à essayer avant toute promotion. Promu en core le 2026-10-04 (volet SEO / optimisation / anti-IA du loadout vitrine-premium)."
     },
     {
+      "id": "skill:verif-site-en-ligne",
+      "type": "skill",
+      "tier": "core",
+      "name": "verif-site-en-ligne",
+      "path": "core/skills/verif-site-en-ligne",
+      "description": "Vérifier un site réellement en production — parcourir toutes les pages, détecter les liens morts et les invariants de référencement cassés (titres et descriptions trop longs, canoniques divergentes, h1 manquants ou multiples, images sans alt), puis prévenir les moteurs d'une publication via IndexNow. À utiliser après chaque mise en ligne, et obligatoirement le jour où un nom de domaine est branché. Deux scripts Node sans dépendance. Né de Terouva (octobre 2026).",
+      "hash": "f7d65880f3ce74641b09bcb45f22245eeb7c8b5d",
+      "tools": [],
+      "source": "local",
+      "sourceType": "local",
+      "licence": null,
+      "langue": "fr",
+      "statut": "vérifié",
+      "runtime": "node",
+      "plateformes": [
+        "win32",
+        "darwin",
+        "linux"
+      ],
+      "tags": [
+        "seo",
+        "audit",
+        "outillage",
+        "mise-en-ligne"
+      ],
+      "categories": [
+        "vitrine-premium",
+        "app-premium",
+        "saas-webapp"
+      ],
+      "resume_fr": "Deux scripts Node sans dépendance : un parcours du site en ligne qui détecte liens morts, titres et descriptions hors limites, canoniques hors domaine, h1 manquants et images sans alt ; et une soumission IndexNow (Bing, Yandex, Seznam, Naver).",
+      "importe_le": "2026-10-12",
+      "derniere_verif": "2026-10-12",
+      "note": "vérifié dans Terouva : le parcours a trouvé sept défauts réels sur un site qu'on croyait propre (titres jusqu'à 93 signes, descriptions jusqu'à 190) puis, au branchement du domaine, des canoniques pointant encore vers l'ancienne adresse. IndexNow a soumis les neuf pages, HTTP 200. Complète seo-technique, qui donne la méthode : ici ce sont des outils qui rendent un verdict."
+    },
+    {
       "id": "skill:verification-before-completion",
       "type": "skill",
       "tier": "core",
@@ -3495,6 +3566,42 @@
       "importe_le": "2026-09-09",
       "derniere_verif": "2026-09-09",
       "note": "repris de ~/.second/skills/verification-before-completion ; utilisé dans 4 projets voisins"
+    },
+    {
+      "id": "skill:video-promo-muette",
+      "type": "skill",
+      "tier": "core",
+      "name": "video-promo-muette",
+      "path": "core/skills/video-promo-muette",
+      "description": "Fabriquer une vidéo de présentation muette (MP4) à partir d'une page HTML, image par image, de façon déterministe. À utiliser quand un projet a besoin d'une animation de promotion pour les réseaux, Product Hunt ou sa propre page d'accueil, sans caméra, sans montage et sans banque d'images. Couvre le storyboard muet, le moteur de rendu piloté par le temps, l'assemblage ffmpeg, les formats 16:9 et 1:1, et la mise en ligne du lecteur. Né de Terouva (octobre 2026).",
+      "hash": "78cd5308780b249caa775f3fc939edc22e4bc718",
+      "tools": [],
+      "source": "local",
+      "sourceType": "local",
+      "licence": null,
+      "langue": "fr",
+      "statut": "vérifié",
+      "runtime": "node",
+      "plateformes": [
+        "win32",
+        "darwin",
+        "linux"
+      ],
+      "tags": [
+        "video",
+        "animation",
+        "marketing",
+        "outillage"
+      ],
+      "categories": [
+        "vitrine-premium",
+        "app-premium",
+        "saas-webapp"
+      ],
+      "resume_fr": "Fabriquer une vidéo de promotion muette (MP4, 16:9 et 1:1) depuis une page HTML pilotée par le temps : storyboard muet, rendu image par image déterministe, assemblage ffmpeg sans fichiers intermédiaires, et intégration du lecteur en ruban avec plein écran.",
+      "importe_le": "2026-10-12",
+      "derniere_verif": "2026-10-12",
+      "note": "vérifié dans Terouva : deux animations de 29 s produites (1920×1080 et 1080×1080, 1,4 et 1,2 Mo), lecteur en ruban mis en ligne sur terouva.com. Dépend de ffmpeg installé sur la machine et d'un Chromium déjà présent (playwright-core, aucun téléchargement)."
     },
     {
       "id": "skill:visual-performance-optimizer",
@@ -8475,6 +8582,43 @@
       "importe_le": "2026-09-09",
       "derniere_verif": null,
       "note": "Amont design sérieux (tokens sémantiques, a11y, reduced-motion) en Python stdlib, tributaire du MCP figma déjà au catalogue en conditionnel ; annexe faute d'usage vérifié.",
+      "pack": "autres"
+    },
+    {
+      "id": "skill:autres/film-promo",
+      "type": "skill",
+      "tier": "annexe",
+      "name": "film-promo",
+      "path": "annexe/skills/autres/film-promo",
+      "description": "Vidéo de présentation muette d'un produit (15 à 45 s, MP4 1080p) construite en HTML piloté par le temps aux couleurs du site, rendue image par image sans dépendance (Chromium de Playwright + ffmpeg), puis intégrée au site par un ruban d'aperçu qui s'agrandit en plein écran au clic. À utiliser quand on demande une vidéo, une animation ou un film promo, un teaser de lancement ou une démo animée pour une landing ou les réseaux.",
+      "hash": "87df9e6c69937b872079b58b2b1faece9b724fac",
+      "tools": [],
+      "source": "local:RushPilot/promo",
+      "sourceType": "local",
+      "licence": null,
+      "langue": "fr",
+      "statut": "vérifié",
+      "runtime": "node",
+      "plateformes": [
+        "windows"
+      ],
+      "tags": [
+        "video",
+        "animation",
+        "motion-design",
+        "promo",
+        "ffmpeg",
+        "playwright",
+        "landing"
+      ],
+      "categories": [
+        "vitrine-premium",
+        "saas-webapp"
+      ],
+      "resume_fr": "Film de présentation muet (MP4 1080p) écrit en HTML piloté par le temps aux couleurs du site, rendu image par image sans dépendance (Chromium de Playwright + ffmpeg), puis ruban d'aperçu qui s'agrandit en plein écran au clic.",
+      "importe_le": "2026-10-12",
+      "derniere_verif": "2026-10-12",
+      "note": "Doublon de video-promo-muette (core, né de Terouva le même jour) : utiliser celui-là par défaut. Apports propres à garder sous la main : moteur render.mjs sans aucun paquet (protocole DevTools par le WebSocket natif de Node, au lieu de playwright-core), composant React du ruban qui s'agrandit en plein écran par FLIP (references/ruban-plein-ecran.md), film RushPilot complet en exemple. Vérifié dans RushPilot : film de 33 s rendu à 60 i/s, ruban en ligne sur rush-pilot.com.",
       "pack": "autres"
     },
     {

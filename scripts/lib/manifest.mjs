@@ -9,8 +9,14 @@ export const TIERS = ["core", "annexe"];
 export const STATUTS = ["vérifié", "non-testé", "incompatible"];
 export const RUNTIMES = ["markdown", "node", "python-stdlib", "binaire", "docker"];
 export const LANGUES = ["fr", "en", "mixte"];
-/** Catégories de projets (loadouts). `base` s'applique à tout projet web. */
-export const CATEGORIES = ["base", "vitrine-premium", "saas-webapp"];
+/**
+ * Catégories de projets (loadouts). `base` s'applique à tout projet web.
+ *
+ * Cette liste doit suivre `core/loadouts/`. `app-premium` y avait son loadout et
+ * était déjà le loadout d'un projet réel (Terouva), mais manquait ici : tout
+ * asset s'en réclamant échouait à la validation. Ajouté le 2026-10-12.
+ */
+export const CATEGORIES = ["base", "vitrine-premium", "saas-webapp", "app-premium"];
 
 /**
  * Sidecar par défaut d'un asset. Le frontmatter (name/description/tools/platforms/license…) reste la

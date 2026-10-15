@@ -1,0 +1,26 @@
+{
+  "id": "4266ba459882ddfc8e524c0d3dd5eca2aec44bd0",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/Robinhill85/file2markdown-mcp",
+  "title": "file2markdown (ai.file2markdown/file2markdown)",
+  "author": "ai.file2markdown",
+  "publishedAt": "2026-10-12T19:58:39.255Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Convert docs and web pages to clean Markdown: PDF, DOCX, XLSX, EPUB, scans, URLs. Batch of 10.",
+  "raw": {
+    "name": "ai.file2markdown/file2markdown",
+    "version": "1.1.0",
+    "repository": "https://github.com/Robinhill85/file2markdown-mcp",
+    "websiteUrl": "https://www.file2markdown.ai/mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-12T19:58:39.255856Z"
+  },
+  "collecteLe": "2026-10-13T07:00:06.201Z",
+  "statut": "nouveau"
+}

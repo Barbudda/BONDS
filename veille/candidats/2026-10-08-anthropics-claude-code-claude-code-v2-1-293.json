@@ -1,0 +1,20 @@
+{
+  "id": "4250e365b896ce62b812f5868a9dc895704f0633",
+  "source": "atom-feeds",
+  "kind": "cli",
+  "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.293",
+  "title": "anthropics/claude-code — Claude Code v2.1.293",
+  "author": null,
+  "publishedAt": "2026-10-07T18:10:03.000Z",
+  "stars": 0,
+  "score": 8,
+  "description": "• Added Claude Haiku 5.5 (claude-haiku-5-5), now the default Haiku model on the Anthropic API — 1M context, $0.10/$0.50 per Mtok ($0.50/$2.50 for prompts over 100K) • Added agentType to the subagentStatusLine payload, so scripts can tell custom subagent types apart • Added isDeferred to $.tool.regis",
+  "raw": {
+    "repo": "anthropics/claude-code",
+    "feed": "changelog",
+    "feedUrl": "https://raw.githubusercontent.com/anthropics/claude-code/main/feed.xml",
+    "entryId": "https://github.com/anthropics/claude-code/releases/tag/v2.1.293"
+  },
+  "collecteLe": "2026-10-08T07:00:03.720Z",
+  "statut": "nouveau"
+}

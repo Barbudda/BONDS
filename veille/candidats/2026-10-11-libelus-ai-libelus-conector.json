@@ -1,0 +1,26 @@
+{
+  "id": "0b4b46e4dbf8a288834d561d4e80cf4a67410221",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://libelus.ai/conector",
+  "title": "Libelus (ai.libelus/conector)",
+  "author": "ai.libelus",
+  "publishedAt": "2026-10-11T03:25:03.538Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Andamento de processos pelo número CNJ, prazos, CPF/CNPJ e jurisprudência (planos).",
+  "raw": {
+    "name": "ai.libelus/conector",
+    "version": "0.1.2",
+    "repository": null,
+    "websiteUrl": "https://libelus.ai/conector",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-11T03:25:03.538702Z"
+  },
+  "collecteLe": "2026-10-11T07:00:09.089Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "0b482c809311787a18ec340113560d4d9b2d93e8",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/sunmer/cliphouse-skills",
+  "title": "sunmer/cliphouse-skills",
+  "author": "sunmer",
+  "publishedAt": "2026-10-14T14:09:23.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Find your next launch video without leaving your coding agent. A skill for Codex and Claude Code.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "claude-skills",
+      "codex",
+      "codex-skills",
+      "motion-graphics",
+      "remotion",
+      "video"
+    ],
+    "language": "JavaScript",
+    "license": "MIT-0",
+    "pushed_at": "2026-10-15T06:59:45Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-15T07:59:14.448Z",
+  "statut": "nouveau"
+}

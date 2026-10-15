@@ -1,0 +1,26 @@
+{
+  "id": "2728272b97d2e4890231ab415600f803dc5bf424",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://autoblogging.ai/brand-facts",
+  "title": "Autoblogging.ai (ai.autoblogging/autoblogging)",
+  "author": "ai.autoblogging",
+  "publishedAt": "2026-10-11T16:51:15.847Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Facts about Autoblogging.ai, the AI article writer: pricing, plans, features and site search.",
+  "raw": {
+    "name": "ai.autoblogging/autoblogging",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://autoblogging.ai/brand-facts/",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-11T16:51:15.847975Z"
+  },
+  "collecteLe": "2026-10-12T07:00:05.610Z",
+  "statut": "nouveau"
+}

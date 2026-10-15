@@ -1,0 +1,32 @@
+{
+  "id": "1928833dbfb307f4aa9ea09a4e32372fa148e4c4",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/ZhengchenTao/kb-index",
+  "title": "ZhengchenTao/kb-index",
+  "author": "ZhengchenTao",
+  "publishedAt": "2026-10-10T06:25:45.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Hybrid (vector + BM25) search over many markdown repos in one SQLite file, served over MCP for coding agents: per-hit AGENTS.md chains, link graph, archived-doc detection, incremental delta distribution.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "claude-code",
+      "embeddings",
+      "fts5",
+      "markdown",
+      "mcp",
+      "obsidian",
+      "rag",
+      "sqlite"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-10T06:30:01Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-10T07:00:05.409Z",
+  "statut": "nouveau"
+}

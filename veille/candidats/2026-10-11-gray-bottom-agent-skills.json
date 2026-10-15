@@ -1,0 +1,30 @@
+{
+  "id": "d44d59770ddcc8a7630e294fd0f39d59fd825ec5",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Gray-bottom/agent-skills",
+  "title": "Gray-bottom/agent-skills",
+  "author": "Gray-bottom",
+  "publishedAt": "2026-10-11T06:22:58.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent skills plus a CLI that manages them across agents",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "docx",
+      "pandoc",
+      "skills",
+      "workbuddy"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-11T06:53:48Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-11T07:00:09.089Z",
+  "statut": "nouveau"
+}

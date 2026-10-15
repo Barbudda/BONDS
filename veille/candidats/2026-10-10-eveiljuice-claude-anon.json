@@ -1,0 +1,30 @@
+{
+  "id": "abbbc52b9ec64e01047945503c9131efd104a0b2",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/eveiljuice/claude-anon",
+  "title": "eveiljuice/claude-anon",
+  "author": "eveiljuice",
+  "publishedAt": "2026-10-10T05:07:23.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Incognito mode for Claude Code: clean context, session not saved, memory writes blocked, one-command toggle",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "ai",
+      "claude",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-code-skill",
+      "claude-plugin"
+    ],
+    "language": "TypeScript",
+    "license": null,
+    "pushed_at": "2026-10-10T05:07:29Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-10T07:00:05.409Z",
+  "statut": "nouveau"
+}

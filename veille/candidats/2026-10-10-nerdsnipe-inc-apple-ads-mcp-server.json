@@ -1,0 +1,36 @@
+{
+  "id": "dfdbb8693108241bba5b8f6b4588238fad59f015",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/NerdSnipe-Inc/apple-ads-mcp-server",
+  "title": "NerdSnipe-Inc/apple-ads-mcp-server",
+  "author": "NerdSnipe-Inc",
+  "publishedAt": "2026-10-10T03:35:19.000Z",
+  "stars": 1,
+  "score": 3,
+  "description": "MCP server giving AI assistants (Claude, Cursor, Windsurf) full access to the Apple Ads Platform API — 99 operations, 102 tools, OAuth handled automatically.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ads-api",
+      "ai-agents",
+      "apple-ads",
+      "apple-ads-platform",
+      "apple-search-ads",
+      "claude",
+      "claude-code",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "search-ads",
+      "typescript"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-10T06:57:09Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-10T07:00:05.409Z",
+  "statut": "nouveau"
+}

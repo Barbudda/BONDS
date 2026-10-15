@@ -41,6 +41,12 @@ const IGNORER_DIRS = new Set([
   // Outillage d'agents installé dans le projet : ce n'est pas le produit qu'on audite.
   ".claude-flow", ".swarm", ".hive-mind", ".ruflo", ".agents", ".cursor", ".github", "src-tauri",
 ]);
+/**
+ * Matière d'entrée, pas contenu livré : brief d'un client, prompt de départ, textes bruts, photos
+ * avant tri. Ces documents citent souvent des messages réels, emojis et tirets compris ; les auditer
+ * polluerait le verdict. Chemins relatifs à la racine du projet, séparateurs POSIX.
+ */
+const IGNORER_CHEMINS = ["docs/source", "assets-src", "brief-source"];
 const IGNORER_FICHIERS = new Set([
   "package-lock.json", "pnpm-lock.yaml", "yarn.lock", "bun.lockb", "bonds-lock.json",
   "CLAUDE.md", "AGENTS.md", ".mcp.json", ".mcp.json.bak",
@@ -84,6 +90,8 @@ function collecter(proj) {
     for (const e of entries) {
       if (IGNORER_DIRS.has(e.name)) continue;
       const p = join(dir, e.name);
+      const rel = posix(p.startsWith(proj) ? p.slice(proj.length + 1) : p);
+      if (IGNORER_CHEMINS.some((c) => rel === c || rel.startsWith(c + "/"))) continue;
       if (e.isDirectory()) { marcher(p); continue; }
       if (!e.isFile() || IGNORER_FICHIERS.has(e.name)) continue;
       if (!EXT_TEXTE.has(extname(e.name).toLowerCase())) continue;

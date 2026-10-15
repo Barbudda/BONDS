@@ -1,0 +1,36 @@
+{
+  "id": "df214d156f981a58827407533c5d45bd3c5883d0",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/bitfalt/scaffold-stellar-agentic",
+  "title": "bitfalt/scaffold-stellar-agentic",
+  "author": "bitfalt",
+  "publishedAt": "2026-10-10T03:43:47.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "De idea a dApp con prompts: Scaffold Stellar + escrows de Trustless Work + login con correo/Google (Cavos) + skills para cualquier agente (Claude Code, Codex, Cursor, OpenCode, Copilot, Gemini…)",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "agents-md",
+      "ai-agents",
+      "cavos",
+      "dapp-template",
+      "embedded-wallets",
+      "escrow",
+      "scaffold-stellar",
+      "soroban",
+      "stellar",
+      "trustless-work",
+      "workshop"
+    ],
+    "language": "TypeScript",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-10-10T05:51:26Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-10T07:00:05.409Z",
+  "statut": "nouveau"
+}

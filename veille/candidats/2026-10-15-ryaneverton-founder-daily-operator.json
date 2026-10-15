@@ -1,0 +1,30 @@
+{
+  "id": "c9c5c87fd5f637ef1fa826a03257a7bbea26dbb3",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/ryaneverton/founder-daily-operator",
+  "title": "ryaneverton/founder-daily-operator",
+  "author": "ryaneverton",
+  "publishedAt": "2026-10-15T00:17:19.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Claude skill: a read-only morning operator for founders running several companies with agents. One 10-minute review queue. Never sends, spends or deploys.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "automation",
+      "claude-code",
+      "claude-skills",
+      "founders"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-10-15T00:24:03Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-15T07:59:14.448Z",
+  "statut": "nouveau"
+}

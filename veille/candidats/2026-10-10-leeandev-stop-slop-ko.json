@@ -1,0 +1,31 @@
+{
+  "id": "e5c10c0a6e31d0a894507c5045939a1d5a5035e8",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/leeandev/stop-slop-ko",
+  "title": "leeandev/stop-slop-ko",
+  "author": "leeandev",
+  "publishedAt": "2026-10-09T14:05:15.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "한국어 문서에서 AI 티 걷어내기 | Korean version of stop-slop for Claude Code (skills + docx/pptx/xlsx scanner)",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "ai-slop",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-skills",
+      "korean",
+      "stop-slop",
+      "writing"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-09T15:02:32Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-10T07:00:05.409Z",
+  "statut": "nouveau"
+}

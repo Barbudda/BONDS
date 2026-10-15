@@ -1,0 +1,28 @@
+{
+  "id": "98a233992581505e1f930235c32482cc709ee3ac",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/palermomia/backyard-design-skill",
+  "title": "palermomia/backyard-design-skill",
+  "author": "palermomia",
+  "publishedAt": "2026-10-12T01:07:34.000Z",
+  "stars": 1,
+  "score": 5,
+  "description": "AI skill that takes a homeowner from yard photos to a backyard renovation plan: design options, photoreal renderings, a drawing set, budget, bid form and permits checklist.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "ai",
+      "claude-skills",
+      "home-renovation",
+      "landscape-design"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-12T01:08:25Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-12T07:00:05.610Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "8383de6248462a5b3a9afc6a87ff1db7724c6565",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://custodo.ai/assistenti-ai",
+  "title": "Custodo (ai.custodo/custodo)",
+  "author": "ai.custodo",
+  "publishedAt": "2026-10-11T16:18:15.678Z",
+  "stars": 0,
+  "score": -4,
+  "description": "Documents, mail, tasks, CRM and expenses of Italian businesses, from the Custodo archive.",
+  "raw": {
+    "name": "ai.custodo/custodo",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://custodo.ai/assistenti-ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-11T16:18:15.678195Z"
+  },
+  "collecteLe": "2026-10-12T07:00:05.610Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "2891d76a701f0805f13989276dec277c7b83ac70",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://aivikings.ai/",
+  "title": "AiVikings.ai (ai.aivikings/registrar)",
+  "author": "ai.aivikings",
+  "publishedAt": "2026-10-09T11:53:26.129Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Find, register, and manage domains from any AI chat or agent",
+  "raw": {
+    "name": "ai.aivikings/registrar",
+    "version": "1.0.2",
+    "repository": null,
+    "websiteUrl": "https://aivikings.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-09T11:53:26.129253Z"
+  },
+  "collecteLe": "2026-10-10T07:00:05.409Z",
+  "statut": "nouveau"
+}

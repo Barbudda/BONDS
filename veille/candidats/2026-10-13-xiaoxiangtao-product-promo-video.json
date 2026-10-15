@@ -1,0 +1,30 @@
+{
+  "id": "c6c98d605f0dd6ab46fba1af2b67074eb111226b",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/xiaoxiangtao/product-promo-video",
+  "title": "xiaoxiangtao/product-promo-video",
+  "author": "xiaoxiangtao",
+  "publishedAt": "2026-10-13T06:06:52.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent Skill for Apple-keynote-style product intro videos made entirely in code: HTML render(t) → headless Chrome → ffmpeg, with a beat-synced numpy soundtrack driven by one shared timeline.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "code2video",
+      "ffmpeg",
+      "headless-chrome",
+      "promo-video"
+    ],
+    "language": "HTML",
+    "license": "MIT",
+    "pushed_at": "2026-10-13T06:12:12Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-13T07:00:06.201Z",
+  "statut": "nouveau"
+}

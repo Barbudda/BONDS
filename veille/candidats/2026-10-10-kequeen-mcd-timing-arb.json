@@ -1,0 +1,34 @@
+{
+  "id": "e79d0b2dcf8666d002033d19adeda4ebfd89fc7d",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/kequeen/mcd-timing-arb",
+  "title": "kequeen/mcd-timing-arb",
+  "author": "kequeen",
+  "publishedAt": "2026-10-10T06:44:01.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "麦门时序套利引擎 —— 把麦当劳 MCP 数据转成「今天该动还是该等」的行动日历",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "agent",
+      "automation",
+      "coupon",
+      "decision-engine",
+      "mcd",
+      "mcp",
+      "mcp-server",
+      "python",
+      "skill",
+      "workbuddy"
+    ],
+    "language": "Python",
+    "license": null,
+    "pushed_at": "2026-10-10T06:44:14Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-10T07:00:05.409Z",
+  "statut": "nouveau"
+}

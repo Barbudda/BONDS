@@ -1,0 +1,34 @@
+{
+  "id": "9d346ea78bd284a9e66b1429207826b14bd86dee",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/funnysubaru/yuiboard",
+  "title": "funnysubaru/yuiboard",
+  "author": "funnysubaru",
+  "publishedAt": "2026-10-11T04:33:52.000Z",
+  "stars": 0,
+  "score": 1,
+  "description": "A local, read-only progress board for AI-assisted development: reads tasks.md / ADRs, GitHub PRs and Claude Code / Codex sessions to show where every task stands.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "ai",
+      "claude-code",
+      "codex",
+      "dashboard",
+      "developer-tools",
+      "gantt",
+      "local-first",
+      "nodejs",
+      "project-management",
+      "zero-dependency"
+    ],
+    "language": "JavaScript",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-10-11T06:07:24Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-11T07:00:09.089Z",
+  "statut": "nouveau"
+}

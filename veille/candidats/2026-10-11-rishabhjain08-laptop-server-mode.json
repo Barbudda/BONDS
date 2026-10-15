@@ -1,0 +1,30 @@
+{
+  "id": "f7fe2aa6597aac1e66e22e5027dd88b6adf9fc3e",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/rishabhjain08/laptop-server-mode",
+  "title": "rishabhjain08/laptop-server-mode",
+  "author": "rishabhjain08",
+  "publishedAt": "2026-10-11T01:23:36.000Z",
+  "stars": 0,
+  "score": 1,
+  "description": "Tray toggle that keeps a Windows laptop working as a server (lid closed, across restarts) and runs services like Claude Code Remote Control in WSL",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "claude-code",
+      "power-management",
+      "remote-server",
+      "tray",
+      "windows",
+      "wsl"
+    ],
+    "language": "PowerShell",
+    "license": "MIT",
+    "pushed_at": "2026-10-11T06:41:37Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-11T07:00:09.089Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "873ffa9bd2ec19559c534d952165faa601944e55",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/ehnruiz/claude-skills",
+  "title": "ehnruiz/claude-skills",
+  "author": "ehnruiz",
+  "publishedAt": "2026-10-12T00:14:20.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Claude Code skills and subagents: route work across model tiers, hand off between sessions, write tickets people read, keep AI credit out of your commits.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-skills",
+      "jira",
+      "subagents"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-12T00:52:45Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-12T07:00:05.610Z",
+  "statut": "nouveau"
+}

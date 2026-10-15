@@ -1,0 +1,26 @@
+{
+  "id": "59d0d32916b6f3062a888f54803197bccc148cc2",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://www.boardmark.ai/mcp",
+  "title": "BoardMark (ai.boardmark/boardmark)",
+  "author": "ai.boardmark",
+  "publishedAt": "2026-10-09T15:54:04.480Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Issue board for teams: find, create and move issues, run sprints, comment and keep project docs.",
+  "raw": {
+    "name": "ai.boardmark/boardmark",
+    "version": "1.0.26",
+    "repository": null,
+    "websiteUrl": "https://www.boardmark.ai/mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-09T15:54:04.480748Z"
+  },
+  "collecteLe": "2026-10-10T07:00:05.409Z",
+  "statut": "nouveau"
+}

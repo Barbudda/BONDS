@@ -1,0 +1,33 @@
+{
+  "id": "d1c94bae17c191adb08c6b7e1a39e0b003199215",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/realbucksavage/docs-for-claude",
+  "title": "realbucksavage/docs-for-claude",
+  "author": "realbucksavage",
+  "publishedAt": "2026-10-09T09:29:14.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "A plugin for Claude that outputs documents in the format I like.",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "claude",
+      "claude-ai",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-code-skill",
+      "claude-plugin",
+      "claude-skills",
+      "docx",
+      "pdf"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-09T09:30:04Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-10T07:00:05.409Z",
+  "statut": "nouveau"
+}

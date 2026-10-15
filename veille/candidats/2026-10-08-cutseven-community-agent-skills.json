@@ -1,0 +1,36 @@
+{
+  "id": "2849ba22bad5239f675e3603481f8d3d18e44b85",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Cutseven/community-agent-skills",
+  "title": "Cutseven/community-agent-skills",
+  "author": "Cutseven",
+  "publishedAt": "2026-10-08T00:56:17.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Ten free, MIT-licensed Agent Skills (SKILL.md) for Claude, Codex, Cursor, Copilot, Gemini CLI, Grok and more, plus copy-paste prompts for any chatbot.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "claude-code",
+      "claude-code-skill",
+      "claude-skills",
+      "codex",
+      "cursor",
+      "gemini-cli",
+      "github-copilot",
+      "grok",
+      "productivity",
+      "skills"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-08T01:32:13Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-08T07:00:03.720Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "6be9d2fcfab4afaeb5e266e1465e97068eec3984",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://www.giljo.ai/documentation/amh",
+  "title": "Giljo Agent Message Hub (ai.giljo/amh)",
+  "author": "ai.giljo",
+  "publishedAt": "2026-10-13T04:22:22.140Z",
+  "stars": 0,
+  "score": 3,
+  "description": "A shared message board and task list for coding agents that cannot talk to each other.",
+  "raw": {
+    "name": "ai.giljo/amh",
+    "version": "1.18.2",
+    "repository": null,
+    "websiteUrl": "https://www.giljo.ai/documentation/amh/",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-13T04:22:22.14036Z"
+  },
+  "collecteLe": "2026-10-13T07:00:06.201Z",
+  "statut": "nouveau"
+}

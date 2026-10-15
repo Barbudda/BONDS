@@ -1,0 +1,29 @@
+{
+  "id": "d97a6b79b09ee15fd0ed917ee3097f88ee56f1b6",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/nickmokashi/prunegraft",
+  "title": "nickmokashi/prunegraft",
+  "author": "nickmokashi",
+  "publishedAt": "2026-10-07T05:09:05.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "A self-improving skill keeper for Claude Code. Prunes the skills you never use, grafts new ones where your work repeats. Works on Windows.",
+  "raw": {
+    "topic": "claude-code-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "claude-code-skills",
+      "nodejs",
+      "windows"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-07T05:09:10Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-07T07:00:10.279Z",
+  "statut": "nouveau"
+}

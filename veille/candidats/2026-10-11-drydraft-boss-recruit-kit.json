@@ -1,0 +1,30 @@
+{
+  "id": "1c432552d010cacd59a058f233dc671634f4a388",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/drydraft/boss-recruit-kit",
+  "title": "drydraft/boss-recruit-kit",
+  "author": "drydraft",
+  "publishedAt": "2026-10-11T06:51:34.000Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Boss 直聘（zhipin.com）招聘初筛自动化工具链：MV3 扩展 + 本地桥 + 命令行 + 零依赖 MCP 服务器 + DSH 插件 + 技能与坑清单。不使用 CDP，规避站点反爬误判。",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "boss-zhipin",
+      "browser-automation",
+      "chrome-extension",
+      "mcp-server",
+      "recruiting",
+      "recruitment-automation"
+    ],
+    "language": "JavaScript",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-10-11T06:53:41Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-11T07:00:09.089Z",
+  "statut": "nouveau"
+}

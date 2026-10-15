@@ -1,0 +1,30 @@
+{
+  "id": "5c53b85d6ded572845fc4407fd682edd3b7dbbf4",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/alexglonti/agentic-government",
+  "title": "alexglonti/agentic-government",
+  "author": "alexglonti",
+  "publishedAt": "2026-10-13T03:16:09.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Agentic Government: a Claude Code skill where a manager model delegates to cheaper or stronger worker models by task difficulty, a checker verifies before anything counts as done, and a ledger measures cost and rework. By Alex Glonti / Nomad Devs.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "ai-agents",
+      "claude-code",
+      "claude-skills",
+      "developer-tools",
+      "llm",
+      "multi-agent"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-13T03:43:43Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-13T07:00:06.201Z",
+  "statut": "nouveau"
+}

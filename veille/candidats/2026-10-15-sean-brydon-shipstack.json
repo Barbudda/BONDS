@@ -1,0 +1,28 @@
+{
+  "id": "a6802a1f4a6a3f57ead4c98275910cb0d5d59d5a",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/sean-brydon/shipstack",
+  "title": "sean-brydon/shipstack",
+  "author": "sean-brydon",
+  "publishedAt": "2026-10-15T05:57:55.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Rigorous agent workflows for Claude Code, built for Shipyard. A port of pstack: /shipit routes a task to a playbook and proves the work.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agents",
+      "claude-code",
+      "claude-skills",
+      "pstack"
+    ],
+    "language": "MDX",
+    "license": "MIT",
+    "pushed_at": "2026-10-15T07:40:25Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-15T07:59:14.448Z",
+  "statut": "nouveau"
+}

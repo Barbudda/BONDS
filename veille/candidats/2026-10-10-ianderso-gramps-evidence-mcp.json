@@ -1,0 +1,34 @@
+{
+  "id": "dc65ab7f2bc945638f61f2c6354383ac4994c662",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/ianderso/gramps-evidence-mcp",
+  "title": "ianderso/gramps-evidence-mcp",
+  "author": "ianderso",
+  "publishedAt": "2026-10-09T03:34:47.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "MCP server for evidence-disciplined genealogy: read/write access to a self-hosted Gramps Web tree where every fact carries a citation, plus a read-only reference layer over legacy GEDCOM exports.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "citations",
+      "family-history",
+      "gedcom",
+      "genealogy",
+      "gramps",
+      "gramps-web",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "python"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-10T03:48:56Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-10T07:00:05.409Z",
+  "statut": "nouveau"
+}

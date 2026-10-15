@@ -1,0 +1,29 @@
+{
+  "id": "6d244c9e4b046f092b6da21942189d1f90a02db5",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/aeither/hsk-studio-mcp",
+  "title": "aeither/hsk-studio-mcp",
+  "author": "aeither",
+  "publishedAt": "2026-10-15T03:28:36.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Read-only MCP server: HSK vocabulary, graded Chinese readings and level checks. No key needed.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "chinese",
+      "hsk",
+      "language-learning",
+      "mcp",
+      "mcp-server"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-15T04:22:57Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-15T07:59:14.448Z",
+  "statut": "nouveau"
+}

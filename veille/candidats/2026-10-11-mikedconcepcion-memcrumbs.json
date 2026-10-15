@@ -1,0 +1,31 @@
+{
+  "id": "2c1c36bf84ee2e207aaef6d1465f8d008cfc1c46",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/mikedconcepcion/memcrumbs",
+  "title": "mikedconcepcion/memcrumbs",
+  "author": "mikedconcepcion",
+  "publishedAt": "2026-10-11T06:41:55.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Project memory for coding agents: a small markdown wiki your agent reads first, and a local index that answers in a few hundred tokens.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "agent-memory",
+      "claude-code",
+      "coding-agents",
+      "fts5",
+      "python",
+      "sqlite",
+      "wiki"
+    ],
+    "language": "Python",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-10-11T06:44:31Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-11T07:00:09.089Z",
+  "statut": "nouveau"
+}

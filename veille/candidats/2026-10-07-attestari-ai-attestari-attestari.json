@@ -1,0 +1,31 @@
+{
+  "id": "1c6bdee1d2f33d55b68e7ef964a2278fabf599d2",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://attestari.ai/",
+  "title": "Attestari (ai.attestari/attestari)",
+  "author": "ai.attestari",
+  "publishedAt": "2026-10-06T22:35:33.224Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Attestari's verdict on an npm or PyPI package version, asked before an agent installs it.",
+  "raw": {
+    "name": "ai.attestari/attestari",
+    "version": "0.2.1",
+    "repository": null,
+    "websiteUrl": "https://attestari.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [
+      {
+        "registryType": "pypi",
+        "identifier": "attestari-mcp"
+      }
+    ],
+    "status": "active",
+    "updatedAt": "2026-10-06T22:35:33.224532Z"
+  },
+  "collecteLe": "2026-10-07T07:00:10.279Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "2b806090702d5956b514a1099b12ce457f5919dd",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Slight76/data-standards",
+  "title": "Slight76/data-standards",
+  "author": "Slight76",
+  "publishedAt": "2026-10-07T04:07:54.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Team data standards for developers and AI agents: database design, naming, Postgres, migrations, persistence, caching, backup and restore",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "standards"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-10-07T04:27:59Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-07T07:00:10.279Z",
+  "statut": "nouveau"
+}

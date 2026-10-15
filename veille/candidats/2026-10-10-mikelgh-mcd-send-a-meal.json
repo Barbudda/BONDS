@@ -1,0 +1,32 @@
+{
+  "id": "aac5d480f48b11199e516bb0157d60bf263372c1",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/mikelgh/mcd-send-a-meal",
+  "title": "mikelgh/mcd-send-a-meal",
+  "author": "mikelgh",
+  "publishedAt": "2026-10-09T12:27:07.000Z",
+  "stars": 5,
+  "score": 3,
+  "description": "麦麦代送 mcd-send-a-meal：用麦当劳中国 MCP 给「别人」点一份（M-CODE 程序员创意开发大赛参赛项目）",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "agent",
+      "food-delivery",
+      "llm",
+      "mcdonald",
+      "mcp",
+      "mcp-server",
+      "skill",
+      "workbuddy"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-10T01:49:58Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-10T07:00:05.409Z",
+  "statut": "nouveau"
+}

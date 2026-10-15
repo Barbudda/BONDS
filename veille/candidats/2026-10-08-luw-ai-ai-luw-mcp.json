@@ -1,0 +1,31 @@
+{
+  "id": "e74e08d54d1eafe8db5d6900299b1e7b8e2a036f",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/Luvi-io/luw-mcp",
+  "title": "Luw.ai (ai.luw/mcp)",
+  "author": "ai.luw",
+  "publishedAt": "2026-10-07T19:28:49.198Z",
+  "stars": 0,
+  "score": 4,
+  "description": "AI interior, exterior and landscape design, photoreal rendering, image editing, video and 3D.",
+  "raw": {
+    "name": "ai.luw/mcp",
+    "version": "0.1.0",
+    "repository": "https://github.com/Luvi-io/luw-mcp",
+    "websiteUrl": "https://luw.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [
+      {
+        "registryType": "npm",
+        "identifier": "@luw-ai/mcp"
+      }
+    ],
+    "status": "active",
+    "updatedAt": "2026-10-07T19:28:49.198519Z"
+  },
+  "collecteLe": "2026-10-08T07:00:03.720Z",
+  "statut": "nouveau"
+}

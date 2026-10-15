@@ -1,0 +1,26 @@
+{
+  "id": "ed112ba21b600861c91ee8caf0d8a49b80282428",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://insideralpha.ai/docs/mcp?utm_source=mcp-registry",
+  "title": "InsiderAlpha (ai.insideralpha/insider-alpha)",
+  "author": "ai.insideralpha",
+  "publishedAt": "2026-10-12T00:32:11.423Z",
+  "stars": 0,
+  "score": -1,
+  "description": "SEC Form 4 insider buys, deduplicated, with 10b5-1 flags, 8-K catalysts and a pre-open daily plan.",
+  "raw": {
+    "name": "ai.insideralpha/insider-alpha",
+    "version": "1.0.1",
+    "repository": null,
+    "websiteUrl": "https://insideralpha.ai/docs/mcp?utm_source=mcp-registry",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-12T00:32:11.423354Z"
+  },
+  "collecteLe": "2026-10-12T07:00:05.610Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "7275482a9b38963f3d04b3b64d6ca220701207e5",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/Magic-of-Jafo/pet-lab",
+  "title": "Magic-of-Jafo/pet-lab",
+  "author": "Magic-of-Jafo",
+  "publishedAt": "2026-10-07T00:47:17.000Z",
+  "stars": 0,
+  "score": 1,
+  "description": "Vibe coding for the Commodore PET: describe a program in plain English, an AI writes and tests it on an emulated PET 4032 in Docker, and you run it on your real PET.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "6502",
+      "ai-agents",
+      "basic",
+      "claude",
+      "claude-code",
+      "commodore",
+      "commodore-pet",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "retrocomputing",
+      "vice-emulator",
+      "vintage-computing"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-07T01:04:39Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-07T07:00:10.279Z",
+  "statut": "nouveau"
+}

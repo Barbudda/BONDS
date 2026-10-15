@@ -1,0 +1,26 @@
+{
+  "id": "c385c158162d484310ff92f5751ad21db41b0848",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/michalstrnadel/dsght-landing",
+  "title": "ai.dsght/public",
+  "author": "ai.dsght",
+  "publishedAt": "2026-10-11T15:55:46.224Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Read-only MCP access to DSGHT.ai published foresight and country-grounded claim resolution.",
+  "raw": {
+    "name": "ai.dsght/public",
+    "version": "1.2.0",
+    "repository": "https://github.com/michalstrnadel/dsght-landing",
+    "websiteUrl": "https://www.dsght.ai/install",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-11T15:55:46.224749Z"
+  },
+  "collecteLe": "2026-10-12T07:00:05.610Z",
+  "statut": "nouveau"
+}

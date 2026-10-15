@@ -1,0 +1,41 @@
+{
+  "id": "772664f05ece9c780a2cc19bd063643ad1fe3c03",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/nrzz/claude-session-tidy",
+  "title": "nrzz/claude-session-tidy",
+  "author": "nrzz",
+  "publishedAt": "2026-10-15T04:47:07.000Z",
+  "stars": 0,
+  "score": 1,
+  "description": "List, delete, keep and restore your Claude Code sessions: a trash with restore, a keep list that outlives the 30-day sweep, and a tidy that finds empty and orphaned sessions. Zero tokens.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "agentic-coding",
+      "ai-coding",
+      "anthropic",
+      "backup",
+      "claude",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-code-toolkit",
+      "cleanup",
+      "cli",
+      "developer-tools",
+      "disk-space",
+      "nodejs",
+      "retention",
+      "sessions",
+      "transcript",
+      "zero-dependency"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-15T07:28:28Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-15T07:59:14.448Z",
+  "statut": "nouveau"
+}

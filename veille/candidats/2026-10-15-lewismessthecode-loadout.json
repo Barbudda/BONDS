@@ -1,0 +1,30 @@
+{
+  "id": "af405627fdbf12c3645ef2cdf75c35ad4982be7a",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/lewismessthecode/loadout",
+  "title": "lewismessthecode/loadout",
+  "author": "lewismessthecode",
+  "publishedAt": "2026-10-15T05:53:16.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "A local manager for agent skills on macOS: one list across Claude Code, Codex, Cursor and more, with usage heatmaps.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "codex",
+      "cursor",
+      "macos",
+      "tauri"
+    ],
+    "language": "Rust",
+    "license": "MIT",
+    "pushed_at": "2026-10-15T07:34:06Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-15T07:59:14.448Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "6cb886fc862f03ebc3ec4ff949c48f59746f6fc2",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/novanoticia/whatsapp-ai-changelog-plugin",
+  "title": "novanoticia/whatsapp-ai-changelog-plugin",
+  "author": "novanoticia",
+  "publishedAt": "2026-10-09T15:54:44.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Plugin para Claude orientado al seguimiento de novedades de inteligencia artificial y la preparación de contenido para WhatsApp.",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "artificial-intelligence",
+      "changelog",
+      "claude",
+      "claude-plugin",
+      "whatsapp"
+    ],
+    "language": "Python",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-10-09T16:52:02Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-10T07:00:05.409Z",
+  "statut": "nouveau"
+}

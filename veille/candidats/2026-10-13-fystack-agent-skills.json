@@ -1,0 +1,29 @@
+{
+  "id": "1632bf725df3a75c42ab27e56ade5a4b616942af",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/fystack/agent-skills",
+  "title": "fystack/agent-skills",
+  "author": "fystack",
+  "publishedAt": "2026-10-13T05:56:31.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent skills that teach AI coding assistants to build on Fystack: REST API, TypeScript and Go SDKs, webhooks, and approval/policy setup.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "custody",
+      "fystack",
+      "mpc"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-10-13T05:56:43Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-13T07:00:06.201Z",
+  "statut": "nouveau"
+}

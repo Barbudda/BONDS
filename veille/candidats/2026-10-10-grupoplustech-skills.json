@@ -1,0 +1,32 @@
+{
+  "id": "4c26759db01a0151d6cc43cba31d4a8c685e313e",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/grupoplustech/skills",
+  "title": "grupoplustech/skills",
+  "author": "grupoplustech",
+  "publishedAt": "2026-10-10T03:48:16.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Curated, multi-runtime agent skills (Hermes, Claude, Cursor, Gemini, GPT) focusing on DevOps, Systems, Integrations and Ham Radio",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "cursor-rules",
+      "devops",
+      "dmr",
+      "gemini",
+      "ham-radio",
+      "hermes-agent"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-10-10T04:12:22Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-10T07:00:05.409Z",
+  "statut": "nouveau"
+}

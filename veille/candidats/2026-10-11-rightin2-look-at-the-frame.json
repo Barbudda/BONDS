@@ -1,0 +1,29 @@
+{
+  "id": "53cf0d553810693af096ca3a13e67a8b311f882e",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/rightin2/look-at-the-frame",
+  "title": "rightin2/look-at-the-frame",
+  "author": "rightin2",
+  "publishedAt": "2026-10-11T05:42:50.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "A Claude skill for when attempts keep failing. It finds the assumption every attempt shares and changes that, instead of trying a fourth variation.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "claude-skills",
+      "debugging",
+      "reasoning"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-10-11T05:42:56Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-11T07:00:09.089Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "07076f72294f9faf84289e9608a80314addad238",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/pocketbasecloud/mcp",
+  "title": "pocketbasecloud/mcp",
+  "author": "pocketbasecloud",
+  "publishedAt": "2026-10-15T03:26:39.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Official MCP server for PocketBase Cloud: connect Claude, ChatGPT, Cursor, VS Code and more to your projects, PocketBase instances and deploys.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "chatgpt",
+      "claude",
+      "cursor",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "oauth",
+      "pocketbase",
+      "pocketbase-cloud",
+      "vscode"
+    ],
+    "language": "JavaScript",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-10-15T04:26:39Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-15T07:59:14.448Z",
+  "statut": "nouveau"
+}

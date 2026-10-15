@@ -1,0 +1,29 @@
+{
+  "id": "07972abad2e036f960844b20cd392b7bd830c456",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/JoelBerus/market-brief",
+  "title": "JoelBerus/market-brief",
+  "author": "JoelBerus",
+  "publishedAt": "2026-10-07T02:06:29.000Z",
+  "stars": 1,
+  "score": 3,
+  "description": "Nota diaria de tus acciones en lenguaje simple: una skill para Claude, Codex, Cursor, Gemini CLI y Copilot. Página web, correo o ambos.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude",
+      "codex",
+      "spanish",
+      "stocks"
+    ],
+    "language": "HTML",
+    "license": "MIT",
+    "pushed_at": "2026-10-07T02:06:34Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-07T07:00:10.279Z",
+  "statut": "nouveau"
+}

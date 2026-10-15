@@ -1,0 +1,26 @@
+{
+  "id": "44620efe6086dbed4d4f14da6b71de43b625585f",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://coreplex.ai/agents",
+  "title": "Coreplex (ai.coreplex/shopping)",
+  "author": "ai.coreplex",
+  "publishedAt": "2026-10-11T16:50:43.262Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Search, compare prices and find official stores across brands that sell on Shopify.",
+  "raw": {
+    "name": "ai.coreplex/shopping",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://coreplex.ai/agents",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-11T16:50:43.262757Z"
+  },
+  "collecteLe": "2026-10-12T07:00:05.610Z",
+  "statut": "nouveau"
+}

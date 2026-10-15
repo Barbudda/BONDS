@@ -1,0 +1,32 @@
+{
+  "id": "5ccc9dc36b0b5e255b3950f14c9fa93cd99d4098",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/jasahorro/Claude-Safety-Reviewer-Skill",
+  "title": "jasahorro/Claude-Safety-Reviewer-Skill",
+  "author": "jasahorro",
+  "publishedAt": "2026-10-12T02:36:38.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "A Claude skill that runs a six-point safety review (permissions, dependencies, network, data exposure, author trust, red flags) on MCP servers, skills and packages before you install them",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "ai-security",
+      "anthropic",
+      "claude",
+      "claude-skills",
+      "mcp",
+      "nextwork",
+      "prompt-injection",
+      "supply-chain-security"
+    ],
+    "language": null,
+    "license": null,
+    "pushed_at": "2026-10-12T02:38:54Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-12T07:00:05.610Z",
+  "statut": "nouveau"
+}

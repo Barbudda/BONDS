@@ -1,0 +1,33 @@
+{
+  "id": "0c87be70545edfb72e8ec55c9dfde509f80d8f39",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/ccai40359-wq/agent-skill-forx",
+  "title": "ccai40359-wq/agent-skill-forx",
+  "author": "ccai40359-wq",
+  "publishedAt": "2026-10-15T06:41:25.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Human-like X (Twitter) operations for AI agents - like, scroll, follow, quote, reply, post through your own logged-in browser. Ships as an Agent Skill and an MCP server.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "automation",
+      "cdp",
+      "codex-skill",
+      "llm-tools",
+      "mcp",
+      "playwright",
+      "twitter"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-15T06:50:53Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-15T07:59:14.448Z",
+  "statut": "nouveau"
+}

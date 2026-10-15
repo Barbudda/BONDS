@@ -1,0 +1,26 @@
+{
+  "id": "d80d932d9329de1dc92deb9f1e65aec0abd1e1ac",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://docs.ankra.ai/platform/mcp-server",
+  "title": "Ankra (ai.ankra/platform)",
+  "author": "ai.ankra",
+  "publishedAt": "2026-10-10T08:35:26.393Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Deploy and operate Kubernetes: clusters, stacks, apps, logs, metrics and security, with OAuth.",
+  "raw": {
+    "name": "ai.ankra/platform",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://docs.ankra.ai/platform/mcp-server",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-10T08:35:26.39314Z"
+  },
+  "collecteLe": "2026-10-11T07:00:09.089Z",
+  "statut": "nouveau"
+}

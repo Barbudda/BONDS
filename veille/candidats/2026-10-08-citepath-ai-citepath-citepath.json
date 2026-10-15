@@ -1,0 +1,26 @@
+{
+  "id": "1b8f40b049c0f552a0011c5bf1ed87272e7bf8dc",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/homezloco/citepath",
+  "title": "citepath (ai.citepath/citepath)",
+  "author": "ai.citepath",
+  "publishedAt": "2026-10-07T04:19:56.698Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Citepath public MCP server for LLM readiness audits and public scan results.",
+  "raw": {
+    "name": "ai.citepath/citepath",
+    "version": "0.1.0",
+    "repository": "https://github.com/homezloco/citepath",
+    "websiteUrl": "https://citepath.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-07T04:19:56.698869Z"
+  },
+  "collecteLe": "2026-10-08T07:00:03.720Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "388a8a4a73dbdf53b40207d2ee25bad53e389683",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/japan-opendata-lab/japan-official-data-megabank",
+  "title": "japan-opendata-lab/japan-official-data-megabank",
+  "author": "japan-opendata-lab",
+  "publishedAt": "2026-10-14T12:10:38.000Z",
+  "stars": 0,
+  "score": 1,
+  "description": "Official Python SDK & Starter Kit for Japan Official Data Megabank API (US-Standard Normalized Open Data)",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "claude-desktop",
+      "cursor",
+      "duckdb",
+      "japan-data",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "open-data"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-15T05:57:07Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-15T07:59:14.448Z",
+  "statut": "nouveau"
+}

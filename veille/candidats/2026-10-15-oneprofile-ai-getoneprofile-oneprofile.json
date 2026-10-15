@@ -1,0 +1,26 @@
+{
+  "id": "ec2d468e19c4efc7712f247803f2fb4cdd260544",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/getoneprofile/connectors",
+  "title": "Oneprofile (ai.getoneprofile/oneprofile)",
+  "author": "ai.getoneprofile",
+  "publishedAt": "2026-10-13T21:27:27.002Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Find prospects, research them, and run email and LinkedIn outreach in your Oneprofile workspace.",
+  "raw": {
+    "name": "ai.getoneprofile/oneprofile",
+    "version": "1.0.0",
+    "repository": "https://github.com/getoneprofile/connectors",
+    "websiteUrl": "https://docs.getoneprofile.ai/integrations/ai-apps",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-13T21:27:27.002532Z"
+  },
+  "collecteLe": "2026-10-15T07:59:14.448Z",
+  "statut": "nouveau"
+}

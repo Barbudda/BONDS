@@ -1,0 +1,29 @@
+{
+  "id": "8651a98285b108dbc6ef79e00c81d7dc0d30734d",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/pipeworx-io/mcp-meetup",
+  "title": "pipeworx-io/mcp-meetup",
+  "author": "pipeworx-io",
+  "publishedAt": "2026-10-15T03:49:56.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Meetup MCP — wraps Meetup's public GraphQL API (api.meetup.com, free, no auth)",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "mcp",
+      "mcp-server",
+      "meetup",
+      "model-context-protocol",
+      "pipeworx"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-15T03:50:00Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-15T07:59:14.448Z",
+  "statut": "nouveau"
+}

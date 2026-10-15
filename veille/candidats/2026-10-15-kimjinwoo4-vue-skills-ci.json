@@ -1,0 +1,40 @@
+{
+  "id": "0ca9875830dbac0916311d0540bdd627940c3425",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/KIMJINWOO4/vue-skills-ci",
+  "title": "KIMJINWOO4/vue-skills-ci",
+  "author": "KIMJINWOO4",
+  "publishedAt": "2026-10-15T07:12:18.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Drop-in GitHub Actions CI for Vue and Nuxt, plus 19 checks for upgrade traps, SSR leaks and exposed secrets that linters miss",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ci",
+      "claude-code",
+      "claude-skills",
+      "github-action",
+      "github-actions",
+      "lint",
+      "nuxt",
+      "pinia",
+      "reusable-workflow",
+      "sarif",
+      "vite",
+      "vitest",
+      "vue",
+      "vue3",
+      "vueuse"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-15T07:45:28Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-15T07:59:14.448Z",
+  "statut": "nouveau"
+}

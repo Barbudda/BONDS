@@ -1,0 +1,35 @@
+{
+  "id": "86e8bd1f8bced98ab1cd67e3e81408cf814a7dfd",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/cdalton713/obsidian-crud-mcp",
+  "title": "cdalton713/obsidian-crud-mcp",
+  "author": "cdalton713",
+  "publishedAt": "2026-10-07T04:31:18.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "MCP server that lets AI agents search, read, create, update, and delete Obsidian notes. Run locally or in the cloud with S3 storage.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "knowledge-management",
+      "markdown",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "obsidian",
+      "remotely-save",
+      "s3",
+      "self-hosted",
+      "typescript"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-07T04:47:15Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-07T07:00:10.279Z",
+  "statut": "nouveau"
+}

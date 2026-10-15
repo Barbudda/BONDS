@@ -1,0 +1,38 @@
+{
+  "id": "12ddc359b1d707d67e44dbb09f4564dea9d43633",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/imoneys10k/poster-dl",
+  "title": "imoneys10k/poster-dl",
+  "author": "imoneys10k",
+  "publishedAt": "2026-10-13T01:20:45.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "说出片名,海报到手 · Name the title, get the poster. An agent skill that downloads movie & TV posters at the quality you pick — no API key needed. Claude Code / Codex / Cursor / Gemini CLI.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skill",
+      "agent-skills",
+      "ai-agent",
+      "claude-code",
+      "claude-skill",
+      "claude-skills",
+      "codex",
+      "cursor",
+      "gemini-cli",
+      "imdb",
+      "movie-poster",
+      "poster",
+      "python",
+      "tmdb"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-13T02:19:01Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-13T07:00:06.201Z",
+  "statut": "nouveau"
+}

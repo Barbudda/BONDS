@@ -1,0 +1,34 @@
+{
+  "id": "2959f704ddd82ab42be2435df24856c4a4879414",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/velin-api/velin-mcp",
+  "title": "velin-api/velin-mcp",
+  "author": "velin-api",
+  "publishedAt": "2026-10-07T06:57:52.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Zero-dependency MCP server: image generation (Nano Banana Pro/2, GPT Image 2/2.5) and Suno 5.5 music via VELIN",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-music",
+      "claude-desktop",
+      "cursor",
+      "gpt-image-2",
+      "image-generation",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "nano-banana",
+      "suno"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-07T06:57:59Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-07T07:00:10.279Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "9829908137f9c173c372e6d2f3cc7ab8952b5e81",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/kipmcc/aviado-mcp",
+  "title": "Aviado AI (ai.aviado/health)",
+  "author": "ai.aviado",
+  "publishedAt": "2026-10-14T22:32:07.077Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Cited supplement evidence, biomarker effects, interaction checks and brand quality",
+  "raw": {
+    "name": "ai.aviado/health",
+    "version": "0.3.0",
+    "repository": "https://github.com/kipmcc/aviado-mcp",
+    "websiteUrl": "https://aviado.ai/docs",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-14T22:32:07.077801Z"
+  },
+  "collecteLe": "2026-10-15T07:59:14.448Z",
+  "statut": "nouveau"
+}

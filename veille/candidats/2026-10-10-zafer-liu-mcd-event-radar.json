@@ -1,0 +1,31 @@
+{
+  "id": "f438c2855bbaa20f4e0b8d515d861787c0b8e7f3",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/Zafer-Liu/mcd-event-radar",
+  "title": "Zafer-Liu/mcd-event-radar",
+  "author": "Zafer-Liu",
+  "publishedAt": "2026-10-09T11:28:06.000Z",
+  "stars": 67,
+  "score": 6,
+  "description": "麦当劳 MCP Agent Skill：查「附近有什么麦麦活动」，生成卡通活动地图——门店位置取自官方经纬度，只展示已核实可预约场次 🍟",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "agent-skill",
+      "event-map",
+      "mcdonalds",
+      "mcp",
+      "mcp-server",
+      "skill",
+      "workbuddy"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-10T04:01:13Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-10T07:00:05.409Z",
+  "statut": "nouveau"
+}

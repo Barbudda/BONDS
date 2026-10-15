@@ -1,0 +1,28 @@
+{
+  "id": "bd04b806d814278456dc44ccba7be1208bbe7d8a",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/gabosa-cajado/skills-cajado",
+  "title": "gabosa-cajado/skills-cajado",
+  "author": "gabosa-cajado",
+  "publishedAt": "2026-10-09T02:54:32.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Claude Code skills: skill-trimmer (prune unused skills, plugins and connectors) and skill-router (pick the right skill when several compete)",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "claude-skills",
+      "skills"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-09T17:32:27Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-10T07:00:05.409Z",
+  "statut": "nouveau"
+}

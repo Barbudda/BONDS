@@ -1,0 +1,30 @@
+{
+  "id": "f5d3e9e0fb44c91c2e34e77921c6c58fcb899a76",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/verbodh-pte-ltd/motion-skills",
+  "title": "verbodh-pte-ltd/motion-skills",
+  "author": "verbodh-pte-ltd",
+  "publishedAt": "2026-10-13T02:23:05.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Claude Code skills: animated explainer films, web films with Motion, training guides and narrated training videos",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "claude-code",
+      "claude-skills",
+      "explainer-video",
+      "manim",
+      "motion",
+      "video"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-13T04:58:34Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-13T07:00:06.201Z",
+  "statut": "nouveau"
+}

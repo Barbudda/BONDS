@@ -1,0 +1,29 @@
+{
+  "id": "30108c3a1c604aaea64f6b56a62d29a550dcdc14",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/SDNick484/mcp-server-shieldtv",
+  "title": "SDNick484/mcp-server-shieldtv",
+  "author": "SDNick484",
+  "publishedAt": "2026-10-07T06:28:54.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "MCP server for NVIDIA Shield TV via the Android TV Remote protocol v2",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "android-tv",
+      "home-automation",
+      "mcp",
+      "mcp-server",
+      "nvidia-shield"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-07T06:56:01Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-07T07:00:10.279Z",
+  "statut": "nouveau"
+}

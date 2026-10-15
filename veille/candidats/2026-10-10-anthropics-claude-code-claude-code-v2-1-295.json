@@ -1,0 +1,20 @@
+{
+  "id": "99aff9c7a1941ae460fd7c3c0a48a69f9b3818fb",
+  "source": "atom-feeds",
+  "kind": "cli",
+  "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.295",
+  "title": "anthropics/claude-code — Claude Code v2.1.295",
+  "author": null,
+  "publishedAt": "2026-10-08T19:48:16.000Z",
+  "stars": 0,
+  "score": 8,
+  "description": "• Added onFailure: \"block\" for command and HTTP hooks: a hook that can't start, times out, or exits with an unexpected code blocks the action instead of letting it through • Added Program Status Protocol (OSC 7501) support: terminals that implement it can show whether Claude Code is working, waiting",
+  "raw": {
+    "repo": "anthropics/claude-code",
+    "feed": "changelog",
+    "feedUrl": "https://raw.githubusercontent.com/anthropics/claude-code/main/feed.xml",
+    "entryId": "https://github.com/anthropics/claude-code/releases/tag/v2.1.295"
+  },
+  "collecteLe": "2026-10-10T07:00:05.409Z",
+  "statut": "nouveau"
+}

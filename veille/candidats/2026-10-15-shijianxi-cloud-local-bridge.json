@@ -1,0 +1,33 @@
+{
+  "id": "018befe29f97b2c34284c589b7176c5390a674ba",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/ShiJianXi/cloud-local-bridge",
+  "title": "ShiJianXi/cloud-local-bridge",
+  "author": "ShiJianXi",
+  "publishedAt": "2026-10-15T03:51:17.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Claude Code plugin: hand work from a cloud session (Claude Code on the web, claude.ai/code) to a local Claude Desktop or Remote Control session and get the result back",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "anthropic",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-code-skill",
+      "claude-desktop",
+      "claude-skills",
+      "remote-control"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-10-15T06:15:56Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-15T07:59:14.448Z",
+  "statut": "nouveau"
+}

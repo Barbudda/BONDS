@@ -1,0 +1,26 @@
+{
+  "id": "152e5ab5fe790622c94faa94720774fb670647ce",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://audiomap.ai/en/docs/mcp-setup",
+  "title": "AudioMap (ai.audiomap/audiomap)",
+  "author": "ai.audiomap",
+  "publishedAt": "2026-10-07T18:51:37.296Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Search, read and ask questions about your AudioMap transcripts, notes, speakers and clips.",
+  "raw": {
+    "name": "ai.audiomap/audiomap",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://audiomap.ai/en/docs/mcp-setup",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-07T18:51:37.29615Z"
+  },
+  "collecteLe": "2026-10-08T07:00:03.720Z",
+  "statut": "nouveau"
+}

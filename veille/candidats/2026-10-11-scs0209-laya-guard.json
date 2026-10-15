@@ -1,0 +1,34 @@
+{
+  "id": "9731425fb3e7a16f9a221ac56caf898f7727f24a",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/scs0209/laya-guard",
+  "title": "scs0209/laya-guard",
+  "author": "scs0209",
+  "publishedAt": "2026-10-11T03:55:14.000Z",
+  "stars": 0,
+  "score": 1,
+  "description": "Free local guardrail for AI coding agents: every tool_call judged on-device (regex + Laya), allow/review/block",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "ai-agents",
+      "ai-safety",
+      "claude-code",
+      "coding-assistant",
+      "fastapi",
+      "guardrails",
+      "llm-security",
+      "local-first",
+      "prompt-injection",
+      "security"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-11T06:20:45Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-11T07:00:09.089Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "40e45689e7be9f0a1db02fef0ecc4d8e6d47a9ba",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/gregodouglas/plantuml-diagrams-skill",
+  "title": "gregodouglas/plantuml-diagrams-skill",
+  "author": "gregodouglas",
+  "publishedAt": "2026-10-15T06:43:32.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "PlantUML diagrams that render clean, do not overlap, and fit slides or pages: an Agent Skill with puml-new / puml-check / puml-render helpers.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "c4",
+      "diagrams",
+      "plantuml",
+      "uml"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-15T06:47:04Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-15T07:59:14.448Z",
+  "statut": "nouveau"
+}

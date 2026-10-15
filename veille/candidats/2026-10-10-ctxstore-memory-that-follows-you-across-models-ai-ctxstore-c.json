@@ -1,0 +1,26 @@
+{
+  "id": "473e18b6ac9346fa41bf083e0f5d2a7f733fb49b",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/ctxstore-ai/ctxstore-mcp",
+  "title": "ctxstore — memory that follows you across models (ai.ctxstore/ctxstore-mcp)",
+  "author": "ai.ctxstore",
+  "publishedAt": "2026-10-09T17:35:59.069Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Persistent memory for AI agents: keyed facts, a wake bundle each session, one memory in every model.",
+  "raw": {
+    "name": "ai.ctxstore/ctxstore-mcp",
+    "version": "1.1.2",
+    "repository": "https://github.com/ctxstore-ai/ctxstore-mcp",
+    "websiteUrl": "https://ctxstore.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-09T17:35:59.069807Z"
+  },
+  "collecteLe": "2026-10-10T07:00:05.409Z",
+  "statut": "nouveau"
+}

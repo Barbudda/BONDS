@@ -1,0 +1,26 @@
+{
+  "id": "14a744f85d4a8d639bd4bc1eaafc60483ed6a29b",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://kijito.ai/",
+  "title": "Kijito (ai.kijito/kijito)",
+  "author": "ai.kijito",
+  "publishedAt": "2026-10-05T18:21:54.099Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Shared memory and mail for your AI agents. Verified with Claude Code; other MCP clients in testing.",
+  "raw": {
+    "name": "ai.kijito/kijito",
+    "version": "0.1.0",
+    "repository": null,
+    "websiteUrl": "https://kijito.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-05T18:21:54.099479Z"
+  },
+  "collecteLe": "2026-10-08T07:00:03.720Z",
+  "statut": "nouveau"
+}

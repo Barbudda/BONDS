@@ -1,0 +1,36 @@
+{
+  "id": "f6aa28df9eb17683ca895d56a77093f227fa75f4",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/justuchena/design-contract",
+  "title": "justuchena/design-contract",
+  "author": "justuchena",
+  "publishedAt": "2026-10-14T19:51:06.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "A design-doc method, 152 design-system references, and a checker that enforces the rules a machine can hold. Because a design system written down is a claim; one that runs is a contract.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "accessibility",
+      "agent-skills",
+      "ai-agents",
+      "claude-code",
+      "design-review",
+      "design-system",
+      "design-tokens",
+      "developer-tools",
+      "frontend",
+      "linter",
+      "tailwindcss",
+      "wcag"
+    ],
+    "language": "HTML",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-10-15T07:44:42Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-15T07:59:14.448Z",
+  "statut": "nouveau"
+}

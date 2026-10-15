@@ -1,0 +1,29 @@
+{
+  "id": "b14458b7459f4e761e2ab0439fc7731c7423d365",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/alinaqi/demo-video-skill",
+  "title": "alinaqi/demo-video-skill",
+  "author": "alinaqi",
+  "publishedAt": "2026-10-09T17:14:55.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Claude Code skill: record captioned Playwright walkthrough videos as visual proof, with an ffmpeg SSIM motion gate",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "claude-code",
+      "claude-skills",
+      "demo-video",
+      "ffmpeg",
+      "playwright"
+    ],
+    "language": "Shell",
+    "license": "MIT",
+    "pushed_at": "2026-10-09T17:15:01Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-10T07:00:05.409Z",
+  "statut": "nouveau"
+}

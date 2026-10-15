@@ -1,0 +1,32 @@
+{
+  "id": "a539c3af39efc8a358129f78f4f82ab96bcc6b91",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/teddysbeach/hancomdocs-skills",
+  "title": "teddysbeach/hancomdocs-skills",
+  "author": "teddysbeach",
+  "publishedAt": "2026-10-15T06:10:31.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "한컴독스(웹 한글) 문서를 Claude가 브라우저로 읽고 고치는 Claude Code 스킬 묶음",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "claude-code",
+      "claude-plugin",
+      "claude-skills",
+      "hancom",
+      "hancomdocs",
+      "hwp",
+      "hwpx",
+      "korean"
+    ],
+    "language": "HTML",
+    "license": "MIT",
+    "pushed_at": "2026-10-15T07:21:17Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-15T07:59:14.448Z",
+  "statut": "nouveau"
+}

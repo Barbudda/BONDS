@@ -1,0 +1,32 @@
+{
+  "id": "8933844b35ff16da407b636175d9ba32aa1862e2",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Vic-Chen-160/ikea-style-manual",
+  "title": "Vic-Chen-160/ikea-style-manual",
+  "author": "Vic-Chen-160",
+  "publishedAt": "2026-10-12T05:44:52.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Your agent writes docs nobody reads. Make it draw IKEA-style assembly manuals instead — one self-contained HTML file.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-skills",
+      "documentation",
+      "ikea",
+      "instructions",
+      "svg"
+    ],
+    "language": "HTML",
+    "license": "MIT",
+    "pushed_at": "2026-10-12T05:56:13Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-12T07:00:05.610Z",
+  "statut": "nouveau"
+}

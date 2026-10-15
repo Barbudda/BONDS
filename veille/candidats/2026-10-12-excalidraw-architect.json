@@ -1,0 +1,41 @@
+{
+  "id": "e795a21d92af2b2fe53d25abf7b3c102ee212511",
+  "source": "npm",
+  "kind": "skill",
+  "url": "https://www.npmjs.com/package/excalidraw-architect",
+  "title": "excalidraw-architect",
+  "author": "GitHub Actions",
+  "publishedAt": "2026-10-11T16:29:44.047Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Discuss backend architecture in pictures with your coding agent — picks the diagram type and zoom level for the question, then draws it on a live Excalidraw canvas. Agent skill, MCP server, and CLI.",
+  "raw": {
+    "version": "0.2.0",
+    "repository": "https://github.com/LeeJuOh/excalidraw-architect",
+    "homepage": "https://github.com/LeeJuOh/excalidraw-architect#readme",
+    "license": "MIT",
+    "keywords": [
+      "mcp",
+      "mcp-server",
+      "excalidraw",
+      "model-context-protocol",
+      "ai",
+      "drawing",
+      "diagrams",
+      "canvas",
+      "real-time",
+      "websocket",
+      "visualization",
+      "claude",
+      "ai-tools",
+      "claude-skill",
+      "agent-skills",
+      "cli",
+      "ai-agents"
+    ],
+    "downloadsWeekly": 32,
+    "keyword": "claude-skill"
+  },
+  "collecteLe": "2026-10-12T07:00:05.610Z",
+  "statut": "nouveau"
+}

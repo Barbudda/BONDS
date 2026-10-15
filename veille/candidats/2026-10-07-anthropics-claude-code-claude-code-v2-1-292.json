@@ -1,0 +1,20 @@
+{
+  "id": "f465f4e3854020b77ad236fc9bc5fa23d827fd65",
+  "source": "atom-feeds",
+  "kind": "cli",
+  "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.292",
+  "title": "anthropics/claude-code — Claude Code v2.1.292",
+  "author": null,
+  "publishedAt": "2026-10-06T18:59:09.000Z",
+  "stars": 0,
+  "score": 8,
+  "description": "• Added --marketplace <source> to claude plugin install: adds the marketplace if needed, under the same policy checks as claude plugin marketplace add, then installs the plugin from it • Added an effort parameter to the Agent tool, so Claude runs a sub-agent at the effort level you ask for • Added C",
+  "raw": {
+    "repo": "anthropics/claude-code",
+    "feed": "changelog",
+    "feedUrl": "https://raw.githubusercontent.com/anthropics/claude-code/main/feed.xml",
+    "entryId": "https://github.com/anthropics/claude-code/releases/tag/v2.1.292"
+  },
+  "collecteLe": "2026-10-07T07:00:10.279Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "6e8918761f500da58dcc14d2d0f4ea3e12ed702f",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/mustafaakmese/agentmart-plugins",
+  "title": "AgentMart (ai.ciphyr.agentmart/agentmart)",
+  "author": "ai.ciphyr.agentmart",
+  "publishedAt": "2026-10-14T18:01:01.625Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Webhook inbox, memory, wake-up calls, uptime watch and code kits for AI agents. Prepaid balance.",
+  "raw": {
+    "name": "ai.ciphyr.agentmart/agentmart",
+    "version": "1.2.0",
+    "repository": "https://github.com/mustafaakmese/agentmart-plugins",
+    "websiteUrl": "https://agentmart.ciphyr.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-14T18:01:01.625626Z"
+  },
+  "collecteLe": "2026-10-15T07:59:14.448Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "e2c433267271024da5f091291c98fc2a57dfd425",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/immurray/gridzen-developer-kit",
+  "title": "Gridzen Verification (ai.gridzen/verification)",
+  "author": "ai.gridzen",
+  "publishedAt": "2026-10-09T15:15:22.474Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Country verification research, integration planning and synthetic tests. No live identity checks.",
+  "raw": {
+    "name": "ai.gridzen/verification",
+    "version": "0.4.1",
+    "repository": "https://github.com/immurray/gridzen-developer-kit",
+    "websiteUrl": "https://gridzen.ai/developers/",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-09T15:15:22.474408Z"
+  },
+  "collecteLe": "2026-10-10T07:00:05.409Z",
+  "statut": "nouveau"
+}

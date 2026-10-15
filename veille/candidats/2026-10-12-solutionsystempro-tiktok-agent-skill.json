@@ -1,0 +1,29 @@
+{
+  "id": "38a7978c9364ccfbbbdbed68e51e1c6f6443df6f",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/solutionsystempro/tiktok-agent-skill",
+  "title": "solutionsystempro/tiktok-agent-skill",
+  "author": "solutionsystempro",
+  "publishedAt": "2026-10-12T01:08:42.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Twelve Claude Code skills and stdlib Python tools for TikTok: a 30-day batch plan, hook scoring, scripts, captions, search keywords, a trend velocity engine, retention, swipe file, cross-posting and a humanizer. No scraping, human approval on every post.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "claude-skills",
+      "short-form-video",
+      "tiktok"
+    ],
+    "language": "Python",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-10-12T01:08:47Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-12T07:00:05.610Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "81c836758be659e7833b45e732c821d89e8f5891",
+  "source": "marketplaces",
+  "kind": "plugin",
+  "url": "https://github.com/anthropics/claude-plugins-community/tree/main/html-plan",
+  "title": "html-plan (claude-community)",
+  "author": "Anthropic",
+  "publishedAt": null,
+  "stars": 0,
+  "score": 5,
+  "description": "Write an implementation plan as one interactive HTML page: a tree of claims, each proved by a mockup, state machine, call stack, schema or code, with the decisions you need to make placed where they matter. Use /html-plan <what to build>.",
+  "raw": {
+    "marketplace": "anthropics/claude-plugins-community",
+    "name": "html-plan",
+    "category": "development",
+    "version": null,
+    "homepage": null,
+    "keywords": [],
+    "source": "./html-plan"
+  },
+  "collecteLe": "2026-10-08T07:00:03.720Z",
+  "statut": "nouveau"
+}

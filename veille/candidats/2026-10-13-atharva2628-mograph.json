@@ -1,0 +1,30 @@
+{
+  "id": "59733763a761927501c142b1af5a14b35f466aed",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Atharva2628/mograph",
+  "title": "Atharva2628/mograph",
+  "author": "Atharva2628",
+  "publishedAt": "2026-10-13T03:07:16.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "A Claude skill + plugin that makes cinematic, music-synced motion-graphics explainer films for technical ideas, rendered frame by frame to 60 fps MP4.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "claude-skill",
+      "explainer-video",
+      "isometric",
+      "motion-graphics"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-13T04:07:11Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-13T07:00:06.201Z",
+  "statut": "nouveau"
+}

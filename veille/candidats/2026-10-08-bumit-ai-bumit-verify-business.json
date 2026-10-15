@@ -1,0 +1,26 @@
+{
+  "id": "6a061069417f3118443c4f72672b258ac226ab5d",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://bumit.ai/docs",
+  "title": "BUMIT (ai.bumit/verify-business)",
+  "author": "ai.bumit",
+  "publishedAt": "2026-10-05T10:48:58.569Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Swiss business verification with per-check source provenance and evidence freshness.",
+  "raw": {
+    "name": "ai.bumit/verify-business",
+    "version": "1.0.0-phase13.2",
+    "repository": null,
+    "websiteUrl": "https://bumit.ai/docs",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-05T10:48:58.569289Z"
+  },
+  "collecteLe": "2026-10-08T07:00:03.720Z",
+  "statut": "nouveau"
+}

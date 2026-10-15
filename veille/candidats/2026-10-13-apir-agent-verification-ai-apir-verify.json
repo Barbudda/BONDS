@@ -1,0 +1,26 @@
+{
+  "id": "5407ee832dd4c627edf22f2f003975f6bfa260f5",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://apir.ai/",
+  "title": "APIR Agent Verification (ai.apir/verify)",
+  "author": "ai.apir",
+  "publishedAt": "2026-10-13T04:54:02.612Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Check an AI agent you did not build: is it who it claims, inside its mandate, and what's its record",
+  "raw": {
+    "name": "ai.apir/verify",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://apir.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-13T04:54:02.612664Z"
+  },
+  "collecteLe": "2026-10-13T07:00:06.201Z",
+  "statut": "nouveau"
+}

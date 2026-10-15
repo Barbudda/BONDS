@@ -1,0 +1,38 @@
+{
+  "id": "00a7aeea46cad27bf8884c0911a3489a62fa77f5",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/RitualDev-Lab/mcp-builder-kit",
+  "title": "RitualDev-Lab/mcp-builder-kit",
+  "author": "RitualDev-Lab",
+  "publishedAt": "2026-10-14T10:43:28.000Z",
+  "stars": 3,
+  "score": 4,
+  "description": "Production Toolkit & Scaffolding Engine for Model Context Protocol (MCP) Servers. Scaffold typed TS/Python servers, generate tools from OpenAPI, inspect conformance, audit security & containerize in seconds.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "ai-agents",
+      "antigravity",
+      "antigravity-skills",
+      "claude",
+      "claude-ai",
+      "claude-code",
+      "claude-code-skill",
+      "claude-skills",
+      "mcp",
+      "mcp-server",
+      "mcp-tools",
+      "model-context-protocol",
+      "model-context-protocol-mcp",
+      "model-context-protocol-servers"
+    ],
+    "language": "TypeScript",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-10-15T03:33:21Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-15T07:59:14.448Z",
+  "statut": "nouveau"
+}

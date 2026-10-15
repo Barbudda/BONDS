@@ -1,0 +1,20 @@
+{
+  "id": "f5c8c51c54e1f900023444e74597de0a68379640",
+  "source": "atom-feeds",
+  "kind": "plugin",
+  "url": "https://github.com/anthropics/claude-plugins-official/commit/3752f0e092cb0fec08e68f80aa4d54849423a8b0",
+  "title": "anthropics/claude-plugins-official — security-guidance: stop reviewing on every subagent finish",
+  "author": "mhegazy",
+  "publishedAt": "2026-10-09T10:25:25.000Z",
+  "stars": 0,
+  "score": 8,
+  "description": "security-guidance: stop reviewing on every subagent finish Each subagent finish re-reviewed the whole diff since the last prompt, so a turn with N subagents sent N growing reviews. The end-of-turn review already covers what subagents changed, so drop the SubagentStop registration.",
+  "raw": {
+    "repo": "anthropics/claude-plugins-official",
+    "feed": "commits",
+    "feedUrl": "https://github.com/anthropics/claude-plugins-official/commits.atom",
+    "entryId": "tag:github.com,2008:Grit::Commit/3752f0e092cb0fec08e68f80aa4d54849423a8b0"
+  },
+  "collecteLe": "2026-10-10T07:00:05.409Z",
+  "statut": "nouveau"
+}

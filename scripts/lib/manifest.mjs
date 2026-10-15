@@ -16,7 +16,7 @@ export const LANGUES = ["fr", "en", "mixte"];
  * était déjà le loadout d'un projet réel (Terouva), mais manquait ici : tout
  * asset s'en réclamant échouait à la validation. Ajouté le 2026-10-12.
  */
-export const CATEGORIES = ["base", "vitrine-premium", "saas-webapp", "app-premium"];
+export const CATEGORIES = ["base", "vitrine-premium", "saas-webapp", "app-premium", "landing-conversion"];
 
 /**
  * Sidecar par défaut d'un asset. Le frontmatter (name/description/tools/platforms/license…) reste la

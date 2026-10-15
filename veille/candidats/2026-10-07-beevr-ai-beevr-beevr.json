@@ -1,0 +1,26 @@
+{
+  "id": "e902bf1475bc60dd86d8c5fe6ca2eae049217c55",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://beevr.ai/",
+  "title": "BeevR (ai.beevr/beevr)",
+  "author": "ai.beevr",
+  "publishedAt": "2026-10-06T19:38:13.918Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Read-only access to BeevR's services, fixed-price MVP packages, case studies and articles (EN/VI).",
+  "raw": {
+    "name": "ai.beevr/beevr",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://beevr.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-06T19:38:13.918445Z"
+  },
+  "collecteLe": "2026-10-07T07:00:10.279Z",
+  "statut": "nouveau"
+}

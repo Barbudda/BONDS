@@ -1,0 +1,26 @@
+{
+  "id": "9339407f7d59ebb8e7dc074405785a9b3d50202d",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/in-parallel-oy/agent-plugin",
+  "title": "In Parallel (ai.in-parallel/in-parallel)",
+  "author": "ai.in-parallel",
+  "publishedAt": "2026-10-15T07:00:20.578Z",
+  "stars": 0,
+  "score": -1,
+  "description": "The context layer for your company's AI: your team's decisions, meetings and plans, with sources.",
+  "raw": {
+    "name": "ai.in-parallel/in-parallel",
+    "version": "0.1.1",
+    "repository": "https://github.com/in-parallel-oy/agent-plugin",
+    "websiteUrl": "https://www.in-parallel.com/mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-15T07:00:20.578729Z"
+  },
+  "collecteLe": "2026-10-15T07:59:14.448Z",
+  "statut": "nouveau"
+}

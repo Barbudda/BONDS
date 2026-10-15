@@ -1,0 +1,31 @@
+{
+  "id": "c95f3da473fe66ca7abde7df5a7294d644f522f0",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/luoy16002-svg/aurora-odds-mcp",
+  "title": "luoy16002-svg/aurora-odds-mcp",
+  "author": "luoy16002-svg",
+  "publishedAt": "2026-10-07T03:58:45.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Ask a voice assistant whether the northern lights are worth going outside for. MCP server (Streamable HTTP, spec 2025-11-25) for Alexa+ and any MCP client.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "alexa",
+      "aurora",
+      "cloudflare-pages",
+      "mcp",
+      "mcp-server",
+      "northern-lights",
+      "space-weather"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-07T05:41:28Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-07T07:00:10.279Z",
+  "statut": "nouveau"
+}

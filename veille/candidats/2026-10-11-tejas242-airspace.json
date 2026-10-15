@@ -1,0 +1,31 @@
+{
+  "id": "3eb1a96cc460bf30dc29e03d1fb3535fea852181",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/Tejas242/airspace",
+  "title": "Tejas242/airspace",
+  "author": "Tejas242",
+  "publishedAt": "2026-10-11T06:14:29.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Air traffic control for parallel Claude Code sessions: one writer per file, across every Claude session on your machine. A Claude Code mod.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "ai-agents",
+      "claude-code",
+      "claude-code-mod",
+      "claude-code-plugin",
+      "developer-tools",
+      "lamport-bakery",
+      "parallel-agents"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-11T06:22:49Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-11T07:00:09.089Z",
+  "statut": "nouveau"
+}

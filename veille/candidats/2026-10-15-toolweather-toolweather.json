@@ -1,0 +1,30 @@
+{
+  "id": "96c6b9f25025647c8f1f4874016594bd8cd1726b",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/toolweather/toolweather",
+  "title": "toolweather/toolweather",
+  "author": "toolweather",
+  "publishedAt": "2026-10-15T04:42:15.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Is this MCP server/tool safe to call right now? Live health checks + alternatives for agents.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "api",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "monitoring"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-15T07:13:41Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-15T07:59:14.448Z",
+  "statut": "nouveau"
+}

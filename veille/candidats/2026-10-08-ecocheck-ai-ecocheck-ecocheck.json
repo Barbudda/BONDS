@@ -1,0 +1,26 @@
+{
+  "id": "6d9f2e914dab4e7236333bd7238d50ccfe5aa7a6",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://ecocheck.ai/",
+  "title": "EcoCheck (ai.ecocheck/ecocheck)",
+  "author": "ai.ecocheck",
+  "publishedAt": "2026-10-06T19:38:16.142Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Vietnam GHG inventory obligation checker, 2026 regulations, CBAM and ESG articles (read-only).",
+  "raw": {
+    "name": "ai.ecocheck/ecocheck",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://ecocheck.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-06T19:38:16.142753Z"
+  },
+  "collecteLe": "2026-10-08T07:00:03.720Z",
+  "statut": "nouveau"
+}

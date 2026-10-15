@@ -1,0 +1,26 @@
+{
+  "id": "e299e373383f7af3f9b50d14486a10f920a5c18a",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://directories.ai/docs/mcp-integration-guide",
+  "title": "Directories.ai (ai.directories/directories-ai)",
+  "author": "ai.directories",
+  "publishedAt": "2026-10-10T17:03:47.226Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Build and run directory websites from your own AI: listings, imports, claims, SEO and content.",
+  "raw": {
+    "name": "ai.directories/directories-ai",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://directories.ai/docs/mcp-integration-guide",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-10T17:03:47.226391Z"
+  },
+  "collecteLe": "2026-10-11T07:00:09.089Z",
+  "statut": "nouveau"
+}

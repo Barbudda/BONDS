@@ -1,0 +1,32 @@
+{
+  "id": "528ad1ddbc20112d57ab19bdedda58ba4ba42ea3",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/zheedevVn/Rea-Unlock",
+  "title": "zheedevVn/Rea-Unlock",
+  "author": "zheedevVn",
+  "publishedAt": "2026-10-15T06:29:55.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "🔓 REA — Reverse Engineer Anything: unlock, analyze & restore any app down to the binary level. One MCP for reverse engineering across binaries, applications, and runtime behavior.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "binary-analysis",
+      "decompiler",
+      "frida",
+      "ghidra",
+      "mcp-server",
+      "reverse-engineering",
+      "static-analysis"
+    ],
+    "language": "TypeScript",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-10-15T06:59:10Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-15T07:59:14.448Z",
+  "statut": "nouveau"
+}

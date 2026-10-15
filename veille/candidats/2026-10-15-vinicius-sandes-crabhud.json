@@ -1,0 +1,28 @@
+{
+  "id": "b548b82819f000053be5d130d7b2fce67db29c97",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/vinicius-sandes/crabhud",
+  "title": "vinicius-sandes/crabhud",
+  "author": "vinicius-sandes",
+  "publishedAt": "2026-10-14T19:30:10.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "A Claude Code mod: a crab that shows what Claude is doing, a progress bar for long jobs, a HUD with model, effort, context, limits and cost, and a live subagents panel.",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "claude-code-plugin",
+      "claude-mod",
+      "claude-mods",
+      "claude-plugin"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-15T02:49:56Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-15T07:59:14.448Z",
+  "statut": "nouveau"
+}

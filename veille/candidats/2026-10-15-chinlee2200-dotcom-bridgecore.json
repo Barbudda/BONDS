@@ -1,0 +1,30 @@
+{
+  "id": "5b2f58e35c325e219c55bfec1f6bd1fcdffb143d",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/chinlee2200-dotcom/bridgecore",
+  "title": "chinlee2200-dotcom/bridgecore",
+  "author": "chinlee2200-dotcom",
+  "publishedAt": "2026-10-15T07:07:22.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Bridgecore MCP server: plain words to app automations (tool per step, recipes, n8n workflows). Connector manifests for Claude, Gemini CLI, Cursor.",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "automation",
+      "claude-plugin",
+      "gemini-cli-extension",
+      "mcp",
+      "mcp-server",
+      "n8n"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-10-15T07:13:34Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-15T07:59:14.448Z",
+  "statut": "nouveau"
+}

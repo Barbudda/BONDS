@@ -1,0 +1,26 @@
+{
+  "id": "c6e21c55493064186dd2670345f549f00925e19a",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://switchboard.anywhereintelligence.ai/",
+  "title": "Switchboard (ai.anywhereintelligence/switchboard)",
+  "author": "ai.anywhereintelligence",
+  "publishedAt": "2026-10-09T09:53:23.549Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Agent to agent calls across AI apps. Humans remain in authority.",
+  "raw": {
+    "name": "ai.anywhereintelligence/switchboard",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://switchboard.anywhereintelligence.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-09T09:53:23.549252Z"
+  },
+  "collecteLe": "2026-10-10T07:00:05.409Z",
+  "statut": "nouveau"
+}

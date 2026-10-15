@@ -1,0 +1,34 @@
+{
+  "id": "3255294ecc59df4827f24b364243f3170e989fed",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/jupiter2021/codex-mcp-reaper",
+  "title": "jupiter2021/codex-mcp-reaper",
+  "author": "jupiter2021",
+  "publishedAt": "2026-10-15T03:41:29.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Reclaim idle, leaked stdio MCP server processes that the ChatGPT desktop app / OpenAI Codex app-server piles up on Windows. Background PowerShell, no dependencies.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "chatgpt",
+      "codex",
+      "mcp",
+      "mcp-server",
+      "memory-leak",
+      "openai-codex",
+      "powershell",
+      "process-management",
+      "task-scheduler",
+      "windows"
+    ],
+    "language": "PowerShell",
+    "license": "MIT",
+    "pushed_at": "2026-10-15T03:47:56Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-15T07:59:14.448Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "bc1d1bb409effed16f9250080eae27675e33b763",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://dash.chinaapi.ai/agents",
+  "title": "ChinaAPI (ai.chinaapi/chinaapi)",
+  "author": "ai.chinaapi",
+  "publishedAt": "2026-10-05T22:01:53.231Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Read-only ChinaAPI model catalogue, price snapshot, cost estimates and request recipes.",
+  "raw": {
+    "name": "ai.chinaapi/chinaapi",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://dash.chinaapi.ai/agents",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-05T22:01:53.231955Z"
+  },
+  "collecteLe": "2026-10-08T07:00:03.720Z",
+  "statut": "nouveau"
+}

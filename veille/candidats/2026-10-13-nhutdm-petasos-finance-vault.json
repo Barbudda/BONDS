@@ -1,0 +1,32 @@
+{
+  "id": "bc6a73f980c6dcb1ed5b0a92d5e340bdb5ba4f26",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/nhutdm/petasos-finance-vault",
+  "title": "nhutdm/petasos-finance-vault",
+  "author": "nhutdm",
+  "publishedAt": "2026-10-13T00:37:02.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "General household-finance skill for Hermes Agent — Obsidian vault, append-only JSONL ledger, pluggable bank-email adapters, verification gates, month close.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "automation",
+      "budgeting",
+      "hermes-agent",
+      "household-finance",
+      "ledger",
+      "obsidian",
+      "personal-finance"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-13T06:33:39Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-13T07:00:06.201Z",
+  "statut": "nouveau"
+}

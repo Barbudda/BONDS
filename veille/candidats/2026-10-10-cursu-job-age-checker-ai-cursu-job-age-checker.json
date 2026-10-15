@@ -1,0 +1,26 @@
+{
+  "id": "706735e6bae628693b75dfacfc6d9ab7f8bb0947",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://cursu.ai/check",
+  "title": "Cursu Job Age Checker (ai.cursu/job-age-checker)",
+  "author": "ai.cursu",
+  "publishedAt": "2026-10-09T15:20:03.034Z",
+  "stars": 0,
+  "score": -1,
+  "description": "When a job was first posted and whether it is still open, from the employer's own job link.",
+  "raw": {
+    "name": "ai.cursu/job-age-checker",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://cursu.ai/check",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-09T15:20:03.034684Z"
+  },
+  "collecteLe": "2026-10-10T07:00:05.409Z",
+  "statut": "nouveau"
+}

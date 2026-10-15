@@ -1,0 +1,30 @@
+{
+  "id": "7bafdcaa8c998916d2eb22a7ac78e0f3d3ed3a8c",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/carlosa54/explainer-video",
+  "title": "carlosa54/explainer-video",
+  "author": "carlosa54",
+  "publishedAt": "2026-10-07T00:51:59.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "An agent skill that makes narrated, animated explainer videos with Manim and ElevenLabs",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "elevenlabs",
+      "explainer-video",
+      "manim",
+      "text-to-speech"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-07T00:57:51Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-07T07:00:10.279Z",
+  "statut": "nouveau"
+}

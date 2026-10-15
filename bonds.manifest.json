@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "genere_le": "2026-10-12T20:24:55.415Z",
-  "bondsCommit": "d815e234f8f45ef7d19a9db281e77a0445e7013c",
+  "genere_le": "2026-10-15T14:04:09.080Z",
+  "bondsCommit": "a4fdd46202dd21967c94cd4450eaf29e943ef7a6",
   "compte": {
-    "core": 118,
-    "annexe": 753
+    "core": 126,
+    "annexe": 747
   },
   "assets": [
     {
@@ -1702,6 +1702,37 @@
       }
     },
     {
+      "id": "skill:analytics-strategy",
+      "type": "skill",
+      "tier": "core",
+      "name": "analytics-strategy",
+      "path": "core/skills/analytics-strategy",
+      "description": "Design measurement frameworks including event taxonomy, KPI hierarchy, dashboard architecture, attribution models, and analytics implementation strategy. Use this skill whenever the user wants to plan analytics, design dashboards, build event taxonomies, define KPIs, set up tracking, or audit existing measurement. Triggers on analytics strategy, measurement plan, event taxonomy, tracking plan, KPI framework, dashboard design, north star metric, attribution model, conversion tracking, GA4 setup, Mixpanel setup, analytics audit. Also triggers when the user has data but no clear way to use it, or wants to make decisions but doesn't know what to track.",
+      "hash": "b33d2c0569c2707b40361025411aabd6a8f84d80",
+      "tools": [],
+      "source": "https://github.com/rampstackco/claude-skills/tree/HEAD/skills",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "landing-conversion",
+        "saas-webapp"
+      ],
+      "resume_fr": "103 skills couvrant le cycle d'un site (brand-voice, creative-direction, landing-page-copy, seo-technical, accessibility-audit).",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "Trop gros pour le core ; brand-voice, landing-page-copy et seo-technical méritent une extraction. (balayage écosystème du 2026-09-09) Promu en core le 2026-10-15 pour le loadout landing-conversion (page de lancement avec liste d'attente).",
+      "frontmatter": {
+        "category": "growth",
+        "catalog_summary": "Measurement frameworks, dashboard design, event taxonomy",
+        "display_order": 1
+      }
+    },
+    {
       "id": "skill:anti-ui-slop",
       "type": "skill",
       "tier": "core",
@@ -1907,6 +1938,67 @@
       "importe_le": "2026-09-09",
       "derniere_verif": null,
       "note": ""
+    },
+    {
+      "id": "skill:cro",
+      "type": "skill",
+      "tier": "core",
+      "name": "cro",
+      "path": "core/skills/cro",
+      "description": "When the user wants to optimize, improve, or increase conversions on any marketing page or form — including homepage, landing pages, pricing pages, feature pages, lead capture forms, or contact forms. Also use when the user says 'CRO,' 'conversion rate optimization,' 'this page isn't converting,' 'improve conversions,' 'why isn't this page working,' 'my landing page sucks,' 'form abandonment,' 'nobody's converting,' 'low conversion rate,' or 'this page needs work.' Use this even if the user just shares a URL and asks for feedback. For signup/registration flows, see signup. For post-signup activation, see onboarding. For popups/modals, see popups.",
+      "hash": "016a52fab3793b7162cf48a7eeb21e67c0254963",
+      "tools": [],
+      "source": "https://github.com/coreyhaines31/marketingskills/tree/HEAD/skills/cro",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "vitrine-premium",
+        "landing-conversion"
+      ],
+      "resume_fr": "Optimisation du taux de conversion d'une page : hiérarchie, friction, preuve sociale.",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "Extraction ciblée du 2026-09-09 (sous-skill laissé de côté par le plafond de 15). Promu en core le 2026-10-15 pour le loadout landing-conversion (page de lancement avec liste d'attente).",
+      "frontmatter": {
+        "metadata": {
+          "version": "2.0.0"
+        }
+      }
+    },
+    {
+      "id": "skill:customer-research",
+      "type": "skill",
+      "tier": "core",
+      "name": "customer-research",
+      "path": "core/skills/customer-research",
+      "description": "When the user wants to conduct, analyze, or synthesize customer research. Use when the user mentions \"customer research,\" \"ICP research,\" \"talk to customers,\" \"analyze transcripts,\" \"customer interviews,\" \"survey analysis,\" \"support ticket analysis,\" \"voice of customer,\" \"VOC,\" \"build personas,\" \"customer personas,\" \"jobs to be done,\" \"JTBD,\" \"what do customers say,\" \"what are customers struggling with,\" \"Reddit mining,\" \"G2 reviews,\" \"review mining,\" \"digital watering holes,\" \"community research,\" \"forum research,\" \"competitor reviews,\" \"customer sentiment,\" \"PMF survey,\" \"product/market fit survey,\" \"customer interview questions,\" \"interview outreach,\" \"Sales Safari,\" or \"find out why customers churn/convert/buy.\" Use for analyzing existing research assets, mining online sources, AND running primary research (interviews and surveys). For writing copy informed by research, see copywriting. For acting on research to improve pages, see cro.",
+      "hash": "371c4e3d2ba6f89b5a54ab07ab2bfe53562a66ab",
+      "tools": [],
+      "source": "https://github.com/coreyhaines31/marketingskills/tree/HEAD/skills/customer-research",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "landing-conversion"
+      ],
+      "resume_fr": "Recherche client : entretiens, verbatims, jobs-to-be-done pour nourrir le texte.",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "Extraction ciblée du 2026-09-09 (sous-skill laissé de côté par le plafond de 15). Promu en core le 2026-10-15 pour le loadout landing-conversion (page de lancement avec liste d'attente).",
+      "frontmatter": {
+        "metadata": {
+          "version": "2.0.2"
+        }
+      }
     },
     {
       "id": "skill:design-skill-editorial",
@@ -2355,6 +2447,37 @@
       "note": "déjà utilisé par Esthetique Nautique"
     },
     {
+      "id": "skill:form-strategy",
+      "type": "skill",
+      "tier": "core",
+      "name": "form-strategy",
+      "path": "core/skills/form-strategy",
+      "description": "Design forms that convert, validate well, resist spam, and integrate cleanly with downstream systems. Use this skill when designing or auditing any form (contact, signup, checkout, multi-step, embedded), planning validation logic, fighting spam, choosing form tooling, or improving form conversion. Triggers on form design, form validation, form conversion, multi-step form, form spam, captcha, honeypot, form abandonment, signup form, contact form. Also triggers when form completion rates are low or spam is overwhelming.",
+      "hash": "e2f25dae3025d36dccd0c3b21081745bbce2f44b",
+      "tools": [],
+      "source": "https://github.com/rampstackco/claude-skills/tree/HEAD/skills/form-strategy",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "landing-conversion",
+        "saas-webapp"
+      ],
+      "resume_fr": "Stratégie de formulaires : champs, validation, friction minimale.",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "Extraction ciblée du 2026-09-09 (sous-skill laissé de côté par le plafond de 15). Promu en core le 2026-10-15 pour le loadout landing-conversion (page de lancement avec liste d'attente).",
+      "frontmatter": {
+        "category": "cross-cutting",
+        "catalog_summary": "Form design, validation patterns, spam prevention, conversion tuning",
+        "display_order": 1
+      }
+    },
+    {
       "id": "skill:frontend-design",
       "type": "skill",
       "tier": "core",
@@ -2714,6 +2837,63 @@
       "note": ""
     },
     {
+      "id": "skill:launch",
+      "type": "skill",
+      "tier": "core",
+      "name": "launch",
+      "path": "core/skills/launch",
+      "description": "When the user wants to plan a product launch, feature announcement, or release strategy. Also use when the user mentions 'launch,' 'Product Hunt,' 'feature release,' 'announcement,' 'go-to-market,' 'beta launch,' 'early access,' 'waitlist,' 'product update,' 'how do I launch this,' 'launch checklist,' 'GTM plan,' or 'we're about to ship.' Use this whenever someone is preparing to release something publicly. For ongoing marketing after launch, see marketing-ideas. For the offer being launched (bonuses, guarantees, scarcity, naming), see offers.",
+      "hash": "42f40522da099acc3b42b560d1c1e53b2bbc46fd",
+      "tools": [],
+      "source": "https://github.com/coreyhaines31/marketingskills/tree/HEAD/skills/launch",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "landing-conversion"
+      ],
+      "resume_fr": "Plan de lancement d'un produit ou d'un site.",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "Extraction ciblée du 2026-09-09 (sous-skill laissé de côté par le plafond de 15). Promu en core le 2026-10-15 pour le loadout landing-conversion (page de lancement avec liste d'attente).",
+      "frontmatter": {
+        "metadata": {
+          "version": "2.0.2"
+        }
+      }
+    },
+    {
+      "id": "skill:localize-naturally",
+      "type": "skill",
+      "tier": "core",
+      "name": "localize-naturally",
+      "path": "core/skills/localize-naturally",
+      "description": "Localize product UI and locale resources with natural wording, preserved placeholders and ICU structure, project terminology, and layout checks. Use for translation and multi-locale synchronization.",
+      "hash": "686a72b4743eb531628525d7d6a588421b8610c1",
+      "tools": [],
+      "source": "https://github.com/ShiYuPro/localize-naturally",
+      "sourceType": "github",
+      "licence": "MIT (profils de locale en CC BY 4.0)",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "python-stdlib",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "landing-conversion",
+        "vitrine-premium",
+        "saas-webapp"
+      ],
+      "resume_fr": "Rédige des libellés d'interface naturels dans chaque langue, valide les placeholders printf/ICU et tient un glossaire, avec 12 profils de langue dont le français, pour un SaaS multilingue.",
+      "importe_le": "2026-09-09",
+      "derniere_verif": null,
+      "note": "Localisation d'interface avec profil français, validation printf/ICU en Python stdlib (Node facultatif), MIT ; utile aux SaaS multilingues sans être injectable par défaut. Promu en core le 2026-10-15 pour le loadout landing-conversion (page de lancement avec liste d'attente)."
+    },
+    {
       "id": "skill:luxury-design-system",
       "type": "skill",
       "tier": "core",
@@ -2817,6 +2997,36 @@
       "importe_le": "2026-09-09",
       "derniere_verif": null,
       "note": "Doublon de hermes-humanizer ; sa liste de patrons peut enrichir audit.mjs. (balayage écosystème du 2026-09-09) Promu en core le 2026-10-04 (volet SEO / optimisation / anti-IA du loadout vitrine-premium)."
+    },
+    {
+      "id": "skill:portfolio-de-recrutement",
+      "type": "skill",
+      "tier": "core",
+      "name": "portfolio-de-recrutement",
+      "path": "core/skills/portfolio-de-recrutement",
+      "description": "Les règles d'un portfolio de recrutement français (école d'ingénieur, BTS, bachelor) et du CV qui va avec. À utiliser dès qu'un livrable est un CV, une fiche mission, un tableau de valorisation d'expériences, une présentation personnelle par points forts, ou un portfolio noté. Couvre aussi les contraintes de tri automatique (ATS).",
+      "hash": "fedea21d55549dce156baa4e3e716c694dd3d28e",
+      "tools": [],
+      "source": null,
+      "sourceType": null,
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [],
+      "categories": [],
+      "resume_fr": "",
+      "importe_le": null,
+      "derniere_verif": null,
+      "note": "",
+      "frontmatter": {
+        "version": "1.0.0",
+        "metadata": {
+          "auteur": "BONDS, d'après deux documents de l'ENSAM",
+          "tags": "cv portfolio recrutement ats écrit"
+        }
+      }
     },
     {
       "id": "skill:react-design-craft",
@@ -3566,6 +3776,36 @@
       "importe_le": "2026-09-09",
       "derniere_verif": "2026-09-09",
       "note": "repris de ~/.second/skills/verification-before-completion ; utilisé dans 4 projets voisins"
+    },
+    {
+      "id": "skill:verre-liquide",
+      "type": "skill",
+      "tier": "core",
+      "name": "verre-liquide",
+      "path": "core/skills/verre-liquide",
+      "description": "La recette mesurée d'une matière de verre nette, type « liquid glass », en CSS pur. À utiliser quand une interface sombre demande des panneaux translucides qui aient l'air de verre et pas de plastique, ou quand des cadres existants paraissent mous. Couvre l'arête, l'épaisseur, les ombres, le reflet qui suit le pointeur, le retour au toucher, et le repli mobile.",
+      "hash": "2624f291600a87f3f8f1b5cb50e0cc1912c2e718",
+      "tools": [],
+      "source": null,
+      "sourceType": null,
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [],
+      "categories": [],
+      "resume_fr": "",
+      "importe_le": null,
+      "derniere_verif": null,
+      "note": "",
+      "frontmatter": {
+        "version": "1.0.0",
+        "metadata": {
+          "auteur": "BONDS",
+          "tags": "css verre glassmorphism matière sombre"
+        }
+      }
     },
     {
       "id": "skill:video-promo-muette",
@@ -9671,32 +9911,6 @@
       }
     },
     {
-      "id": "skill:autres/localize-naturally",
-      "type": "skill",
-      "tier": "annexe",
-      "name": "localize-naturally",
-      "path": "annexe/skills/autres/localize-naturally",
-      "description": "Localize product UI and locale resources with natural wording, preserved placeholders and ICU structure, project terminology, and layout checks. Use for translation and multi-locale synchronization.",
-      "hash": "686a72b4743eb531628525d7d6a588421b8610c1",
-      "tools": [],
-      "source": "https://github.com/ShiYuPro/localize-naturally",
-      "sourceType": "github",
-      "licence": "MIT (profils de locale en CC BY 4.0)",
-      "langue": "en",
-      "statut": "non-testé",
-      "runtime": "python-stdlib",
-      "plateformes": [],
-      "tags": [],
-      "categories": [
-        "saas-webapp"
-      ],
-      "resume_fr": "Rédige des libellés d'interface naturels dans chaque langue, valide les placeholders printf/ICU et tient un glossaire, avec 12 profils de langue dont le français, pour un SaaS multilingue.",
-      "importe_le": "2026-09-09",
-      "derniere_verif": null,
-      "note": "Localisation d'interface avec profil français, validation printf/ICU en Python stdlib (Node facultatif), MIT ; utile aux SaaS multilingues sans être injectable par défaut.",
-      "pack": "autres"
-    },
-    {
       "id": "skill:autres/lutriva--ai-slop-remover",
       "type": "skill",
       "tier": "annexe",
@@ -9955,102 +10169,6 @@
       "frontmatter": {
         "metadata": {
           "version": "2.0.0"
-        }
-      }
-    },
-    {
-      "id": "skill:autres/marketingskills--cro",
-      "type": "skill",
-      "tier": "annexe",
-      "name": "cro",
-      "path": "annexe/skills/autres/marketingskills--cro",
-      "description": "When the user wants to optimize, improve, or increase conversions on any marketing page or form — including homepage, landing pages, pricing pages, feature pages, lead capture forms, or contact forms. Also use when the user says 'CRO,' 'conversion rate optimization,' 'this page isn't converting,' 'improve conversions,' 'why isn't this page working,' 'my landing page sucks,' 'form abandonment,' 'nobody's converting,' 'low conversion rate,' or 'this page needs work.' Use this even if the user just shares a URL and asks for feedback. For signup/registration flows, see signup. For post-signup activation, see onboarding. For popups/modals, see popups.",
-      "hash": "016a52fab3793b7162cf48a7eeb21e67c0254963",
-      "tools": [],
-      "source": "https://github.com/coreyhaines31/marketingskills/tree/HEAD/skills/cro",
-      "sourceType": "github",
-      "licence": "MIT",
-      "langue": "en",
-      "statut": "non-testé",
-      "runtime": "markdown",
-      "plateformes": [],
-      "tags": [],
-      "categories": [
-        "vitrine-premium",
-        "saas-webapp"
-      ],
-      "resume_fr": "Optimisation du taux de conversion d'une page : hiérarchie, friction, preuve sociale.",
-      "importe_le": "2026-09-09",
-      "derniere_verif": null,
-      "note": "Extraction ciblée du 2026-09-09 (sous-skill laissé de côté par le plafond de 15).",
-      "pack": "autres",
-      "frontmatter": {
-        "metadata": {
-          "version": "2.0.0"
-        }
-      }
-    },
-    {
-      "id": "skill:autres/marketingskills--customer-research",
-      "type": "skill",
-      "tier": "annexe",
-      "name": "customer-research",
-      "path": "annexe/skills/autres/marketingskills--customer-research",
-      "description": "When the user wants to conduct, analyze, or synthesize customer research. Use when the user mentions \"customer research,\" \"ICP research,\" \"talk to customers,\" \"analyze transcripts,\" \"customer interviews,\" \"survey analysis,\" \"support ticket analysis,\" \"voice of customer,\" \"VOC,\" \"build personas,\" \"customer personas,\" \"jobs to be done,\" \"JTBD,\" \"what do customers say,\" \"what are customers struggling with,\" \"Reddit mining,\" \"G2 reviews,\" \"review mining,\" \"digital watering holes,\" \"community research,\" \"forum research,\" \"competitor reviews,\" \"customer sentiment,\" \"PMF survey,\" \"product/market fit survey,\" \"customer interview questions,\" \"interview outreach,\" \"Sales Safari,\" or \"find out why customers churn/convert/buy.\" Use for analyzing existing research assets, mining online sources, AND running primary research (interviews and surveys). For writing copy informed by research, see copywriting. For acting on research to improve pages, see cro.",
-      "hash": "371c4e3d2ba6f89b5a54ab07ab2bfe53562a66ab",
-      "tools": [],
-      "source": "https://github.com/coreyhaines31/marketingskills/tree/HEAD/skills/customer-research",
-      "sourceType": "github",
-      "licence": "MIT",
-      "langue": "en",
-      "statut": "non-testé",
-      "runtime": "markdown",
-      "plateformes": [],
-      "tags": [],
-      "categories": [
-        "vitrine-premium",
-        "saas-webapp"
-      ],
-      "resume_fr": "Recherche client : entretiens, verbatims, jobs-to-be-done pour nourrir le texte.",
-      "importe_le": "2026-09-09",
-      "derniere_verif": null,
-      "note": "Extraction ciblée du 2026-09-09 (sous-skill laissé de côté par le plafond de 15).",
-      "pack": "autres",
-      "frontmatter": {
-        "metadata": {
-          "version": "2.0.2"
-        }
-      }
-    },
-    {
-      "id": "skill:autres/marketingskills--launch",
-      "type": "skill",
-      "tier": "annexe",
-      "name": "launch",
-      "path": "annexe/skills/autres/marketingskills--launch",
-      "description": "When the user wants to plan a product launch, feature announcement, or release strategy. Also use when the user mentions 'launch,' 'Product Hunt,' 'feature release,' 'announcement,' 'go-to-market,' 'beta launch,' 'early access,' 'waitlist,' 'product update,' 'how do I launch this,' 'launch checklist,' 'GTM plan,' or 'we're about to ship.' Use this whenever someone is preparing to release something publicly. For ongoing marketing after launch, see marketing-ideas. For the offer being launched (bonuses, guarantees, scarcity, naming), see offers.",
-      "hash": "42f40522da099acc3b42b560d1c1e53b2bbc46fd",
-      "tools": [],
-      "source": "https://github.com/coreyhaines31/marketingskills/tree/HEAD/skills/launch",
-      "sourceType": "github",
-      "licence": "MIT",
-      "langue": "en",
-      "statut": "non-testé",
-      "runtime": "markdown",
-      "plateformes": [],
-      "tags": [],
-      "categories": [
-        "vitrine-premium",
-        "saas-webapp"
-      ],
-      "resume_fr": "Plan de lancement d'un produit ou d'un site.",
-      "importe_le": "2026-09-09",
-      "derniere_verif": null,
-      "note": "Extraction ciblée du 2026-09-09 (sous-skill laissé de côté par le plafond de 15).",
-      "pack": "autres",
-      "frontmatter": {
-        "metadata": {
-          "version": "2.0.2"
         }
       }
     },
@@ -11418,37 +11536,6 @@
       }
     },
     {
-      "id": "skill:autres/rampstack-claude-skills--analytics-strategy",
-      "type": "skill",
-      "tier": "annexe",
-      "name": "analytics-strategy",
-      "path": "annexe/skills/autres/rampstack-claude-skills--analytics-strategy",
-      "description": "Design measurement frameworks including event taxonomy, KPI hierarchy, dashboard architecture, attribution models, and analytics implementation strategy. Use this skill whenever the user wants to plan analytics, design dashboards, build event taxonomies, define KPIs, set up tracking, or audit existing measurement. Triggers on analytics strategy, measurement plan, event taxonomy, tracking plan, KPI framework, dashboard design, north star metric, attribution model, conversion tracking, GA4 setup, Mixpanel setup, analytics audit. Also triggers when the user has data but no clear way to use it, or wants to make decisions but doesn't know what to track.",
-      "hash": "b33d2c0569c2707b40361025411aabd6a8f84d80",
-      "tools": [],
-      "source": "https://github.com/rampstackco/claude-skills/tree/HEAD/skills",
-      "sourceType": "github",
-      "licence": "MIT",
-      "langue": "en",
-      "statut": "non-testé",
-      "runtime": "markdown",
-      "plateformes": [],
-      "tags": [],
-      "categories": [
-        "vitrine-premium"
-      ],
-      "resume_fr": "103 skills couvrant le cycle d'un site (brand-voice, creative-direction, landing-page-copy, seo-technical, accessibility-audit).",
-      "importe_le": "2026-09-09",
-      "derniere_verif": null,
-      "note": "Trop gros pour le core ; brand-voice, landing-page-copy et seo-technical méritent une extraction. (balayage écosystème du 2026-09-09)",
-      "pack": "autres",
-      "frontmatter": {
-        "category": "growth",
-        "catalog_summary": "Measurement frameworks, dashboard design, event taxonomy",
-        "display_order": 1
-      }
-    },
-    {
       "id": "skill:autres/rampstack-claude-skills--art-direction",
       "type": "skill",
       "tier": "annexe",
@@ -11789,38 +11876,6 @@
         "category": "design",
         "catalog_summary": "Production-grade page and component design standards",
         "display_order": 2
-      }
-    },
-    {
-      "id": "skill:autres/rampstack-claude-skills--form-strategy",
-      "type": "skill",
-      "tier": "annexe",
-      "name": "form-strategy",
-      "path": "annexe/skills/autres/rampstack-claude-skills--form-strategy",
-      "description": "Design forms that convert, validate well, resist spam, and integrate cleanly with downstream systems. Use this skill when designing or auditing any form (contact, signup, checkout, multi-step, embedded), planning validation logic, fighting spam, choosing form tooling, or improving form conversion. Triggers on form design, form validation, form conversion, multi-step form, form spam, captcha, honeypot, form abandonment, signup form, contact form. Also triggers when form completion rates are low or spam is overwhelming.",
-      "hash": "e2f25dae3025d36dccd0c3b21081745bbce2f44b",
-      "tools": [],
-      "source": "https://github.com/rampstackco/claude-skills/tree/HEAD/skills/form-strategy",
-      "sourceType": "github",
-      "licence": "MIT",
-      "langue": "en",
-      "statut": "non-testé",
-      "runtime": "markdown",
-      "plateformes": [],
-      "tags": [],
-      "categories": [
-        "vitrine-premium",
-        "saas-webapp"
-      ],
-      "resume_fr": "Stratégie de formulaires : champs, validation, friction minimale.",
-      "importe_le": "2026-09-09",
-      "derniere_verif": null,
-      "note": "Extraction ciblée du 2026-09-09 (sous-skill laissé de côté par le plafond de 15).",
-      "pack": "autres",
-      "frontmatter": {
-        "category": "cross-cutting",
-        "catalog_summary": "Form design, validation patterns, spam prevention, conversion tuning",
-        "display_order": 1
       }
     },
     {

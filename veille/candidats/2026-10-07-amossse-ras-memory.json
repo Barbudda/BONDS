@@ -1,0 +1,30 @@
+{
+  "id": "3c16ffd0fb417250a0725307652647d4e6c5b53a",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Amossse/ras-memory",
+  "title": "Amossse/ras-memory",
+  "author": "Amossse",
+  "publishedAt": "2026-10-07T06:43:53.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "RAS-inspired attention policy for Agent Memory: selective capture, task-aware recall, correction and forgetting. Portable Agent Skill, MIT.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-memory",
+      "agent-skills",
+      "attention",
+      "context-engineering",
+      "privacy",
+      "ras"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-07T06:44:52Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-07T07:00:10.279Z",
+  "statut": "nouveau"
+}

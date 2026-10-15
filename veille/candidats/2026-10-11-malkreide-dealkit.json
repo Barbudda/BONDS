@@ -1,0 +1,41 @@
+{
+  "id": "1a8fc40ad8bc844486779e897b43a485b0ec3592",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/malkreide/dealkit",
+  "title": "malkreide/dealkit",
+  "author": "malkreide",
+  "publishedAt": "2026-10-11T06:43:13.000Z",
+  "stars": 0,
+  "score": 1,
+  "description": "Evidence-based real-estate deal screening with a human gate – deterministic valuation engine (Immobilien-Kompass port), evidence schemas, market profiles DE/CH/Balkan, red-flag checklists and a Claude skill. Never says \"buy\".",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "agentic-workflow",
+      "balkans",
+      "claude-code",
+      "claude-skill",
+      "cli",
+      "deterministic",
+      "due-diligence",
+      "evidence-based",
+      "germany",
+      "human-in-the-loop",
+      "investment-screening",
+      "json-schema",
+      "open-source",
+      "property-valuation",
+      "python",
+      "real-estate",
+      "switzerland"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-11T06:43:57Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-11T07:00:09.089Z",
+  "statut": "nouveau"
+}

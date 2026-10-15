@@ -1,0 +1,28 @@
+{
+  "id": "a85a22d8e90c9943692a817e1006b6251175620a",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/Repairmcp/collision-copilot-plugin",
+  "title": "Repairmcp/collision-copilot-plugin",
+  "author": "Repairmcp",
+  "publishedAt": "2026-10-15T02:41:01.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "The Collision CoPilot plugin for Claude: BainbridgeAI's collision repair research connector. Install is free; use requires a shop subscription.",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "auto-body",
+      "claude-plugin",
+      "collision-repair",
+      "mcp"
+    ],
+    "language": null,
+    "license": "NOASSERTION",
+    "pushed_at": "2026-10-15T02:42:47Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-15T07:59:14.448Z",
+  "statut": "nouveau"
+}

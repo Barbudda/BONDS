@@ -1,0 +1,20 @@
+{
+  "id": "85ed005fb23a0cda787ffac675b66f56121710f5",
+  "source": "atom-feeds",
+  "kind": "plugin",
+  "url": "https://github.com/anthropics/claude-plugins-official/commit/bfe21649b9ccdbc67599d6647ff139a4c34e4458",
+  "title": "anthropics/claude-plugins-official — security-guidance: stop a killed hook from leaving index copies behin…",
+  "author": "mhegazy",
+  "publishedAt": "2026-10-07T15:35:56.000Z",
+  "stars": 0,
+  "score": 7,
+  "description": "security-guidance: stop a killed hook from leaving index copies behind (2.0.10 → 2.0.11) In a clone with a very large git index, 2.0.10 could still fill the disk. It copies the index for each git call that might write it, and a hook that Claude Code cancels (SIGTERM, then SIGKILL) never reached its",
+  "raw": {
+    "repo": "anthropics/claude-plugins-official",
+    "feed": "commits",
+    "feedUrl": "https://github.com/anthropics/claude-plugins-official/commits.atom",
+    "entryId": "tag:github.com,2008:Grit::Commit/bfe21649b9ccdbc67599d6647ff139a4c34e4458"
+  },
+  "collecteLe": "2026-10-08T07:00:03.720Z",
+  "statut": "nouveau"
+}

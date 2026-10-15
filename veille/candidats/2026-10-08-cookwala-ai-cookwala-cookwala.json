@@ -1,0 +1,29 @@
+{
+  "id": "4164bdf0bca773ade1c6b5122db3ba231c614e3a",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/amado2k5/cookwala",
+  "title": "Cookwala (ai.cookwala/cookwala)",
+  "author": "ai.cookwala",
+  "publishedAt": "2026-10-08T02:55:01.675Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Search Cookwala recipes, dry-run them on a device, check safe bands, mandates and SMS. Read-only.",
+  "raw": {
+    "name": "ai.cookwala/cookwala",
+    "version": "0.2.0",
+    "repository": "https://github.com/amado2k5/cookwala",
+    "websiteUrl": "https://cookwala.ai/mcp/",
+    "remotes": [],
+    "packages": [
+      {
+        "registryType": "npm",
+        "identifier": "@cookwala/mcp"
+      }
+    ],
+    "status": "active",
+    "updatedAt": "2026-10-08T02:55:01.675446Z"
+  },
+  "collecteLe": "2026-10-08T07:00:03.720Z",
+  "statut": "nouveau"
+}

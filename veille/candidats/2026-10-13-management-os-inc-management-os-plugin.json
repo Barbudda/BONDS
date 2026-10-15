@@ -1,0 +1,40 @@
+{
+  "id": "45de8069f8728f5448e712f8c0ddcb6e009960fb",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Management-OS-Inc/management-os-plugin",
+  "title": "Management-OS-Inc/management-os-plugin",
+  "author": "Management-OS-Inc",
+  "publishedAt": "2026-10-13T05:19:14.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Management OS inside Claude, Claude Code, Gemini CLI, Grok and other MCP clients. Share a CRM record, call notes and emails; get the forecast call, risks and next moves, every point quoted from your evidence.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "customer-success",
+      "deal-review",
+      "mcp",
+      "mcp-server",
+      "revenue",
+      "revenue-leadership",
+      "revenue-management",
+      "revenue-operations",
+      "sales-analytics",
+      "sales-coaching",
+      "sales-forecasting",
+      "sales-intelligence",
+      "sales-management",
+      "sales-management-system"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-10-13T05:21:43Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-13T07:00:06.201Z",
+  "statut": "nouveau"
+}

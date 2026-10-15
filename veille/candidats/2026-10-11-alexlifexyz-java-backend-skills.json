@@ -1,0 +1,32 @@
+{
+  "id": "f58fcb8383c9e658e5306a08322668ee94429ad6",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/alexlifexyz/java-backend-skills",
+  "title": "alexlifexyz/java-backend-skills",
+  "author": "alexlifexyz",
+  "publishedAt": "2026-10-11T01:27:00.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "中文 Java 后端 Agent Skills：Spring 事务、MyBatis/SQL、Arthas 线上排障、接口幂等、阿里规约（自带 p3c 检查）。Works in Claude Code, Codex, Cursor.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "arthas",
+      "claude-code",
+      "claude-skills",
+      "java",
+      "mybatis",
+      "p3c",
+      "spring-boot"
+    ],
+    "language": "Shell",
+    "license": "MIT",
+    "pushed_at": "2026-10-11T01:45:14Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-11T07:00:09.089Z",
+  "statut": "nouveau"
+}

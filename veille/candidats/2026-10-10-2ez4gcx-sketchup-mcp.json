@@ -1,0 +1,41 @@
+{
+  "id": "565632bf4f8fc914c4f2ec9ce9807b45f2b389e4",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/2ez4gcx/sketchup-mcp",
+  "title": "2ez4gcx/sketchup-mcp",
+  "author": "2ez4gcx",
+  "publishedAt": "2026-10-10T05:50:25.000Z",
+  "stars": 1,
+  "score": 3,
+  "description": "SketchUp MCP server: let Claude and other AI assistants work directly in SketchUp - quantity takeoff, modelling, materials, screenshots, exports, Ruby. One-click Claude Desktop extension (.mcpb), no Python needed.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "3d-modeling",
+      "ai-tools",
+      "architecture",
+      "bim",
+      "claude",
+      "claude-code",
+      "claude-desktop",
+      "mcp",
+      "mcp-server",
+      "mcpb",
+      "model-context-protocol",
+      "nodejs",
+      "quantity-takeoff",
+      "ruby",
+      "sketchup",
+      "sketchup-extension",
+      "sketchup-plugin"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-10T06:51:19Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-10T07:00:05.409Z",
+  "statut": "nouveau"
+}

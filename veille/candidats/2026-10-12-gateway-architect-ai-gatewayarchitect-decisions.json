@@ -1,0 +1,26 @@
+{
+  "id": "32b5ebbfc9597931d233da3af377db0a5e2065b7",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://www.gatewayarchitect.com/mcp",
+  "title": "Gateway Architect (ai.gatewayarchitect/decisions)",
+  "author": "ai.gatewayarchitect",
+  "publishedAt": "2026-10-12T02:52:35.489Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Your coding agent reads your team's architectural decisions and what happened when they shipped.",
+  "raw": {
+    "name": "ai.gatewayarchitect/decisions",
+    "version": "1.4.3",
+    "repository": null,
+    "websiteUrl": "https://www.gatewayarchitect.com/mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-12T02:52:35.489232Z"
+  },
+  "collecteLe": "2026-10-12T07:00:05.610Z",
+  "statut": "nouveau"
+}

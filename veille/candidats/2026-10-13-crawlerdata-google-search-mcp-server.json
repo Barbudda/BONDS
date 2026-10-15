@@ -1,0 +1,34 @@
+{
+  "id": "1a1719004072656e94b720f91e8298072b00f630",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/CrawlerData/google-search-mcp-server",
+  "title": "CrawlerData/google-search-mcp-server",
+  "author": "CrawlerData",
+  "publishedAt": "2026-10-13T05:33:53.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Google Search & Google Shopping MCP server setup for Claude Code, Claude Desktop, Cursor and n8n (hosted)",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "claude",
+      "claude-code",
+      "cursor",
+      "google-search",
+      "google-shopping",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "n8n",
+      "serp-api"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-13T05:33:57Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-13T07:00:06.201Z",
+  "statut": "nouveau"
+}

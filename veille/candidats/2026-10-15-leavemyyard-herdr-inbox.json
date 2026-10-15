@@ -1,0 +1,28 @@
+{
+  "id": "52c9ad99386637fccf58171e70f8668580fb70ee",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/LeaveMyYard/herdr-inbox",
+  "title": "LeaveMyYard/herdr-inbox",
+  "author": "LeaveMyYard",
+  "publishedAt": "2026-10-14T08:17:49.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Non-blocking question inbox for Claude Code agents in herdr: agents ask once and keep working, you answer from one popup",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "claude-code",
+      "claude-code-plugin",
+      "herdr-plugin",
+      "mcp"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-15T08:01:19Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-15T07:59:14.448Z",
+  "statut": "nouveau"
+}

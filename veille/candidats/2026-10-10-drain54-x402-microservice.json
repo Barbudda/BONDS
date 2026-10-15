@@ -1,0 +1,29 @@
+{
+  "id": "0cc5a90dedae4f69a52da68a301d441e17fea81b",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/drain54/x402-microservice",
+  "title": "drain54/x402-microservice",
+  "author": "drain54",
+  "publishedAt": "2026-10-10T02:04:00.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Plug-and-play x402 Pay-Per-Call micro-service on Base USDC with autonomous agent discovery & SSRF protection.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "mcp",
+      "mcp-server",
+      "micropayments",
+      "x402"
+    ],
+    "language": "Python",
+    "license": null,
+    "pushed_at": "2026-10-10T02:04:06Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-10T07:00:05.409Z",
+  "statut": "nouveau"
+}

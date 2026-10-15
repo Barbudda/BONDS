@@ -1,0 +1,31 @@
+{
+  "id": "55140a29e3d06cefb4cbae26dd9a08b3a831f6c0",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Pra-Moon/sillytavern-card-maker",
+  "title": "Pra-Moon/sillytavern-card-maker",
+  "author": "Pra-Moon",
+  "publishedAt": "2026-10-11T06:48:06.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "An Agent Skill for building SillyTavern character cards: MVU variables, status bars, regex scripts, opening forms. 酒馆角色卡制作技能包。",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "character-card",
+      "cherry-studio",
+      "claude-skills",
+      "mvu",
+      "sillytavern",
+      "tavern"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-11T06:48:13Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-11T07:00:09.089Z",
+  "statut": "nouveau"
+}

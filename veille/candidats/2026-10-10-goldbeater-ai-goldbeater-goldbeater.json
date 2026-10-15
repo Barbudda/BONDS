@@ -1,0 +1,26 @@
+{
+  "id": "5816d23d4da4795ec8028f33e439387f18871eb1",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://goldbeater.ai/mcp",
+  "title": "Goldbeater (ai.goldbeater/goldbeater)",
+  "author": "ai.goldbeater",
+  "publishedAt": "2026-10-08T15:25:22.224Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Goldbeater's daily Google Ads audit, read-only: each finding, its evidence, its value and its fix.",
+  "raw": {
+    "name": "ai.goldbeater/goldbeater",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://goldbeater.ai/mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-08T15:25:22.224347Z"
+  },
+  "collecteLe": "2026-10-10T07:00:05.409Z",
+  "statut": "nouveau"
+}

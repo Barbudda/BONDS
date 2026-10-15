@@ -1,0 +1,32 @@
+{
+  "id": "06cd0c0c8081239daedeb6aeab88a7d6529c3132",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/clawsu-misu/nocobase-skills",
+  "title": "clawsu-misu/nocobase-skills",
+  "author": "clawsu-misu",
+  "publishedAt": "2026-10-09T10:03:52.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "从 NocoBase 官方文档（中文版 1080 篇）蒸馏出的 8 个可调用 Skill：数据建模优先、触发器时序选型、权限四层收口、版本节点、Agent 技能编排链、AI 员工双层设计、AI 权限护栏。含 RIA++ 能力卡与三轮盲测记录。",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "ai-agent",
+      "claude-skills",
+      "knowledge-distillation",
+      "low-code",
+      "no-code",
+      "nocobase",
+      "sop",
+      "workflow-automation"
+    ],
+    "language": "Shell",
+    "license": null,
+    "pushed_at": "2026-10-10T01:28:58Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-10T07:00:05.409Z",
+  "statut": "nouveau"
+}

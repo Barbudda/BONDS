@@ -1,0 +1,30 @@
+{
+  "id": "b0ded96265e81375b7ee004e48caf5347d43ba8a",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/kaid0x/prompt-to-motion",
+  "title": "kaid0x/prompt-to-motion",
+  "author": "kaid0x",
+  "publishedAt": "2026-10-08T04:46:30.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Describe a video in plain English. Get a narrated, word synced motion graphics MP4 rendered from code",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "claude",
+      "claude-skills",
+      "motion-graphics",
+      "text-to-speech",
+      "threejs",
+      "video-generation"
+    ],
+    "language": "TypeScript",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-10-08T06:52:43Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-08T07:00:03.720Z",
+  "statut": "nouveau"
+}

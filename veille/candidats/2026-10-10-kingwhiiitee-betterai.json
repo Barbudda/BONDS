@@ -1,0 +1,32 @@
+{
+  "id": "87ea65af5eb10a2b09af9f8d737e22127dac7009",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/kingwhiiitee/BetterAI",
+  "title": "kingwhiiitee/BetterAI",
+  "author": "kingwhiiitee",
+  "publishedAt": "2026-10-10T03:17:30.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Portable fixes for AI assistants. precise-edit: make Claude, Claude Code, Codex & ChatGPT use exact-match edits (Edit / str_replace / apply_patch) instead of rewriting whole files. 中英双语",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "chatgpt",
+      "claude",
+      "claude-code",
+      "claude-code-plugin",
+      "codex",
+      "hooks"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-10T03:24:29Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-10T07:00:05.409Z",
+  "statut": "nouveau"
+}

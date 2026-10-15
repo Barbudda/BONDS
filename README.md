@@ -38,7 +38,7 @@ Dans n'importe quel projet, dans une session Claude Code :
 | `veille/` | Collecteurs Node (sans IA), file de candidats, état des curseurs, refus |
 | `scripts/` | Import depuis Second, génération du manifeste, equip, audit, doctor |
 | `skill/bonds/` | Source du skill `/bonds` (installé dans `~/.claude/skills/bonds`) |
-| `docs/` | ADR, protocole d'admission, checklist pas-IA, doc de la veille |
+| `docs/` | ADR, protocole d'admission, checklist pas-IA, retours de terrain, doc de la veille |
 | `bonds.manifest.json` | Index **généré** de tous les assets (id, tier, source, hash, licence, statut…) |
 
 ## Règles
@@ -47,6 +47,9 @@ Dans n'importe quel projet, dans une session Claude Code :
   BONDS y pioche par projet, puis `/skill-doctor` élague. Un asset entre au core après lecture de son README
   et décision explicite ; il passe `vérifié` seulement quand il a tourné dans un vrai projet ici.
 - **Rien ne s'installe tout seul.** La veille propose, je décide.
+- **Les projets rendent ce qu'ils apprennent.** Un piège qui a coûté du temps part dans
+  `docs/RETOURS.md`, numéroté et daté. Ce qui se généralise monte ensuite dans `docs/PAS-IA.md`
+  ou dans le template `CLAUDE.md` de la catégorie.
 - **Aucun secret dans le dépôt.** Les clés vivent dans `.env` (git-ignoré) ; le catalogue MCP n'utilise que `${VAR}`.
 - **Machine.** Windows 11 + OneDrive, Node ≥ 22, `npx` uniquement, Python stdlib toléré, jamais de dépendance native.
 - **Langue.** Ce que BONDS écrit est en français ; les assets importés gardent leur langue.

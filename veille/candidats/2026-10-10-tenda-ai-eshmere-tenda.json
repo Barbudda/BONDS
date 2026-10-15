@@ -1,0 +1,26 @@
+{
+  "id": "1bed0aeebaa3d8191b2a68ab24b55305658d2bf6",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://tenda.eshmere.ai/",
+  "title": "Tenda (ai.eshmere/tenda)",
+  "author": "ai.eshmere",
+  "publishedAt": "2026-10-09T15:09:49.864Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Public tenders and contract awards in the UK, US, Canada and EU, and help preparing bids.",
+  "raw": {
+    "name": "ai.eshmere/tenda",
+    "version": "0.1.0",
+    "repository": null,
+    "websiteUrl": "https://tenda.eshmere.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-09T15:09:49.86482Z"
+  },
+  "collecteLe": "2026-10-10T07:00:05.409Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "a35e5f4f6093fef7367a10548942532cc98fb6c0",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/toyaji/anti-stuck",
+  "title": "toyaji/anti-stuck",
+  "author": "toyaji",
+  "publishedAt": "2026-10-07T00:09:14.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Keep Claude Code from getting stuck: hard time limits, forced reporting, background ledger, subagent budgets — plus framework packs (Flutter first). Share your stuck cases.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "claude-code",
+      "claude-code-plugin",
+      "dart",
+      "flutter",
+      "hooks",
+      "marionette",
+      "reliability"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-07T06:45:55Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-07T07:00:10.279Z",
+  "statut": "nouveau"
+}

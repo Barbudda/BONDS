@@ -1,0 +1,21 @@
+{
+  "id": "8dbcf82369cad2397bed0a645ba216d2352ab068",
+  "source": "hn",
+  "kind": "inconnu",
+  "url": "https://clova.email/",
+  "title": "Show HN: I wrote an email app that accepts only one sender per inbox",
+  "author": "edpin2000",
+  "publishedAt": "2026-10-14T17:00:59.000Z",
+  "stars": 100,
+  "score": -2,
+  "description": "Infinite inboxes, including prefixes where you don't have to create inboxes before you use them -- they self create when you add a suffix. Three types of inboxes: - One sender. Locks to the first domain to send email (except gmail, outlook, etc where it locks to an email account for obivous reasons.",
+  "raw": {
+    "objectID": "50090932",
+    "hnUrl": "https://news.ycombinator.com/item?id=50090932",
+    "points": 100,
+    "num_comments": 78,
+    "query": "mcp server"
+  },
+  "collecteLe": "2026-10-15T07:59:14.448Z",
+  "statut": "nouveau"
+}

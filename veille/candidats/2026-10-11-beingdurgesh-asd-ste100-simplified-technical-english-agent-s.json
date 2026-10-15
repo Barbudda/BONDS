@@ -1,0 +1,32 @@
+{
+  "id": "e2052208c323170fded49a3deb69924e3a687386",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/beingDurgesh/asd-ste100-simplified-technical-english-agent-skill",
+  "title": "beingDurgesh/asd-ste100-simplified-technical-english-agent-skill",
+  "author": "beingDurgesh",
+  "publishedAt": "2026-10-11T06:16:46.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent skill that writes clear, unambiguous docs, READMEs, error messages, and prompts in ASD-STE100 Simplified Technical English. Works with Claude Code, Codex, Cursor, and any SKILL.md agent.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "asd-ste100",
+      "llm-agents",
+      "llm-evaluation",
+      "prompt-engineering-tool",
+      "simplified-technical-english",
+      "skill-md",
+      "ste100"
+    ],
+    "language": "Python",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-10-11T06:31:59Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-11T07:00:09.089Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "f8c84e214b11caa0612e4a99e118aaf77b5e49ce",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://arcdeck.ai/integrations",
+  "title": "Arcdeck (ai.arcdeck/arcdeck)",
+  "author": "ai.arcdeck",
+  "publishedAt": "2026-10-11T09:53:20.200Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Create consulting-style presentation decks (editable PowerPoint) from a topic or notes.",
+  "raw": {
+    "name": "ai.arcdeck/arcdeck",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://arcdeck.ai/integrations",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-11T09:53:20.200537Z"
+  },
+  "collecteLe": "2026-10-12T07:00:05.610Z",
+  "statut": "nouveau"
+}

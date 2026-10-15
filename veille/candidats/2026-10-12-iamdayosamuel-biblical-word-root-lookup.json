@@ -1,0 +1,42 @@
+{
+  "id": "0d49a5fe2bc1295501c9f48b2e2c910f0c9852a1",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/iamdayosamuel/biblical-word-root-lookup",
+  "title": "iamdayosamuel/biblical-word-root-lookup",
+  "author": "iamdayosamuel",
+  "publishedAt": "2026-10-12T00:07:26.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Claude skill for Bible word studies: Strong’s Hebrew and Greek lookup, root chains, Benner’s Lexicon entry numbers, and one Markdown note per study.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "ancient-hebrew",
+      "benner-lexicon",
+      "bible-reading",
+      "bible-references",
+      "bible-study",
+      "bible-study-tools",
+      "biblical-hebrew",
+      "claude-skills",
+      "greek-new-testament",
+      "hebrew-bible",
+      "jeff-benner",
+      "markdown-note",
+      "markdown-notes",
+      "obsidian-md",
+      "skill-md",
+      "strongs-concordance",
+      "strongs-numbers",
+      "word-study"
+    ],
+    "language": "Python",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-10-12T00:38:57Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-12T07:00:05.610Z",
+  "statut": "nouveau"
+}

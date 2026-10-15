@@ -1,0 +1,29 @@
+{
+  "id": "387ad70613985c3d4a4c85eb1f143138e38e579b",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/pipeworx-io/mcp-ftc-enforcement",
+  "title": "pipeworx-io/mcp-ftc-enforcement",
+  "author": "pipeworx-io",
+  "publishedAt": "2026-10-07T04:57:51.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "FTC Enforcement MCP — FTC cases, orders, and merger/non-merger enforcement.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ftc-enforcement",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "pipeworx"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-07T04:57:55Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-07T07:00:10.279Z",
+  "statut": "nouveau"
+}

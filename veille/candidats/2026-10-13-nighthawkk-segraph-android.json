@@ -1,0 +1,41 @@
+{
+  "id": "725c4eddb7b91dfb8d696d1144fb0c9b755ada76",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/nighthawkk/SEGraph-Android",
+  "title": "nighthawkk/SEGraph-Android",
+  "author": "nighthawkk",
+  "publishedAt": "2026-10-13T06:16:52.000Z",
+  "stars": 0,
+  "score": 1,
+  "description": "\"BloodHound\" for Android Internals: Map multi-hop privilege escalation & sandbox escape paths across SELinux policies, Binder IPC, ashmem/ioctl surfaces, mount namespaces, and DAC permissions.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "android-internals",
+      "android-security",
+      "aosp",
+      "aosp-android",
+      "attack-surface-management",
+      "binder",
+      "binder-ipc",
+      "graph-analysis",
+      "llm-agents",
+      "mcp-server",
+      "privilege-escalation",
+      "sandbox-escape",
+      "security-tools",
+      "selinux",
+      "selinux-contexts",
+      "selinux-policy",
+      "vulnerability-research"
+    ],
+    "language": "Python",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-10-13T06:19:24Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-13T07:00:06.201Z",
+  "statut": "nouveau"
+}

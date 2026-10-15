@@ -1,0 +1,32 @@
+{
+  "id": "96566ae1052724127820abe85d4c5b23e19412e0",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/omelas-tech/appscreen-mcp",
+  "title": "omelas-tech/appscreen-mcp",
+  "author": "omelas-tech",
+  "publishedAt": "2026-10-07T06:23:11.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "MCP server for AppScreen — generate App Store and Google Play screenshots from AI agents (Claude, Cursor, Codex)",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "app-store",
+      "aso",
+      "fastlane",
+      "google-play",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "screenshots"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-07T06:23:57Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-07T07:00:10.279Z",
+  "statut": "nouveau"
+}

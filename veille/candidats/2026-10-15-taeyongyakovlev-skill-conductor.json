@@ -1,0 +1,40 @@
+{
+  "id": "6c006174c2bc0f50763752fd7b537e3ec2b124cf",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/taeyongyakovlev/skill-conductor",
+  "title": "taeyongyakovlev/skill-conductor",
+  "author": "taeyongyakovlev",
+  "publishedAt": "2026-10-14T06:18:05.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Architecture-first skill lifecycle for AI agents. BinEval binary scoring with threshold-blind, cross-family-calibrated judges, gated self-update loop, pressure testing, 10 authoring principles grounded in empirical research.",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "anthropic",
+      "claude-code",
+      "claude-plugin",
+      "claude-skill",
+      "knowledge-management",
+      "llm",
+      "obsidian",
+      "personal-assistant",
+      "productivity",
+      "prompt-engineering",
+      "second-brain",
+      "skill-authoring",
+      "skills",
+      "tdd"
+    ],
+    "language": "Python",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-10-14T06:27:23Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-15T07:59:14.448Z",
+  "statut": "nouveau"
+}

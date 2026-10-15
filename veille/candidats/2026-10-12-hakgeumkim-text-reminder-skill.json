@@ -1,0 +1,30 @@
+{
+  "id": "ddb02a2c3b8505f526aa9c9f764f2fbd57673679",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/hakgeumkim/text-reminder-skill",
+  "title": "hakgeumkim/text-reminder-skill",
+  "author": "hakgeumkim",
+  "publishedAt": "2026-10-12T02:41:19.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent skill: build a macOS menu bar app that shows your motto full screen at an interval",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "claude-skills",
+      "macos",
+      "reminder",
+      "swift"
+    ],
+    "language": "Swift",
+    "license": "MIT",
+    "pushed_at": "2026-10-12T03:24:53Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-12T07:00:05.610Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "7de4d6d6b879fd1da9e2aa906104f8824161977c",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://agentui.ai/",
+  "title": "AgentUI Apps (ai.agentui/apps)",
+  "author": "ai.agentui",
+  "publishedAt": "2026-10-08T21:55:51.059Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Create AgentUI data apps: define tables, read and write records, and run programs on your data.",
+  "raw": {
+    "name": "ai.agentui/apps",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://agentui.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-08T21:55:51.059935Z"
+  },
+  "collecteLe": "2026-10-10T07:00:05.409Z",
+  "statut": "nouveau"
+}

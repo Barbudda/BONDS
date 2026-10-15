@@ -1,0 +1,26 @@
+{
+  "id": "ec3bd755748be34ef39b4537cfacf4323a82d6c8",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://jopp.ai/",
+  "title": "jopp (ai.jopp/jobs)",
+  "author": "ai.jopp",
+  "publishedAt": "2026-10-12T17:13:46.279Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Search open jobs in Switzerland and Liechtenstein and read jopp job briefs.",
+  "raw": {
+    "name": "ai.jopp/jobs",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://jopp.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-12T17:13:46.279324Z"
+  },
+  "collecteLe": "2026-10-13T07:00:06.201Z",
+  "statut": "nouveau"
+}

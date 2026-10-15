@@ -1,0 +1,32 @@
+{
+  "id": "8af8a5ccc60758a28683af28cfc2de213a4feedb",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/japan-opendata-lab/japan-data-mcp",
+  "title": "japan-opendata-lab/japan-data-mcp",
+  "author": "japan-opendata-lab",
+  "publishedAt": "2026-10-14T12:23:11.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Model Context Protocol (MCP) Server for Japanese Public Open Data (by Japan Open Data Lab)",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "claude-desktop",
+      "cursor",
+      "duckdb",
+      "japan-data",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "open-data"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-15T05:37:01Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-15T07:59:14.448Z",
+  "statut": "nouveau"
+}

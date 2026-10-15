@@ -1,0 +1,29 @@
+{
+  "id": "a5b2ec35fe5507d327c559bcf2d4466b69c1d5d3",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/sxhzju/sfx",
+  "title": "sxhzju/sfx",
+  "author": "sxhzju",
+  "publishedAt": "2026-10-10T02:16:49.000Z",
+  "stars": 1,
+  "score": 4,
+  "description": "Claude Code skill: find & download free sound effects from Mixkit, Kenney, Freesound",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "claude-skills",
+      "sfx",
+      "sound-effects"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-10T02:17:04Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-10T07:00:05.409Z",
+  "statut": "nouveau"
+}

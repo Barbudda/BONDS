@@ -1,0 +1,26 @@
+{
+  "id": "d8291deb67ac1c76a58dd3217b1ddbbc8e8bc974",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/abab7575/arc-mcp",
+  "title": "ARC: agent checkout reachability (ai.arcreport/mcp)",
+  "author": "ai.arcreport",
+  "publishedAt": "2026-10-13T11:42:31.964Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Free, no sign-in MCP: can AI agents reach checkout at a store? Try: Use ARC to check allbirds.com",
+  "raw": {
+    "name": "ai.arcreport/mcp",
+    "version": "2.2.0",
+    "repository": "https://github.com/abab7575/arc-mcp",
+    "websiteUrl": "https://www.arcreport.ai/mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-13T11:42:31.964208Z"
+  },
+  "collecteLe": "2026-10-15T07:59:14.448Z",
+  "statut": "nouveau"
+}

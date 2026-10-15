@@ -1,0 +1,29 @@
+{
+  "id": "b5dee8396ef2b6dc948686fdd5f2ddc0df707a2a",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/theriver-market/mcp",
+  "title": "theriver-market/mcp",
+  "author": "theriver-market",
+  "publishedAt": "2026-10-11T03:22:15.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "The River MCP server: which issuer's tokenized stock is cheapest, token vs real stock price, pre-filled trade links. Remote, read-only, no key.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "base",
+      "mcp",
+      "mcp-server",
+      "rwa",
+      "tokenized-stocks"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-10-11T03:22:19Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-11T07:00:09.089Z",
+  "statut": "nouveau"
+}

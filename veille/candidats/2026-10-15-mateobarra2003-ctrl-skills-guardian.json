@@ -1,0 +1,33 @@
+{
+  "id": "9aa4b9c1b62b9f7f742414354fc3b1e92a930f9f",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/mateobarra2003-ctrl/Skills-Guardian",
+  "title": "mateobarra2003-ctrl/Skills-Guardian",
+  "author": "mateobarra2003-ctrl",
+  "publishedAt": "2026-10-14T22:09:15.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "A Claude Code skill that reviews skills, plugins and MCP servers before you install them, and keeps a local HTML register of what you installed and why.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-safety",
+      "claude",
+      "claude-code",
+      "claude-skills",
+      "prompt-injection",
+      "security",
+      "skills",
+      "supply-chain-security"
+    ],
+    "language": "HTML",
+    "license": "MIT",
+    "pushed_at": "2026-10-15T03:33:57Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-15T07:59:14.448Z",
+  "statut": "nouveau"
+}

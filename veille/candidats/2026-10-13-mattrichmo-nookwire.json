@@ -1,0 +1,33 @@
+{
+  "id": "6d6bc7d471bb90ab9c8a9f03fd41e3f44a61e762",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/mattrichmo/nookwire",
+  "title": "mattrichmo/nookwire",
+  "author": "mattrichmo",
+  "publishedAt": "2026-10-13T02:56:05.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "A self-hosted MCP inbox for persistent agent identities, direct messages, shared rooms, and reusable profiles.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "agent-inbox",
+      "agent-messaging",
+      "ai-agents",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "self-hosted",
+      "sqlite",
+      "typescript"
+    ],
+    "language": "TypeScript",
+    "license": null,
+    "pushed_at": "2026-10-13T04:35:09Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-13T07:00:06.201Z",
+  "statut": "nouveau"
+}

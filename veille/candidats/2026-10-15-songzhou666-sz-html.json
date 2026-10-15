@@ -1,0 +1,35 @@
+{
+  "id": "25850a60b44f378c4a24b55e85db2d7a0aca9847",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/songzhou666/sz-html",
+  "title": "songzhou666/sz-html",
+  "author": "songzhou666",
+  "publishedAt": "2026-10-15T06:58:51.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "HTML presentation generator with a PPT-style flow: outline -> style & page pick -> build -> review. 49 built-in frontend styles, single-file HTML output with paging, page counter & progress bar. | HTML 演示文稿生成助手（网页版 PPT）：像做 PPT 一样先出大纲、再定风格与页数、最后逐页制作。",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agent",
+      "ai-skill",
+      "chinese",
+      "css",
+      "design-system",
+      "frontend",
+      "html",
+      "ppt",
+      "presentation",
+      "slides"
+    ],
+    "language": "Python",
+    "license": null,
+    "pushed_at": "2026-10-15T06:59:29Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-15T07:59:14.448Z",
+  "statut": "nouveau"
+}

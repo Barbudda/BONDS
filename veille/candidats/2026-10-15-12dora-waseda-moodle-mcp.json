@@ -1,0 +1,39 @@
+{
+  "id": "84f1f00d0a43a7c89388270866547e9b0b8ea1d5",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/12dora/waseda-moodle-mcp",
+  "title": "12dora/waseda-moodle-mcp",
+  "author": "12dora",
+  "publishedAt": "2026-10-14T16:12:51.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "MCP server for Waseda University Moodle (wsdmoodle): assignments & deadlines, timetable, syllabus and grades in Claude, ChatGPT, Cursor and other AI assistants. 早稲田 Moodle × AI / 早稻田 Moodle MCP",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-assistant",
+      "chatgpt",
+      "claude",
+      "cloudflare-workers",
+      "lms",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "moodle",
+      "student-tools",
+      "syllabus",
+      "timetable",
+      "waseda",
+      "waseda-university",
+      "wsdmoodle"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-15T06:57:49Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-15T07:59:14.448Z",
+  "statut": "nouveau"
+}

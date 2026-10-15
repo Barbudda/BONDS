@@ -1,0 +1,29 @@
+{
+  "id": "fbb9014c05b9dfe59d608182746be7a10aa72e10",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/dial481/longarm-mcp",
+  "title": "dial481/longarm-mcp",
+  "author": "dial481",
+  "publishedAt": "2026-10-11T00:30:44.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "MCP server on Cloudflare Workers: SSH, SFTP and HTTP fetch for any AI. No client install, nothing stored.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "cloudflare-workers",
+      "mcp",
+      "mcp-server",
+      "ssh",
+      "ssh-tunnel"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-11T00:31:14Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-11T07:00:09.089Z",
+  "statut": "nouveau"
+}

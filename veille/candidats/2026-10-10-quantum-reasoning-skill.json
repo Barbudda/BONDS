@@ -1,0 +1,31 @@
+{
+  "id": "b91800488f939c7795a5ec0e98dc83bd2f7b9e2d",
+  "source": "npm",
+  "kind": "skill",
+  "url": "https://www.npmjs.com/package/quantum-reasoning-skill",
+  "title": "quantum-reasoning-skill",
+  "author": "furox-art",
+  "publishedAt": "2026-10-08T21:57:51.613Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Quantum-inspired reasoning skill for exploring multiple solution paths",
+  "raw": {
+    "version": "1.1.2",
+    "repository": "https://github.com/Furox-Art/quantum-reasoning-skill",
+    "homepage": "https://github.com/Furox-Art/quantum-reasoning-skill#readme",
+    "license": "MIT",
+    "keywords": [
+      "ai-agents",
+      "reasoning",
+      "quantum-inspired",
+      "multi-branch",
+      "agent-skills",
+      "mcp",
+      "claude-skill"
+    ],
+    "downloadsWeekly": 510,
+    "keyword": "claude-skill"
+  },
+  "collecteLe": "2026-10-10T07:00:05.409Z",
+  "statut": "nouveau"
+}

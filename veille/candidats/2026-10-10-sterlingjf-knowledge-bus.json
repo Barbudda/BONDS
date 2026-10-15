@@ -1,0 +1,31 @@
+{
+  "id": "fca8fe75b61c399d0268ad525649414f521168c6",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/SterlingJF/knowledge-bus",
+  "title": "SterlingJF/knowledge-bus",
+  "author": "SterlingJF",
+  "publishedAt": "2026-10-10T00:23:52.000Z",
+  "stars": 1,
+  "score": 3,
+  "description": "A protocol for structuring knowledge so humans and AI agents can work from the same understanding.",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "agents",
+      "claude-code",
+      "claude-plugin",
+      "documentation",
+      "knowledge-base",
+      "obsidian",
+      "obsidian-md"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-10T00:44:32Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-10T07:00:05.409Z",
+  "statut": "nouveau"
+}

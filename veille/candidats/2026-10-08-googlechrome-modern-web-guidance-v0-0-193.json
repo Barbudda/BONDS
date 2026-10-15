@@ -1,0 +1,20 @@
+{
+  "id": "030325798b8ac0472211d6e187c5256a8bef5c5f",
+  "source": "atom-feeds",
+  "kind": "plugin",
+  "url": "https://github.com/GoogleChrome/modern-web-guidance/releases/tag/v0.0.193",
+  "title": "GoogleChrome/modern-web-guidance — v0.0.193",
+  "author": "chrome-devrel-infra[bot]",
+  "publishedAt": "2026-10-07T16:22:40.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Release Notes: v0.0.193 🆕 New Guides restrict-outbound-connections: Restrict a page or worker to communicating only with an explicit allowlist of network endpoints to prevent unauthorized third-party requests and client-side data exfiltration. validate-origins: Compare and validate web origins and",
+  "raw": {
+    "repo": "GoogleChrome/modern-web-guidance",
+    "feed": "releases",
+    "feedUrl": "https://github.com/GoogleChrome/modern-web-guidance/releases.atom",
+    "entryId": "tag:github.com,2008:Repository/1189825116/v0.0.193"
+  },
+  "collecteLe": "2026-10-08T07:00:03.720Z",
+  "statut": "nouveau"
+}

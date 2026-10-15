@@ -1,0 +1,32 @@
+{
+  "id": "a0364e6db7a57c2a5b1aa57fab2cd78dd284a233",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/nlink-jp/shodan-lookup",
+  "title": "nlink-jp/shodan-lookup",
+  "author": "nlink-jp",
+  "publishedAt": "2026-10-09T08:50:46.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "What an IP exposes to the Internet, read from Shodan with your own key (CLI + MCP) — open ports, products, TLS certificates, inferred CVEs and when each was seen, and history as changes in a stated window. Only search spends query credits, above a floor you set",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "cli",
+      "dfir",
+      "golang",
+      "mcp",
+      "mcp-server",
+      "security",
+      "shodan",
+      "threat-intelligence"
+    ],
+    "language": "Go",
+    "license": "MIT",
+    "pushed_at": "2026-10-10T06:56:22Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-10T07:00:05.409Z",
+  "statut": "nouveau"
+}

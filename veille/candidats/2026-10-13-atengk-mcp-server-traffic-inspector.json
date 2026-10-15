@@ -1,0 +1,36 @@
+{
+  "id": "f6c5c78898f057d6dc6d71ecfb819100500b8434",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/atengk/mcp-server-traffic-inspector",
+  "title": "atengk/mcp-server-traffic-inspector",
+  "author": "atengk",
+  "publishedAt": "2026-10-13T01:23:58.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "专为 AI Agent 打造的网络流量抓包、会话检索、底层链路诊断、请求重放与规则 Mock 全功能 MCP Server (Full-stack Network Traffic Inspector MCP Server for AI Agents)",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agent",
+      "har-export",
+      "mcp",
+      "mcp-server",
+      "mitmproxy",
+      "model-context-protocol",
+      "network-diagnostics",
+      "packet-capture",
+      "pcap",
+      "traffic-inspector",
+      "tshark",
+      "wireshark"
+    ],
+    "language": "Python",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-10-13T03:57:42Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-13T07:00:06.201Z",
+  "statut": "nouveau"
+}

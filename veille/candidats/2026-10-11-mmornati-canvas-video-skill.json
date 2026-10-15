@@ -1,0 +1,33 @@
+{
+  "id": "a8afcec83c3e4e21b7e1c064ca77146e4af75715",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/mmornati/canvas-video-skill",
+  "title": "mmornati/canvas-video-skill",
+  "author": "mmornati",
+  "publishedAt": "2026-10-11T06:41:09.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Narrated product & documentation videos that are web pages: frames drawn in JavaScript on a canvas, a free synthetic voice-over, any language. Claude Code skills.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "canvas",
+      "claude-code",
+      "claude-code-plugin",
+      "documentation",
+      "javascript",
+      "kokoro",
+      "text-to-speech",
+      "video"
+    ],
+    "language": "Python",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-10-11T06:41:16Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-11T07:00:09.089Z",
+  "statut": "nouveau"
+}

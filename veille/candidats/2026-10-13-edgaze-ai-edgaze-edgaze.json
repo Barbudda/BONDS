@@ -1,0 +1,26 @@
+{
+  "id": "cefc80f1ec0a5f9aa9ac696e5c372b3a0a4947e1",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://www.edgaze.ai/docs/mcp",
+  "title": "Edgaze (ai.edgaze/edgaze)",
+  "author": "ai.edgaze",
+  "publishedAt": "2026-10-12T12:23:48.110Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Find and run AI workflows from the Edgaze marketplace in your agent. Sign in with OAuth.",
+  "raw": {
+    "name": "ai.edgaze/edgaze",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://www.edgaze.ai/docs/mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-12T12:23:48.11075Z"
+  },
+  "collecteLe": "2026-10-13T07:00:06.201Z",
+  "statut": "nouveau"
+}

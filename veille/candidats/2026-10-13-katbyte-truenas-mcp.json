@@ -1,0 +1,36 @@
+{
+  "id": "25f62a91305fbb1c24f1d2434c1179d83f1cd6c7",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/katbyte/truenas-mcp",
+  "title": "katbyte/truenas-mcp",
+  "author": "katbyte",
+  "publishedAt": "2026-10-13T01:23:24.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "MCP server, CLI and Go SDK for TrueNAS, tested against a real NAS. In progress: the Go connection works today.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "go",
+      "golang",
+      "homelab",
+      "json-rpc",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "nas",
+      "sdk",
+      "truenas",
+      "truenas-scale",
+      "zfs"
+    ],
+    "language": "Go",
+    "license": "GPL-3.0",
+    "pushed_at": "2026-10-13T05:23:06Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-13T07:00:06.201Z",
+  "statut": "nouveau"
+}

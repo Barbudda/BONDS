@@ -1,0 +1,35 @@
+{
+  "id": "5db5eecb2120355748bac28358d8e086c4521cb3",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/sohan-bhat/oopsy",
+  "title": "sohan-bhat/oopsy",
+  "author": "sohan-bhat",
+  "publishedAt": "2026-10-10T02:50:04.000Z",
+  "stars": 0,
+  "score": 1,
+  "description": "Undo for the terminal. Snapshots files, git state and Postgres data right before destructive commands run, so you or your AI agent can type oops and get it back.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "ai-agents",
+      "apfs",
+      "claude-code",
+      "cli",
+      "developer-tools",
+      "git",
+      "golang",
+      "postgres",
+      "snapshots",
+      "terminal",
+      "undo"
+    ],
+    "language": "Go",
+    "license": "MIT",
+    "pushed_at": "2026-10-10T06:36:44Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-10T07:00:05.409Z",
+  "statut": "nouveau"
+}

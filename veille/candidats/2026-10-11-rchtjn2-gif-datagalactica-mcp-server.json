@@ -1,0 +1,42 @@
+{
+  "id": "d3ac89e28d601433fec0bc4f62e5e1f68df28247",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/rchtjn2-gif/datagalactica-mcp-server",
+  "title": "rchtjn2-gif/datagalactica-mcp-server",
+  "author": "rchtjn2-gif",
+  "publishedAt": "2026-10-11T03:55:02.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Data Galactica MCP server: resolve any person or company to one permanent ID. KYB company verification, people-in-role checks, CIN/LEI/SEC CIK/Wikidata resolution, due diligence. 15.5M organisations, 30.6M people.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "b2b-data",
+      "chatgpt",
+      "claude",
+      "company-verification",
+      "crm-enrichment",
+      "due-diligence",
+      "entity-resolution",
+      "gemini-cli-extension",
+      "identity-resolution",
+      "india",
+      "kyb",
+      "lei",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "people-search",
+      "remote-mcp-server"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-10-11T04:11:14Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-11T07:00:09.089Z",
+  "statut": "nouveau"
+}

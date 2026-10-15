@@ -1,0 +1,26 @@
+{
+  "id": "c9c369059cc7c52f1eb632b2a15df69eb0a9bf43",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://clevra.ai/mcp",
+  "title": "Clevra (ai.clevra/clevra)",
+  "author": "ai.clevra",
+  "publishedAt": "2026-10-08T01:49:45.105Z",
+  "stars": 0,
+  "score": -4,
+  "description": "Field service management for trades: clients, jobs, estimates, invoices, schedule and reports.",
+  "raw": {
+    "name": "ai.clevra/clevra",
+    "version": "1.0.1",
+    "repository": null,
+    "websiteUrl": "https://clevra.ai/mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-08T01:49:45.105457Z"
+  },
+  "collecteLe": "2026-10-08T07:00:03.720Z",
+  "statut": "nouveau"
+}

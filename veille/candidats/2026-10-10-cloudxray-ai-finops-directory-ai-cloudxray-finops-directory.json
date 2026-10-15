@@ -1,0 +1,26 @@
+{
+  "id": "0690f814637e60fd0adc4d18501deb47378ab971",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/cloudxrayai/cloudxray-ai",
+  "title": "CloudXray AI FinOps Directory (ai.cloudxray/finops-directory)",
+  "author": "ai.cloudxray",
+  "publishedAt": "2026-10-08T22:42:57.373Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Search and compare 290+ FinOps and cloud cost vendors from the CloudXray AI directory.",
+  "raw": {
+    "name": "ai.cloudxray/finops-directory",
+    "version": "1.0.0",
+    "repository": "https://github.com/cloudxrayai/cloudxray-ai",
+    "websiteUrl": "https://cloudxray.ai/developers",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-08T22:42:57.373806Z"
+  },
+  "collecteLe": "2026-10-10T07:00:05.409Z",
+  "statut": "nouveau"
+}

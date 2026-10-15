@@ -1,0 +1,26 @@
+{
+  "id": "d91c201cab1d484ef291bc9e36e9e3099e90f20a",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://www.arcreport.ai/mcp",
+  "title": "ARC store checks (ai.arcreport/mcp)",
+  "author": "ai.arcreport",
+  "publishedAt": "2026-10-12T18:55:06.786Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Saved agent-checkout evidence per store, free: check_store, find_stores. Scans need OAuth.",
+  "raw": {
+    "name": "ai.arcreport/mcp",
+    "version": "2.1.0",
+    "repository": null,
+    "websiteUrl": "https://www.arcreport.ai/mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-12T18:55:06.786571Z"
+  },
+  "collecteLe": "2026-10-13T07:00:06.201Z",
+  "statut": "nouveau"
+}

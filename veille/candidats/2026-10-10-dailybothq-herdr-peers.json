@@ -1,0 +1,30 @@
+{
+  "id": "b3d7a7ead6cca497ef25c94d2515b021a8b64323",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/DailybotHQ/herdr-peers",
+  "title": "DailybotHQ/herdr-peers",
+  "author": "DailybotHQ",
+  "publishedAt": "2026-10-09T00:19:52.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Peers for Herdr: any agent asks any agent on any machine, with an authorized reply",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "coding-agents",
+      "deepworkplan",
+      "herdr",
+      "multi-agent"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-10T03:56:19Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-10T07:00:05.409Z",
+  "statut": "nouveau"
+}

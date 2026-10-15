@@ -1,0 +1,30 @@
+{
+  "id": "547b8f49170ad210be05ff06cc8ccca58ebd0a66",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/game-dev-rta-club/sdd-and-tdd",
+  "title": "game-dev-rta-club/sdd-and-tdd",
+  "author": "game-dev-rta-club",
+  "publishedAt": "2026-10-07T05:39:44.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Keep specs, tests and code aligned. A lightweight SDD + TDD skill for coding agents.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "codex",
+      "sdd",
+      "spec-driven-development",
+      "tdd"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-07T05:41:03Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-07T07:00:10.279Z",
+  "statut": "nouveau"
+}

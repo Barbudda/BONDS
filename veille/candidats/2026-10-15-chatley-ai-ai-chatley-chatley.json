@@ -1,0 +1,26 @@
+{
+  "id": "56a36099b8bb0e0427231951bc83934070ca2cee",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://chatley.ai/",
+  "title": "Chatley AI (ai.chatley/chatley)",
+  "author": "ai.chatley",
+  "publishedAt": "2026-10-14T16:14:15.775Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Manage Chatley AI voice agents: review calls, transcripts and analytics, and edit agents safely.",
+  "raw": {
+    "name": "ai.chatley/chatley",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://chatley.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-14T16:14:15.775629Z"
+  },
+  "collecteLe": "2026-10-15T07:59:14.448Z",
+  "statut": "nouveau"
+}

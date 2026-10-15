@@ -1,0 +1,30 @@
+{
+  "id": "7f927c032004978ca7a40ece4f427a2b15d45ebc",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/CSOAI-ORG/council-of-ai-mcp",
+  "title": "CSOAI-ORG/council-of-ai-mcp",
+  "author": "CSOAI-ORG",
+  "publishedAt": "2026-10-07T05:41:29.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Free, read-only MCP server: read the GSPC AI measurement board and verify signed records.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-measurement",
+      "gemini-cli-extension",
+      "gspc",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol"
+    ],
+    "language": "Shell",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-10-07T05:56:56Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-07T07:00:10.279Z",
+  "statut": "nouveau"
+}

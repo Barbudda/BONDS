@@ -1,0 +1,42 @@
+{
+  "id": "e0a90c136175cd7f65ca8fbea0ef598b7959c31b",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/dini-2000/claude-toolbox",
+  "title": "dini-2000/claude-toolbox",
+  "author": "dini-2000",
+  "publishedAt": "2026-10-15T06:31:52.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "A one-stop collection of Claude Code skills, settings and optimizations: 481 skills from 12 open-source collections, an essentials pack for getting started, and hooks that keep Claude's writing plain, save its progress before usage limits and guard downloads. Every skill is credited to its original creator.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agent-skill",
+      "ai-agent-tools",
+      "ai-agents",
+      "ai-agents-automation",
+      "claude",
+      "claude-ai",
+      "claude-api",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-code-skill",
+      "claude-code-skills",
+      "claude-desktop",
+      "claude-hooks",
+      "claude-plugin",
+      "claude-skills",
+      "developer-tools",
+      "productivity"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-15T06:47:35Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-15T07:59:14.448Z",
+  "statut": "nouveau"
+}

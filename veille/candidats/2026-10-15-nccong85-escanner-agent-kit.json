@@ -1,0 +1,31 @@
+{
+  "id": "25f0747d55cc4ab33f94c6f8da63fa20acf68b34",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/nccong85/escanner-agent-kit",
+  "title": "nccong85/escanner-agent-kit",
+  "author": "nccong85",
+  "publishedAt": "2026-10-14T10:31:59.000Z",
+  "stars": 1,
+  "score": 3,
+  "description": "Claude Code plugins for agent code review that terminates: rule-ID-gated findings, deterministic validators, a precision filter, delta re-reviews, and a git safety hook.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "ai-agents",
+      "claude-code",
+      "claude-code-plugin",
+      "code-review",
+      "developer-tools",
+      "flutter",
+      "subagents"
+    ],
+    "language": "Shell",
+    "license": "MIT",
+    "pushed_at": "2026-10-15T07:52:15Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-15T07:59:14.448Z",
+  "statut": "nouveau"
+}

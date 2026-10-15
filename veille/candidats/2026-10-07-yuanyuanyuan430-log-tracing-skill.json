@@ -1,0 +1,37 @@
+{
+  "id": "4c8e48b5319b5ac15f0ba0b42532e84b50a3429a",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/yuanyuanyuan430/log-tracing-skill",
+  "title": "yuanyuanyuan430/log-tracing-skill",
+  "author": "yuanyuanyuan430",
+  "publishedAt": "2026-10-07T02:18:24.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "全链路日志追踪（traceId + uid）Agent Skill：接入、审查、并发验证、按 trace 排查。修正 SpringAop + Logback + MDC 方案的常见坑，Java/Node/Python 代码均实测",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "chinese",
+      "claude-code-skill",
+      "codex-skill",
+      "distributed-tracing",
+      "logback",
+      "logging",
+      "mdc",
+      "observability",
+      "opentelemetry",
+      "spring-boot",
+      "traceid",
+      "tracing"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-07T02:18:30Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-07T07:00:10.279Z",
+  "statut": "nouveau"
+}

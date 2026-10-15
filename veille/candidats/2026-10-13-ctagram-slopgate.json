@@ -1,0 +1,29 @@
+{
+  "id": "9f7ef48860277bde239016397f71c7574df865af",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/CTAGRAM/slopgate",
+  "title": "CTAGRAM/slopgate",
+  "author": "CTAGRAM",
+  "publishedAt": "2026-10-13T04:57:31.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "A 100 ms open-weight gatekeeper that triages pull requests for spam, AI slop and prompt injection. Built on OpenJev.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "github-app",
+      "hacktoberfest",
+      "maintainers",
+      "open-source-ai"
+    ],
+    "language": "HTML",
+    "license": "MIT",
+    "pushed_at": "2026-10-13T06:56:38Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-13T07:00:06.201Z",
+  "statut": "nouveau"
+}

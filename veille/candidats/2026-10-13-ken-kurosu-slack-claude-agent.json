@@ -1,0 +1,30 @@
+{
+  "id": "7f0d07d224472c6a7d14e38d90d67881454e3c2c",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/ken-kurosu/slack-claude-agent",
+  "title": "ken-kurosu/slack-claude-agent",
+  "author": "ken-kurosu",
+  "publishedAt": "2026-10-13T05:03:15.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Slack でメンションするだけで Claude Code が社内の仕事を手伝う常駐 AI アシスタント（Claude Max のサブスク枠で動く・API キー不要）",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "ai-agent",
+      "claude",
+      "claude-code",
+      "japanese",
+      "mcp",
+      "slack-bot"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-13T05:38:54Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-13T07:00:06.201Z",
+  "statut": "nouveau"
+}

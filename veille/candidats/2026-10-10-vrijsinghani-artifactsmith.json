@@ -1,0 +1,39 @@
+{
+  "id": "43fa3ff5c936472b3dc2a0cc66e618c72ab2648e",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/vrijsinghani/Artifactsmith",
+  "title": "vrijsinghani/Artifactsmith",
+  "author": "vrijsinghani",
+  "publishedAt": "2026-10-09T05:58:26.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Open source MCP server that turns AI agent output into web pages, PDFs, Word docs and spreadsheets you can share and revoke, on your own server.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "artifacts",
+      "docker",
+      "docx",
+      "html",
+      "llm",
+      "markdown",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "openai-compatible",
+      "pdf",
+      "python",
+      "self-hosted",
+      "xlsx"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-10T04:09:04Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-10T07:00:05.409Z",
+  "statut": "nouveau"
+}

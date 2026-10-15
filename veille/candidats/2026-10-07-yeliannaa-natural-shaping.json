@@ -1,0 +1,36 @@
+{
+  "id": "b42c6176461a4374eb8fdbb62926c75da06724f0",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/yeliannaa/natural-shaping",
+  "title": "yeliannaa/natural-shaping",
+  "author": "yeliannaa",
+  "publishedAt": "2026-10-07T03:21:54.000Z",
+  "stars": 2,
+  "score": 4,
+  "description": "Codex agent skill for identity-preserving portrait retouching and cosplay photo editing: skin retouching, body reshaping, background blur, color grading, composition sketches and Photoshop JSX helpers. 自然美型修图：人像精修、Cos 后期与漫展场照；指导自然磨皮、瘦脸、瘦腰拉腿、路人虚化和调色，先确认方案，再执行与验收。",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "codex",
+      "codex-skills",
+      "cosplay",
+      "extendscript",
+      "image-editing",
+      "photo-editing",
+      "photo-retouching",
+      "photoshop",
+      "photoshop-scripting",
+      "portrait-retouching",
+      "retouching"
+    ],
+    "language": "Python",
+    "license": null,
+    "pushed_at": "2026-10-07T05:10:14Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-07T07:00:10.279Z",
+  "statut": "nouveau"
+}

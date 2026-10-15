@@ -1,0 +1,27 @@
+{
+  "id": "4e5e6f426b71ad7ebc3b4899560bc41ffd84a00b",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/salvatejero/myclaude-skills",
+  "title": "salvatejero/myclaude-skills",
+  "author": "salvatejero",
+  "publishedAt": "2026-10-09T20:49:07.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Skills para Claude Code: imágenes con Gemini y viñetas con estilo fijo",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "claude-code",
+      "claude-skills",
+      "gemini"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-09T20:49:12Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-10T07:00:05.409Z",
+  "statut": "nouveau"
+}

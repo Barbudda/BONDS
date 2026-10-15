@@ -1,0 +1,35 @@
+{
+  "id": "0f9923872748c7cd6912b763573d7efc77cb617c",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/mrieck/snipkiwi-design-extract",
+  "title": "mrieck/snipkiwi-design-extract",
+  "author": "mrieck",
+  "publishedAt": "2026-10-11T02:45:33.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Extract any website's design as real CSS and Tailwind, inside Claude Code and Codex. Free MCP server + skills from the makers of SnipCSS.",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "claude-code",
+      "claude-plugin",
+      "codex",
+      "css",
+      "design-extraction",
+      "design-system",
+      "mcp",
+      "mcp-server",
+      "playwright",
+      "tailwind",
+      "tailwindcss"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-11T02:45:41Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-11T07:00:09.089Z",
+  "statut": "nouveau"
+}

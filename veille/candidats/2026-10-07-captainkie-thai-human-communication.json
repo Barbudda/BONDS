@@ -1,0 +1,28 @@
+{
+  "id": "4b71415fd03fcb4a0aaba438975240883b41d0db",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/captainkie/thai-human-communication",
+  "title": "captainkie/thai-human-communication",
+  "author": "captainkie",
+  "publishedAt": "2026-10-07T02:56:26.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent skill: make coding agents talk natural Thai like a senior developer — Thai first, tech terms in English, answer first, no AI-assistant tics",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "skills",
+      "thai"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-07T03:17:31Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-07T07:00:10.279Z",
+  "statut": "nouveau"
+}

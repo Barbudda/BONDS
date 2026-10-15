@@ -1,0 +1,40 @@
+{
+  "id": "0cb2c5f521dbef24dbd948720f7914d3d8971391",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/akontadakis/leed-mcp",
+  "title": "akontadakis/leed-mcp",
+  "author": "akontadakis",
+  "publishedAt": "2026-10-10T06:14:52.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Local MCP server for LEED v4.1 BD+C daylight and quality views calculations with Radiance",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "anthropic",
+      "ase",
+      "building-physics",
+      "building-simulation",
+      "claude-code",
+      "daylighting",
+      "green-building",
+      "leed",
+      "lm-83",
+      "mcp",
+      "model-context-protocol",
+      "python",
+      "quality-views",
+      "radiance",
+      "sda"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-10T06:52:17Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-10T07:00:05.409Z",
+  "statut": "nouveau"
+}

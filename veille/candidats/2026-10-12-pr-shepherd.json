@@ -1,0 +1,32 @@
+{
+  "id": "4da29641b31f42325ecdb18c396fcb068e1bd310",
+  "source": "npm",
+  "kind": "skill",
+  "url": "https://www.npmjs.com/package/pr-shepherd",
+  "title": "pr-shepherd",
+  "author": "GitHub Actions",
+  "publishedAt": "2026-10-11T16:41:10.855Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Autonomous PR CI monitor and review-comment resolver for agentic coding tools",
+  "raw": {
+    "version": "0.57.0",
+    "repository": "https://github.com/jonathanong/pr-shepherd",
+    "homepage": "https://jongleberry.com/pr-shepherd/",
+    "license": "MIT",
+    "keywords": [
+      "automation",
+      "ci",
+      "claude",
+      "claude-code",
+      "code-review",
+      "codex",
+      "github",
+      "pull-request"
+    ],
+    "downloadsWeekly": 13953,
+    "keyword": "claude-code"
+  },
+  "collecteLe": "2026-10-12T07:00:05.610Z",
+  "statut": "nouveau"
+}

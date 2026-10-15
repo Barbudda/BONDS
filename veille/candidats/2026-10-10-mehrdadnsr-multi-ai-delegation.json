@@ -1,0 +1,32 @@
+{
+  "id": "697be391b1995b71a494904ad51b47de777114c8",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/MehrdadNsr/multi-ai-delegation",
+  "title": "MehrdadNsr/multi-ai-delegation",
+  "author": "MehrdadNsr",
+  "publishedAt": "2026-10-09T21:32:28.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "A Claude skill (plugin) that splits big jobs across your other AI chat sites, such as ChatGPT, Grok, Gemini, DeepSeek, Kimi, Qwen and Perplexity, through Claude in Chrome. You approve a plan with sites, cost and time first; Claude then pilots, runs, checks, merges and reports. Free-only setups work. Beta.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "ai-orchestration",
+      "browser-automation",
+      "chatgpt",
+      "claude",
+      "claude-plugins",
+      "claude-skills",
+      "gemini",
+      "multi-agent"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-10-09T23:32:42Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-10T07:00:05.409Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,41 @@
+{
+  "id": "de077b4f382ca52f3a70a26f4243310f5a1e8b29",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/OmniGoAI/omnipost-skill",
+  "title": "OmniGoAI/omnipost-skill",
+  "author": "OmniGoAI",
+  "publishedAt": "2026-10-14T15:13:32.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Let Claude Code / OpenClaw / Codex publish to 40+ platforms (Zhihu, CSDN, WeChat, Xiaohongshu, Bilibili, Dev.to, Mastodon...) with one command via the local OmniPost app. Accounts stay on your machine.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agent",
+      "bilibili",
+      "bluesky",
+      "claude-code",
+      "codex",
+      "content-distribution",
+      "csdn",
+      "devto",
+      "douyin",
+      "mastodon",
+      "mcp",
+      "multi-platform-publishing",
+      "openclaw",
+      "wechat",
+      "xiaohongshu",
+      "zhihu"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-10-15T06:21:11Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-15T07:59:14.448Z",
+  "statut": "nouveau"
+}

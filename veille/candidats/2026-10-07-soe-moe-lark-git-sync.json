@@ -1,0 +1,39 @@
+{
+  "id": "3f9c6e8222de52f493368e1c88bc43728eb10840",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Soe-Moe/lark-git-sync",
+  "title": "Soe-Moe/lark-git-sync",
+  "author": "Soe-Moe",
+  "publishedAt": "2026-10-07T03:41:47.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Claude Code skill that syncs git commits (by week, month or custom range) into a Lark Base table as feature-grouped tasks and subtasks, with AI-clarified commit messages and preview before writing.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "bitable",
+      "changelog",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-skills",
+      "commit-history",
+      "developer-tools",
+      "feishu",
+      "git",
+      "lark",
+      "lark-base",
+      "larksuite",
+      "mcp",
+      "productivity",
+      "task-management"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-10-07T03:54:08Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-07T07:00:10.279Z",
+  "statut": "nouveau"
+}

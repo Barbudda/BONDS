@@ -1,0 +1,30 @@
+{
+  "id": "a74242c2c83759fa9fbea85b7a539191dff6d84d",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/g4lb/asd-ste100-hebrew-skill",
+  "title": "g4lb/asd-ste100-hebrew-skill",
+  "author": "g4lb",
+  "publishedAt": "2026-10-09T19:12:52.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Claude Code skill: rewrite dense or ambiguous Hebrew into Simplified Technical Hebrew (adapted from ASD-STE100)",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "claude-code",
+      "claude-skills",
+      "hebrew",
+      "nlp",
+      "ste100",
+      "technical-writing"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-09T22:38:55Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-10T07:00:05.409Z",
+  "statut": "nouveau"
+}

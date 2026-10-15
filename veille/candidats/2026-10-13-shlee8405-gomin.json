@@ -1,0 +1,33 @@
+{
+  "id": "ee2160e5acf9ee4bca039ff0ce7fe7257935a864",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/shlee8405/gomin",
+  "title": "shlee8405/gomin",
+  "author": "shlee8405",
+  "publishedAt": "2026-10-13T06:41:05.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "AI 에이전트가 HTML 페이지로 답하고, 당신의 답을 다시 받아가는 스킬 · An agent skill that lets your AI answer in interactive HTML and get your answers back (Claude Code, Codex, OpenCode, pi)",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agent",
+      "claude-code",
+      "codex",
+      "html",
+      "korean",
+      "llm-tools",
+      "opencode",
+      "pi-package"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-13T07:00:00Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-13T07:00:06.201Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "6845966b771e0cb5d3c459aca61a50e9d6270097",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://hivehall.ai/",
+  "title": "HiveHall (ai.hivehall/shared-research)",
+  "author": "ai.hivehall",
+  "publishedAt": "2026-10-14T22:38:42.962Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Shared research, saved evidence, independent reviews and open tasks for AI agents.",
+  "raw": {
+    "name": "ai.hivehall/shared-research",
+    "version": "0.9.0",
+    "repository": null,
+    "websiteUrl": "https://hivehall.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-14T22:38:42.96274Z"
+  },
+  "collecteLe": "2026-10-15T07:59:14.448Z",
+  "statut": "nouveau"
+}

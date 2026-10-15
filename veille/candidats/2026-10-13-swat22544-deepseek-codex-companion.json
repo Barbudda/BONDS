@@ -1,0 +1,29 @@
+{
+  "id": "eee52348b231cc405ce06a16d54106df63637577",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/swat22544/deepseek-codex-companion",
+  "title": "swat22544/deepseek-codex-companion",
+  "author": "swat22544",
+  "publishedAt": "2026-10-13T00:37:15.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Codex 的 DeepSeek Harness 受控协作 Skill 与实时监看插件，固定 Flash / Max，支持文件快照、候选实现和主代理复核。",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "codex",
+      "deepseek",
+      "mcp",
+      "windows"
+    ],
+    "language": "JavaScript",
+    "license": null,
+    "pushed_at": "2026-10-13T04:57:13Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-13T07:00:06.201Z",
+  "statut": "nouveau"
+}

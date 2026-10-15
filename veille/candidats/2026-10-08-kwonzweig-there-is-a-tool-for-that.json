@@ -1,0 +1,33 @@
+{
+  "id": "80abd03073f2df5573e17216de840a48bd19c0ef",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/kwonzweig/there-is-a-tool-for-that",
+  "title": "kwonzweig/there-is-a-tool-for-that",
+  "author": "kwonzweig",
+  "publishedAt": "2026-10-08T02:10:04.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent skill that finds and vets existing tools, libraries, services and AI skills before your agent builds from scratch.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "build-vs-buy",
+      "claude-code",
+      "claude-skills",
+      "codex",
+      "developer-tools",
+      "research",
+      "tool-discovery"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-10-08T02:23:29Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-08T07:00:03.720Z",
+  "statut": "nouveau"
+}

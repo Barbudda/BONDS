@@ -1,0 +1,20 @@
+{
+  "id": "6ab831f7befd0677db7a7686d1f39e324084ffbb",
+  "source": "atom-feeds",
+  "kind": "plugin",
+  "url": "https://github.com/anthropics/claude-plugins-official/commit/adbc7f48e98fbeb288a9e2baf537bc774b86643e",
+  "title": "anthropics/claude-plugins-official — data-agent-kit: rename, repoint to GoogleCloudPlatform, bump to 1.0.0",
+  "author": "mhegazy",
+  "publishedAt": "2026-10-10T22:22:40.000Z",
+  "stars": 0,
+  "score": 8,
+  "description": "data-agent-kit: rename, repoint to GoogleCloudPlatform, bump to 1.0.0 Google renamed the plugin's repository and moved it from gemini-cli-extensions/data-agent-kit-starter-pack to GoogleCloudPlatform/data-agent-kit-plugin, and released 1.0.0. Rename the entry to data-agent-kit and add a renames en",
+  "raw": {
+    "repo": "anthropics/claude-plugins-official",
+    "feed": "commits",
+    "feedUrl": "https://github.com/anthropics/claude-plugins-official/commits.atom",
+    "entryId": "tag:github.com,2008:Grit::Commit/adbc7f48e98fbeb288a9e2baf537bc774b86643e"
+  },
+  "collecteLe": "2026-10-11T07:00:09.089Z",
+  "statut": "nouveau"
+}

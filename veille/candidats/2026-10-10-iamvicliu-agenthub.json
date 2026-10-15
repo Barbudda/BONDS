@@ -1,0 +1,39 @@
+{
+  "id": "fd722045ca25bcbbc8e61d5340351d51dce37c4a",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/iamvicliu/AgentHub",
+  "title": "iamvicliu/AgentHub",
+  "author": "iamvicliu",
+  "publishedAt": "2026-10-09T20:59:52.000Z",
+  "stars": 4,
+  "score": 2,
+  "description": "把 Claude Code、Codex、Cursor 等 10 种 AI Agent 的本地会话汇到一处，统一搜索、阅读和管理（macOS，支持 Apple 芯片和 Intel 芯片）。",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "ai-tools",
+      "claude-code",
+      "codex",
+      "cursor",
+      "deepseek-harness",
+      "developer-tools",
+      "electron",
+      "gemini-cli",
+      "hermes",
+      "local-first",
+      "macos",
+      "openclaw",
+      "opencode",
+      "pi",
+      "workbuddy"
+    ],
+    "language": "TypeScript",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-10-10T06:31:53Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-10T07:00:05.409Z",
+  "statut": "nouveau"
+}

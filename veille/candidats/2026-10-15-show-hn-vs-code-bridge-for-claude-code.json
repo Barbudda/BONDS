@@ -1,0 +1,21 @@
+{
+  "id": "c6ca16552fa9b78ca84e9068c4bf6cfeac189cd4",
+  "source": "hn",
+  "kind": "inconnu",
+  "url": "https://github.com/Klaster1/vscode-bridge-for-claude-code",
+  "title": "Show HN: VS Code Bridge for Claude Code",
+  "author": "Klaster_1",
+  "publishedAt": "2026-10-14T15:42:45.000Z",
+  "stars": 2,
+  "score": 2,
+  "description": "I use Claude Code inside VS Code, and four things kept getting in my way: 1. I couldn't send Claude my Markdown Editor selection, or a file I had open as a preview. 2. The claude CLI got none of the editor's context. 3. Claude couldn't run VS Code commands, so it couldn't adapt VS Code to what I was",
+  "raw": {
+    "objectID": "50089454",
+    "hnUrl": "https://news.ycombinator.com/item?id=50089454",
+    "points": 2,
+    "num_comments": 0,
+    "query": "claude code"
+  },
+  "collecteLe": "2026-10-15T07:59:14.448Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "a31561a84ef9bab51a1c170bca6581cee0dc13f9",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://cleve.ai/",
+  "title": "Cleve (ai.cleve/cleve)",
+  "author": "ai.cleve",
+  "publishedAt": "2026-10-09T12:55:00.344Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Search workspace knowledge, save ideas, update notes, organize folders, and share public links.",
+  "raw": {
+    "name": "ai.cleve/cleve",
+    "version": "0.1.0",
+    "repository": null,
+    "websiteUrl": "https://cleve.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-09T12:55:00.344402Z"
+  },
+  "collecteLe": "2026-10-10T07:00:05.409Z",
+  "statut": "nouveau"
+}

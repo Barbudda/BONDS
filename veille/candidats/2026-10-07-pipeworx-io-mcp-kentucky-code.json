@@ -1,0 +1,29 @@
+{
+  "id": "e2209c2e79ab4d0e7aa5f28ec752c3dd9bc6d02d",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/pipeworx-io/mcp-kentucky-code",
+  "title": "pipeworx-io/mcp-kentucky-code",
+  "author": "pipeworx-io",
+  "publishedAt": "2026-10-07T05:01:30.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Kentucky Revised Statutes (KRS) — state statutes by citation and by topic.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "kentucky-code",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "pipeworx"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-07T05:01:34Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-07T07:00:10.279Z",
+  "statut": "nouveau"
+}

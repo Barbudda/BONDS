@@ -1,0 +1,31 @@
+{
+  "id": "fad99e8d43ef217d40f06ca3034cb31607268eab",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/skillsaas/microsoft-excel",
+  "title": "skillsaas/microsoft-excel",
+  "author": "skillsaas",
+  "publishedAt": "2026-10-13T05:37:58.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "AI agent skill for Microsoft Excel: formulas, openpyxl, Office.js, safe recalculation. Part of skillsaas.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-skill",
+      "claude-skills",
+      "excel",
+      "openpyxl",
+      "skill-md",
+      "xlsx"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-13T05:52:29Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-13T07:00:06.201Z",
+  "statut": "nouveau"
+}

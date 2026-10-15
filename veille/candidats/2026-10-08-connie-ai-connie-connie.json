@@ -1,0 +1,26 @@
+{
+  "id": "2c2e190109f717f25ce434912692c55545688db2",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/conigma-team/connie",
+  "title": "Connie (ai.connie/connie)",
+  "author": "ai.connie",
+  "publishedAt": "2026-10-06T10:04:40.276Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Search and update Records and Lists, import and export CSVs, and run enrichment in Connie.",
+  "raw": {
+    "name": "ai.connie/connie",
+    "version": "1.0.1",
+    "repository": "https://github.com/conigma-team/connie",
+    "websiteUrl": "https://connie.ai/docs/mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-06T10:04:40.276146Z"
+  },
+  "collecteLe": "2026-10-08T07:00:03.720Z",
+  "statut": "nouveau"
+}

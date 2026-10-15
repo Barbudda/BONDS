@@ -1,0 +1,30 @@
+{
+  "id": "0a66dcce5f40b3b59f81c1007a3bb57a94474467",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/onlymoein/google-search-console-mcp",
+  "title": "onlymoein/google-search-console-mcp",
+  "author": "onlymoein",
+  "publishedAt": "2026-10-14T17:46:13.000Z",
+  "stars": 2,
+  "score": 3,
+  "description": "Local MCP server for the Google Search Console API: search analytics, hourly data, URL inspection and sitemaps, with guards for the API's quirks.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "google-search-console",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "python",
+      "seo"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-15T07:13:44Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-15T07:59:14.448Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "b66dcf83aa77888fa8afbce7b857d9f80eecfafb",
+  "source": "npm",
+  "kind": "skill",
+  "url": "https://www.npmjs.com/package/@playgroundvibes/cli",
+  "title": "@playgroundvibes/cli",
+  "author": "GitHub Actions",
+  "publishedAt": "2026-10-06T17:35:54.334Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Consent-based project publishing to Playground Vibes with local secret scanning.",
+  "raw": {
+    "version": "0.1.16",
+    "repository": "https://github.com/playgroundvibes/playgroundvibes-cli",
+    "homepage": "https://playgroundvibes.com/",
+    "license": "UNLICENSED",
+    "keywords": [
+      "playgroundvibes",
+      "cli",
+      "agent-skill",
+      "vibe-coding"
+    ],
+    "downloadsWeekly": 1824,
+    "keyword": "agent-skill"
+  },
+  "collecteLe": "2026-10-07T07:00:10.279Z",
+  "statut": "nouveau"
+}

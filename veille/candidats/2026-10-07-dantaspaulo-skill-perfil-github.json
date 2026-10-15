@@ -1,0 +1,32 @@
+{
+  "id": "eb4b714116d2117d5f079dd2d1ec517a315863b3",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/dantaspaulo/skill-perfil-github",
+  "title": "dantaspaulo/skill-perfil-github",
+  "author": "dantaspaulo",
+  "publishedAt": "2026-10-07T00:12:06.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Skill para o Claude montar seu perfil do GitHub com cara de portfólio: cases animados, números com fonte, versão de celular e trava que protege nome de cliente.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "claude",
+      "claude-code",
+      "claude-skills",
+      "github-profile",
+      "portfolio",
+      "profile-readme",
+      "pt-br",
+      "svg-animation"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-07T01:09:43Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-07T07:00:10.279Z",
+  "statut": "nouveau"
+}

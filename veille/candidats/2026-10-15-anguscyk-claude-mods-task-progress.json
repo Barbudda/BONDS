@@ -1,0 +1,32 @@
+{
+  "id": "1f7420391898243329f9fb2a06a84080820abee6",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/anguscyk/claude-mods-task-progress",
+  "title": "anguscyk/claude-mods-task-progress",
+  "author": "anguscyk",
+  "publishedAt": "2026-10-14T09:35:20.000Z",
+  "stars": 0,
+  "score": -2,
+  "description": "Shows a progress band above the prompt: a task progress bar with per-task durations, or the turn's tool calls as steps when there is no task list, plus elapsed time. Collapsed by default; press to expand.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "claude-code",
+      "function-hooks",
+      "progress",
+      "status",
+      "steps",
+      "tasks",
+      "timer",
+      "ui"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-15T07:50:46Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-15T07:59:14.448Z",
+  "statut": "nouveau"
+}

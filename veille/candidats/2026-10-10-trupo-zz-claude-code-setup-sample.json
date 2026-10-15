@@ -1,0 +1,36 @@
+{
+  "id": "0cae4ea6f010f8ffa5262035c7a608f5fc93f546",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/trupo-zz/claude-code-setup-sample",
+  "title": "trupo-zz/claude-code-setup-sample",
+  "author": "trupo-zz",
+  "publishedAt": "2026-10-09T00:46:18.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Sample Claude Code config pack for a fictional app: CLAUDE.md, permissions, a guard hook with tests, 3 skills. AI-assisted. MIT.",
+  "raw": {
+    "topic": "claude-code-skills",
+    "topics": [
+      "ai-coding",
+      "anthropic",
+      "claude-code",
+      "claude-code-config",
+      "claude-code-hooks",
+      "claude-code-plugin",
+      "claude-code-skills",
+      "claude-code-template",
+      "claude-md",
+      "developer-tools",
+      "sample",
+      "secrets"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-09T00:53:14Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-10T07:00:05.409Z",
+  "statut": "nouveau"
+}

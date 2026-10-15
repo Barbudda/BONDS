@@ -1,0 +1,20 @@
+{
+  "id": "3815570107b29c58fec3339084c4b51dc7aa56f6",
+  "source": "atom-feeds",
+  "kind": "plugin",
+  "url": "https://github.com/anthropics/claude-plugins-official/commit/f711194a9ecdf004b655dbc5006610fbb9e7c7bb",
+  "title": "anthropics/claude-plugins-official — security-guidance: remove stash indexes older releases left in the gi…",
+  "author": "mhegazy",
+  "publishedAt": "2026-10-07T15:40:40.000Z",
+  "stars": 0,
+  "score": 6,
+  "description": "security-guidance: remove stash indexes older releases left in the git directory Releases before 2.0.10 ran `git stash create` on the real index. When that git was killed, it left an `index.stash.<pid>` file the size of the index in the git directory, and nothing removes those: a clone can hold hun",
+  "raw": {
+    "repo": "anthropics/claude-plugins-official",
+    "feed": "commits",
+    "feedUrl": "https://github.com/anthropics/claude-plugins-official/commits.atom",
+    "entryId": "tag:github.com,2008:Grit::Commit/f711194a9ecdf004b655dbc5006610fbb9e7c7bb"
+  },
+  "collecteLe": "2026-10-08T07:00:03.720Z",
+  "statut": "nouveau"
+}

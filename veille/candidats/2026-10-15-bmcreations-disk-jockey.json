@@ -1,0 +1,31 @@
+{
+  "id": "70a1a86f8406c48fe422e2346b73d04860434f3d",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/bmcreations/disk-jockey",
+  "title": "bmcreations/disk-jockey",
+  "author": "bmcreations",
+  "publishedAt": "2026-10-14T15:39:38.000Z",
+  "stars": 5,
+  "score": 4,
+  "description": "Agent-era disk hygiene: spins down your simulators, drops your stale tracks, keeps the dance floor clear.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "ai-agents",
+      "android",
+      "claude-skills",
+      "disk-cleanup",
+      "git-worktree",
+      "gradle",
+      "xcode"
+    ],
+    "language": "Shell",
+    "license": "MIT",
+    "pushed_at": "2026-10-15T01:36:43Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-15T07:59:14.448Z",
+  "statut": "nouveau"
+}

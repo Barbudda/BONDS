@@ -1,0 +1,31 @@
+{
+  "id": "c7162b4744b0b430a5868eee6546fe406d002af5",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/caiqianha/claude-code-ledger",
+  "title": "caiqianha/claude-code-ledger",
+  "author": "caiqianha",
+  "publishedAt": "2026-10-10T05:58:35.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Local-first cost & tool-call audit for Claude Code. Finds wasted context: repeated reads, blind retries, huge tool outputs.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "anthropic",
+      "claude",
+      "claude-code",
+      "cli",
+      "cost",
+      "developer-tools",
+      "token-usage"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-10T06:16:14Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-10T07:00:05.409Z",
+  "statut": "nouveau"
+}

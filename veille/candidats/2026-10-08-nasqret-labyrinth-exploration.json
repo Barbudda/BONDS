@@ -1,0 +1,31 @@
+{
+  "id": "6c9b55384202a9b1bf6de815f199bee7cf2993a9",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/nasqret/labyrinth-exploration",
+  "title": "nasqret/labyrinth-exploration",
+  "author": "nasqret",
+  "publishedAt": "2026-10-08T02:08:23.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "A Claude Code skill for open-ended research as the exploration of a labyrinth: a map of what is proved, refuted, conjectured and still dark, tiers that keep proof apart from speculation, referees, and campaigns of agents.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "claude-skills",
+      "knowledge-graph",
+      "mathematics",
+      "research",
+      "research-tools"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-08T05:59:26Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-08T07:00:03.720Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "b82b1bbd994b0899abb0ada9ded003ae98298280",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/mlgxiii/lastware-skills",
+  "title": "mlgxiii/lastware-skills",
+  "author": "mlgxiii",
+  "publishedAt": "2026-10-14T15:47:01.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Lastware's micros as agent skills, each with tests that prove it works. Includes WhatChanged: a public monitor of the terms of service and AI rules behind the tools you use.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "claude-code",
+      "terms-of-service"
+    ],
+    "language": "JavaScript",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-10-15T07:50:30Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-15T07:59:14.448Z",
+  "statut": "nouveau"
+}

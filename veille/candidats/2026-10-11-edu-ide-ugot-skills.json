@@ -1,0 +1,28 @@
+{
+  "id": "96ec9406a23aa73c04f1cfca7affcf2615f0a6ae",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/edu-ide/ugot-skills",
+  "title": "edu-ide/ugot-skills",
+  "author": "edu-ide",
+  "publishedAt": "2026-10-11T06:45:29.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "UGOT open skills for Claude Code and Codex: agent mindset, reader-first writing, engineering habits, job applications",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "claude-plugins",
+      "codex"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-11T06:48:49Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-11T07:00:09.089Z",
+  "statut": "nouveau"
+}

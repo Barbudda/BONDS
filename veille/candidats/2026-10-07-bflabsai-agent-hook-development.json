@@ -1,0 +1,33 @@
+{
+  "id": "bc482e5f6919a9a825f2e536c59463499aa28ef8",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/BFLabsAI/agent-hook-development",
+  "title": "BFLabsAI/agent-hook-development",
+  "author": "BFLabsAI",
+  "publishedAt": "2026-10-07T05:51:40.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Harness-agnostic skill and toolchain for AI coding agent lifecycle hooks (Claude Code, Codex, Gemini CLI, Cursor, OpenCode, OMP/Pi)",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "codex",
+      "cursor",
+      "gemini-cli",
+      "lifecycle-hooks",
+      "omp",
+      "opencode",
+      "skills"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-07T05:52:55Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-07T07:00:10.279Z",
+  "statut": "nouveau"
+}

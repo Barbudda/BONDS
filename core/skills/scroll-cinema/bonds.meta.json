@@ -3,7 +3,7 @@
   "sourceType": "second",
   "licence": null,
   "langue": "fr",
-  "statut": "non-testé",
+  "statut": "vérifié",
   "runtime": "node",
   "plateformes": [],
   "tags": [
@@ -14,6 +14,6 @@
   ],
   "resume_fr": "Site scroll-cinéma premium : une scène héros verrouillée image par image au scroll, avec clip rendu et narration.",
   "importe_le": "2026-09-09",
-  "derniere_verif": null,
-  "note": ""
+  "derniere_verif": "2026-10-10",
+  "note": "Tourné en production sur Portfolio Hugo (vitrine-premium) de septembre à octobre 2026, sur deux séquences de 43 et 359 images. Deux défauts du composant d'origine engine/frame-stage.tsx y ont été constatés et mesurés : encodage WebP à 108 ms par image contre 18 ms en JPEG (1440x810), et décodage de toutes les images en ImageBitmap, plus de 400 Mo pour 263 images. Le moteur corrigé a été versé dans engine/sequence.ts : capture ordonnée, JPEG, cache IndexedDB, décodage paresseux à fenêtre glissante (5 Mo mesurés), aucun rendu React par image. C'est celui-là qu'on copie. frame-stage.tsx reste comme référence de câblage. Détail et autres pièges du format : docs/RETOURS.md, retours R7 à R11."
 }

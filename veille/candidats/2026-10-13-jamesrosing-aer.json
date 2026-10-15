@@ -1,0 +1,29 @@
+{
+  "id": "0a6208a925b7983359dc924871cd8e5b085cca79",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/jamesrosing/aer",
+  "title": "jamesrosing/aer",
+  "author": "jamesrosing",
+  "publishedAt": "2026-10-13T06:11:00.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Reverse engineer how a repository spread, then run the playbook on your own.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "github-growth",
+      "open-source",
+      "playbook",
+      "reverse-engineering"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-13T06:33:14Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-13T07:00:06.201Z",
+  "statut": "nouveau"
+}

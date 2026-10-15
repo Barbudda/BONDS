@@ -1,0 +1,29 @@
+{
+  "id": "7b0a0deb2e35e46b81d7666c7bca6fa4d041428e",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/XiaYiHann/ethan-skill",
+  "title": "XiaYiHann/ethan-skill",
+  "author": "XiaYiHann",
+  "publishedAt": "2026-10-11T06:52:04.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent skills I use for real work: figures, diagrams, and the workflows around them. Straight from my .agents directory.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "codex",
+      "drawio",
+      "skills"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-11T06:55:58Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-11T07:00:09.089Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "b2cdf11c86c9ecb0a6c424690e23d85e74c20611",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/mahiepit/DiaChiMoi",
+  "title": "mahiepit/DiaChiMoi",
+  "author": "mahiepit",
+  "publishedAt": "2026-10-07T03:05:33.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Convert old Vietnamese addresses (63 provinces) to the 2025 units (34 provinces): library, CLI, MCP server, Claude skill.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "address-converter",
+      "administrative-units",
+      "agent-skills",
+      "claude-code-plugin",
+      "mcp-server",
+      "nodejs",
+      "vietnam",
+      "vietnamese-address"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-07T03:25:54Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-07T07:00:10.279Z",
+  "statut": "nouveau"
+}

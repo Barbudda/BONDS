@@ -1,0 +1,38 @@
+{
+  "id": "e824b9d4256aa8d6f493e728eeec383003d3bf01",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/alparn/cpu3d",
+  "title": "alparn/cpu3d",
+  "author": "alparn",
+  "publishedAt": "2026-10-15T07:30:49.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Agentic-first 3D modeling: AI agents build geometry over MCP, a tiny pure-JS CPU rasterizer renders it. Zero dependencies, no GPU.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "3d",
+      "3d-modeling",
+      "ai-agents",
+      "claude",
+      "cpu-rendering",
+      "geometry",
+      "javascript",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "procedural-generation",
+      "rasterizer",
+      "software-renderer",
+      "zero-dependencies"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-15T07:57:47Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-15T07:59:14.448Z",
+  "statut": "nouveau"
+}

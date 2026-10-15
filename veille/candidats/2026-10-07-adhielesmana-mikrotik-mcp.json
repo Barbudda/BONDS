@@ -1,0 +1,34 @@
+{
+  "id": "347b97aab8b0b6c6d11e8216ead1c87aad91a96d",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/adhielesmana/mikrotik-mcp",
+  "title": "adhielesmana/mikrotik-mcp",
+  "author": "adhielesmana",
+  "publishedAt": "2026-10-07T03:55:10.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "MCP server for MikroTik RouterOS (v7 REST, v6 API): grounded in the official MikroTik manual with cited answers, menu-path validation, read-only whitelist and preview→confirm writes. Includes PPPoE/hotspot ISP tools.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "claude",
+      "hotspot",
+      "mcp",
+      "mcp-server",
+      "mikrotik",
+      "model-context-protocol",
+      "network-automation",
+      "pppoe",
+      "routeros",
+      "typescript"
+    ],
+    "language": "TypeScript",
+    "license": null,
+    "pushed_at": "2026-10-07T04:21:54Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-07T07:00:10.279Z",
+  "statut": "nouveau"
+}

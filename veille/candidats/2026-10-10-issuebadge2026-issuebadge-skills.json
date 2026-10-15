@@ -1,0 +1,33 @@
+{
+  "id": "bee941cb75760e714c8cab75433f2ece810714ce",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/issuebadge2026/issuebadge-skills",
+  "title": "issuebadge2026/issuebadge-skills",
+  "author": "issuebadge2026",
+  "publishedAt": "2026-10-10T04:42:41.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Skill files that teach AI agents how to connect to IssueBadge and issue, verify and export certificates",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "certificates",
+      "claude-code-plugin",
+      "hermes-agent",
+      "issuebadge",
+      "mcp",
+      "openclaw",
+      "skills",
+      "viktor"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-10-10T04:48:11Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-10T07:00:05.409Z",
+  "statut": "nouveau"
+}

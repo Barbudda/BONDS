@@ -1,0 +1,34 @@
+{
+  "id": "555dc9973533992d6ee6ae2bc45bf2b954f95a27",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/Myeongseok-Kang/claude-bulkhead",
+  "title": "Myeongseok-Kang/claude-bulkhead",
+  "author": "Myeongseok-Kang",
+  "publishedAt": "2026-10-13T03:58:13.000Z",
+  "stars": 2,
+  "score": 1,
+  "description": "Keeps parallel Claude Code sessions from killing each other's servers, fighting over ports, freezing the machine, or switching a branch under each other.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "ai-agents",
+      "claude-code",
+      "claude-code-hooks",
+      "claude-code-plugin",
+      "developer-tools",
+      "git-worktree",
+      "hooks",
+      "linux",
+      "macos",
+      "windows"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-13T06:57:03Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-13T07:00:06.201Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "110c2e203e7c832ccce8cda51b51dc69c43fb6f7",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/gammaland/handover",
+  "title": "gammaland/handover",
+  "author": "gammaland",
+  "publishedAt": "2026-10-09T00:31:20.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "One agent writes it, another agent reads it. Hand work between AI agents across devices, vendors and people — one-shot links or an E2EE channel. Cloudflare Python Workers.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "agent-handoff",
+      "ai-agents",
+      "claude-code",
+      "cloudflare-workers",
+      "end-to-end-encryption",
+      "mcp",
+      "mcp-server",
+      "python",
+      "spake2"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-10T06:54:38Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-10T07:00:05.409Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "23df83f558a60e46e3f7e80c5a93959e15beed73",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/bypreetham/mysid-mcp",
+  "title": "bypreetham/mysid-mcp",
+  "author": "bypreetham",
+  "publishedAt": "2026-10-14T10:19:03.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "An MCP for AI Agents to automate code refactoring, and android app testing",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agents",
+      "agentskills",
+      "claude-skills",
+      "mcp-server",
+      "testing-automation",
+      "tool-calling"
+    ],
+    "language": "Rust",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-10-15T03:55:19Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-15T07:59:14.448Z",
+  "statut": "nouveau"
+}

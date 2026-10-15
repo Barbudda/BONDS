@@ -1,0 +1,29 @@
+{
+  "id": "c16bc4fa33d32c929f287a3b5856efcec8aabf41",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/kneelinghorse/reasonbook",
+  "title": "Reasonbook (ai.aquex/reasonbook)",
+  "author": "ai.aquex",
+  "publishedAt": "2026-10-13T02:20:32.180Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Reasonbook: decisions that survive the session, in a local record AI agents keep.",
+  "raw": {
+    "name": "ai.aquex/reasonbook",
+    "version": "4.0.1",
+    "repository": "https://github.com/kneelinghorse/reasonbook",
+    "websiteUrl": null,
+    "remotes": [],
+    "packages": [
+      {
+        "registryType": "npm",
+        "identifier": "@aquex/reasonbook"
+      }
+    ],
+    "status": "active",
+    "updatedAt": "2026-10-13T02:20:32.18091Z"
+  },
+  "collecteLe": "2026-10-13T07:00:06.201Z",
+  "statut": "nouveau"
+}

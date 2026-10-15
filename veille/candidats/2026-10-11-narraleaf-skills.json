@@ -1,0 +1,30 @@
+{
+  "id": "88e351a61465bb4e83c802ffa88f25bfcb49b51c",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/NarraLeaf/Skills",
+  "title": "NarraLeaf/Skills",
+  "author": "NarraLeaf",
+  "publishedAt": "2026-10-11T04:26:58.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Skills that let AI agents make complete visual novels in NarraLeaf Studio over MCP",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "galgame",
+      "mcp",
+      "narraleaf",
+      "visual-novel"
+    ],
+    "language": "Shell",
+    "license": "MIT",
+    "pushed_at": "2026-10-11T05:11:50Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-11T07:00:09.089Z",
+  "statut": "nouveau"
+}

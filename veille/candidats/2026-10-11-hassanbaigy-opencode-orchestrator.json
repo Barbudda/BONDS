@@ -1,0 +1,30 @@
+{
+  "id": "4fc40f0acf76179fb139aae0eae7f6a315fb0189",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/hassanbaigy/opencode-orchestrator",
+  "title": "hassanbaigy/opencode-orchestrator",
+  "author": "hassanbaigy",
+  "publishedAt": "2026-10-11T04:10:54.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Claude Code plugin that orchestrates headless OpenCode agents: scoped tasks, OS sandbox, automatic checks and fix rounds, independent review, auditable run journals.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "ai-agents",
+      "claude-code",
+      "claude-code-plugin",
+      "opencode",
+      "orchestration",
+      "sandbox"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-11T06:01:48Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-11T07:00:09.089Z",
+  "statut": "nouveau"
+}

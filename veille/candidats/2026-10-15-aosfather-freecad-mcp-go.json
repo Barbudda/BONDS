@@ -1,0 +1,29 @@
+{
+  "id": "6990ebfe7d5f590f4646c43f2e96441f15c1f19a",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/aosfather/freecad-mcp-go",
+  "title": "aosfather/freecad-mcp-go",
+  "author": "aosfather",
+  "publishedAt": "2026-10-15T05:49:20.000Z",
+  "stars": 1,
+  "score": 5,
+  "description": "the mcp server for freecad,let AI agent use freecad",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "freecad",
+      "freecad-macro",
+      "golang",
+      "mcp-server"
+    ],
+    "language": "Go",
+    "license": "MIT",
+    "pushed_at": "2026-10-15T07:13:05Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-15T07:59:14.448Z",
+  "statut": "nouveau"
+}

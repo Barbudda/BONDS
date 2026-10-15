@@ -1,0 +1,26 @@
+{
+  "id": "0abf0700122dc767ef5accdb632f0f1b702b0f1d",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://cluvi.ai/mcp",
+  "title": "Cluvi AI (ai.cluvi/mcp)",
+  "author": "ai.cluvi",
+  "publishedAt": "2026-10-09T14:14:41.367Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Run your Cluvi AI restaurant: guest chats, reservations, menu and AI receptionist.",
+  "raw": {
+    "name": "ai.cluvi/mcp",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://cluvi.ai/mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-09T14:14:41.367755Z"
+  },
+  "collecteLe": "2026-10-10T07:00:05.409Z",
+  "statut": "nouveau"
+}

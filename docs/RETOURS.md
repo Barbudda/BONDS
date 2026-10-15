@@ -447,3 +447,82 @@ premier guillemet, d'où des vignettes grises. Complète R41 à R43.
 style injecté. Et ne pas montrer un lien vidéo minuscule : un ruban d'aperçu vivant qui s'agrandit
 en plein écran au clic se voit, sans s'imposer (voir `video-promo-muette`).
 
+
+**R62. Un portfolio de recrutement a un barème, et il sanctionne.** *(Portfolio Hugo, 2026-10)*
+L'école fournit deux documents que personne ne lit avant de coder : un barème sur 20 et une fiche
+CV. Ils imposent des choses contre-intuitives qui valent un zéro quand elles manquent : **durées
+et jamais les mois** (« 4 semaines », pas « 19 janvier au 13 février »), **volume horaire précis
+dès que ce n'est pas du temps plein**, **formation avant expérience** tant que le premier emploi
+n'est pas cherché, **une page A4**, **pas de phrases rédigées**, **trois centres d'intérêt au
+plus**, jamais de rubrique « divers », et pas de bloc « profil » (le titre, c'est la formation et
+l'objectif). La moitié de ces règles avait été enfreinte avant de lire les documents.
+**Règle** : sur un livrable noté, réclamer le barème et la fiche méthode avant la première ligne,
+et les relire une fois le travail fait.
+
+**R63. Ne jamais expliquer l'artefact à son lecteur.** *(Portfolio Hugo, 2026-10)*
+Le site portait une note sous le CV : « une page, quatre rubriques, les dates à gauche et la
+formation en premier, comme la fiche 1 le demande ». Elle s'adressait au correcteur, pas au
+recruteur, et le propriétaire l'a vue immédiatement : « là, ça fait vraiment IA ». Même défaut
+ailleurs : « à lire en vingt secondes », « les intitulés que les logiciels de tri reconnaissent ».
+**Règle** : le raisonnement de fabrication va dans les commentaires du code, jamais dans le rendu.
+Un livrable qui se justifie devant son lecteur avoue qu'il a été fait pour être noté.
+
+**R64. « On » contre « nous » dans un portfolio français.** *(Portfolio Hugo, 2026-10)*
+Le français a deux « on » : celui qui ne désigne personne (« quand on coupe une aile dans le sens
+de l'écoulement ») et celui qui désigne quelqu'un sans le nommer (« on filme l'expert »). Le
+second se lit comme une dérobade quand il s'agit de l'auteur et de ses associés.
+**Règle** : « nous » dès que le groupe est identifiable, « on » pour les tournures générales. Ne
+pas remplacer partout : un texte où chaque généralité parle au nom de quelqu'un devient raide.
+
+**R65. Un chemin de média faux ne casse rien, et c'est le problème.** *(Portfolio Hugo, 2026-10)*
+Un renommage de dossier (`entreprenariat` → `entrepreneuriat`) a réécrit les chemins dans le code
+sans renommer les dossiers de `public/`. Deux pages ont perdu toutes leurs images et leurs vidéos.
+Le site s'est construit, a passé le typecheck, le lint, et trois déploiements, en affichant des
+cadres noirs vides.
+**Règle** : un script qui vérifie que chaque fichier cité dans le contenu existe dans `public/`,
+lancé avant chaque déploiement. Vingt lignes, et ça attrape une classe entière de pannes muettes.
+
+**R66. Le surlignage tactile par défaut est un pavé clair.** *(Portfolio Hugo, 2026-10)*
+Sur un site sombre, toucher un lien fait apparaître le `-webkit-tap-highlight-color` du navigateur
+sur toute la zone cliquable : un rectangle blanchâtre qui efface la matière le temps de l'appui.
+Le propriétaire l'a décrit comme « des cadres mal faits avec du blanc quand on clique dessus ».
+**Règle** : `-webkit-tap-highlight-color: transparent` sur `a`, `button`, `[role="button"]`, et
+rendre le retour au toucher par la matière elle-même (un pixel d'enfoncement, l'arête qui
+s'éteint), sous `@media (hover: none)`.
+
+**R67. Un hero collant casse la restauration de défilement.** *(Portfolio Hugo, 2026-10)*
+Les heros tiennent deux hauteurs d'écran et sont `sticky` : la page est courte au premier rendu et
+longue une fois le plan chargé. La position restaurée entre les deux n'a plus le même sens, et on
+atterrit au milieu d'une fiche qu'on vient d'ouvrir.
+**Règle** : un garde-fou client qui remet en haut à chaque changement de `pathname`, sauf quand
+l'adresse porte une ancre, et jamais au premier rendu (un lien profond doit rester où il pointe).
+
+**R68. Composer la vidéo sur sa plaque plutôt que corriger le hero.** *(Portfolio Hugo, 2026-10)*
+Les films promotionnels étaient des motion graphics sur fond blanc ; le titre du hero est blanc.
+Posés en plein cadre, les deux textes se cognaient et le titre disparaissait. Plutôt que
+d'assombrir la vidéo ou de changer la couleur du titre, le film a été incrusté à l'encodage dans
+un cadre, sur une plaque sombre dont la moitié gauche reste en nuit. Le hero l'a pris tel quel,
+sans une ligne de code en plus. Deux compositions, 16:9 et verticale, parce que le recadrage
+plein écran n'est pas le même sur téléphone.
+**Règle** : quand un média étranger ne tient pas dans une mise en page, le recomposer à la
+fabrication. C'est plus robuste qu'un cas particulier dans le composant, et ça ne coûte rien à
+l'exécution.
+
+**R69. Capturer un site animé : attendre que l'animation ait fini.** *(Portfolio Hugo, 2026-10)*
+Les captures d'un site à révélations au défilement sortaient avec des fragments de code flottants
+posés en travers des titres. Une seconde et demie d'attente ne suffit pas : il faut s'arrêter sur
+chaque section et laisser six secondes. Deuxième piège : un recadrage qui déborde sur la section
+voisine met l'illustration en contradiction avec le texte qu'elle accompagne.
+**Règle** : scroller section par section, attendre, puis mesurer où commence le bloc suivant et
+couper avant. Et pour une affiche de vidéo, échantillonner huit instants et choisir, plutôt que de
+prendre la deuxième seconde.
+
+**R70. L'arête fait la vitre, pas le dégradé.** *(Portfolio Hugo, 2026-10)*
+Le verre du site était doux de tous les côtés : des ombres internes floues en haut comme en bas.
+Résultat, une matière molle, plus plastique que verre. Ce qui donne l'effet « liquid glass » tient
+à trois choses mesurables : un trait net d'un pixel en haut (la lumière prise sur l'arête, pas sur
+une pente), un creux sombre en bas (l'épaisseur du verre), et deux ombres portées, une proche qui
+pose et une lointaine qui détache. Plus de saturation derrière la vitre sépare mieux le panneau de
+ce qu'il laisse voir.
+**Règle** : `inset 0 1px 0 0` clair en haut, `inset 0 -1px 0 0` sombre en bas, bombé resserré sur
+deux pixels, et `backdrop-filter: blur() saturate(148%) brightness(1.04)`.

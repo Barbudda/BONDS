@@ -1,0 +1,36 @@
+{
+  "id": "bba94de79cbfa378316c213a7560db0ca60a1760",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/Blackman99/wheelripe",
+  "title": "Blackman99/wheelripe",
+  "author": "Blackman99",
+  "publishedAt": "2026-10-13T02:40:04.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Before you move to Python 3.15 (or 3.15t), find every dependency with no wheel for it on your platforms — and the bump that fixes it. CLI, GitHub Action, MCP server.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "cli",
+      "developer-tools",
+      "free-threading",
+      "github-action",
+      "lockfile",
+      "mcp-server",
+      "packaging",
+      "pip",
+      "python",
+      "python-3-15",
+      "uv",
+      "wheels"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-13T03:01:50Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-13T07:00:06.201Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "d1b1da95a7a90429bc18ed52551d3c01ba157f2b",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/kenny2077/LimitKiller",
+  "title": "kenny2077/LimitKiller",
+  "author": "kenny2077",
+  "publishedAt": "2026-10-07T06:29:51.000Z",
+  "stars": 0,
+  "score": 1,
+  "description": "Start your Claude Code / Codex 5-hour usage window on your schedule. One bash script, no daemon, no stored credentials.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "bash",
+      "claude-code",
+      "cli",
+      "codex",
+      "cron",
+      "launchd",
+      "rate-limit"
+    ],
+    "language": "Shell",
+    "license": "MIT",
+    "pushed_at": "2026-10-07T06:29:59Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-07T07:00:10.279Z",
+  "statut": "nouveau"
+}

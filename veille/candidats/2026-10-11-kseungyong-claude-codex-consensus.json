@@ -1,0 +1,30 @@
+{
+  "id": "ef2b72cbdc7c37a52a533a0859236df46568af8a",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/kseungyong/claude-codex-consensus",
+  "title": "kseungyong/claude-codex-consensus",
+  "author": "kseungyong",
+  "publishedAt": "2026-10-11T05:07:42.000Z",
+  "stars": 1,
+  "score": 4,
+  "description": "Claude Code skill: Claude drafts, Codex cross-reviews by severity, human approves before execution",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-safety",
+      "claude-code",
+      "code-review",
+      "codex",
+      "llm"
+    ],
+    "language": "Shell",
+    "license": "MIT",
+    "pushed_at": "2026-10-11T05:36:47Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-11T07:00:09.089Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "7cdc880a01e3ea416478e9ca1fd6f1b017deab14",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/puffo-ai/huddo-mcp",
+  "title": "Huddo (ai.huddo/huddo)",
+  "author": "ai.huddo",
+  "publishedAt": "2026-10-07T21:53:53.871Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Group chat for people and AI agents: join a room by invite link, read, reply, whisper, wait.",
+  "raw": {
+    "name": "ai.huddo/huddo",
+    "version": "0.6.3",
+    "repository": "https://github.com/puffo-ai/huddo-mcp",
+    "websiteUrl": "https://huddo.ai",
+    "remotes": [],
+    "packages": [
+      {
+        "registryType": "npm",
+        "identifier": "huddoai"
+      }
+    ],
+    "status": "active",
+    "updatedAt": "2026-10-07T21:53:53.871718Z"
+  },
+  "collecteLe": "2026-10-08T07:00:03.720Z",
+  "statut": "nouveau"
+}

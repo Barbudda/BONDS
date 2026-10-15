@@ -1,0 +1,26 @@
+{
+  "id": "ef601b9d847e1024aaefaffeb6328d02752710e1",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://api.docspeed.ai/agent-tools",
+  "title": "Docspeed (ai.docspeed/docspeed)",
+  "author": "ai.docspeed",
+  "publishedAt": "2026-10-11T06:38:34.929Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Extract, ask, compare, and parse PDFs and images with source evidence.",
+  "raw": {
+    "name": "ai.docspeed/docspeed",
+    "version": "0.1.0",
+    "repository": null,
+    "websiteUrl": "https://api.docspeed.ai/agent-tools/",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-11T06:38:34.92962Z"
+  },
+  "collecteLe": "2026-10-11T07:00:09.089Z",
+  "statut": "nouveau"
+}

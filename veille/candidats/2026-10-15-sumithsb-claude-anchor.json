@@ -1,0 +1,35 @@
+{
+  "id": "157e5382ab57a62d3f38e15b3fc30ccb7c31c4f8",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/SumithSB/claude-anchor",
+  "title": "SumithSB/claude-anchor",
+  "author": "SumithSB",
+  "publishedAt": "2026-10-14T11:33:57.000Z",
+  "stars": 1,
+  "score": 1,
+  "description": "macOS app that routes Claude Code to the right account per folder, shows rate limits and usage, and continues a conversation on another account. Menu bar, floating button or pop-out.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "account-switcher",
+      "anthropic",
+      "claude",
+      "claude-code",
+      "cli",
+      "developer-tools",
+      "homebrew",
+      "macos",
+      "menu-bar",
+      "rate-limits",
+      "swiftui"
+    ],
+    "language": "Swift",
+    "license": "MIT",
+    "pushed_at": "2026-10-15T07:57:19Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-15T07:59:14.448Z",
+  "statut": "nouveau"
+}

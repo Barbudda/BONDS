@@ -1,0 +1,41 @@
+{
+  "id": "fc538607b7e3b7d0d271b302e5838c5aace916d7",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/ownway18/adm-google-ads-skill",
+  "title": "ownway18/adm-google-ads-skill",
+  "author": "ownway18",
+  "publishedAt": "2026-10-09T02:11:05.000Z",
+  "stars": 1,
+  "score": 5,
+  "description": "Agent Skill and remote MCP server for Google Ads: reports, search terms and AI campaign drafts in Claude Code, Codex, Cursor and Windsurf.",
+  "raw": {
+    "topic": "claude-code-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "claude-code-skills",
+      "claude-skills",
+      "codex",
+      "codex-skills",
+      "cursor",
+      "cursor-skills",
+      "google-ads",
+      "google-ads-api",
+      "google-ads-automation",
+      "google-ads-mcp",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "ppc",
+      "windsurf"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-10-09T09:25:06Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-10T07:00:05.409Z",
+  "statut": "nouveau"
+}

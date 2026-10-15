@@ -1,0 +1,29 @@
+{
+  "id": "b4685d973380826b39c8a7c75b861365136c3e77",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Geruyang/agent-skills-library",
+  "title": "Geruyang/agent-skills-library",
+  "author": "Geruyang",
+  "publishedAt": "2026-10-13T04:37:43.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "667 curated Agent Skills + 2 agent-design synthesis skills. Selective installation for Codex, TRAE & Claude Code. 中文 / English.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "claude-code",
+      "codex",
+      "trae"
+    ],
+    "language": "Python",
+    "license": null,
+    "pushed_at": "2026-10-13T04:37:55Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-13T07:00:06.201Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "1eed2908f9994fbce6ca4dc0b8f514a8cc8d2df8",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/philll11/claude-dashboard",
+  "title": "philll11/claude-dashboard",
+  "author": "philll11",
+  "publishedAt": "2026-10-09T23:50:31.000Z",
+  "stars": 0,
+  "score": 1,
+  "description": "Your Claude Code usage (tokens, cost, sessions and plan limits) in VS Code, on the desktop and in the terminal.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "claude-code",
+      "dashboard",
+      "developer-tools",
+      "ratatui",
+      "rust",
+      "tauri",
+      "vscode-extension"
+    ],
+    "language": "Rust",
+    "license": "MIT",
+    "pushed_at": "2026-10-10T07:00:26Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-10T07:00:05.409Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "079f8eae47d3d47e1bf7b51f50727e96f3432344",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/89chency/dwg-compare",
+  "title": "89chency/dwg-compare",
+  "author": "89chency",
+  "publishedAt": "2026-10-07T01:33:51.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "新舊 DWG 圖說比對 Agent Skill（Claude Code / Codex）：自動比對兩版 CAD 圖、紅框紅字標示變更、Excel 清單、黑白紅 PDF。BricsCAD / AutoCAD",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "autocad",
+      "bricscad",
+      "claude-code",
+      "codex",
+      "drawing-comparison",
+      "dwg"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-07T01:48:23Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-07T07:00:10.279Z",
+  "statut": "nouveau"
+}

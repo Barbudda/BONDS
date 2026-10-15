@@ -1,0 +1,29 @@
+{
+  "id": "a3e33327928d4b54cab4e39397b50f717d388e43",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/dev-isaacmello/ideation-loop",
+  "title": "dev-isaacmello/ideation-loop",
+  "author": "dev-isaacmello",
+  "publishedAt": "2026-10-07T03:23:16.000Z",
+  "stars": 1,
+  "score": 4,
+  "description": "Skill de ideação para Claude Code e Codex: diversidade forçada, busca de anterioridade e avaliador separado do gerador",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "claude-skills",
+      "codex",
+      "ideation"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-07T03:48:00Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-07T07:00:10.279Z",
+  "statut": "nouveau"
+}

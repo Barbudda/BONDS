@@ -100,11 +100,19 @@ Générer en 1080p d'abord (pas cher). Upscaler seulement les keepers en 4K (Top
 - **Négatifs à chaque fois** : no text, no logos, no people, no hands, no warping.
 
 ## Prompt d'utilisation (pour lancer ce skill)
-> « Construis un site scroll-cinéma pour [objet/scène héros]. Lis `engine/recipes.md`, copie
-> `engine/` (frame-stage + assets) en le renommant pour ce site, scaffold la page avec des slots
+> « Construis un site scroll-cinéma pour [objet/scène héros]. Lis `engine/recipes.md`, pars de
+> `engine/sequence.ts` (moteur éprouvé en production, à préférer à `frame-stage.tsx`) en le
+> renommant pour ce site, scaffold la page avec des slots
 > d'assets VIDES (build vert), propose nom/route/couleur d'accent/police (je veto), puis donne-moi
 > les recettes Higgsfield exactes. Je génère, tu upscales et câbles, clip par clip chaîné. Mobile
 > 1080p + reduced-motion. Respecte LA règle : capturer les frames, jamais scruber `currentTime`. »
+
+## Deux moteurs dans `engine/`
+`sequence.ts` est le moteur à utiliser : capture, encodage JPEG en file séquentielle, cache
+IndexedDB, décodage paresseux à fenêtre glissante, aucun rendu React par image. Il a tourné en
+production sur un vrai site (Portfolio Hugo, octobre 2026) et son en-tête cite les mesures.
+`frame-stage.tsx` est le composant de référence d'origine : il montre le câblage au scroll, mais
+il encode en WebP et décode toutes les images d'un coup, deux défauts corrigés dans `sequence.ts`.
 
 ## Checklist qualité
 Frames capturées (jamais de scrub `currentTime`) · canvas dimensionné depuis `videoWidth`
@@ -112,9 +120,22 @@ Frames capturées (jamais de scrub `currentTime`) · canvas dimensionné depuis 
 hors-champ d'où venir + négatifs `no fading in, no materializing, no teleporting`) · pas de trou
 entre clips (reverse gratuit ou 1 clip bridge) · accent échantillonné sur la lumière clé du
 footage · centre lumineux, bords assombris pour nav/texte · `prefers-reduced-motion` → version
-séquentielle/still · `npm run build` vert avant chaque push.
+séquentielle/still · encodage JPEG et non WebP · images décodées à la demande, jamais toutes ·
+affiche prise sur l'image zéro · aucune image interpolée par `minterpolate` ·
+`npm run build` vert avant chaque push.
 
 ## Fixes durement gagnés → voir `engine/recipes.md` (section FIXES)
 « blurry » (canvas non dimensionné), « diaporama » (scrub currentTime), « crash mobile » (4K sur
 mobile), « l'objet pop » (clip 2-frames sans point de départ), « trou entre 2 clips » (reverse ou
 bridge), « Enhance change mon plan » (Enhance OFF).
+
+Ajouts mesurés sur Portfolio Hugo, octobre 2026. Le détail est dans `docs/RETOURS.md` de BONDS.
+
+| Symptôme | Cause | Correction |
+|---|---|---|
+| Préparation interminable au chargement | encodage WebP, 108 ms par image en 1440x810 | encoder en JPEG, 18 ms par image (R7) |
+| Onglet qui sature ou se fait tuer | toutes les images gardées en `ImageBitmap`, plus de 400 Mo pour 263 images | garder les blobs, décoder une fenêtre glissante, 5 Mo (R8) |
+| Séquence qui se mélange | `convertToBlob` empilés sans ordonnancement | file d'encodage séquentielle, chaque image posée à son index |
+| Image floue et dédoublée à l'ouverture | affiche prise ailleurs qu'à l'image zéro | affiche = image zéro (R10) |
+| Sujet fantôme au début du plan | `minterpolate` de ffmpeg sur un plan à forte parallaxe | garder les images réelles, adapter la course (R11) |
+| Capture deux fois trop longue | clip lu en temps réel alors qu'il est hors écran | `video.playbackRate = 2` ou `3` (R9) |

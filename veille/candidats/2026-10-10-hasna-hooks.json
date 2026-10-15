@@ -1,0 +1,32 @@
+{
+  "id": "ee99ad2d20cd2caf0b9f82ed7aa14e6d2e9281ed",
+  "source": "npm",
+  "kind": "skill",
+  "url": "https://www.npmjs.com/package/@hasna/hooks",
+  "title": "@hasna/hooks",
+  "author": "andreihasna2",
+  "publishedAt": "2026-10-09T18:02:26.112Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Open source hooks library for AI coding agents - Install safety, quality, and automation hooks with a single command",
+  "raw": {
+    "version": "0.12.16",
+    "repository": "https://github.com/hasna/apps",
+    "homepage": "https://github.com/hasna/apps/tree/main/apps/hooks#readme",
+    "license": "Apache-2.0",
+    "keywords": [
+      "claude-code",
+      "hooks",
+      "cli",
+      "typescript",
+      "bun",
+      "git-safety",
+      "code-quality",
+      "security"
+    ],
+    "downloadsWeekly": 12718,
+    "keyword": "claude-code"
+  },
+  "collecteLe": "2026-10-10T07:00:05.409Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "e9501b00f6252f27e43b24fe41cfdeb00f8efbf6",
+  "source": "npm",
+  "kind": "skill",
+  "url": "https://www.npmjs.com/package/@sudobility/raidr_cli",
+  "title": "@sudobility/raidr_cli",
+  "author": "johnqh",
+  "publishedAt": "2026-10-09T19:55:43.573Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Reconstruct a web app from an raidr capture bundle",
+  "raw": {
+    "version": "0.0.23",
+    "repository": "https://github.com/johnqh/raidr_cli",
+    "homepage": "https://github.com/johnqh/raidr_cli#readme",
+    "license": "BUSL-1.1",
+    "keywords": [
+      "raidr",
+      "reconstruction",
+      "cli",
+      "codegen",
+      "replay",
+      "claude-code",
+      "agent-skill"
+    ],
+    "downloadsWeekly": 1301,
+    "keyword": "agent-skill"
+  },
+  "collecteLe": "2026-10-10T07:00:05.409Z",
+  "statut": "nouveau"
+}

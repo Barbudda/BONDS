@@ -1,0 +1,33 @@
+{
+  "id": "bd446910b9fdcf4568adc3ff29fd1862a813c2a3",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/HurayraIIT/wordpress-security-testing",
+  "title": "HurayraIIT/wordpress-security-testing",
+  "author": "HurayraIIT",
+  "publishedAt": "2026-10-11T06:26:51.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent skill for systematic source-code security auditing of WordPress plugins — enumerate every entry point, audit each for common vulnerability classes, prioritize findings for coordinated disclosure. Defensive research on open-source plugins.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "bug-bounty",
+      "claude-code",
+      "codex",
+      "cursor",
+      "patchstack",
+      "security",
+      "wordfence",
+      "wordpress"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-10-11T06:26:58Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-11T07:00:09.089Z",
+  "statut": "nouveau"
+}

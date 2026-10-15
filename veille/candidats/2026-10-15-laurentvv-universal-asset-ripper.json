@@ -1,0 +1,39 @@
+{
+  "id": "f97016a3474d5edd6828e92e7bab79c6d62a7d01",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/laurentvv/universal-asset-ripper",
+  "title": "laurentvv/universal-asset-ripper",
+  "author": "laurentvv",
+  "publishedAt": "2026-10-14T17:21:00.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "High-performance multi-engine game asset extractor, native container parser (Godot, Unreal, Unity, Windows PE), and AI reverse engineering orchestrator with MCP support",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "agentic-ai",
+      "asset-ripper",
+      "delphi",
+      "frida",
+      "game-development",
+      "ghidra",
+      "godot-engine",
+      "il2cpp",
+      "mcp-server",
+      "model-context-protocol",
+      "pe-parser",
+      "reverse-engineering",
+      "typescript",
+      "unity3d",
+      "unreal-engine"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-15T07:42:58Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-15T07:59:14.448Z",
+  "statut": "nouveau"
+}

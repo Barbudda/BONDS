@@ -1,0 +1,43 @@
+{
+  "id": "843d6fbc7434c70a6cdc385b4d0e6b3e832a9447",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/cueframe-ai/cueframe-mcp",
+  "title": "cueframe-ai/cueframe-mcp",
+  "author": "cueframe-ai",
+  "publishedAt": "2026-10-10T02:06:49.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Video editing MCP and agent skills for Claude Code, Codex, Cursor and ChatGPT. Compose, caption, preview and render video; TypeScript SDK and CLI.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "captions",
+      "chatgpt",
+      "claude-code",
+      "cli",
+      "codex",
+      "cueframe",
+      "cursor",
+      "gemini-cli",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "motion-graphics",
+      "typescript",
+      "typescript-sdk",
+      "video-composition",
+      "video-editing",
+      "video-rendering"
+    ],
+    "language": "TypeScript",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-10-10T04:21:41Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-10T07:00:05.409Z",
+  "statut": "nouveau"
+}

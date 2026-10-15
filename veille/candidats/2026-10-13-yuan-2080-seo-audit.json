@@ -1,0 +1,30 @@
+{
+  "id": "98561d4202cb657c224e0c6e8ffb90ecad989939",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/yuan-2080/seo-audit",
+  "title": "yuan-2080/seo-audit",
+  "author": "yuan-2080",
+  "publishedAt": "2026-10-13T04:09:38.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "A Claude Code skill that audits a page against Google's published documentation and labels every finding with an evidence tier, so requirements, recommendations and widely repeated folklore are never conflated.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agents",
+      "claude-code",
+      "claude-skills",
+      "google-search",
+      "seo",
+      "seo-audit"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-10-13T04:09:44Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-13T07:00:06.201Z",
+  "statut": "nouveau"
+}

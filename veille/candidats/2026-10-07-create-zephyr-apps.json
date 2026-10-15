@@ -1,0 +1,34 @@
+{
+  "id": "d6843fba0dce726396947b23875d52abee2f492c",
+  "source": "npm",
+  "kind": "skill",
+  "url": "https://www.npmjs.com/package/create-zephyr-apps",
+  "title": "create-zephyr-apps",
+  "author": "GitHub Actions",
+  "publishedAt": "2026-10-07T06:44:05.506Z",
+  "stars": 0,
+  "score": 2,
+  "description": "A CLI tool to create web applications using Zephyr.",
+  "raw": {
+    "version": "1.6.0",
+    "repository": "https://github.com/ZephyrCloudIO/zephyr-packages",
+    "homepage": "https://github.com/ZephyrCloudIO/zephyr-packages#readme",
+    "license": "Apache-2.0",
+    "keywords": [
+      "agent-skill",
+      "create-zephyr-apps",
+      "example",
+      "tanstack-intent",
+      "template",
+      "zephyr",
+      "zephyr-apps",
+      "zephyr-cli",
+      "zephyr-example",
+      "zephyr-template"
+    ],
+    "downloadsWeekly": 918,
+    "keyword": "agent-skill"
+  },
+  "collecteLe": "2026-10-07T07:00:10.279Z",
+  "statut": "nouveau"
+}

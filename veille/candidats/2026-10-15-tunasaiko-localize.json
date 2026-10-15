@@ -1,0 +1,32 @@
+{
+  "id": "5cf7aebd377dcdc249b25a1606e4c79db0d6ad98",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/TunaSaiko/localize",
+  "title": "TunaSaiko/localize",
+  "author": "TunaSaiko",
+  "publishedAt": "2026-10-15T03:55:27.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Claude Code / Codex skill：本地化与译文审校（中日英）。review / translate / adapt 三个入口，抓「通顺但错」的句子。",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "chinese",
+      "claude-code",
+      "claude-skills",
+      "codex",
+      "japanese",
+      "localization",
+      "translation"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-15T04:11:05Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-15T07:59:14.448Z",
+  "statut": "nouveau"
+}

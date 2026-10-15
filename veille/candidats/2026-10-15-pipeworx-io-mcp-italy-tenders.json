@@ -1,0 +1,29 @@
+{
+  "id": "e32ab9bc09b0d58aec78fe6239625641579ea1d8",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/pipeworx-io/mcp-italy-tenders",
+  "title": "pipeworx-io/mcp-italy-tenders",
+  "author": "pipeworx-io",
+  "publishedAt": "2026-10-15T03:49:06.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Italy public procurement MCP — ANAC (Autorità Nazionale Anticorruzione) national tender/contract register.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "italy-tenders",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "pipeworx"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-15T03:49:10Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-15T07:59:14.448Z",
+  "statut": "nouveau"
+}

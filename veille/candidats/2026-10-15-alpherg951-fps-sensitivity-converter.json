@@ -1,0 +1,29 @@
+{
+  "id": "850e5b3b60d9e83c6074fcc8179832cb0567b6e3",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Alpherg951/fps-sensitivity-converter",
+  "title": "Alpherg951/fps-sensitivity-converter",
+  "author": "Alpherg951",
+  "publishedAt": "2026-10-15T06:14:46.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Agent Skill for cross-game PC FPS mouse sensitivity conversion using cm/360, with explicit DPI handling and model/data caveats.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "codex",
+      "fps",
+      "mouse-sensitivity",
+      "sensitivity-converter"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-15T06:16:41Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-15T07:59:14.448Z",
+  "statut": "nouveau"
+}

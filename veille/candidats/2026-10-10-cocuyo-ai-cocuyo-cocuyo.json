@@ -1,0 +1,26 @@
+{
+  "id": "b0c05ea1092df0540d88d6998819fa56bf8d22bf",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://cocuyo.ai/conectores.html",
+  "title": "Cocuyo (ai.cocuyo/cocuyo)",
+  "author": "ai.cocuyo",
+  "publishedAt": "2026-10-08T19:37:22.055Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Quote and create AI images and videos with existing Cocuyo credits and explicit confirmation.",
+  "raw": {
+    "name": "ai.cocuyo/cocuyo",
+    "version": "1.0.1",
+    "repository": null,
+    "websiteUrl": "https://cocuyo.ai/conectores.html",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-08T19:37:22.055261Z"
+  },
+  "collecteLe": "2026-10-10T07:00:05.409Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "2ed29c4a2e52d757e3a5f2a198ab475dc36728c1",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/OctopusTide/claude-math-research-skill",
+  "title": "OctopusTide/claude-math-research-skill",
+  "author": "OctopusTide",
+  "publishedAt": "2026-10-09T20:05:45.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Claude Code skill for AI math research with multi-agent subagents: push bounds and records, search the literature, check proofs, formalize in Lean. About 20% fewer tokens on long research runs.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-for-math",
+      "automated-reasoning",
+      "claude",
+      "claude-code",
+      "claude-skills",
+      "lean4",
+      "llm-agents",
+      "math-research",
+      "mathematics",
+      "multi-agent",
+      "research-automation",
+      "theorem-proving"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-09T20:18:09Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-10T07:00:05.409Z",
+  "statut": "nouveau"
+}

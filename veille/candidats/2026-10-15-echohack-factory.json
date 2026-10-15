@@ -1,0 +1,28 @@
+{
+  "id": "bc2bc9b7df0c77c20b76d7bd167dfe83f0eb3ced",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/echohack/factory",
+  "title": "echohack/factory",
+  "author": "echohack",
+  "publishedAt": "2026-10-15T04:16:21.000Z",
+  "stars": 1,
+  "score": 2,
+  "description": "Build architecture diagrams by making a Factorio factory",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "architecture-diagrams",
+      "claude-code",
+      "factorio"
+    ],
+    "language": "JavaScript",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-10-15T06:37:02Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-15T07:59:14.448Z",
+  "statut": "nouveau"
+}

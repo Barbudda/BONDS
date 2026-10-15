@@ -1,0 +1,34 @@
+{
+  "id": "03612b3435d285e1c0c644696e7a75c2249fd138",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/tanujarun/it-speaks",
+  "title": "tanujarun/it-speaks",
+  "author": "tanujarun",
+  "publishedAt": "2026-10-09T20:07:09.000Z",
+  "stars": 1,
+  "score": 3,
+  "description": "It Speaks: a Claude Code mod that reads Claude's replies and your prompts aloud on request, with the local open-source Kokoro TTS voice.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "claude",
+      "claude-ai",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-code-skill",
+      "claude-code-skills",
+      "claude-mod",
+      "claude-mods",
+      "claude-plugin",
+      "claude-skills"
+    ],
+    "language": "TypeScript",
+    "license": null,
+    "pushed_at": "2026-10-09T20:47:04Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-10T07:00:05.409Z",
+  "statut": "nouveau"
+}

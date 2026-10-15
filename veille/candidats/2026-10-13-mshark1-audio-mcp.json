@@ -1,0 +1,37 @@
+{
+  "id": "196d809751d16faea8cc582ad280be447781973f",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/mshark1/audio-mcp",
+  "title": "mshark1/audio-mcp",
+  "author": "mshark1",
+  "publishedAt": "2026-10-13T00:59:43.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Audio perception for AI agents: measure, see, compare, edit and synthesize sound over MCP. Loudness, spectrograms, pitch, events, transcription, cleanup.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "audio",
+      "audio-analysis",
+      "audio-processing",
+      "llm-tools",
+      "loudness",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "pitch-detection",
+      "python",
+      "spectrogram",
+      "speech-to-text"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-13T02:02:06Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-13T07:00:06.201Z",
+  "statut": "nouveau"
+}

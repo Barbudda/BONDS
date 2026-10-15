@@ -1,0 +1,29 @@
+{
+  "id": "5f58dd97afb005a13f788bfaf8150a934c5cc70f",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://aquex.ai/products/stage1",
+  "title": "ai.aquex/stage1",
+  "author": "ai.aquex",
+  "publishedAt": "2026-10-08T02:30:06.032Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Stage1 Inspector — local website capture, evidence views and design comparison",
+  "raw": {
+    "name": "ai.aquex/stage1",
+    "version": "0.5.1",
+    "repository": null,
+    "websiteUrl": "https://aquex.ai/products/stage1",
+    "remotes": [],
+    "packages": [
+      {
+        "registryType": "npm",
+        "identifier": "@aquex/stage1"
+      }
+    ],
+    "status": "active",
+    "updatedAt": "2026-10-08T02:30:06.032594Z"
+  },
+  "collecteLe": "2026-10-08T07:00:03.720Z",
+  "statut": "nouveau"
+}

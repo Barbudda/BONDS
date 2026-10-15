@@ -1,0 +1,33 @@
+{
+  "id": "4d505be227e027ef3328413a1eaf97dcff2fd162",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/BenjisCollector/open-farm",
+  "title": "BenjisCollector/open-farm",
+  "author": "BenjisCollector",
+  "publishedAt": "2026-10-15T06:19:56.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Learn farming by talking to your coding agent, and watch a live 3D farm move as you talk. English + Arabic.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "agriculture",
+      "arabic",
+      "claude-code",
+      "education",
+      "farming",
+      "mcp",
+      "threejs",
+      "vertical-farming"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-15T07:41:31Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-15T07:59:14.448Z",
+  "statut": "nouveau"
+}

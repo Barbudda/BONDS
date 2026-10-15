@@ -1,0 +1,31 @@
+{
+  "id": "e2e66f7c9120aa5c895a310d66abcb6072c7eec5",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/grammeaway/pi-saga",
+  "title": "grammeaway/pi-saga",
+  "author": "grammeaway",
+  "publishedAt": "2026-10-15T06:40:14.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Agentic looping framework for Pi, with the human slightly more in the loop.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-framework",
+      "agent-orchestration",
+      "agent-skills",
+      "loop-engineering",
+      "loops",
+      "pi",
+      "pi-extension"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-15T06:45:11Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-15T07:59:14.448Z",
+  "statut": "nouveau"
+}

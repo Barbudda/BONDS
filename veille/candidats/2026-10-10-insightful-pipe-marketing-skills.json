@@ -1,0 +1,38 @@
+{
+  "id": "88dd3d9a2d7a4b8ae29bc4683f45cbb55163aee9",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Insightful-Pipe/marketing-skills",
+  "title": "Insightful-Pipe/marketing-skills",
+  "author": "Insightful-Pipe",
+  "publishedAt": "2026-10-10T06:10:17.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Claude skills for Google Ads, Meta Ads, GA4, SEO and reporting that run on live marketing data through InsightfulPipe MCP servers.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "anthropic",
+      "claude",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-skills",
+      "ga4",
+      "google-ads",
+      "marketing",
+      "marketing-automation",
+      "mcp",
+      "meta-ads",
+      "seo",
+      "skill-md"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-10T06:32:27Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-10T07:00:05.409Z",
+  "statut": "nouveau"
+}

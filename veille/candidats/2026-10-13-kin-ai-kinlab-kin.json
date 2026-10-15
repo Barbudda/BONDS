@@ -1,0 +1,29 @@
+{
+  "id": "6a6ac1a59e7ad2be52d86e5b259f164945a3ea3a",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/kinlab-ai/kin",
+  "title": "Kin (ai.kinlab/kin)",
+  "author": "ai.kinlab",
+  "publishedAt": "2026-10-13T04:27:38.746Z",
+  "stars": 0,
+  "score": 2,
+  "description": "A graph-native code repository for AI agents and the people who build with them.",
+  "raw": {
+    "name": "ai.kinlab/kin",
+    "version": "0.8.6",
+    "repository": "https://github.com/kinlab-ai/kin",
+    "websiteUrl": "https://kinlab.ai",
+    "remotes": [],
+    "packages": [
+      {
+        "registryType": "npm",
+        "identifier": "@kinlab/kin"
+      }
+    ],
+    "status": "active",
+    "updatedAt": "2026-10-13T04:27:38.746821Z"
+  },
+  "collecteLe": "2026-10-13T07:00:06.201Z",
+  "statut": "nouveau"
+}

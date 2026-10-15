@@ -1,0 +1,30 @@
+{
+  "id": "845181cbfdc4eb5607e1e5e618230a800f5f8df9",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/ratharo-gitty/agentledger",
+  "title": "ratharo-gitty/agentledger",
+  "author": "ratharo-gitty",
+  "publishedAt": "2026-10-15T04:04:32.000Z",
+  "stars": 1,
+  "score": 3,
+  "description": "Git-style version control for multi-agent shared memory — Provenance Firewall, confidence decay, and cascading rollback (MCP-compatible).",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "agent-memory",
+      "ai-agents",
+      "mcp",
+      "mcp-server",
+      "multi-agent-systems",
+      "python"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-15T07:46:38Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-15T07:59:14.448Z",
+  "statut": "nouveau"
+}

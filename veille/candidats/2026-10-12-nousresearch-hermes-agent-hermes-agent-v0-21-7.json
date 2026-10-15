@@ -1,0 +1,20 @@
+{
+  "id": "f1e06986832ad3c65c6c5c68b7b383ffccc4e4e9",
+  "source": "atom-feeds",
+  "kind": "agent",
+  "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v0.21.7",
+  "title": "NousResearch/hermes-agent — Hermes Agent v0.21.7",
+  "author": "teknium1",
+  "publishedAt": "2026-10-12T05:53:41.000Z",
+  "stars": 0,
+  "score": 8,
+  "description": "Hermes Agent v0.21.7 Release Date: October 11, 2026 Patch release. This tag rolls up the ~204 PRs merged since v0.21.6 into a stable release for the desktop app (macOS Apple silicon, Windows), the Microsoft Store and MSIX, the installer, Docker and Hermes Cloud. Full curated notes for this window sh",
+  "raw": {
+    "repo": "NousResearch/hermes-agent",
+    "feed": "releases",
+    "feedUrl": "https://github.com/NousResearch/hermes-agent/releases.atom",
+    "entryId": "tag:github.com,2008:Repository/1024554267/v0.21.7"
+  },
+  "collecteLe": "2026-10-12T07:00:05.610Z",
+  "statut": "nouveau"
+}

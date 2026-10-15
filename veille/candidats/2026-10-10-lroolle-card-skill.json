@@ -1,0 +1,31 @@
+{
+  "id": "f228598a06618297d35fe998bfb4cc7b4d281bdb",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/lroolle/card-skill",
+  "title": "lroolle/card-skill",
+  "author": "lroolle",
+  "publishedAt": "2026-10-09T13:13:38.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Your agent answers with cards: one claim per card, at most one ask. You judge each card and send one reply. Plain Org mode in, one HTML file out.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "claude-code",
+      "claude-skills",
+      "code-review",
+      "human-in-the-loop",
+      "org-mode"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-09T21:09:54Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-10T07:00:05.409Z",
+  "statut": "nouveau"
+}

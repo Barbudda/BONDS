@@ -1,0 +1,30 @@
+{
+  "id": "90fb2cbd46ab7994b4fccb825ac180c1d1558613",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/julianramey/lore-wrapped",
+  "title": "julianramey/lore-wrapped",
+  "author": "julianramey",
+  "publishedAt": "2026-10-07T06:25:35.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Wrapped for your coding agents. One command reads your Claude Code, Codex, Gemini CLI and other agent history, locally, and deals you a card.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "ai-agents",
+      "claude-code",
+      "cli",
+      "codex",
+      "developer-tools",
+      "wrapped"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-07T06:58:56Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-07T07:00:10.279Z",
+  "statut": "nouveau"
+}

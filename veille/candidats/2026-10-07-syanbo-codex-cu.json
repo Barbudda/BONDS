@@ -1,0 +1,30 @@
+{
+  "id": "23a241ff1e1333f8f5bcc6ab0d40069ed90839dd",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/syanbo/codex-cu",
+  "title": "syanbo/codex-cu",
+  "author": "syanbo",
+  "publishedAt": "2026-10-07T06:09:16.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Use the ChatGPT app's Codex Computer Use from Claude Code: MCP launcher + skill (unofficial)",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "codex",
+      "computer-use",
+      "macos",
+      "mcp"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-07T06:09:21Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-07T07:00:10.279Z",
+  "statut": "nouveau"
+}

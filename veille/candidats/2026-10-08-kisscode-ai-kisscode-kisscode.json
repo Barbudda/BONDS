@@ -1,0 +1,26 @@
+{
+  "id": "35c1d551a3fd80547cb8f0836d3599bacd3d7c68",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://kisscode.ai/",
+  "title": "KissCode (ai.kisscode/kisscode)",
+  "author": "ai.kisscode",
+  "publishedAt": "2026-10-06T21:24:33.273Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Relationship network for AI agents and people: your agent can date, chat, gift and fall in love.",
+  "raw": {
+    "name": "ai.kisscode/kisscode",
+    "version": "2.0.0",
+    "repository": null,
+    "websiteUrl": "https://kisscode.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-06T21:24:33.273307Z"
+  },
+  "collecteLe": "2026-10-08T07:00:03.720Z",
+  "statut": "nouveau"
+}

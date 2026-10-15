@@ -1,0 +1,37 @@
+{
+  "id": "c0f4467a7f6d368ccb454b7368a29201b354139d",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/IHanfoxI/webapp-docs-kit",
+  "title": "IHanfoxI/webapp-docs-kit",
+  "author": "IHanfoxI",
+  "publishedAt": "2026-10-14T00:12:35.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent skills for web apps: visual checks, PDF/DOCX user manuals and MP4 video tutorials captured with Playwright. Works with Claude Code, Codex, Gemini CLI, Copilot and Cursor.",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "claude-plugin",
+      "codex",
+      "cursor",
+      "documentation",
+      "gemini-cli",
+      "github-copilot",
+      "playwright",
+      "screenshots",
+      "user-manual",
+      "video-tutorial",
+      "visual-testing"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-14T01:21:41Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-15T07:59:14.448Z",
+  "statut": "nouveau"
+}

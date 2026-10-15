@@ -1,0 +1,26 @@
+{
+  "id": "6e5bd20f1eff1fcd271b749f29905da0223b1d17",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://cleartape.ai/mcp",
+  "title": "Clear Tape (ai.cleartape/clear-tape)",
+  "author": "ai.cleartape",
+  "publishedAt": "2026-10-14T14:02:21.865Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Free trading calculators, trading-system rules, a glossary and lesson search. No market data.",
+  "raw": {
+    "name": "ai.cleartape/clear-tape",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://cleartape.ai/mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-14T14:02:21.865381Z"
+  },
+  "collecteLe": "2026-10-15T07:59:14.448Z",
+  "statut": "nouveau"
+}

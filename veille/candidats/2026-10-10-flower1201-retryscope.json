@@ -1,0 +1,31 @@
+{
+  "id": "e19fe928fdc8d13fa5be4f1fae1db213e82c4982",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/flower1201/retryscope",
+  "title": "flower1201/retryscope",
+  "author": "flower1201",
+  "publishedAt": "2026-10-10T00:58:47.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Find where your AI coding agent got stuck. Analyze Claude Code sessions locally, detect repeated failures, and explore evidence in an offline report.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "agent-debugging",
+      "ai-coding",
+      "claude-code",
+      "cli",
+      "developer-tools",
+      "local-first",
+      "typescript"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-10T05:59:56Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-10T07:00:05.409Z",
+  "statut": "nouveau"
+}

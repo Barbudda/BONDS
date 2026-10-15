@@ -1,0 +1,38 @@
+{
+  "id": "0e0a8c17e6811bde041ad17e14eab21aca6a2eac",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/KEEPEE/flutter-mcp",
+  "title": "KEEPEE/flutter-mcp",
+  "author": "KEEPEE",
+  "publishedAt": "2026-10-07T06:40:45.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "MCP server giving AI coding agents live Flutter, Dart SDK and pub.dev documentation as markdown, with a politeness layer (robots.txt, throttling, conditional GET, request budgets).",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "dart",
+      "developer-tools",
+      "documentation",
+      "flutter",
+      "llm-tools",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "pub-dev",
+      "python",
+      "robots-txt",
+      "uv",
+      "web-scraping"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-07T06:40:54Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-07T07:00:10.279Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "52548d45ae2bcf1688481f887a19cea668e2375f",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/mostmojo/swipefast-cli",
+  "title": "mostmojo/swipefast-cli",
+  "author": "mostmojo",
+  "publishedAt": "2026-10-09T13:00:18.000Z",
+  "stars": 1,
+  "score": 4,
+  "description": "Your Swipefast checkouts from the terminal, and a skill that teaches AI agents to build them with your approval.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "checkout",
+      "claude",
+      "cli",
+      "mcp",
+      "swipefast"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-10T05:11:33Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-10T07:00:05.409Z",
+  "statut": "nouveau"
+}

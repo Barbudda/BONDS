@@ -1,0 +1,29 @@
+{
+  "id": "6c2819731a6974f916c7640053c99b2f1d10fa1f",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/carrot1445/Deadspace-Remover-for-Tiktok-instagram-reels",
+  "title": "carrot1445/Deadspace-Remover-for-Tiktok-instagram-reels",
+  "author": "carrot1445",
+  "publishedAt": "2026-10-15T03:09:18.000Z",
+  "stars": 1,
+  "score": 4,
+  "description": "Claude Code skill: cut the dead space out of talking-head videos — between sentences only, tight to speech, never clips a word. Local ffmpeg + faster-whisper.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "claude-code",
+      "claude-skills",
+      "ffmpeg",
+      "video-editing",
+      "whisper"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-15T03:14:18Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-15T07:59:14.448Z",
+  "statut": "nouveau"
+}

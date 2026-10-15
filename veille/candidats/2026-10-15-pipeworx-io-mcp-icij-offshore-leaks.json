@@ -1,0 +1,29 @@
+{
+  "id": "d46fbea67b1e5a9d79bbcb2f8e5dd081f7e756e5",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/pipeworx-io/mcp-icij-offshore-leaks",
+  "title": "pipeworx-io/mcp-icij-offshore-leaks",
+  "author": "pipeworx-io",
+  "publishedAt": "2026-10-15T03:48:15.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "ICIJ Offshore Leaks Database -- offshore entities, officers, intermediaries and the relationships between them, across five ICIJ investigations (Offshore Leaks, Panama Papers, Bahamas Leaks, Paradise Papers, Pandora Papers).",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "icij-offshore-leaks",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "pipeworx"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-15T03:48:19Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-15T07:59:14.448Z",
+  "statut": "nouveau"
+}

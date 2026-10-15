@@ -1,0 +1,32 @@
+{
+  "id": "c9b7f6411ddd6746bb8a457a92bb12942967a490",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/zhikanglab/Paper2Chinese-PDF",
+  "title": "zhikanglab/Paper2Chinese-PDF",
+  "author": "zhikanglab",
+  "publishedAt": "2026-10-15T06:18:45.000Z",
+  "stars": 1,
+  "score": 4,
+  "description": "Open-source Agent Skill for high-fidelity academic paper translation. Convert English research PDFs into Chinese PDF/DOCX with inline figures, tables, and equations.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "academic-translation",
+      "agent-skills",
+      "codex-skills",
+      "paper-translation",
+      "pdf-to-word",
+      "pdf-translation",
+      "research-tools",
+      "scientific-papers"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-15T08:00:36Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-15T07:59:14.448Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "d892fcee2a8af19e4590965ef0c63d863431fc33",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/asholk/silk-claude-skills",
+  "title": "asholk/silk-claude-skills",
+  "author": "asholk",
+  "publishedAt": "2026-10-13T06:05:57.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Скилы Claude Code на русском: доработка, разработка, поэтапная разработка с субагентами, анализ кода, концепты, стиль Obsidian",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "claude",
+      "claude-code",
+      "claude-skills"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-13T06:12:16Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-13T07:00:06.201Z",
+  "statut": "nouveau"
+}

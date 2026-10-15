@@ -1,0 +1,30 @@
+{
+  "id": "53ef64266d2c21f18a7ea795ebd9c94ece05858b",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/NLMDang22520190/agent-playbook",
+  "title": "NLMDang22520190/agent-playbook",
+  "author": "NLMDang22520190",
+  "publishedAt": "2026-10-09T12:22:01.000Z",
+  "stars": 1,
+  "score": 5,
+  "description": "Cross-harness agent skills (Claude Code, Codex, OpenCode): clarify by reversibility, proof for every claim, 3-role TDD with git gates, project learnings, feedback loop",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-sdlc",
+      "claude-code",
+      "codex",
+      "opencode",
+      "tdd"
+    ],
+    "language": "Shell",
+    "license": "MIT",
+    "pushed_at": "2026-10-10T06:36:19Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-10T07:00:05.409Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "03ea8e4bc78bf7e561ea5e74faa3322ef7a2224a",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/E5EnclaveInc/agent-skills",
+  "title": "E5EnclaveInc/agent-skills",
+  "author": "E5EnclaveInc",
+  "publishedAt": "2026-10-15T05:57:46.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Production-grade agent skills from E5 Enclave Inc. — deliberation, verification, research, and shipping systems for AI agent fleets.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "claude-code",
+      "codex",
+      "cursor",
+      "gemini-cli"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-15T07:52:30Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-15T07:59:14.448Z",
+  "statut": "nouveau"
+}

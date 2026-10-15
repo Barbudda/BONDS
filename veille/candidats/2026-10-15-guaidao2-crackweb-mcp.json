@@ -1,0 +1,36 @@
+{
+  "id": "91e027c993e7c25819c0032396ee1be670e45348",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/guaidao2/crackweb-mcp",
+  "title": "guaidao2/crackweb-mcp",
+  "author": "guaidao2",
+  "publishedAt": "2026-10-14T09:06:02.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "An MCP server for the crackweb CLI: the scanner's own commands, as tools a client can call - scan, crawl, an intercepting proxy, an out-of-band listener, and offline JWT and hash analysis. | 把 crackweb 的每个命令变成 agent 可直接调用的 MCP 工具：扫描、爬取、拦截代理、带外监听，以及离线的 JWT / Hash 分析。",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "crackweb",
+      "dast",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "penetration-testing",
+      "pentest",
+      "python",
+      "security-tools",
+      "vulnerability-scanner",
+      "web-security"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-15T05:39:24Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-15T07:59:14.448Z",
+  "statut": "nouveau"
+}

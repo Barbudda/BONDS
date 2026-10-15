@@ -1,0 +1,26 @@
+{
+  "id": "4a1f50a186eb0c90dc8dd4a303b72bd09737d135",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/homezloco/livegraph",
+  "title": "LiveGraph (ai.livegraph/livegraph)",
+  "author": "ai.livegraph",
+  "publishedAt": "2026-10-09T22:29:53.542Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Live, editable canvas of your agent hierarchy — watch, interrupt, and reroute runs mid-flight.",
+  "raw": {
+    "name": "ai.livegraph/livegraph",
+    "version": "0.1.0",
+    "repository": "https://github.com/homezloco/livegraph",
+    "websiteUrl": "https://livegraph.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-09T22:29:53.542718Z"
+  },
+  "collecteLe": "2026-10-10T07:00:05.409Z",
+  "statut": "nouveau"
+}

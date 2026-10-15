@@ -1,0 +1,28 @@
+{
+  "id": "59650d2344abb5075b49d89b07dc477c9ccf8407",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/TuLe1686/codex-image-shrink",
+  "title": "TuLe1686/codex-image-shrink",
+  "author": "TuLe1686",
+  "publishedAt": "2026-10-13T05:16:02.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Codex skill: shrink large images into small copies before they enter the conversation（大图先缩再读）",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "codex",
+      "image-compression",
+      "openai-codex"
+    ],
+    "language": "PowerShell",
+    "license": "MIT",
+    "pushed_at": "2026-10-13T06:16:25Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-13T07:00:06.201Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "031124564c30a931e4b13dd52d7944a8dfa4329c",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/c2pa-design/skills",
+  "title": "c2pa-design/skills",
+  "author": "c2pa-design",
+  "publishedAt": "2026-10-08T06:25:46.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent skills for C2PA Content Credentials: check files and URLs, track every asset in a repo, catch lost provenance. Claude Code, Codex, Cursor, Gemini CLI, Copilot",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-act",
+      "ai-generated-content",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-skills",
+      "codex",
+      "content-credentials",
+      "cursor",
+      "mcp"
+    ],
+    "language": "JavaScript",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-10-08T06:28:04Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-08T07:00:03.720Z",
+  "statut": "nouveau"
+}

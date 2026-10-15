@@ -1,0 +1,26 @@
+{
+  "id": "77512b9c81aaf8422c293dca0a1d8899abf57ef6",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://chatterlab.ai/en/docs/developers/mcp",
+  "title": "ChatterLab (ai.chatterlab/chatterlab)",
+  "author": "ai.chatterlab",
+  "publishedAt": "2026-10-10T09:56:02.100Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Set up and improve AI chatbot agents: sources, test answers, weak answers, clients. Studio and up.",
+  "raw": {
+    "name": "ai.chatterlab/chatterlab",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://chatterlab.ai/en/docs/developers/mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-10T09:56:02.10037Z"
+  },
+  "collecteLe": "2026-10-11T07:00:09.089Z",
+  "statut": "nouveau"
+}

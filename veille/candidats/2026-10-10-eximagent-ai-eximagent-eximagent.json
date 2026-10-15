@@ -1,0 +1,26 @@
+{
+  "id": "a03ee72e91cb739939016db5c8a76091a940a2cf",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/EximAgent/cursor-plugin",
+  "title": "EximAgent (ai.eximagent/eximagent)",
+  "author": "ai.eximagent",
+  "publishedAt": "2026-10-08T08:45:58.504Z",
+  "stars": 0,
+  "score": -1,
+  "description": "AI sales team for export-import: outbound prospecting, trade data analysis, HS codes, tariffs, OFAC.",
+  "raw": {
+    "name": "ai.eximagent/eximagent",
+    "version": "0.1.1",
+    "repository": "https://github.com/EximAgent/cursor-plugin",
+    "websiteUrl": "https://eximagent.ai/docs/integrations/mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-08T08:45:58.50499Z"
+  },
+  "collecteLe": "2026-10-10T07:00:05.409Z",
+  "statut": "nouveau"
+}

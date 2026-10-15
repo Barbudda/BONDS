@@ -1,0 +1,33 @@
+{
+  "id": "6c49d11ebea79c2ab8ead9af745fb1ef4eb653d0",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/Singingmen/git-layered-memory",
+  "title": "Singingmen/git-layered-memory",
+  "author": "Singingmen",
+  "publishedAt": "2026-10-07T06:53:40.000Z",
+  "stars": 0,
+  "score": 1,
+  "description": "给 AI coding agent 工作区的分层长期记忆：纯 markdown + git，零依赖、零数据库、不调用 LLM。按「是否进注入」分四层，控制上下文预算。",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "agent-memory",
+      "ai-agents",
+      "claude-code",
+      "codex",
+      "context-engineering",
+      "git",
+      "llm",
+      "markdown",
+      "memory-management"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-07T06:53:47Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-07T07:00:10.279Z",
+  "statut": "nouveau"
+}

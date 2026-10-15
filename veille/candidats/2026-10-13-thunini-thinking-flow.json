@@ -1,0 +1,27 @@
+{
+  "id": "be38402df6ddfd8b70a6b5ab0c63839d15e4728f",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/thunini/thinking-flow",
+  "title": "thunini/thinking-flow",
+  "author": "thunini",
+  "publishedAt": "2026-10-13T06:10:12.000Z",
+  "stars": 0,
+  "score": 1,
+  "description": "A Claude Code mod that draws how Claude reached each answer: your question, a few plain-word steps, and the answer.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "claude-code",
+      "claude-code-mod",
+      "claude-code-plugin"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-13T06:48:22Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-13T07:00:06.201Z",
+  "statut": "nouveau"
+}

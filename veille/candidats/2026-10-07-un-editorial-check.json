@@ -1,0 +1,42 @@
+{
+  "id": "ec3c174a471f0019ca4275058deb6a798a3bdbfc",
+  "source": "npm",
+  "kind": "skill",
+  "url": "https://www.npmjs.com/package/un-editorial-check",
+  "title": "un-editorial-check",
+  "author": "ahaomar",
+  "publishedAt": "2026-10-06T11:47:54.957Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Reads user-visible copy the way a UN editor would: language, wording, tone, spelling, terminology, dates, numbers, claims and register. Report-first, with a conservative opt-in fixer.",
+  "raw": {
+    "version": "1.8.0",
+    "repository": "https://github.com/ahaomar/un-editorial-check",
+    "homepage": "https://github.com/ahaomar/un-editorial-check#readme",
+    "license": "MIT",
+    "keywords": [
+      "un",
+      "editorial",
+      "editorial-standards",
+      "copy-check",
+      "linter",
+      "british-english",
+      "sarif",
+      "static-analysis",
+      "zero-dependency",
+      "united-nations",
+      "cli",
+      "agent-skill",
+      "editorial-review",
+      "neutral-language",
+      "markdown",
+      "html",
+      "pdf-report",
+      "writing-tools"
+    ],
+    "downloadsWeekly": 2119,
+    "keyword": "agent-skill"
+  },
+  "collecteLe": "2026-10-07T07:00:10.279Z",
+  "statut": "nouveau"
+}

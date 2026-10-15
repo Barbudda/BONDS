@@ -1,0 +1,20 @@
+{
+  "id": "03bdc9822921c76d7f983e9f2f236c2590b07690",
+  "source": "atom-feeds",
+  "kind": "cli",
+  "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.296",
+  "title": "anthropics/claude-code — Claude Code v2.1.296",
+  "author": null,
+  "publishedAt": "2026-10-09T19:28:36.000Z",
+  "stars": 0,
+  "score": 8,
+  "description": "• Added a code key to the Claude apps gateway's managed.policies[]: the same settings as cli, also applied in Claude Desktop's Code tab; beside desktop, it turns on Claude Desktop's gateway mode • Added autoCompactWindow to subagent frontmatter and --agents definitions, so a subagent can auto-compac",
+  "raw": {
+    "repo": "anthropics/claude-code",
+    "feed": "changelog",
+    "feedUrl": "https://raw.githubusercontent.com/anthropics/claude-code/main/feed.xml",
+    "entryId": "https://github.com/anthropics/claude-code/releases/tag/v2.1.296"
+  },
+  "collecteLe": "2026-10-10T07:00:05.409Z",
+  "statut": "nouveau"
+}

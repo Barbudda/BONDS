@@ -1,0 +1,26 @@
+{
+  "id": "fe2c310bd596229fc112a30116a99b0fde35cdaa",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://everymcp.ai/",
+  "title": "Every MCP (ai.everymcp/every-mcp)",
+  "author": "ai.everymcp",
+  "publishedAt": "2026-10-05T23:30:40.602Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Search the public universe of MCP servers. This data comes from the Official MCP Registry.",
+  "raw": {
+    "name": "ai.everymcp/every-mcp",
+    "version": "1.1.0",
+    "repository": null,
+    "websiteUrl": "https://everymcp.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-05T23:30:40.602598Z"
+  },
+  "collecteLe": "2026-10-08T07:00:03.720Z",
+  "statut": "nouveau"
+}

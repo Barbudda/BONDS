@@ -1,0 +1,29 @@
+{
+  "id": "400f18f21a29cc6db06ecf90cd8f3e561ebbc8e4",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/renmu2017/find-design-resources",
+  "title": "renmu2017/find-design-resources",
+  "author": "renmu2017",
+  "publishedAt": "2026-10-11T06:36:57.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "A Codex skill to find design references, UI components, motion and assets across 25 researched sites. 中英文离线检索与设计资源导航。",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "codex",
+      "design-resources",
+      "design-systems",
+      "ui-components"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-11T06:37:30Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-11T07:00:09.089Z",
+  "statut": "nouveau"
+}

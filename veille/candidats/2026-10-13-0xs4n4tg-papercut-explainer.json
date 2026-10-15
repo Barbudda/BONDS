@@ -1,0 +1,32 @@
+{
+  "id": "1f642b542f5711e15c6c24c8499d93a6afba7207",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/0xS4N4TG/papercut-explainer",
+  "title": "0xS4N4TG/papercut-explainer",
+  "author": "0xS4N4TG",
+  "publishedAt": "2026-10-13T04:26:57.000Z",
+  "stars": 6,
+  "score": 5,
+  "description": "Claude Code skills + a Remotion library for short vertical cut-paper explainer reels: strategy, hook, script, storyboard, voice, build, QA.",
+  "raw": {
+    "topic": "claude-code-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "claude-code-skills",
+      "explainer-videos",
+      "papercut",
+      "remotion",
+      "text-to-speech",
+      "video-generation"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-13T04:35:34Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-13T07:00:06.201Z",
+  "statut": "nouveau"
+}

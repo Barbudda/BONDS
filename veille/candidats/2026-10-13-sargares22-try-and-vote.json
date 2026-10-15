@@ -1,0 +1,29 @@
+{
+  "id": "8a1ee1de10c0b276c20e84d5869c822dceecec89",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Sargares22/try-and-vote",
+  "title": "Sargares22/try-and-vote",
+  "author": "Sargares22",
+  "publishedAt": "2026-10-13T01:53:29.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "A skill for coding agents: one page where the product owner tries candidate features in a mock of the real product and answers take, later or skip",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "codex",
+      "product-design",
+      "prototyping"
+    ],
+    "language": "HTML",
+    "license": "MIT",
+    "pushed_at": "2026-10-13T06:48:17Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-13T07:00:06.201Z",
+  "statut": "nouveau"
+}

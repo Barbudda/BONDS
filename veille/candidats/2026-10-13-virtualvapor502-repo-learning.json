@@ -1,0 +1,31 @@
+{
+  "id": "b030a2fa5c608e46f4ecfb1068ed60b1c79f4723",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/VirtualVapor502/repo-learning",
+  "title": "VirtualVapor502/repo-learning",
+  "author": "VirtualVapor502",
+  "publishedAt": "2026-10-13T03:28:13.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent skill: turn any code repo into a structured, trackable learning plan (整体思路 → 内容拆分 → 学习计划). Works with ZCode / Claude Code / any SKILL.md-compatible agent.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "codebase",
+      "learning",
+      "skill",
+      "study-plan",
+      "zcode"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-10-13T03:35:20Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-13T07:00:06.201Z",
+  "statut": "nouveau"
+}

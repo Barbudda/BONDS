@@ -1,0 +1,38 @@
+{
+  "id": "e1fc7ba61f3cb2951be3b915d7b598b0e2da2a98",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/WJSGZZ/praxis",
+  "title": "WJSGZZ/praxis",
+  "author": "WJSGZZ",
+  "publishedAt": "2026-10-07T02:06:34.000Z",
+  "stars": 1,
+  "score": 4,
+  "description": "让 AI Agent 成为你的数学建模伙伴：从问题拆解、可复现计算、独立验证到报告交付。Portable mathematical modeling workflows for AI agents, solo users and teams.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "claude-code",
+      "codex",
+      "cumcm",
+      "cursor",
+      "gemini-cli",
+      "github-copilot",
+      "mathematical-modeling",
+      "mcm-icm",
+      "python",
+      "reproducible-research",
+      "scientific-computing",
+      "sensitivity-analysis"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-07T06:39:12Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-07T07:00:10.279Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "96c3affebf2bb5e001f16a372af18f9b0bd85054",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/argucmertcan/talk-to-repo",
+  "title": "argucmertcan/talk-to-repo",
+  "author": "argucmertcan",
+  "publishedAt": "2026-10-11T05:58:00.000Z",
+  "stars": 0,
+  "score": 1,
+  "description": "Talk to your codebase: live architecture map, security scan, file:line cited answers, CLAUDE.md generator. The LLM never sees the full code. Built with Claude Code.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "claude-code",
+      "codebase-analysis",
+      "developer-tools",
+      "groq",
+      "llm",
+      "nextjs",
+      "rag",
+      "static-analysis"
+    ],
+    "language": "TypeScript",
+    "license": null,
+    "pushed_at": "2026-10-11T06:06:25Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-11T07:00:09.089Z",
+  "statut": "nouveau"
+}

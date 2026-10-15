@@ -1,0 +1,29 @@
+{
+  "id": "f6af4c513d2e09cdc29ca329bb66f391ed66b5d2",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/jiefeiyang74-netizen/codex-local-skills",
+  "title": "jiefeiyang74-netizen/codex-local-skills",
+  "author": "jiefeiyang74-netizen",
+  "publishedAt": "2026-10-13T03:55:31.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Three reusable Codex skills: Manim math videos, App Factory, and exact logo compositing.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "app-development",
+      "codex",
+      "image-compositing",
+      "manim"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-13T03:56:31Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-13T07:00:06.201Z",
+  "statut": "nouveau"
+}

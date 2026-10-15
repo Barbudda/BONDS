@@ -1,0 +1,34 @@
+{
+  "id": "619a11578e26e31b6ec31ac2ab29d53e682d2635",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Phantom-IN/productforge",
+  "title": "Phantom-IN/productforge",
+  "author": "Phantom-IN",
+  "publishedAt": "2026-10-15T03:50:30.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Claude Code plugin that turns an existing software product into an evidence-backed, implementation-ready engineering blueprint: research, product model, MVP scope, independent architecture and a phase-by-phase plan. Writes plans, never code.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "ai-agents",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-skills",
+      "developer-tools",
+      "mvp",
+      "product-research",
+      "reverse-engineering",
+      "software-architecture",
+      "specification"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-15T03:50:42Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-15T07:59:14.448Z",
+  "statut": "nouveau"
+}

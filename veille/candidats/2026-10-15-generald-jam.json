@@ -1,0 +1,32 @@
+{
+  "id": "75102262ca8514ee6f185e54a30874e6098302a0",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/GeneralD/jam",
+  "title": "GeneralD/jam",
+  "author": "GeneralD",
+  "publishedAt": "2026-10-15T03:05:07.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Junction for AI Messaging — let AI coding agent sessions across repositories pass prompts and results to each other",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "automation",
+      "claude-code",
+      "claude-code-plugin",
+      "cli",
+      "developer-tools",
+      "mcp-server",
+      "multi-agent",
+      "zellij"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-15T04:56:09Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-15T07:59:14.448Z",
+  "statut": "nouveau"
+}

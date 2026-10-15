@@ -15,7 +15,8 @@
     "veille": "node veille/run.mjs",
     "import-second": "node scripts/import-second.mjs",
     "install-skill": "node scripts/install-skill.mjs",
-    "inventaire": "node scripts/inventaire.mjs"
+    "inventaire": "node scripts/inventaire.mjs",
+    "test-audit": "node scripts/test-audit.mjs"
   },
   "dependencies": {
     "fast-xml-parser": "^5.2.5",

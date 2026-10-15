@@ -1,0 +1,31 @@
+{
+  "id": "063d1e7ce617622203e4ffcdde509b51dd8c5b56",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/ZekeVoigt/agent-lab",
+  "title": "ZekeVoigt/agent-lab",
+  "author": "ZekeVoigt",
+  "publishedAt": "2026-10-09T18:42:00.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "How do AI agents find the web? A live research site: llms.txt, A2A card, OpenAPI, MCP server, and a daily task that's checked automatically.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "a2a",
+      "agent-discovery",
+      "ai-agents",
+      "cloudflare-workers",
+      "llms-txt",
+      "mcp",
+      "mcp-server"
+    ],
+    "language": "JavaScript",
+    "license": null,
+    "pushed_at": "2026-10-10T06:03:38Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-10T07:00:05.409Z",
+  "statut": "nouveau"
+}

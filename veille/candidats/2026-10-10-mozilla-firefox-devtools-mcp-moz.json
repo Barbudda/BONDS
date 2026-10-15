@@ -1,0 +1,39 @@
+{
+  "id": "a2642383c94b603beda4bf2b36e4720e3506ae36",
+  "source": "npm",
+  "kind": "mcp",
+  "url": "https://www.npmjs.com/package/@mozilla/firefox-devtools-mcp-moz",
+  "title": "@mozilla/firefox-devtools-mcp-moz",
+  "author": "GitHub Actions",
+  "publishedAt": "2026-10-09T13:45:16.507Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Model Context Protocol (MCP) server for Firefox DevTools automation (moz build with privileged context support)",
+  "raw": {
+    "version": "0.10.5",
+    "repository": "https://github.com/mozilla/firefox-devtools-mcp",
+    "homepage": "https://github.com/mozilla/firefox-devtools-mcp#readme",
+    "license": "MIT OR Apache-2.0",
+    "keywords": [
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "firefox",
+      "firefox-devtools",
+      "browser-automation",
+      "webdriver-bidi",
+      "selenium",
+      "devtools",
+      "browser-testing",
+      "web-automation",
+      "claude",
+      "claude-ai",
+      "ai-agent",
+      "llm"
+    ],
+    "downloadsWeekly": 430,
+    "keyword": "mcp-server"
+  },
+  "collecteLe": "2026-10-10T07:00:05.409Z",
+  "statut": "nouveau"
+}

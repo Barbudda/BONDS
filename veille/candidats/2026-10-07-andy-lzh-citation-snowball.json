@@ -1,0 +1,31 @@
+{
+  "id": "dc4e3e7882c9ebd318849ba1cb04bed5a00c577a",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Andy-LZH/citation-snowball",
+  "title": "Andy-LZH/citation-snowball",
+  "author": "Andy-LZH",
+  "publishedAt": "2026-10-07T05:19:52.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent Skill for forward/backward citation search from one paper: baselines, influential follow-ups, GitHub/Hugging Face code, ranked markdown report. Works with Claude Code, Codex and GitHub Copilot.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "citation-analysis",
+      "claude-code",
+      "codex",
+      "github-copilot",
+      "literature-review",
+      "research-tools"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-07T05:19:57Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-07T07:00:10.279Z",
+  "statut": "nouveau"
+}

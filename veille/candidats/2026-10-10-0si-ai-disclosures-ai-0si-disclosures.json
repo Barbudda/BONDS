@@ -1,0 +1,26 @@
+{
+  "id": "22008c390f15267cee714822971db128e4b585a4",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://0si.ai/developers.html",
+  "title": "0si.ai Disclosures (ai.0si/disclosures)",
+  "author": "ai.0si",
+  "publishedAt": "2026-10-09T06:44:05.355Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Korean (DART/KIND) and US SEC filings with AI summaries, direction labels and market reaction.",
+  "raw": {
+    "name": "ai.0si/disclosures",
+    "version": "1.0.1",
+    "repository": null,
+    "websiteUrl": "https://0si.ai/developers.html#mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-09T06:44:05.355229Z"
+  },
+  "collecteLe": "2026-10-10T07:00:05.409Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "6dbd5a6ebc12729cd921b40cc17de7bc9690b707",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/mihirkavi/indian-law-official-sources",
+  "title": "mihirkavi/indian-law-official-sources",
+  "author": "mihirkavi",
+  "publishedAt": "2026-10-11T04:06:58.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Agent Skill + public-evidence tools for Indian legal research from official sources (Maharashtra-first): verified originals, provenance hashes and exact quote/page checks. Codex & Claude Code plugin.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "codex-plugin",
+      "indian-law",
+      "legal-research",
+      "legal-tech",
+      "maharashtra",
+      "mcp",
+      "mcp-server",
+      "official-sources",
+      "python",
+      "supreme-court-of-india"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-11T04:19:19Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-11T07:00:09.089Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "200972a4ff67064e7e9d4a746c17a591ff95f799",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/jtsang4/paseo-mesh",
+  "title": "jtsang4/paseo-mesh",
+  "author": "jtsang4",
+  "publishedAt": "2026-10-15T04:58:10.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Paseo plugin for cross-host agent orchestration: list, read, create and message agents on your other Paseo daemons, with finish notifications across machines.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "agent-orchestration",
+      "agentic-workflow",
+      "agents",
+      "ai-agents",
+      "claude-code",
+      "codex",
+      "mcp",
+      "paseo",
+      "paseo-plugin",
+      "paseo-plugins"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-15T07:59:20Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-15T07:59:14.448Z",
+  "statut": "nouveau"
+}

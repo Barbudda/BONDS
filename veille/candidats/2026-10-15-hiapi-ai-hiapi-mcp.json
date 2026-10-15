@@ -1,0 +1,26 @@
+{
+  "id": "65bafa62de3e24f1ab0664349ed74c00acfd3913",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://www.hiapi.ai/",
+  "title": "HiAPI (ai.hiapi/mcp)",
+  "author": "ai.hiapi",
+  "publishedAt": "2026-10-15T03:12:33.911Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Generate images, videos, speech, music and text with HiAPI's AI models. Bring your own API key.",
+  "raw": {
+    "name": "ai.hiapi/mcp",
+    "version": "0.4.0",
+    "repository": null,
+    "websiteUrl": "https://www.hiapi.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-15T03:12:33.911702Z"
+  },
+  "collecteLe": "2026-10-15T07:59:14.448Z",
+  "statut": "nouveau"
+}

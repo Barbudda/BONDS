@@ -1,0 +1,30 @@
+{
+  "id": "7ce68a53a7d62bb30bece5a4d553263e24efb7c0",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/hamaup/smoothsubmit",
+  "title": "hamaup/smoothsubmit",
+  "author": "hamaup",
+  "publishedAt": "2026-10-07T04:12:52.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Audit, fix and verify iOS App Store submission risks with your coding agent.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "app-store",
+      "claude-code",
+      "codex",
+      "cursor",
+      "ios"
+    ],
+    "language": "TypeScript",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-10-07T06:18:07Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-07T07:00:10.279Z",
+  "statut": "nouveau"
+}

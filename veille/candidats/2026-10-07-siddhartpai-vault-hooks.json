@@ -1,0 +1,29 @@
+{
+  "id": "79a324e92712d99b57310e2bd88d2dff73622b32",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/siddhartpai/vault-hooks",
+  "title": "siddhartpai/vault-hooks",
+  "author": "siddhartpai",
+  "publishedAt": "2026-10-07T05:53:20.000Z",
+  "stars": 0,
+  "score": 1,
+  "description": "Claude Code hooks that write every edit and session into your Obsidian vault. Pure bash + jq.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "claude-code",
+      "hooks",
+      "obsidian",
+      "pkm",
+      "second-brain"
+    ],
+    "language": "Shell",
+    "license": "MIT",
+    "pushed_at": "2026-10-07T05:53:26Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-07T07:00:10.279Z",
+  "statut": "nouveau"
+}

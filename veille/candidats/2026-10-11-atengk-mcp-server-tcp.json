@@ -1,0 +1,34 @@
+{
+  "id": "97ecf56ab23935f0236b89da5a9ee77df3643371",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/atengk/mcp-server-tcp",
+  "title": "atengk/mcp-server-tcp",
+  "author": "atengk",
+  "publishedAt": "2026-10-11T01:39:56.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "基于 Python 的通用 TCP 全双工收发与自动化联调 MCP 工具集",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "agent",
+      "llm",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "network-tools",
+      "python",
+      "tcp",
+      "tcp-client",
+      "tcp-server"
+    ],
+    "language": "Python",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-10-11T06:11:42Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-11T07:00:09.089Z",
+  "statut": "nouveau"
+}

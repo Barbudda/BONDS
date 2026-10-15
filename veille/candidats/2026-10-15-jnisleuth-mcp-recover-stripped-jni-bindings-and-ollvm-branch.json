@@ -1,0 +1,21 @@
+{
+  "id": "a6cf10454c2dd6f2bf96d189ec2d49d805985fec",
+  "source": "hn",
+  "kind": "inconnu",
+  "url": "https://news.ycombinator.com/item?id=50073004",
+  "title": "JNISleuth-MCP – Recover Stripped JNI Bindings and Ollvm Branches for Ghidra/Ida",
+  "author": "akdapunk",
+  "publishedAt": "2026-10-13T15:13:19.000Z",
+  "stars": 2,
+  "score": 1,
+  "description": "Hi HN, I’m a security engineer focused on Android anti-malware and reverse engineering. When reversing hardened Android apps or wild malware, one of the most tedious parts is crossing the Java-to-Native (JNI) boundary when `.so` binaries are stripped, methods are bound dynamically via `RegisterNativ",
+  "raw": {
+    "objectID": "50073004",
+    "hnUrl": "https://news.ycombinator.com/item?id=50073004",
+    "points": 2,
+    "num_comments": 0,
+    "query": "mcp server"
+  },
+  "collecteLe": "2026-10-15T07:59:14.448Z",
+  "statut": "nouveau"
+}

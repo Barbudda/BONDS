@@ -1,0 +1,32 @@
+{
+  "id": "34b42c1f3544aca3f3da40efd85a37d3e181ba6f",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/EversiusJade/cognitive-perspective-check",
+  "title": "EversiusJade/cognitive-perspective-check",
+  "author": "EversiusJade",
+  "publishedAt": "2026-10-11T03:02:07.000Z",
+  "stars": 3,
+  "score": 4,
+  "description": "认知视角检查器｜以减少用户与 AI 的认知窄化为目标，服务早期项目、设计与决策。少量关键补问理解背景与规则，检验双方预设，对照实质不同的视角、证据与取舍，给出条件建议，由用户选择是否验证、推演或制作方案。Agent Skill for critical thinking and decision support: check assumptions, compare perspectives. Copilot / Codex.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "codex-skills",
+      "cognitive-narrowing",
+      "critical-thinking",
+      "decision-support",
+      "github-copilot",
+      "perspective-taking",
+      "problem-framing"
+    ],
+    "language": "PowerShell",
+    "license": "MIT",
+    "pushed_at": "2026-10-11T05:03:51Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-11T07:00:09.089Z",
+  "statut": "nouveau"
+}

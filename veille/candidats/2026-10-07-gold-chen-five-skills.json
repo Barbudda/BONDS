@@ -1,0 +1,29 @@
+{
+  "id": "57fc4b11cca33409046a945cf056d9175a6d2472",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/gold-chen-five/skills",
+  "title": "gold-chen-five/skills",
+  "author": "gold-chen-five",
+  "publishedAt": "2026-10-07T01:33:37.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent skills for Claude Code, Codex and OpenCode. Install only the ones you need.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code-skill",
+      "claude-skills",
+      "codex",
+      "opencode"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-10-07T04:12:45Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-07T07:00:10.279Z",
+  "statut": "nouveau"
+}

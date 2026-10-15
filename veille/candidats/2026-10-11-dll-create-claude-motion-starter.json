@@ -1,0 +1,33 @@
+{
+  "id": "51b2c549c2d1d692a34831f06280623bcea0d84a",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/dll-create/claude-motion-starter",
+  "title": "dll-create/claude-motion-starter",
+  "author": "dll-create",
+  "publishedAt": "2026-10-11T03:29:08.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Free skill for Claude Code, Codex and Cursor: turn a document into a Claude Motion-style animated video, rendered locally with HyperFrames. Works on Pro and Max.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "claude-code",
+      "claude-motion",
+      "claude-skills",
+      "codex",
+      "cursor",
+      "explainer-video",
+      "gsap",
+      "hyperframes",
+      "motion-graphics"
+    ],
+    "language": "HTML",
+    "license": "MIT",
+    "pushed_at": "2026-10-11T06:02:39Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-11T07:00:09.089Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "1af91908571d7fa3f3f1c1aa0536fe542a4583e0",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/pardeep-kumar94/claude-idea-to-pr",
+  "title": "pardeep-kumar94/claude-idea-to-pr",
+  "author": "pardeep-kumar94",
+  "publishedAt": "2026-10-13T05:46:51.000Z",
+  "stars": 7,
+  "score": 6,
+  "description": "Claude Code skill: /feature takes an idea to a merged PR (grill, prototype, spec, tickets, TDD build, review, PR) with a live local board",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "claude-skills"
+    ],
+    "language": "HTML",
+    "license": "MIT",
+    "pushed_at": "2026-10-13T06:08:35Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-13T07:00:06.201Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "03bf1df67822b791727fa63e0c2e0927d0c9a7ec",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/ArtificialAnalysis/artificial-analysis-plugin",
+  "title": "ArtificialAnalysis/artificial-analysis-plugin",
+  "author": "ArtificialAnalysis",
+  "publishedAt": "2026-10-15T04:32:56.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Independent model benchmarks in your agent: the Artificial Analysis MCP server for Claude, ChatGPT, Cursor and Gemini CLI",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "benchmarks",
+      "cursor-plugin",
+      "gemini-cli-extension",
+      "mcp",
+      "mcp-server"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-10-15T04:33:11Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-15T07:59:14.448Z",
+  "statut": "nouveau"
+}

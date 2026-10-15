@@ -1,0 +1,28 @@
+{
+  "id": "983f3f84fa2c468d3236665ad0a9751a6388a1fa",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/thunderbid/socketlist-mcp",
+  "title": "thunderbid/socketlist-mcp",
+  "author": "thunderbid",
+  "publishedAt": "2026-10-15T04:39:51.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Free read-only remote MCP server for searching the Socketlist directory of MCP servers",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "remote-mcp"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-10-15T04:39:57Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-15T07:59:14.448Z",
+  "statut": "nouveau"
+}

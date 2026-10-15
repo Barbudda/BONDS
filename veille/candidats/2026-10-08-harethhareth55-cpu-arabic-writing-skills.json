@@ -1,0 +1,31 @@
+{
+  "id": "b62a28ee8e7346dab60e879f48f5af361151d2e8",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/harethhareth55-cpu/arabic-writing-skills",
+  "title": "harethhareth55-cpu/arabic-writing-skills",
+  "author": "harethhareth55-cpu",
+  "publishedAt": "2026-10-08T02:26:34.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "مهارات للمساعدات الذكية (Claude وغيره) لكتابة نص عربي فصيح سليم، ومراجعة النص الإنجليزي، وتنظيف النصوص من الرموز المخفية | Agent skills for natural Arabic and English writing and hidden-character cleanup",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "academic-writing",
+      "agent-skills",
+      "arabic",
+      "arabic-nlp",
+      "claude-skills",
+      "humanizer",
+      "unicode"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-08T02:28:01Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-08T07:00:03.720Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "7afb20618758d8ba7e6df64cb7d3d02dec887b08",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/roamproxy/roamproxy-mcp",
+  "title": "roamproxy/roamproxy-mcp",
+  "author": "roamproxy",
+  "publishedAt": "2026-10-10T00:25:09.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "MCP server for RoamProxy — let AI agents (Claude, Cursor, VS Code) fetch pages and get proxies through residential, datacenter & mobile IPs in 190+ countries.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "claude",
+      "cursor",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "playwright",
+      "proxy",
+      "residential-proxy",
+      "web-scraping"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-10T01:47:37Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-10T07:00:05.409Z",
+  "statut": "nouveau"
+}

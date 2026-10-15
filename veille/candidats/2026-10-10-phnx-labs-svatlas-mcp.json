@@ -1,0 +1,32 @@
+{
+  "id": "d977492d963ea37623db7c14b749f35844f03956",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/phnx-labs/svatlas-mcp",
+  "title": "phnx-labs/svatlas-mcp",
+  "author": "phnx-labs",
+  "publishedAt": "2026-10-10T03:50:03.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Silicon Valley Atlas plugin: manifests and skills for the hosted MCP server at https://svatlas.io/mcp (Claude Code, Codex, Cursor, Gemini CLI, Kiro, Cline)",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code-plugin",
+      "codex-plugin",
+      "cursor-plugin",
+      "gemini-cli-extension",
+      "kiro-power",
+      "mcp",
+      "mcp-server"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-10-10T06:48:41Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-10T07:00:05.409Z",
+  "statut": "nouveau"
+}

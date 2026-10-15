@@ -1,0 +1,26 @@
+{
+  "id": "5f163a9ea1fd55be142e010cf277191eedee95d2",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://celesto.ai/",
+  "title": "Celesto Cloud Computers (ai.celesto/mcp)",
+  "author": "ai.celesto",
+  "publishedAt": "2026-10-11T18:12:15.967Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Hosted MCP for Celesto cloud computers: create, exec, ports, start/stop/delete.",
+  "raw": {
+    "name": "ai.celesto/mcp",
+    "version": "1.0.1",
+    "repository": null,
+    "websiteUrl": "https://celesto.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-11T18:12:15.967422Z"
+  },
+  "collecteLe": "2026-10-12T07:00:05.610Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "be9447e6608ed273f35960df94c1a0b7fac21112",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://gitlab.com/projects/87208064",
+  "title": "bitHuman docs (ai.bithuman/docs)",
+  "author": "ai.bithuman",
+  "publishedAt": "2026-10-05T10:40:24.646Z",
+  "stars": 0,
+  "score": 2,
+  "description": "The bitHuman docs over MCP: two read-only tools, search and fetch; it needs no account and no key.",
+  "raw": {
+    "name": "ai.bithuman/docs",
+    "version": "1.0.1",
+    "repository": "https://gitlab.com/projects/87208064",
+    "websiteUrl": "https://docs.bithuman.ai/resources/agents#docs-mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-05T10:40:24.646271Z"
+  },
+  "collecteLe": "2026-10-07T07:00:10.279Z",
+  "statut": "nouveau"
+}

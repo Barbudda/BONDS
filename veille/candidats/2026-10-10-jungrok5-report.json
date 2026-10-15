@@ -1,0 +1,32 @@
+{
+  "id": "82dd6c88c1dfefd451aaa47a2b04342d1f3de75b",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/jungrok5/report",
+  "title": "jungrok5/report",
+  "author": "jungrok5",
+  "publishedAt": "2026-10-09T04:01:48.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "게임·서비스 장애를 공통 시간축, 원인·가설, 검증 근거로 설명하는 인터랙티브 RCA 보고서와 재사용 가능한 조사 스킬",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "game-server",
+      "incident-response",
+      "observability",
+      "postmortem",
+      "prometheus",
+      "react-flow",
+      "root-cause-analysis"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-10T04:04:26Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-10T07:00:05.409Z",
+  "statut": "nouveau"
+}

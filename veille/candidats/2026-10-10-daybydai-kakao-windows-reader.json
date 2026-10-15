@@ -1,0 +1,28 @@
+{
+  "id": "f23a560965970c962f85f2f8db1263fa97f9a6e4",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/DAYBYDAI/kakao-windows-reader",
+  "title": "DAYBYDAI/kakao-windows-reader",
+  "author": "DAYBYDAI",
+  "publishedAt": "2026-10-10T05:37:26.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "윈도우 카카오톡 PC 대화를 AI가 읽고 요약하게 해 주는 읽기 전용 Claude Code 스킬. 이 링크를 AI 코딩 도구에 주고 '세팅해 줘'라고 하면 AI가 설치합니다.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "claude-code",
+      "claude-skills",
+      "kakaotalk",
+      "windows"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-10T05:37:31Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-10T07:00:05.409Z",
+  "statut": "nouveau"
+}

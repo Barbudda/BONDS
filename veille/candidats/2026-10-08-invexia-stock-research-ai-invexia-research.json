@@ -1,0 +1,26 @@
+{
+  "id": "ed096ed31b1dbcd5ad99cdb755a3241ce6920ff7",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://invexia.ai/",
+  "title": "Invexia Stock Research (ai.invexia/research)",
+  "author": "ai.invexia",
+  "publishedAt": "2026-10-06T20:13:43.697Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Free US stock research: snapshots, Titan Score valuation scorecards, 37 screeners, daily lists.",
+  "raw": {
+    "name": "ai.invexia/research",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://invexia.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-06T20:13:43.697809Z"
+  },
+  "collecteLe": "2026-10-08T07:00:03.720Z",
+  "statut": "nouveau"
+}

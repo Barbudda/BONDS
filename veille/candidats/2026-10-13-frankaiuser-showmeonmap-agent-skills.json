@@ -1,0 +1,30 @@
+{
+  "id": "9db7164140174125ed0b80f504912e2920cef8d4",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/FrankAIUser/showmeonmap-agent-skills",
+  "title": "FrankAIUser/showmeonmap-agent-skills",
+  "author": "FrankAIUser",
+  "publishedAt": "2026-10-13T00:33:49.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent skills for making cited, data-driven maps with the ShowMeOnMap MCP server",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "cartography",
+      "claude-code-plugin",
+      "claude-skills",
+      "gis",
+      "maps",
+      "mcp"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-10-13T00:43:13Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-13T07:00:06.201Z",
+  "statut": "nouveau"
+}

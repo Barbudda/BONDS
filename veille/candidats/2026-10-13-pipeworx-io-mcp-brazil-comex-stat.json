@@ -1,0 +1,29 @@
+{
+  "id": "c88b4252b012881ed88a7d7e75c35931249c95e6",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/pipeworx-io/mcp-brazil-comex-stat",
+  "title": "pipeworx-io/mcp-brazil-comex-stat",
+  "author": "pipeworx-io",
+  "publishedAt": "2026-10-13T01:11:58.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Brazil Comex Stat MCP — Brazilian foreign trade statistics from MDIC",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "brazil-comex-stat",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "pipeworx"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-13T01:12:02Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-13T07:00:06.201Z",
+  "statut": "nouveau"
+}

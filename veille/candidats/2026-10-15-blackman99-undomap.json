@@ -1,0 +1,34 @@
+{
+  "id": "92571012ee3107745f421fff5cd49c21002489c5",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/Blackman99/undomap",
+  "title": "Blackman99/undomap",
+  "author": "Blackman99",
+  "publishedAt": "2026-10-15T03:57:36.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Which paths can your AI coding agent erase with no way back? One read-only command maps them as flood zones, ranked by bytes, with the cheapest fix. CLI + GitHub Action + MCP.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "backup",
+      "claude-code",
+      "cli",
+      "codex",
+      "cursor",
+      "data-loss",
+      "git",
+      "github-action",
+      "mcp-server"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-15T04:03:36Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-15T07:59:14.448Z",
+  "statut": "nouveau"
+}

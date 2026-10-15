@@ -1,0 +1,38 @@
+{
+  "id": "2c5f7f21852da2c52dfc482958979689becc818b",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/lippdev/lippstack",
+  "title": "lippdev/lippstack",
+  "author": "lippdev",
+  "publishedAt": "2026-10-11T00:34:15.000Z",
+  "stars": 1,
+  "score": 2,
+  "description": "My Claude Code stack: mods (agents panel, stage bar, done notifications, status line), product owner skills for Jira and Confluence, PM skills, design skills and curated plugins. One ./setup.sh.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "anthropic",
+      "claude",
+      "claude-code",
+      "claude-code-plugins",
+      "claude-skills",
+      "confluence",
+      "design-engineering",
+      "developer-tools",
+      "jira",
+      "plugin-marketplace",
+      "product-management",
+      "product-owner"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-11T00:40:57Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-11T07:00:09.089Z",
+  "statut": "nouveau"
+}

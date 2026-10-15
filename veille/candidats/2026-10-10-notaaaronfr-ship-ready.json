@@ -1,0 +1,40 @@
+{
+  "id": "ff8892ce1bf8d87837402effde861168fc257d4e",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/notaaaronfr/ship-ready",
+  "title": "notaaaronfr/ship-ready",
+  "author": "notaaaronfr",
+  "publishedAt": "2026-10-09T08:54:58.000Z",
+  "stars": 5,
+  "score": 6,
+  "description": "Make AI-written code production-ready, with proof. Agent skill for Claude Code, Codex, GitHub Copilot & Gemini CLI: locks behavior, finds bugs and security holes, fixes Big-O, adds property and mutation tests, and won't say \"done\" without evidence.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "ai-code-review",
+      "claude-code",
+      "claude-skills",
+      "code-quality",
+      "code-review",
+      "codex",
+      "gemini-cli",
+      "github-copilot",
+      "mutation-testing",
+      "owasp",
+      "property-based-testing",
+      "refactoring",
+      "security",
+      "testing"
+    ],
+    "language": "Shell",
+    "license": "MIT",
+    "pushed_at": "2026-10-09T15:38:25Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-10T07:00:05.409Z",
+  "statut": "nouveau"
+}

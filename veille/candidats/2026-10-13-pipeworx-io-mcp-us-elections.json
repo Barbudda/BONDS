@@ -1,0 +1,29 @@
+{
+  "id": "406b56bf115d90be33edb475c91e583e6016c0d9",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/pipeworx-io/mcp-us-elections",
+  "title": "pipeworx-io/mcp-us-elections",
+  "author": "pipeworx-io",
+  "publishedAt": "2026-10-13T06:03:05.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "us-elections -- U.S. election results by county and precinct (fleet #2952).",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "pipeworx",
+      "us-elections"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-13T06:03:08Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-13T07:00:06.201Z",
+  "statut": "nouveau"
+}

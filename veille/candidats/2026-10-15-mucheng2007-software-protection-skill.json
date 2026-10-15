@@ -1,0 +1,37 @@
+{
+  "id": "b5f2974f0b6c546b759ce1020e35cafff52d86ed",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/MuCheng2007/software-protection-skill",
+  "title": "MuCheng2007/software-protection-skill",
+  "author": "MuCheng2007",
+  "publishedAt": "2026-10-14T16:16:56.000Z",
+  "stars": 1,
+  "score": 5,
+  "description": "AI 写好了软件，授权怎么保护？从公开破解案例反推卡密、激活码、离线许可证与联网验证设计。Vendor-neutral Agent Skill for software licensing, license key validation, offline activation, device binding & anti-tampering reviews.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "anti-tampering",
+      "application-security",
+      "claude-skills",
+      "codex-skills",
+      "device-binding",
+      "license-key",
+      "license-management",
+      "offline-activation",
+      "reverse-engineering",
+      "software-licensing",
+      "software-protection"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-15T00:58:46Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-15T07:59:14.448Z",
+  "statut": "nouveau"
+}

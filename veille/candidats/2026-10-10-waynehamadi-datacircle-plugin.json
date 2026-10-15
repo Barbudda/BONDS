@@ -1,0 +1,36 @@
+{
+  "id": "a28ab9721d76f16f69eb417f0c553796c43236ee",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/waynehamadi/datacircle-plugin",
+  "title": "waynehamadi/datacircle-plugin",
+  "author": "waynehamadi",
+  "publishedAt": "2026-10-10T00:47:51.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Datacircle for Claude Code, Cursor and Gemini CLI. Datacircle is a data co-op. Query your favorite B2B data APIs through us. Same request, same price, no markup.",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "b2b-data",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-plugin",
+      "cursor",
+      "cursor-plugin",
+      "data-enrichment",
+      "gemini-cli",
+      "gemini-cli-extension",
+      "linkedin-api",
+      "mcp",
+      "mcp-server"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-10-10T04:58:00Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-10T07:00:05.409Z",
+  "statut": "nouveau"
+}

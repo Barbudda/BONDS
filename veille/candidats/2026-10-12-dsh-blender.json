@@ -1,0 +1,29 @@
+{
+  "id": "db3157299e5828a2630cf511fa56e2cef789fb1a",
+  "source": "npm",
+  "kind": "skill",
+  "url": "https://www.npmjs.com/package/dsh-blender",
+  "title": "dsh-blender",
+  "author": "lmaomaoz",
+  "publishedAt": "2026-10-12T03:44:59.924Z",
+  "stars": 0,
+  "score": 3,
+  "description": "DeepSeek Harness Blender production, reconstruction, validation, and export plugin",
+  "raw": {
+    "version": "0.2.3",
+    "repository": "https://github.com/CheshireJCat/blender",
+    "homepage": "https://github.com/CheshireJCat/blender#readme",
+    "license": "MIT",
+    "keywords": [
+      "deepseek-harness",
+      "dsh-plugin",
+      "blender",
+      "3d-modeling",
+      "agent-skill"
+    ],
+    "downloadsWeekly": 712,
+    "keyword": "agent-skill"
+  },
+  "collecteLe": "2026-10-12T07:00:05.610Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "f7935d9f97f8f744916fbb5d112b50c37ae54f87",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/lordfine/codex-claude-bridge",
+  "title": "lordfine/codex-claude-bridge",
+  "author": "lordfine",
+  "publishedAt": "2026-10-07T06:44:25.000Z",
+  "stars": 1,
+  "score": 2,
+  "description": "Codex 指挥 Claude Code 的本地 MCP 桥接器：原生托管、Orca 会话接入与新建、协作验收。",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "agent-orchestration",
+      "ccswitch",
+      "claude-code",
+      "codex",
+      "mcp",
+      "windows"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-07T06:50:15Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-07T07:00:10.279Z",
+  "statut": "nouveau"
+}

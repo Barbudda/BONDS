@@ -1,0 +1,26 @@
+{
+  "id": "175fe21aba4adfb5be41106be7af0917ef08a7ba",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://law.agentlookups.ai/",
+  "title": "GroundRules - US Law Text (ai.agentlookups/groundrules)",
+  "author": "ai.agentlookups",
+  "publishedAt": "2026-10-09T19:30:00.230Z",
+  "stars": 0,
+  "score": -1,
+  "description": "The original text of US federal and state law, with official sources; never a summary or advice.",
+  "raw": {
+    "name": "ai.agentlookups/groundrules",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://law.agentlookups.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-09T19:30:00.23043Z"
+  },
+  "collecteLe": "2026-10-10T07:00:05.409Z",
+  "statut": "nouveau"
+}

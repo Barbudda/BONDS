@@ -1,0 +1,31 @@
+{
+  "id": "1a71080ef6fae95cba009b6635e2840df03ea706",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/LGD-Eval/evaluation-evidence",
+  "title": "LGD-Eval/evaluation-evidence",
+  "author": "LGD-Eval",
+  "publishedAt": "2026-10-14T12:23:15.000Z",
+  "stars": 1,
+  "score": 2,
+  "description": "Evaluation Evidence, SHA-256 Hash Anchoring and Audit Trail | 评测存证与哈希溯源（证据链与时间戳）",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-governance",
+      "audit",
+      "autonomous-governance",
+      "evaluation",
+      "lgd",
+      "verifiable-ai"
+    ],
+    "language": "Python",
+    "license": "CC-BY-4.0",
+    "pushed_at": "2026-10-15T06:52:04Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-15T07:59:14.448Z",
+  "statut": "nouveau"
+}

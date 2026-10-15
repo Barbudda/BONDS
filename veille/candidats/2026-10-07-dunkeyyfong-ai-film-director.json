@@ -1,0 +1,40 @@
+{
+  "id": "52e35ed85bc447e2314a4882b495b2f7da14d9e8",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/dunkeyyfong/ai-film-director",
+  "title": "dunkeyyfong/ai-film-director",
+  "author": "dunkeyyfong",
+  "publishedAt": "2026-10-07T02:32:08.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent Skill that turns Claude (or any Agent Skills–compatible agent) into an AI film director: script → project bible → reference images → image QA with drift reports → model-specific video prompts for Veo/Flow, Seedance, Kling, Runway, Hailuo, Luma, Wan and Muse.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-filmmaking",
+      "ai-video",
+      "claude",
+      "claude-code",
+      "claude-skills",
+      "kling",
+      "nano-banana",
+      "prompt-engineering",
+      "runway",
+      "screenwriting",
+      "seedance",
+      "storyboard",
+      "text-to-video",
+      "veo",
+      "video-generation"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-10-07T02:32:15Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-07T07:00:10.279Z",
+  "statut": "nouveau"
+}

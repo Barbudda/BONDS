@@ -1,0 +1,30 @@
+{
+  "id": "d22692e6f2fa485a08677c44849ecd119d01afad",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/yotatameguchi-boop/agentscope",
+  "title": "yotatameguchi-boop/agentscope",
+  "author": "yotatameguchi-boop",
+  "publishedAt": "2026-10-13T04:02:16.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Static analyzer for the permission settings of AI coding agents (Claude Code / Cursor). Read-only, offline, never prints secrets.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "claude-code",
+      "cli",
+      "cursor",
+      "mcp",
+      "security",
+      "typescript"
+    ],
+    "language": "TypeScript",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-10-13T05:33:10Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-13T07:00:06.201Z",
+  "statut": "nouveau"
+}

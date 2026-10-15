@@ -1,0 +1,26 @@
+{
+  "id": "43de6ba558a836a7a1d2ebfde0aca34e451142f9",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://childanxiety.ai/",
+  "title": "Anxiety in Children (ai.childanxiety/library)",
+  "author": "ai.childanxiety",
+  "publishedAt": "2026-10-11T18:44:38.123Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Clinician-reviewed library on anxiety, OCD, and phobias in children ages 5–12.",
+  "raw": {
+    "name": "ai.childanxiety/library",
+    "version": "1.0.1",
+    "repository": null,
+    "websiteUrl": "https://childanxiety.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-11T18:44:38.123816Z"
+  },
+  "collecteLe": "2026-10-12T07:00:05.610Z",
+  "statut": "nouveau"
+}

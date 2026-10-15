@@ -1,0 +1,21 @@
+{
+  "id": "d2515d55003a64d0bf6dda6db55173741a4edb78",
+  "source": "hn",
+  "kind": "inconnu",
+  "url": "https://github.com/tlack/babytalk",
+  "title": "Show HN: Babytalk: Offline speech to text and text to speech on ESP32",
+  "author": "tlack",
+  "publishedAt": "2026-10-09T21:33:56.000Z",
+  "stars": 10,
+  "score": -2,
+  "description": "I have been playing with a lot of $20 devices with no keyboards or screens. I wanted to use speech to interact with them, but without it having to run through a cloud service or use a fixed command vocabulary. I worked with Claude to implement high performance 4bit int kernels for the ESP32S3 and P4",
+  "raw": {
+    "objectID": "50026819",
+    "hnUrl": "https://news.ycombinator.com/item?id=50026819",
+    "points": 10,
+    "num_comments": 5,
+    "query": "claude code"
+  },
+  "collecteLe": "2026-10-10T07:00:05.409Z",
+  "statut": "nouveau"
+}

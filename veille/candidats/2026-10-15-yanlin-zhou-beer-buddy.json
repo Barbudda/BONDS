@@ -1,0 +1,29 @@
+{
+  "id": "592947157a875c59bd455811f8312e093f1eb35c",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/yanlin-zhou/beer-buddy",
+  "title": "yanlin-zhou/beer-buddy",
+  "author": "yanlin-zhou",
+  "publishedAt": "2026-10-14T20:49:50.000Z",
+  "stars": 1,
+  "score": 2,
+  "description": "啤酒搭子：拍酒单，从几个理由挑；拍单款，听个小故事，顺手知道喝哪里有意思。",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "beer",
+      "claude-skills",
+      "codex-skills",
+      "storytelling"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-15T07:24:28Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-15T07:59:14.448Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "52ec92178b054318263bcac273eb7ed1bdb96174",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/hector-ae21/rup-flow",
+  "title": "hector-ae21/rup-flow",
+  "author": "hector-ae21",
+  "publishedAt": "2026-10-13T04:47:07.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Claude skill that moves a project between requirements, RUP documentation and code, with PlantUML diagrams and configurable paths",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "claude-code",
+      "claude-skills",
+      "code-generation",
+      "documentation",
+      "plantuml",
+      "reverse-engineering",
+      "rup",
+      "uml"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-13T06:39:51Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-13T07:00:06.201Z",
+  "statut": "nouveau"
+}

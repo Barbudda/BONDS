@@ -1,0 +1,44 @@
+{
+  "$comment": "Page de lancement avec liste d'attente, souvent multilingue : tout le design de vitrine-premium (dont il hérite) plus la conversion (CRO, formulaire à faible friction), la mesure de traction, l'i18n qui sonne natif et le peu de backend qu'exige un formulaire (Supabase, revue sécurité). Choisi avec --loadout=landing-conversion ; la détection le propose quand le projet a une route waitlist, un dossier de messages i18n ou next-intl.",
+  "id": "landing-conversion",
+  "nom": "Page de lancement et liste d'attente",
+  "description_fr": "Landing page qui doit convertir et mesurer : direction artistique et anti-IA de vitrine-premium, plus CRO, stratégie de formulaire, plan de mesure, internationalisation naturelle et un backend minimal pour la liste d'attente.",
+  "herite": "vitrine-premium",
+  "detect": {
+    "deps_any": ["next-intl", "@formatjs/intl", "resend", "@supabase/supabase-js"],
+    "files_any": ["messages", "src/messages", "locales", "src/app/[locale]", "app/[locale]", "src/app/waitlist", "app/waitlist"],
+    "kinds_any": [],
+    "priorite": 3
+  },
+  "skills": [
+    "cro",
+    "form-strategy",
+    "analytics-strategy",
+    "customer-research",
+    "launch",
+    "localize-naturally",
+    "supabase",
+    "supabase-postgres-best-practices",
+    "ecc-backend-patterns",
+    "ecc-security-review"
+  ],
+  "agents": [
+    "design-craft-expert",
+    "creative-director",
+    "motion-designer",
+    "interaction-designer",
+    "visual-qa"
+  ],
+  "mcp": [
+    "supabase"
+  ],
+  "design_md": true,
+  "template": "CLAUDE.landing-conversion.md",
+  "notes_fr": [
+    "Hérite de vitrine-premium, donc de tout le bloc design, anti-IA, SEO et performance : ce loadout n'ajoute que ce qui manque à une page de lancement.",
+    "threejs-engineer n'est pas dans les agents : sur une landing, l'effort visuel va à la démonstration du produit, pas à une scène 3D. Le demander explicitement si le concept l'exige.",
+    "Le MCP supabase attend SUPABASE_ACCESS_TOKEN et SUPABASE_PROJECT_REF dans l'environnement et démarre en lecture seule ; sans eux, retirer l'entrée de .mcp.json plutôt que d'y coller une valeur.",
+    "figma est hérité de vitrine-premium mais échoue sans FIGMA_API_KEY : le retirer du .mcp.json du projet tant que la clé n'existe pas.",
+    "Une page de lancement se juge sur un chiffre : le taux de visite vers inscription. Tout arbitrage de design qui le dégrade est un mauvais arbitrage."
+  ]
+}

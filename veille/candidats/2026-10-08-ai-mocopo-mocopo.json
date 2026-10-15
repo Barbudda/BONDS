@@ -1,0 +1,27 @@
+{
+  "id": "8b2d09a8352c860094e2414a64b3ab385d6a8be5",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/jyswee/mocopo",
+  "title": "ai.mocopo/mocopo",
+  "author": "ai.mocopo",
+  "publishedAt": "2026-10-07T22:44:25.270Z",
+  "stars": 0,
+  "score": 4,
+  "description": "One remote MCP connection: 39,500+ ranked MCP servers, agent delegation, hosted tool gateway.",
+  "raw": {
+    "name": "ai.mocopo/mocopo",
+    "version": "1.3.0",
+    "repository": "https://github.com/jyswee/mocopo",
+    "websiteUrl": "https://mocopo.ai",
+    "remotes": [
+      "streamable-http",
+      "sse"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-07T22:44:25.27092Z"
+  },
+  "collecteLe": "2026-10-08T07:00:03.720Z",
+  "statut": "nouveau"
+}

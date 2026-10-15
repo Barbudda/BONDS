@@ -1,0 +1,41 @@
+{
+  "id": "e2063ac44348dc5c3753face458a908b703413ad",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Buzburg/SwarmMojo",
+  "title": "Buzburg/SwarmMojo",
+  "author": "Buzburg",
+  "publishedAt": "2026-10-07T04:52:36.000Z",
+  "stars": 1,
+  "score": 5,
+  "description": "Full-fledged local-first AI agent harness combining ROMS (RAG, OKF, MCP, Skills), Decision AI, correction memory, and reviewable workflow preparation.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-harness",
+      "agent-memory",
+      "agent-skills",
+      "ai-agents",
+      "coding-agent",
+      "context-engineering",
+      "decision-ai",
+      "developer-tools",
+      "local-first",
+      "mcp",
+      "model-context-protocol",
+      "mojo",
+      "python",
+      "rag",
+      "roms",
+      "rwkv",
+      "sqlite-vec"
+    ],
+    "language": "Python",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-10-07T06:16:42Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-07T07:00:10.279Z",
+  "statut": "nouveau"
+}

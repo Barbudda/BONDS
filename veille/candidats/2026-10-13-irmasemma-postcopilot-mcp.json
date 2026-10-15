@@ -1,0 +1,31 @@
+{
+  "id": "276fd0a509c8ccca6b69a124b926876dbc405f5b",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/irmasemma/postcopilot-mcp",
+  "title": "irmasemma/postcopilot-mcp",
+  "author": "irmasemma",
+  "publishedAt": "2026-10-13T01:52:15.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Export any public Threads profile's followers, following and posts into Claude — no login, no OAuth, no API key. Hosted MCP server.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-tools",
+      "claude",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "threads",
+      "threads-scraper"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-10-13T01:54:33Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-13T07:00:06.201Z",
+  "statut": "nouveau"
+}

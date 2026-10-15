@@ -1,0 +1,27 @@
+{
+  "id": "d10252aa407444c51abc5afe494a2c659ea078ad",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/sens663/vatfind-mcp",
+  "title": "sens663/vatfind-mcp",
+  "author": "sens663",
+  "publishedAt": "2026-10-07T03:04:29.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Public connection guide and metadata for VATFind: VAT and EIN lookup, company identity matching with evidence, and company-record monitoring through an OAuth-secured remote MCP server.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "mcp",
+      "mcp-server",
+      "model-context-protocol"
+    ],
+    "language": null,
+    "license": "NOASSERTION",
+    "pushed_at": "2026-10-07T04:37:28Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-07T07:00:10.279Z",
+  "statut": "nouveau"
+}

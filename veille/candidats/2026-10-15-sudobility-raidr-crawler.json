@@ -1,0 +1,31 @@
+{
+  "id": "60bfc53e388fb71b034cea9b766444da402f955a",
+  "source": "npm",
+  "kind": "skill",
+  "url": "https://www.npmjs.com/package/@sudobility/raidr_crawler",
+  "title": "@sudobility/raidr_crawler",
+  "author": "johnqh",
+  "publishedAt": "2026-10-14T19:00:28.180Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Crawl a site headlessly into a raidr bundle, analyse its API traffic, and publish MCP manifests and skills",
+  "raw": {
+    "version": "0.1.17",
+    "repository": "https://github.com/johnqh/raidr_crawler",
+    "homepage": "https://github.com/johnqh/raidr_crawler#readme",
+    "license": "BUSL-1.1",
+    "keywords": [
+      "raidr",
+      "crawler",
+      "playwright",
+      "mcp",
+      "api-discovery",
+      "claude-code",
+      "agent-skill"
+    ],
+    "downloadsWeekly": 611,
+    "keyword": "agent-skill"
+  },
+  "collecteLe": "2026-10-15T07:59:14.448Z",
+  "statut": "nouveau"
+}

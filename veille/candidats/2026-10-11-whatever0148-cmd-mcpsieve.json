@@ -1,0 +1,29 @@
+{
+  "id": "a9ae863f7d58a8b7e8a35823f569659d306359a6",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/whatever0148-cmd/mcpsieve",
+  "title": "whatever0148-cmd/mcpsieve",
+  "author": "whatever0148-cmd",
+  "publishedAt": "2026-10-11T05:34:53.000Z",
+  "stars": 0,
+  "score": 1,
+  "description": "Zero-dependency local proxy for MCP servers that slashes tool schema bloat from ~40k to <350 tokens via BM25 indexing.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "claude-code",
+      "developer-tools",
+      "mcp",
+      "model-context-protocol",
+      "typescript"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-11T06:23:38Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-11T07:00:09.089Z",
+  "statut": "nouveau"
+}

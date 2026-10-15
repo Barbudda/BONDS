@@ -1,0 +1,26 @@
+{
+  "id": "b6505e2eb52f975b45447b12977b2f923fbc82eb",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/omelas-tech/brain",
+  "title": "Brain Memory (ai.brainmemory/brain)",
+  "author": "ai.brainmemory",
+  "publishedAt": "2026-10-13T08:34:42.612Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Persistent memory for AI agents: one brain shared across Claude, Cursor, Codex and more.",
+  "raw": {
+    "name": "ai.brainmemory/brain",
+    "version": "0.4.0",
+    "repository": "https://github.com/omelas-tech/brain",
+    "websiteUrl": "https://brainmemory.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-13T08:34:42.612339Z"
+  },
+  "collecteLe": "2026-10-15T07:59:14.448Z",
+  "statut": "nouveau"
+}

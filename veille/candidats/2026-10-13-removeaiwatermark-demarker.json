@@ -1,0 +1,29 @@
+{
+  "id": "57b6cc589e9721e1095cfcbfc6615fa553a5219d",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/removeaiwatermark/demarker",
+  "title": "removeaiwatermark/demarker",
+  "author": "removeaiwatermark",
+  "publishedAt": "2026-10-13T04:05:47.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Open-source CLI, MCP server, API client and agent skill for demarker.io",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-watermark",
+      "cli",
+      "mcp",
+      "model-context-protocol"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-13T04:10:45Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-13T07:00:06.201Z",
+  "statut": "nouveau"
+}

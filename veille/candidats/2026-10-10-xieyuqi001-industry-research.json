@@ -1,0 +1,30 @@
+{
+  "id": "bd8ad4535ffe5ac5938af59b5f6203620f1c6543",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Xieyuqi001/industry-research",
+  "title": "Xieyuqi001/industry-research",
+  "author": "Xieyuqi001",
+  "publishedAt": "2026-10-09T14:54:23.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Claude Code skills: 跨国行业研报生成 + Markdown 转单文件 HTML。Multi-country industry research reports with traceable citations, plus a self-contained HTML renderer.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "claude-code",
+      "claude-skills",
+      "equity-research",
+      "industry-research",
+      "markdown-to-html",
+      "report-generator"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-09T16:10:50Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-10T07:00:05.409Z",
+  "statut": "nouveau"
+}

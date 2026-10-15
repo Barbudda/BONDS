@@ -1,0 +1,34 @@
+{
+  "id": "6b3550d1ac682d89aa273f91ac8ae07e4aedd120",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/SajanMelcher/plumbline-mcp",
+  "title": "SajanMelcher/plumbline-mcp",
+  "author": "SajanMelcher",
+  "publishedAt": "2026-10-09T07:39:11.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Read-only MCP server for Sui DeepBook v3 market data (education only)",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "deepbook",
+      "defi",
+      "market-data",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "orderbook",
+      "sui",
+      "typescript"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-10T07:00:12Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-10T07:00:05.409Z",
+  "statut": "nouveau"
+}

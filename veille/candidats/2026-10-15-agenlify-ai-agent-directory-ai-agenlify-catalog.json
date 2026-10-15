@@ -1,0 +1,26 @@
+{
+  "id": "dd48eecd7fe745ae8652f319b523e6a2277bcf2c",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://agenlify.ai/developers/mcp",
+  "title": "Agenlify AI Agent Directory (ai.agenlify/catalog)",
+  "author": "ai.agenlify",
+  "publishedAt": "2026-10-13T16:09:56.551Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Find AI tools by task, with pricing context, setup steps, limitations and official sources.",
+  "raw": {
+    "name": "ai.agenlify/catalog",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://agenlify.ai/developers/mcp/",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-13T16:09:56.551448Z"
+  },
+  "collecteLe": "2026-10-15T07:59:14.448Z",
+  "statut": "nouveau"
+}

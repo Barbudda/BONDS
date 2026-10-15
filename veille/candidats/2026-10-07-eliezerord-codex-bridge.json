@@ -1,0 +1,29 @@
+{
+  "id": "8dda2c5938b4b66d31cd03779c7bc6c6c3f225ec",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/eliezerord/codex-bridge",
+  "title": "eliezerord/codex-bridge",
+  "author": "eliezerord",
+  "publishedAt": "2026-10-07T01:03:49.000Z",
+  "stars": 0,
+  "score": 1,
+  "description": "Chat with OpenAI Codex CLI inside Claude Code: native tool rows, diffs and questions; switch back to Claude anytime. Also asks OpenRouter models.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "claude-code",
+      "claude-code-plugin",
+      "codex",
+      "openai",
+      "openrouter"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-07T05:31:58Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-07T07:00:10.279Z",
+  "statut": "nouveau"
+}

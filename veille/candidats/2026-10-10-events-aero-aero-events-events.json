@@ -1,0 +1,26 @@
+{
+  "id": "ffce7f3804a5d5bb2c0eb420c90887f9b3cbd314",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://events.aero/",
+  "title": "Events.Aero (aero.events/events)",
+  "author": "aero.events",
+  "publishedAt": "2026-10-09T21:06:19.122Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Find aviation events: airshows, fly-ins, workshops and club meets. Public and read-only.",
+  "raw": {
+    "name": "aero.events/events",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://events.aero",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-09T21:06:19.122059Z"
+  },
+  "collecteLe": "2026-10-10T07:00:05.409Z",
+  "statut": "nouveau"
+}

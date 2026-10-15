@@ -1,0 +1,26 @@
+{
+  "id": "5303838a1e7fc79c2c50db1c2f88efb5ff2e01f3",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://food.agentlookups.ai/",
+  "title": "Spoon Scout - Food Contaminant Lookup (ai.agentlookups/spoon-scout)",
+  "author": "ai.agentlookups",
+  "publishedAt": "2026-10-09T19:30:00.936Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Lab results, FDA recalls and additive rules for US packaged foods, with sources; never a grade.",
+  "raw": {
+    "name": "ai.agentlookups/spoon-scout",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://food.agentlookups.ai/",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-09T19:30:00.936116Z"
+  },
+  "collecteLe": "2026-10-10T07:00:05.409Z",
+  "statut": "nouveau"
+}

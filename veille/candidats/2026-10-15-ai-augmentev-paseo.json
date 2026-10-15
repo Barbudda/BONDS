@@ -1,0 +1,26 @@
+{
+  "id": "5d77e660567cfbfa382e02d98a317a01aeaad6df",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://augmentev.com/",
+  "title": "ai.augmentev/paseo",
+  "author": "ai.augmentev",
+  "publishedAt": "2026-10-14T15:02:50.699Z",
+  "stars": 0,
+  "score": 2,
+  "description": "List AugmentEV's agents and run text generation on a hosted open model (Standard). API key required.",
+  "raw": {
+    "name": "ai.augmentev/paseo",
+    "version": "0.1.2",
+    "repository": null,
+    "websiteUrl": "https://augmentev.com",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-14T15:02:50.699613Z"
+  },
+  "collecteLe": "2026-10-15T07:59:14.448Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "673ba55614299a702c8857795f350789d3409c89",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/mahiepit/ChuotVan",
+  "title": "mahiepit/ChuotVan",
+  "author": "mahiepit",
+  "publishedAt": "2026-10-07T02:26:34.000Z",
+  "stars": 1,
+  "score": 5,
+  "description": "Chuốt văn tiếng Việt: agent skill + CLI biến văn AI, văn dịch máy thành tiếng Việt tự nhiên. Claude Code, Codex, Cursor, Gemini CLI.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-writing",
+      "claude-code",
+      "claude-skills",
+      "codex",
+      "cursor",
+      "humanizer",
+      "tieng-viet",
+      "vietnamese",
+      "writing-tools"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-07T03:25:12Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-07T07:00:10.279Z",
+  "statut": "nouveau"
+}

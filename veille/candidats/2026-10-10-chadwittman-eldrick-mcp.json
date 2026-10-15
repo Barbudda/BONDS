@@ -1,0 +1,29 @@
+{
+  "id": "1847e08aca6d984ececeabc97aea9e57b5836748",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/chadwittman/eldrick-mcp",
+  "title": "chadwittman/eldrick-mcp",
+  "author": "chadwittman",
+  "publishedAt": "2026-10-10T04:38:57.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "ELDRICK: hosted golf club fitting MCP server (remote, Streamable HTTP, OAuth). Listing, connection steps and registry metadata.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "golf",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "remote-mcp"
+    ],
+    "language": null,
+    "license": "CC-BY-4.0",
+    "pushed_at": "2026-10-10T04:39:01Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-10T07:00:05.409Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "0b591803fb3f0561d7d614dbab8f5544e31e3025",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://www.claritytrack.ai/connect",
+  "title": "ClarityTrack (ai.claritytrack/claritytrack)",
+  "author": "ai.claritytrack",
+  "publishedAt": "2026-10-13T06:17:35.147Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Ask your AI about your own accounts, debts, budgets and goals. OAuth sign-in, read-only by default.",
+  "raw": {
+    "name": "ai.claritytrack/claritytrack",
+    "version": "1.5.0",
+    "repository": null,
+    "websiteUrl": "https://www.claritytrack.ai/connect",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-13T06:17:35.147708Z"
+  },
+  "collecteLe": "2026-10-13T07:00:06.201Z",
+  "statut": "nouveau"
+}

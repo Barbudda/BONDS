@@ -1,0 +1,20 @@
+{
+  "id": "c7ca45f1624daaaaa74d5cf6efa454275dbc16e6",
+  "source": "atom-feeds",
+  "kind": "cli",
+  "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.294",
+  "title": "anthropics/claude-code — Claude Code v2.1.294",
+  "author": null,
+  "publishedAt": "2026-10-08T05:03:36.000Z",
+  "stars": 0,
+  "score": 8,
+  "description": "• Fixed prompt and agent hooks written as instructions (such as \"Block commands that...\") allowing what they should block • Improved how prompt hooks on Stop and SubagentStop written as instructions (such as \"Carry on if the build is broken\") are judged, so Claude is less likely to stop early",
+  "raw": {
+    "repo": "anthropics/claude-code",
+    "feed": "changelog",
+    "feedUrl": "https://raw.githubusercontent.com/anthropics/claude-code/main/feed.xml",
+    "entryId": "https://github.com/anthropics/claude-code/releases/tag/v2.1.294"
+  },
+  "collecteLe": "2026-10-08T07:00:03.720Z",
+  "statut": "nouveau"
+}

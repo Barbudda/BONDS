@@ -1,0 +1,21 @@
+{
+  "id": "b2344a9eb82398b434efa5400048ffe521ce3937",
+  "source": "hn",
+  "kind": "inconnu",
+  "url": "https://github.com/abird-ai/agentc",
+  "title": "Show HN: agentc: <1mb static/no-libc, minimal, embeddable agent with Rust/C API",
+  "author": "logxroot",
+  "publishedAt": "2026-10-08T01:53:34.000Z",
+  "stars": 3,
+  "score": 3,
+  "description": "Sharing an agent that I built since most of the agents that's nice to work with, take hefty deps like node or is provider dependent. It's heavily inspired by the wonderful pi agent - and builds on it as something that you can run on tiny hardware or embed easily in your own binaries without needing",
+  "raw": {
+    "objectID": "50001109",
+    "hnUrl": "https://news.ycombinator.com/item?id=50001109",
+    "points": 3,
+    "num_comments": 0,
+    "query": "agent skills"
+  },
+  "collecteLe": "2026-10-08T07:00:03.720Z",
+  "statut": "nouveau"
+}

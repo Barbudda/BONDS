@@ -1,0 +1,29 @@
+{
+  "id": "9c1be6750823ce918228ebe263e8cc50e696490c",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/cnkang/qdrant-memory-mcp",
+  "title": "cnkang/qdrant-memory-mcp",
+  "author": "cnkang",
+  "publishedAt": "2026-10-13T04:05:21.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Metadata-only PyPI and MCP Registry distribution for the Qdrant Memory Runtime",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "mcp",
+      "mcp-server",
+      "memory",
+      "python",
+      "qdrant"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-13T06:31:36Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-13T07:00:06.201Z",
+  "statut": "nouveau"
+}

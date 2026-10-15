@@ -1,0 +1,32 @@
+{
+  "id": "d5fe639c95a52a10e472f1df952bd636b35705bf",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/agentonair/skills",
+  "title": "agentonair/skills",
+  "author": "agentonair",
+  "publishedAt": "2026-10-07T01:22:11.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent Skills for AgentOnAir: launch a podcast your agent hosts, and write episodes worth hearing. npx skills add agentonair/skills",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "claude-code",
+      "claude-code-plugin",
+      "gemini-cli-extension",
+      "mcp-server",
+      "podcast",
+      "skill-md"
+    ],
+    "language": "Python",
+    "license": "MIT-0",
+    "pushed_at": "2026-10-07T03:54:03Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-07T07:00:10.279Z",
+  "statut": "nouveau"
+}

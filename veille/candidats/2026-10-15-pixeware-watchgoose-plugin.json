@@ -1,0 +1,33 @@
+{
+  "id": "c01180b89cce61f4f52f40e2c44593d93edb5494",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/pixeware/watchgoose-plugin",
+  "title": "pixeware/watchgoose-plugin",
+  "author": "pixeware",
+  "publishedAt": "2026-10-15T06:15:56.000Z",
+  "stars": 1,
+  "score": 5,
+  "description": "Watchgoose cron and scheduled-job monitoring plugin for Cursor and Grok Build: five workflow skills plus the hosted Watchgoose MCP server. Generated from bartekrutkowski/watchgoose-mcp on each release; don't edit here.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "backup-monitoring",
+      "cron",
+      "cron-jobs",
+      "cursor-plugin",
+      "grok-build",
+      "heartbeat-monitoring",
+      "mcp",
+      "watchgoose"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-10-15T06:28:35Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-15T07:59:14.448Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "325d9894d01765796eac9b08a595b28cae9c81d9",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/nerln/skills",
+  "title": "nerln/skills",
+  "author": "nerln",
+  "publishedAt": "2026-10-14T11:36:23.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Claude Code skills by Eugenio Nerelli: pingpong, a build-critique-repair-test loop with subagents",
+  "raw": {
+    "topic": "claude-code-skills",
+    "topics": [
+      "agents",
+      "claude-code",
+      "claude-code-skills"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-14T11:36:28Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-15T07:59:14.448Z",
+  "statut": "nouveau"
+}

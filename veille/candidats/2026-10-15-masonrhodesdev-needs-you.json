@@ -1,0 +1,27 @@
+{
+  "id": "92f6c1b48e40e64107a22b0f6b6abc0f84bc8278",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/MasonRhodesDev/needs-you",
+  "title": "MasonRhodesDev/needs-you",
+  "author": "MasonRhodesDev",
+  "publishedAt": "2026-10-14T21:54:00.000Z",
+  "stars": 1,
+  "score": 4,
+  "description": "Claude Code plugin: every reply ends with a typed \"What I need from you\" list, and a band above the prompt turns it into number keys. Answers go back to Claude as one message.",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "claude-code",
+      "claude-code-plugin",
+      "claude-plugin"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-14T23:32:42Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-15T07:59:14.448Z",
+  "statut": "nouveau"
+}

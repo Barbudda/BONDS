@@ -1,0 +1,34 @@
+{
+  "id": "e5f598f723f1852923ce6e85f58cded9e771d777",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/x7zachary/story-to-video",
+  "title": "x7zachary/story-to-video",
+  "author": "x7zachary",
+  "publishedAt": "2026-10-09T16:11:34.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Claude Code 插件：把故事或歌曲在本地做成视频，每步先讨论再生成 | A Claude Code plugin that turns a story or a song into a video locally (ComfyUI, Wan2.2, Remotion)",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "ai-video",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-skills",
+      "comfyui",
+      "image-to-video",
+      "local-ai",
+      "music-video",
+      "remotion",
+      "wan2-2"
+    ],
+    "language": "Python",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-10-09T16:25:48Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-10T07:00:05.409Z",
+  "statut": "nouveau"
+}

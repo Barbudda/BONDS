@@ -1,0 +1,35 @@
+{
+  "id": "0551db52d720398a58cf9cc4d2d9d5f3955b8dc1",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/ikooky/velric-agent",
+  "title": "ikooky/velric-agent",
+  "author": "ikooky",
+  "publishedAt": "2026-10-13T02:07:37.000Z",
+  "stars": 1,
+  "score": 4,
+  "description": "Agent 自主渗透测试工具: SPA/MPA 接口枚举、运行时流量捕获、权限树还原、参数矩阵合并。",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "api-discovery",
+      "cli",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "pentest",
+      "playwright",
+      "recon",
+      "security",
+      "typescript"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-13T05:27:11Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-13T07:00:06.201Z",
+  "statut": "nouveau"
+}

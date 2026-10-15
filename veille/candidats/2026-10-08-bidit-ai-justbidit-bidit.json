@@ -1,0 +1,26 @@
+{
+  "id": "8bae0ea3a95a804ba9f7581569e1369d825157bc",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://justbidit.ai/",
+  "title": "Bidit (ai.justbidit/bidit)",
+  "author": "ai.justbidit",
+  "publishedAt": "2026-10-06T21:49:15.719Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Get private offers from local businesses in Canada for a job you describe, then choose on Bidit.",
+  "raw": {
+    "name": "ai.justbidit/bidit",
+    "version": "0.1.0",
+    "repository": null,
+    "websiteUrl": "https://justbidit.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-06T21:49:15.719042Z"
+  },
+  "collecteLe": "2026-10-08T07:00:03.720Z",
+  "statut": "nouveau"
+}

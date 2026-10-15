@@ -1,0 +1,40 @@
+{
+  "id": "4d02bece739f9701e029b6f356efa03003818fc0",
+  "source": "npm",
+  "kind": "skill",
+  "url": "https://www.npmjs.com/package/stop-ai-slop",
+  "title": "stop-ai-slop",
+  "author": "GitHub Actions",
+  "publishedAt": "2026-10-10T12:02:37.526Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Zero-dependency linter that blocks AI-generated comment slop. Enforces a one-line, why-only comment policy via pre-commit hook, IDE plugin and CI.",
+  "raw": {
+    "version": "0.15.0",
+    "repository": "https://github.com/WhiteBite/stop-ai-slop",
+    "homepage": "https://github.com/WhiteBite/stop-ai-slop#readme",
+    "license": "MIT",
+    "keywords": [
+      "linter",
+      "ai-slop",
+      "comment-policy",
+      "code-comments",
+      "code-quality",
+      "pre-commit",
+      "git-hooks",
+      "static-analysis",
+      "ai-code",
+      "opencode",
+      "claude-code",
+      "cursor",
+      "mcp",
+      "mcp-server",
+      "code-review",
+      "agent-skill"
+    ],
+    "downloadsWeekly": 805,
+    "keyword": "agent-skill"
+  },
+  "collecteLe": "2026-10-11T07:00:09.089Z",
+  "statut": "nouveau"
+}

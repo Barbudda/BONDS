@@ -1,0 +1,36 @@
+{
+  "id": "5e5f308f9258ab1e7635d007bcb8a0a937abd42e",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/nakisisageorge/omni-tools-enhanced",
+  "title": "nakisisageorge/omni-tools-enhanced",
+  "author": "nakisisageorge",
+  "publishedAt": "2026-10-15T06:12:33.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Enhanced and independently developed edition of iib0011/omni-tools: fixes the search user-type filter bug (#227), adds Unit Converter + Data Transfer Time tools, and ships a zero-dependency MCP server exposing the tool logic to AI agents (Claude Desktop / Cursor).",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "developer-tools",
+      "mcp",
+      "mcp-server",
+      "privacy",
+      "react",
+      "self-hosted",
+      "tools",
+      "typescript",
+      "uganda",
+      "unit-converter",
+      "webapp"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-15T06:12:52Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-15T07:59:14.448Z",
+  "statut": "nouveau"
+}

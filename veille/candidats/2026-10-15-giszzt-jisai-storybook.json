@@ -1,0 +1,30 @@
+{
+  "id": "63078b2fa0dfdc5d5120767aa46d2bd4f22c2cba",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/giszzt/jisai-storybook",
+  "title": "giszzt/jisai-storybook",
+  "author": "giszzt",
+  "publishedAt": "2026-10-15T07:53:18.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "把一个故事做成一本完整绘本的 Agent Skill：逐页成图、整本 PDF 与翻页网页，网页确认点与角色锚控制一致性",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-illustration",
+      "claude-code",
+      "codex",
+      "picture-book",
+      "storybook"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-15T07:53:36Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-15T07:59:14.448Z",
+  "statut": "nouveau"
+}

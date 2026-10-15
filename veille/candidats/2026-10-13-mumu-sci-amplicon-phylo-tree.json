@@ -1,0 +1,40 @@
+{
+  "id": "9b7f43b081378400112b604d75581dfa21d8a1b9",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/mumu-sci/amplicon-phylo-tree",
+  "title": "mumu-sci/amplicon-phylo-tree",
+  "author": "mumu-sci",
+  "publishedAt": "2026-10-13T04:31:46.000Z",
+  "stars": 1,
+  "score": 4,
+  "description": "Agent skill: build defensible, publishable phylogenetic trees from amplicon data (16S rRNA, 18S, ITS, nifH/amoA/COI) - per-study parameters, gates with exit codes, regression tests.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "16s",
+      "16s-rrna",
+      "16s-rrna-sequencing",
+      "agent-skill",
+      "agent-skills",
+      "amplicon",
+      "amplicon-sequencing",
+      "bioinformatics",
+      "iqtree",
+      "its",
+      "its-sequences",
+      "mafft",
+      "microbial-ecology",
+      "phylogenetic-tree",
+      "phylogenetics",
+      "rrna"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-13T05:58:49Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-13T07:00:06.201Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "af64299f6dd58a7a422878c2a9775daa63520767",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/pcailug/github-convention",
+  "title": "pcailug/github-convention",
+  "author": "pcailug",
+  "publishedAt": "2026-10-14T10:56:17.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "GitHub 作業規範：建 repo、建 Claude Code plugin repo 並自動上架到 org 的 marketplace。含擁有者判斷、命名、撞名（含改名 redirect）、visibility、push 前的祕密與個資掃描、已外流時如何清歷史，以及實測過的 GitHub／Pages／marketplace 細節。",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "claude-code",
+      "claude-plugin",
+      "convention",
+      "github"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-10-14T10:58:16Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-15T07:59:14.448Z",
+  "statut": "nouveau"
+}

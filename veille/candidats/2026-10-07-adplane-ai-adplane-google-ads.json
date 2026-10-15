@@ -1,0 +1,26 @@
+{
+  "id": "07a25861d7f1bf0f0645c18b09f91fab5c2adf80",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://adplane.ai/",
+  "title": "adplane (ai.adplane/google-ads)",
+  "author": "ai.adplane",
+  "publishedAt": "2026-10-07T02:05:07.341Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Google, Meta and Microsoft Ads in Claude or ChatGPT: reports and changes. New items start paused.",
+  "raw": {
+    "name": "ai.adplane/google-ads",
+    "version": "1.30.0",
+    "repository": null,
+    "websiteUrl": "https://adplane.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-07T02:05:07.341918Z"
+  },
+  "collecteLe": "2026-10-07T07:00:10.279Z",
+  "statut": "nouveau"
+}

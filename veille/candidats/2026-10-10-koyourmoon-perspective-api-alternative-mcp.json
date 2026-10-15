@@ -1,0 +1,31 @@
+{
+  "id": "61ba9d6f52eba6d2a467f5f62402b260ee937991",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/koyourmoon/perspective-api-alternative-mcp",
+  "title": "koyourmoon/perspective-api-alternative-mcp",
+  "author": "koyourmoon",
+  "publishedAt": "2026-10-10T03:00:08.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Remote MCP server: toxicity scores (0-1) for text before an AI agent posts it. Google Perspective API compatible. No LLM.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-guardrails",
+      "apify",
+      "content-moderation",
+      "mcp",
+      "mcp-server",
+      "perspective-api",
+      "toxicity"
+    ],
+    "language": null,
+    "license": null,
+    "pushed_at": "2026-10-10T03:03:02Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-10T07:00:05.409Z",
+  "statut": "nouveau"
+}

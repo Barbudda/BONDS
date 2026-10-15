@@ -1,0 +1,29 @@
+{
+  "id": "c8a39fa351d6b454e657537dcb3a15ad1a4030ec",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Gleaming0427/monument",
+  "title": "Gleaming0427/monument",
+  "author": "Gleaming0427",
+  "publishedAt": "2026-10-15T06:30:05.000Z",
+  "stars": 1,
+  "score": 4,
+  "description": "A skill for Claude Code, Codex and OpenCode: name a building, and it is built stone by stone on its real plan, with every phase dated and sourced.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "architecture",
+      "claude-code",
+      "monuments",
+      "threejs"
+    ],
+    "language": "JavaScript",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-10-15T07:22:20Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-15T07:59:14.448Z",
+  "statut": "nouveau"
+}

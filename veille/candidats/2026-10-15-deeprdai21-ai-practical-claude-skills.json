@@ -1,0 +1,30 @@
+{
+  "id": "937f53140ccb5f9af2a790ffb8ef6274b9c82d98",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/deeprdai21-ai/practical-claude-skills",
+  "title": "deeprdai21-ai/practical-claude-skills",
+  "author": "deeprdai21-ai",
+  "publishedAt": "2026-10-14T04:46:17.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Free Claude skills: reorder list from stock exports, and a claim-by-claim fact-checker. The scripts do the maths.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "claude",
+      "claude-skills",
+      "fact-checking",
+      "inventory",
+      "tally"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-15T05:16:45Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-15T07:59:14.448Z",
+  "statut": "nouveau"
+}

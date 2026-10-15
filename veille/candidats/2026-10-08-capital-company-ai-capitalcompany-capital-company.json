@@ -1,0 +1,26 @@
+{
+  "id": "0bbe1fb465f7c04b86c31f8191679e2890475d5a",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://capitalcompany.ai/assistants",
+  "title": "Capital Company (ai.capitalcompany/capital-company)",
+  "author": "ai.capitalcompany",
+  "publishedAt": "2026-10-06T02:42:09.606Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Launch SPVs and funds, invite investors and send capital calls through Capital Company.",
+  "raw": {
+    "name": "ai.capitalcompany/capital-company",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://capitalcompany.ai/assistants",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-06T02:42:09.60657Z"
+  },
+  "collecteLe": "2026-10-08T07:00:03.720Z",
+  "statut": "nouveau"
+}

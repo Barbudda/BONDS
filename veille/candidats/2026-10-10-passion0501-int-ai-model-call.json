@@ -1,0 +1,33 @@
+{
+  "id": "1497f5d06a4d322b2976ba757ded1959f8b375cb",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/passion0501/int-ai-model-call",
+  "title": "passion0501/int-ai-model-call",
+  "author": "passion0501",
+  "publishedAt": "2026-10-10T01:08:45.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "INT-AI 模型调用：将图片、视频、语音等模型接入 Codex、Cursor 等 MCP IDE；开源外层适配器与 Skill，支持 V5 凭据桥。",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-tools",
+      "codex",
+      "cursor",
+      "image-generation",
+      "int-ai",
+      "mcp",
+      "model-api",
+      "video-generation"
+    ],
+    "language": "JavaScript",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-10-10T04:25:11Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-10T07:00:05.409Z",
+  "statut": "nouveau"
+}

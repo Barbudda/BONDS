@@ -1,0 +1,31 @@
+{
+  "id": "40f4a05b520cfe5217ca75cbb72db5328b738b09",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/RegAffairsAI/claude-plugin",
+  "title": "RegAffairsAI/claude-plugin",
+  "author": "RegAffairsAI",
+  "publishedAt": "2026-10-09T18:41:16.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "RegAffairs AI plugin for Claude: cited regulatory answers (MCP connector + five regulatory affairs skills)",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "claude",
+      "claude-plugin",
+      "compliance",
+      "mcp",
+      "reach",
+      "regulatory-affairs",
+      "sds"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-10-09T18:51:38Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-10T07:00:05.409Z",
+  "statut": "nouveau"
+}

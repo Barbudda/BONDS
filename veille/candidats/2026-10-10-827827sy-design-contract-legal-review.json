@@ -1,0 +1,29 @@
+{
+  "id": "180b25962618d5b7086524b286dc1f9ce3076a7d",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/827827sy-design/contract-legal-review",
+  "title": "827827sy-design/contract-legal-review",
+  "author": "827827sy-design",
+  "publishedAt": "2026-10-10T05:58:12.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "中国合同法律风险审查 Agent Skill：本地解析、三部法律索引、引用校验与离线交互式 HTML 报告",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agent",
+      "chinese-law",
+      "contract-review",
+      "legal-tech"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-10T05:58:20Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-10T07:00:05.409Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "971c65e71cfe9905263806a56c85456e061136dc",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/candacelabs/lean-on-me",
+  "title": "candacelabs/lean-on-me",
+  "author": "candacelabs",
+  "publishedAt": "2026-10-13T04:59:26.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Claude Code skills, declared once in Lean and generated, never hand-edited.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "claude-code-plugin",
+      "lean4"
+    ],
+    "language": "Lean",
+    "license": null,
+    "pushed_at": "2026-10-13T05:37:35Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-13T07:00:06.201Z",
+  "statut": "nouveau"
+}

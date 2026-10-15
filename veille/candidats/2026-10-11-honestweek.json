@@ -1,0 +1,34 @@
+{
+  "id": "008e50feba8327f7e84d7cf3008beed17275ad53",
+  "source": "npm",
+  "kind": "skill",
+  "url": "https://www.npmjs.com/package/honestweek",
+  "title": "honestweek",
+  "author": "bryceewatson",
+  "publishedAt": "2026-10-11T03:39:54.106Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Find, replay and check your Claude Code and Codex sessions on your own machine, and turn a week of them into an honest, git-checked summary.",
+  "raw": {
+    "version": "0.4.0",
+    "repository": "https://github.com/BryceEWatson/honestweek",
+    "homepage": "https://github.com/BryceEWatson/honestweek#readme",
+    "license": "MIT",
+    "keywords": [
+      "claude-code",
+      "codex",
+      "claude-skill",
+      "session-replay",
+      "weekly-summary",
+      "git",
+      "privacy",
+      "local-first",
+      "ai-agents",
+      "developer-tools"
+    ],
+    "downloadsWeekly": 471,
+    "keyword": "claude-skill"
+  },
+  "collecteLe": "2026-10-11T07:00:09.089Z",
+  "statut": "nouveau"
+}

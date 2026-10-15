@@ -1,0 +1,32 @@
+{
+  "id": "bb2cc4ffefe18d77a85794c44201dae6964c2038",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/federbenjamin/feder-skills",
+  "title": "federbenjamin/feder-skills",
+  "author": "federbenjamin",
+  "publishedAt": "2026-10-07T06:30:49.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Six Claude Code skills that shape how Claude reasons and explains.",
+  "raw": {
+    "topic": "claude-code-skills",
+    "topics": [
+      "agent-skills",
+      "claude",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-code-skills",
+      "developer-tools",
+      "reasoning",
+      "skills"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-10-07T06:40:19Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-07T07:00:10.279Z",
+  "statut": "nouveau"
+}

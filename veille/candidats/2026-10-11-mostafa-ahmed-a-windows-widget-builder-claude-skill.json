@@ -1,0 +1,33 @@
+{
+  "id": "c987d9745de8122b3419b2fc714274c03219edb8",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Mostafa-Ahmed-A/windows-widget-builder-claude-skill",
+  "title": "Mostafa-Ahmed-A/windows-widget-builder-claude-skill",
+  "author": "Mostafa-Ahmed-A",
+  "publishedAt": "2026-10-11T06:13:03.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Claude skill and toolkit for building open-source Windows 11 widgets (lock screen and Widgets board): scaffolds a tested C# provider + PowerShell project, builds a signed self-contained MSIX, validates it, and prepares CI and releases.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "claude-skill",
+      "lock-screen",
+      "msix",
+      "powershell",
+      "widget-provider",
+      "windows-11",
+      "windows-widgets"
+    ],
+    "language": "PowerShell",
+    "license": "MIT",
+    "pushed_at": "2026-10-11T06:15:14Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-11T07:00:09.089Z",
+  "statut": "nouveau"
+}

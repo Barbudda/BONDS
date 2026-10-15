@@ -1,0 +1,32 @@
+{
+  "id": "5129e6a0d5a4bea0c08a8df1bbd5b9d60fdd336c",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/tracy-e/grok-bot-herdr-plugin",
+  "title": "tracy-e/grok-bot-herdr-plugin",
+  "author": "tracy-e",
+  "publishedAt": "2026-10-13T06:28:32.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Bridge between Grok Bot and coding agents in herdr: drop task files, auto-start agents (Cursor, Claude Code, Grok Build, pi…) in herdr tabs, and get results back via webhook.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "ai-agents",
+      "bash",
+      "claude-code",
+      "coding-agents",
+      "cursor",
+      "grok-bot",
+      "herdr",
+      "webhook"
+    ],
+    "language": "Shell",
+    "license": "MIT",
+    "pushed_at": "2026-10-13T06:33:28Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-13T07:00:06.201Z",
+  "statut": "nouveau"
+}

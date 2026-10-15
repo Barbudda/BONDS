@@ -1,0 +1,30 @@
+{
+  "id": "908b16e31d846a97c8c2107d6df1a0318ed96bed",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/smokecat/marginalia",
+  "title": "smokecat/marginalia",
+  "author": "smokecat",
+  "publishedAt": "2026-10-13T04:15:25.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "给 coding agent 的零痕迹私有工作区：跨会话、跨工具（Claude Code / Codex / Gemini CLI）接续任务与共享项目经验",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "claude-code",
+      "codex",
+      "coding-agents",
+      "gemini-cli"
+    ],
+    "language": "Shell",
+    "license": "MIT",
+    "pushed_at": "2026-10-13T04:24:12Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-13T07:00:06.201Z",
+  "statut": "nouveau"
+}

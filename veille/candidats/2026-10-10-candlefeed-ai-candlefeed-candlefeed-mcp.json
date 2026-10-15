@@ -1,0 +1,29 @@
+{
+  "id": "5bf61cca5f9abc8bf3bcbc7e5df799b841772ba0",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://candlefeed.ai/docs/order-book",
+  "title": "CandleFeed (ai.candlefeed/candlefeed-mcp)",
+  "author": "ai.candlefeed",
+  "publishedAt": "2026-10-10T06:35:25.064Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Rebuild Binance USD-M order book days for spread and depth; candles, funding, OI and liquidations",
+  "raw": {
+    "name": "ai.candlefeed/candlefeed-mcp",
+    "version": "0.1.3",
+    "repository": null,
+    "websiteUrl": "https://candlefeed.ai/docs/order-book",
+    "remotes": [],
+    "packages": [
+      {
+        "registryType": "pypi",
+        "identifier": "candlefeed-mcp"
+      }
+    ],
+    "status": "active",
+    "updatedAt": "2026-10-10T06:35:25.064539Z"
+  },
+  "collecteLe": "2026-10-10T07:00:05.409Z",
+  "statut": "nouveau"
+}

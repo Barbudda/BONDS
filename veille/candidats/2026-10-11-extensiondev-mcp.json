@@ -1,0 +1,42 @@
+{
+  "id": "580ffb49fcde534feeb805c3e772cb0d83ffd8e9",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/extensiondev/mcp",
+  "title": "extensiondev/mcp",
+  "author": "extensiondev",
+  "publishedAt": "2026-10-11T01:44:04.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "MCP server that lets AI agents build, run, inspect, and publish browser extensions. 30 tools for scaffolding, live DOM inspection, log streaming, and store-ready builds across Chrome, Edge, Firefox, Safari, and every Chromium- or Gecko-based browser.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "agents",
+      "ai-agent",
+      "browser-extension",
+      "chrome-extension",
+      "claude",
+      "claude-code",
+      "claude-desktop",
+      "cross-browser",
+      "cursor",
+      "developer-tools",
+      "edge-extension",
+      "firefox-addon",
+      "manifest-v3",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "safari-web-extension",
+      "webextension"
+    ],
+    "language": "TypeScript",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-10-11T03:46:05Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-11T07:00:09.089Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "14d56226310007ce1194ed60ecbb2ef2abf404b1",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/yihexiang/rulai-distill",
+  "title": "yihexiang/rulai-distill",
+  "author": "yihexiang",
+  "publishedAt": "2026-10-07T06:15:27.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "蒸馏工厂：把书籍/长视频/播客/访谈/人物素材蒸馏成可执行、可验证、可追溯的 Agent Skills。contract-first + FIDELITY 双 Agent 出厂质检。",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "contract-first",
+      "fidelity",
+      "knowledge-extraction",
+      "mit",
+      "pipeline",
+      "python",
+      "skill-distillation"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-07T06:33:30Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-07T07:00:10.279Z",
+  "statut": "nouveau"
+}

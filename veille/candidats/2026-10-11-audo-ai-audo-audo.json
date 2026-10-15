@@ -1,0 +1,26 @@
+{
+  "id": "56b230567bbc45564b0e920aadadfa545a4c5ba4",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/audo-ai/audo-mcp",
+  "title": "Audo (ai.audo/audo)",
+  "author": "ai.audo",
+  "publishedAt": "2026-10-10T08:13:37.795Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Audio and video tools for your AI assistant: remove noise, enhance voices, transcribe, and more.",
+  "raw": {
+    "name": "ai.audo/audo",
+    "version": "1.0.0",
+    "repository": "https://github.com/audo-ai/audo-mcp",
+    "websiteUrl": "https://audo.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-10T08:13:37.795767Z"
+  },
+  "collecteLe": "2026-10-11T07:00:09.089Z",
+  "statut": "nouveau"
+}

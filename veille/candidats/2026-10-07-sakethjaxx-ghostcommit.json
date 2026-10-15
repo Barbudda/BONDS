@@ -1,0 +1,31 @@
+{
+  "id": "1060b949edc434d49e5a133aa3824a490d9175ec",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/sakethjaxx/GhostCommit",
+  "title": "sakethjaxx/GhostCommit",
+  "author": "sakethjaxx",
+  "publishedAt": "2026-10-07T04:46:06.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Adversarial safety net for AI diff-bombs: audits staged changes for off-spec edits and silent regressions, with a 3-line Diff Risk Score. skills.sh skill + Claude Code and ChatGPT/Codex plugin.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-safety",
+      "claude-code",
+      "code-review",
+      "codex",
+      "git",
+      "pre-commit"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-07T04:50:47Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-07T07:00:10.279Z",
+  "statut": "nouveau"
+}

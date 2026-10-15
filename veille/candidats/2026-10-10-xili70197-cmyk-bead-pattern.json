@@ -1,0 +1,31 @@
+{
+  "id": "53a3de368e31a351d5370cec2f9fe89517f782b4",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/xili70197-cmyk/bead-pattern",
+  "title": "xili70197-cmyk/bead-pattern",
+  "author": "xili70197-cmyk",
+  "publishedAt": "2026-10-10T02:45:57.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "免费拼豆：一张图片生成六种规格图纸，含 Hama 色号、精确用量与 A4 PDF。作者：李熙萌。",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "hama",
+      "image-processing",
+      "nodejs",
+      "perler-beads",
+      "pixel-art",
+      "workbuddy"
+    ],
+    "language": "JavaScript",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-10-10T03:07:12Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-10T07:00:05.409Z",
+  "statut": "nouveau"
+}

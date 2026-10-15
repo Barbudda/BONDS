@@ -1,0 +1,28 @@
+{
+  "id": "fcf5e288e9ff43cbb99bbe13ad06544c3f98f4b5",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/maxfield-allison/engineering-assurance",
+  "title": "maxfield-allison/engineering-assurance",
+  "author": "maxfield-allison",
+  "publishedAt": "2026-10-07T01:00:56.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "A skill for reviewing software plans and release candidates, with findings tied to evidence.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "code-review",
+      "software-engineering",
+      "software-quality"
+    ],
+    "language": "Python",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-10-07T01:04:14Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-07T07:00:10.279Z",
+  "statut": "nouveau"
+}

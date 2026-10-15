@@ -1,0 +1,27 @@
+{
+  "id": "8f62d151a08f79970194a2d0a13d83bfa9378692",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/allebasl/video-viewer",
+  "title": "allebasl/video-viewer",
+  "author": "allebasl",
+  "publishedAt": "2026-10-13T02:15:05.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "[Demo] Claude Code skill that lets Claude watch videos: frames, transcript, and frame-to-frame change detection. Early and rough.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "claude-code",
+      "claude-skills",
+      "video"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-13T02:15:10Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-13T07:00:06.201Z",
+  "statut": "nouveau"
+}

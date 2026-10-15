@@ -1,0 +1,26 @@
+{
+  "id": "727a25ac80b12913bd9d8080f718610e6ba0e1ca",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/calven-ai/calven-mcp",
+  "title": "Calven (ai.calven/mcp)",
+  "author": "ai.calven",
+  "publishedAt": "2026-10-14T22:08:49.340Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Connect AI agents to shared product marketing intelligence in Calven.",
+  "raw": {
+    "name": "ai.calven/mcp",
+    "version": "1.1.0",
+    "repository": "https://github.com/calven-ai/calven-mcp",
+    "websiteUrl": "https://calven.ai/mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-14T22:08:49.340762Z"
+  },
+  "collecteLe": "2026-10-15T07:59:14.448Z",
+  "statut": "nouveau"
+}

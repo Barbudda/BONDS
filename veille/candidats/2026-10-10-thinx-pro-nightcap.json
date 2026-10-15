@@ -1,0 +1,34 @@
+{
+  "id": "ca52bee7b6fa85211eda56cae9aaa35bfe724d14",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/thinx-pro/nightcap",
+  "title": "thinx-pro/nightcap",
+  "author": "thinx-pro",
+  "publishedAt": "2026-10-10T04:10:04.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "🌙 A hard stop for agents you leave running: dollar caps, pinned models and a crash-safe action ledger for MCP tools and Claude Code",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "agent-safety",
+      "ai-agents",
+      "budget",
+      "claude-code",
+      "claude-code-hooks",
+      "guardrails",
+      "idempotency",
+      "llm-cost",
+      "mcp",
+      "mcp-server"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-10T04:10:10Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-10T07:00:05.409Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "814e13f013afe87d1b50b6e76ca55bdfda45df18",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/HarjjotSinghh/untilship-loops",
+  "title": "HarjjotSinghh/untilship-loops",
+  "author": "HarjjotSinghh",
+  "publishedAt": "2026-10-07T06:10:48.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Agent loops for Claude Code, Codex and Cursor that keep working until a check, run outside the model, passes.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "claude-code",
+      "codex",
+      "cursor",
+      "hooks"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-07T06:33:17Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-07T07:00:10.279Z",
+  "statut": "nouveau"
+}

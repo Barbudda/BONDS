@@ -1,0 +1,30 @@
+{
+  "id": "e3b286b91c47b5e57a47a82d8cb0fb6995cb4a08",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/fxsocket-com/FxSocket-MCP",
+  "title": "fxsocket-com/FxSocket-MCP",
+  "author": "fxsocket-com",
+  "publishedAt": "2026-10-15T07:20:34.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "FxSocket's read-only MT4/MT5 MCP server as a local stdio server. Docker image: fxsocket/mcp",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "docker",
+      "mcp",
+      "mcp-server",
+      "metatrader",
+      "mt4",
+      "mt5"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-15T07:30:13Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-15T07:59:14.448Z",
+  "statut": "nouveau"
+}

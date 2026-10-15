@@ -1,0 +1,32 @@
+{
+  "id": "f2d67b0c7352fec6a593c68921714334de6946a2",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/jungrok5/ai-design",
+  "title": "jungrok5/ai-design",
+  "author": "jungrok5",
+  "publishedAt": "2026-10-10T00:43:30.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "AI가 작성한 한국어·영어 글과 UI를 다듬는 Claude Code 플러그인·에이전트 스킬·스타일 검사기. Clear 디자인 시스템과 pre-commit·CI 연동 제공",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "accessibility",
+      "agent-skills",
+      "ai-design",
+      "claude-code",
+      "design-system",
+      "linting",
+      "pre-commit",
+      "technical-writing"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-10T03:06:20Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-10T07:00:05.409Z",
+  "statut": "nouveau"
+}

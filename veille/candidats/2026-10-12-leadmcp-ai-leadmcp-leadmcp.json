@@ -1,0 +1,26 @@
+{
+  "id": "446d0b386d5793ea4b19bdb5e882586ecb8543ce",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://leadmcp.ai/",
+  "title": "LeadMCP (ai.leadmcp/leadmcp)",
+  "author": "ai.leadmcp",
+  "publishedAt": "2026-10-12T04:44:56.757Z",
+  "stars": 0,
+  "score": 2,
+  "description": "B2B contact database for AI agents: search, count, export and enrich 375M+ contacts.",
+  "raw": {
+    "name": "ai.leadmcp/leadmcp",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://leadmcp.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-12T04:44:56.75762Z"
+  },
+  "collecteLe": "2026-10-12T07:00:05.610Z",
+  "statut": "nouveau"
+}

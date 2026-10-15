@@ -46,6 +46,21 @@ tiennent, prends la moins attendue mais défendable, justifie-la en une phrase, 
   Préférer le Bash tool aux commandes PowerShell.
 - **`npx` uniquement** ; Python 3 en **stdlib seulement** (img2threejs), pas de `pip`.
 
+## Contenu et honnêteté
+
+- **Rien d'inventé pour combler un trou** : ni date, ni chiffre, ni nom. Le trou se documente en
+  commentaire d'en-tête du fichier de contenu et se redemande à l'auteur.
+- **Les questions à l'auteur se posent en prose**, toutes d'un coup, groupées par thème. Pas de
+  liste de choix fermés : on y perd tout ce que l'auteur aurait raconté autour.
+- **Chaque image qui n'est pas de l'auteur porte son crédit** sous elle (auteur, licence, lien),
+  plus une légende si c'est une archive. Pas de vue d'architecte ni d'image filigranée.
+- **Aucune donnée d'un tiers** : comptes d'une entreprise d'accueil, nom d'une personne privée,
+  document source non destiné au web. Vérifier en production que le document n'est pas servi.
+- **Une étude de cas dit ce qui a été appris**, pas seulement ce qui a été fait, et chaque
+  compétence annoncée est suivie de sa preuve en une phrase.
+- **Pas de chiffre nu** : un repère court suivi d'une phrase vaut mieux que quatre nombres
+  surlignés avec une étiquette de quatre mots.
+
 ## Convention française
 
 - Commentaires en français, denses et utiles (le pourquoi, pas le quoi).
@@ -70,7 +85,13 @@ tiennent, prends la moins attendue mais défendable, justifie-la en une phrase, 
   caractère ; **Inter, Geist et Space Grotesk exclues par défaut**), 1 accent fort + 2-3 neutres
   riches sur un **fond teinté ou texturé, jamais blanc pur** ; violet-et-noir, néon et pastels
   basiques exclus par défaut ; un mot de ton tenu dans chaque décision.
-- **Tokens** dans `@theme` (Tailwind v4) en `oklch` ; aucun hex sauvage dans les composants.
+- **Tokens** dans `@theme` (Tailwind v4) en `oklch` ; aucun hex sauvage dans les composants, et
+  une variable se règle là où elle est déclarée : une `var()` inconnue rend la déclaration
+  invalide et retombe au pire cas, sans la moindre erreur.
+- **Tout CSS maison vit dans `@layer components`.** Hors couche, une classe de composant bat les
+  utilitaires Tailwind et un `position: relative` écrase un `absolute`.
+- **Jamais de préfixe constructeur écrit à la main** : Lightning CSS supprime alors la version
+  standard. Écrire la propriété seule, le compilateur préfixe.
 - **Construire par couches** : structure → typographie → couleur et surface → micro-détails
   (hover, transitions 150-300 ms, arrondis) → animation seulement si elle clarifie.
 - Espacements en **multiples de 4 px** ; contraste **≥ 4,5:1** (AA) sur tout texte.

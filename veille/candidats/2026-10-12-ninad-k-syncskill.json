@@ -1,0 +1,31 @@
+{
+  "id": "c56b53181c94b0cafdfdf9e0dccac1581a4b4a4f",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/ninad-k/SyncSkill",
+  "title": "ninad-k/SyncSkill",
+  "author": "ninad-k",
+  "publishedAt": "2026-10-12T05:38:05.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Keep your Claude Code skills, MCP servers and tools in sync across all your computers, through a shared OneDrive folder. Two-way, conflict-safe, never deletes, runs on a schedule.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "claude-code",
+      "claude-skills",
+      "developer-tools",
+      "dotfiles",
+      "mcp",
+      "onedrive",
+      "sync"
+    ],
+    "language": "Python",
+    "license": "GPL-3.0",
+    "pushed_at": "2026-10-12T05:53:49Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-12T07:00:05.610Z",
+  "statut": "nouveau"
+}

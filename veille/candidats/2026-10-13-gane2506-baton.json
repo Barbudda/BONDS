@@ -1,0 +1,36 @@
+{
+  "id": "e008f70c2e4bf300c5a2651a780acf5c55ec2927",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/Gane2506/baton",
+  "title": "Gane2506/baton",
+  "author": "Gane2506",
+  "publishedAt": "2026-10-13T01:15:58.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Baton Agent Orchestrator (jev CLI): idea to reviewed, tested code. Jev dispatches Claude Code, Codex and OpenRouter (incl. free) models through plan, validate, code, test and integrate, with chat, idea queue + scheduler, Kanban board, per-role MCP tools/skills, recursive learning, a quality & security gate and budgets.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "ai-agents",
+      "claude-code",
+      "cli",
+      "code-review",
+      "codex",
+      "kanban",
+      "llm",
+      "mcp",
+      "openrouter",
+      "orchestration",
+      "python",
+      "scheduler"
+    ],
+    "language": "Python",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-10-13T06:44:26Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-13T07:00:06.201Z",
+  "statut": "nouveau"
+}

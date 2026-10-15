@@ -1,0 +1,37 @@
+{
+  "id": "072c31e70094785b38311f65d448c266e304de10",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/marvtub/nimo-mcp",
+  "title": "marvtub/nimo-mcp",
+  "author": "marvtub",
+  "publishedAt": "2026-10-10T02:18:15.000Z",
+  "stars": 1,
+  "score": 3,
+  "description": "MCP server for website uptime, speed (Core Web Vitals) and cron job monitoring. Use it from Claude, ChatGPT, Cursor and Codex.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "chatgpt",
+      "claude",
+      "core-web-vitals",
+      "cron-monitoring",
+      "cursor",
+      "heartbeat-monitoring",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "pagespeed",
+      "uptime-monitoring",
+      "website-monitoring"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-10T03:18:35Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-10T07:00:05.409Z",
+  "statut": "nouveau"
+}

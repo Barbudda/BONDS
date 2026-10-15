@@ -1,0 +1,34 @@
+{
+  "id": "b3a404bef747c10580b6e5d9aba6daf6f7006d7b",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Juankia/claude-skills-hitl-automation",
+  "title": "Juankia/claude-skills-hitl-automation",
+  "author": "Juankia",
+  "publishedAt": "2026-10-09T14:58:28.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Claude Agent Skills for back-office automation (intake → drafting → filing prep) plus a Playwright RPA agent with a mandatory human approval gate.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "anthropic",
+      "claude",
+      "claude-skills",
+      "human-in-the-loop",
+      "playwright",
+      "python",
+      "rpa",
+      "typescript"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-09T14:58:34Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-10T07:00:05.409Z",
+  "statut": "nouveau"
+}

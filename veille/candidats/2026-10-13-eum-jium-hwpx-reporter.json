@@ -1,0 +1,28 @@
+{
+  "id": "63ed1ee8e5b8cdee55346a54fa9f603f21028bce",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Eum-Jium/hwpx-reporter",
+  "title": "Eum-Jium/hwpx-reporter",
+  "author": "Eum-Jium",
+  "publishedAt": "2026-10-13T01:10:48.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "한/글 없이 HWPX 문서를 만들고 읽는 파이썬 툴킷 · MCP 서버 · claude.ai 스킬",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "claude-skills",
+      "hangul",
+      "hwpx",
+      "mcp"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-13T01:10:57Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-13T07:00:06.201Z",
+  "statut": "nouveau"
+}

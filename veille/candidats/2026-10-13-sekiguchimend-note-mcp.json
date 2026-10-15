@@ -1,0 +1,40 @@
+{
+  "id": "c12d0a94b9443ceb1fc105d959aadaba1f310955",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/sekiguchimend/note-mcp",
+  "title": "sekiguchimend/note-mcp",
+  "author": "sekiguchimend",
+  "publishedAt": "2026-10-13T04:08:10.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "note MCP server — AI(Claude等)から note.com に自動投稿できる Model Context Protocol サーバー。ログイン〜Markdown本文〜ハッシュタグ〜公開までヘッドレスChromiumで自動化。note mcp / note自動投稿.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai",
+      "anthropic",
+      "auto-posting",
+      "automation",
+      "bot",
+      "claude",
+      "headless-browser",
+      "llm",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "note",
+      "note-com",
+      "note-mcp",
+      "playwright",
+      "typescript"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-13T04:13:55Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-13T07:00:06.201Z",
+  "statut": "nouveau"
+}

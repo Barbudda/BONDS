@@ -1,0 +1,32 @@
+{
+  "id": "c509854934bf530c779be402d62b8e132f94b335",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/thagvall/rmink",
+  "title": "thagvall/rmink",
+  "author": "thagvall",
+  "publishedAt": "2026-10-10T05:41:04.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Turn photos of handwriting, sketches, logos, SVGs and PDFs into native, editable reMarkable ink (.rmdoc, v6). CLI, web UI and MCP server.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "e-ink",
+      "handwriting",
+      "mcp-server",
+      "python",
+      "remarkable",
+      "remarkable-tablet",
+      "rmdoc",
+      "vectorization"
+    ],
+    "language": "Python",
+    "license": "AGPL-3.0",
+    "pushed_at": "2026-10-10T06:54:18Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-10T07:00:05.409Z",
+  "statut": "nouveau"
+}

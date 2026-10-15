@@ -1,0 +1,29 @@
+{
+  "id": "c2a5e3a82729efd8c7fc8828d80860c4ab0cbfef",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/eonik-ai/eonik-mcp",
+  "title": "eonik (ai.eonik/mcp)",
+  "author": "ai.eonik",
+  "publishedAt": "2026-10-10T10:53:12.808Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Every size of a brand's ad, on-brand, checked and delivered, made in the eonik app on your Mac.",
+  "raw": {
+    "name": "ai.eonik/mcp",
+    "version": "3.0.0",
+    "repository": "https://github.com/eonik-ai/eonik-mcp",
+    "websiteUrl": "https://www.eonik.ai/mcp",
+    "remotes": [],
+    "packages": [
+      {
+        "registryType": "npm",
+        "identifier": "eonik-mcp"
+      }
+    ],
+    "status": "active",
+    "updatedAt": "2026-10-10T10:53:12.808107Z"
+  },
+  "collecteLe": "2026-10-11T07:00:09.089Z",
+  "statut": "nouveau"
+}

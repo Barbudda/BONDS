@@ -1,0 +1,29 @@
+{
+  "id": "adf72d162520213755f255f151cdea2cbea15d95",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/christyxk-ship-it/chinese-civil-litigation-skill",
+  "title": "christyxk-ship-it/chinese-civil-litigation-skill",
+  "author": "christyxk-ship-it",
+  "publishedAt": "2026-10-13T04:59:57.000Z",
+  "stars": 1,
+  "score": 5,
+  "description": "给中国诉讼律师用的 AI Agent 民事诉讼技能包：收案到上诉十六编（Claude Code / Codex）",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "chinese",
+      "claude-code",
+      "legal",
+      "litigation"
+    ],
+    "language": "Python",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-10-13T05:01:22Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-13T07:00:06.201Z",
+  "statut": "nouveau"
+}

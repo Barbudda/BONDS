@@ -1,0 +1,39 @@
+{
+  "id": "e08c334a4dae389deee44988d2664d6b4b94120c",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/ehsanenaloo/wordpress-devkit",
+  "title": "ehsanenaloo/wordpress-devkit",
+  "author": "ehsanenaloo",
+  "publishedAt": "2026-10-10T04:56:57.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Evidence-based WordPress engineering skills for Claude Code, ChatGPT, Codex and Google Antigravity: 20 specialist skills, 41 commands, read-only reviews with traced evidence.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "accessibility",
+      "agent-skills",
+      "ai-agents",
+      "antigravity",
+      "chatgpt",
+      "claude-code",
+      "claude-skills",
+      "code-review",
+      "codex",
+      "gutenberg",
+      "security-review",
+      "woocommerce",
+      "wordpress",
+      "wp-cli",
+      "wpgraphql"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-10T05:39:40Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-10T07:00:05.409Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "689193278a600202b3065fb67c0d902fde03d8ab",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/thinkjones/intelligent-package-manager",
+  "title": "thinkjones/intelligent-package-manager",
+  "author": "thinkjones",
+  "publishedAt": "2026-10-09T21:38:50.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "ipm: find agent skills, agents, commands and plugins across many repos, and build your own Claude Code plugins from them.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "claude-code-plugins",
+      "cli",
+      "go",
+      "pnpm"
+    ],
+    "language": "Go",
+    "license": "MIT",
+    "pushed_at": "2026-10-10T04:17:11Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-10T07:00:05.409Z",
+  "statut": "nouveau"
+}

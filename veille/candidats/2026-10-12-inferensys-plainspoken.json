@@ -1,0 +1,31 @@
+{
+  "id": "a1a73d681470c699cd48517e6de63b470c86c734",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Inferensys/plainspoken",
+  "title": "Inferensys/plainspoken",
+  "author": "Inferensys",
+  "publishedAt": "2026-10-12T06:15:36.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent skill for landing page copy that reads like a person wrote it. Works with Claude Code, Claude.ai and skills.sh.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-writing",
+      "claude-code",
+      "claude-skills",
+      "conversion-copywriting",
+      "copywriting",
+      "landing-page"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-12T06:24:44Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-12T07:00:05.610Z",
+  "statut": "nouveau"
+}

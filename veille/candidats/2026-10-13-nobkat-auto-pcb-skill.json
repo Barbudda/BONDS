@@ -1,0 +1,31 @@
+{
+  "id": "8f5ed689102013a16e0849601f1462a55c2eda7f",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/nobkat/auto-pcb-skill",
+  "title": "nobkat/auto-pcb-skill",
+  "author": "nobkat",
+  "publishedAt": "2026-10-13T01:51:54.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Claude Code skill: design a PCB from atopile to fab-ready gerbers, BOM and pick-and-place (KiCad + Freerouting)",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "atopile",
+      "claude-code",
+      "claude-skills",
+      "freerouting",
+      "jlcpcb",
+      "kicad",
+      "pcb"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-13T01:51:59Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-13T07:00:06.201Z",
+  "statut": "nouveau"
+}

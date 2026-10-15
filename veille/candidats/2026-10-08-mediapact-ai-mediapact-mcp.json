@@ -1,0 +1,26 @@
+{
+  "id": "f3e536ca6d95162662b08bd753e3d9b82b6bd33f",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://mediapact.ai/mcp",
+  "title": "MediaPact (ai.mediapact/mcp)",
+  "author": "ai.mediapact",
+  "publishedAt": "2026-10-07T23:04:55.325Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Search flat-fee newsletter, podcast and sponsored content placements by budget, audience and dates.",
+  "raw": {
+    "name": "ai.mediapact/mcp",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://mediapact.ai/mcp/",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-07T23:04:55.325682Z"
+  },
+  "collecteLe": "2026-10-08T07:00:03.720Z",
+  "statut": "nouveau"
+}

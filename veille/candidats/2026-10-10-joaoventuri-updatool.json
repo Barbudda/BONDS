@@ -1,0 +1,38 @@
+{
+  "id": "77b2ea71d27d6e66fe442ed8afdfc4179a864475",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/joaoventuri/updatool",
+  "title": "joaoventuri/updatool",
+  "author": "joaoventuri",
+  "publishedAt": "2026-10-10T01:55:46.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Build fast. Ship without downtime. Let your AI agents deploy safely — blue/green slots, incremental builds, deploy lock, JSON contract. Any language.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "blue-green",
+      "buildkit",
+      "caddy",
+      "claude-code",
+      "codex",
+      "deploy",
+      "devops",
+      "docker",
+      "nginx",
+      "self-hosted",
+      "traefik",
+      "zero-downtime"
+    ],
+    "language": "Shell",
+    "license": "MIT",
+    "pushed_at": "2026-10-10T03:35:51Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-10T07:00:05.409Z",
+  "statut": "nouveau"
+}

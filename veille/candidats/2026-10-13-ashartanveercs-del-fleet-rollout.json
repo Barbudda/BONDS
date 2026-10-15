@@ -1,0 +1,32 @@
+{
+  "id": "a16656ba2a54c9f2bed16f227d24463cfa3acbc9",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/ashartanveercs-del/fleet-rollout",
+  "title": "ashartanveercs-del/fleet-rollout",
+  "author": "ashartanveercs-del",
+  "publishedAt": "2026-10-13T04:31:47.000Z",
+  "stars": 0,
+  "score": 1,
+  "description": "Canary-first agent fleet rollouts with verified backups, crash recovery, row-level restore, scoped change tickets, and shell-aware guard hooks.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "ai-agents",
+      "canary-deployment",
+      "claude-code",
+      "docker",
+      "fleet-management",
+      "infrastructure",
+      "python",
+      "rollback"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-13T05:09:15Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-13T07:00:06.201Z",
+  "statut": "nouveau"
+}

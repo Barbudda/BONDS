@@ -1,0 +1,31 @@
+{
+  "id": "035cd7b6f9126df9a587be6c52c6c697e7f0134c",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Alvolutionor/delivery-workflow-skills",
+  "title": "Alvolutionor/delivery-workflow-skills",
+  "author": "Alvolutionor",
+  "publishedAt": "2026-10-15T01:51:20.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Portable Jira, Bitbucket, Slack review and browser acceptance workflows for coding agents.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "bitbucket",
+      "claude-skills",
+      "codex-skills",
+      "jira",
+      "slack",
+      "workflow-automation"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-15T01:51:31Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-15T07:59:14.448Z",
+  "statut": "nouveau"
+}

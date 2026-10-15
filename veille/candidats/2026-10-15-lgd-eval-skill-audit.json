@@ -1,0 +1,31 @@
+{
+  "id": "126343acce23c6d50073b3a9ab13c868c5de5ad7",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/LGD-Eval/skill-audit",
+  "title": "LGD-Eval/skill-audit",
+  "author": "LGD-Eval",
+  "publishedAt": "2026-10-14T12:24:22.000Z",
+  "stars": 1,
+  "score": 5,
+  "description": "Skill and Agent Prompt Audit Tooling (scanner) | 技能与提示词安全审计（AI 技能审计器）",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-governance",
+      "audit",
+      "autonomous-governance",
+      "evaluation",
+      "lgd",
+      "verifiable-ai"
+    ],
+    "language": "Python",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-10-15T06:52:18Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-15T07:59:14.448Z",
+  "statut": "nouveau"
+}

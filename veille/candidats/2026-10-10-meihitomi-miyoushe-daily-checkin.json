@@ -1,0 +1,26 @@
+{
+  "id": "857a3996477d4ffc785e760b84bd068b5ae1b36d",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/MeiHitomi/miyoushe-daily-checkin",
+  "title": "MeiHitomi/miyoushe-daily-checkin",
+  "author": "MeiHitomi",
+  "publishedAt": "2026-10-09T02:16:57.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "米游社（原神 + 崩坏：星穹铁道）每日签到自动化。调用米游社 Luna 签到接口完成国服游戏每日签到，需用户自行提供网页端 Cookie。当用户要求「米游社签到」「原神/星铁每日签到」「自动签到」「封装米游社签到 skill」或使用米游社福利签到相关任务时使用。",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "claude-code-skill",
+      "claude-skills"
+    ],
+    "language": "Python",
+    "license": null,
+    "pushed_at": "2026-10-10T02:42:59Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-10T07:00:05.409Z",
+  "statut": "nouveau"
+}

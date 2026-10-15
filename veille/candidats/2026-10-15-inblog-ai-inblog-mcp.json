@@ -1,0 +1,26 @@
+{
+  "id": "4f3a0e52d9e62696b117c6301a3d51f566911c39",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://inblog.ai/docs/developer-tools/mcp-connector",
+  "title": "Inblog (ai.inblog/mcp)",
+  "author": "ai.inblog",
+  "publishedAt": "2026-10-13T15:25:54.283Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Run your company blog for SEO and AI search from your AI assistant.",
+  "raw": {
+    "name": "ai.inblog/mcp",
+    "version": "0.1.1",
+    "repository": null,
+    "websiteUrl": "https://inblog.ai/docs/developer-tools/mcp-connector",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-13T15:25:54.283492Z"
+  },
+  "collecteLe": "2026-10-15T07:59:14.448Z",
+  "statut": "nouveau"
+}

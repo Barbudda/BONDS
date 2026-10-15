@@ -1,0 +1,26 @@
+{
+  "id": "631226b29cf13379e307fb0a43f4be9401b0c4d8",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://www.cybret.ai/",
+  "title": "Cybret findings (ai.cybret/findings)",
+  "author": "ai.cybret",
+  "publishedAt": "2026-10-08T08:14:08.960Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Validated API and app vulnerability findings with remediation guidance.",
+  "raw": {
+    "name": "ai.cybret/findings",
+    "version": "0.1.0",
+    "repository": null,
+    "websiteUrl": "https://www.cybret.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-08T08:14:08.960517Z"
+  },
+  "collecteLe": "2026-10-10T07:00:05.409Z",
+  "statut": "nouveau"
+}

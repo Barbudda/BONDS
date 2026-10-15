@@ -1,0 +1,30 @@
+{
+  "id": "b2da64b50bcab756c15a1ec466823789585498ac",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/jsilets/agent-pages",
+  "title": "jsilets/agent-pages",
+  "author": "jsilets",
+  "publishedAt": "2026-10-11T03:05:17.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Self-hosted artifacts for coding agents.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "artifacts",
+      "claude-code",
+      "cloudflare-workers",
+      "codex",
+      "html"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-11T05:55:07Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-11T07:00:09.089Z",
+  "statut": "nouveau"
+}

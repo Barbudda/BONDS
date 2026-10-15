@@ -1,0 +1,28 @@
+{
+  "id": "748926d0dfc27015fd1177c5de38afaaa9507562",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/EliReeve/apple-design-skill",
+  "title": "EliReeve/apple-design-skill",
+  "author": "EliReeve",
+  "publishedAt": "2026-10-15T07:29:12.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent skill that reviews any UI against Apple HIG principles and returns fixes in SwiftUI, React Native, Flutter, Electron or web",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "apple-hig",
+      "claude-code",
+      "ui-design"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-10-15T07:34:06Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-15T07:59:14.448Z",
+  "statut": "nouveau"
+}

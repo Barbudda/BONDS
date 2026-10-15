@@ -1,0 +1,37 @@
+{
+  "id": "efa265f6bcf41e7c71837abbf6fc34efa8df036e",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/hypergraphdev/abs-skills",
+  "title": "hypergraphdev/abs-skills",
+  "author": "hypergraphdev",
+  "publishedAt": "2026-10-14T14:17:47.000Z",
+  "stars": 2,
+  "score": 5,
+  "description": "ABS · AI Business System skill for AI agents: lean and operational-excellence methods with sources, scheduled plans and operations diagnosis",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code-plugin",
+      "claude-skills",
+      "continuous-improvement",
+      "dbs",
+      "gemini-cli-extension",
+      "kaizen",
+      "lean",
+      "lean-manufacturing",
+      "manufacturing",
+      "openclaw-skill",
+      "operational-excellence",
+      "six-sigma"
+    ],
+    "language": "Python",
+    "license": "MIT-0",
+    "pushed_at": "2026-10-15T02:16:23Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-15T07:59:14.448Z",
+  "statut": "nouveau"
+}

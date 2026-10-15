@@ -1,0 +1,36 @@
+{
+  "id": "2e936403924f458f9e3eae5cd032abcceb13f1f5",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Bigoscrypt/fix-my-ui",
+  "title": "Bigoscrypt/fix-my-ui",
+  "author": "Bigoscrypt",
+  "publishedAt": "2026-10-14T23:55:54.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent skill: audit and fix the UX of the app or website you already built, and extract a design system. Claude Code, Codex, Cursor and more.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "accessibility",
+      "agent-skills",
+      "claude-code-plugin",
+      "claude-skills",
+      "codex",
+      "cursor",
+      "design-system",
+      "playwright",
+      "responsive-design",
+      "ui-ux",
+      "ux-audit",
+      "vibe-coding"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-15T00:22:26Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-15T07:59:14.448Z",
+  "statut": "nouveau"
+}

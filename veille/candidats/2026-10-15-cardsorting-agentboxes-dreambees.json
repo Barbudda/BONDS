@@ -1,0 +1,42 @@
+{
+  "id": "c014af6dcef8812c690423fd36e0a0a798cc8f20",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/CardSorting/agentboxes-dreambees",
+  "title": "CardSorting/agentboxes-dreambees",
+  "author": "CardSorting",
+  "publishedAt": "2026-10-15T07:36:22.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Self-hosted Linux desktop environments for autonomous AI coding agents (Claude Code & Codex). Features browser-native RFB desktops, independent multiplayer sessions, and persistent shared workspaces. Bring your own agent. We bring the box.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "agentboxes",
+      "ai-agents",
+      "autonomous-agents",
+      "claude-code",
+      "cloud-workstations",
+      "codespaces",
+      "codex",
+      "developer-tools",
+      "docker",
+      "dreambees",
+      "heav3ns",
+      "linux-desktop",
+      "multiplayer",
+      "novnc",
+      "remote-desktop",
+      "rfb",
+      "self-hosted",
+      "x11"
+    ],
+    "language": "TypeScript",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-10-15T07:57:33Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-15T07:59:14.448Z",
+  "statut": "nouveau"
+}

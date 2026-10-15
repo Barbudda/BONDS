@@ -1,0 +1,31 @@
+{
+  "id": "78d4b1fdac60eafebaa63ca6a5e597820c5d16b7",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/manusabbath-arch/mcp-uruguay",
+  "title": "manusabbath-arch/mcp-uruguay",
+  "author": "manusabbath-arch",
+  "publishedAt": "2026-10-09T23:46:44.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Servidor MCP con datos públicos de Uruguay y la región: BCU, INDEC, IBGE, ANCAP, INIA, Salto Grande, RUT y cédula. Solo lectura, cada dato con su fuente.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "claude",
+      "datos-abiertos",
+      "mcp",
+      "mcp-server",
+      "open-data",
+      "python",
+      "uruguay"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-10T04:24:13Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-10T07:00:05.409Z",
+  "statut": "nouveau"
+}

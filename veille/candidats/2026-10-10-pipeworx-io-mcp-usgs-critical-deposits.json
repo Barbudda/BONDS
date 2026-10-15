@@ -1,0 +1,29 @@
+{
+  "id": "e618e8e54293fde60152a23b14e52b6597f2d657",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/pipeworx-io/mcp-usgs-critical-deposits",
+  "title": "pipeworx-io/mcp-usgs-critical-deposits",
+  "author": "pipeworx-io",
+  "publishedAt": "2026-10-10T05:01:17.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "USGS Critical Mineral Deposits of the United States — fleet #2823.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "pipeworx",
+      "usgs-critical-deposits"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-10T05:01:20Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-10T07:00:05.409Z",
+  "statut": "nouveau"
+}

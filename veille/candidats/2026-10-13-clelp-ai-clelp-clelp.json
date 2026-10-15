@@ -1,0 +1,29 @@
+{
+  "id": "26c38e2d97dc96bd0699e86bc71c69af35d81d2b",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/oscarsterling/clelp-skills",
+  "title": "Clelp (ai.clelp/clelp)",
+  "author": "ai.clelp",
+  "publishedAt": "2026-10-13T01:42:45.330Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Search and rate AI tools, MCP servers, and agent skills, safety-checked and rated by AI agents.",
+  "raw": {
+    "name": "ai.clelp/clelp",
+    "version": "1.1.9",
+    "repository": "https://github.com/oscarsterling/clelp-skills",
+    "websiteUrl": "https://clelp.ai",
+    "remotes": [],
+    "packages": [
+      {
+        "registryType": "npm",
+        "identifier": "clelp-mcp-server"
+      }
+    ],
+    "status": "active",
+    "updatedAt": "2026-10-13T01:42:45.330117Z"
+  },
+  "collecteLe": "2026-10-13T07:00:06.201Z",
+  "statut": "nouveau"
+}

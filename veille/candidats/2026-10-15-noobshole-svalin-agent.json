@@ -1,0 +1,38 @@
+{
+  "id": "f70c97c9129cd23b05aaf825a7f1ff8d8f4c9e09",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/noobshole/svalin-agent",
+  "title": "noobshole/svalin-agent",
+  "author": "noobshole",
+  "publishedAt": "2026-10-14T16:04:26.000Z",
+  "stars": 1,
+  "score": 4,
+  "description": "Read-only Solana and NEAR wallet risk API for AI agents: a 0-100 score, A-F grade and plain-English findings per wallet, paid per call in USDC over x402 on Solana or NEAR. Includes an MCP server with spend caps. Cannot move funds.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "agent-payments",
+      "ai-agents",
+      "mcp",
+      "mcp-server",
+      "near",
+      "near-protocol",
+      "portfolio",
+      "risk-analysis",
+      "solana",
+      "typescript",
+      "usdc",
+      "wallet-analysis",
+      "web3",
+      "x402"
+    ],
+    "language": "TypeScript",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-10-15T04:00:16Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-15T07:59:14.448Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "ec9dcc14d4b64957fcc5018481bb69696489050e",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/darkomarijaan/nexus-mod",
+  "title": "darkomarijaan/nexus-mod",
+  "author": "darkomarijaan",
+  "publishedAt": "2026-10-11T05:39:41.000Z",
+  "stars": 1,
+  "score": 1,
+  "description": "All-in-one Claude Code mod: a live HUD, safety guards (command shield, secret masking, turn checkpoints with rollback), auto lint/test with self-heal, lean mode for fewer tokens, and a provider router that switches to your own hub when Claude's quota runs out.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "ai-coding",
+      "claude",
+      "claude-code",
+      "claude-code-plugin",
+      "developer-tools"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-11T05:40:34Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-11T07:00:09.089Z",
+  "statut": "nouveau"
+}

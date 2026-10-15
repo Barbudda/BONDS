@@ -1,0 +1,35 @@
+{
+  "id": "fc868ce343820573408da57d201d1f6c34c10ecf",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/XavierLin19/china-patent-software-copyright-skill",
+  "title": "XavierLin19/china-patent-software-copyright-skill",
+  "author": "XavierLin19",
+  "publishedAt": "2026-10-07T03:32:44.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "中国发明专利 + 软件著作权（软著）一体化 Agent Skill：从论文、代码、交底书、实验/仿真报告与需求文档出发，完成材料审阅、查新对比、发明点梳理、权利要求/说明书草稿、申请信息、操作手册与真实源码材料整理；统一证据追踪、待确认清单与质量门禁。适用于 Codex / Claude Code 等支持 Agent Skills 的助手。China patent drafting & software copyright.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "china-patent",
+      "chinese-patent",
+      "claude-code",
+      "cnipa",
+      "codex-skill",
+      "evidence-tracking",
+      "patent-drafting",
+      "software-copyright",
+      "software-copyright-registration",
+      "technical-disclosure"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-10-07T03:55:00Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-07T07:00:10.279Z",
+  "statut": "nouveau"
+}

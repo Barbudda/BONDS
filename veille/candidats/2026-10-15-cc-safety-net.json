@@ -1,0 +1,39 @@
+{
+  "id": "b57cd8fd285313f00cbc27752c842837fcc70920",
+  "source": "npm",
+  "kind": "skill",
+  "url": "https://www.npmjs.com/package/cc-safety-net",
+  "title": "cc-safety-net",
+  "author": "GitHub Actions",
+  "publishedAt": "2026-10-15T05:03:36.999Z",
+  "stars": 0,
+  "score": 3,
+  "description": "A coding agent CLI hook - block destructive commands and secret file access",
+  "raw": {
+    "version": "2.6.12",
+    "repository": "https://github.com/kenryu42/cc-safety-net",
+    "homepage": "https://ccsafetynet.com",
+    "license": "MIT",
+    "keywords": [
+      "amp",
+      "claude-code",
+      "cursor",
+      "deepseek-harness",
+      "devin",
+      "devin-cli",
+      "droid",
+      "factory-droid",
+      "grok",
+      "grok-build",
+      "opencode",
+      "pi-package",
+      "plugin",
+      "safety",
+      "security"
+    ],
+    "downloadsWeekly": 18550,
+    "keyword": "claude-code"
+  },
+  "collecteLe": "2026-10-15T07:59:14.448Z",
+  "statut": "nouveau"
+}

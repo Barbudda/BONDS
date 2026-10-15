@@ -1,0 +1,38 @@
+{
+  "id": "c8ac63e9564fdcf592c30df0e8ddf8304287a068",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/atengk/mcp-server-reverse",
+  "title": "atengk/mcp-server-reverse",
+  "author": "atengk",
+  "publishedAt": "2026-10-13T02:31:11.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "专为 AI Agent 打造的跨平台二进制静态逆向分析与数字取证 MCP Server（原生支持 PE / ELF / Mach-O，内置 LIEF + Capstone + pefile 内核并按需挂载 radare2 / objdump / floss）",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "binary-analysis",
+      "capstone",
+      "decompiler",
+      "dfir",
+      "disassembler",
+      "lief",
+      "malware-analysis",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "pefile",
+      "python",
+      "radare2",
+      "reverse-engineering"
+    ],
+    "language": "Python",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-10-13T05:50:53Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-13T07:00:06.201Z",
+  "statut": "nouveau"
+}

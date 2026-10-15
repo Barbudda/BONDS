@@ -1,0 +1,33 @@
+{
+  "id": "f480c9f4465e3ee30dff0f3e88766c7aeed4ece2",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/nyactl/dok-for-confluence",
+  "title": "nyactl/dok-for-confluence",
+  "author": "nyactl",
+  "publishedAt": "2026-10-13T06:44:29.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Confluence Cloud pages from the terminal or as an MCP server: only allowed spaces, every change approved by you, other people kept private",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "atlassian",
+      "cli",
+      "confluence",
+      "confluence-cloud",
+      "go",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "privacy"
+    ],
+    "language": "Go",
+    "license": "MIT",
+    "pushed_at": "2026-10-13T06:49:39Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-13T07:00:06.201Z",
+  "statut": "nouveau"
+}

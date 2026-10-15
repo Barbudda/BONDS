@@ -1,0 +1,33 @@
+{
+  "id": "b502bafc7d9aa880f6543661c34f44b3bc16c458",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/dantaspaulo/playbook-saida-do-google-cloud",
+  "title": "dantaspaulo/playbook-saida-do-google-cloud",
+  "author": "dantaspaulo",
+  "publishedAt": "2026-10-07T01:08:59.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Como levei a produção do ChatADV do Google Cloud para um servidor de preço fixo em uma semana: 11 máquinas viraram 1, −95% na conta, 14 min fora do ar. Playbook, o que deu errado e uma skill para o Claude conduzir a sua.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "claude-skills",
+      "cloud-cost",
+      "docker-swarm",
+      "finops",
+      "google-cloud",
+      "portainer",
+      "pt-br",
+      "traefik",
+      "vps"
+    ],
+    "language": "Shell",
+    "license": "MIT",
+    "pushed_at": "2026-10-07T01:16:43Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-07T07:00:10.279Z",
+  "statut": "nouveau"
+}

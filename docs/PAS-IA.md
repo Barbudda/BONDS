@@ -153,8 +153,12 @@ partout. Détection : « audit.mjs n° X » désigne le détecteur du même num�
 | 28 | Animations au survol partout (`hover:scale-105`, `hover:-translate-y`, 8 occurrences ou plus) | AVERTISSEMENT | audit.mjs n° 28 | interactions utiles ; hover seulement là où il informe |
 | 29 | Couleurs néon (`#00ff…`, `fuchsia-400` / `cyan-400` sur fond sombre, « neon ») | AVERTISSEMENT | audit.mjs n° 29 + revue visuelle | un accent saturé sur neutres riches, contraste AA |
 | 30 | Pastels de base (cartes `blue-100` / `pink-100` / `green-100` / `yellow-100`) | AVERTISSEMENT | audit.mjs n° 30 + revue visuelle | neutres riches + 1 accent ; pas de teinte Tailwind 100 posée telle quelle |
+| 31 | Le livrable s'explique à son lecteur (« une page, quatre rubriques, comme la fiche 1 le demande », « à lire en vingt secondes », « les intitulés que les logiciels de tri reconnaissent ») | BLOQUANT | relecture de tout le texte rendu | le raisonnement de fabrication dans les commentaires du code, jamais dans le rendu |
+| 32 | « On » pour un groupe identifiable dans un texte à la première personne (« on filme l'expert » quand c'est l'auteur et ses associés) | AVERTISSEMENT | relecture | « nous » dès que le groupe est nommable ; « on » gardé pour les tournures générales |
+| 33 | Un fichier cité dans le contenu qui n'existe pas dans `public/` (cadre vide, image muette) | BLOQUANT | script de vérification des médias, avant chaque déploiement | chaque chemin vérifié ; un renommage de dossier ne se voit pas autrement |
+| 34 | Surlignage tactile par défaut sur un site sombre (pavé clair à l'appui) | AVERTISSEMENT | appui tactile sur un lien, en émulation | `-webkit-tap-highlight-color: transparent` et un vrai état `:active` |
 
-Bloquants de cette table : 1, 4, 7, 9, 12, 15, et 26-27 dès que le site collecte quoi que ce soit.
+Bloquants de cette table : 1, 4, 7, 9, 12, 15, 31, 33, et 26-27 dès que le site collecte quoi que ce soit.
 
 ## Verdict
 

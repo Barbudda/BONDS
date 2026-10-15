@@ -1,0 +1,31 @@
+{
+  "id": "2586af2988e7ade1caab9ae200932a7c0b61c789",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/RJ1107/ai-coding-kanban",
+  "title": "RJ1107/ai-coding-kanban",
+  "author": "RJ1107",
+  "publishedAt": "2026-10-13T02:44:05.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "A live Kanban for AI coding agents: real progress updates, task evidence, and cross-agent handoffs. Portable skill with a dependency-free local viewer.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai",
+      "claude-code",
+      "codex",
+      "coding-agents",
+      "developer-tools",
+      "kanban"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-13T05:54:39Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-13T07:00:06.201Z",
+  "statut": "nouveau"
+}

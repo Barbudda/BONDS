@@ -1,0 +1,31 @@
+{
+  "id": "042a276c8c05a1902cbe490938472ade75a2a7ec",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://kloudy.ai/",
+  "title": "Kloudy (ai.kloudy/kloudy)",
+  "author": "ai.kloudy",
+  "publishedAt": "2026-10-07T11:25:07.314Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Find public MCP tools and SDKs. Compact setup and Sample cards. Free discovery needs no key.",
+  "raw": {
+    "name": "ai.kloudy/kloudy",
+    "version": "0.4.4",
+    "repository": null,
+    "websiteUrl": "https://kloudy.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [
+      {
+        "registryType": "npm",
+        "identifier": "kloudy"
+      }
+    ],
+    "status": "active",
+    "updatedAt": "2026-10-07T11:25:07.314695Z"
+  },
+  "collecteLe": "2026-10-08T07:00:03.720Z",
+  "statut": "nouveau"
+}

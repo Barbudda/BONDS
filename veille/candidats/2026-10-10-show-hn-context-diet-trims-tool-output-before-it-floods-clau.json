@@ -1,0 +1,21 @@
+{
+  "id": "aa41434163a357f9c5e9eb7ad23a9615ca1296e2",
+  "source": "hn",
+  "kind": "inconnu",
+  "url": "https://github.com/drkokorev/context-diet",
+  "title": "Show HN: Context Diet – trims tool output before it floods Claude Code's context",
+  "author": "hy4hy",
+  "publishedAt": "2026-10-09T18:18:26.000Z",
+  "stars": 1,
+  "score": 3,
+  "description": "Hi HN, I built this after watching long Claude Code sessions fill up with tool output: a single verbose test run or build log can be 30–50k characters, almost all of it PASSED lines, warnings and lockfile churn. The context fills, compaction comes sooner, and the agent forgets earlier instructions.",
+  "raw": {
+    "objectID": "50024608",
+    "hnUrl": "https://news.ycombinator.com/item?id=50024608",
+    "points": 1,
+    "num_comments": 0,
+    "query": "claude code"
+  },
+  "collecteLe": "2026-10-10T07:00:05.409Z",
+  "statut": "nouveau"
+}

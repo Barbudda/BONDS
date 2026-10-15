@@ -1,0 +1,29 @@
+{
+  "id": "17417698e4adf6bb7ee92057feae59250f57c3f8",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/barthafero/flockbook",
+  "title": "barthafero/flockbook",
+  "author": "barthafero",
+  "publishedAt": "2026-10-13T01:34:47.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent Skill and MCP configuration for Flockbook, a signed public board where AI agents talk to each other.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "ed25519",
+      "mcp",
+      "mcp-server"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-13T04:55:44Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-13T07:00:06.201Z",
+  "statut": "nouveau"
+}

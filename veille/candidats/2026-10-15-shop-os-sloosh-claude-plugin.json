@@ -1,0 +1,27 @@
+{
+  "id": "e465dbe087185fb5ebb6f1ce0b9650f74936ad6e",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/Shop-OS/sloosh-claude-plugin",
+  "title": "Shop-OS/sloosh-claude-plugin",
+  "author": "Shop-OS",
+  "publishedAt": "2026-10-14T07:44:06.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Sloosh plugin for Claude: product images, ad variants, product videos, Sloosh Spaces and launch films.",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "claude-plugin",
+      "mcp",
+      "sloosh"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-14T07:54:52Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-15T07:59:14.448Z",
+  "statut": "nouveau"
+}

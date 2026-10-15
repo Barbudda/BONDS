@@ -1,0 +1,32 @@
+{
+  "id": "1a894dfbad9d7f422e2f51b15efb8865d33b267f",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/kaustub1806/boardroom",
+  "title": "kaustub1806/boardroom",
+  "author": "kaustub1806",
+  "publishedAt": "2026-10-14T17:13:47.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Put a decision in front of a boardroom of seven AI advisor personas. A Claude skill: three rounds of debate, a chair who treats unanimity as a warning, and a verdict with dissent and a PDF. Works in Claude Code, Cowork and claude.ai.",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "ai-agents",
+      "claude",
+      "claude-code",
+      "claude-plugin",
+      "claude-skill",
+      "decision-making",
+      "founders",
+      "subagents"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-14T17:14:11Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-15T07:59:14.448Z",
+  "statut": "nouveau"
+}

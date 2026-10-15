@@ -1,0 +1,26 @@
+{
+  "id": "06d4a2afebd74be35693356d7b7581cd6ec59b69",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://bugtape.ai/docs/mcp-install",
+  "title": "BugTape (ai.bugtape/bugtape)",
+  "author": "ai.bugtape",
+  "publishedAt": "2026-10-10T04:00:52.105Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Production bugs with replay, network, console and stack, ranked for your coding agent to fix.",
+  "raw": {
+    "name": "ai.bugtape/bugtape",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://bugtape.ai/docs/mcp-install/",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-10T04:00:52.105168Z"
+  },
+  "collecteLe": "2026-10-10T07:00:05.409Z",
+  "statut": "nouveau"
+}

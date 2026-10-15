@@ -1,0 +1,30 @@
+{
+  "id": "95ea8c7b8ca09cdf4a0dee5b1405306c9b6480b2",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/karin-lin/claude-code-panel",
+  "title": "karin-lin/claude-code-panel",
+  "author": "karin-lin",
+  "publishedAt": "2026-10-11T06:41:56.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Side panel and status bar for Claude Code in VS Code and Cursor: quota, live activity, task progress, context and token usage. Reads local files, no telemetry. | 在 VS Code 和 Cursor 里给 Claude Code 加侧边面板和状态栏：额度、实时动作、任务进度、上下文与 token 用量。只读本地文件，无遥测。",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "claude-code",
+      "cursor",
+      "developer-tools",
+      "token-usage",
+      "usage-monitor",
+      "vscode-extension"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-11T06:46:18Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-11T07:00:09.089Z",
+  "statut": "nouveau"
+}

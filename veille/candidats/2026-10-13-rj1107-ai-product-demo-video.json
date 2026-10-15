@@ -1,0 +1,33 @@
+{
+  "id": "03ed4f9d63559499ebd1431e3a15bc3a850aab9e",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/RJ1107/ai-product-demo-video",
+  "title": "RJ1107/ai-product-demo-video",
+  "author": "RJ1107",
+  "publishedAt": "2026-10-13T02:44:38.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Let your AI coding agent demo your work to clients: it operates the real app, narrates in clear English, and exports a captioned 1080p video. A reusable agent skill.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai",
+      "claude-code",
+      "codex",
+      "coding-agents",
+      "ffmpeg",
+      "playwright",
+      "product-demo",
+      "text-to-speech"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-13T06:03:27Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-13T07:00:06.201Z",
+  "statut": "nouveau"
+}

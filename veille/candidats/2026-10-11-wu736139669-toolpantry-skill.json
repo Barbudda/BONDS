@@ -1,0 +1,30 @@
+{
+  "id": "e9f61c71efd7c2f6d60942438e576eb8d3dfeafa",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/wu736139669/toolpantry-skill",
+  "title": "wu736139669/toolpantry-skill",
+  "author": "wu736139669",
+  "publishedAt": "2026-10-11T05:56:11.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent skill: route file-processing requests to 164 free browser tools that run locally (no uploads). For Claude Code, Codex, opencode.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "claude-code",
+      "developer-tools",
+      "file-tools",
+      "privacy"
+    ],
+    "language": "JavaScript",
+    "license": null,
+    "pushed_at": "2026-10-11T05:56:17Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-11T07:00:09.089Z",
+  "statut": "nouveau"
+}

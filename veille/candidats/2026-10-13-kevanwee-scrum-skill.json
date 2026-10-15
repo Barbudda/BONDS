@@ -1,0 +1,34 @@
+{
+  "id": "6af7fc9c1aabc0107929cea42f050d0fa166637a",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/kevanwee/scrum-skill",
+  "title": "kevanwee/scrum-skill",
+  "author": "kevanwee",
+  "publishedAt": "2026-10-13T02:59:53.000Z",
+  "stars": 1,
+  "score": 4,
+  "description": "Scrum workflows for Codex and Claude Code: coordinate AI teammates, plan sprints, verify outcomes and resume from reliable handoffs.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "agile",
+      "ai-agents",
+      "backlog",
+      "claude-code",
+      "codex",
+      "project-management",
+      "scrum",
+      "software-project-management",
+      "sprint-planning"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-13T04:48:57Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-13T07:00:06.201Z",
+  "statut": "nouveau"
+}

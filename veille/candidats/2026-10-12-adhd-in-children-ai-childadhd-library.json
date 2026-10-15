@@ -1,0 +1,26 @@
+{
+  "id": "78e102208a4011f956958345d91019d10ebc4572",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://childadhd.ai/",
+  "title": "ADHD in Children (ai.childadhd/library)",
+  "author": "ai.childadhd",
+  "publishedAt": "2026-10-11T18:44:37.204Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Clinician-reviewed library on ADHD in children — evaluation, treatment, school, parenting.",
+  "raw": {
+    "name": "ai.childadhd/library",
+    "version": "1.0.1",
+    "repository": null,
+    "websiteUrl": "https://childadhd.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-11T18:44:37.204166Z"
+  },
+  "collecteLe": "2026-10-12T07:00:05.610Z",
+  "statut": "nouveau"
+}

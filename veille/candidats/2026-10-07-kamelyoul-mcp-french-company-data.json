@@ -1,0 +1,35 @@
+{
+  "id": "97f427a3e8b074e19432dcfa6057d8a39a9ceb31",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/Kamelyoul/mcp-french-company-data",
+  "title": "Kamelyoul/mcp-french-company-data",
+  "author": "Kamelyoul",
+  "publishedAt": "2026-10-07T03:47:05.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "MCP server: look up French companies in official open data (API Recherche d'entreprises + BODACC). No API key, read-only, Python.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "bodacc",
+      "claude",
+      "cursor",
+      "france",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "open-data",
+      "python",
+      "sirene"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-07T03:47:10Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-07T07:00:10.279Z",
+  "statut": "nouveau"
+}

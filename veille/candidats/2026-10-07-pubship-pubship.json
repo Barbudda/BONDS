@@ -1,0 +1,30 @@
+{
+  "id": "adc752f1366e834ab20661ecc10ae93107f03f45",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/pubship/pubship",
+  "title": "pubship/pubship",
+  "author": "pubship",
+  "publishedAt": "2026-10-07T01:34:34.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Open-source MCP server for Google Play developer workflows. Runs locally with your own credentials.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "android",
+      "gemini-cli-extension",
+      "google-play",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol"
+    ],
+    "language": "Python",
+    "license": "AGPL-3.0",
+    "pushed_at": "2026-10-07T04:10:18Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-07T07:00:10.279Z",
+  "statut": "nouveau"
+}

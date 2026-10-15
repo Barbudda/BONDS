@@ -1,0 +1,30 @@
+{
+  "id": "d824a9da6eff2cc38da6abda5f8eba32176c41b6",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/georgi/claude-mux",
+  "title": "georgi/claude-mux",
+  "author": "georgi",
+  "publishedAt": "2026-10-11T06:59:11.000Z",
+  "stars": 0,
+  "score": 1,
+  "description": "A fast terminal multiplexer for Claude Code sessions, written in Rust",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "claude-code",
+      "multiplexer",
+      "rust",
+      "terminal",
+      "tmux",
+      "tui"
+    ],
+    "language": "Rust",
+    "license": "MIT",
+    "pushed_at": "2026-10-11T06:59:17Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-11T07:00:09.089Z",
+  "statut": "nouveau"
+}

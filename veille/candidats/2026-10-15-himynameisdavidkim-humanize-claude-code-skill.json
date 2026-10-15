@@ -1,0 +1,42 @@
+{
+  "id": "3b5ffd2f13af1ff027607c093e8b589b051ded06",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/HiMyNameIsDavidKim/humanize-claude-code-skill",
+  "title": "HiMyNameIsDavidKim/humanize-claude-code-skill",
+  "author": "HiMyNameIsDavidKim",
+  "publishedAt": "2026-10-14T01:52:25.000Z",
+  "stars": 1,
+  "score": 5,
+  "description": "지난 Claude Code 세션 응답에서 한국어 AI 문체를 찾아 세션마다 가이드로 주입 · 주 1회 자동 재분석 · im-not-ai 분류 체계 · macOS & Windows · MIT",
+  "raw": {
+    "topic": "claude-code-skills",
+    "topics": [
+      "agent-skills",
+      "ai-tells",
+      "ai-writing",
+      "anthropic",
+      "claude",
+      "claude-code",
+      "claude-code-hooks",
+      "claude-code-marketplace",
+      "claude-code-plugin",
+      "claude-code-plugins",
+      "claude-code-skill",
+      "claude-code-skills",
+      "humanize",
+      "humanizer",
+      "korean",
+      "llm",
+      "style-guide",
+      "writing-style"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-14T06:47:11Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-15T07:59:14.448Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "b79f703b57deca91b4b20df024cecb0eea989f3c",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://easyvoice.ae/tts-mcp-server",
+  "title": "EasyVoice text to speech (ae.easyvoice/tts)",
+  "author": "ae.easyvoice",
+  "publishedAt": "2026-10-11T18:47:52.634Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Hosted text-to-speech MCP server: 66 voices in 9 languages, long-form narration, podcasts.",
+  "raw": {
+    "name": "ae.easyvoice/tts",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://easyvoice.ae/tts-mcp-server",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-11T18:47:52.634428Z"
+  },
+  "collecteLe": "2026-10-12T07:00:05.610Z",
+  "statut": "nouveau"
+}

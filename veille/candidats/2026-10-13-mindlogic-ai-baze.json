@@ -1,0 +1,30 @@
+{
+  "id": "6c223baf3e81e7b901e954ac7e3a49605d0f9ab8",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/mindlogic-ai/baze",
+  "title": "mindlogic-ai/baze",
+  "author": "mindlogic-ai",
+  "publishedAt": "2026-10-13T05:02:16.000Z",
+  "stars": 0,
+  "score": 1,
+  "description": "Baze CLI: run Claude Code, Codex, OpenCode and Hermes through the Baze API gateway with one key; generate media, ask studio chatbots, check credits and usage.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "ai-gateway",
+      "baze",
+      "claude-code",
+      "cli",
+      "codex",
+      "opencode"
+    ],
+    "language": "TypeScript",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-10-13T05:10:07Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-13T07:00:06.201Z",
+  "statut": "nouveau"
+}

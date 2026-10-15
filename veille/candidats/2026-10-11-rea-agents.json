@@ -1,0 +1,36 @@
+{
+  "id": "537309660838f663e281ccc76c00a8aeee8ea609",
+  "source": "npm",
+  "kind": "mcp",
+  "url": "https://www.npmjs.com/package/rea-agents",
+  "title": "rea-agents",
+  "author": "GitHub Actions",
+  "publishedAt": "2026-10-11T04:02:45.490Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Reverse engineer anything from your terminal or agent with one CLI and MCP server.",
+  "raw": {
+    "version": "6.4.0",
+    "repository": "https://github.com/morluto/rea",
+    "homepage": "https://github.com/morluto/rea#readme",
+    "license": "MIT",
+    "keywords": [
+      "reverse-engineering",
+      "binary-analysis",
+      "agents",
+      "agent-skills",
+      "cli",
+      "mcp-server",
+      "model-context-protocol",
+      "static-analysis",
+      "disassembler",
+      "decompiler",
+      "mcp",
+      "hopper"
+    ],
+    "downloadsWeekly": 39279,
+    "keyword": "mcp-server"
+  },
+  "collecteLe": "2026-10-11T07:00:09.089Z",
+  "statut": "nouveau"
+}

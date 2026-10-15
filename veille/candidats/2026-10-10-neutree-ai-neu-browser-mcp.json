@@ -1,0 +1,31 @@
+{
+  "id": "a31a995f974567a4da182c5f2b4fd706f69e813e",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/neutree-ai/neu-browser-mcp",
+  "title": "neutree-ai/neu-browser-mcp",
+  "author": "neutree-ai",
+  "publishedAt": "2026-10-09T06:18:09.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "MCP server for remote browser sessions, with pluggable browser backends",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agent",
+      "browser-automation",
+      "cdp",
+      "mcp",
+      "mcp-server",
+      "playwright",
+      "remote-browser"
+    ],
+    "language": "TypeScript",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-10-10T06:17:10Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-10T07:00:05.409Z",
+  "statut": "nouveau"
+}

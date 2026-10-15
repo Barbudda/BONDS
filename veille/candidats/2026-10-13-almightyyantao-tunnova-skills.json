@@ -1,0 +1,27 @@
+{
+  "id": "76fa44955f7ead15dab018befe9455cadba2aeaa",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/almightyYantao/tunnova-skills",
+  "title": "almightyYantao/tunnova-skills",
+  "author": "almightyYantao",
+  "publishedAt": "2026-10-13T01:38:42.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Claude Code skills for Tunnova tunnel gateway: plugin (.tnp) and component hot-update (.tnc) development, packaging, testing and release · Tunnova 隧道网关的插件与组件热更新开发 skill",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "claude-code",
+      "claude-skills",
+      "tunnova"
+    ],
+    "language": null,
+    "license": null,
+    "pushed_at": "2026-10-13T05:23:02Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-13T07:00:06.201Z",
+  "statut": "nouveau"
+}

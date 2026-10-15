@@ -1,0 +1,34 @@
+{
+  "id": "78beabf0a9e10c457708062f167f3a6d73aae257",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/domovoy939/yandex-seo-skill",
+  "title": "domovoy939/yandex-seo-skill",
+  "author": "domovoy939",
+  "publishedAt": "2026-10-14T09:47:36.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "SEO под Яндекс для Claude Code: Вордстат и интент, выдача, коммерческие факторы, Вебмастер, IndexNow, Яндекс Бизнес, Нейро. Работает без ключей API.",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "claude-code",
+      "claude-plugin",
+      "claude-skills",
+      "indexnow",
+      "local-seo",
+      "russian",
+      "seo",
+      "wordstat",
+      "yandex",
+      "yandex-webmaster"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-14T15:04:56Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-15T07:59:14.448Z",
+  "statut": "nouveau"
+}

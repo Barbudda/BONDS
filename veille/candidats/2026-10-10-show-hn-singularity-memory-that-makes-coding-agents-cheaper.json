@@ -1,0 +1,21 @@
+{
+  "id": "4f198c432f754e82f662d9b56c3bd81788d9187b",
+  "source": "hn",
+  "kind": "inconnu",
+  "url": "https://github.com/pandacover/singularity",
+  "title": "Show HN: Singularity – memory that makes coding agents cheaper on repeat work",
+  "author": "luvmakin",
+  "publishedAt": "2026-10-08T11:47:16.000Z",
+  "stars": 4,
+  "score": 3,
+  "description": "Coding agents start every session from zero. Ask Claude Code for a change like one it made last week and it reads the same files again, falls into the same test traps again, and you pay for all of it again. Singularity learns from your finished sessions (change committed, tests passing): where each",
+  "raw": {
+    "objectID": "50004683",
+    "hnUrl": "https://news.ycombinator.com/item?id=50004683",
+    "points": 4,
+    "num_comments": 0,
+    "query": "claude code"
+  },
+  "collecteLe": "2026-10-10T07:00:05.409Z",
+  "statut": "nouveau"
+}

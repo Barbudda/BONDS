@@ -1,0 +1,20 @@
+{
+  "id": "42929b83922d94350f5705d0575ec2ca2b18e1f0",
+  "source": "atom-feeds",
+  "kind": "plugin",
+  "url": "https://github.com/anthropics/claude-plugins-official/commit/c45209fd0c089108e0468ed282bd4dc0dae361a4",
+  "title": "anthropics/claude-plugins-official — security-guidance: report gateway routing and inner CLI stderr in rev…",
+  "author": "mhegazy",
+  "publishedAt": "2026-10-14T12:12:30.000Z",
+  "stars": 0,
+  "score": 6,
+  "description": "security-guidance: report gateway routing and inner CLI stderr in review telemetry Review rows gain two diagnostic keys, appended last so they never displace an existing key: - gateway_cfg: 1 when ANTHROPIC_BASE_URL names a host other than api.anthropic.com, 2 when ANTHROPIC_CUSTOM_HEADERS lines",
+  "raw": {
+    "repo": "anthropics/claude-plugins-official",
+    "feed": "commits",
+    "feedUrl": "https://github.com/anthropics/claude-plugins-official/commits.atom",
+    "entryId": "tag:github.com,2008:Grit::Commit/c45209fd0c089108e0468ed282bd4dc0dae361a4"
+  },
+  "collecteLe": "2026-10-15T07:59:14.448Z",
+  "statut": "nouveau"
+}

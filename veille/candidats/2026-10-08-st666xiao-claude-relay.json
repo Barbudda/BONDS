@@ -1,0 +1,29 @@
+{
+  "id": "a25b84c3174d18f824b58ea2a3cb32358769c693",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/st666xiao/claude-relay",
+  "title": "st666xiao/claude-relay",
+  "author": "st666xiao",
+  "publishedAt": "2026-10-08T04:31:54.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Opus 指挥，干活模型执行，Haiku 验收，Sonnet 审查：靠流程约束，不靠模型自觉。",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "ai-workflow",
+      "claude-code",
+      "claude-skills",
+      "code-review",
+      "multi-agent"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-08T04:32:06Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-08T07:00:03.720Z",
+  "statut": "nouveau"
+}

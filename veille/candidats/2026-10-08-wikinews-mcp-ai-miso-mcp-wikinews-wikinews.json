@@ -1,0 +1,26 @@
+{
+  "id": "f71a86a64823bc0d4e48a88c59731d9f7887bc2e",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://wikinews.mcp.miso.ai/",
+  "title": "Wikinews MCP (ai.miso.mcp.wikinews/wikinews)",
+  "author": "ai.miso.mcp.wikinews",
+  "publishedAt": "2026-10-06T09:35:11.018Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Search 20,000+ Wikinews articles (2004-present), with sources. Miso demo at wikinews.mcp.miso.ai",
+  "raw": {
+    "name": "ai.miso.mcp.wikinews/wikinews",
+    "version": "0.1.1",
+    "repository": null,
+    "websiteUrl": "https://wikinews.mcp.miso.ai/",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-06T09:35:11.018868Z"
+  },
+  "collecteLe": "2026-10-08T07:00:03.720Z",
+  "statut": "nouveau"
+}

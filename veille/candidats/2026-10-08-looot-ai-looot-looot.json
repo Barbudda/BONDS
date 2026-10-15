@@ -1,0 +1,26 @@
+{
+  "id": "1b3519e174e30e20b156be93a0ca893f020e781c",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://looot.ai/",
+  "title": "looot (ai.looot/looot)",
+  "author": "ai.looot",
+  "publishedAt": "2026-10-07T23:22:26.811Z",
+  "stars": 0,
+  "score": 2,
+  "description": "One key and one balance for 2,500+ data APIs from 90+ providers. Your AI agent pays per call.",
+  "raw": {
+    "name": "ai.looot/looot",
+    "version": "1.0.1",
+    "repository": null,
+    "websiteUrl": "https://looot.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-07T23:22:26.811857Z"
+  },
+  "collecteLe": "2026-10-08T07:00:03.720Z",
+  "statut": "nouveau"
+}

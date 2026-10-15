@@ -1,0 +1,36 @@
+{
+  "id": "6325b4d1c9ebdd81b8310cc479ecde2e6e444b73",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/tlejay/data-video-kit",
+  "title": "tlejay/data-video-kit",
+  "author": "tlejay",
+  "publishedAt": "2026-10-13T02:33:34.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Claude Code skills + Python scripts that turn a CSV into a narrated 60-second vertical video: angle, script, ElevenLabs voice, music, captions, HTML motion graphics → MP4.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "claude-code",
+      "claude-skills",
+      "data-storytelling",
+      "elevenlabs",
+      "ffmpeg",
+      "motion-graphics",
+      "open-data",
+      "playwright",
+      "reels",
+      "short-video",
+      "text-to-speech",
+      "thai"
+    ],
+    "language": "HTML",
+    "license": "MIT",
+    "pushed_at": "2026-10-13T03:27:47Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-13T07:00:06.201Z",
+  "statut": "nouveau"
+}

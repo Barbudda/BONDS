@@ -1,0 +1,21 @@
+{
+  "id": "63a0e7dec10606e6744012e0374a3964f471b304",
+  "source": "hn",
+  "kind": "inconnu",
+  "url": "https://github.com/theonly1me/shadowclone",
+  "title": "Show HN: shadowclone, skills learned from your coding agent corrections",
+  "author": "theonly1me",
+  "publishedAt": "2026-10-13T10:26:52.000Z",
+  "stars": 3,
+  "score": 3,
+  "description": "shadowclone reads the coding-agent sessions already on your disk, finds where you corrected the agent and turns those corrections into skills your agents load next time. It supports Claude Code, Codex, Cursor, Pi, and Antigravity. Every capture source is off by default and has its own consent settin",
+  "raw": {
+    "objectID": "50069498",
+    "hnUrl": "https://news.ycombinator.com/item?id=50069498",
+    "points": 3,
+    "num_comments": 1,
+    "query": "claude skill"
+  },
+  "collecteLe": "2026-10-15T07:59:14.448Z",
+  "statut": "nouveau"
+}

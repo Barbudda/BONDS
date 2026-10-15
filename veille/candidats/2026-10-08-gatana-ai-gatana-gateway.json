@@ -1,0 +1,26 @@
+{
+  "id": "547f8b549e19bbc6786a8b2b70b8baa2950b5ea0",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://www.gatana.ai/",
+  "title": "Gatana (ai.gatana/gateway)",
+  "author": "ai.gatana",
+  "publishedAt": "2026-10-06T08:46:27.899Z",
+  "stars": 0,
+  "score": 3,
+  "description": "MCP gateway for every MCP server, OpenAPI spec and FaaS tool behind one URL: SSO, SCIM, audit logs.",
+  "raw": {
+    "name": "ai.gatana/gateway",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://www.gatana.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-06T08:46:27.899813Z"
+  },
+  "collecteLe": "2026-10-08T07:00:03.720Z",
+  "statut": "nouveau"
+}

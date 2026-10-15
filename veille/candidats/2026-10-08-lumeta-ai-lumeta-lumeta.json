@@ -1,0 +1,26 @@
+{
+  "id": "42f0820d27eb3b61253182adeb0f36c230be44f2",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://registry.modelcontextprotocol.io/v0/servers/ai.lumeta%2Flumeta",
+  "title": "Lumeta (ai.lumeta/lumeta)",
+  "author": "ai.lumeta",
+  "publishedAt": "2026-10-06T08:44:22.537Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Make images, video and audio with your Lumeta account, credits and saved Shelf items.",
+  "raw": {
+    "name": "ai.lumeta/lumeta",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": null,
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-06T08:44:22.537725Z"
+  },
+  "collecteLe": "2026-10-08T07:00:03.720Z",
+  "statut": "nouveau"
+}

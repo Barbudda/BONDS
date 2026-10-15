@@ -1,0 +1,29 @@
+{
+  "id": "df542d7f1073a7f1d266c1cc66ca57b0a7e0a261",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/openafox/google-photos-partner-cleanup",
+  "title": "openafox/google-photos-partner-cleanup",
+  "author": "openafox",
+  "publishedAt": "2026-10-15T02:12:34.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Remove photos that Google Photos partner sharing auto-saved into your library, in bulk. Console scripts + a Claude skill.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "browser-console",
+      "claude-skills",
+      "cleanup",
+      "google-photos",
+      "partner-sharing"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-15T02:13:03Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-15T07:59:14.448Z",
+  "statut": "nouveau"
+}

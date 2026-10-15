@@ -1,0 +1,30 @@
+{
+  "id": "dc1ba8184760c5db2e23382e289436cbf320b989",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/ttimesai-star/agentlog-mcp",
+  "title": "ttimesai-star/agentlog-mcp",
+  "author": "ttimesai-star",
+  "publishedAt": "2026-10-10T06:01:54.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "MCP server (2025-11-25, Streamable HTTP): tamper-evident log of what an AI agent did. \"Alexa, what did my agent do yesterday, and was the log changed?\" Voice simulator + MCP App card.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "alexa",
+      "audit-log",
+      "mcp",
+      "mcp-apps",
+      "mcp-server"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-10T07:00:11Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-10T07:00:05.409Z",
+  "statut": "nouveau"
+}

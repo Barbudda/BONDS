@@ -1,0 +1,32 @@
+{
+  "id": "bdf5faab603ace3dcec5db5ac1d2f7b69f1a35f2",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/orgsync-ai/plugins",
+  "title": "orgsync-ai/plugins",
+  "author": "orgsync-ai",
+  "publishedAt": "2026-10-09T11:54:53.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "OrgSync plugins: your company's approved context, with citations, in Claude Code, Claude Desktop, claude.ai, Codex and ChatGPT.",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "chatgpt",
+      "claude",
+      "claude-code",
+      "claude-plugin",
+      "codex",
+      "company-knowledge",
+      "mcp",
+      "model-context-protocol"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-10-09T13:23:08Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-10T07:00:05.409Z",
+  "statut": "nouveau"
+}

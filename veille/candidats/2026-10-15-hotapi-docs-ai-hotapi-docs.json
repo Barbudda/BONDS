@@ -1,0 +1,26 @@
+{
+  "id": "7144ccbedcd7fae75552859002d477fa5b20403f",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://hotapi.ai/docs",
+  "title": "HotAPI Docs (ai.hotapi/docs)",
+  "author": "ai.hotapi",
+  "publishedAt": "2026-10-13T17:06:12.128Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Read-only HotAPI documentation: search integration guides and inspect OpenAPI operations.",
+  "raw": {
+    "name": "ai.hotapi/docs",
+    "version": "1.0.1",
+    "repository": null,
+    "websiteUrl": "https://hotapi.ai/docs",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-13T17:06:12.1285Z"
+  },
+  "collecteLe": "2026-10-15T07:59:14.448Z",
+  "statut": "nouveau"
+}

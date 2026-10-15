@@ -1,0 +1,26 @@
+{
+  "id": "e072be44637f3253969531344ab6d3889a98e4a9",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://plantguide.ae/agents",
+  "title": "Plant Guide: Dubai gardening research (ae.plantguide/dubai-gardening)",
+  "author": "ae.plantguide",
+  "publishedAt": "2026-10-07T06:55:35.364Z",
+  "stars": 0,
+  "score": -1,
+  "description": "What to plant in Dubai each month, plant care in the heat, garden styles and Garden Care prices.",
+  "raw": {
+    "name": "ae.plantguide/dubai-gardening",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://plantguide.ae/agents",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-07T06:55:35.364125Z"
+  },
+  "collecteLe": "2026-10-07T07:00:10.279Z",
+  "statut": "nouveau"
+}

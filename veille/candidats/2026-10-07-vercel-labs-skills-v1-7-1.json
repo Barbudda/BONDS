@@ -1,0 +1,20 @@
+{
+  "id": "5e17923401c81191ec5aca5af9ede1032aad9254",
+  "source": "atom-feeds",
+  "kind": "skill",
+  "url": "https://github.com/vercel-labs/skills/releases/tag/v1.7.1",
+  "title": "vercel-labs/skills — v1.7.1",
+  "author": "github-actions[bot]",
+  "publishedAt": "2026-10-06T19:36:13.000Z",
+  "stars": 0,
+  "score": 8,
+  "description": "Changelog Use skills.sh telemetry endpoints directly (#2391) Onboard skills CLI to Agent Factory (#2363) test: restore private repo CI coverage (#2328) fix: treat Pi as a universal (.agents/skills) agent (#2316) fix: skip unchanged project skills in skills update (#2315) Record global installs from",
+  "raw": {
+    "repo": "vercel-labs/skills",
+    "feed": "releases",
+    "feedUrl": "https://github.com/vercel-labs/skills/releases.atom",
+    "entryId": "tag:github.com,2008:Repository/1134543109/v1.7.1"
+  },
+  "collecteLe": "2026-10-07T07:00:10.279Z",
+  "statut": "nouveau"
+}

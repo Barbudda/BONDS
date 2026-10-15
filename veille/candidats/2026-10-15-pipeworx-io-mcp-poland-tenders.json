@@ -1,0 +1,29 @@
+{
+  "id": "28a254d6afd5dead46dd21e8daf199e7b36316cb",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/pipeworx-io/mcp-poland-tenders",
+  "title": "pipeworx-io/mcp-poland-tenders",
+  "author": "pipeworx-io",
+  "publishedAt": "2026-10-15T03:52:34.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Poland public procurement MCP — official e-Zamówienia notice feed (keyless).",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "pipeworx",
+      "poland-tenders"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-15T03:52:38Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-15T07:59:14.448Z",
+  "statut": "nouveau"
+}

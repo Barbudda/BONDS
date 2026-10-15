@@ -1,0 +1,30 @@
+{
+  "id": "93a79b3564209494446153c071a70f46f321e1e6",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/jibarix/nouez",
+  "title": "jibarix/nouez",
+  "author": "jibarix",
+  "publishedAt": "2026-10-07T03:29:52.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "MCP server that lets Claude Code consult read-only Codex sessions: second opinions, reviews and research without leaving Claude.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "claude-code",
+      "code-review",
+      "codex",
+      "mcp",
+      "mcp-server"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-07T03:29:59Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-07T07:00:10.279Z",
+  "statut": "nouveau"
+}

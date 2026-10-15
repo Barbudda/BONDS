@@ -1,0 +1,34 @@
+{
+  "id": "ad2ce7914a0ae08c3e50be02bdb91b770f56c839",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/m4bwav/roblox-agent",
+  "title": "m4bwav/roblox-agent",
+  "author": "m4bwav",
+  "publishedAt": "2026-10-11T03:30:55.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Evergreen skills for building Roblox games with AI coding agents (Claude Code, Codex, Cursor, Copilot): Studio MCP done safely, code on disk, Luau checks without Studio, Open Cloud, secure-code rules",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "claude-code-plugin",
+      "evergreen",
+      "luau",
+      "mcp",
+      "open-cloud",
+      "roblox",
+      "roblox-studio",
+      "rojo"
+    ],
+    "language": "Python",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-10-11T04:35:17Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-11T07:00:09.089Z",
+  "statut": "nouveau"
+}

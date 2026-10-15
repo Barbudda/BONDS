@@ -1,0 +1,26 @@
+{
+  "id": "ac9bfcd7a5ab3a583f54edf1d166e5685500c431",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/giljoai/giljo-hq",
+  "title": "Giljo HQ (ai.giljo/hq)",
+  "author": "ai.giljo",
+  "publishedAt": "2026-10-13T20:08:48.108Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Context engineering for AI coding agents: product context, project missions, and 360 memory.",
+  "raw": {
+    "name": "ai.giljo/hq",
+    "version": "2.7.0",
+    "repository": "https://github.com/giljoai/giljo-hq",
+    "websiteUrl": "https://giljo.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-13T20:08:48.108668Z"
+  },
+  "collecteLe": "2026-10-15T07:59:14.448Z",
+  "statut": "nouveau"
+}

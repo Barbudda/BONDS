@@ -1,0 +1,26 @@
+{
+  "id": "3705283d19671001d11f526d976a547ab2db5d4e",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://dispatchmind.ai/",
+  "title": "DispatchMind (ai.dispatchmind/dispatchmind)",
+  "author": "ai.dispatchmind",
+  "publishedAt": "2026-10-12T14:44:23.381Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Job management for service companies: look up, book, tag, assign and note jobs from your AI.",
+  "raw": {
+    "name": "ai.dispatchmind/dispatchmind",
+    "version": "2.0.0",
+    "repository": null,
+    "websiteUrl": "https://dispatchmind.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-12T14:44:23.3812Z"
+  },
+  "collecteLe": "2026-10-13T07:00:06.201Z",
+  "statut": "nouveau"
+}

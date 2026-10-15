@@ -1,0 +1,30 @@
+{
+  "id": "d7620a816ef5874d13c49e0a8c6b063198e8b12b",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/hieuvo/claude-imgview",
+  "title": "hieuvo/claude-imgview",
+  "author": "hieuvo",
+  "publishedAt": "2026-10-11T06:32:43.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Preview images inside Claude Code: hover a chip under a reply to pop the picture up, or open one in a pane with /img <path>. A Claude Code plugin (hooks module).",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "claude-code",
+      "claude-code-marketplace",
+      "claude-code-plugin",
+      "claude-plugin",
+      "image-preview",
+      "terminal"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-11T06:32:50Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-11T07:00:09.089Z",
+  "statut": "nouveau"
+}

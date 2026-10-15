@@ -1,0 +1,31 @@
+{
+  "id": "3b7059753706a04c4280f2127e52ed1b93748cd3",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/fairview2311/claude-code-skills-plugins-samples",
+  "title": "fairview2311/claude-code-skills-plugins-samples",
+  "author": "fairview2311",
+  "publishedAt": "2026-10-10T05:51:55.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Companion code for the book Claude Code Skills & Plugins: skills, hooks, a subagent, plugin evals, and a private marketplace, built step by step on one project",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agentic-coding",
+      "anthropic",
+      "book-samples",
+      "claude-code",
+      "claude-code-hooks",
+      "claude-code-plugins",
+      "claude-skills"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-10T06:05:29Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-10T07:00:05.409Z",
+  "statut": "nouveau"
+}

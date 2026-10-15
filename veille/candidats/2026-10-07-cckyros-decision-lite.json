@@ -1,0 +1,29 @@
+{
+  "id": "1aabeca1a940bacc9249910b800c03ca82cb257b",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/cckyros/decision-lite",
+  "title": "cckyros/decision-lite",
+  "author": "cckyros",
+  "publishedAt": "2026-10-07T06:46:38.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "A Jev-compatible decision layer as an MCP server: typed noul/choice/score questions with probability distributions and confidence. Pluggable backends (local needle/laya models or any OpenAI-compatible endpoint), calibration tracking, conditions v1, eval harness.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "agent",
+      "decision-layer",
+      "llm",
+      "mcp",
+      "mcp-server"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-07T06:46:44Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-07T07:00:10.279Z",
+  "statut": "nouveau"
+}

@@ -93,7 +93,10 @@ export function verifierSignaux(r, proj, fichiers, lireTexte) {
     if (/(privacy|confidentialit|rgpd|politique[-_ ]?de[-_ ]?confidentialite)/i.test(chemin)) aConfidentialite = true;
     if (/href=["'][^"']*(terms|cgu|cgv|conditions|mentions-legales|legal)/i.test(text)) aCgu = true;
     if (/href=["'][^"']*(privacy|confidentialite|rgpd)/i.test(text)) aConfidentialite = true;
-    if (COLLECTE.test(text)) collecte = true;
+    // La collecte se prouve dans le code ou le balisage, jamais dans de la prose : un brief qui parle
+    // d'un formulaire ou d'une newsletter ne doit pas rendre les signaux 26 et 27 bloquants.
+    const doc = ext === ".md" || ext === ".mdx" || ext === ".txt";
+    if (!doc && COLLECTE.test(text)) collecte = true;
     if (/\bfetch\(|useQuery\(|useSWR\(|supabase\.|prisma\.|getServerSideProps|drizzle/.test(text)) aDesDonnees = true;
     if (/Skeleton|animate-pulse|skeleton/.test(text)) aSquelette = true;
     if (composant && /\bbg-(black|zinc-950|neutral-950|gray-950|slate-950|stone-950)\b/.test(text)) fondSombre = true;

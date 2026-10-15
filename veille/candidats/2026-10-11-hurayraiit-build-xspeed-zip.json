@@ -1,0 +1,30 @@
+{
+  "id": "c4c36c0d7a2d98e5a370e2b7594839b0fa188f0c",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/HurayraIIT/build-xspeed-zip",
+  "title": "HurayraIIT/build-xspeed-zip",
+  "author": "HurayraIIT",
+  "publishedAt": "2026-10-11T06:03:07.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent skill that builds a testable zip of the xSpeed / xSpeed Pro WordPress plugin from any branch, tag, commit or PR, in a throwaway git worktree. Pure bash.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "bash",
+      "claude-code",
+      "codex",
+      "cursor",
+      "wordpress"
+    ],
+    "language": "Shell",
+    "license": "MIT",
+    "pushed_at": "2026-10-11T06:03:14Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-11T07:00:09.089Z",
+  "statut": "nouveau"
+}

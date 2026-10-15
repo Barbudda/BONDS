@@ -1,0 +1,26 @@
+{
+  "id": "a1b4f5d58b523d6615b2cab894a431c45bc41685",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://registry.modelcontextprotocol.io/v0/servers/ai.kaiv%2Fbridge",
+  "title": "ai.kaiv/bridge",
+  "author": "ai.kaiv",
+  "publishedAt": "2026-10-09T17:48:38.341Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Turn any OpenAPI spec or API docs link into a hosted MCP server. Free Kaiva Bridge account.",
+  "raw": {
+    "name": "ai.kaiv/bridge",
+    "version": "1.0.1",
+    "repository": null,
+    "websiteUrl": null,
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-09T17:48:38.341263Z"
+  },
+  "collecteLe": "2026-10-10T07:00:05.409Z",
+  "statut": "nouveau"
+}

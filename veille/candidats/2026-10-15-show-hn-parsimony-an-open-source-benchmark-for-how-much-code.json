@@ -1,0 +1,21 @@
+{
+  "id": "0a248ec435157a651280b45809de07543b0e3205",
+  "source": "hn",
+  "kind": "inconnu",
+  "url": "https://parsimony.lasu.dev/",
+  "title": "Show HN: Parsimony – an open-source benchmark for how much code AI models add",
+  "author": "lasu",
+  "publishedAt": "2026-10-13T19:50:31.000Z",
+  "stars": 77,
+  "score": -2,
+  "description": "Existing benchmarks measure solve rate and token output&#x2F;cost, but don't punish excess code, which makes a codebase harder to work with in the long term. I wanted to measure this since it matters most for long-term projects. Method: it takes the patches that benchmarks already publish (DeepSWE,",
+  "raw": {
+    "objectID": "50077619",
+    "hnUrl": "https://news.ycombinator.com/item?id=50077619",
+    "points": 77,
+    "num_comments": 17,
+    "query": "claude code"
+  },
+  "collecteLe": "2026-10-15T07:59:14.448Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "7878fe2c9a8a66c97fb0f776bfa5ee53f6d676e1",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/BobChochola/claude-qa-test-design",
+  "title": "BobChochola/claude-qa-test-design",
+  "author": "BobChochola",
+  "publishedAt": "2026-10-14T07:43:55.000Z",
+  "stars": 1,
+  "score": 2,
+  "description": "Claude skill + plugin for QA: reads every comment, linked ticket, image and attachment in your Jira/Notion tab group, asks all questions once, and delivers test cases as a spreadsheet.",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "claude",
+      "claude-code",
+      "claude-plugin",
+      "jira",
+      "qa",
+      "software-testing",
+      "test-cases"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-14T08:16:18Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-15T07:59:14.448Z",
+  "statut": "nouveau"
+}

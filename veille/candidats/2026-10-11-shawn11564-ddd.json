@@ -1,0 +1,30 @@
+{
+  "id": "2c74fdf59307df3ae2f3f633129f43670e71ae05",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Shawn11564/ddd",
+  "title": "Shawn11564/ddd",
+  "author": "Shawn11564",
+  "publishedAt": "2026-10-11T01:43:21.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Document-Driven Development: an agent skill (Claude Code, Codex) that builds from a planning doc you keep rewriting",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "claude-code-plugin",
+      "codex",
+      "developer-tools",
+      "google-docs"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-11T06:12:12Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-11T07:00:09.089Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "f52703fcd01a3b8bd088ad6e8eaf6a5c370227a7",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://immokit.ai/",
+  "title": "immokit.ai — Auskunft zu Grundstück und Immobilie (ai.immokit/mcp)",
+  "author": "ai.immokit",
+  "publishedAt": "2026-10-09T16:56:37.648Z",
+  "stars": 0,
+  "score": 2,
+  "description": "German land values, cadastral parcels and development plans by address, with source attribution.",
+  "raw": {
+    "name": "ai.immokit/mcp",
+    "version": "1.0.1",
+    "repository": null,
+    "websiteUrl": "https://immokit.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-09T16:56:37.648461Z"
+  },
+  "collecteLe": "2026-10-10T07:00:05.409Z",
+  "statut": "nouveau"
+}

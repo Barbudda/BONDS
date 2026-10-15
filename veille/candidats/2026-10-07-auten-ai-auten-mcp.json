@@ -1,0 +1,29 @@
+{
+  "id": "b84bb1f64e93e3b5aedb129e8a58ac9bcf8bb4d7",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/auten-ai/auten-mcp",
+  "title": "Auten (ai.auten/mcp)",
+  "author": "ai.auten",
+  "publishedAt": "2026-10-06T14:23:26.775Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Computer use for Claude Code, Codex, Cursor or any MCP client on Mac, Windows and Linux.",
+  "raw": {
+    "name": "ai.auten/mcp",
+    "version": "0.1.1",
+    "repository": "https://github.com/auten-ai/auten-mcp",
+    "websiteUrl": "https://auten.ai/mcp",
+    "remotes": [],
+    "packages": [
+      {
+        "registryType": "npm",
+        "identifier": "@autenai/mcp"
+      }
+    ],
+    "status": "active",
+    "updatedAt": "2026-10-06T14:23:26.775173Z"
+  },
+  "collecteLe": "2026-10-07T07:00:10.279Z",
+  "statut": "nouveau"
+}

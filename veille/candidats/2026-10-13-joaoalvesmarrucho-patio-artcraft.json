@@ -1,0 +1,30 @@
+{
+  "id": "1e3e964e4894c7f9eff3d08820c101508e27492f",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/joaoalvesmarrucho/patio-artcraft",
+  "title": "joaoalvesmarrucho/patio-artcraft",
+  "author": "joaoalvesmarrucho",
+  "publishedAt": "2026-10-13T04:43:57.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Patio's open-source AI skill for ArtCraft: drive VectorCraft through its official MCP route, one folder per job, pinned official releases. MIT.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "artcraft",
+      "claude-code",
+      "design-tools",
+      "mcp",
+      "vectorcraft"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-13T04:44:14Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-13T07:00:06.201Z",
+  "statut": "nouveau"
+}

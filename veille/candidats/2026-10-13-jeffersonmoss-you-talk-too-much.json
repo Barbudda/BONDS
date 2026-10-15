@@ -1,0 +1,29 @@
+{
+  "id": "9bbf0f7ce0ca54db0bda83afd9ca9ba9bc94e196",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/jeffersonmoss/you-talk-too-much",
+  "title": "jeffersonmoss/you-talk-too-much",
+  "author": "jeffersonmoss",
+  "publishedAt": "2026-10-13T04:26:42.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "you-talk-too-much LLM verbosity skill: compare an uncapped baseline with five isolated rewrites and get a short verdict.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "codex",
+      "llm",
+      "verbosity"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-13T04:26:47Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-13T07:00:06.201Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "1969d52bdbee3f5203956713ee2b410d94b55a35",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/popoaichuiniu/citedock",
+  "title": "popoaichuiniu/citedock",
+  "author": "popoaichuiniu",
+  "publishedAt": "2026-10-11T02:03:24.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "A local knowledge base for AI agents. Search, cite, and manage documents through MCP, with Qdrant, Qwen3 embeddings, and a web UI.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "document-management",
+      "embeddings",
+      "knowledge-base",
+      "local-first",
+      "mcp",
+      "mcp-server",
+      "mlx",
+      "pdf",
+      "qdrant",
+      "qwen3",
+      "rag",
+      "semantic-search",
+      "typescript"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-11T02:44:44Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-11T07:00:09.089Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "37688767e0b0eff04963f4fef0149b007a9ad583",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/MarchuGit/color-scales",
+  "title": "MarchuGit/color-scales",
+  "author": "MarchuGit",
+  "publishedAt": "2026-10-08T03:05:47.000Z",
+  "stars": 1,
+  "score": 5,
+  "description": "Claude skill that turns a brand palette into consistent color scales for design systems: places each color by lightness, merges similar colors into one scale, exports to Figma, CSS and tokens.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "accessibility",
+      "claude-skills",
+      "color-scales",
+      "design-system",
+      "design-systems",
+      "design-tokens",
+      "figma",
+      "oklch",
+      "oklch-colors"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-08T03:18:06Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-08T07:00:03.720Z",
+  "statut": "nouveau"
+}

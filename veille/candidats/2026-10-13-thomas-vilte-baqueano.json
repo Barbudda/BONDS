@@ -1,0 +1,34 @@
+{
+  "id": "1f3fe943ff858f0e9da0d9b359b5b90aff29261b",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/thomas-vilte/baqueano",
+  "title": "thomas-vilte/baqueano",
+  "author": "thomas-vilte",
+  "publishedAt": "2026-10-13T04:17:31.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Research agent in Go that finds real problems people report on Hacker News, Stack Exchange and GitHub, and returns a cited report. Built from scratch on the Claude API: custom tool-use loop, context management, evals and OpenTelemetry traces.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "evals",
+      "go",
+      "golang",
+      "llm",
+      "mcp-server",
+      "model-context-protocol",
+      "opentelemetry",
+      "research-agent",
+      "tool-use"
+    ],
+    "language": null,
+    "license": "Apache-2.0",
+    "pushed_at": "2026-10-13T04:17:33Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-13T07:00:06.201Z",
+  "statut": "nouveau"
+}

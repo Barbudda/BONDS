@@ -1,0 +1,25 @@
+{
+  "id": "0825ada458bebb8fd7c58308773c7b34178962e9",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/maomaoxyz1/dfi-skill",
+  "title": "maomaoxyz1/dfi-skill",
+  "author": "maomaoxyz1",
+  "publishedAt": "2026-10-07T05:10:10.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "dfi = Detect / Find / Install —— 给 AI Agent 用的技能发现与安装流水线：GitHub 检索、许可证核验、稀疏下载、八类安全审查后安装。",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills"
+    ],
+    "language": "Shell",
+    "license": "MIT",
+    "pushed_at": "2026-10-07T05:31:56Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-07T07:00:10.279Z",
+  "statut": "nouveau"
+}

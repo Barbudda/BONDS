@@ -1,0 +1,34 @@
+{
+  "id": "7d93316f4b42fbe75e72cb6ec889eb3644836276",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Cennyk-learner/proposal-polish-zh",
+  "title": "Cennyk-learner/proposal-polish-zh",
+  "author": "Cennyk-learner",
+  "publishedAt": "2026-10-10T06:31:22.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "中文申报书写作润色 Agent Skill：评估、改写、图表与封面规范、盲审脱敏、数字与目录核对。Review and rewrite Chinese-language proposals for review panels.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "academic-writing",
+      "agent-skills",
+      "chinese-writing",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-skills",
+      "humanizer",
+      "llm",
+      "prompt-engineering",
+      "proposal-writing"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-10T06:31:47Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-10T07:00:05.409Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "4304281da55d4fcf7254fe488db52788cb006470",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://www.bithuman.ai/mcp",
+  "title": "bitHuman (ai.bithuman/characters)",
+  "author": "ai.bithuman",
+  "publishedAt": "2026-10-08T04:00:20.766Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Animated AI characters in your chat: short clips of a character saying your words, or a live talk.",
+  "raw": {
+    "name": "ai.bithuman/characters",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://www.bithuman.ai/mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-08T04:00:20.766217Z"
+  },
+  "collecteLe": "2026-10-08T07:00:03.720Z",
+  "statut": "nouveau"
+}

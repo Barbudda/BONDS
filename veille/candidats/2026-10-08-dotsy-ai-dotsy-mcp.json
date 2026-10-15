@@ -1,0 +1,26 @@
+{
+  "id": "892fd5a3ec714a82eeed4d8bd2eeb0b6dc6e243a",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://dotsy.ai/",
+  "title": "Dotsy (ai.dotsy/mcp)",
+  "author": "ai.dotsy",
+  "publishedAt": "2026-10-06T14:35:49.051Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Build and publish static sites on Dotsy with draft-first MCP tools, OAuth Connect, and API keys.",
+  "raw": {
+    "name": "ai.dotsy/mcp",
+    "version": "0.3.0",
+    "repository": null,
+    "websiteUrl": "https://dotsy.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-06T14:35:49.051406Z"
+  },
+  "collecteLe": "2026-10-08T07:00:03.720Z",
+  "statut": "nouveau"
+}

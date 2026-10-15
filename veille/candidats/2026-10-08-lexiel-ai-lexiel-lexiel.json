@@ -1,0 +1,26 @@
+{
+  "id": "aa8bca7566b14a9ab9951b37a7772267f8c24764",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://lexiel.ai/es/integraciones",
+  "title": "Lexiel (ai.lexiel/lexiel)",
+  "author": "ai.lexiel",
+  "publishedAt": "2026-10-05T14:53:35.141Z",
+  "stars": 0,
+  "score": -4,
+  "description": "Verify legal citations and search case law and legislation from your AI assistant.",
+  "raw": {
+    "name": "ai.lexiel/lexiel",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://lexiel.ai/es/integraciones",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-05T14:53:35.141845Z"
+  },
+  "collecteLe": "2026-10-08T07:00:03.720Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "d0feb5bd90dc01d51508c7f859894d42f8189a9e",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/ystory/pstack-for-codex",
+  "title": "ystory/pstack-for-codex",
+  "author": "ystory",
+  "publishedAt": "2026-10-15T07:59:11.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Unofficial Codex adaptation of pstack workflows, skills, and agents, with native Codex and Claude Code execution.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "agent-workflows",
+      "claude-code",
+      "codex",
+      "developer-tools",
+      "openai-codex",
+      "pstack"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-15T07:59:57Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-15T07:59:14.448Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "56c72d5564022c126fcbc9180ceb3d3529d6f5df",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://circuit-sim.enscon.ai/docs/api",
+  "title": "Circuit Sim Lab (電路模擬實驗室) (ai.enscon/circuit-sim)",
+  "author": "ai.enscon",
+  "publishedAt": "2026-10-11T03:28:47.145Z",
+  "stars": 0,
+  "score": -1,
+  "description": "PCB calculators: trace impedance, crosstalk, diff skew, crystal load cap, Vout tolerance, inrush.",
+  "raw": {
+    "name": "ai.enscon/circuit-sim",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://circuit-sim.enscon.ai/docs/api",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-11T03:28:47.145605Z"
+  },
+  "collecteLe": "2026-10-11T07:00:09.089Z",
+  "statut": "nouveau"
+}

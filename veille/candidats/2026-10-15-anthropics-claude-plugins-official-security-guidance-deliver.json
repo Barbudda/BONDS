@@ -1,0 +1,20 @@
+{
+  "id": "d119b0caa28331c4d13af8b064c3c98b4110589b",
+  "source": "atom-feeds",
+  "kind": "plugin",
+  "url": "https://github.com/anthropics/claude-plugins-official/commit/8d392c8169665866be1d95f2bfeda5aaae7149dd",
+  "title": "anthropics/claude-plugins-official — security-guidance: deliver commit and push findings on stderr (#6379)",
+  "author": "mhegazy",
+  "publishedAt": "2026-10-13T20:46:31.000Z",
+  "stars": 0,
+  "score": 7,
+  "description": "security-guidance: deliver commit and push findings on stderr (#6379) Commit and push findings went only into hookSpecificOutput.additionalContext, which Claude Code's asyncRewake path never reads: it shows Claude stderr, or stdout when stderr is empty. When the agentic reviewer's inner CLI printed",
+  "raw": {
+    "repo": "anthropics/claude-plugins-official",
+    "feed": "commits",
+    "feedUrl": "https://github.com/anthropics/claude-plugins-official/commits.atom",
+    "entryId": "tag:github.com,2008:Grit::Commit/8d392c8169665866be1d95f2bfeda5aaae7149dd"
+  },
+  "collecteLe": "2026-10-15T07:59:14.448Z",
+  "statut": "nouveau"
+}

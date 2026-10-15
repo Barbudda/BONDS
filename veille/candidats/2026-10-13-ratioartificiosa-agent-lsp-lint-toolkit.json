@@ -1,0 +1,33 @@
+{
+  "id": "7abbacd1ce80b3b3d52d0d97b4120db85a2188d5",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/RatioArtificiosa/agent-lsp-lint-toolkit",
+  "title": "RatioArtificiosa/agent-lsp-lint-toolkit",
+  "author": "RatioArtificiosa",
+  "publishedAt": "2026-10-13T06:10:48.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Language servers, linters and formatters for seven languages, working on Windows, macOS and Linux. Auto-format on write, real hover through a lifecycle proxy, and an MCP server that probes and repairs toolchains.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "agents",
+      "formatter",
+      "language-server",
+      "linter",
+      "lsp",
+      "mcp",
+      "mcp-server",
+      "skills",
+      "windows"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-13T06:23:11Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-13T07:00:06.201Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "55ded1fe7f8038d03ed83c4c1c610444ac9c2413",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/msamy508/wrap",
+  "title": "msamy508/wrap",
+  "author": "msamy508",
+  "publishedAt": "2026-10-14T10:24:33.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "/wrap ends a Claude Code session at a milestone by writing STATE.md; /handoff starts the next session from it.",
+  "raw": {
+    "topic": "claude-code-skills",
+    "topics": [
+      "agent-skills",
+      "ai-coding-agent",
+      "claude",
+      "claude-code",
+      "claude-code-skills",
+      "skills-sh"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-10-14T18:18:54Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-15T07:59:14.448Z",
+  "statut": "nouveau"
+}

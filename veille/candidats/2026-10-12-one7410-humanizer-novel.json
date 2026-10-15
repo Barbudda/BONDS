@@ -1,0 +1,34 @@
+{
+  "id": "4bc9bc60376eb53dedabceaa7f442cf47dcb0ee9",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/One7410/humanizer-novel",
+  "title": "One7410/humanizer-novel",
+  "author": "One7410",
+  "publishedAt": "2026-10-12T03:29:20.000Z",
+  "stars": 1,
+  "score": 4,
+  "description": "一键洗掉网文里的 AI 味：针对 GPT / Claude / DeepSeek / 千问等不同模型的病灶定向清洗，去味效果可量化（0-100 去味指数）、每处修改可对账，支持超长篇分块处理与热力图定位。含开箱即用的 Claude Code 双 Skill（评分+润色）与零依赖引擎 | (MIT)",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "ai-writing",
+      "chinese-nlp",
+      "claude-code",
+      "claude-skills",
+      "humanizer",
+      "humanizer-ai",
+      "humanizer-zh",
+      "llm",
+      "web-novel",
+      "web-novel-writing"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-12T03:31:22Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-12T07:00:05.610Z",
+  "statut": "nouveau"
+}

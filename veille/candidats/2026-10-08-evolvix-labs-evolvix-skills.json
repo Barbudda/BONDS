@@ -1,0 +1,36 @@
+{
+  "id": "87cadb695b30119ba243ee4fe186410f100f0ecc",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/evolvix-labs/evolvix-skills",
+  "title": "evolvix-labs/evolvix-skills",
+  "author": "evolvix-labs",
+  "publishedAt": "2026-10-08T02:44:03.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Claude plugins and skills for Evolvix coaches and clients: check-in reviews, nutrition by training day, programs, automations, and logging a day from one sentence.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "claude",
+      "claude-code",
+      "claude-code-marketplace",
+      "claude-code-plugin",
+      "claude-plugin",
+      "claude-skills",
+      "coaching",
+      "evolvix",
+      "fitness",
+      "mcp",
+      "nutrition"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-08T02:44:07Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-08T07:00:03.720Z",
+  "statut": "nouveau"
+}

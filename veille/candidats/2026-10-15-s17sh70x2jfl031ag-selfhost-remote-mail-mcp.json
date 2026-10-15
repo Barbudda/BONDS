@@ -1,0 +1,39 @@
+{
+  "id": "fbb384130d9c7ff6661f964500f1f569999e77cc",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/s17sh70x2jfl031ag/Selfhost-Remote-Mail-MCP",
+  "title": "s17sh70x2jfl031ag/Selfhost-Remote-Mail-MCP",
+  "author": "s17sh70x2jfl031ag",
+  "publishedAt": "2026-10-14T20:27:11.000Z",
+  "stars": 1,
+  "score": 3,
+  "description": "Use your own email from Claude, ChatGPT, Codex and other AI apps, on computer and phone. Self-hosted IMAP/SMTP MCP server: no middleman, OPEN SOURCE, encrypted connections and uploads, no tracking, sending only when you say so. Drop a file in the chat to email it, up to 5 mailboxes, add-ons.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "addon",
+      "agpl-3-0",
+      "ai-agents",
+      "claude",
+      "email",
+      "imap",
+      "mcp",
+      "mcp-server",
+      "open-source",
+      "open-source-project",
+      "opensource",
+      "privacy",
+      "remote-access",
+      "self-hosted",
+      "smtp"
+    ],
+    "language": "Python",
+    "license": "AGPL-3.0",
+    "pushed_at": "2026-10-15T08:00:03Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-15T07:59:14.448Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "392617db952db82a73d5ab239c2ab4024cb90fb2",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/Paulo0x/infra-secure",
+  "title": "Paulo0x/infra-secure",
+  "author": "Paulo0x",
+  "publishedAt": "2026-10-14T13:49:26.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "🛡️ Plugin Claude Code pour techniciens, admins systèmes & réseaux et profils cyber : méthode d'intervention ITIL, sécurité ANSSI/CIS, conformité RGPD (CNIL), nommage, documentation, tickets GLPI, comptes Active Directory et diagnostic réseau.",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "active-directory",
+      "anssi",
+      "claude-code",
+      "claude-plugin",
+      "cybersecurity",
+      "glpi",
+      "infrastructure",
+      "itil",
+      "rgpd",
+      "sysadmin"
+    ],
+    "language": null,
+    "license": "Apache-2.0",
+    "pushed_at": "2026-10-14T14:07:01Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-15T07:59:14.448Z",
+  "statut": "nouveau"
+}

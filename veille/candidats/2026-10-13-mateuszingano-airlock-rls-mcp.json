@@ -1,0 +1,30 @@
+{
+  "id": "48595129b930bd50b2a9285d716d06b4c6c8be8f",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/mateuszingano/airlock-rls-mcp",
+  "title": "mateuszingano/airlock-rls-mcp",
+  "author": "mateuszingano",
+  "publishedAt": "2026-10-13T03:43:22.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "MCP server: let Cursor / Claude Code check a Supabase app for an exposed service_role key and broken RLS while it builds it",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "rls",
+      "security",
+      "supabase"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-13T03:43:26Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-13T07:00:06.201Z",
+  "statut": "nouveau"
+}

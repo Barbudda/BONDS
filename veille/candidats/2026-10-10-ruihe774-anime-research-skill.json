@@ -1,0 +1,26 @@
+{
+  "id": "2e917e3e378d977a58a27f04e70637b440a2d924",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/ruihe774/anime-research-skill",
+  "title": "ruihe774/anime-research-skill",
+  "author": "ruihe774",
+  "publishedAt": "2026-10-10T04:43:36.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "A research skill for Japanese anime (bangumi / 番组 / 番剧): look up works, staff, cast, air dates and episode plots, and survey what different communities and critics have said, with each statement labeled as fact, popular reading or the agent's own view.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "claude-skills",
+      "skills"
+    ],
+    "language": "Python",
+    "license": "Unlicense",
+    "pushed_at": "2026-10-10T05:17:26Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-10T07:00:05.409Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "61a5c3f1f9bf11b1dfc5fef4787429c519de97ba",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/opspot-ai/betslipdoctor-mcp",
+  "title": "BetSlip Doctor (ai.betslipdoctor/mcp)",
+  "author": "ai.betslipdoctor",
+  "publishedAt": "2026-10-10T23:51:29.033Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Bet slip grader: grade a parlay A+ to F- before you bet, track slips, history and Tail. 21+, US.",
+  "raw": {
+    "name": "ai.betslipdoctor/mcp",
+    "version": "1.3.0",
+    "repository": "https://github.com/opspot-ai/betslipdoctor-mcp",
+    "websiteUrl": "https://betslipdoctor.ai/agents",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-10T23:51:29.033345Z"
+  },
+  "collecteLe": "2026-10-11T07:00:09.089Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "04045d196bb6f60222666d669dd5e5031a11b21d",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/MaxOurC/renkeimap",
+  "title": "MaxOurC/renkeimap",
+  "author": "MaxOurC",
+  "publishedAt": "2026-10-10T00:38:46.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "https://renkeimap.jp/ IT連携マップ — システムどうしのデータ連携・接続仕様のまとめ の公開レポジトリ",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "api",
+      "claude-code-plugin",
+      "gemini-cli-extension",
+      "japan",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "saas",
+      "status-page"
+    ],
+    "language": "Shell",
+    "license": "MIT",
+    "pushed_at": "2026-10-10T03:49:22Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-10T07:00:05.409Z",
+  "statut": "nouveau"
+}

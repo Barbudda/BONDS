@@ -1,0 +1,21 @@
+{
+  "id": "684d926dfdf2431b6df1198b0b98d323ad25ca23",
+  "source": "hn",
+  "kind": "inconnu",
+  "url": "https://candlefeed.ai/data/order-book",
+  "title": "Show HN: Binance futures order book history from 3 nodes, with a public gap log",
+  "author": "pentelicus",
+  "publishedAt": "2026-10-08T14:16:52.000Z",
+  "stars": 1,
+  "score": -5,
+  "description": "Hi HN. CandleFeed is a small API for crypto derivatives data (funding, open interest, liquidations). We wanted to test execution ideas against what the Binance book looked like, and commercial tick data cost more than we could justify for one venue, so in June we started recording it. Three nodes re",
+  "raw": {
+    "objectID": "50006092",
+    "hnUrl": "https://news.ycombinator.com/item?id=50006092",
+    "points": 1,
+    "num_comments": 0,
+    "query": "claude code"
+  },
+  "collecteLe": "2026-10-10T07:00:05.409Z",
+  "statut": "nouveau"
+}

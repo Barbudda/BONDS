@@ -1,0 +1,38 @@
+{
+  "id": "87c99fd622a4f81e1e894383c5de3c509892621b",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/aka-kika/mcpock",
+  "title": "aka-kika/mcpock",
+  "author": "aka-kika",
+  "publishedAt": "2026-10-09T21:04:40.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "A small Mac menu bar app that checks every MCP server your AI agents use: broken, slow, waiting for a sign-in, or set up differently.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "claude-code",
+      "cursor",
+      "developer-tools",
+      "health-check",
+      "macos",
+      "mcp",
+      "mcp-server",
+      "menu-bar-app",
+      "model-context-protocol",
+      "sparkle",
+      "swift",
+      "swiftui",
+      "widgets"
+    ],
+    "language": "Swift",
+    "license": "MIT",
+    "pushed_at": "2026-10-10T06:23:47Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-10T07:00:05.409Z",
+  "statut": "nouveau"
+}

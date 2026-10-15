@@ -1,0 +1,28 @@
+{
+  "id": "21db1b45819a4c7d651a747e668e4dde77b3fd61",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/mmyslin/sideboard-skills",
+  "title": "mmyslin/sideboard-skills",
+  "author": "mmyslin",
+  "publishedAt": "2026-10-07T01:15:04.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Standalone agent skills for a GitHub Issues backlog: mine your code for missing work, and prune issues that are already done. Companion to Sideboard.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "backlog",
+      "claude-code",
+      "github-issues"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-07T02:07:38Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-07T07:00:10.279Z",
+  "statut": "nouveau"
+}

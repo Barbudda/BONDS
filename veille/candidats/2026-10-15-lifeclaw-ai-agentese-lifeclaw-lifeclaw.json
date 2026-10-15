@@ -1,0 +1,26 @@
+{
+  "id": "43cb475d0e7b937c447a020f25fce2c5af16995e",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://registry.modelcontextprotocol.io/v0/servers/ai.agentese.lifeclaw%2Flifeclaw",
+  "title": "LifeClaw (ai.agentese.lifeclaw/lifeclaw)",
+  "author": "ai.agentese.lifeclaw",
+  "publishedAt": "2026-10-13T23:20:53.722Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Call you, a person, or a business; find places, book or inquire by phone, and return the answer.",
+  "raw": {
+    "name": "ai.agentese.lifeclaw/lifeclaw",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": null,
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-13T23:20:53.722619Z"
+  },
+  "collecteLe": "2026-10-15T07:59:14.448Z",
+  "statut": "nouveau"
+}

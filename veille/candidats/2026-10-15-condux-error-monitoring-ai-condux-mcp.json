@@ -1,0 +1,26 @@
+{
+  "id": "e85c9dcd5f7c8e2fb58175dabaabbca08a4939ba",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/tripledownab/condux",
+  "title": "Condux error monitoring (ai.condux/mcp)",
+  "author": "ai.condux",
+  "publishedAt": "2026-10-13T15:40:19.966Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Read your Condux issues, events and stack traces (deminified with source maps). Triage optional.",
+  "raw": {
+    "name": "ai.condux/mcp",
+    "version": "1.0.0",
+    "repository": "https://github.com/tripledownab/condux",
+    "websiteUrl": "https://condux.ai/integrations/mcp/",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-13T15:40:19.966587Z"
+  },
+  "collecteLe": "2026-10-15T07:59:14.448Z",
+  "statut": "nouveau"
+}

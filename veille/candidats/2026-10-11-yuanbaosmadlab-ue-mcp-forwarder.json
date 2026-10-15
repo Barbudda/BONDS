@@ -1,0 +1,37 @@
+{
+  "id": "2e78a9430eebb57f56673d78ed1fde764ca7a962",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/YuanBaoSMadLab/ue-mcp-forwarder",
+  "title": "YuanBaoSMadLab/ue-mcp-forwarder",
+  "author": "YuanBaoSMadLab",
+  "publishedAt": "2026-10-11T02:42:12.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Resident forwarding layer for Unreal Editor's MCP — stdio <-> Streamable HTTP bridge with heartbeat, editor-offline tolerance, forwarding logs & spill files. Rust, ~650KB single binary.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-tools",
+      "claude",
+      "cursor",
+      "forwarder",
+      "heartbeat",
+      "mcp",
+      "mcp-server",
+      "proxy",
+      "rust",
+      "stdio",
+      "trae",
+      "unreal",
+      "unreal-engine"
+    ],
+    "language": "Rust",
+    "license": "MIT",
+    "pushed_at": "2026-10-11T02:46:56Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-11T07:00:09.089Z",
+  "statut": "nouveau"
+}

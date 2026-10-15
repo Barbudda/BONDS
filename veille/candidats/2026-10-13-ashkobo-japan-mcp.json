@@ -1,0 +1,33 @@
+{
+  "id": "a2a77adb76d79bb9eaf2cadb663f00ac9c5445f5",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/ashkobo/japan-mcp",
+  "title": "ashkobo/japan-mcp",
+  "author": "ashkobo",
+  "publishedAt": "2026-10-13T06:57:36.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "MCP server for Japanese dates: national holidays, business days and era names (和暦). Offline, no API keys.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "business-days",
+      "claude",
+      "codex",
+      "holidays",
+      "japan",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "wareki"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-13T06:57:42Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-13T07:00:06.201Z",
+  "statut": "nouveau"
+}

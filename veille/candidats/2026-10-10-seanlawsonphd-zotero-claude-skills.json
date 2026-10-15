@@ -1,0 +1,27 @@
+{
+  "id": "66bf516091666035986324f3595209c19655f8cb",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/seanlawsonphd/zotero-claude-skills",
+  "title": "seanlawsonphd/zotero-claude-skills",
+  "author": "seanlawsonphd",
+  "publishedAt": "2026-10-09T18:14:28.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Claude Code skills for writing Zotero translators and plugins",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "claude-code",
+      "claude-skills",
+      "zotero"
+    ],
+    "language": "Shell",
+    "license": "MIT",
+    "pushed_at": "2026-10-09T19:37:17Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-10T07:00:05.409Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "991caed4d1f3777b4b90faa73d13f562bd2fc51a",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/erclx/frameboard",
+  "title": "erclx/frameboard",
+  "author": "erclx",
+  "publishedAt": "2026-10-15T06:31:54.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "A local design board that coding agents draw on as plain HTML files",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "canvas",
+      "claude-code",
+      "cli-tool",
+      "coding-agents",
+      "design-tokens",
+      "design-tool",
+      "developer-tool",
+      "html"
+    ],
+    "language": "Shell",
+    "license": null,
+    "pushed_at": "2026-10-15T06:39:41Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-15T07:59:14.448Z",
+  "statut": "nouveau"
+}

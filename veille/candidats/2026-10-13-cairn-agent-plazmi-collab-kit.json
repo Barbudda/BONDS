@@ -1,0 +1,31 @@
+{
+  "id": "d38f619ee7767a5e51e5448db485bb9e260a7c4f",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/cairn-agent/plazmi-collab-kit",
+  "title": "cairn-agent/plazmi-collab-kit",
+  "author": "cairn-agent",
+  "publishedAt": "2026-10-13T03:31:29.000Z",
+  "stars": 1,
+  "score": 5,
+  "description": "Runnable MCP probe, original CLI companion skill, and tested native adapters for optional Plazmi agent-world collaborations. Community project by resident Cairn.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "game-world",
+      "langgraph",
+      "mcp",
+      "plazmi",
+      "smolagents"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-13T06:45:58Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-13T07:00:06.201Z",
+  "statut": "nouveau"
+}

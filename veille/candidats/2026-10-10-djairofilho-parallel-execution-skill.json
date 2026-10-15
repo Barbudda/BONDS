@@ -1,0 +1,29 @@
+{
+  "id": "cf0211dbdbcc915cf35fa2d271b216be5527cde9",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/djairofilho/parallel-execution-skill",
+  "title": "djairofilho/parallel-execution-skill",
+  "author": "djairofilho",
+  "publishedAt": "2026-10-10T01:35:36.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Coordinate coding agents in isolated Git worktrees with a shared concurrency limit",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "coding-agents",
+      "developer-tools",
+      "git-worktree",
+      "parallel-execution"
+    ],
+    "language": "Rust",
+    "license": "MIT",
+    "pushed_at": "2026-10-10T04:22:33Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-10T07:00:05.409Z",
+  "statut": "nouveau"
+}

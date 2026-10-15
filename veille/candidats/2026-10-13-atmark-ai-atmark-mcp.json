@@ -1,0 +1,31 @@
+{
+  "id": "b08a8dd400f3093346c37256b849de0fda4e76f4",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/atmark-ai/atmark-mcp",
+  "title": "atmark-ai/atmark-mcp",
+  "author": "atmark-ai",
+  "publishedAt": "2026-10-13T00:29:00.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Email for AI agents — its own address, not your Gmail. MCP client configs and examples for Atmark (invite-only).",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "agent-email",
+      "ai-agents",
+      "email",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "remote-mcp"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-10-13T03:08:56Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-13T07:00:06.201Z",
+  "statut": "nouveau"
+}

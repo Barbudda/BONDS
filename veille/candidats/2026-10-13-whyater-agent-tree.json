@@ -1,0 +1,32 @@
+{
+  "id": "8e5c9190500d4bd88bcbc962ee52e3d3ff5c69ba",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/Whyater/agent-tree",
+  "title": "Whyater/agent-tree",
+  "author": "Whyater",
+  "publishedAt": "2026-10-13T05:54:18.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "See where your AI agent compute goes. Rebuilds Claude Code, Codex and T3 Code agent trees from local transcripts: who spawned whom, which model, tokens, time and estimated cost. Local-only, read-only, no dependencies.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "ai-agents",
+      "claude-code",
+      "codex",
+      "developer-tools",
+      "llm",
+      "macos",
+      "observability",
+      "token-usage"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-13T06:11:21Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-13T07:00:06.201Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "c100df5c6a4a2ebc755a84be3885bc4691c48a39",
+  "source": "npm",
+  "kind": "skill",
+  "url": "https://www.npmjs.com/package/@kontourai/flow-agents",
+  "title": "@kontourai/flow-agents",
+  "author": "GitHub Actions",
+  "publishedAt": "2026-10-10T06:16:29.895Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Flow Agents keeps coding agents on track with evidence-backed workflows — a Kontour product that applies Flow and Veritas process discipline as a portable layer inside the agent tools you already use: Claude Code, Codex, Kiro, opencode, and pi — with fram",
+  "raw": {
+    "version": "7.0.1",
+    "repository": "https://github.com/kontourai/flow-agents",
+    "homepage": "https://github.com/kontourai/flow-agents#readme",
+    "license": "Apache-2.0",
+    "keywords": [
+      "agents",
+      "ai-agents",
+      "workflow",
+      "skills",
+      "hooks",
+      "claude-code",
+      "codex",
+      "kiro",
+      "opencode",
+      "pi",
+      "strands",
+      "evidence",
+      "process-transparency"
+    ],
+    "downloadsWeekly": 13513,
+    "keyword": "claude-code"
+  },
+  "collecteLe": "2026-10-10T07:00:05.409Z",
+  "statut": "nouveau"
+}

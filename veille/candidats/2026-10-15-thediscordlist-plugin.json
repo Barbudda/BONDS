@@ -1,0 +1,29 @@
+{
+  "id": "f8366e3b33b03c7dcc1db7433a91929111887c9d",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/TheDiscordList/plugin",
+  "title": "TheDiscordList/plugin",
+  "author": "TheDiscordList",
+  "publishedAt": "2026-10-14T10:29:53.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Find Discord servers, bots, emojis and stickers from your assistant, via TheDiscordList's MCP server.",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "claude-plugin",
+      "discord",
+      "discord-bots",
+      "emojis",
+      "mcp"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-10-14T13:59:40Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-15T07:59:14.448Z",
+  "statut": "nouveau"
+}

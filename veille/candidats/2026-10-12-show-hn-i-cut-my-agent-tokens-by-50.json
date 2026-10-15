@@ -1,0 +1,21 @@
+{
+  "id": "61a4e708a6a7e51add58717c0298cf84dec3d8ef",
+  "source": "hn",
+  "kind": "inconnu",
+  "url": "https://news.ycombinator.com/item?id=50047627",
+  "title": "Show HN: I Cut my Agent Tokens By 50%",
+  "author": "iohotspot",
+  "publishedAt": "2026-10-11T20:42:54.000Z",
+  "stars": 4,
+  "score": 2,
+  "description": "This started by watching the built-in tool calls in Claude code. We noticed that a LOT of the time was being spent searching for lines of code with regex. This approach makes sense when you are working in an unknown environment, but we all work inside of some codebase structure and tracking. This to",
+  "raw": {
+    "objectID": "50047627",
+    "hnUrl": "https://news.ycombinator.com/item?id=50047627",
+    "points": 4,
+    "num_comments": 3,
+    "query": "claude code"
+  },
+  "collecteLe": "2026-10-12T07:00:05.610Z",
+  "statut": "nouveau"
+}

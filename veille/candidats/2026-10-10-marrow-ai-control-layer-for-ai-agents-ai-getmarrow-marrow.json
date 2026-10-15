@@ -1,0 +1,29 @@
+{
+  "id": "bf6303160d2c9fc217717eb1aa2bd343b54ac017",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/getmarrow/marrow-mcp",
+  "title": "Marrow AI: Control Layer for AI Agents (ai.getmarrow/marrow)",
+  "author": "ai.getmarrow",
+  "publishedAt": "2026-10-09T05:34:04.991Z",
+  "stars": 0,
+  "score": 4,
+  "description": "A named yes before your AI agent acts, plus proof the next agent can reuse. Works in any MCP client.",
+  "raw": {
+    "name": "ai.getmarrow/marrow",
+    "version": "3.9.100",
+    "repository": "https://github.com/getmarrow/marrow-mcp",
+    "websiteUrl": "https://getmarrow.ai/marrow-for-mcp",
+    "remotes": [],
+    "packages": [
+      {
+        "registryType": "npm",
+        "identifier": "@getmarrow/mcp"
+      }
+    ],
+    "status": "active",
+    "updatedAt": "2026-10-09T05:34:04.991476Z"
+  },
+  "collecteLe": "2026-10-10T07:00:05.409Z",
+  "statut": "nouveau"
+}

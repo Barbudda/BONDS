@@ -1,0 +1,32 @@
+{
+  "id": "d3fe147a2606bb9a72892a173d2cdcf62d83e4c0",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/revops-lab/agents",
+  "title": "revops-lab/agents",
+  "author": "revops-lab",
+  "publishedAt": "2026-10-09T22:18:57.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "25 free, researched Claude skills for sales, marketing and RevOps teams. One-command install for Claude Code.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "claude",
+      "claude-code",
+      "claude-skills",
+      "gtm",
+      "hubspot",
+      "marketing",
+      "revops",
+      "sales"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-09T22:26:27Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-10T07:00:05.409Z",
+  "statut": "nouveau"
+}

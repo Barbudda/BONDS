@@ -1,0 +1,27 @@
+{
+  "id": "50b0d7bef17824a16a1630192c8b258a74200ab9",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/pcailug/marketplace",
+  "title": "pcailug/marketplace",
+  "author": "pcailug",
+  "publishedAt": "2026-10-14T10:56:04.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Claude Code plugin marketplace：org 內有 .claude-plugin/plugin.json 的 public repo 由 CI 自動上架",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "claude-code",
+      "claude-plugin",
+      "marketplace"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-14T10:58:13Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-15T07:59:14.448Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "87797af8d750b036ceffcb3bbd084e07550bf62d",
+  "source": "hn",
+  "kind": "inconnu",
+  "url": "https://github.com/scarletkc/Hatoba",
+  "title": "Show HN: Hatoba, an open-source SSH client with an AI assistant and E2EE sync",
+  "author": "scarletkc",
+  "publishedAt": "2026-10-13T18:31:33.000Z",
+  "stars": 3,
+  "score": -2,
+  "description": "I've used SSH tools for years and didn't really plan on building yet another SSH client, but I ended up building one the way I wanted. Hatoba is a desktop SSH client for Windows, Linux and macOS. It's written in Rust with Tauri 2 and MIT licensed. Each terminal has an AI assistant panel next to it.",
+  "raw": {
+    "objectID": "50076388",
+    "hnUrl": "https://news.ycombinator.com/item?id=50076388",
+    "points": 3,
+    "num_comments": 0,
+    "query": "mcp server"
+  },
+  "collecteLe": "2026-10-15T07:59:14.448Z",
+  "statut": "nouveau"
+}

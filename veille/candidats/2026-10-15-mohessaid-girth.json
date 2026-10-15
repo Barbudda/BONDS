@@ -1,0 +1,30 @@
+{
+  "id": "9c50ed5a127caf4bb32a13e51e7baeb38a7f36d3",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/mohessaid/girth",
+  "title": "mohessaid/girth",
+  "author": "mohessaid",
+  "publishedAt": "2026-10-14T11:07:15.000Z",
+  "stars": 3,
+  "score": 5,
+  "description": "Just-in-time, project-scoped agent skills: distil only the slice your project needs from the skills you already have. 38x lower always-on skill cost.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "claude-code",
+      "llm",
+      "rust",
+      "token-optimization"
+    ],
+    "language": "Rust",
+    "license": "MIT",
+    "pushed_at": "2026-10-15T06:56:55Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-15T07:59:14.448Z",
+  "statut": "nouveau"
+}

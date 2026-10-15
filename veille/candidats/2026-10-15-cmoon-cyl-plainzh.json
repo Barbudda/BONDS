@@ -1,0 +1,29 @@
+{
+  "id": "f67512d819416c49fa3f752f3db859bbf232323d",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Cmoon-cyl/plainzh",
+  "title": "Cmoon-cyl/plainzh",
+  "author": "Cmoon-cyl",
+  "publishedAt": "2026-10-15T06:19:25.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "让 Agent 回复、开发迭代说明、模型答疑和工作汇报更清楚、更自然。参考 ISO 24495-1 与 ASD-STE100 的中文写作 Skill。",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "chinese",
+      "codex",
+      "plain-language",
+      "technical-writing"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-15T07:38:33Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-15T07:59:14.448Z",
+  "statut": "nouveau"
+}

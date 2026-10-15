@@ -1,0 +1,26 @@
+{
+  "id": "cdc8cbfab9c3ded4d7fb9ebaabbc8094ad688b12",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://localmark.ai/for-agents",
+  "title": "LocalMark Agent Directory (ai.localmark/agent-directory)",
+  "author": "ai.localmark",
+  "publishedAt": "2026-10-07T06:39:28.357Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Search reviewed public A2A Agent Cards and declared skills with read-only MCP tools.",
+  "raw": {
+    "name": "ai.localmark/agent-directory",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://localmark.ai/for-agents",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-07T06:39:28.357898Z"
+  },
+  "collecteLe": "2026-10-08T07:00:03.720Z",
+  "statut": "nouveau"
+}

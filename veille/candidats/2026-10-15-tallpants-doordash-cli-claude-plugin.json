@@ -1,0 +1,29 @@
+{
+  "id": "7031ea1337c2f5d21d42b2700f73c4390753f912",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/tallpants/doordash-cli-claude-plugin",
+  "title": "tallpants/doordash-cli-claude-plugin",
+  "author": "tallpants",
+  "publishedAt": "2026-10-14T22:03:43.000Z",
+  "stars": 4,
+  "score": 4,
+  "description": "🍔 Build a personal Claude plugin that lets Claude order DoorDash for you, using the official DoorDash CLI",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "claude",
+      "claude-plugin",
+      "claude-skills",
+      "doordash",
+      "doordash-cli"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-14T23:08:34Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-15T07:59:14.448Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "03b602c16cab9c802f35425ead3d3b022d45a1ed",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/ArcfluxResearch/dudes",
+  "title": "ArcfluxResearch/dudes",
+  "author": "ArcfluxResearch",
+  "publishedAt": "2026-10-10T06:37:55.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Run Claude Code, Codex and Pi agents toward goals the daemon verifies itself. Give each agent a role and a goal with a completion check; Dudes keeps it working until its own run of the check passes. Rust daemon and CLI, with a 3D office view in the browser.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "agent-orchestration",
+      "ai",
+      "ai-agents",
+      "autonomous-agents",
+      "claude-code",
+      "cli",
+      "coding-agents",
+      "developer-tools",
+      "llm",
+      "mcp",
+      "openai-codex",
+      "rust"
+    ],
+    "language": "Rust",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-10-10T06:56:10Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-10T07:00:05.409Z",
+  "statut": "nouveau"
+}

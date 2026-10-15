@@ -1,0 +1,26 @@
+{
+  "id": "0c6e0518c32f25c74ff8f0c74c678d22ef237f91",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://gtinfetch.ai/",
+  "title": "gtinfetch – Agentic Commerce (ai.gtinfetch/gtinfetch)",
+  "author": "ai.gtinfetch",
+  "publishedAt": "2026-10-12T21:18:01.203Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Resolve any GTIN. The who, what, where. 40M GTINs, retail grocery.",
+  "raw": {
+    "name": "ai.gtinfetch/gtinfetch",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://gtinfetch.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-12T21:18:01.203987Z"
+  },
+  "collecteLe": "2026-10-13T07:00:06.201Z",
+  "statut": "nouveau"
+}

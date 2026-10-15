@@ -1,0 +1,31 @@
+{
+  "id": "fd2dc5dc2348eb4e9fe79d00f662b5ba5dece0cd",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/raketbizdev/ec2build",
+  "title": "raketbizdev/ec2build",
+  "author": "raketbizdev",
+  "publishedAt": "2026-10-11T06:36:25.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Free agent skill for Claude Code & Codex: app idea → six build-ready specs (PRD, TRD, swimlane App Flow, Design, Supabase schema, prompt-by-prompt plan). Install: npx github:raketbizdev/ec2build install",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "agent-skill",
+      "claude-code",
+      "codex",
+      "prd",
+      "sdlc",
+      "supabase",
+      "swimlane"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-11T06:36:32Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-11T07:00:09.089Z",
+  "statut": "nouveau"
+}

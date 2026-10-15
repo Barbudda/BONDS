@@ -1,0 +1,38 @@
+{
+  "id": "867e023863820b8eea8400d41d63bc2f2377fadd",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/juraj-jumic/memdebug",
+  "title": "juraj-jumic/memdebug",
+  "author": "juraj-jumic",
+  "publishedAt": "2026-10-07T05:23:28.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "See what your AI agent's memory holds, what changed, and put it back. Local-first and agent-neutral. Alpha.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "agent-memory",
+      "ai-agents",
+      "audit-log",
+      "claude-code",
+      "cli",
+      "llm-security",
+      "local-first",
+      "mem0",
+      "memory-poisoning",
+      "open-webui",
+      "openclaw",
+      "prompt-injection",
+      "python",
+      "tamper-evident"
+    ],
+    "language": "Python",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-10-07T06:35:33Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-07T07:00:10.279Z",
+  "statut": "nouveau"
+}

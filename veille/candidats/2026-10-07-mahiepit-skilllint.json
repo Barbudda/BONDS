@@ -1,0 +1,32 @@
+{
+  "id": "e7b9ac2372af40d17fca3a65f3a8e10e1366ecbd",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/mahiepit/SkillLint",
+  "title": "mahiepit/SkillLint",
+  "author": "mahiepit",
+  "publishedAt": "2026-10-07T03:02:13.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Lint Agent Skills (SKILL.md) for validity and portability across Claude Code, Codex, Cursor, Gemini CLI and Copilot.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "claude-plugin",
+      "codex",
+      "gemini-cli",
+      "github-action",
+      "linter",
+      "skill-md"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-07T03:25:34Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-07T07:00:10.279Z",
+  "statut": "nouveau"
+}

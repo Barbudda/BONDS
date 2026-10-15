@@ -1,0 +1,30 @@
+{
+  "id": "03f798c94172f350a5daec4e4814639edb10dced",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/sriram1983007-dev/sra-riskgate-mcp",
+  "title": "sriram1983007-dev/sra-riskgate-mcp",
+  "author": "sriram1983007-dev",
+  "publishedAt": "2026-10-07T04:18:11.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "MCP server that checks stablecoin and x402 payments before an AI agent pays",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "mcp",
+      "mcp-server",
+      "payments",
+      "stablecoin",
+      "x402"
+    ],
+    "language": "Python",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-10-07T04:37:22Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-07T07:00:10.279Z",
+  "statut": "nouveau"
+}

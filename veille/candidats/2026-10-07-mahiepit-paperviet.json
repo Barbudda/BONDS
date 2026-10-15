@@ -1,0 +1,32 @@
+{
+  "id": "b652c34369449448e51dc13879cda4ad47d5df2b",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/mahiepit/PaperViet",
+  "title": "mahiepit/PaperViet",
+  "author": "mahiepit",
+  "publishedAt": "2026-10-07T02:58:01.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Agent skill to read English academic papers in Vietnamese: bilingual HTML reader, glossary, quick-read summaries",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "academic-papers",
+      "agent-skills",
+      "bilingual",
+      "claude-code-plugin",
+      "glossary",
+      "pdf-translation",
+      "research-tools",
+      "vietnamese"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-07T03:24:52Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-07T07:00:10.279Z",
+  "statut": "nouveau"
+}

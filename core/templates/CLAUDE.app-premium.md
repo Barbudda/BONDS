@@ -69,7 +69,7 @@ maîtrisé, pas par des effets empilés.
    → **un mot de ton**, une **palette non conventionnelle**, **2 polices distinctives**, une densité
    (aérée ou dense, pas les deux), un **système de lumière** (fond, surfaces, élévations). Consigner
    le résultat dans `DESIGN.md` à la racine du projet.
-3. **Exécution / vérification** : `/impeccable shape` (structure) → `craft` (finition) →
+3. **Exécution / vérification** : le skill `impeccable` (argument `shape`) (structure) → `craft` (finition) →
    `audit` / `critique` sur chaque écran. Un audit rouge se corrige, il ne se commente pas.
 4. **Preuve** : `playwright-cli` captures mobile / tablette / desktop + Lighthouse via
    `chrome-devtools` (`lighthouse_audit`). Les chiffres vont dans le message de fin.
@@ -134,7 +134,7 @@ tentants sont #3 (fond blanc pur), #10 (Inter), #19 (tout arrondi), #21 (pas de 
 | CLS | < 0,1 | idem |
 | INP | < 200 ms | idem |
 | Animations | 60 fps, pas de jank, CPU 4× sur mobile | `chrome-devtools` trace perf |
-| Contraste | AA (≥ 4,5:1) | Lighthouse a11y + `/impeccable audit` |
+| Contraste | AA (≥ 4,5:1) | Lighthouse a11y + skill `impeccable` (argument `audit`) |
 | `prefers-reduced-motion` | repli statique respecté | émulation `chrome-devtools` / playwright |
 
 ## Pas-IA (résumé) — checklist complète : `/bonds audit`

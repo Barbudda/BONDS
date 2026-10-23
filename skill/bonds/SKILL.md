@@ -80,7 +80,7 @@ Deux temps. Ne saute jamais le second.
      (skill installé) ou le MCP Playwright ; cherche le hero à dégradé générique, le look shadcn par
      défaut, l'absence de point focal, les états vides / erreur / chargement non dessinés. Si Impeccable
      est installé dans le projet, lance `/audit` (et `/critique`) et intègre ses détecteurs. Parcours
-     ensuite les **30 signaux « vibecodé »** avec le skill `signaux-vibecodes` (installé dans
+     ensuite les **34 signaux « vibecodé »** avec le skill `signaux-vibecodes` (installé dans
      `<cwd>/.claude/skills/` si le loadout est `vitrine-premium` ou `saas-webapp` ; sinon lis
      `<BONDS>/core/skills/signaux-vibecodes/SKILL.md`) et rapporte-les sous la catégorie
      **« Signaux vibecodés »** avec leur numéro (`#7 emojis`, `#12 faux témoignages`…), même sévérité

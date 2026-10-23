@@ -9,10 +9,10 @@
 - **[BLOQUANT]** : le projet ne peut pas être déclaré fini tant que le point échoue.
 - **[AVERTISSEMENT]** : signalé dans le rapport, n'empêche pas la livraison.
 - Outils cités : `scripts/audit.mjs` (partie déterministe : grep, README, commits, secrets et les
-  détecteurs numérotés des 30 signaux « vibecodé »), Impeccable `/audit` et `/critique` (skill
+  détecteurs numérotés des 34 signaux « vibecodé »), Impeccable `/audit` et `/critique` (skill
   `impeccable`), `playwright-cli` (captures et parcours), `chrome-devtools` (`lighthouse_audit`,
   trace perf, émulation), `hermes-humanizer` (réécriture du texte), `git log`.
-- « Signal n » renvoie à la table « Les 30 signaux « vibecodé » » plus bas. Le skill core
+- « Signal n » renvoie à la table « Les 34 signaux « vibecodé » » plus bas. Le skill core
   `signaux-vibecodes` la porte dans les projets, avec le pourquoi et les alternatives.
 - « Retour Rn » renvoie à `docs/RETOURS.md`, la mémoire de terrain : l'incident qui a fait
   naître le critère y est raconté, avec le projet et la date.
@@ -21,13 +21,13 @@
 
 | Niveau | Critère | Vérification |
 |---|---|---|
-| BLOQUANT | Impeccable `/audit` sans détecteur rouge sur chaque page ou écran | `/impeccable audit` |
+| BLOQUANT | Impeccable `/audit` sans détecteur rouge sur chaque page ou écran | skill `impeccable` (argument `audit`) |
 | BLOQUANT | Zéro Lorem Ipsum, zéro « Titre ici », zéro image de remplissage, zéro témoignage inventé (signal 12) | `scripts/audit.mjs` (grep, n° 12) |
-| BLOQUANT | Pas de hero à dégradé violent ni de texte arc-en-ciel (signaux 1, 4), pas de look shadcn par défaut (card blanche, bouton bleu, emojis en guise d'icônes : signal 7) | `/impeccable critique` + captures `playwright-cli` + `audit.mjs` n° 1, 4, 7 |
+| BLOQUANT | Pas de hero à dégradé violent ni de texte arc-en-ciel (signaux 1, 4), pas de look shadcn par défaut (card blanche, bouton bleu, emojis en guise d'icônes : signal 7) | skill `impeccable` (argument `critique`) + captures `playwright-cli` + `audit.mjs` n° 1, 4, 7 |
 | BLOQUANT | Un seul point focal par écran ; on sait où regarder en une seconde | captures desktop / tablette / mobile, revue humaine |
 | BLOQUANT | Toute image qui n'est pas de l'auteur porte son crédit visible (auteur, licence, lien) sous elle, et une légende dès que c'est une archive ou une vue d'un autre lieu (retour R28) | relecture des pages + licence relevée à la source |
 | BLOQUANT | États vide, chargement, erreur, succès designés (pas « Loading… ») ; squelettes de chargement dans une app à données (signal 21) | parcours `playwright-cli` + `audit.mjs` n° 21 |
-| AVERTISSEMENT | Stance tenue partout : 2 polices, 1 accent, un mot de ton, une densité ; aucun défaut de starter gardé sans décision écrite dans `DESIGN.md` (lucide brut, blanc pur, Inter / Geist / Space Grotesk, violet-noir, néon, pastels Tailwind : signaux 2, 3, 10, 20, 29, 30) | `/impeccable audit`, `DESIGN.md`, `audit.mjs` |
+| AVERTISSEMENT | Stance tenue partout : 2 polices, 1 accent, un mot de ton, une densité ; aucun défaut de starter gardé sans décision écrite dans `DESIGN.md` (lucide brut, blanc pur, Inter / Geist / Space Grotesk, violet-noir, néon, pastels Tailwind : signaux 2, 3, 10, 20, 29, 30) | skill `impeccable` (argument `audit`), `DESIGN.md`, `audit.mjs` |
 | AVERTISSEMENT | Mise en page et décor choisis, pas hérités du template : trois cartes, bande gauche, bento, trois tarifs, arrondis mous, ombres lourdes, verre dépoli, orbes, trame de points, fausse fenêtre terminal (signaux 5, 6, 8, 11, 13, 14, 17, 19, 22, 23) ; démo réelle du produit dans un hero SaaS (signal 18) | `audit.mjs` détecteurs + revue visuelle des captures |
 | AVERTISSEMENT | Aucun chiffre mis en avant sans la phrase qui l'explique, aucun bloc de données posé pour remplir : un repère suivi d'une phrase vaut mieux que quatre nombres nus (retour R23) | revue visuelle des captures |
 | AVERTISSEMENT | Responsive élégant, pas seulement « ça ne casse pas » | captures aux trois formats |
@@ -68,7 +68,7 @@
 | BLOQUANT | LCP < 2,5 s | `chrome-devtools` `lighthouse_audit` |
 | BLOQUANT | CLS < 0,1 (dimensions réservées, pas de saut de layout) | idem |
 | BLOQUANT | INP < 200 ms (pas de JS lourd sur le thread principal) | idem |
-| BLOQUANT | Contraste AA (≥ 4,5:1) sur tout texte | Lighthouse a11y + `/impeccable audit` |
+| BLOQUANT | Contraste AA (≥ 4,5:1) sur tout texte | Lighthouse a11y + skill `impeccable` (argument `audit`) |
 | BLOQUANT | `prefers-reduced-motion` respecté avec repli statique | émulation `chrome-devtools` ou `playwright-cli` |
 | BLOQUANT | Focus visible au clavier, ordre de tab logique, navigation possible sans souris | Lighthouse a11y + parcours clavier |
 | BLOQUANT (si 3D / WebGL) | Repli mobile (scène allégée ou image) ; FPS stable sur GPU intégré | captures mobile + trace perf CPU 4× |
@@ -112,7 +112,7 @@ où chacun a correspondu à un défaut trouvé sur un site qu'on croyait propre 
 | BLOQUANT | Ce que la page promet existe : une capture, une démonstration ou une animation montre le produit réel, jamais une maquette présentée comme tel | relecture croisée page / produit |
 | AVERTISSEMENT | Un texte généré par le produit a été relu avec **plusieurs profils**, pas seulement celui de la démonstration (retour R53) | essai manuel du générateur |
 
-## Les 30 signaux « vibecodé »
+## Les 34 signaux « vibecodé »
 
 Source : reel « 30 reasons your site looks vibecoded » (aj.on.ai, 2026), adopté par Hugo comme
 référence. Un signal **BLOQUANT** n'a pas sa place dans un projet fini. Un signal **AVERTISSEMENT**
@@ -155,7 +155,7 @@ partout. Détection : « audit.mjs n° X » désigne le détecteur du même num�
 | 30 | Pastels de base (cartes `blue-100` / `pink-100` / `green-100` / `yellow-100`) | AVERTISSEMENT | audit.mjs n° 30 + revue visuelle | neutres riches + 1 accent ; pas de teinte Tailwind 100 posée telle quelle |
 | 31 | Le livrable s'explique à son lecteur (« une page, quatre rubriques, comme la fiche 1 le demande », « à lire en vingt secondes », « les intitulés que les logiciels de tri reconnaissent ») | BLOQUANT | relecture de tout le texte rendu | le raisonnement de fabrication dans les commentaires du code, jamais dans le rendu |
 | 32 | « On » pour un groupe identifiable dans un texte à la première personne (« on filme l'expert » quand c'est l'auteur et ses associés) | AVERTISSEMENT | relecture | « nous » dès que le groupe est nommable ; « on » gardé pour les tournures générales |
-| 33 | Un fichier cité dans le contenu qui n'existe pas dans `public/` (cadre vide, image muette) | BLOQUANT | script de vérification des médias, avant chaque déploiement | chaque chemin vérifié ; un renommage de dossier ne se voit pas autrement |
+| 33 | Un fichier cité dans le contenu qui n'existe pas dans `public/` (cadre vide, image muette) | BLOQUANT | `audit.mjs` n° 33 de vérification des médias, avant chaque déploiement | chaque chemin vérifié ; un renommage de dossier ne se voit pas autrement |
 | 34 | Surlignage tactile par défaut sur un site sombre (pavé clair à l'appui) | AVERTISSEMENT | appui tactile sur un lien, en émulation | `-webkit-tap-highlight-color: transparent` et un vrai état `:active` |
 
 Bloquants de cette table : 1, 4, 7, 9, 12, 15, 31, 33, et 26-27 dès que le site collecte quoi que ce soit.

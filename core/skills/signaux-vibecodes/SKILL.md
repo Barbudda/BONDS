@@ -1,6 +1,6 @@
 ---
 name: signaux-vibecodes
-description: Les 30 signaux qui font dire « site vibecodé » (reel aj.on.ai, 2026), chacun avec sa sévérité, la raison pour laquelle il sent l'IA et l'alternative concrète. À utiliser avant de designer une page (choisir palette, typographie et icônes hors défauts), pendant la revue d'une UI, et dans /bonds audit. Complète Impeccable et la checklist PAS-IA de BONDS.
+description: Les 34 signaux qui font dire « site vibecodé » (30 du reel aj.on.ai 2026, 4 relevés sur les projets), chacun avec sa sévérité, la raison pour laquelle il sent l'IA et l'alternative concrète. À utiliser avant de designer une page (choisir palette, typographie et icônes hors défauts), pendant la revue d'une UI, et dans /bonds audit. Complète Impeccable et la checklist PAS-IA de BONDS.
 ---
 
 # Signaux « vibecodé »
@@ -8,7 +8,7 @@ description: Les 30 signaux qui font dire « site vibecodé » (reel aj.on.ai, 2
 Un site « vibecodé » se reconnaît en une seconde. Pas parce qu'il est laid : parce qu'il empile les
 valeurs par défaut de tous les générateurs (starter Next, shadcn, Tailwind, lucide, Inter, dégradé
 violet, trois cartes). Chaque défaut pris seul est anodin ; leur accumulation signe l'IA. Ce skill
-liste les 30 signaux du reel « 30 reasons your site looks vibecoded » (aj.on.ai, 2026), retenu par
+liste les 34 signaux : les 30 du reel « 30 reasons your site looks vibecoded » (aj.on.ai, 2026), retenu par
 Hugo comme référence, avec deux niveaux :
 
 - **BLOQUANT** : jamais dans un projet fini. `/bonds audit` refuse le verdict « fini » tant qu'il
@@ -64,7 +64,7 @@ Choisis hors défauts et écris-le, sinon le défaut gagne à la première ligne
 4. Le rapport liste les BLOQUANT restants (1, 4, 7, 9, 12, 15, 26, 27) ; le verdict suit la
    checklist PAS-IA de BONDS (`docs/PAS-IA.md`).
 
-## Les 30 signaux
+## Les 34 signaux
 
 Numérotation du reel, reprise par les détecteurs de `scripts/audit.mjs`.
 
@@ -112,6 +112,7 @@ Numérotation du reel, reprise par les détecteurs de `scripts/audit.mjs`.
 | 25 | Flèches animées (`ArrowRight` + `group-hover:translate-x`) | AVERTISSEMENT | le même micro-mouvement sur chaque lien de chaque site généré | flèche statique ; l'interaction montre un état ou un feedback |
 | 28 | Survol animé partout (`hover:scale-105`, `hover:-translate-y`, 8 occurrences ou plus) | AVERTISSEMENT | la page bouge sans raison ; l'effet remplace l'intention | hover seulement là où il informe (lien, action) ; transitions courtes |
 | 14 | Fausse fenêtre de terminal (composant Terminal, `$ npm install` dans l'UI, trois points macOS) | AVERTISSEMENT | décor « pour devs » sans commande réelle derrière | vrai bloc de code coloré, ou capture du vrai terminal |
+| 34 | Surlignage tactile par défaut sur un site sombre (pavé clair à l'appui du doigt) | AVERTISSEMENT | le site n'a jamais été touché sur un vrai téléphone | `-webkit-tap-highlight-color: transparent` et un vrai état `:active` |
 
 ### Contenu et preuve
 
@@ -120,6 +121,9 @@ Numérotation du reel, reprise par les détecteurs de `scripts/audit.mjs`.
 | 12 | Faux témoignages (« John Doe », « Sarah K. », « CEO at Acme », blocs 5 étoiles répétés) | BLOQUANT | placeholders jamais remplacés ; détruit la confiance en une lecture | témoignages réels (nom, entreprise, accord écrit) ; sinon aucun |
 | 18 | Pas de démonstration réelle du produit (hero SaaS sans capture ni vidéo) | AVERTISSEMENT | on décrit sans montrer : le produit n'existe peut-être pas | capture ou vidéo du vrai produit, à jour, dans le hero |
 | 21 | Pas de squelettes de chargement (aucun Skeleton ni `animate-pulse` dans une app à données) | AVERTISSEMENT | l'état intermédiaire n'a pas été pensé ; « Loading… » ou saut de layout | squelettes à la forme du contenu, dimensions réservées |
+| 31 | Le livrable s'explique à son lecteur (« une page, quatre rubriques, comme la fiche 1 le demande », « à lire en vingt secondes ») | BLOQUANT | le raisonnement de fabrication a fui dans le rendu : personne n'écrit ça à un client | le pourquoi dans les commentaires du code, jamais dans la page |
+| 32 | « On » pour un groupe identifiable dans un texte à la première personne (« on filme l'expert » quand c'est l'auteur et ses associés) | AVERTISSEMENT | distance impersonnelle là où un humain dirait « nous » | « nous » dès que le groupe est nommable ; « on » gardé pour les tournures générales |
+| 33 | Un fichier cité dans le contenu qui n'existe pas dans `public/` (cadre vide, image muette) | BLOQUANT | le chemin a été inventé ou un dossier renommé sans relire les références | chaque chemin vérifié ; `/bonds audit` le fait mécaniquement |
 
 ### Légal
 

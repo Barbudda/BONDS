@@ -74,7 +74,7 @@ tiennent, prends la moins attendue mais défendable, justifie-la en une phrase, 
 2. **Direction** : `taste-skill` (design-taste-frontend) + `creative-direction` → **un mot de ton**,
    une **palette non conventionnelle** (pas le bleu générique), **2 polices distinctives**,
    une densité (aérée ou dense, pas les deux). Consigner le résultat dans `DESIGN.md`.
-3. **Exécution / vérification** : `/impeccable shape` (structure) → `craft` (finition) →
+3. **Exécution / vérification** : le skill `impeccable` (argument `shape`) (structure) → `craft` (finition) →
    `audit` / `critique` sur chaque page. Un audit rouge se corrige, il ne se commente pas.
 4. **Preuve** : `playwright-cli` captures desktop / tablette / mobile + Lighthouse via
    `chrome-devtools` (`lighthouse_audit`). Les chiffres vont dans la PR ou le message de fin.
@@ -139,7 +139,7 @@ Les 22 autres (AVERTISSEMENT) : skill `signaux-vibecodes` et `/bonds audit`.
 | CLS | < 0,1 | idem |
 | INP | < 200 ms | idem |
 | Animations | 60 fps, pas de jank, CPU 4× sur mobile | `chrome-devtools` trace perf |
-| Contraste | AA (≥ 4,5:1) | Lighthouse a11y + `/impeccable audit` |
+| Contraste | AA (≥ 4,5:1) | Lighthouse a11y + skill `impeccable` (argument `audit`) |
 | `prefers-reduced-motion` | repli statique respecté | émulation `chrome-devtools` / playwright |
 
 ## Pas-IA (résumé) — checklist complète : `/bonds audit`

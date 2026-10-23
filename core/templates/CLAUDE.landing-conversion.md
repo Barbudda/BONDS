@@ -152,7 +152,7 @@ et la transparence sur l'état réel du projet.
    une ou deux idées graphiques fortes plutôt que dix effets. Consigner dans `DESIGN.md`.
 3. **La démonstration d'abord** : sur une page de lancement, le cœur visuel est la démonstration du
    produit. Elle se conçoit et s'anime avant les sections de texte, pas après.
-4. **Exécution / vérification** : `/impeccable shape` (structure) → `craft` (finition) →
+4. **Exécution / vérification** : le skill `impeccable` (argument `shape`) (structure) → `craft` (finition) →
    `audit` / `critique` sur chaque section. Un audit rouge se corrige, il ne se commente pas.
 5. **Preuve** : `playwright-cli` captures mobile / tablette / desktop **dans chaque langue** +
    Lighthouse via `chrome-devtools` (`lighthouse_audit`). Les chiffres vont dans le message de fin.
@@ -217,7 +217,7 @@ Les 22 autres (AVERTISSEMENT) : skill `signaux-vibecodes` et `/bonds audit`.
 | CLS | < 0,1 | idem |
 | INP | < 200 ms | idem |
 | Animations | 60 fps, pas de jank, CPU 4× sur mobile | `chrome-devtools` trace perf |
-| Contraste | AA (≥ 4,5:1) | Lighthouse a11y + `/impeccable audit` |
+| Contraste | AA (≥ 4,5:1) | Lighthouse a11y + skill `impeccable` (argument `audit`) |
 | `prefers-reduced-motion` | repli statique respecté | émulation `chrome-devtools` / playwright |
 
 ## Pas-IA (résumé) — checklist complète : `/bonds audit`

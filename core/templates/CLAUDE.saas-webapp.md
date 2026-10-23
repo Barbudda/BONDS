@@ -65,7 +65,7 @@
 2. **Direction** : `taste-skill` + `react-design-craft` → un mot de ton, palette non
    conventionnelle, 2 polices distinctives, tokens `oklch` dans `@theme`, grille 4 px, hover et
    focus visibles, `motion/react` (jamais `framer-motion`), pas de composant générique.
-3. **Chaque écran passe Impeccable** : `/impeccable shape` → `craft` → `audit`. Un tableau de
+3. **Chaque écran passe Impeccable** : le skill `impeccable` (argument `shape`) → `craft` → `audit`. Un tableau de
    bord, un formulaire ou un écran vide méritent le même soin qu'une landing.
 4. **Preuve** : `playwright-cli` captures des états (vide, chargement, erreur, succès) +
    Lighthouse via `chrome-devtools` sur les pages publiques.

@@ -526,3 +526,112 @@ pose et une lointaine qui détache. Plus de saturation derrière la vitre sépar
 ce qu'il laisse voir.
 **Règle** : `inset 0 1px 0 0` clair en haut, `inset 0 -1px 0 0` sombre en bas, bombé resserré sur
 deux pixels, et `backdrop-filter: blur() saturate(148%) brightness(1.04)`.
+
+**R71. Une scène filmée se repeint depuis l'horloge, pas depuis l'événement de scroll.** *(Atomik-Panda, 2026-10)*
+Le moteur `scroll-cinema/engine/sequence.ts` décode les images à la demande, dans une fenêtre
+glissante autour de la tête de lecture. Quand le composant ne peignait que dans `onUpdate` de
+ScrollTrigger, une image demandée pendant son décodage ne s'affichait jamais : `imagePour()`
+rendait une voisine ou rien, et personne ne repassait une fois le décodage fini. Au défilement
+à la molette, ça se voyait à peine (les crans suivants rattrapaient) ; après un saut (ancre,
+PageDown, test automatisé), la scène restait figée sur une image fausse.
+**Règle** : peindre depuis `gsap.ticker` tant que la scène est active, et ne considérer une image
+comme « peinte » que si le moteur confirme qu'elle est décodée. La copie projet a reçu une
+méthode `estDecodee(index)` pour ça ; à remonter dans `engine/sequence.ts` si on la garde.
+
+**R72. `create-next-app` refuse un dossier avec des majuscules, et `equip` refuse un dossier vide.** *(Atomik-Panda, 2026-10)*
+Le projet s'appelait `Atomik-Panda` sur le bureau : `npx create-next-app .` s'arrête sur la
+règle de nommage npm. Et `/bonds equip` ne s'installe que sur un dossier qui porte déjà un
+`package.json` ou un `.git`. Les deux ensemble bloquent le démarrage d'un projet neuf.
+**Règle** : scaffolder dans le scratchpad sous un nom en minuscules, recopier avec `cp -a dossier/.`
+dans le dossier cible, puis équiper. Penser à retirer le serveur `figma` de `.mcp.json` tant que
+`FIGMA_API_KEY` n'existe pas, comme la note du loadout le demande.
+
+**R73. Les fiches produit d'un ancien site peuvent être des images.** *(Atomik-Panda, 2026-10)*
+Les douze modèles du site WordPress n'avaient ni texte ni prix dans le HTML : chaque fiche était
+une image de 1080 × 1920 avec la description et les cotes en texte dedans. Une lecture du HTML
+seul conclut « pas de contenu » ; il fallait ouvrir les images.
+**Règle** : avant de déclarer un contenu absent, regarder les images de la page. Transcrire mot
+pour mot, corriger seulement les fautes évidentes, et noter dans l'en-tête du fichier de contenu
+ce qui manque vraiment (ici : les prix, nulle part).
+
+**R74. Un thème fourni ne passe jamais AA tel quel.** *(Terouva, Subworker, Atomik-Panda, Premium Care, 2026-09 à 2026-10)*
+Quatre projets, quatre kits de marque différents, le même constat mesuré : rouge `#E54B4F` à
+3,85:1 sur blanc, blanc sur terracotta `#D87943` à 3,1:1, bleu `#0084FF` à 3,7:1 en texte blanc,
+et 3,8:1 pour un lien d'accent posé sur une lueur. Un thème est dessiné pour des aplats, pas pour
+du texte, et personne ne le vérifie avant de l'adopter.
+**Règle** : calculer chaque paire réellement employée avant d'écrire une ligne de code, déclarer
+l'accent en deux ou trois jetons (l'aplat, la version texte assombrie, la version sur matière),
+écrire le ratio dans le tableau des couleurs, et consigner l'écart au thème source dans `DESIGN.md`.
+
+**R75. Un accent qui sert sept rôles n'accentue plus rien.** *(Terouva, 2026-10-21)*
+Le magenta tenait la moitié des titres, les sur-titres, les puces, les coches, les ombres, les
+pastilles et les boutons. Chaque usage était défendable seul ; ensemble, « le site devient rose »
+et plus rien ne ressort.
+**Règle** : l'accent est réservé à quatre emplois écrits noir sur blanc dans `DESIGN.md`. Tout le
+reste passe à l'encre et aux filets. Un cinquième emploi remplace un des quatre.
+
+**R76. Sans `DESIGN.md` écrit, chaque écran est tranché par défaut.** *(Terouva, 2026-10-21)*
+Formulé par le projet lui-même, en exergue de son fichier : « sans direction écrite, chaque écran
+a été tranché par défaut, et les défauts d'un outil de génération se ressemblent tous ». Ce n'est
+pas un détail de méthode, c'est la cause racine de la plupart des signaux vibecodés.
+**Règle** : aucun composant avant `DESIGN.md`, et le fichier fait foi sur le code : une
+contradiction se corrige dans le document d'abord, dans le code ensuite.
+
+**R77. `@supports` teste la syntaxe, pas le comportement.** *(Premium Care et Portfolio Hugo, 2026-10, deux fois)*
+Firefox valide `url()` dans `backdrop-filter` puis n'affiche rien ; Safari répondrait oui à
+`feDisplacementMap` et casserait le rendu. La requête de fonctionnalité dit que le navigateur
+comprend la déclaration, pas qu'il sait l'exécuter.
+**Règle** : pour un effet dont le rendu dépend du moteur, détecter le moteur et poser une classe,
+ou choisir une technique qui tient partout. Et prévoir un niveau de repli lisible sans l'effet.
+
+**R78. Encoder une séquence d'images sans file ordonnée mélange le film.** *(Portfolio Hugo, 2026-10)*
+Les images sortaient dans l'ordre d'encodage et pas dans celui de la séquence. Même cause pour un
+cousin : une clé de cache IndexedDB sans numéro de version resservait les anciennes images à un
+visiteur déjà venu, puisque l'URL du clip n'avait pas changé quand son contenu avait changé.
+**Règle** : une file séquentielle, un `convertToBlob()` à la fois, et un numéro de version dans la
+clé de cache. Les deux manquent au moteur `scroll-cinema` de BONDS : à reprendre si on le ressort.
+
+**R79. Un calcul d'image sur le fil principal gèle un téléphone.** *(Premium Care, 2026-10)*
+`canvas.toBlob()` appelé au chargement pour préparer des cartes de réfraction bloquait plus d'une
+demi-seconde : les touchers restaient sans réponse.
+**Règle** : calculer dans un worker, encoder avec `OffscreenCanvas`, réduire la résolution au-delà
+d'une surface raisonnable, et rester au niveau de repli tant que le résultat n'est pas prêt.
+
+**R80. Une déformation d'interface non bornée déplace la cible du clic.** *(Premium Care, 2026-10)*
+Sur une barre large, les boutons glissaient sous le curseur entre l'appui et le relâchement : le
+clic tombait à côté. L'effet était calculé en proportion de la taille de l'élément.
+**Règle** : borner la déformation en pixels, pas en proportion (trois pixels par bord quelle que
+soit la taille), et figer la surface pendant l'appui.
+
+**R81. Baliser un contenu sans l'afficher ne sert à rien et expose à une sanction.** *(Terouva, 2026-10)*
+Six guides publiaient un `FAQPage` dont aucune question n'apparaissait sur la page. Aucun résultat
+enrichi, et une action manuelle Google possible.
+**Règle** : un composant unique sert la liste visible **et** le JSON-LD, pour que l'écart ne puisse
+plus réapparaître. Aucun contenu balisé qui ne soit affiché, et un script le vérifie.
+
+**R82. Un détecteur qui ne trouve jamais rien doit être éprouvé sur un cas faux connu.** *(Terouva puis BONDS, 2026-10)*
+Un script de contrôle lisait « `name` ET `offers` ET (`aggregateRating` OU `review`) » comme une
+alternative et déclarait tout bon, indéfiniment. Même leçon côté BONDS : les signaux 31 à 34 étaient
+documentés dans `docs/PAS-IA.md` mais absents de `scripts/lib/vibecode.mjs`, donc l'audit ne pouvait
+pas les rapporter, et personne ne l'avait vu.
+**Règle** : tout détecteur a son cas faux dans `tests/fixtures-vibecode`, et `npm run test-audit`
+échoue s'il cesse de se déclencher. Un détecteur silencieux est un détecteur mort.
+
+**R83. Le vocabulaire « luxe » remplace le design quand le design manque.** *(Premium Care, 2026-10)*
+Excellence, passion, sublimer, savoir-faire d'exception, au-delà de vos attentes : le texte promet
+le haut de gamme que la page ne montre pas. Le dictionnaire d'AI-isms de BONDS ne connaissait que
+les tics anglo-saxons, alors que tous les sites sont en français.
+**Règle** : le design porte le haut de gamme, pas les mots. `audit.mjs` signale désormais
+l'accumulation de ces termes dans un même fichier, et `DESIGN.md` porte la liste noire du projet,
+qui peut inclure le nom du projet lui-même (« premium » proscrit sur Les Saveurs du Coing).
+
+**R84. Un document qui interdit un tic n'emploie pas ce tic.** *(Premium Care, 2026-10-23)*
+Le dictionnaire français de R83 a aussitôt produit quatre bloquants sur le `DESIGN.md` de Premium
+Care : le fichier y liste sa propre liste noire, et l'audit lisait les mots cités comme s'ils
+étaient employés. Pire, le « Lorem ipsum » d'une ligne de consigne sortait en bloquant. Un test
+ligne à ligne ne suffisait pas : les interdits de Premium Care sont des paragraphes qui courent sur
+cinq lignes, et seule la première porte le mot « Interdit ».
+**Règle** : `audit.mjs` suit l'état du bloc de prose. Un bloc qui s'ouvre sur une formule
+d'interdiction (`interdit`, `proscrit`, `liste noire`, `ne jamais`, `à éviter`…) est muet jusqu'au
+bloc suivant. Même esprit que les blocs de code et que `IGNORER_CHEMINS` : l'audit juge ce que le
+projet livre, jamais ce qu'il écrit sur lui-même. Figé par `tests/fixtures-consignes`.

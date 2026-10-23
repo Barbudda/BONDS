@@ -105,13 +105,25 @@ export function loadLoadouts(dir = P.coreLoadouts) {
   return out;
 }
 
-/** Score d'un loadout pour un profil : +1 par dépendance, fichier ou kind de `detect` présent. */
+/**
+ * Score d'un loadout : +1 par dépendance, fichier ou kind de `detect` présent.
+ *
+ * `deps_fortes` et `files_fortes` valent POIDS_FORT : ce sont les signaux qui ne mentent pas
+ * (un dossier `src/app/[lang]`, une dépendance `next-intl`). Sans eux, un projet Next banal marquait
+ * 5 avec react + tailwind + next et battait un loadout spécifique qui ne marquait que 1 — c'est ce
+ * qui arrivait à Subworker face à son propre loadout `landing-conversion` (constaté le 2026-10-23).
+ */
+const POIDS_FORT = 3;
+
 export function scoreLoadout(loadout, profile) {
   const d = loadout.detect ?? {};
   let score = 0;
   const raisons = [];
+  const aFichier = (f) => existsSync(join(profile.path, f));
+  for (const dep of d.deps_fortes ?? []) if (dep in (profile.deps ?? {})) { score += POIDS_FORT; raisons.push(`dépendance ${dep} (forte)`); }
+  for (const f of d.files_fortes ?? []) if (aFichier(f)) { score += POIDS_FORT; raisons.push(`fichier ${f} (fort)`); }
   for (const dep of d.deps_any ?? []) if (dep in (profile.deps ?? {})) { score++; raisons.push(`dépendance ${dep}`); }
-  for (const f of d.files_any ?? []) if (existsSync(join(profile.path, f))) { score++; raisons.push(`fichier ${f}`); }
+  for (const f of d.files_any ?? []) if (aFichier(f)) { score++; raisons.push(`fichier ${f}`); }
   for (const k of d.kinds_any ?? []) if (profile.kinds.includes(k)) { score++; raisons.push(`kind ${k}`); }
   return { score, raisons };
 }

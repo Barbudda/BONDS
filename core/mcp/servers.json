@@ -181,25 +181,17 @@
       }
     },
     "figma": {
-      "command": "npx",
-      "args": [
-        "-y",
-        "figma-developer-mcp",
-        "--stdio"
-      ],
-      "env": {
-        "FIGMA_API_KEY": "${FIGMA_API_KEY}"
-      },
+      "type": "http",
+      "url": "https://mcp.figma.com/mcp",
       "bonds": {
         "statut": "non-testé",
-        "note": "Désactivé dans le hub Second. Note Second : stdio incompatible avec le SDK MCP du daemon sous Windows (Connection closed) — marche en direct, à reprendre",
-        "secret": [
-          "FIGMA_API_KEY"
-        ],
+        "note": "Variante HTTP officielle, relevée dans Terouva le 2026-10-23 et vérifiée (GET 405, POST 401 : la route existe et exige une autorisation). Remplace l_ancienne entrée npx figma-developer-mcp qui exigeait FIGMA_API_KEY, absente de la machine, et qui a dû être retirée à la main de Premium Care et de Subworker. L_autorisation se fait en session interactive, comme pour github et sentry.",
+        "secret": [],
         "categories": [
-          "vitrine-premium"
+          "vitrine-premium",
+          "landing-conversion"
         ],
-        "resume_fr": "Lecture des maquettes Figma (nœuds, styles, tokens) pour les convertir en code."
+        "resume_fr": "Lecture des maquettes Figma (fichiers, styles, composants) par le serveur officiel en HTTP, sans clé ni processus local."
       }
     },
     "ruflo": {
@@ -294,6 +286,21 @@
         ],
         "resume_fr": "Checklist de mise en production (sécurité, perf, scaling, Stripe, Supabase, Vercel, Next.js) servie en MCP et en skill de revue, à passer avant de lancer un SaaS ou une vitrine.",
         "importe_le": "2026-09-09"
+      }
+    },
+    "semrush": {
+      "type": "http",
+      "url": "https://mcp.semrush.com/v2/mcp",
+      "bonds": {
+        "statut": "non-testé",
+        "note": "Relevé dans RushPilot et Terouva le 2026-10-23, vérifié (POST 401 : la route existe et exige une autorisation). Aucun processus local, donc immunisé au problème stdio de Windows. Un compte Semrush est nécessaire.",
+        "secret": [],
+        "categories": [
+          "vitrine-premium",
+          "saas-webapp",
+          "landing-conversion"
+        ],
+        "resume_fr": "Recherche de mots-clés, positions et analyse de concurrence par le serveur officiel Semrush en HTTP."
       }
     }
   }

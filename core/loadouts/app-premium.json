@@ -6,7 +6,13 @@
   "herite": "base",
   "detect": {
     "deps_any": [],
-    "files_any": [
+    "files_any": [],
+    "kinds_any": [
+      "frontend"
+    ],
+    "priorite": 0,
+    "$note": "next et react ne sont PAS des signaux : ils matchent tout projet Next, y compris un site vitrine. Le vrai signal d_une app est la présence de routes dashboard / login / admin (files_any).",
+    "files_fortes": [
       "src/app/dashboard",
       "app/dashboard",
       "src/app/login",
@@ -15,12 +21,7 @@
       "app/admin",
       "src/app/(app)",
       "app/(app)"
-    ],
-    "kinds_any": [
-      "frontend"
-    ],
-    "priorite": 0,
-    "$note": "next et react ne sont PAS des signaux : ils matchent tout projet Next, y compris un site vitrine. Le vrai signal d_une app est la présence de routes dashboard / login / admin (files_any)."
+    ]
   },
   "skills": [
     "taste-skill",

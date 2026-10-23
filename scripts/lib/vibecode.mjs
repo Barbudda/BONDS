@@ -7,10 +7,10 @@
 // Le signal 18 (démo réelle du produit) n'a qu'un test grossier ; il reste surtout une revue visuelle.
 
 import { extname, join, relative, basename } from "node:path";
-import { existsSync } from "node:fs";
+import { existsSync, readdirSync } from "node:fs";
 
 export const CATEGORIE = "Signaux vibecodés";
-export const BLOQUANTS = new Set([1, 4, 7, 9, 12, 15, 26, 27]);
+export const BLOQUANTS = new Set([1, 4, 7, 9, 12, 15, 26, 27, 31, 33]);
 export const SIGNAUX = {
   1: "dégradé violent", 2: "icônes lucide", 3: "fond blanc pur", 4: "texte arc-en-ciel", 5: "ombres portées",
   6: "trois cartes en rang", 7: "emojis", 8: "verre liquide", 9: "tirets cadratins", 10: "Inter / Geist / Space Grotesk",
@@ -19,7 +19,17 @@ export const SIGNAUX = {
   19: "coins très arrondis partout", 20: "violet et noir", 21: "pas d'écran squelette", 22: "orbes flous",
   23: "grille de points", 24: "icônes sparkle", 25: "flèches animées", 26: "pas de CGU", 27: "pas de politique de confidentialité",
   28: "hover animé partout", 29: "couleurs néon", 30: "pastels basiques",
+  // 31 à 34 : ajoutés à docs/PAS-IA.md après des audits réels, mais la table s'arrêtait à 30 et
+  // l'audit ne pouvait donc pas les rapporter (relevé sur Atomik-Panda, 2026-10-23).
+  31: "le livrable s'explique à son lecteur", 32: "« on » pour un groupe identifiable",
+  33: "fichier cité absent de public/", 34: "surlignage tactile par défaut sur fond sombre",
 };
+/**
+ * Signaux sans détecteur déterministe : ils restent à la revue visuelle et au skill
+ * `signaux-vibecodes`. Déclarés ici pour que la table reste alignée sur docs/PAS-IA.md, et pour que
+ * `npm run test-audit` ne les exige pas sur les fixtures.
+ */
+export const MANUELS = new Set([31, 32]);
 
 const MAX_PAR_SIGNAL = 10;
 const EXT_PROSE = new Set([".md", ".mdx", ".txt", ".html", ".htm"]);
@@ -52,6 +62,12 @@ const NON_X_MAIS_Y = [
   /\bce n['’]est pas (?:un |une |le |la |de |du |des )?[^.,;!?]{2,60}[,;.]\s*c['’]est\b/i,
   /\bnot (?:a |an )?(?:[^.,;!?]{2,40})\.\s*(?:it['’]?s|a|an)\b[^.]{0,60}\b(?:superpower|brain|movement|experience|revolution)\b/i,
 ];
+
+/** Vrai si au moins un des fichiers lus contient le motif. */
+function textesContiennent(textes, re) {
+  for (const [, t] of textes) if (re.test(t)) return true;
+  return false;
+}
 
 export function verifierSignaux(r, proj, fichiers, lireTexte) {
   const compte = {};
@@ -122,7 +138,12 @@ export function verifierSignaux(r, proj, fichiers, lireTexte) {
     if (/\bbento\b/i.test(text) || (composant && /col-span-2/.test(text) && /row-span-2/.test(text))) signaler(13, f, null, "grille bento (col-span-2 + row-span-2 ou « bento »)");
     if (composant && /\bpricing\b|\btarifs?\b/i.test(text)) {
       const offres = new Set((text.match(/\b(Starter|Basic|Free|Pro|Premium|Business|Enterprise|Essentiel|Équipe|Entreprise)\b/g) ?? []).map((s) => s.toLowerCase()));
-      if (/grid-cols-3/.test(text) || offres.size >= 3) signaler(17, f, null, `section tarifs à trois offres (${[...offres].slice(0, 3).join(", ") || "grid-cols-3"})`);
+      // Faux positif relevé sur Atomik-Panda (2026-10-23) : « tarif » quelque part dans le fichier
+      // plus un grid-cols-3 ailleurs (trois champs de cotes d'un configurateur) suffisaient.
+      // Il faut maintenant trois noms d'offres distincts, ou une grille qui porte vraiment un prix.
+      const prix = /[€$£]\s?\d|\d\s?[€$£]|\/\s?(mois|month|an|year)\b|\bHT\b|\bTTC\b/i.test(text);
+      if (offres.size >= 3) signaler(17, f, null, `section tarifs à trois offres (${[...offres].slice(0, 3).join(", ")})`);
+      else if (/grid-cols-3/.test(text) && prix) signaler(17, f, null, "grille de trois colonnes portant des prix");
     }
     if (composant && /testimonial|témoignage|avis client|what our (customers|users|clients) say|ils nous font confiance|trusted by/i.test(text)) {
       const faux = text.match(/\b(John|Jane) Doe\b|\bSarah K\.|\bAlex M\.|\bJohn Smith\b|\bMarie D\.|\bJean Dupont\b|CEO at (Acme|Company|Startup|Example)|\bAcme (Inc|Corp)\b/i);
@@ -210,6 +231,44 @@ export function verifierSignaux(r, proj, fichiers, lireTexte) {
     if (!/<(img|Image|video|iframe|picture)\b/.test(tete) && /pricing|dashboard|sign ?up|login|essai|inscription/i.test(tout)) {
       signaler(18, heroFile, null, "hero d'app sans image, vidéo ni capture du produit (à confirmer visuellement)");
     }
+  }
+
+  // 33 : un fichier cité dans le contenu mais absent de public/ laisse un cadre vide ou une image
+  // muette en production. Mécanisable, et c'est le défaut le plus visible d'une page livrée.
+  const servis = new Set();
+  for (const base of ["public", "static", "assets"]) {
+    const racine = join(proj, base);
+    if (!existsSync(racine)) continue;
+    const empiler = (d, prefixe) => {
+      let entrees;
+      try { entrees = readdirSync(d, { withFileTypes: true }); } catch { return; }
+      for (const e of entrees) {
+        if (e.name.startsWith(".")) continue;
+        const chemin = `${prefixe}/${e.name}`;
+        if (e.isDirectory()) empiler(join(d, e.name), chemin);
+        else servis.add(chemin.toLowerCase());
+      }
+    };
+    empiler(racine, "");
+  }
+  if (servis.size) {
+    const cites = new Map();
+    const REF = /(?:src|href|poster|data-src|content)\s*=\s*["'](\/[^"'?#]+\.[a-z0-9]{2,5})["']|url\(\s*["']?(\/[^"')?#]+\.[a-z0-9]{2,5})["']?\s*\)/gi;
+    for (const [f, text] of textes) {
+      for (const m of text.matchAll(REF)) {
+        const ref = (m[1] ?? m[2] ?? "").toLowerCase();
+        if (!ref || /^\/(api|_next)\//.test(ref)) continue;
+        if (!cites.has(ref)) cites.set(ref, f);
+      }
+    }
+    for (const [ref, f] of cites) {
+      if (!servis.has(ref)) signaler(33, f, null, `« ${ref} » est cité mais absent de public/ : cadre vide en production`);
+    }
+  }
+
+  // 34 : sur un site sombre, le surlignage tactile par défaut pose un pavé clair à chaque appui.
+  if (fondSombre && !textesContiennent(textes, /-webkit-tap-highlight-color/)) {
+    signaler(34, null, null, "fond sombre sans -webkit-tap-highlight-color : pavé clair au doigt sur mobile");
   }
 
   // Légal (26, 27) : bloquant seulement si le site collecte des données.

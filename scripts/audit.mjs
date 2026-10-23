@@ -15,13 +15,36 @@ import { join, resolve, extname } from "node:path";
 import { spawnSync } from "node:child_process";
 import { readJson } from "./lib/fs.mjs";
 import { log, parseArgs } from "./lib/log.mjs";
-import { verifierSignaux, CATEGORIE as CAT_SIGNAUX } from "./lib/vibecode.mjs";
+import { verifierSignaux, CATEGORIE as CAT_SIGNAUX, SIGNAUX, BLOQUANTS, MANUELS } from "./lib/vibecode.mjs";
 
 // ── Listes (les mots interdits vivent ici, pas dans le skill) ───────────────
 
 const AI_ISMS_FR = [
   "plongeons", "dans cet article nous allons", "n'hésitez pas", "il est important de noter",
   "en conclusion", "révolutionnaire", "sans effort",
+  // Vocabulaire « luxe » relevé sur Premium Care (liste noire de son DESIGN.md, 2026-10) : des
+  // expressions entières, donc sans faux positif. La règle derrière : le design porte le haut de
+  // gamme, pas les mots.
+  "savoir-faire d'exception", "au-delà de vos attentes", "votre satisfaction est notre priorité",
+  "n'attendez plus", "l'art de sublimer", "une expérience unique",
+  "laissez-vous séduire", "sur-mesure et d'exception", "nous mettons un point d'honneur",
+];
+/**
+ * Une ligne qui NOMME un tic pour l'interdire n'est pas une ligne qui l'emploie. Le `DESIGN.md` de
+ * Premium Care liste sa propre liste noire : sans cette exception, l'audit punissait le projet
+ * d'avoir documenté ses interdits (relevé le 2026-10-23). Même esprit que les blocs de code.
+ */
+const LIGNE_CONSIGNE = /(?:\binterdits?\b|\bproscrits?\b|\bbannis?\b|liste noire|blacklist|à (?:bannir|éviter|proscrire)|ne jamais|sans jamais|ne pas (?:dire|écrire|employer|utiliser|mettre)|on n'écrit pas)/i;
+/** Début d'un bloc de prose : une ligne qui n'en est pas un continue le bloc précédent (et sa consigne). */
+const DEBUT_BLOC = /^\s*$|^\s*(?:#{1,6}\s|[-*+]\s|\d+[.)]\s|>|\|)/;
+/**
+ * Tics marketing français en un seul mot : souvent légitimes chez un vrai client (un artisan a le
+ * droit d'être passionné), donc toujours AVERTISSEMENT, jamais bloquant, même en prose. C'est leur
+ * accumulation qui trahit la page générée, pas une occurrence.
+ */
+const TICS_MARKETING_FR = [
+  "excellence", "passion", "sublimer", "prestige", "ultime", "incontournable", "authenticité",
+  "exigence", "raffinement", "exception",
 ];
 const AI_ISMS_EN = [
   "delve", "in today's fast-paced", "unlock", "seamless", "leverage", "game-changer",
@@ -132,10 +155,18 @@ function verifierTexte(r, file, text, ext) {
       return [t, motif(t)];
     }),
   ];
+  const motifsTics = TICS_MARKETING_FR.map((t) => [t, motif(t, "(?:s|es)?")]);
+  const ticsVus = [];
   let enBlocCode = false; // les blocs ``` d'un Markdown citent du code ou un texte tiers : pas de la copie
+  let enConsigne = false; // bloc de prose qui énumère des tournures à ne pas employer
   lignes.forEach((ligne, i) => {
     if (prose && /^\s*(```|~~~)/.test(ligne)) { enBlocCode = !enBlocCode; return; }
     if (prose && enBlocCode) return;
+    if (prose) {
+      if (DEBUT_BLOC.test(ligne)) enConsigne = false; // nouveau bloc : l'état repart à zéro…
+      if (LIGNE_CONSIGNE.test(ligne)) enConsigne = true; // … et s'ouvre peut-être sur une consigne
+      if (enConsigne) return; // une ligne qui nomme un tic pour l'interdire ne l'emploie pas
+    }
     for (const [t, re] of motifsPlaceholders) if (re.test(ligne)) r.bloquant("Texte de remplissage", file, i + 1, `« ${t} » : ${ligne.trim().slice(0, 80)}`);
     if (!prose && !composant) return;
     for (const [t, re] of motifsAi) {
@@ -144,7 +175,18 @@ function verifierTexte(r, file, text, ext) {
       if (prose) r.bloquant("AI-isms", file, i + 1, msg);
       else r.avert("AI-isms", file, i + 1, msg + " (vérifier que ce n'est pas un identifiant de code)");
     }
+    for (const [t, re] of motifsTics) {
+      if (re.test(ligne)) ticsVus.push({ mot: t, ligne: i + 1, extrait: ligne.trim().slice(0, 70) });
+    }
   });
+  // Un mot de vocabulaire marketing passe ; leur accumulation dans un même fichier est le signal.
+  if (ticsVus.length) {
+    const distincts = [...new Set(ticsVus.map((x) => x.mot))];
+    const seuil = prose ? 3 : 2;
+    if (distincts.length >= seuil) {
+      r.avert("AI-isms", file, ticsVus[0].ligne, `vocabulaire marketing accumulé (${distincts.length} mots : ${distincts.join(", ")}) — le design porte le haut de gamme, pas les mots.`);
+    }
+  }
 }
 
 /** (c) README : présence et sections vides. Les emojis sont traités par le signal n°7 (BLOQUANT). */
@@ -285,9 +327,12 @@ function aide() {
 
 Partie déterministe de la checklist pas-IA (docs/PAS-IA.md) : texte de remplissage, AI-isms FR/EN,
 README, historique git, signatures de code, accessibilité rapide, prefers-reduced-motion, et les
-30 signaux « vibecodé » (catégorie « Signaux vibecodés », messages [n°X] ; BLOQUANT : 1, 4, 7, 9, 12,
-15, 26, 27 — les deux derniers seulement si le site collecte des données).
-Ne scanne que les fichiers texte ≤ 1 Mo, hors node_modules/.next/dist/build/.git/.claude.
+${Object.keys(SIGNAUX).length} signaux « vibecodé » (catégorie « Signaux vibecodés », messages [n°X] ; BLOQUANT : ${[...BLOQUANTS].sort((a, b) => a - b).join(", ")}
+— 26 et 27 seulement si le site collecte des données ; ${[...MANUELS].sort((a, b) => a - b).join(" et ")} se vérifient à l'œil, en session).
+Un bloc de prose qui s'ouvre sur une interdiction (« Interdit : … », « Mots interdits »…) est ignoré :
+un DESIGN.md qui porte sa liste noire n'est pas une page qui emploie ces mots.
+Ne scanne que les fichiers texte ≤ 1 Mo, hors node_modules/.next/dist/build/.git/.claude, et les
+chemins de documents sources (${IGNORER_CHEMINS.join(", ")}).
 
 Options :
   --json    Sortie JSON (constats + verdict) au lieu du rapport lisible

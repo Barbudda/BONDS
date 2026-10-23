@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "genere_le": "2026-10-15T14:04:09.080Z",
-  "bondsCommit": "a4fdd46202dd21967c94cd4450eaf29e943ef7a6",
+  "genere_le": "2026-10-23T12:14:16.723Z",
+  "bondsCommit": "a11d59775474c7e2eeb03a0f80c673dafca177bd",
   "compte": {
-    "core": 126,
+    "core": 127,
     "annexe": 747
   },
   "assets": [
@@ -1234,33 +1234,28 @@
       "tier": "core",
       "name": "figma",
       "path": "core/mcp/servers.json",
-      "description": "Lecture des maquettes Figma (nœuds, styles, tokens) pour les convertir en code.",
-      "hash": "4ce4acd471de186a2c8727b43a172a802eb1a304",
+      "description": "Lecture des maquettes Figma (fichiers, styles, composants) par le serveur officiel en HTTP, sans clé ni processus local.",
+      "hash": "e563f187649e3ec00ad6d3aca845328280ebe580",
       "tools": [],
-      "source": "npm:figma-developer-mcp",
-      "sourceType": "npm",
+      "source": null,
+      "sourceType": null,
       "licence": null,
       "langue": "en",
       "statut": "non-testé",
-      "runtime": "node",
+      "runtime": "binaire",
       "plateformes": [],
       "tags": [],
       "categories": [
-        "vitrine-premium"
+        "vitrine-premium",
+        "landing-conversion"
       ],
-      "resume_fr": "Lecture des maquettes Figma (nœuds, styles, tokens) pour les convertir en code.",
+      "resume_fr": "Lecture des maquettes Figma (fichiers, styles, composants) par le serveur officiel en HTTP, sans clé ni processus local.",
       "importe_le": null,
       "derniere_verif": null,
-      "note": "Désactivé dans le hub Second. Note Second : stdio incompatible avec le SDK MCP du daemon sous Windows (Connection closed) — marche en direct, à reprendre",
-      "command": "npx",
-      "args": [
-        "-y",
-        "figma-developer-mcp",
-        "--stdio"
-      ],
-      "secret": [
-        "FIGMA_API_KEY"
-      ]
+      "note": "Variante HTTP officielle, relevée dans Terouva le 2026-10-23 et vérifiée (GET 405, POST 401 : la route existe et exige une autorisation). Remplace l_ancienne entrée npx figma-developer-mcp qui exigeait FIGMA_API_KEY, absente de la machine, et qui a dû être retirée à la main de Premium Care et de Subworker. L_autorisation se fait en session interactive, comme pour github et sentry.",
+      "command": "",
+      "args": [],
+      "secret": []
     },
     {
       "id": "mcp:filesystem",
@@ -1541,6 +1536,36 @@
         "mcp",
         "start"
       ],
+      "secret": []
+    },
+    {
+      "id": "mcp:semrush",
+      "type": "mcp",
+      "tier": "core",
+      "name": "semrush",
+      "path": "core/mcp/servers.json",
+      "description": "Recherche de mots-clés, positions et analyse de concurrence par le serveur officiel Semrush en HTTP.",
+      "hash": "6eaa38d19233de090d7f811fac97cc7551ca50bd",
+      "tools": [],
+      "source": null,
+      "sourceType": null,
+      "licence": null,
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "binaire",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "vitrine-premium",
+        "saas-webapp",
+        "landing-conversion"
+      ],
+      "resume_fr": "Recherche de mots-clés, positions et analyse de concurrence par le serveur officiel Semrush en HTTP.",
+      "importe_le": null,
+      "derniere_verif": null,
+      "note": "Relevé dans RushPilot et Terouva le 2026-10-23, vérifié (POST 401 : la route existe et exige une autorisation). Aucun processus local, donc immunisé au problème stdio de Windows. Un compte Semrush est nécessaire.",
+      "command": "",
+      "args": [],
       "secret": []
     },
     {
@@ -3360,8 +3385,8 @@
       "tier": "core",
       "name": "signaux-vibecodes",
       "path": "core/skills/signaux-vibecodes",
-      "description": "Les 30 signaux qui font dire « site vibecodé » (reel aj.on.ai, 2026), chacun avec sa sévérité, la raison pour laquelle il sent l'IA et l'alternative concrète. À utiliser avant de designer une page (choisir palette, typographie et icônes hors défauts), pendant la revue d'une UI, et dans /bonds audit. Complète Impeccable et la checklist PAS-IA de BONDS.",
-      "hash": "970f28e120096077f0e5cf0241702415f6787980",
+      "description": "Les 34 signaux qui font dire « site vibecodé » (30 du reel aj.on.ai 2026, 4 relevés sur les projets), chacun avec sa sévérité, la raison pour laquelle il sent l'IA et l'alternative concrète. À utiliser avant de designer une page (choisir palette, typographie et icônes hors défauts), pendant la revue d'une UI, et dans /bonds audit. Complète Impeccable et la checklist PAS-IA de BONDS.",
+      "hash": "d7d267a352de973965823ec714105b44c53c406b",
       "tools": [],
       "source": "local",
       "sourceType": "local",
@@ -3379,7 +3404,7 @@
         "vitrine-premium",
         "saas-webapp"
       ],
-      "resume_fr": "Les 30 signaux qui font dire « site vibecodé » (reel aj.on.ai, 2026), avec sévérité, raison et alternative, plus un protocole avant / pendant / après pour designer hors défauts.",
+      "resume_fr": "Les 34 signaux qui font dire « site vibecodé » (30 du reel aj.on.ai 2026, 4 relevés sur les projets), avec sévérité, raison et alternative, plus un protocole avant / pendant / après pour designer hors défauts.",
       "importe_le": "2026-09-09",
       "derniere_verif": "2026-09-09",
       "note": "rédigé pour BONDS d'après le reel « 30 reasons your site looks vibecoded »"

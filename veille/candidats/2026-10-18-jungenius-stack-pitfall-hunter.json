@@ -1,0 +1,29 @@
+{
+  "id": "ea74ab7aeb9999def3c7dbd4a8960e8e5e12ff89",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/jungenius-stack/pitfall-hunter",
+  "title": "jungenius-stack/pitfall-hunter",
+  "author": "jungenius-stack",
+  "publishedAt": "2026-10-18T07:39:16.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "踩坑专家 · 取证版 v0.2.0 —— Agent 会话取证审计：复现哈希 / 注入拆分 / canary 探针 / 证据层完成度",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent",
+      "agent-skills",
+      "audit",
+      "evidence",
+      "forensics"
+    ],
+    "language": "Python",
+    "license": null,
+    "pushed_at": "2026-10-18T07:44:01Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-18T09:22:03.943Z",
+  "statut": "nouveau"
+}

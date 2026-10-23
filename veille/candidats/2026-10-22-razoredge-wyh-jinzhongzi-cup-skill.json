@@ -1,0 +1,33 @@
+{
+  "id": "8d14fd80012db1ca56bd00ea2ecf154480121884",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/RazorEdge-wyh/jinzhongzi-cup-skill",
+  "title": "RazorEdge-wyh/jinzhongzi-cup-skill",
+  "author": "RazorEdge-wyh",
+  "publishedAt": "2026-10-22T06:54:10.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent skill for Chinese college innovation and entrepreneurship competitions: evidence-led BP, 6-minute pitch, GB/T 7714 paper workflow. Verified rules, judging mapping, submission linter, Word/PDF export.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "business-plan",
+      "chinese",
+      "claude-skills",
+      "competition",
+      "dsh",
+      "gb7714",
+      "innovation",
+      "thesis"
+    ],
+    "language": "Python",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-10-22T06:54:26Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-22T07:00:05.888Z",
+  "statut": "nouveau"
+}

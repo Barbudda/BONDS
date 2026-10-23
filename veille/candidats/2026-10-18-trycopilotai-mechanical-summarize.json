@@ -1,0 +1,29 @@
+{
+  "id": "bcbe310d5c7ada6da8a83e2223e1d99892dd8b6c",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/trycopilotai/mechanical-summarize",
+  "title": "trycopilotai/mechanical-summarize",
+  "author": "trycopilotai",
+  "publishedAt": "2026-10-18T08:18:16.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent skill for Claude Code and Codex: shorten prose to a word budget by deleting words, never rewriting them. A bundled verifier checks the copy.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "codex",
+      "summarization",
+      "text-compression"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-18T08:18:32Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-18T09:22:03.943Z",
+  "statut": "nouveau"
+}

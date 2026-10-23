@@ -1,0 +1,32 @@
+{
+  "id": "8a6e12bf46c6e010f18a8a84bb428908698aacfd",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/fangdididi/explainer-animatic",
+  "title": "fangdididi/explainer-animatic",
+  "author": "fangdididi",
+  "publishedAt": "2026-10-21T00:10:10.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent skill: turn an idea, doc or code change into a timed explainer script and a playable HTML animatic you can watch, test and fix before making the real video. English + 中文.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "animatic",
+      "claude-skills",
+      "codex",
+      "cursor",
+      "explainer-video",
+      "storyboard",
+      "video-script"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-21T00:10:15Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-21T08:19:14.864Z",
+  "statut": "nouveau"
+}

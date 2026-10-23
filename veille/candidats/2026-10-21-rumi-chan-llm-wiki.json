@@ -1,0 +1,30 @@
+{
+  "id": "e04c3e495516a1a84494c715cbc7e56a82cea6a8",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/rumi-chan/llm-wiki",
+  "title": "rumi-chan/llm-wiki",
+  "author": "rumi-chan",
+  "publishedAt": "2026-10-21T08:01:08.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Agent-maintained project wikis for Claude Code and Codex.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code-plugin",
+      "codex",
+      "documentation",
+      "knowledge-base",
+      "llm-wiki"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-21T08:01:15Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-21T08:19:14.864Z",
+  "statut": "nouveau"
+}

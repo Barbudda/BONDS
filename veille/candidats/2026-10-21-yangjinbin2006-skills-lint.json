@@ -1,0 +1,32 @@
+{
+  "id": "348734c0d93a8256eeb53b68553e6485c7a6216a",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/yangjinbin2006/skills-lint",
+  "title": "yangjinbin2006/skills-lint",
+  "author": "yangjinbin2006",
+  "publishedAt": "2026-10-21T08:12:00.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Lint agent skills for the thing that silently stops them being used: a description that never says when to apply. 17 rules, bilingual, CI ready.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "claude-code",
+      "cli",
+      "codex",
+      "lint",
+      "python",
+      "skills"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-21T08:12:08Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-21T08:19:14.864Z",
+  "statut": "nouveau"
+}

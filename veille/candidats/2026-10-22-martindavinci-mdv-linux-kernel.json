@@ -1,0 +1,39 @@
+{
+  "id": "90f7d1c4be7f90a41c82ee1e9687468cb953fd77",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/martindavinci/mdv-linux-kernel",
+  "title": "martindavinci/mdv-linux-kernel",
+  "author": "martindavinci",
+  "publishedAt": "2026-10-22T03:22:25.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Agent Skill that guides first-time Linux kernel contributors, with netdev in depth. It requires evidence tied to the exact code, checks comprehension, runs anti-slop gates and follows each tree's own rules. It never signs off or sends.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-assisted-development",
+      "b4",
+      "checkpatch",
+      "claude-code",
+      "code-review",
+      "codex",
+      "developer-tools",
+      "kernel-development",
+      "linux-kernel",
+      "mentoring",
+      "netdev",
+      "open-source-contribution",
+      "patch-workflow",
+      "python"
+    ],
+    "language": "Python",
+    "license": "GPL-2.0",
+    "pushed_at": "2026-10-22T04:55:13Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-22T07:00:05.888Z",
+  "statut": "nouveau"
+}

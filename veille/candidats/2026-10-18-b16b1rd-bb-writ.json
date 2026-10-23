@@ -1,0 +1,28 @@
+{
+  "id": "c3df85dc3d9f528e0a726c3b3eba7033455774e1",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/B16B1RD/bb-writ",
+  "title": "B16B1RD/bb-writ",
+  "author": "B16B1RD",
+  "publishedAt": "2026-10-18T05:31:43.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Claude Code・Codex 向けのスキルのプラグイン。「直して」「作って」「調べて」といった普通の依頼を受け、リポジトリを読んで実装・修正・調査までやり遂げ、実物で動作を確かめた結果を根拠とともに返す。",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "claude-code-plugin",
+      "codex"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-18T08:17:07Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-18T09:22:03.943Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "a1acea54508da333b5bb961d0e2ca130c4e19efe",
+  "source": "hn",
+  "kind": "inconnu",
+  "url": "https://github.com/Annora998/inboxwall",
+  "title": "Show HN: InBox Wall – A local-first, open-source email sanitizer for AI agents",
+  "author": "kurienbytes",
+  "publishedAt": "2026-10-17T19:15:11.000Z",
+  "stars": 1,
+  "score": 3,
+  "description": "An open-source, local-first MCP server designed to sanitize email HTML and protect local AI agents from hidden CSS&#x2F;Unicode prompt injections before the LLM processes the data.",
+  "raw": {
+    "objectID": "50134132",
+    "hnUrl": "https://news.ycombinator.com/item?id=50134132",
+    "points": 1,
+    "num_comments": 0,
+    "query": "mcp server"
+  },
+  "collecteLe": "2026-10-18T09:22:03.943Z",
+  "statut": "nouveau"
+}

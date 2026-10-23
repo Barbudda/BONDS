@@ -1,0 +1,29 @@
+{
+  "id": "08ebd256b770ab3a75911caa7d2dbf937922dd03",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/pipeworx-io/mcp-it-admin-courts",
+  "title": "pipeworx-io/mcp-it-admin-courts",
+  "author": "pipeworx-io",
+  "publishedAt": "2026-10-22T04:12:48.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Italian administrative courts MCP -- search and read the published rulings of the Consiglio di Stato and the regional administrative tribunals (TAR): public-procurement awards, planning and permits, public-sector employment, regulatory and licensing disputes.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "it-admin-courts",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "pipeworx"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-22T04:12:51Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-22T07:00:05.888Z",
+  "statut": "nouveau"
+}

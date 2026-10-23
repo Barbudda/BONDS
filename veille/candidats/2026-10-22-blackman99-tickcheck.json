@@ -1,0 +1,38 @@
+{
+  "id": "02f5c8abf595189da6a0bd8b8d7c6c271aad4fd3",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/Blackman99/tickcheck",
+  "title": "Blackman99/tickcheck",
+  "author": "Blackman99",
+  "publishedAt": "2026-10-22T02:25:02.000Z",
+  "stars": 0,
+  "score": -2,
+  "description": "What runs every time Python starts? Lists every .pth / sitecustomize startup hook in every Python env, with owner and verdict, without starting Python.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "ai-agents",
+      "claude-code",
+      "cli",
+      "golang",
+      "incident-response",
+      "litellm",
+      "malware-detection",
+      "pth",
+      "pypi",
+      "python",
+      "security",
+      "site-packages",
+      "sitecustomize",
+      "supply-chain-security"
+    ],
+    "language": "Go",
+    "license": "MIT",
+    "pushed_at": "2026-10-22T05:54:26Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-22T07:00:05.888Z",
+  "statut": "nouveau"
+}

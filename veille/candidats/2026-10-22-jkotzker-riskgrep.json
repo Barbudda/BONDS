@@ -1,0 +1,36 @@
+{
+  "id": "b7ca1b4c76319228e1f1291d32d5ace411116bf9",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/jkotzker/riskgrep",
+  "title": "jkotzker/riskgrep",
+  "author": "jkotzker",
+  "publishedAt": "2026-10-22T06:06:34.000Z",
+  "stars": 0,
+  "score": 1,
+  "description": "Local static risk scoring for secrets and biometric data in files, with hooks for Claude Code and git. Heuristic, no LLM.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "agent-tooling",
+      "agent-tools",
+      "ai-tooling",
+      "ai-tools",
+      "biometrics",
+      "claude-code",
+      "git-hooks",
+      "rust",
+      "secrets-detection",
+      "security",
+      "static-analysis",
+      "yara"
+    ],
+    "language": "Rust",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-10-22T06:52:19Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-22T07:00:05.888Z",
+  "statut": "nouveau"
+}

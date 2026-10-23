@@ -1,0 +1,32 @@
+{
+  "id": "579b70becd373000a72a170623b9b552016cb28d",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/velenzaboc/velenza-trellis",
+  "title": "velenzaboc/velenza-trellis",
+  "author": "velenzaboc",
+  "publishedAt": "2026-10-21T01:32:45.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Velenza Trellis (task-graph) — Layer 3 of the Velenza Arbor Stack: Multi-agent execution DAG, TDD receipts, and cryptographic worklink provenance",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "golang",
+      "mcp-server",
+      "multi-agent-orchestration",
+      "provenance",
+      "task-graph",
+      "tdd",
+      "velenza-arbor"
+    ],
+    "language": "Go",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-10-21T01:50:37Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-21T08:19:14.864Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "fef903d8e4a98b4e9d53f728429ab7f5427910c6",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/alfonsoguv/deepdna-mcp",
+  "title": "DeepDNA local (ai.deepdna/local)",
+  "author": "ai.deepdna",
+  "publishedAt": "2026-10-18T09:53:30.674Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Reads a raw DNA file on your computer and reports the variants DeepDNA curates, with sources.",
+  "raw": {
+    "name": "ai.deepdna/local",
+    "version": "0.1.1",
+    "repository": "https://github.com/alfonsoguv/deepdna-mcp",
+    "websiteUrl": "https://github.com/alfonsoguv/deepdna-mcp",
+    "remotes": [],
+    "packages": [
+      {
+        "registryType": "pypi",
+        "identifier": "deepdna-mcp"
+      }
+    ],
+    "status": "active",
+    "updatedAt": "2026-10-18T09:53:30.674643Z"
+  },
+  "collecteLe": "2026-10-19T08:11:33.608Z",
+  "statut": "nouveau"
+}

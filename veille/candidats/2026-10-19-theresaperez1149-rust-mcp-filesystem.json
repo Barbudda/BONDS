@@ -1,0 +1,28 @@
+{
+  "id": "083edf8494c4fa2f5c55f8155f67885e8a8355a7",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/theresaperez1149/rust-mcp-filesystem",
+  "title": "theresaperez1149/rust-mcp-filesystem",
+  "author": "theresaperez1149",
+  "publishedAt": "2026-10-19T06:32:25.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Blazing-fast, asynchronous MCP server for seamless filesystem operations.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "filesystem",
+      "mcp-server",
+      "rust-mcp",
+      "rust-mcp-stack"
+    ],
+    "language": "Rust",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-10-19T06:32:33Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-19T08:11:33.608Z",
+  "statut": "nouveau"
+}

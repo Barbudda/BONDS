@@ -1,0 +1,21 @@
+{
+  "id": "346e336692d75320b068b66613691f7095384b7f",
+  "source": "hn",
+  "kind": "inconnu",
+  "url": "https://rabin-a.github.io/mcp-router",
+  "title": "Show HN: I benchmarked 6 MCP proxies in Claude Code, then built my own",
+  "author": "rbnacharya",
+  "publishedAt": "2026-10-16T20:45:52.000Z",
+  "stars": 1,
+  "score": 3,
+  "description": "I compared 6 MCP proxies inside Claude Code. Most advertise 85–99% token savings, but those numbers assume every tool schema is loaded upfront, and Claude Code already avoids that. On real tasks, 4 of them used more tokens than no proxy at all, and 2 couldn't finish the tasks. So I built my own rout",
+  "raw": {
+    "objectID": "50124411",
+    "hnUrl": "https://news.ycombinator.com/item?id=50124411",
+    "points": 1,
+    "num_comments": 0,
+    "query": "claude code"
+  },
+  "collecteLe": "2026-10-18T09:22:03.943Z",
+  "statut": "nouveau"
+}

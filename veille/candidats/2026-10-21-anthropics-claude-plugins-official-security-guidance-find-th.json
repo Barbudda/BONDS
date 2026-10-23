@@ -1,0 +1,20 @@
+{
+  "id": "5eeaf429db30125bef8a79418313986d283cfd72",
+  "source": "atom-feeds",
+  "kind": "plugin",
+  "url": "https://github.com/anthropics/claude-plugins-official/commit/218862e1b0814b66361e9d215c409a10df2304ae",
+  "title": "anthropics/claude-plugins-official — security-guidance: find the earlier version of a file reached through…",
+  "author": "mhegazy",
+  "publishedAt": "2026-10-20T23:24:19.000Z",
+  "stars": 0,
+  "score": 6,
+  "description": "security-guidance: find the earlier version of a file reached through a symlinked folder When the tool's path and the session directory name the same repo through different symlinks (/tmp and /var on macOS), the relative path between the two spellings left the repo and the lookup found nothing, so",
+  "raw": {
+    "repo": "anthropics/claude-plugins-official",
+    "feed": "commits",
+    "feedUrl": "https://github.com/anthropics/claude-plugins-official/commits.atom",
+    "entryId": "tag:github.com,2008:Grit::Commit/218862e1b0814b66361e9d215c409a10df2304ae"
+  },
+  "collecteLe": "2026-10-21T08:19:14.864Z",
+  "statut": "nouveau"
+}

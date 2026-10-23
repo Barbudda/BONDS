@@ -1,0 +1,21 @@
+{
+  "id": "dc29e340455bbf419746349f8adc5b31e0cb83c6",
+  "source": "hn",
+  "kind": "inconnu",
+  "url": "https://news.ycombinator.com/item?id=50105780",
+  "title": "A misbehaving test MCP server for stress-testing your MCP client",
+  "author": "george_ciobanu",
+  "publishedAt": "2026-10-15T16:11:41.000Z",
+  "stars": 3,
+  "score": 3,
+  "description": "We needed an MCP server that misbehaves on our command to test our own MCP gateway at work, but could only find well-behaved MCPs. That’s why we built a misbehaving MCP server ourselves and now share it on here, might be helpful for others building MCP gateways. It’s similar to the MCP Inspector, bu",
+  "raw": {
+    "objectID": "50105780",
+    "hnUrl": "https://news.ycombinator.com/item?id=50105780",
+    "points": 3,
+    "num_comments": 1,
+    "query": "mcp server"
+  },
+  "collecteLe": "2026-10-16T08:10:48.711Z",
+  "statut": "nouveau"
+}

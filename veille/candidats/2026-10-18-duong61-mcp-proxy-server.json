@@ -1,0 +1,35 @@
+{
+  "id": "0b6c67abef05334e14c43e4d874a31f3f807449a",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/duong61/mcp-proxy-server",
+  "title": "duong61/mcp-proxy-server",
+  "author": "duong61",
+  "publishedAt": "2026-10-18T09:22:03.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "This server acts as a central hub for Model Context Protocol (MCP) resource servers.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "http",
+      "mcp-management",
+      "mcp-manager",
+      "mcp-proxy",
+      "mcp-proxy-server",
+      "mcp-server",
+      "mcp-stdio",
+      "mcphub",
+      "sse",
+      "streamable",
+      "streamable-http"
+    ],
+    "language": "TypeScript",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-10-18T09:22:20Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-18T09:22:03.943Z",
+  "statut": "nouveau"
+}

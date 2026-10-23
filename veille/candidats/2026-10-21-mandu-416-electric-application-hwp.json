@@ -1,0 +1,27 @@
+{
+  "id": "7823a4021c9054f87564f5235ffcef830921badf",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/mandu-416/electric-application-hwp",
+  "title": "mandu-416/electric-application-hwp",
+  "author": "mandu-416",
+  "publishedAt": "2026-10-21T04:07:04.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "전기사용신청서를 한글(.hwp) 문서로 생성하는 Claude Code 플러그인",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "claude-code-plugin",
+      "claude-skills",
+      "hwp"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-21T04:07:11Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-21T08:19:14.864Z",
+  "statut": "nouveau"
+}

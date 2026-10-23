@@ -1,0 +1,35 @@
+{
+  "id": "b194ae2b4018ed41223a526cc1edf56e989afe5c",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/DevArtsLab/sesame-link-runbook",
+  "title": "DevArtsLab/sesame-link-runbook",
+  "author": "DevArtsLab",
+  "publishedAt": "2026-10-19T07:17:18.000Z",
+  "stars": 1,
+  "score": -2,
+  "description": "Runbook for Sesame Link: install, sign-in, TLS-inspection fix (rustls vs Gateway), security posture, command reference, troubleshooting",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "ai-agents",
+      "claude-code",
+      "documentation",
+      "linux",
+      "macos",
+      "remote-access",
+      "runbook",
+      "sesame-ai",
+      "terminal",
+      "tmux",
+      "websocket"
+    ],
+    "language": null,
+    "license": null,
+    "pushed_at": "2026-10-19T07:17:22Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-19T08:11:33.608Z",
+  "statut": "nouveau"
+}

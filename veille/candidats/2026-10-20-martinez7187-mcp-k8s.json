@@ -1,0 +1,28 @@
+{
+  "id": "8ba66304e7fca4b43e49f7b9f424c35555bdb55b",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/Martinez7187/mcp-k8s",
+  "title": "Martinez7187/mcp-k8s",
+  "author": "Martinez7187",
+  "publishedAt": "2026-10-20T09:07:49.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "A Kubernetes MCP (Model Control Protocol) server that enables interaction with Kubernetes clusters through MCP tools.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "debug",
+      "kubernetes",
+      "mcp",
+      "mcp-server"
+    ],
+    "language": "Go",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-10-20T09:07:59Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-20T09:07:57.978Z",
+  "statut": "nouveau"
+}

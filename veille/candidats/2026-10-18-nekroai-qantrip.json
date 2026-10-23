@@ -1,0 +1,31 @@
+{
+  "id": "9853cae03e636f9ed080e36c5ec93b0796858ce8",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/NekroAI/qantrip",
+  "title": "NekroAI/qantrip",
+  "author": "NekroAI",
+  "publishedAt": "2026-10-17T07:02:56.000Z",
+  "stars": 0,
+  "score": -2,
+  "description": "Open-source prompt launcher: press ⌃Q, type a short command, and a parameterized prompt lands in any app. Rust core, native macOS app, end-to-end encrypted sync.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "claude-code",
+      "end-to-end-encryption",
+      "launcher",
+      "macos",
+      "productivity",
+      "prompt-engineering",
+      "rust"
+    ],
+    "language": "Rust",
+    "license": "GPL-3.0",
+    "pushed_at": "2026-10-18T09:13:22Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-18T09:22:03.943Z",
+  "statut": "nouveau"
+}

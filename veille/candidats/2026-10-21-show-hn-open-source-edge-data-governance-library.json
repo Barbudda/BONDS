@@ -1,0 +1,21 @@
+{
+  "id": "a39060ef992cb484356b20995d6f796ee8969765",
+  "source": "hn",
+  "kind": "inconnu",
+  "url": "https://www.csvpath.org/",
+  "title": "Show HN: Open-source edge data governance library",
+  "author": "djekershaw",
+  "publishedAt": "2026-10-20T17:20:54.000Z",
+  "stars": 1,
+  "score": 1,
+  "description": "CsvPath Framework is a Python data firewall that protects downstream systems from bad data getting past the ingress point. Data is much easier to fix when you shift quality control left, remove manual data checking, stop accumulating orphaned ingestion code, and decrease the skills consumed by data",
+  "raw": {
+    "objectID": "50169645",
+    "hnUrl": "https://news.ycombinator.com/item?id=50169645",
+    "points": 1,
+    "num_comments": 0,
+    "query": "mcp server"
+  },
+  "collecteLe": "2026-10-21T08:19:14.864Z",
+  "statut": "nouveau"
+}

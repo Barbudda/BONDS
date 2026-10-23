@@ -1,0 +1,29 @@
+{
+  "id": "4b2af8179dd9e7c00b58301f133e3629eff417dd",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/fishuke/harness-engineering-skill",
+  "title": "fishuke/harness-engineering-skill",
+  "author": "fishuke",
+  "publishedAt": "2026-10-18T08:54:44.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent skill applying OpenAI's harness engineering way of working to any repo (Claude Code, Codex, Cursor)",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "claude-code",
+      "codex",
+      "harness-engineering"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-18T08:54:49Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-18T09:22:03.943Z",
+  "statut": "nouveau"
+}

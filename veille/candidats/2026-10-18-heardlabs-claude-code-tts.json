@@ -1,0 +1,32 @@
+{
+  "id": "247dee24b0d8d6285ffe6f551d6884a810d3d7eb",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/heardlabs/claude-code-tts",
+  "title": "heardlabs/claude-code-tts",
+  "author": "heardlabs",
+  "publishedAt": "2026-10-17T22:48:49.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "A /say skill for Claude Code and Codex: spoken briefings in a fixed format (context, outcome, next action + owner) with your computer's built-in voice. Short, normal and long. Parallel sessions take turns. No API key.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-skills",
+      "codex",
+      "text-to-speech",
+      "tts",
+      "voice"
+    ],
+    "language": "Shell",
+    "license": "MIT",
+    "pushed_at": "2026-10-18T06:49:30Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-18T09:22:03.943Z",
+  "statut": "nouveau"
+}

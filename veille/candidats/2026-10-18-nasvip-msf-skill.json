@@ -1,0 +1,43 @@
+{
+  "id": "59cf303e30527e3ab2238957444744ac3b2efd4c",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/nasvip/msf-skill",
+  "title": "nasvip/msf-skill",
+  "author": "nasvip",
+  "publishedAt": "2026-10-18T04:22:20.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "面向外部 AI agent 的 MSF（MosDNS + Mihomo）运维技能包：健康检查、四类日志定位、fake-IP/TProxy/nftables 诊断、配置体检、主路由接入核查。遵循 Agent Skills 开放标准。非官方项目。",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agent",
+      "claude-code",
+      "codex",
+      "cursor",
+      "deepseek-harness",
+      "dns",
+      "fake-ip",
+      "hermes",
+      "mihomo",
+      "mosdns",
+      "msf",
+      "nftables",
+      "openclaw",
+      "self-hosted",
+      "skill",
+      "tproxy",
+      "transparent-proxy",
+      "troubleshooting"
+    ],
+    "language": "Shell",
+    "license": "MIT-0",
+    "pushed_at": "2026-10-18T09:22:51Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-18T09:22:03.943Z",
+  "statut": "nouveau"
+}

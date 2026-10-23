@@ -1,0 +1,35 @@
+{
+  "id": "901e2c0d36d2a63246058f4f1669103de41ad0e7",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/alphaparkinc/genpark-prompt-drift-semantic-fingerprint-skill",
+  "title": "alphaparkinc/genpark-prompt-drift-semantic-fingerprint-skill",
+  "author": "alphaparkinc",
+  "publishedAt": "2026-10-21T06:36:35.000Z",
+  "stars": 7,
+  "score": 4,
+  "description": "Prompt template drift and structural fingerprint sentinel detecting unauthorized prompt mutations and regressions",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-governance",
+      "ci-cd",
+      "mcp",
+      "nlp",
+      "prompt-drift",
+      "prompt-registry",
+      "prompt-security",
+      "python-standard-library",
+      "quality-assurance",
+      "semantic-fingerprint"
+    ],
+    "language": "Python",
+    "license": null,
+    "pushed_at": "2026-10-21T06:37:06Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-21T08:19:14.864Z",
+  "statut": "nouveau"
+}

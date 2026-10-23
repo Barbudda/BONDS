@@ -1,0 +1,41 @@
+{
+  "id": "b25c7f94bfae5dc90b3fd96b9e0d7df130b5fb02",
+  "source": "npm",
+  "kind": "skill",
+  "url": "https://www.npmjs.com/package/trace-sec",
+  "title": "trace-sec",
+  "author": "vk.amogh",
+  "publishedAt": "2026-10-18T13:45:58.449Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Threat Reconnaissance & Attack-path Correlation Engine — Security Verification Layer for Coding Agents with Fine-Tuned SecureBERT 2.0 & Laya AI",
+  "raw": {
+    "version": "2.2.2",
+    "repository": "https://github.com/VK-Amogh/TRACE",
+    "homepage": "https://github.com/VK-Amogh/TRACE#readme",
+    "license": "Apache-2.0",
+    "keywords": [
+      "security",
+      "dast",
+      "sast",
+      "attack-path",
+      "mcp",
+      "claude-code",
+      "cursor",
+      "codex",
+      "antigravity",
+      "vulnerability",
+      "securebert",
+      "laya",
+      "agent-harness",
+      "agent-skill",
+      "agent-skills",
+      "skills",
+      "skill-md"
+    ],
+    "downloadsWeekly": 29,
+    "keyword": "agent-skill"
+  },
+  "collecteLe": "2026-10-19T08:11:33.608Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "31059ae7932d2de53b5bb2265421589d208d3286",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/DevJom/factory-skill",
+  "title": "DevJom/factory-skill",
+  "author": "DevJom",
+  "publishedAt": "2026-10-22T05:30:10.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Factory skill: a software factory for Claude Code. Spec, build, 4 parallel reviews, approver and a human test gate, with parallel worktrees and a live dashboard. Based on ZazenCodes, improved by DevJom.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "ai-agents",
+      "claude-code",
+      "claude-skills",
+      "software-factory"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-22T06:07:05Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-22T07:00:05.888Z",
+  "statut": "nouveau"
+}

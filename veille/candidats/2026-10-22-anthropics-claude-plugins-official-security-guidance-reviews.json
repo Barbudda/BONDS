@@ -1,0 +1,20 @@
+{
+  "id": "3ccd642d5093d0603a5b2043d9bb48224698abc5",
+  "source": "atom-feeds",
+  "kind": "plugin",
+  "url": "https://github.com/anthropics/claude-plugins-official/commit/34d31be12a184ffe44e97e6c52ad4442bdaa7007",
+  "title": "anthropics/claude-plugins-official — security-guidance: reviews run when the Windows certificate store has…",
+  "author": "claude",
+  "publishedAt": "2026-10-21T16:49:26.000Z",
+  "stars": 0,
+  "score": 6,
+  "description": "security-guidance: reviews run when the Windows certificate store has an unreadable entry Older Python releases load each Windows certificate store in one call, so one certificate OpenSSL cannot parse makes the default TLS context fail to build and every review call fails before a request is sent.",
+  "raw": {
+    "repo": "anthropics/claude-plugins-official",
+    "feed": "commits",
+    "feedUrl": "https://github.com/anthropics/claude-plugins-official/commits.atom",
+    "entryId": "tag:github.com,2008:Grit::Commit/34d31be12a184ffe44e97e6c52ad4442bdaa7007"
+  },
+  "collecteLe": "2026-10-22T07:00:05.888Z",
+  "statut": "nouveau"
+}

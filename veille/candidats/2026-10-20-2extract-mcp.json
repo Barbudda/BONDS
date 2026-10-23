@@ -1,0 +1,32 @@
+{
+  "id": "7f200cf07875f4b7b3beae483a7bc8d053aa5d6c",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/2extract/mcp",
+  "title": "2extract/mcp",
+  "author": "2extract",
+  "publishedAt": "2026-10-20T09:02:56.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Remote MCP server for 2extract: web data access for AI agents. Connection guides for Claude Code, Codex, Gemini CLI, Cursor and any MCP client.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "claude-code",
+      "codex",
+      "cursor",
+      "gemini-cli",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol"
+    ],
+    "language": "HTML",
+    "license": "MIT",
+    "pushed_at": "2026-10-20T09:06:12Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-20T09:07:57.978Z",
+  "statut": "nouveau"
+}

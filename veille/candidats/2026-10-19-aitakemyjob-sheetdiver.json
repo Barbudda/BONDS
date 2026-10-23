@@ -1,0 +1,32 @@
+{
+  "id": "74ce79bc3287133cc551dbf15f53db2202dee305",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/aitakemyjob/sheetdiver",
+  "title": "aitakemyjob/sheetdiver",
+  "author": "aitakemyjob",
+  "publishedAt": "2026-10-19T03:36:32.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Your component datasheet library, shared with your AI agent: parts, parameters, graphs, schematics, pins and registers extracted from PDFs, with board projects and design calculators over MCP.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-tools",
+      "components",
+      "datasheets",
+      "electronics",
+      "hardware-design",
+      "mcp-server",
+      "pdf-extraction",
+      "power-electronics"
+    ],
+    "language": "Go",
+    "license": "MIT",
+    "pushed_at": "2026-10-19T07:40:13Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-19T08:11:33.608Z",
+  "statut": "nouveau"
+}

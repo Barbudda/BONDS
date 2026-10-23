@@ -1,0 +1,26 @@
+{
+  "id": "7794b8ff1f5ec0a8e0abefb65d9791251e21fe65",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/askgina/plugins",
+  "title": "Ask Gina (ai.askgina/gina)",
+  "author": "ai.askgina",
+  "publishedAt": "2026-10-20T21:00:52.497Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Read-only research on tokens, Hyperliquid perps, Polymarket markets and your Ask Gina account.",
+  "raw": {
+    "name": "ai.askgina/gina",
+    "version": "1.0.0",
+    "repository": "https://github.com/askgina/plugins",
+    "websiteUrl": "https://docs.askgina.ai/mcp-access/gina-read",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-20T21:00:52.497343Z"
+  },
+  "collecteLe": "2026-10-21T08:19:14.864Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "b9213b034500e7518a0aa4b17241b872ffb82df7",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/Mailopoly/mailopoly-plugin",
+  "title": "Mailopoly/mailopoly-plugin",
+  "author": "Mailopoly",
+  "publishedAt": "2026-10-19T05:12:56.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Mailopoly MCP plugin: all your accounts, business channels and AI agents in one inbox, for Cursor, Claude Code, Codex and any MCP client",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "ai-agents",
+      "claude-plugin",
+      "cursor-plugin",
+      "email",
+      "mailopoly",
+      "mcp"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-10-19T06:09:07Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-19T08:11:33.608Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "ea89a4380f914cc153f831da1ac77e404fcfc0fa",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/Dodai0419/jobdupes",
+  "title": "Dodai0419/jobdupes",
+  "author": "Dodai0419",
+  "publishedAt": "2026-10-21T08:10:41.000Z",
+  "stars": 0,
+  "score": 1,
+  "description": "Find duplicate and agency-reposted job postings before your agent applies twice. One stdlib file, offline.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "agent-skill",
+      "claude-code",
+      "codex",
+      "deduplication",
+      "job-search",
+      "simhash"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-21T08:10:48Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-21T08:19:14.864Z",
+  "statut": "nouveau"
+}

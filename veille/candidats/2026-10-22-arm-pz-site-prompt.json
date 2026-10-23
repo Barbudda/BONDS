@@ -1,0 +1,36 @@
+{
+  "id": "e8b348607d8041a79b4dc2e3b725981a4f5fd352",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/arm-pz/site-prompt",
+  "title": "arm-pz/site-prompt",
+  "author": "arm-pz",
+  "publishedAt": "2026-10-22T02:16:58.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent skill that turns a website topic or landing-page brief into one self-contained build prompt: subject-native concept, final copy, every source file embedded verbatim, and a replay check that compares the rebuilt tree byte for byte. Portable SKILL.md; tested in Qoder.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skill",
+      "agent-skills",
+      "claude-code",
+      "claude-skills",
+      "codex",
+      "frontend-design",
+      "landing-page",
+      "prompt-engineering",
+      "prompt-library",
+      "qoder",
+      "static-site",
+      "web-design"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-22T04:36:35Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-22T07:00:05.888Z",
+  "statut": "nouveau"
+}

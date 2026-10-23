@@ -1,0 +1,30 @@
+{
+  "id": "8b20d2c73fec31349cf9acf98c49e3178c475687",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Pastaclean/pastaclean-agent",
+  "title": "Pastaclean/pastaclean-agent",
+  "author": "Pastaclean",
+  "publishedAt": "2026-10-19T07:59:19.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Let AI agents search and order at pastaclean.tv for you: Skill, MCP server, HTTP API. The customer always pays.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "mcp",
+      "mcp-server",
+      "pastaclean",
+      "shopping"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-19T08:02:20Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-19T08:11:33.608Z",
+  "statut": "nouveau"
+}

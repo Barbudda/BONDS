@@ -1,0 +1,31 @@
+{
+  "id": "51d7a7caeb4a2bd100c106e394a0b8582f86bac5",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/Pham3159/modex",
+  "title": "Pham3159/modex",
+  "author": "Pham3159",
+  "publishedAt": "2026-10-20T09:08:45.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Modex is a Clojure MCP Library to augment your AI models with Tools, Resources & Prompts using Clojure (Model Context Protocol). Implements MCP Server & Client.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "clojure",
+      "json-rpc",
+      "mcp",
+      "mcp-client",
+      "mcp-server",
+      "model-context-protocol",
+      "stdio"
+    ],
+    "language": null,
+    "license": "NOASSERTION",
+    "pushed_at": "2026-10-20T09:08:56Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-20T09:07:57.978Z",
+  "statut": "nouveau"
+}

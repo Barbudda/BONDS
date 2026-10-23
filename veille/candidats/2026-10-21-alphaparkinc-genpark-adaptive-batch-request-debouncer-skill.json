@@ -1,0 +1,35 @@
+{
+  "id": "d574cb568fbf359c3e18a079aa45e584efb66b81",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/alphaparkinc/genpark-adaptive-batch-request-debouncer-skill",
+  "title": "alphaparkinc/genpark-adaptive-batch-request-debouncer-skill",
+  "author": "alphaparkinc",
+  "publishedAt": "2026-10-21T07:13:38.000Z",
+  "stars": 7,
+  "score": 4,
+  "description": "Adaptive sliding window query debouncing and micro-batch coalescing engine optimizing LLM and tool call throughput",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "batch-coalescing",
+      "llm-caching",
+      "mcp",
+      "micro-batching",
+      "performance",
+      "python-standard-library",
+      "rate-limiting",
+      "request-debouncer",
+      "sliding-window",
+      "throughput-optimization"
+    ],
+    "language": "Python",
+    "license": null,
+    "pushed_at": "2026-10-21T07:14:07Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-21T08:19:14.864Z",
+  "statut": "nouveau"
+}

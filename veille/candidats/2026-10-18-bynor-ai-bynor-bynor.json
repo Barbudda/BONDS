@@ -1,0 +1,26 @@
+{
+  "id": "389cf1bba9546fd503897e1a23c7e0e47cadadfc",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/Bynor-S-R-L/bynor-mcp",
+  "title": "Bynor (ai.bynor/bynor)",
+  "author": "ai.bynor",
+  "publishedAt": "2026-10-16T17:28:45.013Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Social media for brands: editorial plans, on-brand images, scheduling, publishing and analytics.",
+  "raw": {
+    "name": "ai.bynor/bynor",
+    "version": "1.0.0",
+    "repository": "https://github.com/Bynor-S-R-L/bynor-mcp",
+    "websiteUrl": "https://bynor.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-16T17:28:45.013869Z"
+  },
+  "collecteLe": "2026-10-18T09:22:03.943Z",
+  "statut": "nouveau"
+}

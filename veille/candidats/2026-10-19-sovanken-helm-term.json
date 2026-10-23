@@ -1,0 +1,30 @@
+{
+  "id": "404e066dc042fbb64587bc6f8ea8d7598dceede4",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/sovanken/helm-term",
+  "title": "sovanken/helm-term",
+  "author": "sovanken",
+  "publishedAt": "2026-10-19T03:58:48.000Z",
+  "stars": 1,
+  "score": 2,
+  "description": "A terminal made for Claude Code — approvals from anywhere, usage limits, agent dashboard, history, diffs and parallel tasks. Windows, open source.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "ai-agents",
+      "claude-code",
+      "developer-tools",
+      "tauri",
+      "terminal",
+      "windows"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-19T08:11:50Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-19T08:11:33.608Z",
+  "statut": "nouveau"
+}

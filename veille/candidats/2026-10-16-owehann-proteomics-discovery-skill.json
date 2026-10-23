@@ -1,0 +1,34 @@
+{
+  "id": "6f16a7bb215cb1a5ac743d2355220d563a26b9af",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/owehann/proteomics-discovery-skill",
+  "title": "owehann/proteomics-discovery-skill",
+  "author": "owehann",
+  "publishedAt": "2026-10-16T01:53:32.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "ProteoSkill: Turn raw proteomics .xlsx tables into calibrated statistics, BioRender-style mechanism schematics, and group-meeting slides just by talking to your AI.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "antigravity",
+      "bioinformatics",
+      "biorender",
+      "claude-code",
+      "deqms",
+      "empirical-bayes",
+      "limma",
+      "mass-spectrometry",
+      "proteomics"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-16T07:42:26Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-16T08:10:48.711Z",
+  "statut": "nouveau"
+}

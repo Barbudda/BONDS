@@ -1,0 +1,33 @@
+{
+  "id": "032eb040316a35e4a8f26e239fdd36e92c7d227c",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/woodencatjskim/design-software-systems",
+  "title": "woodencatjskim/design-software-systems",
+  "author": "woodencatjskim",
+  "publishedAt": "2026-10-22T02:54:44.000Z",
+  "stars": 1,
+  "score": 5,
+  "description": "Portable Agent Skill for system design, architecture review, and safe evolution: capacity, invariants, failures, and trade-offs.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "architecture-review",
+      "claude-code",
+      "codex",
+      "cursor",
+      "distributed-systems",
+      "software-architecture",
+      "system-design"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-22T05:29:36Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-22T07:00:05.888Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "43f1c3d3edc8b484b69df29693b5e654782d1c12",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Dodai0419/cite-real",
+  "title": "Dodai0419/cite-real",
+  "author": "Dodai0419",
+  "publishedAt": "2026-10-21T08:10:01.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Check that every link your agent cites is a real page, not a 404, a login wall or a fake PDF.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "citations",
+      "claude-code",
+      "codex",
+      "link-checker",
+      "research"
+    ],
+    "language": "Python",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-10-21T08:10:06Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-21T08:19:14.864Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "7b1a78e3a3df474b56d1893de15c12c06208ffba",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/Moha2005269/agentgo-mcp",
+  "title": "Moha2005269/agentgo-mcp",
+  "author": "Moha2005269",
+  "publishedAt": "2026-10-21T04:04:45.000Z",
+  "stars": 1,
+  "score": 4,
+  "description": "MCP server for AgentGo, the browser your AI agent drives: compact page outlines, diff-only replies, real input, human approval. MIT.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "browser-automation",
+      "chromium",
+      "claude-code",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "rust"
+    ],
+    "language": "Rust",
+    "license": "MIT",
+    "pushed_at": "2026-10-21T04:52:25Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-21T08:19:14.864Z",
+  "statut": "nouveau"
+}

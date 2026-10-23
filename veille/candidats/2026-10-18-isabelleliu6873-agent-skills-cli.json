@@ -1,0 +1,38 @@
+{
+  "id": "fcf3ee0427dfd4a6ade5424121c7541301cb3403",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/isabelleliu6873/agent-skills-cli",
+  "title": "isabelleliu6873/agent-skills-cli",
+  "author": "isabelleliu6873",
+  "publishedAt": "2026-10-18T06:59:01.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Universal CLI for Agent Skills. Access 200,000+ skills from SkillsMP and sync them to Cursor, Claude Code, GitHub Copilot, OpenAI Codex, and Antigravity.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai",
+      "ai-agents",
+      "antigravity",
+      "claude-code",
+      "claude-skills",
+      "cli",
+      "cursor",
+      "developer-tools",
+      "github-copilot",
+      "llm",
+      "marketplace",
+      "openai",
+      "typescript"
+    ],
+    "language": "TypeScript",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-10-18T06:59:18Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-18T09:22:03.943Z",
+  "statut": "nouveau"
+}

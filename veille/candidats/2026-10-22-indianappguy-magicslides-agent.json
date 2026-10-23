@@ -1,0 +1,32 @@
+{
+  "id": "d34707d598761b641d1ddc76f34db9fe1db60619",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/IndianAppGuy/magicslides-agent",
+  "title": "IndianAppGuy/magicslides-agent",
+  "author": "IndianAppGuy",
+  "publishedAt": "2026-10-22T06:54:01.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "MagicSlides skill for AI agents: make designed presentations (PPTX, PDF, live link) from Claude Code, Codex, Cursor, Gemini CLI, OpenClaw, Hermes",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code-plugin",
+      "codex",
+      "gemini-cli-extension",
+      "mcp",
+      "openclaw",
+      "pptx",
+      "presentation"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-22T06:59:11Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-22T07:00:05.888Z",
+  "statut": "nouveau"
+}

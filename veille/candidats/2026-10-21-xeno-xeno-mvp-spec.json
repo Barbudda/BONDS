@@ -1,0 +1,26 @@
+{
+  "id": "4f1dd07979ff5f795db4e458d6b9b7e794da8da7",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/xeno-xeno/mvp-spec",
+  "title": "xeno-xeno/mvp-spec",
+  "author": "xeno-xeno",
+  "publishedAt": "2026-10-21T01:56:07.000Z",
+  "stars": 1,
+  "score": 2,
+  "description": "비기획자/바이브코더를 위한 MVP문서 생성을 도와주는 스킬입니다.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "claude-skills"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-10-21T02:13:44Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-21T08:19:14.864Z",
+  "statut": "nouveau"
+}

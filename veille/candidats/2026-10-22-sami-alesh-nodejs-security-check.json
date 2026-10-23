@@ -1,0 +1,29 @@
+{
+  "id": "add84952929e728a285859bcf2a1fd660cff818f",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Sami-AlEsh/nodejs-security-check",
+  "title": "Sami-AlEsh/nodejs-security-check",
+  "author": "Sami-AlEsh",
+  "publishedAt": "2026-10-22T06:15:42.000Z",
+  "stars": 1,
+  "score": 4,
+  "description": "Agent skill + zero-dependency script: check a Node.js project against the Oct 2026 Node.js security release (Brotli RCE CVE-2026-111497 and 9 more) and bump version pins to the patched release",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "cve",
+      "devsecops",
+      "nodejs",
+      "security"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-22T06:15:48Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-22T07:00:05.888Z",
+  "statut": "nouveau"
+}

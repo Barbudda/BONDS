@@ -1,0 +1,31 @@
+{
+  "id": "8e3917ce41317ba5916e92d3508c4b3622eb04b0",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/CanvasKeep/canvaskeep-mcp",
+  "title": "CanvasKeep/canvaskeep-mcp",
+  "author": "CanvasKeep",
+  "publishedAt": "2026-10-18T09:06:59.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "MCP server for CanvasKeep: let Claude Code, Codex and other AI tools generate Excalidraw diagrams in your workspace",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-tools",
+      "claude",
+      "diagrams",
+      "excalidraw",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-18T09:07:04Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-18T09:22:03.943Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "89087de96d544f90ef0587f8dad1c630a38e606d",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/cyanheads/canada-parliament-mcp-server",
+  "title": "cyanheads/canada-parliament-mcp-server",
+  "author": "cyanheads",
+  "publishedAt": "2026-10-21T02:43:56.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Track Canadian federal bills, MPs, House votes, and Hansard speeches via MCP. STDIO or Streamable HTTP.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "bills",
+      "bun",
+      "canada",
+      "hansard",
+      "house-of-commons",
+      "legisinfo",
+      "legislation",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "openparliament",
+      "parliament",
+      "stdio",
+      "streamable-http",
+      "typescript",
+      "votes"
+    ],
+    "language": "TypeScript",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-10-21T04:15:37Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-21T08:19:14.864Z",
+  "statut": "nouveau"
+}

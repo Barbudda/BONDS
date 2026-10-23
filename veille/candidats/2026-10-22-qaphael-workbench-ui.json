@@ -1,0 +1,32 @@
+{
+  "id": "328ef83daca0508e666ccb9d8d7afa509b16a09e",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Qaphael/workbench-ui",
+  "title": "Qaphael/workbench-ui",
+  "author": "Qaphael",
+  "publishedAt": "2026-10-22T01:03:22.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "A method for turning a messy UI into a token-driven, card-based, accessible desktop workbench. Install: npx skills add Qaphael/workbench-ui",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "accessibility",
+      "agent-skills",
+      "claude-skills",
+      "dark-mode",
+      "design-system",
+      "design-tokens",
+      "frontend",
+      "ui"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-22T03:44:30Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-22T07:00:05.888Z",
+  "statut": "nouveau"
+}

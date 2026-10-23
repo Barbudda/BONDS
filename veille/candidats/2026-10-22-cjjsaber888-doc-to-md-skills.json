@@ -1,0 +1,34 @@
+{
+  "id": "2a3128975de20f6aea2a76a6572d01d83714415c",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/cjjsaber888/doc-to-md-skills",
+  "title": "cjjsaber888/doc-to-md-skills",
+  "author": "cjjsaber888",
+  "publishedAt": "2026-10-22T05:35:17.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent skills that turn Chinese engineering and government documents into searchable, computable, verifiable knowledge bases: PDF cleaning, OCR correction, table reconstruction, FAISS vectorisation.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "chinese",
+      "construction",
+      "document-conversion",
+      "faiss",
+      "knowledge-base",
+      "markdown",
+      "ocr",
+      "pdf-parsing",
+      "rag"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-22T05:52:21Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-22T07:00:05.888Z",
+  "statut": "nouveau"
+}

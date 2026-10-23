@@ -1,0 +1,32 @@
+{
+  "id": "5e4a3ab8baaa11b7da94efc0976d777e65b07f77",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/ugcapi/plugin",
+  "title": "ugcapi/plugin",
+  "author": "ugcapi",
+  "publishedAt": "2026-10-22T04:28:59.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "UGC API plugin for Claude: OAuth MCP connection and a skill for publishing and scheduling UGC to TikTok and Instagram.",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "claude",
+      "claude-plugin",
+      "instagram",
+      "mcp",
+      "model-context-protocol",
+      "tiktok",
+      "ugc",
+      "ugcapi"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-10-22T04:29:25Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-22T07:00:05.888Z",
+  "statut": "nouveau"
+}

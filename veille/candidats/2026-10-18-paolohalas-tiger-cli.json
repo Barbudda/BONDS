@@ -1,0 +1,29 @@
+{
+  "id": "397a102d6138af2a110e91bfc5110ba787c4b08c",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/paolohalas/tiger-cli",
+  "title": "paolohalas/tiger-cli",
+  "author": "paolohalas",
+  "publishedAt": "2026-10-18T09:22:33.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Tiger CLI is the command-line interface for Tiger Cloud. It includes an MCP server for helping coding agents write production-level Postgres code.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "cli",
+      "context-engineering",
+      "database",
+      "mcp",
+      "mcp-server"
+    ],
+    "language": null,
+    "license": "NOASSERTION",
+    "pushed_at": "2026-10-18T09:22:54Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-18T09:22:03.943Z",
+  "statut": "nouveau"
+}

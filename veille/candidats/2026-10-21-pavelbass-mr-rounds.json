@@ -1,0 +1,29 @@
+{
+  "id": "4e19f59935739897de24a003dbd0f58a72fd81c4",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/PavelBass/mr-rounds",
+  "title": "PavelBass/mr-rounds",
+  "author": "PavelBass",
+  "publishedAt": "2026-10-21T07:52:48.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "A Claude Code skill that brings a pull or merge request to ready-for-review in rounds of review and fixes, each fix checked by mutation, with the trail left in the PR itself.",
+  "raw": {
+    "topic": "claude-code-skills",
+    "topics": [
+      "claude-code",
+      "claude-code-skills",
+      "code-review",
+      "mutation-testing",
+      "pull-requests"
+    ],
+    "language": null,
+    "license": "Apache-2.0",
+    "pushed_at": "2026-10-21T07:53:12Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-21T08:19:14.864Z",
+  "statut": "nouveau"
+}

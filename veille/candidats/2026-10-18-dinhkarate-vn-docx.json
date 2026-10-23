@@ -1,0 +1,37 @@
+{
+  "id": "c9bd3f7cce9ea284097273415f3457264841004a",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/dinhkarate/vn-docx",
+  "title": "dinhkarate/vn-docx",
+  "author": "dinhkarate",
+  "publishedAt": "2026-10-18T08:53:46.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Skill AI soạn, kiểm tra, sửa văn bản hành chính (.docx) đúng Nghị định 30/2020/NĐ-CP - Claude Code, Cowork, Codex. Vietnamese administrative documents (Decree 30).",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "claude-cowork",
+      "claude-skills",
+      "codex",
+      "docx",
+      "government-documents",
+      "nghi-dinh-30",
+      "the-thuc-van-ban",
+      "van-ban-hanh-chinh",
+      "vietnam",
+      "vietnamese",
+      "word"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-18T08:55:39Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-18T09:22:03.943Z",
+  "statut": "nouveau"
+}

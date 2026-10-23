@@ -1,0 +1,32 @@
+{
+  "id": "5b1493a0163d01664cffd988a0c2ad09c9ca613b",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/w1a1n1g1/fund-smart-dca-monitor",
+  "title": "w1a1n1g1/fund-smart-dca-monitor",
+  "author": "w1a1n1g1",
+  "publishedAt": "2026-10-16T01:10:08.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "基金智能定投监控技能包 | 估值×均线×RSI 三因子信号 + 补仓档位 + 三重止盈 + 盘友圈实盘诊断 | 零依赖 Python，附 AI 技能，只算信号不代操作",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "claude-skills",
+      "dca",
+      "fund",
+      "investment",
+      "personal-finance",
+      "python",
+      "quant"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-16T04:56:25Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-16T08:10:48.711Z",
+  "statut": "nouveau"
+}

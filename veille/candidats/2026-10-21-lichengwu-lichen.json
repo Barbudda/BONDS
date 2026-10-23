@@ -1,0 +1,33 @@
+{
+  "id": "9d292e344c8bca40adcf1ad90fbd280161dcc3ec",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/lichengwu/lichen",
+  "title": "lichengwu/lichen",
+  "author": "lichengwu",
+  "publishedAt": "2026-10-21T07:24:39.000Z",
+  "stars": 1,
+  "score": 5,
+  "description": "A self-evolving skill framework for AI coding agents — hooks watch your agent work, precipitate reusable skills, and govern them with a human gate. Stdlib-only Python, no daemon.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "claude-code",
+      "cli",
+      "codex",
+      "hooks",
+      "python",
+      "self-evolving",
+      "skill-library"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-21T08:00:51Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-21T08:19:14.864Z",
+  "statut": "nouveau"
+}

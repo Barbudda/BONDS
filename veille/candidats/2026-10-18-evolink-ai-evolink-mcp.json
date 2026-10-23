@@ -1,0 +1,26 @@
+{
+  "id": "76ef1ef81415d8679c89f10ef32b03f310b6c293",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/Evolink-AI/mcp-plugin",
+  "title": "EvoLink (ai.evolink/mcp)",
+  "author": "ai.evolink",
+  "publishedAt": "2026-10-15T16:21:34.707Z",
+  "stars": 0,
+  "score": 4,
+  "description": "150+ image, video and audio models. Quote before you generate; pay as you go.",
+  "raw": {
+    "name": "ai.evolink/mcp",
+    "version": "1.0.4",
+    "repository": "https://github.com/Evolink-AI/mcp-plugin",
+    "websiteUrl": "https://evolink.ai/mcp?utm_source=mcp_registry&utm_medium=referral&utm_campaign=mcp_remote&utm_content=registry_listing",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-15T16:21:34.707369Z"
+  },
+  "collecteLe": "2026-10-18T09:22:03.943Z",
+  "statut": "nouveau"
+}

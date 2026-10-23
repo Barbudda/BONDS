@@ -1,0 +1,35 @@
+{
+  "id": "53f212e6371fd7d5e2dee3be11a703fea3cf33ab",
+  "source": "npm",
+  "kind": "skill",
+  "url": "https://www.npmjs.com/package/block-no-verify",
+  "title": "block-no-verify",
+  "author": "GitHub Actions",
+  "publishedAt": "2026-10-19T22:35:09.576Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Blocks AI agents from bypassing git hooks: --no-verify, core.hooksPath overrides, hook-manager disable env vars, and the same hidden in git aliases or shell wrappers.",
+  "raw": {
+    "version": "1.3.17",
+    "repository": "https://github.com/tupe12334/block-no-verify",
+    "homepage": "https://github.com/tupe12334/block-no-verify#readme",
+    "license": "MIT",
+    "keywords": [
+      "git",
+      "no-verify",
+      "hooks",
+      "cli",
+      "security",
+      "ai-safety",
+      "claude-code",
+      "agent-governance",
+      "pre-commit",
+      "husky",
+      "lefthook"
+    ],
+    "downloadsWeekly": 10371,
+    "keyword": "claude-code"
+  },
+  "collecteLe": "2026-10-20T09:07:57.978Z",
+  "statut": "nouveau"
+}

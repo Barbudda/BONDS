@@ -1,0 +1,36 @@
+{
+  "id": "29b9c40aa54026b69970153fc93cd169303c8d03",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/sunxuwang001-sketch/meeting_offline",
+  "title": "sunxuwang001-sketch/meeting_offline",
+  "author": "sunxuwang001-sketch",
+  "publishedAt": "2026-10-18T02:45:07.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "AI 会议纪要技能：把会议录音或转写整理成要点、Todo、负责人与期限清晰的纪要，交付可编辑 HTML 和 PNG 图片；说话人由你确认，角色与术语在本机持续积累。支持 Codex、Claude Code、WorkBuddy、ChatGPT、Claude.ai。",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "chatgpt",
+      "chinese",
+      "claude-code",
+      "codex",
+      "meeting-minutes",
+      "meeting-notes",
+      "productivity",
+      "qwen",
+      "speech-to-text",
+      "transcription",
+      "workbuddy"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-18T09:00:04Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-18T09:22:03.943Z",
+  "statut": "nouveau"
+}

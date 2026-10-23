@@ -1,0 +1,30 @@
+{
+  "id": "a99f286a46805fec096071dc873546b4203bee00",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Garygaoxiang/archicad-tapir-skill",
+  "title": "Garygaoxiang/archicad-tapir-skill",
+  "author": "Garygaoxiang",
+  "publishedAt": "2026-10-16T06:54:12.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent skill for Claude Code, Codex and others: check the Archicad setup, install Tapir, and drive / verify a running Archicad through Tapir's JSON API",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "archicad",
+      "bim",
+      "claude-code",
+      "codex",
+      "tapir"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-16T07:40:10Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-16T08:10:48.711Z",
+  "statut": "nouveau"
+}

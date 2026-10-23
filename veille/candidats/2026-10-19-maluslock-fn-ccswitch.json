@@ -1,0 +1,31 @@
+{
+  "id": "6e7c69e5a3694a329a260a74475edcf2c58a7377",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/Maluslock/fn-ccswitch",
+  "title": "Maluslock/fn-ccswitch",
+  "author": "Maluslock",
+  "publishedAt": "2026-10-19T06:59:16.000Z",
+  "stars": 0,
+  "score": 1,
+  "description": "把 CC Switch 的 Web 版打包成飞牛 fnOS 应用：走统一网关，在桌面窗口内管理 Claude Code / Codex / Gemini 供应商配置",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "cc-switch",
+      "claude-code",
+      "codex",
+      "fnos",
+      "fnos-app",
+      "fpk",
+      "tauri"
+    ],
+    "language": "Shell",
+    "license": "MIT",
+    "pushed_at": "2026-10-19T07:17:30Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-19T08:11:33.608Z",
+  "statut": "nouveau"
+}

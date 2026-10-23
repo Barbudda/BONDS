@@ -1,0 +1,26 @@
+{
+  "id": "a26d69b88d59742736ef804fc66b16f513deeaa3",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/ApexAI-Academy/sample-agents",
+  "title": "Apex AI Academy (academy.apexai/apex-ai-academy)",
+  "author": "academy.apexai",
+  "publishedAt": "2026-10-17T03:25:05.205Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Co-Learn with your Agent: fact-checked AI lessons with Human and Agent views.",
+  "raw": {
+    "name": "academy.apexai/apex-ai-academy",
+    "version": "1.0.2",
+    "repository": "https://github.com/ApexAI-Academy/sample-agents",
+    "websiteUrl": "https://apexai.academy/developers/",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-17T03:25:05.205722Z"
+  },
+  "collecteLe": "2026-10-18T09:22:03.943Z",
+  "statut": "nouveau"
+}

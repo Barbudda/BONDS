@@ -1,0 +1,33 @@
+{
+  "id": "d5bc1ce466bc9c4b284dde58c508deb7cd7a8281",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/cutoptim/engine-mcp",
+  "title": "cutoptim/engine-mcp",
+  "author": "cutoptim",
+  "publishedAt": "2026-10-22T05:58:17.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Official MCP server package for the CutOptim Engine API — cutting optimization tools for Claude, Cursor and any MCP client. Hosted at api.cutoptim.com/mcp.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "bin-packing",
+      "cut-list",
+      "cutting-optimization",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "nesting",
+      "sheet-cutting",
+      "typescript"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-22T06:50:58Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-22T07:00:05.888Z",
+  "statut": "nouveau"
+}

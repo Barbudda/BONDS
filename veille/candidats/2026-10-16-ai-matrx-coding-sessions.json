@@ -1,0 +1,30 @@
+{
+  "id": "76963213eb49409b9b55e552a333ac1cfb8ecfde",
+  "source": "npm",
+  "kind": "skill",
+  "url": "https://www.npmjs.com/package/@ai-matrx/coding-sessions",
+  "title": "@ai-matrx/coding-sessions",
+  "author": "GitHub Actions",
+  "publishedAt": "2026-10-16T06:22:46.905Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Drive the user's own Claude Code and Codex — on their own subscription logins, no API keys — from AI Matrx, and take over chats they started elsewhere. The engine wraps Paperclip's MIT driver packages with every fix the 2026-09-27 spike found (clean envir",
+  "raw": {
+    "version": "0.3.231",
+    "repository": "https://github.com/AI-Matrix-Engine/aidream",
+    "homepage": "https://github.com/AI-Matrix-Engine/aidream/tree/main/apps/shared/coding-sessions#readme",
+    "license": "MIT",
+    "keywords": [
+      "claude-code",
+      "codex",
+      "coding-agent",
+      "subscription",
+      "paperclip",
+      "ai-matrx"
+    ],
+    "downloadsWeekly": 41149,
+    "keyword": "claude-code"
+  },
+  "collecteLe": "2026-10-16T08:10:48.711Z",
+  "statut": "nouveau"
+}

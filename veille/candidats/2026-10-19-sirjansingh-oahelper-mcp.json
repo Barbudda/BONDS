@@ -1,0 +1,35 @@
+{
+  "id": "4f275943ffeca8d87e08e34c72e2de910298edfc",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/SirjanSingh/oahelper-mcp",
+  "title": "SirjanSingh/oahelper-mcp",
+  "author": "SirjanSingh",
+  "publishedAt": "2026-10-19T06:05:09.000Z",
+  "stars": 1,
+  "score": 4,
+  "description": "MCP server for your own OAHelper Pro account: OA sets, MCQ answers, solutions and interview experiences, saved offline as markdown. Works with Claude Code, Cursor, Codex and any MCP client.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "claude",
+      "claude-code",
+      "codex",
+      "cursor",
+      "interview-preparation",
+      "mcp",
+      "mcp-server",
+      "oahelper",
+      "online-assessment",
+      "placement-preparation",
+      "python"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-19T08:04:11Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-19T08:11:33.608Z",
+  "statut": "nouveau"
+}

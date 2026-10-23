@@ -1,0 +1,27 @@
+{
+  "id": "8dad6ccd44f7a8d2423ef4586b9e0f9403ef30de",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://state.1court.ai/developers",
+  "title": "1Court Directory (ai.1court.state/court-directory)",
+  "author": "ai.1court.state",
+  "publishedAt": "2026-10-21T01:56:14.481Z",
+  "stars": 0,
+  "score": -1,
+  "description": "US county court directory: clerk, courthouse address, e-filing, filing fees, and case lookup.",
+  "raw": {
+    "name": "ai.1court.state/court-directory",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://state.1court.ai/developers",
+    "remotes": [
+      "streamable-http",
+      "sse"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-21T01:56:14.481942Z"
+  },
+  "collecteLe": "2026-10-21T08:19:14.864Z",
+  "statut": "nouveau"
+}

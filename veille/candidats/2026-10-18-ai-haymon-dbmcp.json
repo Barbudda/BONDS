@@ -1,0 +1,33 @@
+{
+  "id": "8be283400147a941b9df8335fcd21fc76b0ece50",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/haymon-ai/dbmcp",
+  "title": "ai.haymon/dbmcp",
+  "author": "ai.haymon",
+  "publishedAt": "2026-10-17T06:02:58.753Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Database MCP server for MySQL, MariaDB, PostgreSQL & SQLite with PII redaction and write-prevention",
+  "raw": {
+    "name": "ai.haymon/dbmcp",
+    "version": "0.15.0",
+    "repository": "https://github.com/haymon-ai/dbmcp",
+    "websiteUrl": "https://dbmcp.haymon.ai",
+    "remotes": [],
+    "packages": [
+      {
+        "registryType": "oci",
+        "identifier": "ghcr.io/haymon-ai/dbmcp:0.15.0"
+      },
+      {
+        "registryType": "oci",
+        "identifier": "ghcr.io/haymon-ai/dbmcp:0.15.0"
+      }
+    ],
+    "status": "active",
+    "updatedAt": "2026-10-17T06:02:58.753717Z"
+  },
+  "collecteLe": "2026-10-18T09:22:03.943Z",
+  "statut": "nouveau"
+}

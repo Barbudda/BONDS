@@ -1,0 +1,26 @@
+{
+  "id": "517360234c7521eab63edd2b6e8078b5dcd44a7d",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://entityindex.ai/mcp-info",
+  "title": "entityindex.ai (ai.entityindex/entityindex)",
+  "author": "ai.entityindex",
+  "publishedAt": "2026-10-16T16:43:47.762Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Verified hotels in Andorra for AI agents: search by area, spa, pets, ski-in, family; official links.",
+  "raw": {
+    "name": "ai.entityindex/entityindex",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://entityindex.ai/mcp-info/",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-16T16:43:47.762618Z"
+  },
+  "collecteLe": "2026-10-18T09:22:03.943Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "2c4959dbb38b727cb76d878352d099cb15ac49f6",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/zetmar-collab/facebook-page-skills",
+  "title": "zetmar-collab/facebook-page-skills",
+  "author": "zetmar-collab",
+  "publishedAt": "2026-10-22T03:23:03.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "12 Claude Code skills for running a Facebook Page: plan, write in your voice, lint AI tells, publish via Composio behind a confirmation gate, audit, reply. EN + PL.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "claude-code",
+      "claude-skills",
+      "composio",
+      "content-writing",
+      "facebook",
+      "social-media"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-22T03:23:09Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-22T07:00:05.888Z",
+  "statut": "nouveau"
+}

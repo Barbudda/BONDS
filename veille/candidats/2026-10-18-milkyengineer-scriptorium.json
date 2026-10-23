@@ -1,0 +1,31 @@
+{
+  "id": "add684934925707f4394cb66027e0434b1dea59d",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/MilkyEngineer/scriptorium",
+  "title": "MilkyEngineer/scriptorium",
+  "author": "MilkyEngineer",
+  "publishedAt": "2026-10-17T03:58:41.000Z",
+  "stars": 1,
+  "score": 2,
+  "description": "Self-hosted MCP server that keeps your reMarkable library on your own server: versioned archive, search, handwriting OCR with Claude, push documents to the tablet, restore after a wipe. Multi-user via your own OIDC issuer.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai",
+      "cloud",
+      "docker",
+      "mcp",
+      "mcp-server",
+      "remarkable",
+      "remarkable-tablet"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-18T09:16:19Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-18T09:22:03.943Z",
+  "statut": "nouveau"
+}

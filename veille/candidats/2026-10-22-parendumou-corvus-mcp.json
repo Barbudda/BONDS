@@ -1,0 +1,32 @@
+{
+  "id": "0f19cf7e835fc27a880e9651486d77ae4327b9d4",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/ParendumOU/Corvus-MCP",
+  "title": "ParendumOU/Corvus-MCP",
+  "author": "ParendumOU",
+  "publishedAt": "2026-10-22T00:25:16.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Connect any MCP client (Claude Code, Claude Desktop, Cursor, VS Code, Zed, Codex, Gemini CLI...) to the Corvus browser. Let AI agents drive a real browser, with your approval for anything that matters.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agent",
+      "browser-automation",
+      "claude-code",
+      "corvus",
+      "cursor",
+      "mcp",
+      "mcp-server",
+      "vscode"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-22T00:25:30Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-22T07:00:05.888Z",
+  "statut": "nouveau"
+}

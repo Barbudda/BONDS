@@ -1,0 +1,26 @@
+{
+  "id": "a51d5a9a19be0e272beab1d36bd0c878cce482f3",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://boon.ai/mcp",
+  "title": "Boon (ai.boon/boon)",
+  "author": "ai.boon",
+  "publishedAt": "2026-10-20T08:31:40.512Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Run pursuits, answer decisions, handle inbound requests and manage your front door with Boon.",
+  "raw": {
+    "name": "ai.boon/boon",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://boon.ai/mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-20T08:31:40.512664Z"
+  },
+  "collecteLe": "2026-10-21T08:19:14.864Z",
+  "statut": "nouveau"
+}

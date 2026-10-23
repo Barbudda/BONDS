@@ -1,0 +1,43 @@
+{
+  "id": "3bc1697f2c4c918f5a0320f2796cf9725d3e9610",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/Kondo95675/whatsapp-claude-plugin",
+  "title": "Kondo95675/whatsapp-claude-plugin",
+  "author": "Kondo95675",
+  "publishedAt": "2026-10-20T04:59:39.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Claude Code WhatsApp channel plugin — run AI directly from WhatsApp, voice transcription, remote tool approval, access control. No API keys, no Docker, just a linked device.",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "ai-assistant",
+      "ai-automation",
+      "anthropic",
+      "baileys",
+      "channel",
+      "chatbot",
+      "claude",
+      "claude-code",
+      "claude-desktop",
+      "claude-plugin",
+      "developer-tools",
+      "mcp",
+      "mcp-integration",
+      "mcp-server",
+      "messaging-bot",
+      "whatsapp",
+      "whatsapp-bot",
+      "whatsapp-integration",
+      "whatsapp-web"
+    ],
+    "language": "TypeScript",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-10-20T05:01:17Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-20T09:07:57.978Z",
+  "statut": "nouveau"
+}

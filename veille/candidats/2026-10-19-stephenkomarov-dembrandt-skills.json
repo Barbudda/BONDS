@@ -1,0 +1,43 @@
+{
+  "id": "0a37ec65c8bb444475eafeda0be13d52f7c5f104",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/stephenkomarov/dembrandt-skills",
+  "title": "stephenkomarov/dembrandt-skills",
+  "author": "stephenkomarov",
+  "publishedAt": "2026-10-19T06:25:42.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Senior-level UX and design-system knowledge, packaged so your AI agent applies it automatically.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "accessibility",
+      "agent-skills",
+      "ai-agents",
+      "claude-code-skills",
+      "claude-skills",
+      "codex",
+      "cursor-skills",
+      "design-system",
+      "design-tokens",
+      "enterprise-ux",
+      "frontend",
+      "github-copilot",
+      "interaction-design",
+      "mcp",
+      "skills-sh",
+      "typography",
+      "ui-design",
+      "ux",
+      "wcag"
+    ],
+    "language": "JavaScript",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-10-19T06:25:54Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-19T08:11:33.608Z",
+  "statut": "nouveau"
+}

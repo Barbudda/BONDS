@@ -1,0 +1,38 @@
+{
+  "id": "8f98073eda0ff1e62a087a5fba67ba7e0127f890",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/mpyw/tepra.tm2",
+  "title": "mpyw/tepra.tm2",
+  "author": "mpyw",
+  "publishedAt": "2026-10-17T18:22:01.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Write label files for KING JIM's TEPRA LINK 2 app from an AI assistant over MCP, the command line or Go. One label per line of a list; print from the app as usual. Unofficial.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "barcode",
+      "cli",
+      "csv",
+      "go",
+      "golang",
+      "king-jim",
+      "label-maker",
+      "label-printer",
+      "labels",
+      "mcp",
+      "mcp-server",
+      "qr-code",
+      "tepra",
+      "tm2"
+    ],
+    "language": "Go",
+    "license": "MIT",
+    "pushed_at": "2026-10-18T09:05:39Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-18T09:22:03.943Z",
+  "statut": "nouveau"
+}

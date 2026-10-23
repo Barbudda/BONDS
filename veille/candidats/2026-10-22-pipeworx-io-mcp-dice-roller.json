@@ -1,0 +1,29 @@
+{
+  "id": "e69d52a78ba7514d89e67705ad1ff74ea96e9fce",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/pipeworx-io/mcp-dice-roller",
+  "title": "pipeworx-io/mcp-dice-roller",
+  "author": "pipeworx-io",
+  "publishedAt": "2026-10-22T04:08:34.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "dice-roller — tabletop dice, coin flips and exact dice odds on the Pipeworx chance engine (shared/src/chance.ts; plan: docs/chance-packs-plan.md).",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "dice-roller",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "pipeworx"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-22T04:08:38Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-22T07:00:05.888Z",
+  "statut": "nouveau"
+}

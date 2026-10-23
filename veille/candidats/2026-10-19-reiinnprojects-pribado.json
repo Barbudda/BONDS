@@ -1,0 +1,32 @@
+{
+  "id": "afabd308d1b7641449437c6a1997a9e3edc2b635",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/reiinnprojects/pribado",
+  "title": "reiinnprojects/pribado",
+  "author": "reiinnprojects",
+  "publishedAt": "2026-10-19T07:50:53.000Z",
+  "stars": 0,
+  "score": 1,
+  "description": "Philippine privacy skill for coding agents: gap review, PIA drafts, layered notices (RA 10173 / NPC). Drafts only—not legal advice.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "cursor",
+      "data-privacy",
+      "npc",
+      "philippines",
+      "pia",
+      "privacy",
+      "ra-10173"
+    ],
+    "language": "Shell",
+    "license": "MIT",
+    "pushed_at": "2026-10-19T07:58:21Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-19T08:11:33.608Z",
+  "statut": "nouveau"
+}

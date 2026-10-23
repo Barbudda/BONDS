@@ -1,0 +1,31 @@
+{
+  "id": "8a59fe68aa6611896775d653a9f45e568dab4ae4",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/sraivante/mdview",
+  "title": "sraivante/mdview",
+  "author": "sraivante",
+  "publishedAt": "2026-10-22T05:30:03.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Local section-wise Markdown viewer & editor with an Agent Skill and Cursor Rule (.mdc) explorer",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "claude-skills",
+      "cursor-rules",
+      "local-tool",
+      "markdown",
+      "markdown-editor",
+      "markdown-viewer"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-22T05:30:09Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-22T07:00:05.888Z",
+  "statut": "nouveau"
+}

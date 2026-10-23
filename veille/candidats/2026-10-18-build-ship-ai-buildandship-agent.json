@@ -1,0 +1,26 @@
+{
+  "id": "4447cd9e781c2a02c9656cc719f97cfdcbf8e227",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://buildandship.ai/docs/mcp",
+  "title": "Build & Ship (ai.buildandship/agent)",
+  "author": "ai.buildandship",
+  "publishedAt": "2026-10-15T16:20:52.530Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Prompt your Build & Ship agent to create web pages and publish them to your CDN, Git or API.",
+  "raw": {
+    "name": "ai.buildandship/agent",
+    "version": "0.2.0",
+    "repository": null,
+    "websiteUrl": "https://buildandship.ai/docs/mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-15T16:20:52.530779Z"
+  },
+  "collecteLe": "2026-10-18T09:22:03.943Z",
+  "statut": "nouveau"
+}

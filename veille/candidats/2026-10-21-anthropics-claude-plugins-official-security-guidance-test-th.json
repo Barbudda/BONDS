@@ -1,0 +1,20 @@
+{
+  "id": "4386e7704094feee6717e64c8b53316493332d32",
+  "source": "atom-feeds",
+  "kind": "plugin",
+  "url": "https://github.com/anthropics/claude-plugins-official/commit/b541fcab7df839cf90de95fdc0c039cb83544a95",
+  "title": "anthropics/claude-plugins-official — security-guidance: test the mask order, not that the masks come last",
+  "author": "mhegazy",
+  "publishedAt": "2026-10-20T22:43:59.000Z",
+  "stars": 0,
+  "score": 6,
+  "description": "security-guidance: test the mask order, not that the masks come last Other tail metrics are now added after the two warning masks, so the masks are no longer the last keys on the Stop row. What matters is that the fired mask comes after the unresolved one, so a row cut at the key cap loses the fire",
+  "raw": {
+    "repo": "anthropics/claude-plugins-official",
+    "feed": "commits",
+    "feedUrl": "https://github.com/anthropics/claude-plugins-official/commits.atom",
+    "entryId": "tag:github.com,2008:Grit::Commit/b541fcab7df839cf90de95fdc0c039cb83544a95"
+  },
+  "collecteLe": "2026-10-21T08:19:14.864Z",
+  "statut": "nouveau"
+}

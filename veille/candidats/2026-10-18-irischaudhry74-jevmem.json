@@ -1,0 +1,43 @@
+{
+  "id": "8b13441c9711868dc8aa1b019e0781682fb8056d",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/irischaudhry74/jevmem",
+  "title": "irischaudhry74/jevmem",
+  "author": "irischaudhry74",
+  "publishedAt": "2026-10-17T21:35:50.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "jevmem saves the decisions, rules and failed approaches from your Claude Code chats to JEVMEM.md in your repo, and brings the relevant ones back next session.",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "agent-memory",
+      "ai-memory",
+      "claude",
+      "claude-code",
+      "claude-code-hooks",
+      "claude-code-plugin",
+      "claude-code-plugins",
+      "claude-code-plugins-marketplace",
+      "claude-plugin",
+      "codex",
+      "coding-agents",
+      "cursor",
+      "developer-tools",
+      "guardrails",
+      "jev",
+      "mcp",
+      "mcp-server",
+      "project-memory",
+      "typesafe"
+    ],
+    "language": "TypeScript",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-10-17T21:36:30Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-18T09:22:03.943Z",
+  "statut": "nouveau"
+}

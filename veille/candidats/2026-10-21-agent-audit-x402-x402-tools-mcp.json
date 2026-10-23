@@ -1,0 +1,32 @@
+{
+  "id": "5d97593f5524999bf26749e2f568336cf2f1952e",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/agent-audit-x402/x402-tools-mcp",
+  "title": "agent-audit-x402/x402-tools-mcp",
+  "author": "agent-audit-x402",
+  "publishedAt": "2026-10-21T03:42:01.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Remote MCP server (Cloudflare Workers) for page-read + agent-audit: pay-per-call web tools, USDC on Base via x402. Hosted at https://mcp.agent-audit.workers.dev/mcp",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "base",
+      "cloudflare-workers",
+      "link-checker",
+      "mcp",
+      "mcp-server",
+      "usdc",
+      "web-scraping",
+      "x402"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-21T03:46:46Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-21T08:19:14.864Z",
+  "statut": "nouveau"
+}

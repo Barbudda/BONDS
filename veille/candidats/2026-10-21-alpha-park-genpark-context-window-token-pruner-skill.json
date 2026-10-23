@@ -1,0 +1,35 @@
+{
+  "id": "4415edf751f3ab4469d0e98c1cfc9efd4eb9521c",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Alpha-Park/genpark-context-window-token-pruner-skill",
+  "title": "Alpha-Park/genpark-context-window-token-pruner-skill",
+  "author": "Alpha-Park",
+  "publishedAt": "2026-10-21T06:31:30.000Z",
+  "stars": 7,
+  "score": 4,
+  "description": "Priority-weighted context window token pruner and FIFO eviction engine protecting LLM prompt boundaries",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "context-management",
+      "context-window",
+      "fifo-eviction",
+      "llm-optimization",
+      "mcp",
+      "memory",
+      "nlp",
+      "prompt-compression",
+      "python-standard-library",
+      "token-pruner"
+    ],
+    "language": "Python",
+    "license": null,
+    "pushed_at": "2026-10-21T06:31:58Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-21T08:19:14.864Z",
+  "statut": "nouveau"
+}

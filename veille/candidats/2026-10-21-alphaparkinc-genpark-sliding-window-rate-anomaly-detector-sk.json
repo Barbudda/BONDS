@@ -1,0 +1,35 @@
+{
+  "id": "1b49e45602cb751979e187a0c163751bf4483702",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/alphaparkinc/genpark-sliding-window-rate-anomaly-detector-skill",
+  "title": "alphaparkinc/genpark-sliding-window-rate-anomaly-detector-skill",
+  "author": "alphaparkinc",
+  "publishedAt": "2026-10-21T07:17:23.000Z",
+  "stars": 7,
+  "score": 4,
+  "description": "Real-time streaming sliding-window anomaly and burst detector using z-score and EWMA for LLM token and API spikes",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "anomaly-detection",
+      "ddos-sentinel",
+      "ewma-filter",
+      "mcp",
+      "monitoring",
+      "python-standard-library",
+      "rate-limiting",
+      "sliding-window",
+      "token-spikes",
+      "z-score"
+    ],
+    "language": "Python",
+    "license": null,
+    "pushed_at": "2026-10-21T07:17:53Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-21T08:19:14.864Z",
+  "statut": "nouveau"
+}

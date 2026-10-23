@@ -1,0 +1,36 @@
+{
+  "id": "256c0d69ac024e0303b28f02b8e23d96b6ede273",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/shapachan385/context-diet",
+  "title": "shapachan385/context-diet",
+  "author": "shapachan385",
+  "publishedAt": "2026-10-22T02:58:43.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Smart Context Engineering Gateway for AI agents: lossless tool-output compression, episodic memory folding and a reversible diet_ref vault (MCP server + OpenAI/Anthropic proxy + local dashboard)",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "claude",
+      "context-engineering",
+      "developer-tools",
+      "episodic-memory",
+      "llm-proxy",
+      "mcp-server",
+      "model-context-protocol",
+      "nodejs",
+      "openai",
+      "token-compression",
+      "typescript"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-22T03:56:41Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-22T07:00:05.888Z",
+  "statut": "nouveau"
+}

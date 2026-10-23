@@ -1,0 +1,26 @@
+{
+  "id": "982e1718e3ffd780599fc28c27f4a289c431e788",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://boxcompute.ai/",
+  "title": "BoxCompute (ai.boxcompute/boxcompute)",
+  "author": "ai.boxcompute",
+  "publishedAt": "2026-10-16T10:16:11.413Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Linux VMs for AI agents: create VMs, run commands, edit files and open preview URLs.",
+  "raw": {
+    "name": "ai.boxcompute/boxcompute",
+    "version": "1.1.0",
+    "repository": null,
+    "websiteUrl": "https://boxcompute.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-16T10:16:11.413018Z"
+  },
+  "collecteLe": "2026-10-18T09:22:03.943Z",
+  "statut": "nouveau"
+}

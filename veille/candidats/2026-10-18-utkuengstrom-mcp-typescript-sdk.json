@@ -1,0 +1,34 @@
+{
+  "id": "5e17ea1b5d96ac2f548924b30897ed6b4a994b72",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/UtkuEngstrom/mcp-typescript-sdk",
+  "title": "UtkuEngstrom/mcp-typescript-sdk",
+  "author": "UtkuEngstrom",
+  "publishedAt": "2026-10-18T09:21:58.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "A TypeScript SDK for implementing Model Context Protocol (MCP) over MQTT, supporting both browser and Node.js environments.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai",
+      "ai-agent",
+      "llm",
+      "mcp",
+      "mcp-client",
+      "mcp-server",
+      "mqtt",
+      "nodejs",
+      "sdk",
+      "typescript"
+    ],
+    "language": null,
+    "license": "NOASSERTION",
+    "pushed_at": "2026-10-18T09:23:02Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-18T09:22:03.943Z",
+  "statut": "nouveau"
+}

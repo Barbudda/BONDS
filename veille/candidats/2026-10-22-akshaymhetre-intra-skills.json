@@ -1,0 +1,34 @@
+{
+  "id": "28e831f2a6fc537d5588f091fc97390122b8c1db",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/akshaymhetre/intra-skills",
+  "title": "akshaymhetre/intra-skills",
+  "author": "akshaymhetre",
+  "publishedAt": "2026-10-22T05:36:32.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Open-source, self-hosted registry for AI agent skills, Claude Code plugins and Cursor rules: one-line installs for Claude Code, Codex and Cursor, publishing through GitHub or Bitbucket pull requests.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "claude-code",
+      "codex",
+      "cursor",
+      "developer-tools",
+      "mcp",
+      "self-hosted",
+      "skills-registry",
+      "sqlite"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-22T05:36:39Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-22T07:00:05.888Z",
+  "statut": "nouveau"
+}

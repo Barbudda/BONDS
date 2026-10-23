@@ -1,0 +1,30 @@
+{
+  "id": "d0938026cbaee019bfb09640dbee5081c57b3fca",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/DlaregY/mcp-plugin-kit",
+  "title": "DlaregY/mcp-plugin-kit",
+  "author": "DlaregY",
+  "publishedAt": "2026-10-22T04:03:12.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Build ChatGPT and Claude plugin packages for one MCP server from a single spec.json. Reference implementation from The Stoic Library and The Founding Reader.",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "chatgpt-plugin",
+      "claude-plugin",
+      "mcp",
+      "model-context-protocol",
+      "nodejs",
+      "zero-dependency"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-22T04:10:17Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-22T07:00:05.888Z",
+  "statut": "nouveau"
+}

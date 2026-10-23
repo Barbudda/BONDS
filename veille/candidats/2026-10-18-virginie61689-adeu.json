@@ -1,0 +1,33 @@
+{
+  "id": "965c1d2682dcb00efec586dfc81613f3baf661de",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/Virginie61689/adeu",
+  "title": "Virginie61689/adeu",
+  "author": "Virginie61689",
+  "publishedAt": "2026-10-18T09:21:48.000Z",
+  "stars": 0,
+  "score": 1,
+  "description": "docx ↔ LLM translator. Projects .docx office files to Markdown for editing. Projects edits back to OOXML as tracked changes (redlines). Python and Node.js implementations.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "document-automation",
+      "docx-converter",
+      "gemini-cli-extension",
+      "legaltech",
+      "llm-tools",
+      "mcp-server",
+      "python-library",
+      "redline"
+    ],
+    "language": "Python",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-10-18T09:21:57Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-18T09:22:03.943Z",
+  "statut": "nouveau"
+}

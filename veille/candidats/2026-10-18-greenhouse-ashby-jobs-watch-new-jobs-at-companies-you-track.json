@@ -1,0 +1,26 @@
+{
+  "id": "9221e20fb9ccef26d84f375b77d44e40fd4f97cf",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://apify.com/cybernative-ai/ats-jobs-watch",
+  "title": "Greenhouse & Ashby Jobs Watch: new jobs at companies you track (ai.cybernative/ats-jobs-watch)",
+  "author": "ai.cybernative",
+  "publishedAt": "2026-10-16T13:35:04.467Z",
+  "stars": 0,
+  "score": -1,
+  "description": "New jobs (facts and links) from public Greenhouse and Ashby job boards, with a newOnly mode.",
+  "raw": {
+    "name": "ai.cybernative/ats-jobs-watch",
+    "version": "0.1.2",
+    "repository": null,
+    "websiteUrl": "https://apify.com/cybernative-ai/ats-jobs-watch",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-16T13:35:04.467268Z"
+  },
+  "collecteLe": "2026-10-18T09:22:03.943Z",
+  "statut": "nouveau"
+}

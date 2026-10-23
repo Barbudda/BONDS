@@ -1,0 +1,32 @@
+{
+  "id": "b8f935a1198986f70d0ccc3086c90b397c866a08",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/satan9394/personal-dev-workflow",
+  "title": "satan9394/personal-dev-workflow",
+  "author": "satan9394",
+  "publishedAt": "2026-10-18T05:34:04.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Lean bilingual (EN/CN) personal development workflow skill for coding agents: one conductor + isolated workers + file-based memory + a verification loop; six-step task-card cycle. Install: npx skills add satan9394/personal-dev-workflow",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "codex",
+      "cursor",
+      "dsh",
+      "skill",
+      "task-management",
+      "workflow"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-18T08:12:08Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-18T09:22:03.943Z",
+  "statut": "nouveau"
+}

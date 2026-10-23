@@ -1,0 +1,26 @@
+{
+  "id": "cc598e39fd113f117b3eb5f4b7f9df114abedbdb",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/bsamsonov/claude-code-statusline",
+  "title": "bsamsonov/claude-code-statusline",
+  "author": "bsamsonov",
+  "publishedAt": "2026-10-21T07:45:53.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Single-file Claude Code status line: context, prompt-cache hits and TTL, 5h/7d rate limits, git, effort, Remote Control",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "claude-code",
+      "statusline"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-21T08:06:49Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-21T08:19:14.864Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "ba01ce21b729b2b98507ff6dc15ca6b014e040f6",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/cristoslc/drawio-architecture-diagram-skill",
+  "title": "cristoslc/drawio-architecture-diagram-skill",
+  "author": "cristoslc",
+  "publishedAt": "2026-10-21T06:19:12.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "An agent skill that draws professional architecture diagrams as draw.io XML and ships them as a committed .drawio.svg that renders inline in Markdown and still opens editable in draw.io",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skill",
+      "architecture-diagrams",
+      "claude-skills",
+      "diagram-as-code",
+      "documentation",
+      "drawio"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-21T06:39:21Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-21T08:19:14.864Z",
+  "statut": "nouveau"
+}

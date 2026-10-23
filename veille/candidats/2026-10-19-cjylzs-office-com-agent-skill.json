@@ -1,0 +1,32 @@
+{
+  "id": "1014e8360708353e6e81175401cc9eef94f6acda",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/CJYLZS/office-com-agent-skill",
+  "title": "CJYLZS/office-com-agent-skill",
+  "author": "CJYLZS",
+  "publishedAt": "2026-10-19T07:28:37.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "AI agent skill for live Microsoft Office automation through Windows COM, starting with Word.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agent",
+      "com",
+      "microsoft-office",
+      "microsoft-word",
+      "office-automation",
+      "python",
+      "windows"
+    ],
+    "language": "Python",
+    "license": null,
+    "pushed_at": "2026-10-19T08:04:17Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-19T08:11:33.608Z",
+  "statut": "nouveau"
+}

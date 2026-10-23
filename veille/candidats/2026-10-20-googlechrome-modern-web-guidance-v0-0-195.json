@@ -1,0 +1,20 @@
+{
+  "id": "49f01ab757fbc3f6079d28a2374ae8552a4f739b",
+  "source": "atom-feeds",
+  "kind": "plugin",
+  "url": "https://github.com/GoogleChrome/modern-web-guidance/releases/tag/v0.0.195",
+  "title": "GoogleChrome/modern-web-guidance — v0.0.195",
+  "author": "chrome-devrel-infra[bot]",
+  "publishedAt": "2026-10-19T20:17:10.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Release Notes: v0.0.195 🆕 New Guides Added a new guide for sequence-distributed-events detailing how to reliably coordinate, order, and synchronize asynchronous events across distributed application components to eliminate race conditions. Added a new guide for quick-sign-ins demonstrating how to i",
+  "raw": {
+    "repo": "GoogleChrome/modern-web-guidance",
+    "feed": "releases",
+    "feedUrl": "https://github.com/GoogleChrome/modern-web-guidance/releases.atom",
+    "entryId": "tag:github.com,2008:Repository/1189825116/v0.0.195"
+  },
+  "collecteLe": "2026-10-20T09:07:57.978Z",
+  "statut": "nouveau"
+}

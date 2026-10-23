@@ -1,0 +1,37 @@
+{
+  "id": "3a5d870a9f8d4796bfbe03d96be7aa7dab620011",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/cyanheads/ioda-outages-mcp-server",
+  "title": "cyanheads/ioda-outages-mcp-server",
+  "author": "cyanheads",
+  "publishedAt": "2026-10-21T02:44:01.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Investigate Internet outages with IODA events, alerts, and connectivity signals via MCP. STDIO or Streamable HTTP.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "bgp",
+      "bun",
+      "connectivity",
+      "internet-measurement",
+      "internet-outages",
+      "internet-shutdowns",
+      "ioda",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "stdio",
+      "streamable-http",
+      "typescript"
+    ],
+    "language": "TypeScript",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-10-21T03:36:06Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-21T08:19:14.864Z",
+  "statut": "nouveau"
+}

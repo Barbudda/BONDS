@@ -1,0 +1,30 @@
+{
+  "id": "cac88722f4d5ffbf77a3ef0b046b4664ff46f77d",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/MankhongGarden/claude-usage-tray",
+  "title": "MankhongGarden/claude-usage-tray",
+  "author": "MankhongGarden",
+  "publishedAt": "2026-10-22T05:56:06.000Z",
+  "stars": 0,
+  "score": -2,
+  "description": "Windows tray icon showing your Claude plan usage (5-hour and weekly limits) and Claude status page health.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "claude",
+      "claude-code",
+      "powershell",
+      "system-tray",
+      "usage-monitor",
+      "windows"
+    ],
+    "language": "PowerShell",
+    "license": "MIT",
+    "pushed_at": "2026-10-22T05:56:12Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-22T07:00:05.888Z",
+  "statut": "nouveau"
+}

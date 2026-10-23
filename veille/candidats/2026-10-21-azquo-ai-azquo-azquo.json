@@ -1,0 +1,26 @@
+{
+  "id": "b2a4b96ec81e4a5db337fa008820ae925c58f26d",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://azquo.com/",
+  "title": "Azquo (ai.azquo/azquo)",
+  "author": "ai.azquo",
+  "publishedAt": "2026-10-19T12:47:22.811Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Shared memory for AI agents: a hierarchical database where totals add up and writes are attributed.",
+  "raw": {
+    "name": "ai.azquo/azquo",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://azquo.com",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-19T12:47:22.811514Z"
+  },
+  "collecteLe": "2026-10-21T08:19:14.864Z",
+  "statut": "nouveau"
+}

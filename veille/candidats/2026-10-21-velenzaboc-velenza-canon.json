@@ -1,0 +1,31 @@
+{
+  "id": "e95db2af78b7f55b86095a9e45ca2fbfb999d9b3",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/velenzaboc/velenza-canon",
+  "title": "velenzaboc/velenza-canon",
+  "author": "velenzaboc",
+  "publishedAt": "2026-10-21T01:32:38.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Velenza Canon (spec-graph) — Layer 2 of the Velenza Arbor Stack: Versioned architectural specification graph and requirement-to-symbol governance for AI agents",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "architecture-governance",
+      "golang",
+      "mcp-server",
+      "requirements-traceability",
+      "specification-graph",
+      "velenza-arbor"
+    ],
+    "language": "Go",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-10-21T01:50:28Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-21T08:19:14.864Z",
+  "statut": "nouveau"
+}

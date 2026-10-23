@@ -1,0 +1,26 @@
+{
+  "id": "87213c58b0999f6d689d12d7722d6a3185331db2",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://datagrout.ai/",
+  "title": "DataGrout (ai.datagrout/datagrout)",
+  "author": "ai.datagrout",
+  "publishedAt": "2026-10-15T11:37:41.427Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Discover, plan and run tools across your connected business systems through one OAuth MCP endpoint",
+  "raw": {
+    "name": "ai.datagrout/datagrout",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://datagrout.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-15T11:37:41.427892Z"
+  },
+  "collecteLe": "2026-10-18T09:22:03.943Z",
+  "statut": "nouveau"
+}

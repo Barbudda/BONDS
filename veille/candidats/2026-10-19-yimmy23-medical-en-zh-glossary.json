@@ -1,0 +1,31 @@
+{
+  "id": "e6a89f23e20a8b00fd922e5e7b7545ff4457b304",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/yimmy23/medical-en-zh-glossary",
+  "title": "yimmy23/medical-en-zh-glossary",
+  "author": "yimmy23",
+  "publishedAt": "2026-10-19T07:02:09.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "English-Chinese medical terminology glossary for academic translation (thoracic oncology, clinical research methods), packaged as an Agent Skill. CC0.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "chinese",
+      "claude-skills",
+      "glossary",
+      "medical-translation",
+      "oncology",
+      "terminology"
+    ],
+    "language": "Python",
+    "license": "CC0-1.0",
+    "pushed_at": "2026-10-19T07:02:15Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-19T08:11:33.608Z",
+  "statut": "nouveau"
+}

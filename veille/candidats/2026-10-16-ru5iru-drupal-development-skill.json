@@ -1,0 +1,31 @@
+{
+  "id": "7608c3dc42668286fa3f64b55fd87afef8d1925e",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/ru5iru/drupal-development-skill",
+  "title": "ru5iru/drupal-development-skill",
+  "author": "ru5iru",
+  "publishedAt": "2026-10-16T05:18:24.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Version-aware Drupal development and review skill with complete bundled coding standards, source integrity checks, and installation guidance.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "code-review",
+      "codex",
+      "coding-standards",
+      "drupal",
+      "php",
+      "twig"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-16T06:44:55Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-16T08:10:48.711Z",
+  "statut": "nouveau"
+}

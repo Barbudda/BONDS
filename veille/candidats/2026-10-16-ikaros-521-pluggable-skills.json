@@ -1,0 +1,31 @@
+{
+  "id": "9d99140d09af87b1ab167a5bb7a655f10d3d5f69",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Ikaros-521/pluggable-skills",
+  "title": "Ikaros-521/pluggable-skills",
+  "author": "Ikaros-521",
+  "publishedAt": "2026-10-16T06:44:12.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "告别 AI 同质化：基于微内核与槽位机制的可插拔智能体技能架构与轻量引擎。Defeat AI homogenization with microkernel & slot-based pluggable Agent Skills.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "llm",
+      "pipeline",
+      "pluggable-architecture",
+      "prompt-engineering",
+      "workflow"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-16T07:29:54Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-16T08:10:48.711Z",
+  "statut": "nouveau"
+}

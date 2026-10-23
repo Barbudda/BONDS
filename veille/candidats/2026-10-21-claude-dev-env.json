@@ -1,0 +1,29 @@
+{
+  "id": "e345e6a660ceb2858052a5e0a7d024927a825729",
+  "source": "npm",
+  "kind": "skill",
+  "url": "https://www.npmjs.com/package/claude-dev-env",
+  "title": "claude-dev-env",
+  "author": "GitHub Actions",
+  "publishedAt": "2026-10-20T22:06:03.842Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Claude Code development standards — rules, hooks, agents, commands, and skills",
+  "raw": {
+    "version": "8.95.0",
+    "repository": "https://github.com/jl-cmd-projects/claude-dev-env",
+    "homepage": "https://github.com/jl-cmd-projects/claude-dev-env#readme",
+    "license": "MIT",
+    "keywords": [
+      "claude-code",
+      "plugin",
+      "cli",
+      "tdd",
+      "code-quality"
+    ],
+    "downloadsWeekly": 4027,
+    "keyword": "claude-code"
+  },
+  "collecteLe": "2026-10-21T08:19:14.864Z",
+  "statut": "nouveau"
+}

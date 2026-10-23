@@ -1,0 +1,32 @@
+{
+  "id": "dcf2bfbe7f348c0f742167d9d00a4ec93f10e781",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/suoa/medstats-pharm-skills",
+  "title": "suoa/medstats-pharm-skills",
+  "author": "suoa",
+  "publishedAt": "2026-10-17T09:36:10.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "面向药学本科生的医学统计 Agent Skills：方法选择路由 + SPSS/R/Python 三轨操作约定 + 验证闸门",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "biostatistics",
+      "medical-statistics",
+      "pharmacy",
+      "pharmacy-education",
+      "spss",
+      "statistics-education",
+      "undergraduate"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-18T08:06:45Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-18T09:22:03.943Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "5fbd300a9e07e918820dffe6cee8cebdedd4fe83",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/pipeworx-io/mcp-hcup-inpatient-stats",
+  "title": "pipeworx-io/mcp-hcup-inpatient-stats",
+  "author": "pipeworx-io",
+  "publishedAt": "2026-10-22T04:10:16.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "HCUP Inpatient Stats — national hospitalization discharges, costs and outcomes by condition and year.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "hcup-inpatient-stats",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "pipeworx"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-22T04:10:20Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-22T07:00:05.888Z",
+  "statut": "nouveau"
+}

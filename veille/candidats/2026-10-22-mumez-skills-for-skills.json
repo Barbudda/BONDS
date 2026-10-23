@@ -1,0 +1,27 @@
+{
+  "id": "56880d2c10d544e756208af3f5a063fb278c8a42",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/mumez/skills-for-skills",
+  "title": "mumez/skills-for-skills",
+  "author": "mumez",
+  "publishedAt": "2026-10-22T05:35:48.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Claude Code skills for understanding and reorganizing your other skills.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "claude-plugin",
+      "claude-skills"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-22T06:05:15Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-22T07:00:05.888Z",
+  "statut": "nouveau"
+}

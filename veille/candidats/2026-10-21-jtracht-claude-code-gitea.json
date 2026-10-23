@@ -1,0 +1,32 @@
+{
+  "id": "38a0b2bbf8cb2f512a4a60fe79a093cc2f511ab8",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/jtracht/claude-code-gitea",
+  "title": "jtracht/claude-code-gitea",
+  "author": "jtracht",
+  "publishedAt": "2026-10-21T06:46:50.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Gitea plugin for Claude Code: MCP server with 137 tools and workflow skills for repositories, issues, project boards, pull requests, Gitea Actions and releases of any Gitea instance.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "claude-code",
+      "claude-code-plugin",
+      "forgejo",
+      "gitea",
+      "gitea-actions",
+      "mcp",
+      "model-context-protocol",
+      "typescript"
+    ],
+    "language": "TypeScript",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-10-21T08:05:12Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-21T08:19:14.864Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "dd06dbf950464bfe3e3a0308933e996262e1ba10",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/stefanor1008/skills",
+  "title": "stefanor1008/skills",
+  "author": "stefanor1008",
+  "publishedAt": "2026-10-18T06:50:39.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "AAHL's Agent Skills. 汇集了多种实用的智能体技能，涵盖Home Assistant智能家居控制、微软Edge TTS和智谱GLM-TTS文本转语音、DuckDuckGo搜索、DeepWiki文档检索、加密货币行情、天气预报、Lark/飞书、影视搜索、商品比价等功能",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "claude-skills",
+      "feishu",
+      "home-assistant",
+      "lark",
+      "llm",
+      "mcp",
+      "skills"
+    ],
+    "language": "Python",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-10-18T06:57:26Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-18T09:22:03.943Z",
+  "statut": "nouveau"
+}

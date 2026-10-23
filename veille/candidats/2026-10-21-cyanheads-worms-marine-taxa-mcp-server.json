@@ -1,0 +1,41 @@
+{
+  "id": "bfc9a163bdfca7be1587dff8e51a4325b3e05fa3",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/cyanheads/worms-marine-taxa-mcp-server",
+  "title": "cyanheads/worms-marine-taxa-mcp-server",
+  "author": "cyanheads",
+  "publishedAt": "2026-10-21T02:40:37.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Resolve WoRMS marine species names; fetch classifications, synonyms, distributions, traits, and IDs via MCP. STDIO or Streamable HTTP.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "ai-tools",
+      "aphia",
+      "biodiversity",
+      "bun",
+      "cyanheads",
+      "marine-biology",
+      "marine-species",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "stdio",
+      "streamable-http",
+      "taxonomy",
+      "typescript",
+      "world-register-of-marine-species",
+      "worms"
+    ],
+    "language": "TypeScript",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-10-21T08:18:17Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-21T08:19:14.864Z",
+  "statut": "nouveau"
+}

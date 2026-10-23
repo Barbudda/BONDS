@@ -1,0 +1,30 @@
+{
+  "id": "ad24bc686d52cb9917763e7895ff781828a9a666",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Dodai0419/fork-feed",
+  "title": "Dodai0419/fork-feed",
+  "author": "Dodai0419",
+  "publishedAt": "2026-10-21T08:10:16.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "See which of your GitHub forks are behind upstream, and only what landed upstream since you last looked.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "codex",
+      "forks",
+      "github",
+      "rss"
+    ],
+    "language": "Python",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-10-21T08:10:22Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-21T08:19:14.864Z",
+  "statut": "nouveau"
+}

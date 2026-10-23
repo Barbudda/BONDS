@@ -1,0 +1,37 @@
+{
+  "id": "8b1649b32b6395fcc9c1cff9c716e4de7d0f7ec8",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/missiongrowth/unrendered-ai-crawler-checker-mcp",
+  "title": "missiongrowth/unrendered-ai-crawler-checker-mcp",
+  "author": "missiongrowth",
+  "publishedAt": "2026-10-21T05:35:26.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "AI crawler checker: Chrome extension + MCP server that shows which content GPTBot, ClaudeBot and other AI crawlers can't see because it needs JavaScript (raw HTML vs rendered).",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-crawler-checker",
+      "ai-crawlers",
+      "chrome-extension",
+      "claudebot",
+      "geo",
+      "gptbot",
+      "javascript-rendering",
+      "javascript-seo",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "seo",
+      "technical-seo"
+    ],
+    "language": "TypeScript",
+    "license": "AGPL-3.0",
+    "pushed_at": "2026-10-21T05:38:34Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-21T08:19:14.864Z",
+  "statut": "nouveau"
+}

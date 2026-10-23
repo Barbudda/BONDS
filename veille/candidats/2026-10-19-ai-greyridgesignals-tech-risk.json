@@ -1,0 +1,26 @@
+{
+  "id": "b9a419876e834b684f58873276e4740abd447567",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://api.greyridgesignals.ai/",
+  "title": "ai.greyridgesignals/tech-risk",
+  "author": "ai.greyridgesignals",
+  "publishedAt": "2026-10-19T04:32:48.937Z",
+  "stars": 0,
+  "score": -1,
+  "description": "x402 pay-per-call: pre-trade swap gate, token safety, Base RPC, DeFi/Polymarket data (USDC)",
+  "raw": {
+    "name": "ai.greyridgesignals/tech-risk",
+    "version": "0.1.1",
+    "repository": null,
+    "websiteUrl": "https://api.greyridgesignals.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-19T04:32:48.937943Z"
+  },
+  "collecteLe": "2026-10-19T08:11:33.608Z",
+  "statut": "nouveau"
+}

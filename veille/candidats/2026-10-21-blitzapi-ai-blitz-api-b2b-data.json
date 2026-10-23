@@ -1,0 +1,26 @@
+{
+  "id": "440b5f5fee29b1075f4ddac8fa130c5a60df652c",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/api-blitz/skills",
+  "title": "BlitzAPI (ai.blitz-api/b2b-data)",
+  "author": "ai.blitz-api",
+  "publishedAt": "2026-10-19T12:34:28.754Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Search and enrich B2B companies and people: verified work emails, US phone numbers, job postings.",
+  "raw": {
+    "name": "ai.blitz-api/b2b-data",
+    "version": "1.0.2",
+    "repository": "https://github.com/api-blitz/skills",
+    "websiteUrl": "https://www.blitz-api.ai/mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-19T12:34:28.754717Z"
+  },
+  "collecteLe": "2026-10-21T08:19:14.864Z",
+  "statut": "nouveau"
+}

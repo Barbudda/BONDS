@@ -1,0 +1,26 @@
+{
+  "id": "4036fdc1c9de3bfd0e719944166dc420954c59ff",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://circleback.ai/docs/support/platform/circleback-mcp",
+  "title": "Circleback (ai.circleback/circleback)",
+  "author": "ai.circleback",
+  "publishedAt": "2026-10-16T18:14:54.797Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Search and use your Circleback meeting notes, transcripts, and action items in AI tools",
+  "raw": {
+    "name": "ai.circleback/circleback",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://circleback.ai/docs/support/platform/circleback-mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-16T18:14:54.797632Z"
+  },
+  "collecteLe": "2026-10-18T09:22:03.943Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "48ace0823e60f21f597e26fba6bf9dda6ae3e5ff",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://apify.com/cybernative-ai/image-upscaler-8mp",
+  "title": "AI Image Upscaler: Upscale Images 4x to 8 MP in Bulk (ai.cybernative/image-upscaler-8mp)",
+  "author": "ai.cybernative",
+  "publishedAt": "2026-10-16T13:32:52.925Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Upscale and enhance photos 4x to up to 8 megapixels for $0.01 per image.",
+  "raw": {
+    "name": "ai.cybernative/image-upscaler-8mp",
+    "version": "0.1.13",
+    "repository": null,
+    "websiteUrl": "https://apify.com/cybernative-ai/image-upscaler-8mp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-16T13:32:52.925606Z"
+  },
+  "collecteLe": "2026-10-18T09:22:03.943Z",
+  "statut": "nouveau"
+}

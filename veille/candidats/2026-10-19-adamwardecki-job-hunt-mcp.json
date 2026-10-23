@@ -1,0 +1,29 @@
+{
+  "id": "fe6768edc849091ce23ca934087c6c17d49fdf39",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/adamwardecki/job-hunt-mcp",
+  "title": "adamwardecki/job-hunt-mcp",
+  "author": "adamwardecki",
+  "publishedAt": "2026-10-19T07:15:17.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "A disciplined, low-volume job search plugin for Claude Code and Hermes Agent",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "claude-code",
+      "claude-plugin",
+      "hermes-agent",
+      "job-search",
+      "mcp"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-19T08:01:31Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-19T08:11:33.608Z",
+  "statut": "nouveau"
+}

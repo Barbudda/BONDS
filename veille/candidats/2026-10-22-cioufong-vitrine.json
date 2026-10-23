@@ -1,0 +1,34 @@
+{
+  "id": "a3d883a5fcf94ac412d5d2ca17786192357d7b5c",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/cioufong/vitrine",
+  "title": "cioufong/vitrine",
+  "author": "cioufong",
+  "publishedAt": "2026-10-22T02:57:13.000Z",
+  "stars": 1,
+  "score": 3,
+  "description": "Virtual machines on Apple Silicon that you and your AI agents can both drive: macOS, Linux and Windows guests, seamless windows, MCP server",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "apple-silicon",
+      "macos",
+      "mcp",
+      "mcp-server",
+      "qemu",
+      "swift",
+      "virtual-machine",
+      "virtualization",
+      "virtualization-framework"
+    ],
+    "language": "Swift",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-10-22T04:27:31Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-22T07:00:05.888Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "267372994000f6046bc67d79ad148366ef770c09",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/psp2535/AdobeUniversityHackathon26",
+  "title": "psp2535/AdobeUniversityHackathon26",
+  "author": "psp2535",
+  "publishedAt": "2026-10-19T07:36:41.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent Skill marketplace that audits any website, read-only, for why AI assistants can't find, read, understand or quote a brand. 9 skills, one per discovery-funnel gate. Every finding backed by cited evidence, with prioritized fixes. Pure Python, no dependencies, no API keys. Built for Adobe University Hackathon 2026.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-visibility",
+      "generative-engine-optimization",
+      "robots-txt",
+      "seo-audit",
+      "structured-data",
+      "web-crawler",
+      "website-audit"
+    ],
+    "language": "Python",
+    "license": null,
+    "pushed_at": "2026-10-19T07:43:43Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-19T08:11:33.608Z",
+  "statut": "nouveau"
+}

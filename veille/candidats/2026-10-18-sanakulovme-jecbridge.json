@@ -1,0 +1,38 @@
+{
+  "id": "f7ebda7a51e5802e3c6e0b9f65da7d950fe17a24",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/sanakulovme/JecBridge",
+  "title": "sanakulovme/JecBridge",
+  "author": "sanakulovme",
+  "publishedAt": "2026-10-17T11:38:10.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Connect any local code project to any AI (claude.ai, ChatGPT, Gemini, Cursor, Claude Code) over MCP. One line: npx jecbridge my-app --tunnel. Read, edit, run and build, with automatic checkpoints and undo.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai",
+      "chatgpt",
+      "claude",
+      "cli",
+      "cloudflare-tunnel",
+      "coding-agent",
+      "cursor",
+      "developer-tools",
+      "gemini",
+      "llm",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "nodejs"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-18T09:03:23Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-18T09:22:03.943Z",
+  "statut": "nouveau"
+}

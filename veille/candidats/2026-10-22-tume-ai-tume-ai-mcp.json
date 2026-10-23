@@ -1,0 +1,29 @@
+{
+  "id": "653ba74e86c1cf49c873ccf98b40fda4c1fe475f",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/Tume-AI/tume-ai-mcp",
+  "title": "Tume-AI/tume-ai-mcp",
+  "author": "Tume-AI",
+  "publishedAt": "2026-10-22T04:58:06.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Hosted MCP server for energy market data: ISO prices, load, generation, regulatory dockets and weather.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "electricity-markets",
+      "energy",
+      "gemini-cli-extension",
+      "mcp",
+      "mcp-server"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-10-22T04:59:13Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-22T07:00:05.888Z",
+  "statut": "nouveau"
+}

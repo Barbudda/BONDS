@@ -1,0 +1,37 @@
+{
+  "id": "b6d858625f09b5e3d804e52075397cf861f22667",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/LiebertDev/red-harness",
+  "title": "LiebertDev/red-harness",
+  "author": "LiebertDev",
+  "publishedAt": "2026-10-21T03:10:57.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Evidence-bound reverse-engineering harness for AI agents, served over MCP. Ghidra or IDA static analysis, a claim verifier that rejects claims without quoted evidence, Windows Sandbox runs for behaviour claims. Core edition, Apache-2.0.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "binary-analysis",
+      "claude-code",
+      "ghidra",
+      "ida-pro",
+      "llm-agents",
+      "mcp",
+      "mcp-server",
+      "reverse-engineering",
+      "security-tools",
+      "static-analysis",
+      "windows",
+      "windows-sandbox"
+    ],
+    "language": "Python",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-10-21T03:11:03Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-21T08:19:14.864Z",
+  "statut": "nouveau"
+}

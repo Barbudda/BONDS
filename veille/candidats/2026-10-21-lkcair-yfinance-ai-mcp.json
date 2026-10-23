@@ -1,0 +1,34 @@
+{
+  "id": "d91651f1134914c492ee3730c2dc091560817fcf",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/lkcair/yfinance-ai-mcp",
+  "title": "lkcair/yfinance-ai-mcp",
+  "author": "lkcair",
+  "publishedAt": "2026-10-21T02:44:31.000Z",
+  "stars": 0,
+  "score": 0,
+  "description": "Yahoo Finance MCP server with 68 tools: quotes, history, financials, analyst estimates, earnings, dividends, options, holders, funds, crypto, forex, commodities and market calendars. One command: uvx yfinance-ai@latest. Powered by yfinance-ai, thousands of downloads on ClawHub and OpenWebUI.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "claude",
+      "crypto",
+      "finance",
+      "llm",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "stocks",
+      "yahoo-finance",
+      "yfinance"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-21T04:59:40Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-21T08:19:14.864Z",
+  "statut": "nouveau"
+}

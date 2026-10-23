@@ -1,0 +1,29 @@
+{
+  "id": "5288d3241f0f3d7297b53ebd5ef18e1ef5337ce7",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/region23/personal-os",
+  "title": "region23/personal-os",
+  "author": "region23",
+  "publishedAt": "2026-10-19T06:17:17.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Скилл для ИИ-агента: личная база контекста в Markdown — работает в Claude Code, Codex, OpenCode",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "codex",
+      "markdown",
+      "personal-knowledge-management"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-19T06:34:08Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-19T08:11:33.608Z",
+  "statut": "nouveau"
+}

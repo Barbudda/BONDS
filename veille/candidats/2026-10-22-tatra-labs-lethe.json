@@ -1,0 +1,33 @@
+{
+  "id": "fcbad616ef05457dc1df63ae4113cf080b26ba7b",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/tatra-labs/lethe",
+  "title": "tatra-labs/lethe",
+  "author": "tatra-labs",
+  "publishedAt": "2026-10-22T01:35:49.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Agent teams that forget: periodically wipe every agent's memory, restart from the best candidate, keep discovering. Implements 'Scaling Discovery Requires Forgetting' (arXiv:2610.20563).",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "ai-agents",
+      "alphaevolve",
+      "autoresearch",
+      "claude-code",
+      "discovery",
+      "llm",
+      "llm-agents",
+      "optimization",
+      "program-search"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-22T06:08:35Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-22T07:00:05.888Z",
+  "statut": "nouveau"
+}

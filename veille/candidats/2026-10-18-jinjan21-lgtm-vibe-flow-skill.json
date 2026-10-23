@@ -1,0 +1,27 @@
+{
+  "id": "4bea5f7418144036b53c1756a584b374d5dc5cf2",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/jinjan21-lgtm/vibe-flow-skill",
+  "title": "jinjan21-lgtm/vibe-flow-skill",
+  "author": "jinjan21-lgtm",
+  "publishedAt": "2026-10-17T08:08:06.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Claude Code skill: goal-gated vibe-coding workflow — claim, design check, Codex review (max 3 rounds), QA, same-commit handoff records, index-structured team handoff, sub-skills",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "claude-code",
+      "claude-skills",
+      "vibe-coding"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-18T08:47:52Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-18T09:22:03.943Z",
+  "statut": "nouveau"
+}

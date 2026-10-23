@@ -1,0 +1,29 @@
+{
+  "id": "30fd317a22d1b3abf8f634ea21cd95f18a37ea7d",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/xallindrome-labs/codex-bridge",
+  "title": "xallindrome-labs/codex-bridge",
+  "author": "xallindrome-labs",
+  "publishedAt": "2026-10-22T03:45:23.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "MCP server that lets Claude Code consult the Codex CLI for plans, second opinions and images",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "claude-code",
+      "codex",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-22T03:55:48Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-22T07:00:05.888Z",
+  "statut": "nouveau"
+}

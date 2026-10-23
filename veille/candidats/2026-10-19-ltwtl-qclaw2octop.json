@@ -1,0 +1,40 @@
+{
+  "id": "3fe4b3a5dd8a9d772ba392a9441ef172819516d2",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/ltwtl/qclaw2octop",
+  "title": "ltwtl/qclaw2octop",
+  "author": "ltwtl",
+  "publishedAt": "2026-10-19T06:36:43.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Migrate QClaw/OpenClaw agents to Octop with full fidelity — persona configs, long-term memory, skills, and conversation-window restoration. 将 QClaw/OpenClaw 个人 AI Agent 完整迁移到 Octop：人格配置、长期记忆、专属技能、会话窗口级恢复与侧栏复刻。",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-migration",
+      "agent-skills",
+      "ai-agent",
+      "ai-agents",
+      "chatbot",
+      "conversation-history",
+      "llm",
+      "local-first",
+      "long-term-memory",
+      "migration-tool",
+      "octop",
+      "openclaw",
+      "personal-ai-assistant",
+      "qclaw",
+      "session-restore",
+      "tencent-cloud"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-19T06:53:50Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-19T08:11:33.608Z",
+  "statut": "nouveau"
+}

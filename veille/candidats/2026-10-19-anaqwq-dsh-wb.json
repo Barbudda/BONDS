@@ -1,0 +1,28 @@
+{
+  "id": "7b1467723b5744f403fd1d3bf130f79da4b736ee",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/AnAQwQ/dsh-wb",
+  "title": "AnAQwQ/dsh-wb",
+  "author": "AnAQwQ",
+  "publishedAt": "2026-10-19T07:02:08.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "把WorkBuddy强行兼容进DeepSeekHarness",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "deepseek-harness",
+      "dsh-plugin",
+      "workbuddy"
+    ],
+    "language": "PowerShell",
+    "license": "MIT",
+    "pushed_at": "2026-10-19T07:11:45Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-19T08:11:33.608Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "d3ed56e3ebb42faccc7b4da0a51b70000b5f865b",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/gweeyichen/ayebot-mcp",
+  "title": "gweeyichen/ayebot-mcp",
+  "author": "gweeyichen",
+  "publishedAt": "2026-10-19T07:37:27.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Ayebot MCP server: aggregate counts of acquirers by sector and Southeast Asian market (no names). Live at https://ayebot.com/mcp",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "m-and-a",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "singapore",
+      "southeast-asia"
+    ],
+    "language": "TypeScript",
+    "license": null,
+    "pushed_at": "2026-10-19T07:37:32Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-19T08:11:33.608Z",
+  "statut": "nouveau"
+}

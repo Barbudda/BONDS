@@ -1,0 +1,39 @@
+{
+  "id": "2fed2a37d098b98015ef764db4cfeccc92f769fb",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Thomaszhou22/database-generator-skill",
+  "title": "Thomaszhou22/database-generator-skill",
+  "author": "Thomaszhou22",
+  "publishedAt": "2026-10-22T06:00:29.000Z",
+  "stars": 1,
+  "score": 3,
+  "description": "Turn data files (CSV/Excel/JSON/JSONL/TSV) into a validated database, then operate it in natural language — pluggable methodology, quality gates, migration ledger, visual delivery",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "claude-skills",
+      "clawhub",
+      "csv",
+      "data-engineering",
+      "data-modeling",
+      "database",
+      "llm-agents",
+      "natural-language-interface",
+      "openclaw",
+      "postgresql",
+      "schema-design",
+      "sql",
+      "sqlite",
+      "supabase"
+    ],
+    "language": "Python",
+    "license": null,
+    "pushed_at": "2026-10-22T06:59:33Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-22T07:00:05.888Z",
+  "statut": "nouveau"
+}

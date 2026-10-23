@@ -1,0 +1,35 @@
+{
+  "id": "957fa88acf38c4ea659786b0fc261bae0e66fd5f",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/alphaparkinc/genpark-structured-data-mask-reconstruction-guard-skill",
+  "title": "alphaparkinc/genpark-structured-data-mask-reconstruction-guard-skill",
+  "author": "alphaparkinc",
+  "publishedAt": "2026-10-21T07:16:06.000Z",
+  "stars": 7,
+  "score": 4,
+  "description": "Deterministic reversible tabular and JSON record anonymizer and de-identification guard with HMAC pseudonyms",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "data-anonymization",
+      "de-identification",
+      "deterministic-pseudonyms",
+      "gdpr-compliance",
+      "mcp",
+      "pii-masking",
+      "privacy-guard",
+      "python-standard-library",
+      "security",
+      "tabular-sanitization"
+    ],
+    "language": "Python",
+    "license": null,
+    "pushed_at": "2026-10-21T07:16:41Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-21T08:19:14.864Z",
+  "statut": "nouveau"
+}

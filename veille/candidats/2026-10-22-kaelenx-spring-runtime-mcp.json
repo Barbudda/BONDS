@@ -1,0 +1,39 @@
+{
+  "id": "45b1ec4d15700c9d1ba3a808b5bc9d199721ed56",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/Kaelenx/spring-runtime-mcp",
+  "title": "Kaelenx/spring-runtime-mcp",
+  "author": "Kaelenx",
+  "publishedAt": "2026-10-22T05:51:26.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Read-only, sanitized Spring Boot runtime diagnostics (beans, conditions, routes, health, migrations, startup, config, OpenAPI, drift) for coding agents over MCP",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "claude-code",
+      "codex",
+      "coding-agents",
+      "diagnostics",
+      "java",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "observability",
+      "openapi",
+      "python",
+      "security",
+      "spring-boot",
+      "spring-boot-actuator"
+    ],
+    "language": "Python",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-10-22T07:01:00Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-22T07:00:05.888Z",
+  "statut": "nouveau"
+}

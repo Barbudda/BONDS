@@ -1,0 +1,32 @@
+{
+  "id": "bd991617a340171018ab70b2d595cdb91849f15b",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/caoterry/scan-to-gp",
+  "title": "caoterry/scan-to-gp",
+  "author": "caoterry",
+  "publishedAt": "2026-10-19T07:39:23.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Claude Code skill: turn scanned guitar pages (notation + TAB) into a Guitar Pro .gp5 verified by two independent reads",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "claude-code",
+      "claude-code-plugin",
+      "claude-skill",
+      "guitar",
+      "guitar-pro",
+      "omr",
+      "sheet-music",
+      "tablature"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-19T07:39:30Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-19T08:11:33.608Z",
+  "statut": "nouveau"
+}

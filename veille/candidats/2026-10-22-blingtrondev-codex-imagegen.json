@@ -1,0 +1,28 @@
+{
+  "id": "6082555a9af259946bb18d761324282b070ad82c",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/BlingtronDev/codex-imagegen",
+  "title": "BlingtronDev/codex-imagegen",
+  "author": "BlingtronDev",
+  "publishedAt": "2026-10-22T06:42:16.000Z",
+  "stars": 1,
+  "score": 5,
+  "description": "Agent skill: generate and edit images via Codex CLI's built-in image_gen (no API key)",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "codex",
+      "image-generation"
+    ],
+    "language": "Shell",
+    "license": "MIT",
+    "pushed_at": "2026-10-22T07:00:22Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-22T07:00:05.888Z",
+  "statut": "nouveau"
+}

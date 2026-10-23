@@ -1,0 +1,28 @@
+{
+  "id": "3fdbc7ccb068aee3ff5ea00479c6c5fe28b92b47",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/dhlotter/anymem",
+  "title": "dhlotter/anymem",
+  "author": "dhlotter",
+  "publishedAt": "2026-10-20T05:06:17.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Shared memory for coding agents, on your own Cloudflare account. A Cloudflare Worker, a Python client and hooks for Claude Code, Codex and more.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "ai-agents",
+      "claude-code",
+      "cloudflare-workers",
+      "memory"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-20T09:07:32Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-20T09:07:57.978Z",
+  "statut": "nouveau"
+}

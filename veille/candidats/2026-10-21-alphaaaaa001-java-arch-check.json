@@ -1,0 +1,32 @@
+{
+  "id": "636d31185ae0b872940c09106e8e7d529bc46613",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/alphaaaaa001/Java-arch-check",
+  "title": "alphaaaaa001/Java-arch-check",
+  "author": "alphaaaaa001",
+  "publishedAt": "2026-10-21T07:51:03.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "给 Spring Boot 项目做架构体检：20 项判据逐条过，输出一份会动的 HTML 报告——点节点看问题与整改，播放讲解看请求怎么走。",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "ai-skill",
+      "architecture",
+      "checklist",
+      "claude-skills",
+      "code-review",
+      "java",
+      "spring-boot",
+      "static-analysis"
+    ],
+    "language": "HTML",
+    "license": "MIT",
+    "pushed_at": "2026-10-21T08:01:45Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-21T08:19:14.864Z",
+  "statut": "nouveau"
+}

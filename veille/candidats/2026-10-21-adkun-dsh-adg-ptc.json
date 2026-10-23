@@ -1,0 +1,39 @@
+{
+  "id": "3c41c980dad7fc776fbb693db0541935192b2ece",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/ADkun/dsh-adg-ptc",
+  "title": "ADkun/dsh-adg-ptc",
+  "author": "ADkun",
+  "publishedAt": "2026-10-21T07:10:37.000Z",
+  "stars": 1,
+  "score": 3,
+  "description": "Adg PTC 模式：一份 DSH agent preset —— 一个调度智能体 + 它按需派出的通用子代理（每次委派现定工具面/边界/验收标准），附本机浏览器与桌面操作工具链",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-preset",
+      "agent-skills",
+      "ai-agent",
+      "browser-automation",
+      "chrome-devtools-protocol",
+      "deepseek-harness",
+      "dsh",
+      "multi-agent",
+      "nodejs",
+      "orchestration",
+      "prompt-engineering",
+      "ptc",
+      "subagent-delegation",
+      "typescript",
+      "windows-automation"
+    ],
+    "language": "JavaScript",
+    "license": null,
+    "pushed_at": "2026-10-21T07:33:06Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-21T08:19:14.864Z",
+  "statut": "nouveau"
+}

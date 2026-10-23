@@ -1,0 +1,29 @@
+{
+  "id": "9f9e1c80fa9c1924dff4257caecf121d3565fbdb",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/Dodai0419/mcpcheck",
+  "title": "Dodai0419/mcpcheck",
+  "author": "Dodai0419",
+  "publishedAt": "2026-10-21T08:10:27.000Z",
+  "stars": 0,
+  "score": 1,
+  "description": "Audit every MCP config on your machine for leaked keys, rug-pull risks and tool poisoning. Offline, no deps.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "agent-skill",
+      "claude-code",
+      "codex",
+      "mcp",
+      "security"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-21T08:10:34Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-21T08:19:14.864Z",
+  "statut": "nouveau"
+}

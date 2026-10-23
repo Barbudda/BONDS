@@ -1,0 +1,37 @@
+{
+  "id": "803b260a71be706b32c69874882f7fff2e7f072f",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/galexbh/vcenter",
+  "title": "galexbh/vcenter",
+  "author": "galexbh",
+  "publishedAt": "2026-10-17T18:12:10.000Z",
+  "stars": 0,
+  "score": 1,
+  "description": "Operación, reportes y auditoría de VMware vCenter con govc y Claude Code: wrapper seguro, credenciales en Windows Credential Manager, guardas por entorno y provisión con aprobación.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "audit",
+      "claude-code",
+      "esxi",
+      "govc",
+      "govmomi",
+      "infrastructure-automation",
+      "powershell",
+      "reporting",
+      "taskfile",
+      "vcenter",
+      "vmware",
+      "vsphere",
+      "windows"
+    ],
+    "language": "PowerShell",
+    "license": null,
+    "pushed_at": "2026-10-18T09:18:39Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-18T09:22:03.943Z",
+  "statut": "nouveau"
+}

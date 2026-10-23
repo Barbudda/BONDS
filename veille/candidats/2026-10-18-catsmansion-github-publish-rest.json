@@ -1,0 +1,31 @@
+{
+  "id": "4128b04f862f70ffe0df426e1d6febf8277d989b",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/CatsMansion/github-publish-rest",
+  "title": "CatsMansion/github-publish-rest",
+  "author": "CatsMansion",
+  "publishedAt": "2026-10-18T00:53:39.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "在这台机器上把本地文件夹发布到 GitHub 的可用通道。连接器只读（create_repository / push_files 均 403）、便携版 git 没有凭据助手导致 git push 取不到凭据，因此改为读取已存储的 token 后直接走 Git Data API 建一次提交。含现成脚本、提交后的哈希校验方法与三个已知坑。",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "claude-skills",
+      "devops",
+      "github",
+      "publishing",
+      "rest-api"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-18T07:22:28Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-18T09:22:03.943Z",
+  "statut": "nouveau"
+}

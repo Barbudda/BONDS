@@ -1,0 +1,43 @@
+{
+  "id": "3bfe4bd38e3affaade307f62ad2a89e277574b27",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/ashleydogan95/MobileRE-Skill",
+  "title": "ashleydogan95/MobileRE-Skill",
+  "author": "ashleydogan95",
+  "publishedAt": "2026-10-20T09:04:11.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "AI Agent 驱动的移动端逆向技能集：Frida hook、一键脱壳、反检测绕过、内存 DEX dump、Ghidra MCP 符号/结构恢复。AI-agent skill system for mobile reverse engineering.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agent",
+      "android-security",
+      "anti-debug",
+      "dex",
+      "dynamic-instrumentation",
+      "frida",
+      "frida-scripts",
+      "frida-skills",
+      "ghidra",
+      "ios-security",
+      "jadx",
+      "llm",
+      "mcp",
+      "mcp-server",
+      "mobile-security",
+      "reverse-engineering",
+      "unicorn-engine",
+      "unpacking"
+    ],
+    "language": "JavaScript",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-10-20T09:04:20Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-20T09:07:57.978Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "0b2af2ea01992f703390db6455ba4cc7dc5fc7f0",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/makepartsnow/skills",
+  "title": "makepartsnow/skills",
+  "author": "makepartsnow",
+  "publishedAt": "2026-10-16T04:22:54.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent skills for Make Parts Now: 3D printing and CNC machining quotes and orders from your CAD files in Claude Code, Codex, Cursor, Gemini CLI and more. npx skills add makepartsnow/skills",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "3d-printing",
+      "agent-skills",
+      "cad",
+      "cadquery",
+      "claude-code",
+      "claude-code-skill",
+      "claude-skills",
+      "cnc-machining",
+      "codex",
+      "cursor",
+      "gemini-cli",
+      "instant-quote",
+      "manufacturing",
+      "openscad",
+      "skills"
+    ],
+    "language": null,
+    "license": "NOASSERTION",
+    "pushed_at": "2026-10-16T04:50:43Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-16T08:10:48.711Z",
+  "statut": "nouveau"
+}

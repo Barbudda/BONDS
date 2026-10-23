@@ -1,0 +1,40 @@
+{
+  "id": "1d48fbb787b74d6be913314b74ee839bb813a8b4",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/TrangLopez62/skill-conductor",
+  "title": "TrangLopez62/skill-conductor",
+  "author": "TrangLopez62",
+  "publishedAt": "2026-10-17T10:28:18.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Architecture-first skill lifecycle for AI agents. BinEval binary scoring with threshold-blind, cross-family-calibrated judges, gated self-update loop, pressure testing, 10 authoring principles grounded in empirical research.",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "anthropic",
+      "claude-code",
+      "claude-plugin",
+      "claude-skill",
+      "knowledge-management",
+      "llm",
+      "obsidian",
+      "personal-assistant",
+      "productivity",
+      "prompt-engineering",
+      "second-brain",
+      "skill-authoring",
+      "skills",
+      "tdd"
+    ],
+    "language": "Python",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-10-17T10:28:27Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-18T09:22:03.943Z",
+  "statut": "nouveau"
+}

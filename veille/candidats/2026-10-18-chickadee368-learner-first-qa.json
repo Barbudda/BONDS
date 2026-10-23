@@ -1,0 +1,33 @@
+{
+  "id": "12d3d937cdd0d2b7191c5087c127ac6b24364bf0",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/chickadee368/learner-first-qa",
+  "title": "chickadee368/learner-first-qa",
+  "author": "chickadee368",
+  "publishedAt": "2026-10-18T07:52:57.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "A learner-first UX/LX QA skill for Claude: reviews eLearning courses and slide decks, writes a report and a Kanban-ready CSV.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "accessibility",
+      "claude",
+      "claude-code",
+      "claude-skills",
+      "course-qa",
+      "elearning",
+      "instructional-design",
+      "learning-experience",
+      "wcag"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-18T07:53:21Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-18T09:22:03.943Z",
+  "statut": "nouveau"
+}

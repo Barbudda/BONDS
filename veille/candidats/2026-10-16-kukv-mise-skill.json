@@ -1,0 +1,30 @@
+{
+  "id": "f9dabd40a9ba7a64274e0a9625bbe30f72a895d2",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/kukv/mise-skill",
+  "title": "kukv/mise-skill",
+  "author": "kukv",
+  "publishedAt": "2026-10-16T01:45:23.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "mise backend plugin that installs agent skills from GitHub and links them for use to agents.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "codex",
+      "lua",
+      "mise",
+      "mise-plugin"
+    ],
+    "language": "Lua",
+    "license": "MIT",
+    "pushed_at": "2026-10-16T07:07:12Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-16T08:10:48.711Z",
+  "statut": "nouveau"
+}

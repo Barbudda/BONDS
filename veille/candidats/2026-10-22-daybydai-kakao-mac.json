@@ -1,0 +1,28 @@
+{
+  "id": "c4c4c5157dc7a302bee47fe04e9e73e4230dafad",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/DAYBYDAI/kakao-mac",
+  "title": "DAYBYDAI/kakao-mac",
+  "author": "DAYBYDAI",
+  "publishedAt": "2026-10-22T02:34:56.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "맥 카카오톡 대화를 AI가 읽고 검색하게 해 주는 Claude Code 스킬(보내기는 확인 후에만). 이 링크를 AI 코딩 도구에 주고 '세팅해 줘'라고 하면 AI가 설치합니다.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "claude-code",
+      "claude-skills",
+      "kakaotalk",
+      "macos"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-22T02:37:29Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-22T07:00:05.888Z",
+  "statut": "nouveau"
+}

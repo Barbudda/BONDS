@@ -1,0 +1,26 @@
+{
+  "id": "1a40cb2e44670f71ee1b821097d8d270f2cff081",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/wildcard-llc/bnbgenius-mcp",
+  "title": "BnBGenius MCP for Airbnb hosts (ai.bnbgenius/mcp)",
+  "author": "ai.bnbgenius",
+  "publishedAt": "2026-10-21T18:54:41.353Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Ask your AI about your Airbnb and VRBO listings, bookings, guest messages and reviews. Read-only.",
+  "raw": {
+    "name": "ai.bnbgenius/mcp",
+    "version": "1.0.0",
+    "repository": "https://github.com/wildcard-llc/bnbgenius-mcp",
+    "websiteUrl": "https://bnbgenius.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-21T18:54:41.353667Z"
+  },
+  "collecteLe": "2026-10-22T07:00:05.888Z",
+  "statut": "nouveau"
+}

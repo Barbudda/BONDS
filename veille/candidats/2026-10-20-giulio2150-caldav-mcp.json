@@ -1,0 +1,28 @@
+{
+  "id": "cf50aebecb950cf58e5c282fe312728f3aaefee7",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/giulio2150/caldav-mcp",
+  "title": "giulio2150/caldav-mcp",
+  "author": "giulio2150",
+  "publishedAt": "2026-10-20T09:06:04.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "🗓️ A CalDAV Model Context Protocol (MCP) server to expose calendar operations as tools for AI assistants.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "caldav",
+      "mcp",
+      "mcp-server",
+      "typescript"
+    ],
+    "language": "TypeScript",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-10-20T09:07:04Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-20T09:07:57.978Z",
+  "statut": "nouveau"
+}

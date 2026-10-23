@@ -1,0 +1,34 @@
+{
+  "id": "1ccbacd5d82e23d9379a12ea049d4a797a8cfbd2",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/Gwakko/agent-in-browser",
+  "title": "Gwakko/agent-in-browser",
+  "author": "Gwakko",
+  "publishedAt": "2026-10-21T03:46:02.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "A real browser for any AI agent, model or test runner — MCP server + CLI + scenario runner in one Go binary. Chrome/Edge/Brave via CDP, Firefox via WebDriver BiDi.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "browser-automation",
+      "cdp",
+      "claude-code",
+      "e2e-testing",
+      "golang",
+      "llm-tools",
+      "mcp",
+      "mcp-server",
+      "webdriver-bidi"
+    ],
+    "language": "Go",
+    "license": "MIT",
+    "pushed_at": "2026-10-21T04:40:07Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-21T08:19:14.864Z",
+  "statut": "nouveau"
+}

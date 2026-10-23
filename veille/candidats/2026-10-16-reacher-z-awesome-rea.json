@@ -1,0 +1,36 @@
+{
+  "id": "5757e0eb39001ad6c28b7eabbc598845db05d986",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/reacher-z/Awesome-REA",
+  "title": "reacher-z/Awesome-REA",
+  "author": "reacher-z",
+  "publishedAt": "2026-10-16T00:42:04.000Z",
+  "stars": 3,
+  "score": 2,
+  "description": "A collection of reverse-engineering projects, tools, case studies and references for websites, games, apps, binaries and firmware.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "android-reverse-engineering",
+      "awesome-list",
+      "binary-analysis",
+      "firmware-analysis",
+      "game-reversing",
+      "ghidra",
+      "javascript-deobfuscation",
+      "mcp",
+      "rea",
+      "reverse-engineering"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-16T08:04:35Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-16T08:10:48.711Z",
+  "statut": "nouveau"
+}

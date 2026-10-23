@@ -1,0 +1,26 @@
+{
+  "id": "aa41e5f7f0411d181456340f237d40f91a91e95e",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://galatic.ai/mcp",
+  "title": "Galatic.ai (ai.galatic/galatic)",
+  "author": "ai.galatic",
+  "publishedAt": "2026-10-20T23:32:31.669Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Create AI video, images, music and voice from your assistant, on your Galatic.ai plan.",
+  "raw": {
+    "name": "ai.galatic/galatic",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://galatic.ai/mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-20T23:32:31.669907Z"
+  },
+  "collecteLe": "2026-10-21T08:19:14.864Z",
+  "statut": "nouveau"
+}

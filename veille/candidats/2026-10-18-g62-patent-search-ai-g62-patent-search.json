@@ -1,0 +1,26 @@
+{
+  "id": "9cdef6bb46cc60101688b40b9e11169ae10c4aee",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://g62.ai/developers",
+  "title": "G62 Patent Search (ai.g62/patent-search)",
+  "author": "ai.g62",
+  "publishedAt": "2026-10-17T21:02:39.217Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Public patent search with ranked candidates, source links and coverage context. Developer beta.",
+  "raw": {
+    "name": "ai.g62/patent-search",
+    "version": "0.1.0",
+    "repository": null,
+    "websiteUrl": "https://g62.ai/developers",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-17T21:02:39.217512Z"
+  },
+  "collecteLe": "2026-10-18T09:22:03.943Z",
+  "statut": "nouveau"
+}

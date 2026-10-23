@@ -1,0 +1,32 @@
+{
+  "id": "8bb02e9ca1d961220568a3d554634276e9b0c7b8",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/raxtor/agent-skills",
+  "title": "raxtor/agent-skills",
+  "author": "raxtor",
+  "publishedAt": "2026-10-22T00:19:46.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent skills I maintain — ytnote turns a YouTube URL into a cached, timestamped transcript plus a note with clickable highlights.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "codex",
+      "opencode",
+      "skills",
+      "summarization",
+      "transcript",
+      "youtube"
+    ],
+    "language": "JavaScript",
+    "license": null,
+    "pushed_at": "2026-10-22T06:25:37Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-22T07:00:05.888Z",
+  "statut": "nouveau"
+}

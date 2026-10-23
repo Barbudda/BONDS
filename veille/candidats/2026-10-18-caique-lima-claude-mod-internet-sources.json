@@ -1,0 +1,31 @@
+{
+  "id": "f33baac2e82d4c87f57205086ce2cd9fcf2ade2b",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/caique-lima/claude-mod-internet-sources",
+  "title": "caique-lima/claude-mod-internet-sources",
+  "author": "caique-lima",
+  "publishedAt": "2026-10-17T16:29:53.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "A Claude mod that allow you to list all the Internet sources used during a session",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "claude",
+      "claude-code",
+      "claude-code-mod",
+      "claude-code-mods",
+      "claude-code-plugin",
+      "claude-desktop",
+      "claude-plugin"
+    ],
+    "language": "TypeScript",
+    "license": null,
+    "pushed_at": "2026-10-17T16:57:57Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-18T09:22:03.943Z",
+  "statut": "nouveau"
+}

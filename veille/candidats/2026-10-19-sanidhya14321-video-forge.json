@@ -1,0 +1,31 @@
+{
+  "id": "ca6c5065675043bff6f854aa36049c409d519da5",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Sanidhya14321/video-forge",
+  "title": "Sanidhya14321/video-forge",
+  "author": "Sanidhya14321",
+  "publishedAt": "2026-10-19T07:19:59.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Editable video production skills for Claude and Codex, with abstract motion reels and a local Remotion/FFmpeg runner",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "codex",
+      "ffmpeg",
+      "motion-design",
+      "reels",
+      "remotion"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-19T07:45:45Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-19T08:11:33.608Z",
+  "statut": "nouveau"
+}

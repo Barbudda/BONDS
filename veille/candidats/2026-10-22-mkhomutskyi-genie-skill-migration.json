@@ -1,0 +1,29 @@
+{
+  "id": "7aa5133946eabd0b0310d1bc4c57d57bd49da820",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/mkhomutskyi/genie-skill-migration",
+  "title": "mkhomutskyi/genie-skill-migration",
+  "author": "mkhomutskyi",
+  "publishedAt": "2026-10-22T05:42:55.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Public agent skill migrations and five practical skills for Databricks Genie One and Genie Code.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "databricks",
+      "genie",
+      "genie-code",
+      "sql"
+    ],
+    "language": "Python",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-10-22T05:43:35Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-22T07:00:05.888Z",
+  "statut": "nouveau"
+}

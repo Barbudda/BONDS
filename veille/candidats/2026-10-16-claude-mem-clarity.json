@@ -1,0 +1,29 @@
+{
+  "id": "b37043d9cb79f86247adc30dd13336aced077ac2",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Claude-Mem/clarity",
+  "title": "Claude-Mem/clarity",
+  "author": "Claude-Mem",
+  "publishedAt": "2026-10-16T05:53:26.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "When a conversation with a coding agent goes sideways: stop, restate, and ask \"Is this it? Yes, no, or modify?\" A universal skill plus a Claude Code plugin.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-mem",
+      "prompt-engineering"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-16T07:03:01Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-16T08:10:48.711Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "83b7b2c2a506d9153a7eabcc154a243dde7cce32",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/azakmo/collab-skill",
+  "title": "azakmo/collab-skill",
+  "author": "azakmo",
+  "publishedAt": "2026-10-20T08:27:59.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Claude Code skill: CC plans, writes specs & tests, and reviews; Gemini/Codex executors do the coding with auto-verify, rework and escalation — saves CC quota. Windows/PowerShell · English/中文",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "acceptance-testing",
+      "agent-orchestration",
+      "ai-agents",
+      "ai-coding",
+      "claude-code",
+      "claude-skills",
+      "code-review",
+      "codex",
+      "codex-cli",
+      "developer-tools",
+      "gemini",
+      "llm-orchestration",
+      "multi-agent",
+      "powershell",
+      "token-usage",
+      "windows"
+    ],
+    "language": "PowerShell",
+    "license": "MIT",
+    "pushed_at": "2026-10-20T08:56:49Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-20T09:07:57.978Z",
+  "statut": "nouveau"
+}

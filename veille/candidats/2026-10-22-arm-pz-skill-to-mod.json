@@ -1,0 +1,30 @@
+{
+  "id": "2b1486917db66a3fe07ad73ce1bb9d2b286167e6",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/arm-pz/skill-to-mod",
+  "title": "arm-pz/skill-to-mod",
+  "author": "arm-pz",
+  "publishedAt": "2026-10-22T01:48:00.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent skill that checks whether a skill should become a Claude Code mod, then builds the plugin: your skill stays unchanged, a thin trigger such as run before git push is added, and the result is validated, tested and listed with what it can touch. Says no when a skill should stay a skill.",
+  "raw": {
+    "topic": "claude-code-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "claude-code-hooks",
+      "claude-code-mods",
+      "claude-code-plugins",
+      "claude-code-skills"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-22T03:06:38Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-22T07:00:05.888Z",
+  "statut": "nouveau"
+}

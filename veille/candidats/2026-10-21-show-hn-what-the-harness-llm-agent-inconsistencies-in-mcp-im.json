@@ -1,0 +1,21 @@
+{
+  "id": "5f0d524f64dc0766b7a38852aca9292d24e8d1ce",
+  "source": "hn",
+  "kind": "inconnu",
+  "url": "https://what-the-harness.polytomic.com/",
+  "title": "Show HN: What the Harness? LLM agent inconsistencies in MCP implementation",
+  "author": "gms",
+  "publishedAt": "2026-10-20T18:40:52.000Z",
+  "stars": 1,
+  "score": 3,
+  "description": "Hi HN, We (Polytomic) noticed that LLM agents (Claude, Codex, Grok, Amp, etc) are inconsistent in their MCP implementations. We made tables inspired by the browser-compatibility tables of yore that list the differences. Hope you find this as useful as we did!",
+  "raw": {
+    "objectID": "50170765",
+    "hnUrl": "https://news.ycombinator.com/item?id=50170765",
+    "points": 1,
+    "num_comments": 0,
+    "query": "claude code"
+  },
+  "collecteLe": "2026-10-21T08:19:14.864Z",
+  "statut": "nouveau"
+}

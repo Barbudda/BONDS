@@ -1,0 +1,26 @@
+{
+  "id": "ccd0ea4a1c02fe77cf215f52acc8505b7fff1b16",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://docs.beliefstate.ai/guides/mcp-server",
+  "title": "BeliefState (ai.beliefstate/investor-research)",
+  "author": "ai.beliefstate",
+  "publishedAt": "2026-10-17T17:42:00.737Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Stock research, investor theses, dated evidence, catalysts, risks and belief changes.",
+  "raw": {
+    "name": "ai.beliefstate/investor-research",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://docs.beliefstate.ai/guides/mcp-server",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-17T17:42:00.737838Z"
+  },
+  "collecteLe": "2026-10-18T09:22:03.943Z",
+  "statut": "nouveau"
+}

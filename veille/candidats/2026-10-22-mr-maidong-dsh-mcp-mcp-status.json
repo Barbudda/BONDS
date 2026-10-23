@@ -1,0 +1,31 @@
+{
+  "id": "779868765a6c62cefedec72d10a0bc16fdc4bc5a",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/Mr-Maidong/dsh-mcp-mcp-status",
+  "title": "Mr-Maidong/dsh-mcp-mcp-status",
+  "author": "Mr-Maidong",
+  "publishedAt": "2026-10-22T01:43:05.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "MCP server inventory for the DSH Web Settings dialog: status, transport, target, tools, and enable/disable for every configured MCP server",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "cordis-plugin",
+      "deepseek-harness",
+      "dsh",
+      "dsh-plugin",
+      "mcp",
+      "mcp-server",
+      "plugin"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-22T01:43:10Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-22T07:00:05.888Z",
+  "statut": "nouveau"
+}

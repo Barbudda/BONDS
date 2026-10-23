@@ -1,0 +1,30 @@
+{
+  "id": "062faeced56f5059cb220ed5f2bbd4444c0bcf90",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/CatsMansion/pet-asset-pipeline",
+  "title": "CatsMansion/pet-asset-pipeline",
+  "author": "CatsMansion",
+  "publishedAt": "2026-10-18T00:53:59.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "猫猫公寓 / 露娜桌宠的素材派单、回传裁决、装机全流程。当任务涉及「派单让执行端出图/出视频」「判定执行端回传是否合格」「把视频加工成装机帧装进引擎」「打包 exe」时使用。内置派单自检清单（含首帧锐度红线）、裁决纪律（不许重跑数据）、装机流水线与验收基线。",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "automation",
+      "claude-skills",
+      "game-assets",
+      "pipeline"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-10-18T07:31:57Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-18T09:22:03.943Z",
+  "statut": "nouveau"
+}

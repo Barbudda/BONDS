@@ -1,0 +1,32 @@
+{
+  "id": "cd39b67d582f8300b98d268f67d6f700a13bcd52",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/esundberg8663/obsidian-sync-vault-ce",
+  "title": "esundberg8663/obsidian-sync-vault-ce",
+  "author": "esundberg8663",
+  "publishedAt": "2026-10-18T09:21:53.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "A cloud-first Obsidian vault: zero-space VFS keeps files in your cloud drive, local storage near zero, and 4K video streams on demand. Encrypted multi-device sync for Baidu/Aliyun/Quark/WebDAV/S3, with MCP for AI agents and P2P collaboration.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "baidunetdisk",
+      "livesync",
+      "mcp-server",
+      "obsidian",
+      "onedrive",
+      "sync-vault",
+      "syncvault-cli",
+      "video-notes"
+    ],
+    "language": "TypeScript",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-10-18T09:22:03Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-18T09:22:03.943Z",
+  "statut": "nouveau"
+}

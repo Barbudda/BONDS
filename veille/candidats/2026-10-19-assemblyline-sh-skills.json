@@ -1,0 +1,32 @@
+{
+  "id": "6372e994f75c9fdb9cde0c0b8c8db0267fee4df8",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/assemblyline-sh/skills",
+  "title": "assemblyline-sh/skills",
+  "author": "assemblyline-sh",
+  "publishedAt": "2026-10-19T05:40:50.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Skills for Claude Code that design, build, debug and migrate Assembly Line factories.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "assemblyline",
+      "automation",
+      "claude-code",
+      "claude-code-plugin",
+      "skills",
+      "workflow-automation"
+    ],
+    "language": "Shell",
+    "license": "MIT",
+    "pushed_at": "2026-10-19T07:58:11Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-19T08:11:33.608Z",
+  "statut": "nouveau"
+}

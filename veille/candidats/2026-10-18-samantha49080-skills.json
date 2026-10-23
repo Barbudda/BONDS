@@ -1,0 +1,33 @@
+{
+  "id": "b9639ad85e164717c7ce54d577ff1a9f1f6b2402",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/samantha49080/skills",
+  "title": "samantha49080/skills",
+  "author": "samantha49080",
+  "publishedAt": "2026-10-18T07:00:58.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "AAHL's Agent Skills. 汇集了多种实用的智能体技能，涵盖Home Assistant智能家居控制、微软Edge TTS和智谱GLM-TTS文本转语音、DuckDuckGo搜索、DeepWiki文档检索、加密货币行情、天气预报、Lark/飞书、影视搜索、商品比价等功能",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "claude-skills",
+      "feishu",
+      "home-assistant",
+      "lark",
+      "llm",
+      "mcp",
+      "skills"
+    ],
+    "language": "Python",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-10-18T07:04:02Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-18T09:22:03.943Z",
+  "statut": "nouveau"
+}

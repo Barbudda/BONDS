@@ -1,0 +1,31 @@
+{
+  "id": "443e9aab7883fee73564d9a3fd47ce76ca7354d2",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/wavmson316/rhino-mcp-surface-skill",
+  "title": "wavmson316/rhino-mcp-surface-skill",
+  "author": "wavmson316",
+  "publishedAt": "2026-10-19T06:55:40.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Rhino 8 + McNeel Rhino MCP Platform skills for editable NURBS modeling, patch layout and complex surfacing. 中文/English，含具体施工剧本与验证脚本。",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agent",
+      "mcp",
+      "nurbs",
+      "rhino",
+      "rhinoceros",
+      "surface-modeling"
+    ],
+    "language": "Python",
+    "license": null,
+    "pushed_at": "2026-10-19T07:55:57Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-19T08:11:33.608Z",
+  "statut": "nouveau"
+}

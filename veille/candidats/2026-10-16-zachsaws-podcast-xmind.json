@@ -1,0 +1,35 @@
+{
+  "id": "a38e1821cc201e0b1c49679a6c5c93023682b304",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/zachsaws/podcast-xmind",
+  "title": "zachsaws/podcast-xmind",
+  "author": "zachsaws",
+  "publishedAt": "2026-10-16T03:56:43.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Turn podcasts into layered reading. Keep the reasoning, caveats and source evidence. Agent Skill for Codex and compatible hosts. 播客导图",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "claude-code",
+      "claude-skills",
+      "codex",
+      "knowledge-management",
+      "podcast",
+      "podcast-summary",
+      "python",
+      "reading",
+      "transcripts"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-16T05:25:54Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-16T08:10:48.711Z",
+  "statut": "nouveau"
+}

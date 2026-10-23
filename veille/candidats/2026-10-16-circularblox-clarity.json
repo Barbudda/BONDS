@@ -1,0 +1,35 @@
+{
+  "id": "4a77faa4bb489fbde42ff46ffe7a33e36681100f",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/CircularBlox/Clarity",
+  "title": "CircularBlox/Clarity",
+  "author": "CircularBlox",
+  "publishedAt": "2026-10-16T00:03:19.000Z",
+  "stars": 1,
+  "score": 4,
+  "description": "A clearer Claude Code terminal: boxed and organized you/claude conversations, colour-coded clickable tool rows, a live status band with a timer and task info, a session panel, copy buttons, cards, alerts, readable palettes, and overall transforms Claude Code.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "claude",
+      "claude-ai",
+      "claude-code-cli",
+      "claude-code-hooks",
+      "claude-code-marketplace",
+      "claude-code-mods",
+      "claude-code-plugins",
+      "claude-code-skill",
+      "claude-code-skills",
+      "claude-plugin",
+      "claude-skills"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-16T05:18:57Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-16T08:10:48.711Z",
+  "statut": "nouveau"
+}

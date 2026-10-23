@@ -1,0 +1,32 @@
+{
+  "id": "255b8eac2d3715d5ffc9e0396aa44b8e150116fd",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/WEBGRS/mcp-lazy",
+  "title": "WEBGRS/mcp-lazy",
+  "author": "WEBGRS",
+  "publishedAt": "2026-10-21T07:26:07.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Lazy stdio proxy for the MCP servers in Claude Code and Codex: answers the handshake from cache, starts the real server on the first tool call, stops it again once idle",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "claude-code",
+      "codex",
+      "lazy-loading",
+      "mcp",
+      "mcp-proxy",
+      "model-context-protocol",
+      "python",
+      "windows"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-21T07:52:26Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-21T08:19:14.864Z",
+  "statut": "nouveau"
+}

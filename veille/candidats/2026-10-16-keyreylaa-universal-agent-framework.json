@@ -1,0 +1,33 @@
+{
+  "id": "761c8acc60fe2c1e3393d04a737beff14181031d",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/keyreylaa/universal-agent-framework",
+  "title": "keyreylaa/universal-agent-framework",
+  "author": "keyreylaa",
+  "publishedAt": "2026-10-16T07:33:17.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Shared skills, commands, safety checks, and project memory for Claude Code, Codex CLI, OpenCode, and Oh My Pi.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "claude-code",
+      "cli",
+      "codex-cli",
+      "developer-tools",
+      "oh-my-pi",
+      "opencode",
+      "skills"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-16T08:12:28Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-16T08:10:48.711Z",
+  "statut": "nouveau"
+}

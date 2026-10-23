@@ -1,0 +1,30 @@
+{
+  "id": "89235fa0f29497cbfb8fc4fc1c7ffb75e2e6b3ff",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/MankhongGarden/claude-code-windows-least-privilege-agent",
+  "title": "MankhongGarden/claude-code-windows-least-privilege-agent",
+  "author": "MankhongGarden",
+  "publishedAt": "2026-10-22T05:43:23.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Running unattended Claude Code jobs on a shared Windows VPS with least privilege: per-job Windows users, Deny ACLs, an allowlist PreToolUse hook and password-logon scheduled tasks.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "ai-agent-security",
+      "claude-code",
+      "least-privilege",
+      "prompt-injection",
+      "task-scheduler",
+      "windows-server"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-10-22T05:43:29Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-22T07:00:05.888Z",
+  "statut": "nouveau"
+}

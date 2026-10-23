@@ -1,0 +1,30 @@
+{
+  "id": "017a38cc59a5c749f69248774484b1295985eca0",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/linkxzhou/code-refactor",
+  "title": "linkxzhou/code-refactor",
+  "author": "linkxzhou",
+  "publishedAt": "2026-10-18T07:44:37.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Agent skill to refactor, rewrite, or port code to another language while proving behavior is preserved.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "claude-code-skill",
+      "claude-skills",
+      "code-migration",
+      "refactoring"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-18T08:04:15Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-18T09:22:03.943Z",
+  "statut": "nouveau"
+}

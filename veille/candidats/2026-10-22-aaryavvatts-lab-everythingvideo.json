@@ -1,0 +1,31 @@
+{
+  "id": "2664635ee4cfcd735dc3a461f18120c788f10188",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/aaryavvatts-lab/everythingvideo",
+  "title": "aaryavvatts-lab/everythingvideo",
+  "author": "aaryavvatts-lab",
+  "publishedAt": "2026-10-22T00:22:16.000Z",
+  "stars": 1,
+  "score": 5,
+  "description": "One-command video studio skill for Claude Code: brief, hooks, script, voice, build, three check rounds, delivery. Routes ~80 video skills.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "claude-skills",
+      "ffmpeg",
+      "hyperframes",
+      "remotion",
+      "video"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-22T00:22:21Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-22T07:00:05.888Z",
+  "statut": "nouveau"
+}

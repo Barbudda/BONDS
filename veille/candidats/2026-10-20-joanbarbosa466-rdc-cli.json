@@ -1,0 +1,37 @@
+{
+  "id": "23f2247b63da59e9fa591aa040c85c471aecbecf",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/joanbarbosa466/rdc-cli",
+  "title": "joanbarbosa466/rdc-cli",
+  "author": "joanbarbosa466",
+  "publishedAt": "2026-10-20T08:59:14.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Scriptable CLI for RenderDoc captures — built for terminal workflows, CI pipelines, and AI agents",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "arm",
+      "claude-skills",
+      "cli",
+      "frame-analysis",
+      "gpu-capture",
+      "graphics-debugging",
+      "linux",
+      "opengl",
+      "python",
+      "renderdoc",
+      "renderdoc-api",
+      "shader-debugging",
+      "vulkan"
+    ],
+    "language": "Python",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-10-20T08:59:27Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-20T09:07:57.978Z",
+  "statut": "nouveau"
+}

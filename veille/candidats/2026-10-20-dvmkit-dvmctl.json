@@ -1,0 +1,35 @@
+{
+  "id": "427bb993439603a163b5c1692489e66a6ac7e4dd",
+  "source": "npm",
+  "kind": "skill",
+  "url": "https://www.npmjs.com/package/@dvmkit/dvmctl",
+  "title": "@dvmkit/dvmctl",
+  "author": "GitHub Actions",
+  "publishedAt": "2026-10-19T21:37:05.091Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Build and deploy Digital Vending Machines: pay-per-use HTTPS services that AI agents can find, pay, and call with no account or API key",
+  "raw": {
+    "version": "0.11.0",
+    "repository": "https://github.com/dvmkit/dvmctl",
+    "homepage": "https://dvmkit.com/docs/cli-dvmctl",
+    "license": "Apache-2.0",
+    "keywords": [
+      "dvm",
+      "digital-vending-machine",
+      "dvmkit",
+      "cli",
+      "ai-agents",
+      "agent-skill",
+      "agent-payments",
+      "pay-per-use",
+      "x402",
+      "cashu",
+      "lightning"
+    ],
+    "downloadsWeekly": 431,
+    "keyword": "agent-skill"
+  },
+  "collecteLe": "2026-10-20T09:07:57.978Z",
+  "statut": "nouveau"
+}

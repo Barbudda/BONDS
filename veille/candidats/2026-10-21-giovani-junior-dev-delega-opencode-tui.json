@@ -1,0 +1,32 @@
+{
+  "id": "6cc2fa03ee58a7bd1e1a64343ca9dc05a6247d84",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/giovani-junior-dev/delega-opencode-tui",
+  "title": "giovani-junior-dev/delega-opencode-tui",
+  "author": "giovani-junior-dev",
+  "publishedAt": "2026-10-21T04:09:19.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Skill/plugin do Claude Code: o Claude é o dev sênior e o OpenCode é o dev. Abre a TUI do OpenCode já numa sessão com nome, delega o ticket, lê o relatório, grava a rubrica de entrega e revisa até aprovar.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "ai-agents",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-skills",
+      "code-review",
+      "developer-tools",
+      "opencode",
+      "tdd"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-21T04:09:26Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-21T08:19:14.864Z",
+  "statut": "nouveau"
+}

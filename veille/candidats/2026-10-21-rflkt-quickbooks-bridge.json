@@ -1,0 +1,31 @@
+{
+  "id": "71ff1e783ee43743d130714f8aa89ac5c9a9e9ac",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/rflkt/quickbooks-bridge",
+  "title": "rflkt/quickbooks-bridge",
+  "author": "rflkt",
+  "publishedAt": "2026-10-21T07:15:43.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "QuickBooks Online MCP server with a draft-then-approve rule, and a QuickBooks Desktop Web Connector (qbXML) endpoint, in Go",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "golang",
+      "mcp",
+      "mcp-server",
+      "qbxml",
+      "quickbooks",
+      "quickbooks-desktop",
+      "quickbooks-online"
+    ],
+    "language": "Go",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-10-21T07:15:48Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-21T08:19:14.864Z",
+  "statut": "nouveau"
+}

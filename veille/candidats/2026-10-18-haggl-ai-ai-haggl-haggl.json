@@ -1,0 +1,26 @@
+{
+  "id": "d5aaae11f41b2a35bb37c5aeaaf57bdc61f46492",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://www.haggl.ai/protocol",
+  "title": "haggl.ai (ai.haggl/haggl)",
+  "author": "ai.haggl",
+  "publishedAt": "2026-10-16T12:21:01.505Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Ask a merchant's haggl.ai sales agent for a personalized offer, then hand it to checkout.",
+  "raw": {
+    "name": "ai.haggl/haggl",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://www.haggl.ai/protocol",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-16T12:21:01.505329Z"
+  },
+  "collecteLe": "2026-10-18T09:22:03.943Z",
+  "statut": "nouveau"
+}

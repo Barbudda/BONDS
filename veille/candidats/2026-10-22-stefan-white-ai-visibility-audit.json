@@ -1,0 +1,30 @@
+{
+  "id": "8dec98254c917ec3e5f18f05a1e061d20e361a78",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/stefan-white/ai-visibility-audit",
+  "title": "stefan-white/ai-visibility-audit",
+  "author": "stefan-white",
+  "publishedAt": "2026-10-22T06:06:55.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Agent skill to audit whether a brand is mentioned or cited in AI answers (ChatGPT, Gemini, Google AI Mode, Perplexity) plus Google rankings and competitors.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-seo",
+      "codex",
+      "generative-engine-optimization",
+      "llm",
+      "mcp"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-22T06:43:49Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-22T07:00:05.888Z",
+  "statut": "nouveau"
+}

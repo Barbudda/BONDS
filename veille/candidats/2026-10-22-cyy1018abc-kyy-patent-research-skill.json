@@ -1,0 +1,30 @@
+{
+  "id": "f617f8748ae546601b2eb58551bcf90d793465ff",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/cyy1018abc-kyy/patent-research-skill",
+  "title": "cyy1018abc-kyy/patent-research-skill",
+  "author": "cyy1018abc-kyy",
+  "publishedAt": "2026-10-22T06:00:56.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent Skill: patent prior-art search, evidence chain & acceptance gates (Claude Code / Codex)",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "codex",
+      "patent",
+      "patent-search",
+      "prior-art"
+    ],
+    "language": "Python",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-10-22T06:22:52Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-22T07:00:05.888Z",
+  "statut": "nouveau"
+}

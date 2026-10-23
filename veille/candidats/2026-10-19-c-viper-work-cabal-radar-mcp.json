@@ -1,0 +1,39 @@
+{
+  "id": "a4ab26468830eb9d08c1922f750193685193c9e7",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/c-viper-work/cabal-radar-mcp",
+  "title": "c-viper-work/cabal-radar-mcp",
+  "author": "c-viper-work",
+  "publishedAt": "2026-10-19T05:30:50.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Zero-dependency Solana & Base token risk intelligence, Block-0 bundler detector, mother-wallet sybil cluster scanner & MCP Server + CLI",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "base",
+      "bundler",
+      "claude-desktop",
+      "cursor",
+      "defi",
+      "honeypot",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "rugcheck",
+      "solana",
+      "solana-mcp",
+      "sybil-detection",
+      "token-2022",
+      "web3-security"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-19T06:48:55Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-19T08:11:33.608Z",
+  "statut": "nouveau"
+}

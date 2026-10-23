@@ -1,0 +1,35 @@
+{
+  "id": "64bbc525433319fbf92acbc043d20dbd3e2eccff",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/alphaparkinc/genpark-safe-eval-expression-ast-sandbox-skill",
+  "title": "alphaparkinc/genpark-safe-eval-expression-ast-sandbox-skill",
+  "author": "alphaparkinc",
+  "publishedAt": "2026-10-21T07:18:38.000Z",
+  "stars": 7,
+  "score": 4,
+  "description": "Zero-dependency AST safe mathematical and boolean expression evaluator and validator preventing arbitrary code execution",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ast-evaluator",
+      "automation",
+      "code-safety",
+      "expression-validator",
+      "formula-engine",
+      "mcp",
+      "parser",
+      "python-standard-library",
+      "safe-math-sandbox",
+      "security-sandbox"
+    ],
+    "language": "Python",
+    "license": null,
+    "pushed_at": "2026-10-21T07:19:11Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-21T08:19:14.864Z",
+  "statut": "nouveau"
+}

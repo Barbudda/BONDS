@@ -1,0 +1,31 @@
+{
+  "id": "8189cca75a912d46cfbcc6660b15c135db705664",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/fangdididi/relay-baton",
+  "title": "fangdididi/relay-baton",
+  "author": "fangdididi",
+  "publishedAt": "2026-10-22T00:16:23.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent skill for handing off coding work between AI agents, sessions and people: evidence-tagged baton card, repo drift check, read-back, crash rescue and a durable ledger. EN + 中文",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "claude-code",
+      "claude-skills",
+      "codex",
+      "cursor",
+      "handoff"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-22T00:16:28Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-22T07:00:05.888Z",
+  "statut": "nouveau"
+}

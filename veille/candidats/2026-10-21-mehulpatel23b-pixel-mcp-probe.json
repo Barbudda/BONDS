@@ -1,0 +1,36 @@
+{
+  "id": "0ce5b9ad295d00bdb79f81b9157f820457bd40b4",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/mehulpatel23b-pixel/mcp-probe",
+  "title": "mehulpatel23b-pixel/mcp-probe",
+  "author": "mehulpatel23b-pixel",
+  "publishedAt": "2026-10-21T03:35:08.000Z",
+  "stars": 1,
+  "score": 3,
+  "description": "Probe any MCP (Model Context Protocol) stdio server in one command — handshake check, full tool listing, and a safe smoke-call per tool with CI-friendly exit codes. Pure Python stdlib, zero dependencies.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "ci",
+      "cli",
+      "devtools",
+      "llm",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "python",
+      "smoke-test",
+      "testing",
+      "zero-dependency"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-21T03:35:23Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-21T08:19:14.864Z",
+  "statut": "nouveau"
+}

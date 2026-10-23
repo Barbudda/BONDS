@@ -1,0 +1,28 @@
+{
+  "id": "06062245f49391c5fa84645966d324cf87aca531",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/seanebones-lang/rosetta-pilot-skill",
+  "title": "seanebones-lang/rosetta-pilot-skill",
+  "author": "seanebones-lang",
+  "publishedAt": "2026-10-19T05:57:50.000Z",
+  "stars": 1,
+  "score": 4,
+  "description": "Inspect, verify and reproduce Project Rosetta’s public no-key research pilot with any compatible agent.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "reproducibility",
+      "research"
+    ],
+    "language": "Python",
+    "license": "MIT-0",
+    "pushed_at": "2026-10-19T06:32:38Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-19T08:11:33.608Z",
+  "statut": "nouveau"
+}

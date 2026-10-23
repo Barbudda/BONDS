@@ -1,0 +1,29 @@
+{
+  "id": "90b657b41378034535b456ef2ccfda22ae38a064",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/MankhongGarden/mcp-fast-launch",
+  "title": "MankhongGarden/mcp-fast-launch",
+  "author": "MankhongGarden",
+  "publishedAt": "2026-10-22T05:50:18.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Start npm-based MCP servers in about a second instead of npx -y <pkg>@latest, with background auto-updates.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "claude-code",
+      "mcp",
+      "model-context-protocol",
+      "nodejs",
+      "npm"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-22T05:50:25Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-22T07:00:05.888Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "9134e851abfad3f0988d94ea246450cf2c66aa11",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/mikelovatt/pipefire-cli",
+  "title": "mikelovatt/pipefire-cli",
+  "author": "mikelovatt",
+  "publishedAt": "2026-10-22T04:21:15.000Z",
+  "stars": 0,
+  "score": 1,
+  "description": "Free email deliverability checks from the terminal: SPF, DKIM, DMARC, blacklists, headers, subject lines. npx pipefire",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "cli",
+      "cold-email",
+      "dkim",
+      "dmarc",
+      "email",
+      "email-deliverability",
+      "gemini-cli-extension",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "npx",
+      "spf"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-22T05:42:06Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-22T07:00:05.888Z",
+  "statut": "nouveau"
+}

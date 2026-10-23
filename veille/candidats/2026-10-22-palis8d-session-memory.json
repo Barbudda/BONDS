@@ -1,0 +1,34 @@
+{
+  "id": "629010fee05402c28945ff05648580805cc1ea77",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Palis8d/session-memory",
+  "title": "Palis8d/session-memory",
+  "author": "Palis8d",
+  "publishedAt": "2026-10-22T06:14:22.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Claude Code and Codex start each new session without your earlier ones. smem gives both one shared memory of every past session (what you asked, what they answered, which files changed, when) and a skill to search it, so they look things up instead of asking you. Runs on your computer, and keeps sessions past Claude Code's 30-day deletion.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-memory",
+      "claude-code",
+      "codex",
+      "coding-agents",
+      "full-text-search",
+      "local-first",
+      "privacy",
+      "session-history",
+      "sqlite"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-22T06:58:39Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-22T07:00:05.888Z",
+  "statut": "nouveau"
+}

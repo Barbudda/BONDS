@@ -1,0 +1,26 @@
+{
+  "id": "f52f77178aaebf536bdcd60d405a3ca8ce04a687",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://docs.amdahl.ai/mcp/connect-agent",
+  "title": "Amdahl (ai.amdahl/amdahl)",
+  "author": "ai.amdahl",
+  "publishedAt": "2026-10-16T13:39:52.924Z",
+  "stars": 0,
+  "score": -4,
+  "description": "Sales drafts in the sender's voice, and answers from your own customer calls, notes and CRM deals.",
+  "raw": {
+    "name": "ai.amdahl/amdahl",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://docs.amdahl.ai/mcp/connect-agent",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-16T13:39:52.924283Z"
+  },
+  "collecteLe": "2026-10-18T09:22:03.943Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "1aff3775632058d76c70a71d283b97fe97a4df67",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/davethedev3/idle-dedupe",
+  "title": "davethedev3/idle-dedupe",
+  "author": "davethedev3",
+  "publishedAt": "2026-10-18T01:16:46.000Z",
+  "stars": 1,
+  "score": 4,
+  "description": "Shortens a subagent's idle_notification when that agent already delivered its report by SendMessage or an earlier idle result.",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "claude",
+      "claude-code",
+      "claude-code-marketplace",
+      "claude-code-mod",
+      "claude-code-mods",
+      "claude-code-plugin",
+      "claude-code-plugins",
+      "claude-plugin",
+      "subagent-orchestration",
+      "subagents-parallelization"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-18T02:20:40Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-18T09:22:03.943Z",
+  "statut": "nouveau"
+}

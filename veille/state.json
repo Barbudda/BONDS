@@ -1,6 +1,6 @@
 {
   "atom-feeds": {
-    "lastRun": "2026-10-15T07:59:14.448Z"
+    "lastRun": "2026-10-22T07:00:05.888Z"
   },
   "awesome-diff": {
     "lists": {
@@ -19,7 +19,7 @@
         ]
       },
       "hesreallyhim/awesome-claude-code": {
-        "hash": "5a420dcce5b9d5a2218eb642d21ec6f43acc1683",
+        "hash": "4b64d7463c1564ad15f653b308631a804e02cf47",
         "links": [
           "anthropics/claude-code",
           "multica-ai/andrej-karpathy-skills",
@@ -257,7 +257,15 @@
           "plur-ai/plur",
           "tronghieu/agent-skills",
           "ZeKaiNie/universal-examprep-skill",
-          "alexex1993/mcu-skills"
+          "alexex1993/mcu-skills",
+          "haabe/mycelium",
+          "michael-denyer/pstack-claude",
+          "sergebulaev/linkedin-skills",
+          "huggingface/funes",
+          "muend/geoai-skills",
+          "i18next/i18next-cli",
+          "NahumLitvin/prismantis",
+          "rezored/cubicle-crew"
         ]
       },
       "ComposioHQ/awesome-claude-skills": {
@@ -303,7 +311,7 @@
         ]
       },
       "VoltAgent/awesome-agent-skills": {
-        "hash": "d8523877c92f16b080cbaba0ddc0206e4b315720",
+        "hash": "22194feb848eca86cb0892816c6c0d06d2421d11",
         "links": [
           "VoltAgent/voltagent",
           "user-attachments/assets",
@@ -574,11 +582,24 @@
           "allxsmith/bestax",
           "prisma/skills",
           "sujunmin/agy-ppt",
-          "gongdear/cline-pilot"
+          "gongdear/cline-pilot",
+          "nagameTW/formosa-humanizer",
+          "publora/skills",
+          "ollygarden/opentelemetry-agent-skills",
+          "szarkans/multi",
+          "oil-oil/oil-ui",
+          "OptimNow/cloud-finops-skills",
+          "bablobanov/hermes-telegram-checklist",
+          "hasuwini77/3d-logo-skill",
+          "moxno/privacyscrubber-mcp",
+          "AceDataCloud/Skills",
+          "yang0/handraw-style",
+          "assafkip/claudemy",
+          "yuwen-cool/yuwen-publish-precheck"
         ]
       },
       "punkpeye/awesome-mcp-servers": {
-        "hash": "881fa8809376f31191994a26c4595ce2fed5cb9d",
+        "hash": "3b38a75d70e741f8cf29d0592ec2f5a4d85e00ec",
         "links": [
           "punkpeye/awesome-mcp-clients",
           "punkpeye/awesome-remote-mcp-servers",
@@ -5091,20 +5112,142 @@
           "noor202401938-netizen/cyber-chef-mcp",
           "Trainzilla/tzilla-mcp",
           "cuqu-net/cuqu-skill",
-          "A1-x-Tech/mcp-google-tasks"
+          "A1-x-Tech/mcp-google-tasks",
+          "inth3shadows/terse",
+          "inamprotocol/inam-protocol",
+          "tbernabo/forbiz-mcp",
+          "JasmyLab-JANCTION/janction-render",
+          "dokaNc/illugen-mcp",
+          "ntworm/ableton-mcp-server",
+          "docsor1212/aesthete-agent",
+          "patrickchugh/terravision",
+          "PRIDA-TAKON/debim",
+          "openreadout/openreadout",
+          "DynamicsNinja/garminconnect-js",
+          "sachinbkale27/label-image-mcp",
+          "tylergibbs1/backwork-mcp",
+          "IGELHARINE/CDPM",
+          "maemreyo/zamery-browser",
+          "morfiade-app/morfiade-mcp",
+          "tech-lead-bunny/agenteyes-mcp",
+          "AIops-tools/Ceph-AIops",
+          "AIops-tools/Container-Host-AIops",
+          "AAR-Labs/snapdeploy-mcp",
+          "AIops-tools/MinIO-AIops",
+          "AIops-tools/Network-AIops",
+          "OptimNow/cloud-finops-skills",
+          "radumalica/infrastructure-mcp",
+          "HighlyLoadedEgo/ClefMCP",
+          "parasxos/postbag",
+          "Rohanxmalik/Tower",
+          "getremcp/remcp",
+          "adamVass/pylos-mcp",
+          "bartosz-kuc/honest-gmail-mcp",
+          "chatmaid/mcp",
+          "CommonNinja/sendraven-mcp-server",
+          "ictinnovations/ictfax-mcp",
+          "puffo-ai/huddo-mcp",
+          "penmadebykisss/amocrm-kommo-mcp",
+          "mambalabsdev/mcp-people-finder",
+          "AIops-tools/MySQL-AIops",
+          "ashishsinha1602/schemagate",
+          "jakubro/dbprint",
+          "skymanbp/CodeEraser",
+          "congzhou09/chrome-dev-mcp",
+          "dcadolph/slop-chop",
+          "maple-kit/maple",
+          "MykytaStel/repopilot",
+          "WatermelonBros/reado",
+          "allxsmith/bestax",
+          "coffeecoproject/layermap",
+          "EdelmarSchneider/permark",
+          "kranz-org/kranz",
+          "nickjlamb/groundwork",
+          "nrupala/codetopo",
+          "taylormatematica-beep/repoguard",
+          "wayknow/clearjson",
+          "yaniswav/TopicForge",
+          "nuncaeslupus/drawspec",
+          "magnusmalm/smolmux",
+          "emirmrkaljevic/usb-rea",
+          "A1-x-Tech/mcp-google-merchants",
+          "MoonEyes/google-ecommerce-mcp",
+          "bartosz-kuc/honest-gios-air-mcp",
+          "arjunprabhulal/superpdf",
+          "Synexiom-Labs/nodiom-mcp",
+          "LakeSky/agentsapi-sec-filings",
+          "BlueWaterCorp/RiskModels_API",
+          "swarm-agent-operator/swarm-x402-mcp",
+          "zapxlabs/veyra-mcp",
+          "beepboop2025/financial-evidence-skills",
+          "BSVKey/inference-mcp",
+          "bugiiiii11/rein",
+          "govcontractscout/govcontractscout-mcp",
+          "bartosz-kuc/honest-mbank-parser-mcp",
+          "bartosz-kuc/honest-nbp-mcp",
+          "roicai/agents-plugin",
+          "Tapetide-hq/nse-bse-indian-stock-market-data-mcp",
+          "theluckystrike/mcp-statement-of-account",
+          "SlothyAfk/finance-pulse-python",
+          "Brunovncs/texel-mcp",
+          "littlenew117/mibly-apple-health-mcp",
+          "ambermem/amber",
+          "geml-spec/geml",
+          "dexio-wiki/dexio",
+          "HiAi-gg/docsmint",
+          "Jidoseal/jidoseal-mcp",
+          "sunsatosolutions/Vulcanus",
+          "thyn-ai/telys-sdk",
+          "oschwald/maxminddb-mcp",
+          "clipugc/ClipUGC-CLI",
+          "mambalabsdev/mcp-email-waterfall-orchestrator",
+          "asinha07/spoor",
+          "domondi1/inferrail",
+          "equinoxaifinance-rgb/fluxproof-agent-card",
+          "VisualSentinel/mcp-server",
+          "avi-aggarwal14/dare-mcp-server",
+          "bartosz-kuc/honest-stat-gov-mcp",
+          "baseledgerip/realrun-mcp",
+          "darksider4all/leadgen-mcp",
+          "HasData/chatgpt-mcp",
+          "DasDigitaleMomentum/searxNcrawl",
+          "mambalabsdev/mcp-company-discovery-list-builder",
+          "mambalabsdev/mcp-creator-finder",
+          "TechMap/mcp.techmap.io",
+          "emektor/toolwrit",
+          "GautamTalksDev/mcp-pin",
+          "JeanExtreme002/PyMemoryEditor",
+          "nickjlamb/redacta",
+          "Paraphern/rugsnare",
+          "stefantsezarov/SaveSaveSaveSave",
+          "whatsinmycloud/aws-audit-scanner",
+          "mambalabsdev/mcp-tiktok-brand-presence-mapper",
+          "SocialAPIsHub/mcp-server",
+          "TwitterAPIs/twitterapis-mcp",
+          "dangamsoft/cafe-mcp",
+          "HasData/google-flights-mcp",
+          "HasData/google-flights-deals-mcp",
+          "openvancamp/openvan-camp-public-api",
+          "sadayamuthu/mergelock",
+          "A1-x-Tech/mcp-google-contacts",
+          "ajmessina/smarterdeck-mcp-connector",
+          "jtauschl/openproject-ce-mcp",
+          "OperatorNest/mcp-tools",
+          "gambadio/apple-productivity-mcp",
+          "vrijsinghani/Artifactsmith"
         ]
       }
     },
-    "lastRun": "2026-10-15T07:59:14.448Z"
+    "lastRun": "2026-10-22T07:00:05.888Z"
   },
   "github-search": {
-    "lastRun": "2026-10-15T07:59:14.448Z"
+    "lastRun": "2026-10-22T07:00:05.888Z"
   },
   "github-trending": {
-    "lastRun": "2026-10-15T07:59:14.448Z"
+    "lastRun": "2026-10-22T07:00:05.888Z"
   },
   "hn": {
-    "lastRun": "2026-10-15T07:59:14.448Z"
+    "lastRun": "2026-10-22T07:00:05.888Z"
   },
   "marketplaces": {
     "plugins": {
@@ -7711,17 +7854,17 @@
         "zyte-web-data"
       ]
     },
-    "lastRun": "2026-10-15T07:59:14.448Z"
+    "lastRun": "2026-10-22T07:00:05.888Z"
   },
   "mcp-registry": {
-    "cursor": "2026-09-04T01:44:39.599109Z",
-    "lastRun": "2026-10-15T07:59:14.448Z"
+    "cursor": "2026-09-06T21:16:55.695904Z",
+    "lastRun": "2026-10-22T07:00:05.888Z"
   },
   "npm": {
-    "lastRun": "2026-10-15T07:59:14.448Z"
+    "lastRun": "2026-10-22T07:00:05.888Z"
   },
   "rss": {
-    "lastRun": "2026-10-15T07:59:14.448Z"
+    "lastRun": "2026-10-22T07:00:05.888Z"
   },
   "best-skills": {
     "vus": [
@@ -7899,8 +8042,11 @@
       "skills.sh:gencraft-labs/ai-music",
       "skills.sh:gencraft-labs/ai-image-generation",
       "skills.sh:gencraft-labs/image-to-video",
-      "skills.sh:gencraft-labs/video-edit"
+      "skills.sh:gencraft-labs/video-edit",
+      "skills.sh:stablyai/orca-cli",
+      "skills.sh:stablyai/computer-use",
+      "skills.sh:uizze/uizze-ui"
     ],
-    "lastRun": "2026-10-15T07:59:14.448Z"
+    "lastRun": "2026-10-22T07:00:05.888Z"
   }
 }

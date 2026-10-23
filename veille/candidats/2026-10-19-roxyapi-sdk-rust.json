@@ -1,0 +1,40 @@
+{
+  "id": "d861d4ba2437d537d53fae6970c4323a63a0a814",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/RoxyAPI/sdk-rust",
+  "title": "RoxyAPI/sdk-rust",
+  "author": "RoxyAPI",
+  "publishedAt": "2026-10-19T05:45:29.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Astrology API SDK for Rust. Western and Vedic charts, tarot, numerology and Human Design across 18+ domains on one key. Typed async client.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "astrology",
+      "astrology-api",
+      "async",
+      "bazi",
+      "feng-shui",
+      "horoscope",
+      "human-design",
+      "mcp-server",
+      "natal-chart",
+      "numerology",
+      "openapi",
+      "rust",
+      "rust-sdk",
+      "sdk",
+      "tarot",
+      "vedic-astrology"
+    ],
+    "language": "Rust",
+    "license": "MIT",
+    "pushed_at": "2026-10-19T07:33:52Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-19T08:11:33.608Z",
+  "statut": "nouveau"
+}

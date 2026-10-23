@@ -1,0 +1,30 @@
+{
+  "id": "a23af79ebbfde4eb53c5700595f0cb2d0926b8d3",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/saschalichtenstein/superpowers-vibe",
+  "title": "saschalichtenstein/superpowers-vibe",
+  "author": "saschalichtenstein",
+  "publishedAt": "2026-10-16T06:26:49.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Superpowers software development methodology for Mistral Vibe — native port of obra/superpowers (MIT)",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "debugging",
+      "mistral-vibe",
+      "superpowers",
+      "tdd",
+      "vibe"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-16T06:35:43Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-16T08:10:48.711Z",
+  "statut": "nouveau"
+}

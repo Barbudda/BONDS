@@ -1,0 +1,33 @@
+{
+  "id": "fb5088a0b69a6b5401d29ee78a8efac9b2a4c824",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/StivenKN/linux-use",
+  "title": "StivenKN/linux-use",
+  "author": "StivenKN",
+  "publishedAt": "2026-10-22T06:39:56.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Computer use for Claude Code on Linux: a plugin that lets Claude see and drive Wayland and X11 desktops, or a private headless desktop on servers.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "claude-code",
+      "claude-code-plugin",
+      "computer-use",
+      "gnome",
+      "kde",
+      "linux",
+      "mcp",
+      "wayland",
+      "x11"
+    ],
+    "language": "Go",
+    "license": "MIT",
+    "pushed_at": "2026-10-22T06:40:10Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-22T07:00:05.888Z",
+  "statut": "nouveau"
+}

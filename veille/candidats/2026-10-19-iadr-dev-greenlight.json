@@ -1,0 +1,38 @@
+{
+  "id": "da2f4758803c4f4f46d001d43f74ea28790c7554",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/iadr-dev/greenlight",
+  "title": "iadr-dev/greenlight",
+  "author": "iadr-dev",
+  "publishedAt": "2026-10-19T05:52:37.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "greenlight is a Claude Code plugin for AI × BDD spec-driven development: a feature request 4 +becomes human-approved rules and examples, then red tests, then green code, under gates the 5 +AI cannot bypass",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skill",
+      "agent-skills",
+      "agentic-workflow",
+      "bdd",
+      "bdd-framework",
+      "bdd-specs",
+      "bdd-tests",
+      "claude",
+      "claude-ai",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-skills",
+      "coding-agent",
+      "coding-agents"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-19T08:10:41Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-19T08:11:33.608Z",
+  "statut": "nouveau"
+}

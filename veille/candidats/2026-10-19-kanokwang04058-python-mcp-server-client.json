@@ -1,0 +1,30 @@
+{
+  "id": "98e1a22b7d7849c62e4cdfd7caf30536535c0fd9",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/Kanokwang04058/python-mcp-server-client",
+  "title": "Kanokwang04058/python-mcp-server-client",
+  "author": "Kanokwang04058",
+  "publishedAt": "2026-10-19T06:32:31.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "支持查询主流agent框架技术文档的MCP server（支持stdio和sse两种传输协议）, 支持 langchain、llama-index、autogen、agno、openai-agents-sdk、mcp-doc、camel-ai 和 crew-ai",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "agent",
+      "llm",
+      "mcp",
+      "mcp-client",
+      "mcp-server",
+      "openai"
+    ],
+    "language": "Python",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-10-19T06:37:24Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-19T08:11:33.608Z",
+  "statut": "nouveau"
+}

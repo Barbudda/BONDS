@@ -1,0 +1,27 @@
+{
+  "id": "be877661ec2e9d9a8fb49b23804e34190a81a458",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Cusnd/pstack-codex",
+  "title": "Cusnd/pstack-codex",
+  "author": "Cusnd",
+  "publishedAt": "2026-10-16T05:55:13.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "An alpha Codex adaptation of pstack: 54 skills for understanding, implementing, and verifying software changes.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "codex",
+      "pstack"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-16T07:32:21Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-16T08:10:48.711Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "b85034865fdfda5dcb9fb4abe2a603dbcae8e49b",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/catnap042/research-plot-skill",
+  "title": "catnap042/research-plot-skill",
+  "author": "catnap042",
+  "publishedAt": "2026-10-16T05:41:23.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent Skill for consistent, honest research data plots (matplotlib): style presets, layout and stats helpers, synthetic examples",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "codex",
+      "data-visualization",
+      "matplotlib",
+      "scientific-plotting"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-16T07:00:35Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-16T08:10:48.711Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "071eddc3dc51f31e805737bc54dad4468a559ffb",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/CatsMansion/windows-region-exact-record",
+  "title": "CatsMansion/windows-region-exact-record",
+  "author": "CatsMansion",
+  "publishedAt": "2026-10-18T00:54:21.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "在 Windows 上按精确时长录制屏幕指定矩形区域。含已实测的 ffmpeg gdigrab 参数（物理像素偏移）、200% 缩放下的坐标陷阱、免安装的截图工具路径，以及一套开箱即用的取坐标+录制脚本。",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "claude-skills",
+      "screen-recording",
+      "screencast",
+      "windows"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-10-18T07:28:15Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-18T09:22:03.943Z",
+  "statut": "nouveau"
+}

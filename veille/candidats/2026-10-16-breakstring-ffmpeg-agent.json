@@ -1,0 +1,37 @@
+{
+  "id": "f14c660c520237ed1dab00b10308cdfd5a863384",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/breakstring/ffmpeg-agent",
+  "title": "breakstring/ffmpeg-agent",
+  "author": "breakstring",
+  "publishedAt": "2026-10-16T02:25:57.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Self-hosted FFmpeg media processing for AI agents and apps via HTTP and MCP, with optional natural-language workflows and A2A support.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "a2a",
+      "agent-skills",
+      "ai-agents",
+      "audio-processing",
+      "docker",
+      "ffmpeg",
+      "ffmpeg-wrapper",
+      "image-processing",
+      "mcp",
+      "mcp-server",
+      "media-processing",
+      "self-hosted",
+      "video-processing"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-16T07:04:11Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-16T08:10:48.711Z",
+  "statut": "nouveau"
+}

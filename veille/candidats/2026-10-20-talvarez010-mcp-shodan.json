@@ -1,0 +1,43 @@
+{
+  "id": "4273fa5132017811033cbe01f2acdd78dbd1519a",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/tAlvarez010/mcp-shodan",
+  "title": "tAlvarez010/mcp-shodan",
+  "author": "tAlvarez010",
+  "publishedAt": "2026-10-20T09:07:01.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "MCP server for Shodan — search internet-connected devices, IP reconnaissance, DNS lookups, and CVE/CPE vulnerability intelligence. Works with Claude Code, Codex, Gemini CLI, and Claude Desktop.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-tools",
+      "claude",
+      "cpe",
+      "cve",
+      "cybersecurity",
+      "dns",
+      "ip-lookup",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "network-security",
+      "osint",
+      "reconnaissance",
+      "security",
+      "shodan",
+      "shodan-api",
+      "threat-intelligence",
+      "typescript",
+      "vulnerability-intelligence"
+    ],
+    "language": "TypeScript",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-10-20T09:07:13Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-20T09:07:57.978Z",
+  "statut": "nouveau"
+}

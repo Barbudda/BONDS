@@ -1,0 +1,26 @@
+{
+  "id": "4f2b4721a4e5230bc446011656218ddc57e65ce4",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/genfeedai/genfeed.ai",
+  "title": "Genfeed (ai.genfeed/genfeed)",
+  "author": "ai.genfeed",
+  "publishedAt": "2026-10-21T08:15:50.189Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Create, review and schedule social content from your AI agent. Approval-first.",
+  "raw": {
+    "name": "ai.genfeed/genfeed",
+    "version": "0.2.12",
+    "repository": "https://github.com/genfeedai/genfeed.ai",
+    "websiteUrl": "https://genfeed.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-21T08:15:50.189197Z"
+  },
+  "collecteLe": "2026-10-21T08:19:14.864Z",
+  "statut": "nouveau"
+}

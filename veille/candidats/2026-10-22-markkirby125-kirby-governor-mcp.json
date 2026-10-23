@@ -1,0 +1,29 @@
+{
+  "id": "ddb8aa331ba7936da89b6b69ca7921c63788ee5f",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/markkirby125/kirby-governor-mcp",
+  "title": "markkirby125/kirby-governor-mcp",
+  "author": "markkirby125",
+  "publishedAt": "2026-10-22T00:33:55.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Zero-trust Autonomous Engineering Governor MCP server (Altitude, Depth, Range, Grounding Triad & Cross-Model Verification)",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "agent-skill",
+      "ai",
+      "kirby-skills",
+      "mcp",
+      "mcp-server"
+    ],
+    "language": "TypeScript",
+    "license": null,
+    "pushed_at": "2026-10-22T01:55:53Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-22T07:00:05.888Z",
+  "statut": "nouveau"
+}

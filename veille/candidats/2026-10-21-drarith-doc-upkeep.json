@@ -1,0 +1,31 @@
+{
+  "id": "6a3a1433876292c1e0c08b6a37c5fdab4b02bf56",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Drarith/doc-upkeep",
+  "title": "Drarith/doc-upkeep",
+  "author": "Drarith",
+  "publishedAt": "2026-10-21T02:37:37.000Z",
+  "stars": 1,
+  "score": 5,
+  "description": "Agent skill that keeps AGENTS.md project docs up to date as you work. Claude Code, Codex, OpenCode, Cursor.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "agents-md",
+      "ai-agents",
+      "claude-code",
+      "codex",
+      "documentation",
+      "opencode"
+    ],
+    "language": "Shell",
+    "license": "MIT",
+    "pushed_at": "2026-10-21T07:46:27Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-21T08:19:14.864Z",
+  "statut": "nouveau"
+}

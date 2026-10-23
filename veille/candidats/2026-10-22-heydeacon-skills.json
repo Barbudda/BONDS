@@ -1,0 +1,31 @@
+{
+  "id": "5cda0a5fa2a1967781bf209261730f7f03ed30f2",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/heydeacon/skills",
+  "title": "heydeacon/skills",
+  "author": "heydeacon",
+  "publishedAt": "2026-10-22T02:17:15.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Skills that let a coding agent add Deacon, an AI support agent, to your site or app.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-code-plugins",
+      "claude-skills",
+      "customer-support",
+      "skills"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-10-22T02:17:19Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-22T07:00:05.888Z",
+  "statut": "nouveau"
+}

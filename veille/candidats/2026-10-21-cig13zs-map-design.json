@@ -1,0 +1,30 @@
+{
+  "id": "0357ebd406b43fbea0065a51a42f5b0b841ec340",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/cig13zs/map-design",
+  "title": "cig13zs/map-design",
+  "author": "cig13zs",
+  "publishedAt": "2026-10-21T07:55:37.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent skill for editorial maps: routes, globes, choropleths, symbol and locator maps as HTML/SVG with real, cited data. For Claude Code, Codex and other agents.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "cartography",
+      "claude-code-skill",
+      "d3",
+      "data-visualization",
+      "maps"
+    ],
+    "language": "HTML",
+    "license": "MIT",
+    "pushed_at": "2026-10-21T07:55:44Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-21T08:19:14.864Z",
+  "statut": "nouveau"
+}

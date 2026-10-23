@@ -1,0 +1,30 @@
+{
+  "id": "a29f91fc3cbd1427428198df807a09368eded6ff",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/MankhongGarden/claude-code-tab-guard",
+  "title": "MankhongGarden/claude-code-tab-guard",
+  "author": "MankhongGarden",
+  "publishedAt": "2026-10-22T05:50:27.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Claude Code hook that lets several sessions share one Chromium (chrome-devtools MCP) while each touches only the tabs it opened.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "cdp",
+      "chrome-devtools-mcp",
+      "chromium",
+      "claude-code",
+      "claude-code-hooks",
+      "windows"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-22T05:50:34Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-22T07:00:05.888Z",
+  "statut": "nouveau"
+}

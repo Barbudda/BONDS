@@ -1,0 +1,32 @@
+{
+  "id": "cc5013e8c4c2b0c228586058da91deb41c7954fb",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/CrabMods/game-save-to-minecraft",
+  "title": "CrabMods/game-save-to-minecraft",
+  "author": "CrabMods",
+  "publishedAt": "2026-10-18T08:32:54.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "A portable agent Skill for migrating saved game worlds into playable Minecraft. Research and reference implementation: crabsatellite/GameSave2Minecraft.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "game-save-migration",
+      "minecraft",
+      "minecraft-modding",
+      "neoforge",
+      "reverse-engineering",
+      "world-reconstruction"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-10-18T09:00:26Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-18T09:22:03.943Z",
+  "statut": "nouveau"
+}

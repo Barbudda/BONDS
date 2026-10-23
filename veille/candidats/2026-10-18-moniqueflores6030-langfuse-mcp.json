@@ -1,0 +1,36 @@
+{
+  "id": "6b370314ecac2580665189fb4fd57a376440cbed",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/moniqueflores6030/langfuse-mcp",
+  "title": "moniqueflores6030/langfuse-mcp",
+  "author": "moniqueflores6030",
+  "publishedAt": "2026-10-18T09:21:54.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "A Model Context Protocol (MCP) server for Langfuse, enabling AI agents to query Langfuse trace data for enhanced debugging and observability",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "claude-code",
+      "codex",
+      "developer-tools",
+      "genai",
+      "langfuse",
+      "llm",
+      "mcp",
+      "mcp-server",
+      "observability",
+      "tracing"
+    ],
+    "language": "Python",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-10-18T09:22:19Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-18T09:22:03.943Z",
+  "statut": "nouveau"
+}

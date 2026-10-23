@@ -1,0 +1,29 @@
+{
+  "id": "65a746b0ecc78bfd72e8abe8a009398be5b8d342",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/pipeworx-io/mcp-i-ching",
+  "title": "pipeworx-io/mcp-i-ching",
+  "author": "pipeworx-io",
+  "publishedAt": "2026-10-22T04:11:08.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "i-ching — cast the I Ching with coins or yarrow stalks, and look up any of the 64 hexagrams (King Wen sequence).",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "i-ching",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "pipeworx"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-22T04:11:11Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-22T07:00:05.888Z",
+  "statut": "nouveau"
+}

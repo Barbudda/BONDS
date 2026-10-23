@@ -1,0 +1,33 @@
+{
+  "id": "549361b1dd1da94fed7e46e94715c4e745a6e2a4",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/autonomous-ai/openharness",
+  "title": "Harness (ai.autonomous.harness/harness)",
+  "author": "ai.autonomous.harness",
+  "publishedAt": "2026-10-19T06:29:58.681Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Start Claude Code and Codex agents the person can watch, wait for them and read their answers.",
+  "raw": {
+    "name": "ai.autonomous.harness/harness",
+    "version": "0.4.19",
+    "repository": "https://github.com/autonomous-ai/openharness",
+    "websiteUrl": "https://harness.autonomous.ai/agents",
+    "remotes": [],
+    "packages": [
+      {
+        "registryType": "npm",
+        "identifier": "@autonomous-ai/harness-mcp"
+      },
+      {
+        "registryType": "mcpb",
+        "identifier": "https://github.com/autonomous-ai/openharness/releases/download/v0.4.19_cli/harness-mcp.mcpb"
+      }
+    ],
+    "status": "active",
+    "updatedAt": "2026-10-19T06:29:58.681646Z"
+  },
+  "collecteLe": "2026-10-19T08:11:33.608Z",
+  "statut": "nouveau"
+}

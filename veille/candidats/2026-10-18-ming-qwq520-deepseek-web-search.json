@@ -1,0 +1,42 @@
+{
+  "id": "64f6ea7df29912cef4a16fafadd3afa138792e2d",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Ming-QWQ520/deepseek-web-search",
+  "title": "Ming-QWQ520/deepseek-web-search",
+  "author": "Ming-QWQ520",
+  "publishedAt": "2026-10-18T08:27:32.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "DeepSeek web search and page fetch MCP plugin for ZCode, with an agent usage skill.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agent",
+      "claude-code",
+      "cursor",
+      "deepseek",
+      "deepseek-api",
+      "deepseek-harness",
+      "javascript",
+      "llm-tools",
+      "mcp",
+      "mcp-server",
+      "mit",
+      "model-context-protocol",
+      "nodejs",
+      "web-fetch",
+      "web-search",
+      "zcode",
+      "zcode-plugin"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-18T09:01:44Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-18T09:22:03.943Z",
+  "statut": "nouveau"
+}

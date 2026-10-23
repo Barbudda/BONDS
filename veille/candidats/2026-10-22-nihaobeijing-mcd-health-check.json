@@ -1,0 +1,32 @@
+{
+  "id": "b6880975b6918e4fc86e30a682f48e320c4db382",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/nihaobeijing/mcd-health-check",
+  "title": "nihaobeijing/mcd-health-check",
+  "author": "nihaobeijing",
+  "publishedAt": "2026-10-22T04:20:16.000Z",
+  "stars": 1,
+  "score": 4,
+  "description": "麦门健康体检官：基于麦当劳官方 MCP 的健康体检 Skill，用真实订单×营养表×积分×优惠券算出麦门健康分，输出可分享报告卡",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skill",
+      "claude-skills",
+      "health-check",
+      "mcd",
+      "mcdonalds",
+      "mcp",
+      "mcp-server",
+      "skill"
+    ],
+    "language": "Python",
+    "license": null,
+    "pushed_at": "2026-10-22T05:01:13Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-22T07:00:05.888Z",
+  "statut": "nouveau"
+}

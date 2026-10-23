@@ -1,0 +1,27 @@
+{
+  "id": "226daf1eec52c179c698176a10a5d10792ee3094",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/theresaperez1149/mcp-trino",
+  "title": "theresaperez1149/mcp-trino",
+  "author": "theresaperez1149",
+  "publishedAt": "2026-10-19T06:32:53.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "A high-performance Model Context Protocol (MCP) server for Trino implemented in Go.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "mcp",
+      "mcp-server",
+      "trino"
+    ],
+    "language": "Go",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-10-19T06:33:02Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-19T08:11:33.608Z",
+  "statut": "nouveau"
+}

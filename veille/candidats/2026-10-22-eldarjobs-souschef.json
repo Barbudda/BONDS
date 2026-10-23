@@ -1,0 +1,30 @@
+{
+  "id": "c3f674176795d5fc6510823baebc9d00e4e6ca71",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/eldarjobs/souschef",
+  "title": "eldarjobs/souschef",
+  "author": "eldarjobs",
+  "publishedAt": "2026-10-22T06:55:12.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Your agent cooks, souschef tastes. MCP server + Claude Code plugin that hands test writing to a second coding agent (Antigravity CLI) in an isolated worktree.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "ai-agents",
+      "antigravity",
+      "claude-code",
+      "developer-tools",
+      "mcp",
+      "testing"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-22T06:58:11Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-22T07:00:05.888Z",
+  "statut": "nouveau"
+}

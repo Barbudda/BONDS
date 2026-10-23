@@ -1,0 +1,29 @@
+{
+  "id": "d1b5bb5e69a812633b382a678bf8037e0d844078",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/pathrule/benchmark",
+  "title": "pathrule/benchmark",
+  "author": "pathrule",
+  "publishedAt": "2026-10-19T08:02:30.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "PathruleBench: a benchmark of memory for coding agents. Same agent, same prompts, hidden checks; CLAUDE.md files against a Pathrule store in Python, Go and TypeScript.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "ai-agents",
+      "benchmark",
+      "claude-code",
+      "evaluation",
+      "memory"
+    ],
+    "language": "Python",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-10-19T08:03:06Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-19T08:11:33.608Z",
+  "statut": "nouveau"
+}

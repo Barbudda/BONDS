@@ -1,0 +1,39 @@
+{
+  "id": "19556c6795199e900eb27b54026b180a9a9fba9e",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/Lambert1592/sp500-mcp-server",
+  "title": "Lambert1592/sp500-mcp-server",
+  "author": "Lambert1592",
+  "publishedAt": "2026-10-18T09:22:27.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "An MCP server and Next.js web app for querying S&P 500 company data from Supabase, with tools for company info, news, officers, and SEC filings, plus embedded MCP App UI resources, Elicitation, and Sampling support.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "finance",
+      "mcp",
+      "mcp-apps",
+      "mcp-server",
+      "model-context-protocol",
+      "nextjs",
+      "pnpm",
+      "pnpm-workspace",
+      "react",
+      "sec-filings",
+      "sp500",
+      "stocks",
+      "supabase",
+      "turborepo",
+      "typescript"
+    ],
+    "language": "TypeScript",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-10-18T09:22:47Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-18T09:22:03.943Z",
+  "statut": "nouveau"
+}

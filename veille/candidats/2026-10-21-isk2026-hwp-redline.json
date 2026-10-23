@@ -1,0 +1,28 @@
+{
+  "id": "fedb058868417b3567e472d3622c38ffc51b1571",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/isk2026/hwp-redline",
+  "title": "isk2026/hwp-redline",
+  "author": "isk2026",
+  "publishedAt": "2026-10-21T02:52:54.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "HWP(한글) 문서 수정 부분을 빨간 글자로 표시하는 Agent Skill (skills.sh)",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "claude-skills",
+      "hangul",
+      "hwp"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-21T02:52:59Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-21T08:19:14.864Z",
+  "statut": "nouveau"
+}

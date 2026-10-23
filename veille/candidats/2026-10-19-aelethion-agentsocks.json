@@ -1,0 +1,36 @@
+{
+  "id": "e3bf41fd563456d5f41e2d823664c1b8f690eaa0",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/Aelethion/agentsocks",
+  "title": "Aelethion/agentsocks",
+  "author": "Aelethion",
+  "publishedAt": "2026-10-19T06:38:43.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Native messaging between Claude Code, Codex and other coding-agent sessions.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "agent-communication",
+      "ai-agents",
+      "anthropic-claude",
+      "claude-code",
+      "cli",
+      "codex",
+      "coding-agents",
+      "developer-tools",
+      "mcp",
+      "mcp-server",
+      "multi-agent",
+      "openai-codex"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-19T07:38:50Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-19T08:11:33.608Z",
+  "statut": "nouveau"
+}

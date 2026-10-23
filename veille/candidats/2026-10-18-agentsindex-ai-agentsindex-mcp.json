@@ -1,0 +1,26 @@
+{
+  "id": "19abf03d4b02e52340a002d700db48df44fea75b",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://agentsindex.ai/",
+  "title": "AgentsIndex (ai.agentsindex/mcp)",
+  "author": "ai.agentsindex",
+  "publishedAt": "2026-10-17T09:52:22.073Z",
+  "stars": 0,
+  "score": 3,
+  "description": "The editors' index of AI-native software, from AI agents to the models and frameworks behind them.",
+  "raw": {
+    "name": "ai.agentsindex/mcp",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://agentsindex.ai/",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-17T09:52:22.073002Z"
+  },
+  "collecteLe": "2026-10-18T09:22:03.943Z",
+  "statut": "nouveau"
+}

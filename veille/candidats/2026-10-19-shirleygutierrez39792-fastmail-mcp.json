@@ -1,0 +1,28 @@
+{
+  "id": "2a30fcd8e817845dec2c92cf47e7d2a9f7e74222",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/ShirleyGutierrez39792/fastmail-mcp",
+  "title": "ShirleyGutierrez39792/fastmail-mcp",
+  "author": "ShirleyGutierrez39792",
+  "publishedAt": "2026-10-19T06:32:17.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Unofficial MCP server for the Fastmail JMAP API — email, contacts, and calendar tools for AI assistants. Not affiliated with Fastmail. Includes a DXT for Claude Desktop.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "dxt",
+      "fastmail",
+      "fastmail-api",
+      "mcp-server"
+    ],
+    "language": "TypeScript",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-10-19T06:32:30Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-19T08:11:33.608Z",
+  "statut": "nouveau"
+}

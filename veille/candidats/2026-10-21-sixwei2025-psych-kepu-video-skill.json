@@ -1,0 +1,29 @@
+{
+  "id": "5b5905fa29c5873ff05ed912d43e245ea6527a1b",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/sixwei2025/psych-kepu-video-skill",
+  "title": "sixwei2025/psych-kepu-video-skill",
+  "author": "sixwei2025",
+  "publishedAt": "2026-10-21T00:46:22.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "心理科普短视频 Agent Skill · Remotion + JSON 脚本驱动 · by 袁六伟（公众号/视频号：袁六伟）",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "claude-skills",
+      "psychology",
+      "remotion",
+      "short-video"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-21T01:22:11Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-21T08:19:14.864Z",
+  "statut": "nouveau"
+}

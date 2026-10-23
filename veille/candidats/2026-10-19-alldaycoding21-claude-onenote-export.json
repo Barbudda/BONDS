@@ -1,0 +1,30 @@
+{
+  "id": "31704140203f96fe95a88409c1c3b862ddf58df2",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/alldaycoding21/claude-onenote-export",
+  "title": "alldaycoding21/claude-onenote-export",
+  "author": "alldaycoding21",
+  "publishedAt": "2026-10-19T07:04:04.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Claude Code plugin: export all your Microsoft OneNote notebooks to local Markdown so Claude can read and search them. No Azure app registration.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "claude-code",
+      "claude-code-plugin",
+      "export",
+      "markdown",
+      "microsoft-graph",
+      "onenote"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-19T07:53:07Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-19T08:11:33.608Z",
+  "statut": "nouveau"
+}

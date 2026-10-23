@@ -1,0 +1,35 @@
+{
+  "id": "48e0d944b0e35f4eae05961b768f0e459befc704",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/ozaysahin/screenshot-to-qml",
+  "title": "ozaysahin/screenshot-to-qml",
+  "author": "ozaysahin",
+  "publishedAt": "2026-10-19T07:34:15.000Z",
+  "stars": 1,
+  "score": 5,
+  "description": "Screenshot or HTML → native Qt Quick/QML app, verified pixel by pixel. An agent skill for Claude Code, Codex and others.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "codex",
+      "embedded-ui",
+      "hmi",
+      "pyside6",
+      "qml",
+      "qt-quick",
+      "qt6",
+      "screenshot-to-code",
+      "ui-generation"
+    ],
+    "language": "HTML",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-10-19T08:05:09Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-19T08:11:33.608Z",
+  "statut": "nouveau"
+}

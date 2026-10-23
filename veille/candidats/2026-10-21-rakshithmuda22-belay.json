@@ -1,0 +1,32 @@
+{
+  "id": "df633bf1f55cf19dbbd3d0a3bb27d57d3e6a7ca8",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/rakshithmuda22/belay",
+  "title": "rakshithmuda22/belay",
+  "author": "rakshithmuda22",
+  "publishedAt": "2026-10-21T07:40:38.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Open-source firewall for AI agents: checks every Claude Code or MCP tool call against a policy before it runs, with an audit trail and CI replay.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "agent-security",
+      "ai-agents",
+      "claude-code",
+      "guardrails",
+      "llm",
+      "mcp",
+      "policy-as-code",
+      "python"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-21T07:42:40Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-21T08:19:14.864Z",
+  "statut": "nouveau"
+}

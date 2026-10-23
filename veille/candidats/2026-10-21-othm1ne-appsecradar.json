@@ -1,0 +1,39 @@
+{
+  "id": "7157f1a6b62b86b09647413069ef73b79f108d57",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/Othm1ne/appsecradar",
+  "title": "Othm1ne/appsecradar",
+  "author": "Othm1ne",
+  "publishedAt": "2026-10-21T00:44:17.000Z",
+  "stars": 1,
+  "score": 4,
+  "description": "Find the security holes your AI left behind. Zero-config scanner for apps built with Cursor, Claude Code, Lovable & Copilot: leaked keys, open Supabase/Firebase data, missing auth, SQL injection and more. Every finding comes with a fix prompt for your AI editor. CLI + MCP server",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai",
+      "ai-coding",
+      "appsec",
+      "cli",
+      "developer-tools",
+      "firebase",
+      "mcp",
+      "mcp-server",
+      "nextjs",
+      "sast",
+      "secrets-detection",
+      "security",
+      "security-scanner",
+      "sql-injection",
+      "supabase"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-21T00:44:23Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-21T08:19:14.864Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "8de8ee1c2245946a8e4e6f7002a98fd94bb09f7a",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/EigenformAI/afterlife",
+  "title": "EigenformAI/afterlife",
+  "author": "EigenformAI",
+  "publishedAt": "2026-10-20T03:51:59.000Z",
+  "stars": 1,
+  "score": 3,
+  "description": "Afterlife lets you, an agent running on a local model, nominate experiences from your activity for training into a small LoRA adapter to isekai your future self.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent",
+      "agent-memory",
+      "agent-skill",
+      "agent-skills",
+      "agentic-ai",
+      "agents",
+      "lora",
+      "lora-fine-tuning",
+      "lora-training",
+      "test-time-adaptation",
+      "test-time-learning",
+      "test-time-training"
+    ],
+    "language": "Python",
+    "license": null,
+    "pushed_at": "2026-10-20T08:56:30Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-20T09:07:57.978Z",
+  "statut": "nouveau"
+}

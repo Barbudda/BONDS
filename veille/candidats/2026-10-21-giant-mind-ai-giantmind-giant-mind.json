@@ -1,0 +1,26 @@
+{
+  "id": "b053199c336e3cfccf90f0031cf140659eef44b5",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://giantmind.ai/grok",
+  "title": "Giant Mind (ai.giantmind/giant-mind)",
+  "author": "ai.giantmind",
+  "publishedAt": "2026-10-19T13:50:32.341Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Ask what you saved in Giant Mind and get a brief of recent memories. Saving new memories is opt-in.",
+  "raw": {
+    "name": "ai.giantmind/giant-mind",
+    "version": "0.1.0",
+    "repository": null,
+    "websiteUrl": "https://giantmind.ai/grok",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-19T13:50:32.341764Z"
+  },
+  "collecteLe": "2026-10-21T08:19:14.864Z",
+  "statut": "nouveau"
+}

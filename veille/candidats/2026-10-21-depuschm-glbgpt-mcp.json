@@ -1,0 +1,31 @@
+{
+  "id": "0885cc2e948143803873aefa26158fbc83404f13",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/depuschm/glbgpt-mcp",
+  "title": "depuschm/glbgpt-mcp",
+  "author": "depuschm",
+  "publishedAt": "2026-10-21T06:07:17.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Self-hosted MCP server on Cloudflare Workers that lets an AI assistant (e.g. a Claude custom connector) chat with and generate images and videos through your own GlobalGPT account. Your login token stays in Cloudflare's secret storage, every generation is priced first, and an optional daily credit limit caps spending.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "claude",
+      "cloudflare-workers",
+      "globalgpt",
+      "image-generation",
+      "mcp",
+      "mcp-server",
+      "video-generation"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-21T08:15:29Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-21T08:19:14.864Z",
+  "statut": "nouveau"
+}

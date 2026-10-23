@@ -1,0 +1,31 @@
+{
+  "id": "8dcac76433ba5a26a24dce0254311cff7c83405d",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/JasonHMY/personal-finance-visualizer",
+  "title": "JasonHMY/personal-finance-visualizer",
+  "author": "JasonHMY",
+  "publishedAt": "2026-10-20T07:18:48.000Z",
+  "stars": 1,
+  "score": 3,
+  "description": "Interactive local finance reports for AI agents: circular charts, transaction drill-down, English/Chinese and memory-first processing.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "bilingual",
+      "claude-skills",
+      "data-visualization",
+      "local-first",
+      "personal-finance",
+      "python"
+    ],
+    "language": "Python",
+    "license": "MIT-0",
+    "pushed_at": "2026-10-20T08:37:54Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-20T09:07:57.978Z",
+  "statut": "nouveau"
+}

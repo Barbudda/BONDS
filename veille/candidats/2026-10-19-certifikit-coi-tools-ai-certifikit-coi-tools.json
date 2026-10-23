@@ -1,0 +1,26 @@
+{
+  "id": "f7a39dbce0448f0d2f95e45a1215368685d6dd22",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://certifikit.ai/mcp-server",
+  "title": "CertifiKit COI tools (ai.certifikit/coi-tools)",
+  "author": "ai.certifikit",
+  "publishedAt": "2026-10-18T13:46:35.430Z",
+  "stars": 0,
+  "score": -4,
+  "description": "Certificate of insurance tools: build subcontractor insurance requirements, check an ACORD 25.",
+  "raw": {
+    "name": "ai.certifikit/coi-tools",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://certifikit.ai/mcp-server",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-18T13:46:35.430603Z"
+  },
+  "collecteLe": "2026-10-19T08:11:33.608Z",
+  "statut": "nouveau"
+}

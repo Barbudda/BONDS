@@ -1,0 +1,26 @@
+{
+  "id": "b0af2a408ab80259a7e5ef7d6530c858d7d62f1f",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://www.cooperbuild.ai/",
+  "title": "CooperBuild (ai.cooperbuild/cooper)",
+  "author": "ai.cooperbuild",
+  "publishedAt": "2026-10-21T10:28:14.553Z",
+  "stars": 0,
+  "score": -1,
+  "description": "AI-native operating system for general contractors: estimates, takeoff, bids, pay apps.",
+  "raw": {
+    "name": "ai.cooperbuild/cooper",
+    "version": "2026.10.16",
+    "repository": null,
+    "websiteUrl": "https://www.cooperbuild.ai/",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-21T10:28:14.55348Z"
+  },
+  "collecteLe": "2026-10-22T07:00:05.888Z",
+  "statut": "nouveau"
+}

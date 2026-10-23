@@ -1,0 +1,26 @@
+{
+  "id": "ea9a4101f15e6f3ec54494321ff96b85853be575",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/creatify-ai/creatify-ad-agent-skill",
+  "title": "ai.creatify/ad-agent",
+  "author": "ai.creatify",
+  "publishedAt": "2026-10-21T04:24:50.931Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Turn a prompt, product link, or reference ad into a finished video ad via Creatify's Ad Agent.",
+  "raw": {
+    "name": "ai.creatify/ad-agent",
+    "version": "1.0.0",
+    "repository": "https://github.com/creatify-ai/creatify-ad-agent-skill",
+    "websiteUrl": null,
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-21T04:24:50.931451Z"
+  },
+  "collecteLe": "2026-10-21T08:19:14.864Z",
+  "statut": "nouveau"
+}

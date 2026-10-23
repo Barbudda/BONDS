@@ -1,0 +1,31 @@
+{
+  "id": "1de3d271abc79f01663da13718050daca8f20368",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/Lettiiii/tiktok-analyzer",
+  "title": "Lettiiii/tiktok-analyzer",
+  "author": "Lettiiii",
+  "publishedAt": "2026-10-18T05:50:14.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Claude Code skill that analyzes a TikTok video from its link: metadata, speech transcript and frames, all local",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "claude-code",
+      "claude-code-skill",
+      "tiktok",
+      "transcription",
+      "video-analysis",
+      "whisper",
+      "yt-dlp"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-18T09:23:06Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-18T09:22:03.943Z",
+  "statut": "nouveau"
+}

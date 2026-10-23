@@ -1,0 +1,43 @@
+{
+  "id": "98c2502b25c64b3268b4bbcc3dec6a2c54e18c9b",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/reyes5939/remindb",
+  "title": "reyes5939/remindb",
+  "author": "reyes5939",
+  "publishedAt": "2026-10-18T09:22:08.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "An agentic memory database that cuts session tokens by 82–99%. One portable SQLite file — your agent's memory, anywhere.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "agent-memory",
+      "ai-agents",
+      "ast",
+      "claude-code",
+      "cli",
+      "codex",
+      "developer-tools",
+      "fts5",
+      "gemini-cli",
+      "golang",
+      "knowledge-base",
+      "llm-tool",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "openclaw",
+      "opencode",
+      "sqlite",
+      "token-efficiency"
+    ],
+    "language": "Go",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-10-18T09:22:45Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-18T09:22:03.943Z",
+  "statut": "nouveau"
+}

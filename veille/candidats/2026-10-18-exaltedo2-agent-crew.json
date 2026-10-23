@@ -1,0 +1,37 @@
+{
+  "id": "1adcc22956b6c80aad990b1ef6de8cd80ba8d7f2",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/exaltedo2/agent-crew",
+  "title": "exaltedo2/agent-crew",
+  "author": "exaltedo2",
+  "publishedAt": "2026-10-17T00:16:02.000Z",
+  "stars": 1,
+  "score": 5,
+  "description": "A reusable Claude Code agent team: orchestrator + subagents, cost ledger, hooks, and hire/retire/retro skills.",
+  "raw": {
+    "topic": "claude-code-skills",
+    "topics": [
+      "agent-orchestration",
+      "ai-agents",
+      "anthropic",
+      "claude",
+      "claude-code",
+      "claude-code-hooks",
+      "claude-code-skills",
+      "developer-tools",
+      "llm",
+      "multi-agent",
+      "powershell",
+      "prompt-engineering",
+      "subagents"
+    ],
+    "language": "PowerShell",
+    "license": "MIT",
+    "pushed_at": "2026-10-18T01:01:42Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-18T09:22:03.943Z",
+  "statut": "nouveau"
+}

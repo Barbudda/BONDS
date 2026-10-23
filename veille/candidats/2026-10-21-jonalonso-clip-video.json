@@ -1,0 +1,33 @@
+{
+  "id": "34a0011f5840d18d99e3661a0e13917cf68ebeac",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/jonalonso/clip-video",
+  "title": "jonalonso/clip-video",
+  "author": "jonalonso",
+  "publishedAt": "2026-10-21T02:32:42.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Claude Code plugin: turn long videos into vertical 9:16 clips with face tracking, word-by-word captions and hook titles, plus titles, descriptions and hashtags for YouTube Shorts, TikTok, Instagram and Facebook. Local, no API keys.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "claude-code",
+      "claude-code-plugin",
+      "claude-skills",
+      "content-repurposing",
+      "reels",
+      "shorts",
+      "tiktok",
+      "video",
+      "whisper"
+    ],
+    "language": "Python",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-10-21T02:32:48Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-21T08:19:14.864Z",
+  "statut": "nouveau"
+}

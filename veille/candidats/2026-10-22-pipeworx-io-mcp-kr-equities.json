@@ -1,0 +1,29 @@
+{
+  "id": "12a50439b46b295a50656a31ab316c79bf65e2e8",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/pipeworx-io/mcp-kr-equities",
+  "title": "pipeworx-io/mcp-kr-equities",
+  "author": "pipeworx-io",
+  "publishedAt": "2026-10-22T04:13:37.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Korean equities MCP. Keyless, live per request.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "kr-equities",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "pipeworx"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-22T04:13:41Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-22T07:00:05.888Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "46772a3c40273e5275d281ec4f9843831b94c973",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/RianStudio/app_logo_design_skill",
+  "title": "RianStudio/app_logo_design_skill",
+  "author": "RianStudio",
+  "publishedAt": "2026-10-16T02:28:10.000Z",
+  "stars": 1,
+  "score": 4,
+  "description": "A Claude skill that designs app icons as production SVG: minimal, cool-toned and precise, a muted traditional-colour solid behind a clear celadon-glaze shape, on Apple and Google icon grids. 清冷东方质感的 app 图标生成 skill。",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "android-icon",
+      "app-icon",
+      "chinese-aesthetics",
+      "icon-design",
+      "ios-icon",
+      "logo-design",
+      "svg"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-16T06:41:55Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-16T08:10:48.711Z",
+  "statut": "nouveau"
+}

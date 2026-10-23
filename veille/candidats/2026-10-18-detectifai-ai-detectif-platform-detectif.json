@@ -1,0 +1,26 @@
+{
+  "id": "3574d96539b4a271c66f39a6efc94a73ff2dac79",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://platform.detectif.ai/docs/mcp",
+  "title": "DetectifAI (ai.detectif.platform/detectif)",
+  "author": "ai.detectif.platform",
+  "publishedAt": "2026-10-17T16:53:00.773Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Detect AI-generated speech, and enroll and verify speakers by voice.",
+  "raw": {
+    "name": "ai.detectif.platform/detectif",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://platform.detectif.ai/docs/mcp/",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-17T16:53:00.773821Z"
+  },
+  "collecteLe": "2026-10-18T09:22:03.943Z",
+  "statut": "nouveau"
+}

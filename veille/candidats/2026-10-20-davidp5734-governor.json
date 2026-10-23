@@ -1,0 +1,35 @@
+{
+  "id": "5b6d8c375669dbbe4219529f9edc2b09d7286e49",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/davidp5734/governor",
+  "title": "davidp5734/governor",
+  "author": "davidp5734",
+  "publishedAt": "2026-10-20T08:46:22.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Claude Code usage governor: compact professional output, context slimming, tool-output filtering, telemetry, and drift guardrails.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "ai-tools",
+      "claude-ai",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-skills",
+      "cli",
+      "context-window",
+      "developer-tools",
+      "llm",
+      "prompt-engineering",
+      "token-optimization"
+    ],
+    "language": "Python",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-10-20T08:46:31Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-20T09:07:57.978Z",
+  "statut": "nouveau"
+}

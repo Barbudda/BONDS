@@ -1,0 +1,28 @@
+{
+  "id": "e56b3bff7460140de6218b775462521459ccba3e",
+  "source": "npm",
+  "kind": "skill",
+  "url": "https://www.npmjs.com/package/selflore",
+  "title": "selflore",
+  "author": "lak7-manadon",
+  "publishedAt": "2026-10-17T16:59:58.057Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Own what your agent builds. A Claude Code skill that captures what your agent did for you and tests you on it weekly.",
+  "raw": {
+    "version": "0.1.0",
+    "repository": "https://github.com/lak7/selflore",
+    "homepage": "https://github.com/lak7/selflore#readme",
+    "license": "MIT",
+    "keywords": [
+      "claude",
+      "claude-skill",
+      "claude-code",
+      "selflore"
+    ],
+    "downloadsWeekly": 11,
+    "keyword": "claude-skill"
+  },
+  "collecteLe": "2026-10-18T09:22:03.943Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "5817c7151dbecd4928a38bcc5e696e897dc09048",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/zeroasterisk/pi-ard",
+  "title": "zeroasterisk/pi-ard",
+  "author": "zeroasterisk",
+  "publishedAt": "2026-10-16T04:13:24.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Agentic Resource Discovery (ARD) for Pi: search any ARD registry, install skills and MCP servers only after you confirm.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "agentic-resource-discovery",
+      "ard",
+      "mcp",
+      "pi-extension",
+      "pi-package"
+    ],
+    "language": "TypeScript",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-10-16T04:17:43Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-16T08:10:48.711Z",
+  "statut": "nouveau"
+}

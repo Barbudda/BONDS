@@ -1,0 +1,20 @@
+{
+  "id": "a0dff6817c4ee41b6258ddd47c51f2e66dda5f4d",
+  "source": "atom-feeds",
+  "kind": "plugin",
+  "url": "https://github.com/anthropics/claude-plugins-official/commit/6d446623cb5fe608905d07ab4c3a2002a268ee65",
+  "title": "anthropics/claude-plugins-official — security-guidance: find Python releases newer than the launcher's list",
+  "author": "mhegazy",
+  "publishedAt": "2026-10-19T16:29:25.000Z",
+  "stars": 0,
+  "score": 6,
+  "description": "security-guidance: find Python releases newer than the launcher's list sg-python.sh prefers the versioned names python3.13 to python3.10, then python3 / python / py -3 when they are 3.10 or newer. A machine whose `python3` is older (stock macOS: 3.9) and whose only newer interpreter is python3.14 e",
+  "raw": {
+    "repo": "anthropics/claude-plugins-official",
+    "feed": "commits",
+    "feedUrl": "https://github.com/anthropics/claude-plugins-official/commits.atom",
+    "entryId": "tag:github.com,2008:Grit::Commit/6d446623cb5fe608905d07ab4c3a2002a268ee65"
+  },
+  "collecteLe": "2026-10-20T09:07:57.978Z",
+  "statut": "nouveau"
+}

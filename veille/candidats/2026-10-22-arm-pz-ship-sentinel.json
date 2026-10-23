@@ -1,0 +1,31 @@
+{
+  "id": "d96454869c7f04f6b0c5dc6129f3bac4c58fe322",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/arm-pz/ship-sentinel",
+  "title": "arm-pz/ship-sentinel",
+  "author": "arm-pz",
+  "publishedAt": "2026-10-22T01:47:49.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Claude Code mod that holds git push, PR, publish and deploy commands until your pre-ship check skills have run since the last edit. Ask, block or nudge mode. Fails open and touches no files, network or processes. A reminder for skills Claude skips, not a security boundary.",
+  "raw": {
+    "topic": "claude-code-skills",
+    "topics": [
+      "claude-code",
+      "claude-code-hooks",
+      "claude-code-mod",
+      "claude-code-mods",
+      "claude-code-plugins",
+      "claude-code-skills",
+      "pre-push"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-22T02:27:26Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-22T07:00:05.888Z",
+  "statut": "nouveau"
+}

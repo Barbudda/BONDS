@@ -1,0 +1,19 @@
+{
+  "id": "0b6937fb15d2e2293a5458975816ee770d3fd703",
+  "source": "github-trending",
+  "kind": "inconnu",
+  "url": "https://github.com/xerj-org/xerj",
+  "title": "xerj-org/xerj",
+  "author": "xerj-org",
+  "publishedAt": null,
+  "stars": 6068,
+  "score": 8,
+  "description": "XERJ is the new way for AI to search data. Its autoindex capability activates agents to know your data without the token waste of grep and sed. One command indexes code, docs, logs and PDFs for search, RAG, security audits and agent memory, using 40x fewer tokens than grep. Elasticsearch compatible, so existing clients just work.",
+  "raw": {
+    "period": "daily",
+    "starsPeriod": 715,
+    "language": "Rust"
+  },
+  "collecteLe": "2026-10-16T08:10:48.711Z",
+  "statut": "nouveau"
+}

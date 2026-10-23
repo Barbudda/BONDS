@@ -1,0 +1,42 @@
+{
+  "id": "9e315c8bd57edfe7eb06f98fb02558800afe51b7",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Dakaric/claude-leitstelle",
+  "title": "Dakaric/claude-leitstelle",
+  "author": "Dakaric",
+  "publishedAt": "2026-10-18T08:32:52.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Mehrere Claude-Code-Sessions parallel steuern: eine Leitstelle verteilt, Bau-Sessions bauen, ein Advisor auf Claude Fable berät. Zwei Skills, gestartet mit /leitstelle-start.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "advisor",
+      "agentic-coding",
+      "ai-agents",
+      "ai-coding",
+      "anthropic",
+      "claude",
+      "claude-code",
+      "claude-code-skills",
+      "claude-fable",
+      "claude-skills",
+      "developer-tools",
+      "german",
+      "hyperframes",
+      "llm",
+      "multi-agent",
+      "orchestration",
+      "parallel-sessions",
+      "terminal"
+    ],
+    "language": "HTML",
+    "license": "MIT",
+    "pushed_at": "2026-10-18T09:17:24Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-18T09:22:03.943Z",
+  "statut": "nouveau"
+}

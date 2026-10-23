@@ -1,0 +1,36 @@
+{
+  "id": "cc789cfbde7a361c1402ff86a3ca5f2b7cb874ab",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/mackatwentytsuru/xtouch-configurator",
+  "title": "mackatwentytsuru/xtouch-configurator",
+  "author": "mackatwentytsuru",
+  "publishedAt": "2026-10-19T07:30:40.000Z",
+  "stars": 0,
+  "score": -2,
+  "description": "Visual mapping editor and live monitor for the Behringer X-Touch over Ethernet (XCTL), with Resolume Live and a song timeline. Drive Resolume, DaVinci Resolve, OBS, Ableton, QLC+ and X32 via OSC, HTTP, MIDI or WebSocket.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "behringer",
+      "claude-code",
+      "davinci-resolve",
+      "midi",
+      "obs-studio",
+      "osc",
+      "qlcplus",
+      "resolume",
+      "typescript",
+      "vj",
+      "x-touch",
+      "xctl"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-19T07:41:11Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-19T08:11:33.608Z",
+  "statut": "nouveau"
+}

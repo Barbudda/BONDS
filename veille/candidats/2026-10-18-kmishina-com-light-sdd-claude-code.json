@@ -1,0 +1,28 @@
+{
+  "id": "4ce56c02e36603c53122d6496c5bf7cc50f8a6c0",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/kmishina-com/light-sdd-claude-code",
+  "title": "kmishina-com/light-sdd-claude-code",
+  "author": "kmishina-com",
+  "publishedAt": "2026-10-17T13:45:46.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Claude Code で Light SDD（軽量仕様駆動開発）のサイクルを回すスキル・reviewer エージェント・ガードのフック一式",
+  "raw": {
+    "topic": "claude-code-skills",
+    "topics": [
+      "claude-code",
+      "claude-code-skills",
+      "light-sdd",
+      "spec-driven-development"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-17T13:55:12Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-18T09:22:03.943Z",
+  "statut": "nouveau"
+}

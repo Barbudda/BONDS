@@ -1,0 +1,42 @@
+{
+  "id": "f0db5c87419b92c87bedf84627633eba6519a5b0",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/aipiratesMunich/photo-editing-craft",
+  "title": "aipiratesMunich/photo-editing-craft",
+  "author": "aipiratesMunich",
+  "publishedAt": "2026-10-16T06:33:33.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent skill for real image editing: color correction, retouching, cutouts, compositing, type, web and print export. Works with PhotoCraft, Adobe Photoshop and layered PSD files. 14 tested recipes and a verify script that measures the result.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "automation",
+      "claude-code",
+      "claude-skills",
+      "color-correction",
+      "design-tools",
+      "image-editing",
+      "image-processing",
+      "llm-tools",
+      "mcp",
+      "open-source",
+      "photo-editing",
+      "photocraft",
+      "photoshop",
+      "psd",
+      "python",
+      "retouching"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-16T07:53:36Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-16T08:10:48.711Z",
+  "statut": "nouveau"
+}

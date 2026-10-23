@@ -1,0 +1,34 @@
+{
+  "id": "4ac619a5995ce43fb973c2cc269790a0596972d7",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Keith-CY/sketchbook-style",
+  "title": "Keith-CY/sketchbook-style",
+  "author": "Keith-CY",
+  "publishedAt": "2026-10-18T07:46:56.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Turn any object into a page from an industrial designer's sketchbook. Four variants (pen, marker, ink, contrast), open image models (Qwen-Image 2.1, FLUX.2, Z-Image). An Agent Skill for Claude Code.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-art",
+      "claude-code",
+      "claude-skills",
+      "comfyui",
+      "flux",
+      "generative-art",
+      "illustration",
+      "qwen-image",
+      "sketch"
+    ],
+    "language": "Python",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-10-18T08:26:56Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-18T09:22:03.943Z",
+  "statut": "nouveau"
+}

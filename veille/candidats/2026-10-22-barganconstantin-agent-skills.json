@@ -1,0 +1,30 @@
+{
+  "id": "e1927509e85b4708d391a7aecc486e11eee49bd9",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/BarganConstantin/agent-skills",
+  "title": "BarganConstantin/agent-skills",
+  "author": "BarganConstantin",
+  "publishedAt": "2026-10-22T04:54:10.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent Skills for first-user QA: isolated browser personas, evidence, bounded fixes, and fresh verification.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "mcp",
+      "playwright",
+      "qa",
+      "ux-testing"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-22T06:06:13Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-22T07:00:05.888Z",
+  "statut": "nouveau"
+}

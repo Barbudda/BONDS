@@ -1,0 +1,39 @@
+{
+  "id": "1275af3d9da438b18b3d31e6bc133822cc96d0f6",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/IRC-ireadcustomer/mutta-plugin",
+  "title": "IRC-ireadcustomer/mutta-plugin",
+  "author": "IRC-ireadcustomer",
+  "publishedAt": "2026-10-22T04:57:20.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Mutta for AI coding agents: update your project tasks and post progress from Claude Code, Codex, Cursor, Gemini CLI or any MCP client. Install once, sign in once.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "claude-code",
+      "claude-code-plugin",
+      "codex",
+      "codex-plugin",
+      "cursor",
+      "gemini-cli",
+      "line",
+      "mcp",
+      "mcp-server",
+      "productivity",
+      "project-management",
+      "standup",
+      "task-management"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-10-22T05:53:57Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-22T07:00:05.888Z",
+  "statut": "nouveau"
+}

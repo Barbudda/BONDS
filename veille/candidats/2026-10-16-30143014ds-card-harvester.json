@@ -1,0 +1,40 @@
+{
+  "id": "631e7f44ff44e163808a1a6f20fd4e98b4897324",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/30143014ds/card-harvester",
+  "title": "30143014ds/card-harvester",
+  "author": "30143014ds",
+  "publishedAt": "2026-10-16T07:07:24.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "An AI-powered agent skill that turns videos of business cards into structured contacts, with batch extraction, recognition, deduplication, and export to Excel and vCard",
+  "raw": {
+    "topic": "claude-code-skills",
+    "topics": [
+      "agent-skills",
+      "business-card-scanner",
+      "business-cards",
+      "claude-code",
+      "claude-code-skill",
+      "claude-code-skills",
+      "codex",
+      "codex-cli",
+      "codex-skill",
+      "codex-skills",
+      "contact-extraction",
+      "ocr",
+      "vcard",
+      "vcard-generator",
+      "vcards",
+      "video-recognition"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-16T07:36:50Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-16T08:10:48.711Z",
+  "statut": "nouveau"
+}

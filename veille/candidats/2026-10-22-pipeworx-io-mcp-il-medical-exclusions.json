@@ -1,0 +1,29 @@
+{
+  "id": "de4a6e01ca5860842a4d0f05d77f3b6bca1dabab",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/pipeworx-io/mcp-il-medical-exclusions",
+  "title": "pipeworx-io/mcp-il-medical-exclusions",
+  "author": "pipeworx-io",
+  "publishedAt": "2026-10-22T04:11:58.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Illinois Medicaid provider sanctions screening: the Illinois Department of Healthcare and Family Services (HFS) Office of Inspector General's Provider Sanctions list. State-level counterpart to the federal HHS OIG LEIE (leie pack) and sibling of tx/ny/ca/fl-medical-exclusions.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "il-medical-exclusions",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "pipeworx"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-22T04:12:01Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-22T07:00:05.888Z",
+  "statut": "nouveau"
+}

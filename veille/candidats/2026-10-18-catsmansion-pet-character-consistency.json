@@ -1,0 +1,30 @@
+{
+  "id": "b4cad464fb4ba18b76221a1cc0266a289e5e27a4",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/CatsMansion/pet-character-consistency",
+  "title": "CatsMansion/pet-character-consistency",
+  "author": "CatsMansion",
+  "publishedAt": "2026-10-18T00:54:09.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "用于「宠物（尤其猫）照片 → 拟人角色设定」的连续内容生产，保证同一角色在多次生成、多个镜头、多种物料里不漂移。覆盖角色设计指纹冻结、参考图职责声明、多角色同框的身高处理、动态海报与短视频生成、逐帧质检、对外展示边界判定。当任务涉及拟人角色设定图、锚点图、规范全身图、转面三视图、角色规格卡、多角色群像、身高校准合影、角色动态海报或角色短视频、角色一致性维护时使用。Triggers 猫娘、拟人角色、角色设定、锚点图、规范全身、三视图、群像、动态海报、角色一致性、宠物角色、角色规格卡。",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "character-design",
+      "claude-skills",
+      "consistency",
+      "game-art"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-10-18T07:32:05Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-18T09:22:03.943Z",
+  "statut": "nouveau"
+}

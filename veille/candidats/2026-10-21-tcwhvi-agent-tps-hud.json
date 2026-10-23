@@ -1,0 +1,34 @@
+{
+  "id": "31358be4cd4f358b92b1ba95f6099d9a208caa64",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/tcwhvi/agent-tps-hud",
+  "title": "tcwhvi/agent-tps-hud",
+  "author": "tcwhvi",
+  "publishedAt": "2026-10-21T05:46:29.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Windows 置顶小窗，显示 ZCode / Qoder / WorkBuddy / MiMo 的 tokens/s；生成时数字闪烁，左/右键查看带会话名的历史 token/TPS 统计；Qoder IDE 用本地真值；只读本地数据，无需代理或 API Key。A local-only Windows HUD for agent tokens/sec with blinking generation state and labelled session token/TPS stats; Qoder IDE uses exact local usage — no proxy, no API keys.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "ai-agents",
+      "claude-code",
+      "mimo",
+      "observability",
+      "qoder",
+      "tkinter",
+      "tps",
+      "windows",
+      "workbuddy",
+      "zcode"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-21T07:56:36Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-21T08:19:14.864Z",
+  "statut": "nouveau"
+}

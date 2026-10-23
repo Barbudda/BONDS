@@ -1,0 +1,34 @@
+{
+  "id": "baba69659af6776c7a9ca1880ed179d19aa380ff",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/donggua-zen/deepseek-search-mcp",
+  "title": "donggua-zen/deepseek-search-mcp",
+  "author": "donggua-zen",
+  "publishedAt": "2026-10-22T03:32:37.000Z",
+  "stars": 1,
+  "score": 4,
+  "description": "A tiny local MCP server that gives any MCP client (Claude Code, Cursor, Cherry Studio, Codex) access to DeepSeek's Search and Fetch APIs. Single 1.8 MB binary, ~12 ms cold start, no runtime dependencies.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "claude",
+      "cursor",
+      "deepseek",
+      "llm-tools",
+      "mcp",
+      "mcp-server",
+      "rust",
+      "search-api",
+      "web-search"
+    ],
+    "language": "Rust",
+    "license": "MIT",
+    "pushed_at": "2026-10-22T04:45:26Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-22T07:00:05.888Z",
+  "statut": "nouveau"
+}

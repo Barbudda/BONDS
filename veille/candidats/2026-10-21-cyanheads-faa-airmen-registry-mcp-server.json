@@ -1,0 +1,38 @@
+{
+  "id": "1df8e632f3da4e783b2ef662ff881b8aa82114ef",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/cyanheads/faa-airmen-registry-mcp-server",
+  "title": "cyanheads/faa-airmen-registry-mcp-server",
+  "author": "cyanheads",
+  "publishedAt": "2026-10-21T02:43:20.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Search FAA airmen certificates, ratings, and informational medical records via MCP. STDIO or Streamable HTTP.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agent",
+      "airmen",
+      "aviation",
+      "bun",
+      "faa",
+      "local-mirror",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "pilot-certificates",
+      "stdio",
+      "streamable-http",
+      "type-ratings",
+      "typescript"
+    ],
+    "language": "TypeScript",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-10-21T04:06:42Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-21T08:19:14.864Z",
+  "statut": "nouveau"
+}

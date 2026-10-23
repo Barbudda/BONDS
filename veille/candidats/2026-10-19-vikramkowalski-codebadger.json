@@ -1,0 +1,32 @@
+{
+  "id": "da3413f7f519ea4f233b2ce2ca5d89f2ed642f12",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/VikramKowalski/codebadger",
+  "title": "VikramKowalski/codebadger",
+  "author": "VikramKowalski",
+  "publishedAt": "2026-10-19T06:29:57.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "🦡 codebadger is a containerized Model Context Protocol (MCP) server that gives AI agents and LLMs deep, queryable access to a codebase's structure and data flow through Joern Code Property Graphs (CPGs).",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "agentic-workflow",
+      "agents",
+      "joern",
+      "mcp-server",
+      "program-analysis",
+      "static-analysis",
+      "taint-analysis"
+    ],
+    "language": "Python",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-10-19T06:30:10Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-19T08:11:33.608Z",
+  "statut": "nouveau"
+}

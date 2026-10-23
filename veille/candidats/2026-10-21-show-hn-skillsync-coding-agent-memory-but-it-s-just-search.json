@@ -1,0 +1,21 @@
+{
+  "id": "ebee24f495fae961eeab1200195b15eae08af515",
+  "source": "hn",
+  "kind": "inconnu",
+  "url": "https://skillsync.com/",
+  "title": "Show HN: Skillsync – Coding agent memory but it's just search",
+  "author": "cat-whisperer",
+  "publishedAt": "2026-10-20T17:04:10.000Z",
+  "stars": 4,
+  "score": 1,
+  "description": "I built a claude mod that searches every session (across harnesses) on each prompt. On every prompt, it runs a series of decision models to pick the right sessions + messages and adds anything relevant to the context. Requires no indexing or setup and works out of the box Demo: https:&#x2F;&#x2F;you",
+  "raw": {
+    "objectID": "50169411",
+    "hnUrl": "https://news.ycombinator.com/item?id=50169411",
+    "points": 4,
+    "num_comments": 1,
+    "query": "claude skill"
+  },
+  "collecteLe": "2026-10-21T08:19:14.864Z",
+  "statut": "nouveau"
+}

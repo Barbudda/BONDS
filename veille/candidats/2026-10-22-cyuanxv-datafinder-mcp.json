@@ -1,0 +1,36 @@
+{
+  "id": "fd2867a9742c8790b29bd420c59ba5d9e14c92d6",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/cyuanxv/datafinder-mcp",
+  "title": "cyuanxv/datafinder-mcp",
+  "author": "cyuanxv",
+  "publishedAt": "2026-10-22T02:14:03.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Connect Volcengine DataFinder to ChatGPT with MCP: conversational product analytics, retention, funnels, metric dictionaries and CSV exports. 用自然语言查数、分析留存与转化，支持指标字典和结果导出。",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "chatgpt",
+      "conversational-analytics",
+      "data-analysis",
+      "datafinder",
+      "funnel-analysis",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "product-analytics",
+      "retention-analysis",
+      "typescript",
+      "volcengine"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-22T02:39:52Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-22T07:00:05.888Z",
+  "statut": "nouveau"
+}

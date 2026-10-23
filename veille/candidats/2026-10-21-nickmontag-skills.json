@@ -1,0 +1,28 @@
+{
+  "id": "fe35daca6b61a2b14467b76d9ddac3a9eeb9d3d8",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/nickmontag/skills",
+  "title": "nickmontag/skills",
+  "author": "nickmontag",
+  "publishedAt": "2026-10-21T07:06:48.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent skills, one per folder: js-animate (animated videos drawn in code) and domain-finder (domain availability checking that survives lying data sources)",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "animation",
+      "domains",
+      "skills"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-21T07:06:54Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-21T08:19:14.864Z",
+  "statut": "nouveau"
+}

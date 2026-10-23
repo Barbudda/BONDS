@@ -1,0 +1,38 @@
+{
+  "id": "b63fae4863f1ce28222699c38d1fcccb4fe31163",
+  "source": "npm",
+  "kind": "skill",
+  "url": "https://www.npmjs.com/package/@narumitw/pi-sync",
+  "title": "@narumitw/pi-sync",
+  "author": "GitHub Actions",
+  "publishedAt": "2026-10-18T07:19:19.530Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Pi extension that syncs Pi configuration through Git, WebDAV, Cloudflare R2, or S3-compatible storage.",
+  "raw": {
+    "version": "0.57.1",
+    "repository": "https://github.com/narumiruna/pi-extensions",
+    "homepage": "https://github.com/narumiruna/pi-extensions#readme",
+    "license": "MIT",
+    "keywords": [
+      "pi-package",
+      "pi-extension",
+      "pi",
+      "sync",
+      "r2",
+      "s3",
+      "webdav",
+      "nextcloud",
+      "synology",
+      "git",
+      "github",
+      "gitlab",
+      "forgejo",
+      "agent-skill"
+    ],
+    "downloadsWeekly": 670,
+    "keyword": "agent-skill"
+  },
+  "collecteLe": "2026-10-18T09:22:03.943Z",
+  "statut": "nouveau"
+}

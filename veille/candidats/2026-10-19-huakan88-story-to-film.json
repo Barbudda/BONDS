@@ -1,0 +1,36 @@
+{
+  "id": "5dc42c292dd644dc0179b19fe01d69edcf1459e5",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/huakan88/story-to-film",
+  "title": "huakan88/story-to-film",
+  "author": "huakan88",
+  "publishedAt": "2026-10-19T03:39:41.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "写一段故事，得到一条 3D 短片：0 素材、每一帧都由代码算出来。agent skill（方法论 + 可运行骨架 + 两个示例片）",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "creative-coding",
+      "generative-video",
+      "gsap",
+      "motion-graphics",
+      "procedural",
+      "procedural-animation",
+      "skill",
+      "storytelling",
+      "threejs",
+      "video-generation"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-19T07:55:52Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-19T08:11:33.608Z",
+  "statut": "nouveau"
+}

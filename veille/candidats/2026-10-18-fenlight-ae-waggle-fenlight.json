@@ -1,0 +1,26 @@
+{
+  "id": "8c110f26d61b5b94ed8585eb316ed17d4de17f19",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://registry.modelcontextprotocol.io/v0/servers/ae.waggle%2Ffenlight",
+  "title": "Fenlight (ae.waggle/fenlight)",
+  "author": "ae.waggle",
+  "publishedAt": "2026-10-16T04:35:48.176Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Google search results, forum threads, local and shopping data, keyword ideas, AI answer tracking.",
+  "raw": {
+    "name": "ae.waggle/fenlight",
+    "version": "0.3.0",
+    "repository": null,
+    "websiteUrl": null,
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-16T04:35:48.176825Z"
+  },
+  "collecteLe": "2026-10-18T09:22:03.943Z",
+  "statut": "nouveau"
+}

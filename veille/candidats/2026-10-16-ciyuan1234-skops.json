@@ -1,0 +1,29 @@
+{
+  "id": "a2f4d2d228ecfe997711994790222787c48c7960",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/ciyuan1234/skops",
+  "title": "ciyuan1234/skops",
+  "author": "ciyuan1234",
+  "publishedAt": "2026-10-16T00:15:48.000Z",
+  "stars": 1,
+  "score": 5,
+  "description": "Skill inventory and context-budget management for AI coding agents. Measure what your skills cost in context.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "cli",
+      "context-engineering",
+      "developer-tools"
+    ],
+    "language": "TypeScript",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-10-16T05:14:15Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-16T08:10:48.711Z",
+  "statut": "nouveau"
+}

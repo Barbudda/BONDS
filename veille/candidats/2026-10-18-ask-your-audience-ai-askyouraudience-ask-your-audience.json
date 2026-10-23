@@ -1,0 +1,26 @@
+{
+  "id": "f1a195f9a31dafd10e44b30e384aa4bb8f12cc70",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/Ask-Your-Audience/askyouraudience",
+  "title": "Ask Your Audience (ai.askyouraudience/ask-your-audience)",
+  "author": "ai.askyouraudience",
+  "publishedAt": "2026-10-15T21:11:18.652Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Test ideas, messages and ads with Human Digital Twins built from real people, in your AI assistant.",
+  "raw": {
+    "name": "ai.askyouraudience/ask-your-audience",
+    "version": "1.0.4",
+    "repository": "https://github.com/Ask-Your-Audience/askyouraudience",
+    "websiteUrl": "https://developers.askyouraudience.ai/install",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-15T21:11:18.652163Z"
+  },
+  "collecteLe": "2026-10-18T09:22:03.943Z",
+  "statut": "nouveau"
+}

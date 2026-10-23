@@ -1,0 +1,31 @@
+{
+  "id": "660facde13bf0db7c644f8caaaed8712297e86c0",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/amagilabs/amagi-skill-lint",
+  "title": "amagilabs/amagi-skill-lint",
+  "author": "amagilabs",
+  "publishedAt": "2026-10-22T01:20:55.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Lint Claude Code SKILL.md and subagent files: frontmatter, description triggers, token size, broken file references, and overlapping descriptions that make the wrong skill fire.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "claude",
+      "claude-code",
+      "claude-skills",
+      "cli",
+      "linter",
+      "python",
+      "subagents"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-22T02:12:12Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-22T07:00:05.888Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "5476f72e4cef47f250267f931706091548d4c806",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/agnieszka0136/mcp-memory",
+  "title": "agnieszka0136/mcp-memory",
+  "author": "agnieszka0136",
+  "publishedAt": "2026-10-20T09:04:49.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "🔥🖥️ MCP Memory is a MCP Server that gives MCP Clients (Cursor, Claude, Windsurf and more) the ability to remember information about users (preferences, behaviors) across conversations.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "cloudflare",
+      "cloudflare-ai",
+      "cloudflare-d1",
+      "cloudflare-vectorize",
+      "cloudflare-worker",
+      "cloudflare-workers",
+      "mcp",
+      "mcp-server"
+    ],
+    "language": "JavaScript",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-10-20T09:08:05Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-20T09:07:57.978Z",
+  "statut": "nouveau"
+}

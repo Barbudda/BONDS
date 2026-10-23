@@ -1,0 +1,39 @@
+{
+  "id": "c4d981ed64e88ccb3d569b266065c6e3a29c5945",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/ubukhari/booksguard",
+  "title": "ubukhari/booksguard",
+  "author": "ubukhari",
+  "publishedAt": "2026-10-19T07:29:37.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Nothing an AI writes to QuickBooks or Xero posts until you say yes: a hook for Claude Code, Cowork, Codex and Gemini CLI that holds every write through the QuickBooks and Xero MCP servers and APIs, with a dry-run diff and a per-client log. Local; no account.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "accounting",
+      "audit-log",
+      "bookkeeping",
+      "claude-code",
+      "claude-code-plugin",
+      "codex",
+      "cowork",
+      "gemini-cli",
+      "hooks",
+      "human-in-the-loop",
+      "mcp",
+      "quickbooks",
+      "quickbooks-online",
+      "typescript",
+      "xero"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-19T07:30:17Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-19T08:11:33.608Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "096856e04fc41835e62c6c91d4f0d9f1cbb4c94b",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/Nilsson86/ordewell",
+  "title": "Nilsson86/ordewell",
+  "author": "Nilsson86",
+  "publishedAt": "2026-10-18T09:21:56.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Multi-agent task orchestration for coding agents. Turn one goal into an ordered plan of tasks (each with its own runner, model and mode), then execute and verify the results.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "agentic",
+      "ai-agents",
+      "claude-code",
+      "cli",
+      "codex",
+      "coding-agents",
+      "developer-tools",
+      "multi-agent",
+      "open-source",
+      "opencode",
+      "orchestration",
+      "parallel",
+      "task-orchestration",
+      "tui"
+    ],
+    "language": "TypeScript",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-10-18T09:22:12Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-18T09:22:03.943Z",
+  "statut": "nouveau"
+}

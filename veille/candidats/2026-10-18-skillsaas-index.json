@@ -1,0 +1,30 @@
+{
+  "id": "a20526578a28977430c7848dec87d0bb598d0459",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/skillsaas/index",
+  "title": "skillsaas/index",
+  "author": "skillsaas",
+  "publishedAt": "2026-10-18T07:01:36.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Catalog of free MIT agent skills (SKILL.md) for Claude Code, Cursor and Codex: Microsoft Word, Excel, PowerPoint, Outlook and WPS Office. Machine-readable index.json.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-skills",
+      "claude-skills",
+      "microsoft-office",
+      "npm",
+      "skillsaas"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-10-18T07:01:50Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-18T09:22:03.943Z",
+  "statut": "nouveau"
+}

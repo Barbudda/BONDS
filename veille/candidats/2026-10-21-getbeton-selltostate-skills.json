@@ -1,0 +1,37 @@
+{
+  "id": "104b982356da6df6f9deaac7a29a181cbbf7e5cd",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/getbeton/selltostate-skills",
+  "title": "getbeton/selltostate-skills",
+  "author": "getbeton",
+  "publishedAt": "2026-10-21T07:51:29.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Sell to State skills and MCP plugin for AI agents: find open government tenders, research public buyers, track competitor contract wins in 60+ countries. Claude, ChatGPT/Codex, Cursor, Gemini CLI.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code-plugin",
+      "claude-skills",
+      "codex",
+      "cursor",
+      "gemini-cli-extension",
+      "govcon",
+      "government-contracts",
+      "mcp",
+      "mcp-server",
+      "public-procurement",
+      "rfp",
+      "tenders"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-10-21T08:05:08Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-21T08:19:14.864Z",
+  "statut": "nouveau"
+}

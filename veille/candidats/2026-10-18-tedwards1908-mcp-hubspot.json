@@ -1,0 +1,30 @@
+{
+  "id": "1bbd0504c6e1a9f536acae623c110c74eb2bebcd",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/tedwards1908/mcp-hubspot",
+  "title": "tedwards1908/mcp-hubspot",
+  "author": "tedwards1908",
+  "publishedAt": "2026-10-18T09:22:42.000Z",
+  "stars": 0,
+  "score": 0,
+  "description": "A Model Context Protocol (MCP) server that enables AI assistants to interact with HubSpot CRM data, providing built-in vector storage and caching mechanisms help overcome HubSpot API limitations while improving response times.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "crm",
+      "faiss",
+      "faiss-vector-database",
+      "hubspot",
+      "mcp-server",
+      "semantic-search"
+    ],
+    "language": null,
+    "license": "NOASSERTION",
+    "pushed_at": "2026-10-18T09:22:56Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-18T09:22:03.943Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "e49c977aeb502b232f9bbe5fe2390c2dfd2016ec",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/alphaparkinc/genpark-semver-dependency-resolver-agent-skill",
+  "title": "alphaparkinc/genpark-semver-dependency-resolver-agent-skill",
+  "author": "alphaparkinc",
+  "publishedAt": "2026-10-21T06:29:48.000Z",
+  "stars": 7,
+  "score": 6,
+  "description": "Semantic Versioning 2.0.0 range matcher and dependency tree resolver for multi-agent toolkits and plugins",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "automation",
+      "compatibility",
+      "dependency-resolver",
+      "developer-tools",
+      "mcp",
+      "package-manager",
+      "plugin-system",
+      "python-standard-library",
+      "semver",
+      "version-matcher"
+    ],
+    "language": "Python",
+    "license": null,
+    "pushed_at": "2026-10-21T06:30:17Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-21T08:19:14.864Z",
+  "statut": "nouveau"
+}

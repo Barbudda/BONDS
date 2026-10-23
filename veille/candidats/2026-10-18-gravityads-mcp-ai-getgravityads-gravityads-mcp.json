@@ -1,0 +1,26 @@
+{
+  "id": "63478bebf8a2fa7988bb4d3120e2f0c800ea9efc",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://portal.gravityads.dev/en/docs",
+  "title": "GravityAds MCP (ai.getgravityads/gravityads-mcp)",
+  "author": "ai.getgravityads",
+  "publishedAt": "2026-10-17T07:26:20.584Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Review authorized ad-account metrics with your AI assistant. Early access by invitation.",
+  "raw": {
+    "name": "ai.getgravityads/gravityads-mcp",
+    "version": "2026.10.17-early.1",
+    "repository": null,
+    "websiteUrl": "https://portal.gravityads.dev/en/docs",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-17T07:26:20.58411Z"
+  },
+  "collecteLe": "2026-10-18T09:22:03.943Z",
+  "statut": "nouveau"
+}

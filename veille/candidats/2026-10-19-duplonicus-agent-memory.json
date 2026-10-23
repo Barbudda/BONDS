@@ -1,0 +1,43 @@
+{
+  "id": "a79eb20604287eedd16770c37c38f4f50764a0d9",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/duplonicus/agent-memory",
+  "title": "duplonicus/agent-memory",
+  "author": "duplonicus",
+  "publishedAt": "2026-10-19T07:34:18.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Agent memory as plain files, mirrored into SurrealDB: graph links, full-text and vector search in one database, across every project.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "agent-memory",
+      "ai-agents",
+      "ai-memory",
+      "claude",
+      "claude-code",
+      "coding-agents",
+      "developer-tools",
+      "embeddings",
+      "hybrid-search",
+      "knowledge-graph",
+      "llm-memory",
+      "local-first",
+      "markdown",
+      "ollama",
+      "python",
+      "semantic-search",
+      "surrealdb",
+      "vector-search",
+      "wsl"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-19T08:00:48Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-19T08:11:33.608Z",
+  "statut": "nouveau"
+}

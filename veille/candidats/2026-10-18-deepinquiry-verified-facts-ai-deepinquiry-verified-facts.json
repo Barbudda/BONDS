@@ -1,0 +1,26 @@
+{
+  "id": "f8d05e09802f587becbc34e3ca8c46787b10562a",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://www.deepinquiry.ai/docs/mcp",
+  "title": "DeepInquiry Verified Facts (ai.deepinquiry/verified-facts)",
+  "author": "ai.deepinquiry",
+  "publishedAt": "2026-10-15T16:58:25.946Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Search and read short factual claims with cited sources, a verification tier and a signature.",
+  "raw": {
+    "name": "ai.deepinquiry/verified-facts",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://www.deepinquiry.ai/docs/mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-15T16:58:25.946028Z"
+  },
+  "collecteLe": "2026-10-18T09:22:03.943Z",
+  "statut": "nouveau"
+}

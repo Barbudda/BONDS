@@ -1,0 +1,34 @@
+{
+  "id": "8aff684955ab7fbcbb5ef458c28f66a711a4a1f0",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/TTNAN/earnings-card",
+  "title": "TTNAN/earnings-card",
+  "author": "TTNAN",
+  "publishedAt": "2026-10-18T03:58:55.000Z",
+  "stars": 1,
+  "score": 2,
+  "description": "输入股票代码，一键生成 7 张能直接发的财报卡，数据来自 SEC 官方财报。 | Turn any US stock into 7 share-ready earnings cards, built from official SEC filings.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "data-visualization",
+      "earnings",
+      "earnings-reports",
+      "finance",
+      "financial-data",
+      "sec-edgar",
+      "stock-market",
+      "stocks"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-18T09:04:54Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-18T09:22:03.943Z",
+  "statut": "nouveau"
+}

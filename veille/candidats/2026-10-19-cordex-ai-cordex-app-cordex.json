@@ -1,0 +1,26 @@
+{
+  "id": "c1121cbb05925abf2fde9cab06186f3fb76ad10e",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://app.cordex.ai/docs/mcp",
+  "title": "Cordex (ai.cordex.app/cordex)",
+  "author": "ai.cordex.app",
+  "publishedAt": "2026-10-19T06:19:54.616Z",
+  "stars": 0,
+  "score": -1,
+  "description": "WhatsApp CRM: inbox, contacts, deals, campaigns, AI agents, automations, ads and reports.",
+  "raw": {
+    "name": "ai.cordex.app/cordex",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://app.cordex.ai/docs/mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-19T06:19:54.616081Z"
+  },
+  "collecteLe": "2026-10-19T08:11:33.608Z",
+  "statut": "nouveau"
+}

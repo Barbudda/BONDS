@@ -1,0 +1,26 @@
+{
+  "id": "25048e34c9b822b6438cbe90f39dc74f9c99c8b3",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://agentic.aunoo.ai/agentic",
+  "title": "Aunoo Agentic (ai.aunoo/agentic)",
+  "author": "ai.aunoo",
+  "publishedAt": "2026-10-16T14:06:17.815Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Cited news coverage, source trust signals, consensus and foresight for AI agents, over MCP.",
+  "raw": {
+    "name": "ai.aunoo/agentic",
+    "version": "0.1.0",
+    "repository": null,
+    "websiteUrl": "https://agentic.aunoo.ai/agentic",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-16T14:06:17.815052Z"
+  },
+  "collecteLe": "2026-10-18T09:22:03.943Z",
+  "statut": "nouveau"
+}

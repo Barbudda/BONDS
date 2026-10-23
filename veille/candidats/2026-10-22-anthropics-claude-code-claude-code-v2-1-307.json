@@ -1,0 +1,20 @@
+{
+  "id": "2a7200426574942c83d1bd1d83b4056ce8b2dc79",
+  "source": "atom-feeds",
+  "kind": "cli",
+  "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.307",
+  "title": "anthropics/claude-code — Claude Code v2.1.307",
+  "author": null,
+  "publishedAt": "2026-10-21T22:16:38.000Z",
+  "stars": 0,
+  "score": 7,
+  "description": "• Added /claude-api api-version to move Claude API code to API version 2026-10-21 • Added the claude_code.safety_event OpenTelemetry event for each tool call a permission rule, auto mode, a safety check, a hook or the sandbox stopped, prompted or sent back • Fixed requests failing with a model-not-f",
+  "raw": {
+    "repo": "anthropics/claude-code",
+    "feed": "changelog",
+    "feedUrl": "https://raw.githubusercontent.com/anthropics/claude-code/main/feed.xml",
+    "entryId": "https://github.com/anthropics/claude-code/releases/tag/v2.1.307"
+  },
+  "collecteLe": "2026-10-22T07:00:05.888Z",
+  "statut": "nouveau"
+}

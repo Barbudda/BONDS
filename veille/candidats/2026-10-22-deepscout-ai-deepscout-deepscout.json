@@ -1,0 +1,26 @@
+{
+  "id": "04c39047e59aea749dc8c2400cf4e8c036ec8b53",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://deepscout.ai/en/dev",
+  "title": "DeepScout (ai.deepscout/deepscout)",
+  "author": "ai.deepscout",
+  "publishedAt": "2026-10-21T11:57:25.671Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Scrape any e-shop and match products across shops without EAN. API & MCP for AI agents.",
+  "raw": {
+    "name": "ai.deepscout/deepscout",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://deepscout.ai/en/dev",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-21T11:57:25.671843Z"
+  },
+  "collecteLe": "2026-10-22T07:00:05.888Z",
+  "statut": "nouveau"
+}

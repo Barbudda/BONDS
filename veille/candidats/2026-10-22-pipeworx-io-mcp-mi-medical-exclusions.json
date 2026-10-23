@@ -1,0 +1,29 @@
+{
+  "id": "010bf3e9b346cfcb2c5fa43c40f37cb19b56d1aa",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/pipeworx-io/mcp-mi-medical-exclusions",
+  "title": "pipeworx-io/mcp-mi-medical-exclusions",
+  "author": "pipeworx-io",
+  "publishedAt": "2026-10-22T04:14:30.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Michigan Medicaid provider sanctions screening: the Michigan Department of Health and Human Services (MDHHS) 'List of Sanctioned Providers'. State counterpart to the federal HHS OIG LEIE (leie pack) and sibling of il/tx/ny/ca/fl-medical-exclusions.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "mcp",
+      "mcp-server",
+      "mi-medical-exclusions",
+      "model-context-protocol",
+      "pipeworx"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-22T04:14:34Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-22T07:00:05.888Z",
+  "statut": "nouveau"
+}

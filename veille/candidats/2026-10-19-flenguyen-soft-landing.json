@@ -1,0 +1,29 @@
+{
+  "id": "9848f96cfa66e9ed5219daff357427970a6fc92a",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/flenguyen/soft-landing",
+  "title": "flenguyen/soft-landing",
+  "author": "flenguyen",
+  "publishedAt": "2026-10-19T04:49:01.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "A 30-second breath while Claude works, and a 2-minute landing when you're done. A Claude plugin for chat, Cowork and Claude Code.",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "breathing",
+      "claude",
+      "claude-code",
+      "claude-plugin",
+      "plugin"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-19T04:49:39Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-19T08:11:33.608Z",
+  "statut": "nouveau"
+}

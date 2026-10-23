@@ -1,0 +1,30 @@
+{
+  "id": "517a72fb0bff52d3b00fe95cb0d73f17f334f6d7",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/sara-hamza/property-contacts-claude",
+  "title": "sara-hamza/property-contacts-claude",
+  "author": "sara-hamza",
+  "publishedAt": "2026-10-20T01:40:16.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Claude plugin + skill: give it an address, get the businesses there and the building / strata / facilities manager, with sources and confidence.",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "australia",
+      "claude-code",
+      "claude-plugin",
+      "claude-skill",
+      "property-management",
+      "strata"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-20T03:46:46Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-20T09:07:57.978Z",
+  "statut": "nouveau"
+}

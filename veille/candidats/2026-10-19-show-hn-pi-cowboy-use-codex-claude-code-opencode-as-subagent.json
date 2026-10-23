@@ -1,0 +1,21 @@
+{
+  "id": "5f1a0d7cfbdfd0bf0c59af906d53fed633c0d67c",
+  "source": "hn",
+  "kind": "inconnu",
+  "url": "https://github.com/electric-dragon-80000v/pi-cowboy",
+  "title": "Show HN: Pi-cowboy – use Codex, Claude Code, OpenCode as subagents",
+  "author": "suoloordi",
+  "publishedAt": "2026-10-18T16:04:57.000Z",
+  "stars": 6,
+  "score": 3,
+  "description": "pi-cowboy is an agent orchestrator for Pi( https:&#x2F;&#x2F;pi.dev ) and Herdr( https:&#x2F;&#x2F;github.com&#x2F;herdrdev&#x2F;herdr ). Break large jobs into focused subtasks, hand them off to background agents running in parallel, and consolidate the results when they finish. Each agent runs in a",
+  "raw": {
+    "objectID": "50142277",
+    "hnUrl": "https://news.ycombinator.com/item?id=50142277",
+    "points": 6,
+    "num_comments": 1,
+    "query": "claude code"
+  },
+  "collecteLe": "2026-10-19T08:11:33.608Z",
+  "statut": "nouveau"
+}

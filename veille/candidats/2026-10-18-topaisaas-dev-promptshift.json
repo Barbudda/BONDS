@@ -1,0 +1,37 @@
+{
+  "id": "6971cac4fdbd362ed59b499953035580f8d6aa78",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/topaisaas-dev/promptshift",
+  "title": "topaisaas-dev/promptshift",
+  "author": "topaisaas-dev",
+  "publishedAt": "2026-10-17T14:36:37.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Deterministic AST Transpiler & STDIO MCP Server for AI Coding Agents (Cursor, Claude Code, Windsurf, Copilot, Cline, Aider)",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "ai-agents",
+      "aider",
+      "claude-code",
+      "cline",
+      "copilot",
+      "cursor",
+      "cursorrules",
+      "developer-tools",
+      "github-action",
+      "mcp",
+      "model-context-protocol",
+      "transpiler",
+      "windsurf"
+    ],
+    "language": "TypeScript",
+    "license": null,
+    "pushed_at": "2026-10-18T09:06:29Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-18T09:22:03.943Z",
+  "statut": "nouveau"
+}

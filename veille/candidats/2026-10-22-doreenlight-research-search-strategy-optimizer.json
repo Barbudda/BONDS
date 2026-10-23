@@ -1,0 +1,30 @@
+{
+  "id": "1f1b09773724ada9a78c656b6a0222510dd8209f",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/DoreenLight/research-search-strategy-optimizer",
+  "title": "DoreenLight/research-search-strategy-optimizer",
+  "author": "DoreenLight",
+  "publishedAt": "2026-10-22T06:01:26.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "把自然语言科研意图转成有文献证据支撑、可执行、可追溯、可评估的检索策略（Agent Skill + Python）",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "literature-search",
+      "openalex",
+      "pubmed",
+      "python",
+      "research"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-22T06:01:44Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-22T07:00:05.888Z",
+  "statut": "nouveau"
+}

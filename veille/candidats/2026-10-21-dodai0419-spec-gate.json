@@ -1,0 +1,30 @@
+{
+  "id": "798b48fd02723d822b7f9ad6c45c462cd0940c81",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/Dodai0419/spec-gate",
+  "title": "Dodai0419/spec-gate",
+  "author": "Dodai0419",
+  "publishedAt": "2026-10-21T08:11:06.000Z",
+  "stars": 0,
+  "score": 1,
+  "description": "Fail CI when an agent-written spec is not ready: spec-kit placeholders, broken IDs, untested adjectives, orphan tasks. No LLM.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "ci",
+      "claude-code",
+      "codex",
+      "linter",
+      "spec-driven-development",
+      "spec-kit"
+    ],
+    "language": "Python",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-10-21T08:11:12Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-21T08:19:14.864Z",
+  "statut": "nouveau"
+}

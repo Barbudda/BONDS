@@ -1,0 +1,21 @@
+{
+  "id": "652867036fb77ce55101a53335f4e5ee45f13df6",
+  "source": "hn",
+  "kind": "inconnu",
+  "url": "https://news.ycombinator.com/item?id=50181801",
+  "title": "Ask HN: How do you keep your setup secure when using harnesses?",
+  "author": "terabytest",
+  "publishedAt": "2026-10-21T14:38:08.000Z",
+  "stars": 1,
+  "score": 2,
+  "description": "Harnesses like Claude Code and Codex have extensive access to the machine you’re running them on and secrets stored there. The risk compounds when you use MCPs or API credentials to have the agent perform tasks on a schedule. If anyone gains access to your account, they can gain access to a huge att",
+  "raw": {
+    "objectID": "50181801",
+    "hnUrl": "https://news.ycombinator.com/item?id=50181801",
+    "points": 1,
+    "num_comments": 3,
+    "query": "claude skill"
+  },
+  "collecteLe": "2026-10-22T07:00:05.888Z",
+  "statut": "nouveau"
+}

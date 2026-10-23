@@ -1,0 +1,29 @@
+{
+  "id": "c52d9a4c7d7dfa60d32a6c435f2f3b4260974e87",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/CatsMansion/alpha-despeckle",
+  "title": "CatsMansion/alpha-despeckle",
+  "author": "CatsMansion",
+  "publishedAt": "2026-10-18T00:53:23.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "清除已完成抠像的透明底 PNG 中残留的细小像素块：半透明雾状残渣（alpha 低于阈值）与孤岛碎块（小面积 alpha 连通域）。当用户要求「清理抠像残留、去除 PNG 上的小碎点/杂点/残渣、despeckle、清透明底噪点」时使用。默认 dry-run 报告，确认后才写回并自动生成字节级备份。",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "claude-skills",
+      "despeckle",
+      "image-processing"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-18T07:31:42Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-18T09:22:03.943Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "b2cc88a0578842ce16d5542284866ddb17a4da44",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Natsuki-Kaede/purify-codex",
+  "title": "Natsuki-Kaede/purify-codex",
+  "author": "Natsuki-Kaede",
+  "publishedAt": "2026-10-21T07:49:50.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Plain-reporting rules for AI coding agents, and a skill that audits Codex-style pollution in agent setups and repositories. Install: npx github:Natsuki-Kaede/purify-codex",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "agents-md",
+      "claude-code",
+      "codex",
+      "prompt-engineering"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-21T08:14:55Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-21T08:19:14.864Z",
+  "statut": "nouveau"
+}

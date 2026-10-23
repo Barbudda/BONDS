@@ -1,0 +1,21 @@
+{
+  "id": "ea88fed86de9d9f9794e398dac9fa72704b07818",
+  "source": "hn",
+  "kind": "inconnu",
+  "url": "https://news.ycombinator.com/item?id=50161254",
+  "title": "Ask HN: What's your SSH terminal workflow like?",
+  "author": "otherayden",
+  "publishedAt": "2026-10-20T04:10:14.000Z",
+  "stars": 2,
+  "score": 2,
+  "description": "I recently transitioned into doing most of my work via SSH running on an old server I've had lying around my house. Currently using tmux, ssh, neovim for file editing, and switching between claude code and codex for terminal coding agents. Is this as good of a setup as one can get? Anything I'm miss",
+  "raw": {
+    "objectID": "50161254",
+    "hnUrl": "https://news.ycombinator.com/item?id=50161254",
+    "points": 2,
+    "num_comments": 3,
+    "query": "claude code"
+  },
+  "collecteLe": "2026-10-20T09:07:57.978Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "694e709bfb0058c048cc9d80da076520cb4bfdd9",
+  "source": "npm",
+  "kind": "skill",
+  "url": "https://www.npmjs.com/package/@workos/skills",
+  "title": "@workos/skills",
+  "author": "GitHub Actions",
+  "publishedAt": "2026-10-19T20:41:11.475Z",
+  "stars": 0,
+  "score": 5,
+  "description": "WorkOS Skills for AI coding agents — AuthKit, SSO, Directory Sync, RBAC, and more",
+  "raw": {
+    "version": "0.8.1",
+    "repository": "https://github.com/workos/skills",
+    "homepage": "https://github.com/workos/skills#readme",
+    "license": "MIT",
+    "keywords": [
+      "ai-agents",
+      "authkit",
+      "claude-code",
+      "skills",
+      "sso",
+      "workos"
+    ],
+    "downloadsWeekly": 6030,
+    "keyword": "claude-code"
+  },
+  "collecteLe": "2026-10-20T09:07:57.978Z",
+  "statut": "nouveau"
+}

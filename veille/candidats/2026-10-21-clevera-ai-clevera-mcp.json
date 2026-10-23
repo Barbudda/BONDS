@@ -1,0 +1,26 @@
+{
+  "id": "05864a6e8feaec92d5eb16ff70d175d9c84c1814",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://www.clevera.ai/mcp",
+  "title": "Clevera (ai.clevera/mcp)",
+  "author": "ai.clevera",
+  "publishedAt": "2026-10-21T00:00:09.877Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Make how-to videos, social clips and help articles from Claude or ChatGPT, and run your help center.",
+  "raw": {
+    "name": "ai.clevera/mcp",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://www.clevera.ai/mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-21T00:00:09.877497Z"
+  },
+  "collecteLe": "2026-10-21T08:19:14.864Z",
+  "statut": "nouveau"
+}

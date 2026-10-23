@@ -1,0 +1,29 @@
+{
+  "id": "a7d97511306ade8e552f2a5b6400f19ef39c914c",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/Suydev/ccp",
+  "title": "Suydev/ccp",
+  "author": "Suydev",
+  "publishedAt": "2026-10-21T03:46:46.000Z",
+  "stars": 0,
+  "score": 1,
+  "description": "Persistent Claude Code control plane for Termux: Stop-gate hooks, session bookends, supervisor loop",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "android",
+      "claude-code",
+      "hooks",
+      "supervisor",
+      "termux"
+    ],
+    "language": "Shell",
+    "license": "MIT",
+    "pushed_at": "2026-10-21T08:19:02Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-21T08:19:14.864Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "3db3b5b5fc929bba4fcd530ee82c0b09927b120a",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/victorwangzx/chinese-character-handwriting",
+  "title": "victorwangzx/chinese-character-handwriting",
+  "author": "victorwangzx",
+  "publishedAt": "2026-10-22T06:17:36.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "An Agent Skill for stroke-by-stroke Chinese handwriting diagrams, high-resolution images and optional A4 printable worksheets.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "chinese",
+      "education",
+      "handwriting",
+      "stroke-order"
+    ],
+    "language": "Python",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-10-22T06:21:58Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-22T07:00:05.888Z",
+  "statut": "nouveau"
+}

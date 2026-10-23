@@ -1,0 +1,29 @@
+{
+  "id": "178d918b9c908db808b85dbdf666cd6da5bb7c0c",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/authrain-cloud-abdullahformuli/skill-audit",
+  "title": "authrain-cloud-abdullahformuli/skill-audit",
+  "author": "authrain-cloud-abdullahformuli",
+  "publishedAt": "2026-10-18T07:45:43.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Find which AI agent skills need repair, overlap, or need testing before keeping, simplifying, or retiring them",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "audit",
+      "claude-code",
+      "codex"
+    ],
+    "language": "Python",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-10-18T07:45:48Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-18T09:22:03.943Z",
+  "statut": "nouveau"
+}

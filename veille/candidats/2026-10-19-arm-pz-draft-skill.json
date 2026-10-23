@@ -1,0 +1,34 @@
+{
+  "id": "1372c73382a6b2464986f40c0ebd1d3a78b12052",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/arm-pz/draft-skill",
+  "title": "arm-pz/draft-skill",
+  "author": "arm-pz",
+  "publishedAt": "2026-10-19T04:34:35.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent skill that creates a new skill from an idea: confirms the purpose before writing, checks installed siblings for overlap, splits scripts/references/assets, writes a description that triggers, validates with check_skill.py. Qoder, Claude Code.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skill",
+      "agent-skills",
+      "ai-agents",
+      "claude-code",
+      "claude-skills",
+      "developer-tools",
+      "documentation",
+      "prompt-engineering",
+      "qoder",
+      "skill-creation"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-10-19T06:02:49Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-19T08:11:33.608Z",
+  "statut": "nouveau"
+}

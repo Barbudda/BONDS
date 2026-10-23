@@ -1,0 +1,38 @@
+{
+  "id": "75c0422833269ddac96484cdadbffe2d45d16c1b",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/abigaila6591/mcp-virustotal",
+  "title": "abigaila6591/mcp-virustotal",
+  "author": "abigaila6591",
+  "publishedAt": "2026-10-19T06:32:15.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "MCP server for VirusTotal API — analyze URLs, files, IPs, and domains with comprehensive security reports, relationship analysis, and pagination support.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-tools",
+      "claude",
+      "cybersecurity",
+      "ioc",
+      "malware-analysis",
+      "malware-detection",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "security",
+      "threat-intelligence",
+      "typescript",
+      "virus-scanning",
+      "virustotal"
+    ],
+    "language": "TypeScript",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-10-19T06:32:24Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-19T08:11:33.608Z",
+  "statut": "nouveau"
+}

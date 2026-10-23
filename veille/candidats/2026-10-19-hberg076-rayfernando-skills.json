@@ -1,0 +1,35 @@
+{
+  "id": "53f06216fe19d29e6a4cde8bce127e28787e9c1f",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/hberg076/rayfernando-skills",
+  "title": "hberg076/rayfernando-skills",
+  "author": "hberg076",
+  "publishedAt": "2026-10-19T06:24:54.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Ray Fernando's collection of Skill files for AI coding agents. First up: running-bug-review-board, a real-user QA workflow with a Bug Review Board (BRB) feedback loop.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "ai-agents",
+      "bug-review-board",
+      "claude-code",
+      "claude-skills",
+      "codex",
+      "cursor",
+      "manual-testing",
+      "qa",
+      "real-user-testing",
+      "skills",
+      "skills-files"
+    ],
+    "language": "Python",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-10-19T06:25:17Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-19T08:11:33.608Z",
+  "statut": "nouveau"
+}

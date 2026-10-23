@@ -1,0 +1,41 @@
+{
+  "id": "5a7c0394bedaf599535f4b526fbd4f079a730213",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/johnnalvx/ThinkSpec",
+  "title": "johnnalvx/ThinkSpec",
+  "author": "johnnalvx",
+  "publishedAt": "2026-10-22T05:54:26.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "think-spec: a Claude Code plugin for spec-driven development, inspired by Spec-Kit. Take a feature from constitution to EARS spec, plan, test-first tasks and per-requirement validation, with subagents for review, tests and security. Works in any project language. Early release, testers wanted.",
+  "raw": {
+    "topic": "claude-code-skills",
+    "topics": [
+      "agentic-coding",
+      "ai-agents",
+      "ai-coding",
+      "claude-code",
+      "claude-code-marketplace",
+      "claude-code-plugin",
+      "claude-code-skills",
+      "claude-code-subagents",
+      "developer-tools",
+      "ears-requirements",
+      "gherkin",
+      "requirements-engineering",
+      "sdd",
+      "spec-driven-development",
+      "spec-kit",
+      "tdd",
+      "traceability"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-22T06:00:54Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-22T07:00:05.888Z",
+  "statut": "nouveau"
+}

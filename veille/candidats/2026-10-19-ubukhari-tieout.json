@@ -1,0 +1,39 @@
+{
+  "id": "9e756a6b688adcc37aecfe39251988afe9b2eb5b",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/ubukhari/tieout",
+  "title": "ubukhari/tieout",
+  "author": "ubukhari",
+  "publishedAt": "2026-10-19T06:49:00.000Z",
+  "stars": 0,
+  "score": 1,
+  "description": "Tie Stripe payouts to your bank deposits, and your QuickBooks or Xero books to your bank statement month by month, from your own CSV exports: timing, fees, refunds and disputes, and what does not tie with the likely reason. Local; no account, no bank linking.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "accounting",
+      "bank-reconciliation",
+      "bookkeeping",
+      "catch-up-bookkeeping",
+      "claude-code-plugin",
+      "cli",
+      "mcp",
+      "mcp-server",
+      "quickbooks",
+      "reconciliation",
+      "small-business",
+      "stripe",
+      "stripe-payouts",
+      "typescript",
+      "xero"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-19T06:49:09Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-19T08:11:33.608Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "1306d07d5c920f25ac587e86e8fca55ec554807e",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/vramglass/mcp",
+  "title": "vramglass/mcp",
+  "author": "vramglass",
+  "publishedAt": "2026-10-22T05:14:37.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Remote MCP server for live GPU prices, VRAM requirements and local LLM hardware planning.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "gpu",
+      "gpu-prices",
+      "llm",
+      "local-llm",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "vram",
+      "vramglass"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-10-22T06:25:36Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-22T07:00:05.888Z",
+  "statut": "nouveau"
+}

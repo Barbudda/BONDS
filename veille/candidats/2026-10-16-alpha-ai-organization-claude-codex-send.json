@@ -1,0 +1,28 @@
+{
+  "id": "9607cb01d21a26a5dedf4e6cb2f2c8bd4704e004",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Alpha-AI-Organization/claude-codex-send",
+  "title": "Alpha-AI-Organization/claude-codex-send",
+  "author": "Alpha-AI-Organization",
+  "publishedAt": "2026-10-16T05:59:15.000Z",
+  "stars": 1,
+  "score": 4,
+  "description": "Two small skills that let Claude Code and Codex sessions message each other on the same machine.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "codex",
+      "multi-agent"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-16T05:59:21Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-16T08:10:48.711Z",
+  "statut": "nouveau"
+}

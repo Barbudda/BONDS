@@ -1,0 +1,26 @@
+{
+  "id": "304f91f64568ccb2251ec69980b84056067a79ce",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://www.haggl.ai/coding-agents",
+  "title": "haggl.ai for merchants (ai.haggl/merchant)",
+  "author": "ai.haggl",
+  "publishedAt": "2026-10-16T12:35:48.862Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Run your haggl.ai sales agent from your assistant: budget, max discount, results. Sign-in required.",
+  "raw": {
+    "name": "ai.haggl/merchant",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://www.haggl.ai/coding-agents",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-16T12:35:48.862062Z"
+  },
+  "collecteLe": "2026-10-18T09:22:03.943Z",
+  "statut": "nouveau"
+}

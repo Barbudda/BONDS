@@ -1,0 +1,31 @@
+{
+  "id": "8092b1eaa2bcd7bdf6299fb24b4077c888bf4e1e",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/SyncSignature/mcp",
+  "title": "SyncSignature/mcp",
+  "author": "SyncSignature",
+  "publishedAt": "2026-10-22T05:45:21.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "SyncSignature Email Signatures MCP server: manage team email signatures from Claude, ChatGPT, Cursor, Gemini CLI and any MCP client. Manifests and agent skill.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-plugin",
+      "cursor-plugin",
+      "email-signature",
+      "gemini-cli-extension",
+      "mcp",
+      "mcp-server"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-10-22T06:15:01Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-22T07:00:05.888Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "6fe60009c50c75d70b8501fd35604584fbfbb341",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://filedone.ai/developers",
+  "title": "filedone (ai.filedone/filedone)",
+  "author": "ai.filedone",
+  "publishedAt": "2026-10-16T01:19:49.314Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Merge, split, compress, OCR and translate PDFs, pull tables into Excel, and edit PDFs and photos.",
+  "raw": {
+    "name": "ai.filedone/filedone",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://filedone.ai/developers",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-16T01:19:49.3145Z"
+  },
+  "collecteLe": "2026-10-18T09:22:03.943Z",
+  "statut": "nouveau"
+}

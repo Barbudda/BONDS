@@ -1,0 +1,42 @@
+{
+  "id": "66ce02b951dda5fe5cb3bdbd0b4c0757bc067644",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/DavidLee2026/CashLens",
+  "title": "DavidLee2026/CashLens",
+  "author": "DavidLee2026",
+  "publishedAt": "2026-10-19T07:01:20.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "CashLens 帮小项目制公司算清一个项目的真实成本，让下次报价有据可依：把散在微信、支付宝、票据、报销表里的钱归到一个项目上，每个数字都能追到账本里的一条记录。AI 只做理解，不做计算——金额、区间与报价由本地引擎算出。原型 / 早期验证阶段，开源。",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai",
+      "bookkeeping",
+      "cash-flow",
+      "cashflow",
+      "cashflow-forecast",
+      "excel",
+      "fastapi",
+      "financial-analysis",
+      "freelancer",
+      "indie-hacker",
+      "invoicing",
+      "llm",
+      "nextjs",
+      "ocr",
+      "receipt-scanner",
+      "smb",
+      "solopreneur"
+    ],
+    "language": "Python",
+    "license": null,
+    "pushed_at": "2026-10-19T07:09:29Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-19T08:11:33.608Z",
+  "statut": "nouveau"
+}

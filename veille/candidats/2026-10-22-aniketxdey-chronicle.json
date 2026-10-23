@@ -1,0 +1,32 @@
+{
+  "id": "bc98a7e1a6843a5a40e05f349978f0994090e44d",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/aniketxdey/chronicle",
+  "title": "aniketxdey/chronicle",
+  "author": "aniketxdey",
+  "publishedAt": "2026-10-22T01:44:22.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Local screen + system-event recorder that builds a knowledge graph and serves it to computer-use agents over MCP",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "ai-agents",
+      "claude-plugin",
+      "computer-use",
+      "gemini-cli-extension",
+      "knowledge-graph",
+      "macos",
+      "mcp",
+      "mcp-server"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-22T02:21:50Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-22T07:00:05.888Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "4ecba10ad627c2abaf0e0c9006c9059c0a4db997",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/eugenioenko/ttt-mcp",
+  "title": "eugenioenko/ttt-mcp",
+  "author": "eugenioenko",
+  "publishedAt": "2026-10-21T06:43:04.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "MCP server and Lua plugin for discovering and controlling live ttt editor sessions.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "go",
+      "lua-plugin",
+      "mcp",
+      "mcp-server",
+      "terminal-editor",
+      "ttt"
+    ],
+    "language": "Go",
+    "license": "MIT",
+    "pushed_at": "2026-10-21T06:59:33Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-21T08:19:14.864Z",
+  "statut": "nouveau"
+}

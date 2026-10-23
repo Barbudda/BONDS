@@ -1,0 +1,39 @@
+{
+  "id": "b2a3f9f89480d98771b1f4feae102de3927f3543",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/Prateekiiitg56/MasterAPi",
+  "title": "Prateekiiitg56/MasterAPi",
+  "author": "Prateekiiitg56",
+  "publishedAt": "2026-10-22T00:46:17.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Self-hosted gateway for your AI API keys: store keys under names, call any model by name. Bulk-key rotation, OpenAI-compatible API, dashboard, and an MCP server with sandboxed Code Mode for coding agents.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-gateway",
+      "anthropic",
+      "api-keys",
+      "code-mode",
+      "deno",
+      "fastapi",
+      "gemini",
+      "llm",
+      "llm-gateway",
+      "mcp",
+      "mcp-server",
+      "openai",
+      "openrouter",
+      "python",
+      "self-hosted"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-22T02:31:10Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-22T07:00:05.888Z",
+  "statut": "nouveau"
+}

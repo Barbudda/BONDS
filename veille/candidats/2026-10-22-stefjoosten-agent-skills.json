@@ -1,0 +1,33 @@
+{
+  "id": "6f0f12e61aec1918aa2862b8b1a676904b8d35b0",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/stefjoosten/agent-skills",
+  "title": "stefjoosten/agent-skills",
+  "author": "stefjoosten",
+  "publishedAt": "2026-10-22T05:35:02.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent Skills (SKILL.md) for Ampersand and relation algebra: explain rules, drive prototype APIs, import data, document schemas. Works with Claude Code, Cursor, Codex.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "ampersand",
+      "claude-code",
+      "claude-skills",
+      "codex",
+      "cursor",
+      "relation-algebra",
+      "skill-md"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-22T05:35:07Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-22T07:00:05.888Z",
+  "statut": "nouveau"
+}

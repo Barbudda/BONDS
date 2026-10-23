@@ -1,0 +1,29 @@
+{
+  "id": "2e385f889dcc1046c849295bb2c05b8a9ea2354f",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/jiangshirong/FreeShip-MCP",
+  "title": "jiangshirong/FreeShip-MCP",
+  "author": "jiangshirong",
+  "publishedAt": "2026-10-22T06:06:13.000Z",
+  "stars": 1,
+  "score": 3,
+  "description": "Local Windows MCP server for native FreeShip hull transformation, hydrostatics, linesplans and Excel export.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "freeship",
+      "hydrostatics",
+      "mcp-server",
+      "naval-architecture",
+      "windows"
+    ],
+    "language": "Python",
+    "license": "GPL-3.0",
+    "pushed_at": "2026-10-22T06:38:12Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-22T07:00:05.888Z",
+  "statut": "nouveau"
+}

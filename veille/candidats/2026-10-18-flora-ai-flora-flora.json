@@ -1,0 +1,26 @@
+{
+  "id": "81d275674442b69b83ea5efb62be87d215b34a33",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/florafauna-ai/flora-mcp-skills",
+  "title": "FLORA (ai.flora/flora)",
+  "author": "ai.flora",
+  "publishedAt": "2026-10-16T18:30:47.612Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Generate and edit images, video, audio, text and 3D on FLORA's AI creative canvas.",
+  "raw": {
+    "name": "ai.flora/flora",
+    "version": "0.11.5",
+    "repository": "https://github.com/florafauna-ai/flora-mcp-skills",
+    "websiteUrl": "https://flora.ai/mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-16T18:30:47.612508Z"
+  },
+  "collecteLe": "2026-10-18T09:22:03.943Z",
+  "statut": "nouveau"
+}

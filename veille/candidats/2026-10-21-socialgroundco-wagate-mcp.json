@@ -1,0 +1,29 @@
+{
+  "id": "5ad68bcd4654a99554f4084afa9e087bb5f3ef9b",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/socialgroundco/wagate-mcp",
+  "title": "socialgroundco/wagate-mcp",
+  "author": "socialgroundco",
+  "publishedAt": "2026-10-21T06:44:04.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "WaGate MCP server: read WhatsApp chats and groups, and send messages when allowed, through the WaGate API.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "api",
+      "mcp",
+      "mcp-server",
+      "webhooks",
+      "whatsapp"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-21T06:44:10Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-21T08:19:14.864Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "35ab81cad1eeae2af0675ad5d7499511cd0aaefd",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/nikhilrai-tech/seatbelt-for-AI-agents",
+  "title": "nikhilrai-tech/seatbelt-for-AI-agents",
+  "author": "nikhilrai-tech",
+  "publishedAt": "2026-10-19T05:45:05.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "A seatbelt for AI coding agents: reads the shell commands an agent is about to run and blocks or asks before the dangerous ones. Secrets, prod deletes, prompt injection. Zero dependencies.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "agent-security",
+      "ai-agents",
+      "ai-safety",
+      "claude-code",
+      "cli",
+      "devops",
+      "devsecops",
+      "guardrails",
+      "kubernetes",
+      "llm",
+      "prompt-injection",
+      "python",
+      "security",
+      "shell",
+      "terraform"
+    ],
+    "language": "Python",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-10-19T07:35:03Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-19T08:11:33.608Z",
+  "statut": "nouveau"
+}

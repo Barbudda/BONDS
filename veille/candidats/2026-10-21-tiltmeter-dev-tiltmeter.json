@@ -1,0 +1,32 @@
+{
+  "id": "7377d4b524316b576b96fab8676069954914cc51",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/tiltmeter-dev/tiltmeter",
+  "title": "tiltmeter-dev/tiltmeter",
+  "author": "tiltmeter-dev",
+  "publishedAt": "2026-10-21T01:26:38.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Early-warning system for the third-party APIs your AI agents depend on: detects schema drift, explains it, and exposes it over MCP.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "api-monitoring",
+      "json-schema",
+      "langgraph",
+      "mcp",
+      "mcp-server",
+      "python",
+      "schema-drift"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-21T03:27:08Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-21T08:19:14.864Z",
+  "statut": "nouveau"
+}

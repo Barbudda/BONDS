@@ -1,0 +1,29 @@
+{
+  "id": "85e366c889d7e0ec6d4f04102d963590cebd4fd1",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/bboxeriche/tencent-cvm-mcp-ops-skill",
+  "title": "bboxeriche/tencent-cvm-mcp-ops-skill",
+  "author": "bboxeriche",
+  "publishedAt": "2026-10-19T06:40:00.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Tencent Cloud CVM agent skill for Codex and WorkBuddy: MCP operations, billing and vouchers, with a Python SDK template.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "codex",
+      "mcp",
+      "tencent-cloud",
+      "workbuddy"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-19T06:40:05Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-19T08:11:33.608Z",
+  "statut": "nouveau"
+}

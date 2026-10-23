@@ -1,0 +1,26 @@
+{
+  "id": "827cfa59fc4c4c92d9556bc0e35285c79497fb65",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://registry.modelcontextprotocol.io/v0/servers/ai.com.nlp%2Fopen-model-catalog",
+  "title": "NLP.COM.AI Open Model Catalog (ai.com.nlp/open-model-catalog)",
+  "author": "ai.com.nlp",
+  "publishedAt": "2026-10-18T10:51:28.336Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Search curated open-weight AI model releases, licenses, architectures, and primary sources.",
+  "raw": {
+    "name": "ai.com.nlp/open-model-catalog",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": null,
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-18T10:51:28.336397Z"
+  },
+  "collecteLe": "2026-10-19T08:11:33.608Z",
+  "statut": "nouveau"
+}

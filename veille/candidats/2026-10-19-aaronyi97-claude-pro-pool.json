@@ -1,0 +1,29 @@
+{
+  "id": "2647369a7fed9860b8bbcb29a2db60b90697f4c6",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/aaronyi97/claude-pro-pool",
+  "title": "aaronyi97/claude-pro-pool",
+  "author": "aaronyi97",
+  "publishedAt": "2026-10-19T07:24:22.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "让主对话一直跑：把 Claude Code 子 Agent 派到你自己的其他 Pro 账号上，按余量选号、撞限额自动换号续跑 | Dispatch Claude Code sub-agents across your own Pro/Max accounts",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "ai-agents",
+      "claude",
+      "claude-code",
+      "multi-account",
+      "subagents"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-19T07:26:05Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-19T08:11:33.608Z",
+  "statut": "nouveau"
+}

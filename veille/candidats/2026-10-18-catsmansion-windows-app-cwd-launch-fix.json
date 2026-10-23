@@ -1,0 +1,30 @@
+{
+  "id": "e0f2e08e1867d47ccf0cfa2521c5496767e5e5b8",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/CatsMansion/windows-app-cwd-launch-fix",
+  "title": "CatsMansion/windows-app-cwd-launch-fix",
+  "author": "CatsMansion",
+  "publishedAt": "2026-10-18T00:54:30.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "排查并修复「Windows 下打包好的程序，双击就崩，报找不到 res/xxx 之类的相对路径文件」这一类问题。含四步排除法（行尾 / start 继承 / 文件是否真的缺失 / CWD 归因）、A-B 对照复现、以及一个带自检分支的加固启动器模板。",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "claude-skills",
+      "launcher",
+      "path",
+      "windows"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-10-18T07:28:20Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-18T09:22:03.943Z",
+  "statut": "nouveau"
+}

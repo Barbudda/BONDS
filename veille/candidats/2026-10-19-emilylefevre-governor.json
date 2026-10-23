@@ -1,0 +1,35 @@
+{
+  "id": "66a0f9b181147129080123411683c9953311aede",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/emilylefevre/governor",
+  "title": "emilylefevre/governor",
+  "author": "emilylefevre",
+  "publishedAt": "2026-10-19T06:22:24.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Claude Code usage governor: compact professional output, context slimming, tool-output filtering, telemetry, and drift guardrails.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "ai-tools",
+      "claude-ai",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-skills",
+      "cli",
+      "context-window",
+      "developer-tools",
+      "llm",
+      "prompt-engineering",
+      "token-optimization"
+    ],
+    "language": "Python",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-10-19T06:28:37Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-19T08:11:33.608Z",
+  "statut": "nouveau"
+}

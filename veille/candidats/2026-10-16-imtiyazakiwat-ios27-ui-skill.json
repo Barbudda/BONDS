@@ -1,0 +1,35 @@
+{
+  "id": "8ebaed2aa92e18c7d24fb195ec6d444ddd9e352f",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/imtiyazakiwat/ios27-ui-skill",
+  "title": "imtiyazakiwat/ios27-ui-skill",
+  "author": "imtiyazakiwat",
+  "publishedAt": "2026-10-16T05:46:55.000Z",
+  "stars": 1,
+  "score": 5,
+  "description": "Agent skill that makes AI coding agents (Claude Code, Kiro, Codex, Cursor, Windsurf, Copilot) build iOS 27 Liquid Glass UIs following Apple's HIG. Install: npx ios27-ui",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "codex",
+      "cursor",
+      "design-system",
+      "hig",
+      "ios",
+      "kiro",
+      "liquid-glass",
+      "react",
+      "swiftui"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-16T06:33:15Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-16T08:10:48.711Z",
+  "statut": "nouveau"
+}

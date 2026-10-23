@@ -1,0 +1,35 @@
+{
+  "id": "2a54afebeb40aa1d152605c75f7e98ede062da41",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/itsmemac/AgentCairn",
+  "title": "itsmemac/AgentCairn",
+  "author": "itsmemac",
+  "publishedAt": "2026-10-17T18:02:56.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Shared, persistent project memory for AI coding agents. An MCP server and dashboard backed by Neo4j, so any agent on any machine starts from a briefing instead of re-reading your repo.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "agent-memory",
+      "ai-agents",
+      "claude-code",
+      "developer-tools",
+      "knowledge-graph",
+      "llm",
+      "mcp",
+      "model-context-protocol",
+      "neo4j",
+      "self-hosted",
+      "typescript"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-18T09:17:14Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-18T09:22:03.943Z",
+  "statut": "nouveau"
+}

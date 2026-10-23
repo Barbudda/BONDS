@@ -1,0 +1,29 @@
+{
+  "id": "9b60f336dca4281f86c2d1e8c471d48e824e77e5",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/dydasoftware/dydaflow-skills",
+  "title": "dydasoftware/dydaflow-skills",
+  "author": "dydasoftware",
+  "publishedAt": "2026-10-21T02:41:45.000Z",
+  "stars": 0,
+  "score": 1,
+  "description": "Skills oficiales de DyDa Flow (Dydaflow / Flow ERP) para diseñar módulos y preparar el prompt del Diseñador IA",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "claude-skills",
+      "dydaflow",
+      "erp",
+      "flow-erp"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-10-21T04:17:23Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-21T08:19:14.864Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "2cefac483ed7378fc3b3626ba02284f247b0dcca",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://autovox.ai/assistants",
+  "title": "Autovox (ai.autovox/autovox)",
+  "author": "ai.autovox",
+  "publishedAt": "2026-10-20T12:48:50.326Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Make podcast episodes, series and shows from your mail, notes, files and code. Sign in with OAuth.",
+  "raw": {
+    "name": "ai.autovox/autovox",
+    "version": "0.1.0",
+    "repository": null,
+    "websiteUrl": "https://autovox.ai/assistants",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-20T12:48:50.326243Z"
+  },
+  "collecteLe": "2026-10-21T08:19:14.864Z",
+  "statut": "nouveau"
+}

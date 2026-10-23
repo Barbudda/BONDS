@@ -1,0 +1,39 @@
+{
+  "id": "b5c8d4256bf2e7ac8e96ce738a0542b294a7b058",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/lukehollis/spacery",
+  "title": "lukehollis/spacery",
+  "author": "lukehollis",
+  "publishedAt": "2026-10-20T08:17:51.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Spacery MCP server and agent skill. Publish 3D scans, Gaussian splats and 360 tours from your AI agent, and build guided tours in them.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "360-photo",
+      "3d-gaussian-splatting",
+      "agent-skills",
+      "claude-code-plugin",
+      "claude-code-skill",
+      "claude-skills",
+      "digital-twin",
+      "e57",
+      "gemini-cli-extension",
+      "lidar",
+      "matterport",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "virtual-tour"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-10-20T08:31:58Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-20T09:07:57.978Z",
+  "statut": "nouveau"
+}

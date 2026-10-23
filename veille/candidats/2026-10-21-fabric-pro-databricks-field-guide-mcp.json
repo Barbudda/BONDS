@@ -1,0 +1,37 @@
+{
+  "id": "32f5d46b7cd749e9b19ebfd869aaa71acf1e4841",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/Fabric-Pro/databricks-field-guide-mcp",
+  "title": "Fabric-Pro/databricks-field-guide-mcp",
+  "author": "Fabric-Pro",
+  "publishedAt": "2026-10-21T00:57:02.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "MCP server for TechFabric's Databricks Field Guide: Databricks answers with working code and the docs each section cites. Remote, read-only, no sign-in.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "claude",
+      "databricks",
+      "databricks-field-guide",
+      "lakehouse",
+      "mcp",
+      "mcp-apps",
+      "mcp-server",
+      "model-context-protocol",
+      "remote-mcp",
+      "streamable-http",
+      "techfabric",
+      "unity-catalog"
+    ],
+    "language": null,
+    "license": "Apache-2.0",
+    "pushed_at": "2026-10-21T00:59:41Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-21T08:19:14.864Z",
+  "statut": "nouveau"
+}

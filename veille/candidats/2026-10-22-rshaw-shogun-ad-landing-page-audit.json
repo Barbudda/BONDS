@@ -1,0 +1,28 @@
+{
+  "id": "6b99ce6d0063d17f7d06c08b17bf4c19d1b08884",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/rshaw-shogun/ad-landing-page-audit",
+  "title": "rshaw-shogun/ad-landing-page-audit",
+  "author": "rshaw-shogun",
+  "publishedAt": "2026-10-22T00:35:30.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Free Claude skill that audits every active Meta ad against its landing page. It flags missing offers, products, creators and promises, scores each ad out of 12, and ranks mismatches by spend so you know which ones are costing you sales. One plain-text file, no code. Download SKILL.md and save it in Claude.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "claude-skills",
+      "ecommerce",
+      "facebook-ads",
+      "meta-ad-library"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-10-22T01:35:47Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-22T07:00:05.888Z",
+  "statut": "nouveau"
+}

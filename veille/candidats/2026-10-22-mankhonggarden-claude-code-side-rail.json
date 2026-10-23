@@ -1,0 +1,30 @@
+{
+  "id": "eb7f4c53473b830dc073962361a07b067e5b1915",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/MankhongGarden/claude-code-side-rail",
+  "title": "MankhongGarden/claude-code-side-rail",
+  "author": "MankhongGarden",
+  "publishedAt": "2026-10-22T05:51:35.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "A narrow always-on panel next to Claude Code in Windows Terminal: which session needs you, 5-hour/7-day usage, and prompt-cache expiry.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "claude-code",
+      "claude-code-hooks",
+      "developer-tools",
+      "powershell",
+      "tui",
+      "windows-terminal"
+    ],
+    "language": "PowerShell",
+    "license": "MIT",
+    "pushed_at": "2026-10-22T06:06:38Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-22T07:00:05.888Z",
+  "statut": "nouveau"
+}

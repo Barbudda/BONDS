@@ -1,0 +1,32 @@
+{
+  "id": "4f40ea6d3b3f8eb87ebe29f29a1b935efd64a975",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/cyuanxv/openrouter-analytics-mcp",
+  "title": "cyuanxv/openrouter-analytics-mcp",
+  "author": "cyuanxv",
+  "publishedAt": "2026-10-22T02:17:02.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Self-hosted OpenRouter analytics and MCP server for cost tracking, anomaly detection, reports, and model routing presets.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "chatgpt",
+      "cost-analysis",
+      "llm",
+      "mcp-server",
+      "model-routing",
+      "openrouter",
+      "self-hosted",
+      "usage-tracking"
+    ],
+    "language": "TypeScript",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-10-22T02:30:13Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-22T07:00:05.888Z",
+  "statut": "nouveau"
+}

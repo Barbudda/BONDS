@@ -1,0 +1,21 @@
+{
+  "id": "b328ea6101ebd16615b9afe2cb13cda16cf11dc2",
+  "source": "hn",
+  "kind": "inconnu",
+  "url": "https://github.com/omnara-ai/omnara",
+  "title": "Show HN: Omnara – Open-source alternative to Claude Managed Agents",
+  "author": "kmansm27",
+  "publishedAt": "2026-10-21T16:44:53.000Z",
+  "stars": 63,
+  "score": 3,
+  "description": "Hey all, Kartik from Omnara ( https:&#x2F;&#x2F;omnara.com ) here. We're building an open-source API for running durable agents. You create an agent with an API call, and Omnara runs the agent loop, gives the agent sandboxes to run commands in, and handles secrets, permissions, and RBAC. Each agent'",
+  "raw": {
+    "objectID": "50183892",
+    "hnUrl": "https://news.ycombinator.com/item?id=50183892",
+    "points": 63,
+    "num_comments": 22,
+    "query": "claude skill"
+  },
+  "collecteLe": "2026-10-22T07:00:05.888Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "8e7fbfc11b1a1f3385bf85f422aa003e666d65cd",
+  "source": "atom-feeds",
+  "kind": "plugin",
+  "url": "https://github.com/anthropics/claude-plugins-official/commit/f3d27ec9912bf26abfdb1b2bb0aba020d36a5491",
+  "title": "anthropics/claude-plugins-official — security-guidance: write the baseline lookup test files as bytes",
+  "author": "mhegazy",
+  "publishedAt": "2026-10-20T23:09:45.000Z",
+  "stars": 0,
+  "score": 6,
+  "description": "security-guidance: write the baseline lookup test files as bytes The fixture wrote its files with write_text, which stores \"\\n\" as \"\\r\\n\" on Windows, so the committed text no longer equalled the string the tests compare against. The files are now written as bytes.",
+  "raw": {
+    "repo": "anthropics/claude-plugins-official",
+    "feed": "commits",
+    "feedUrl": "https://github.com/anthropics/claude-plugins-official/commits.atom",
+    "entryId": "tag:github.com,2008:Grit::Commit/f3d27ec9912bf26abfdb1b2bb0aba020d36a5491"
+  },
+  "collecteLe": "2026-10-21T08:19:14.864Z",
+  "statut": "nouveau"
+}

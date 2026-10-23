@@ -1,0 +1,31 @@
+{
+  "id": "03e434aaf36d0672e3b560fd7fe170b2da6ab30f",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/malikbaharsyah/godfather-voice-skills",
+  "title": "malikbaharsyah/godfather-voice-skills",
+  "author": "malikbaharsyah",
+  "publishedAt": "2026-10-19T06:38:01.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Give Claude Code a consistent prose voice: an output style for the always-on register plus a /voice skill for switching between 11 character voices, each measured from 2,175 dialogue turns.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "claude",
+      "claude-code",
+      "developer-tools",
+      "output-styles",
+      "prompt-engineering"
+    ],
+    "language": "Python",
+    "license": null,
+    "pushed_at": "2026-10-19T06:38:08Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-19T08:11:33.608Z",
+  "statut": "nouveau"
+}

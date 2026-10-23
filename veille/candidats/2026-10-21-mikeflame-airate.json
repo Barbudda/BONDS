@@ -1,0 +1,31 @@
+{
+  "id": "d1085657574beb985f6f8bd854f73fabd481e59b",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/mikeflame/airate",
+  "title": "mikeflame/airate",
+  "author": "mikeflame",
+  "publishedAt": "2026-10-21T07:25:46.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Stars measure hype. AI Rate measures whether a repository works when an AI agent uses it: agent-only install, weekly and bench reports, compiled into one scored list.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "benchmark",
+      "developer-tools",
+      "leaderboard",
+      "llm",
+      "rating"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-21T08:20:04Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-21T08:19:14.864Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "069f4283ff26e372b991b2ff644051596dfd2339",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/centricai/arvx-mcp",
+  "title": "ARVX (ai.arvx/arvx)",
+  "author": "ai.arvx",
+  "publishedAt": "2026-10-19T02:55:15.554Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Email for long-term client relationships: ARVX reads each person first and remembers every pair.",
+  "raw": {
+    "name": "ai.arvx/arvx",
+    "version": "1.0.0",
+    "repository": "https://github.com/centricai/arvx-mcp",
+    "websiteUrl": "https://developer.arvx.ai/",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-19T02:55:15.554192Z"
+  },
+  "collecteLe": "2026-10-19T08:11:33.608Z",
+  "statut": "nouveau"
+}

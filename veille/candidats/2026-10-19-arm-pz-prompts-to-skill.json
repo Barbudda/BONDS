@@ -1,0 +1,33 @@
+{
+  "id": "a02e2d9b4151117d33ec27cb96be3adaebc164a7",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/arm-pz/prompts-to-skill",
+  "title": "arm-pz/prompts-to-skill",
+  "author": "arm-pz",
+  "publishedAt": "2026-10-19T02:45:40.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent skill that turns a list of your own prompts into a finished, tested skill. Intent interview, overlap check against installed skills, draft with draft-skill, trigger test cases, tune-skill gates. Qoder, Claude Code.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skill",
+      "agent-skills",
+      "ai-agents",
+      "claude-code",
+      "claude-skills",
+      "developer-tools",
+      "prompt-engineering",
+      "prompts",
+      "qoder"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-10-19T06:02:52Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-19T08:11:33.608Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "c3f806bdc4fb18e01d39e9597ca5062e71f8c366",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/fangdididi/patch-roll-call",
+  "title": "fangdididi/patch-roll-call",
+  "author": "fangdididi",
+  "publishedAt": "2026-10-22T06:08:53.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Agent skill for the hours after a big vulnerability drops: evidence-graded, asset-by-asset exposure roll call where UNKNOWN never counts as safe. EN + 中文",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "claude-skills",
+      "cve",
+      "patch-management",
+      "security",
+      "vulnerability-management"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-22T06:08:58Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-22T07:00:05.888Z",
+  "statut": "nouveau"
+}

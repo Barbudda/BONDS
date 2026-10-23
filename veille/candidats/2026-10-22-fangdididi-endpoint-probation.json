@@ -1,0 +1,31 @@
+{
+  "id": "d82626b41fbc1a6116071611e1c7309d41fcc544",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/fangdididi/endpoint-probation",
+  "title": "fangdididi/endpoint-probation",
+  "author": "fangdididi",
+  "publishedAt": "2026-10-22T03:21:57.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Put any AI API relay, gateway or reseller on probation before your agent trusts it: frozen criteria, six trials (plumbing, identity, fidelity, meter, weather, custody), five verdicts, safe switch and rollback. EN + 中文.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "api-relay",
+      "claude-code",
+      "claude-skills",
+      "codex",
+      "llm-api",
+      "model-verification"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-22T03:22:01Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-22T07:00:05.888Z",
+  "statut": "nouveau"
+}

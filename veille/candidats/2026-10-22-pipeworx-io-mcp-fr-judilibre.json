@@ -1,0 +1,29 @@
+{
+  "id": "78238382acb88da1449e770fe463370b25876349",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/pipeworx-io/mcp-fr-judilibre",
+  "title": "pipeworx-io/mcp-fr-judilibre",
+  "author": "pipeworx-io",
+  "publishedAt": "2026-10-22T04:09:25.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "French court decisions (Cour de cassation and the judicial courts under it) — search, read a decision's full pseudonymised text, and resolve the short codes the source uses for jurisdiction/chamber/formation/type/ publication/solution into their French labels.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "fr-judilibre",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "pipeworx"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-22T04:09:29Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-22T07:00:05.888Z",
+  "statut": "nouveau"
+}

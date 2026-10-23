@@ -1,0 +1,35 @@
+{
+  "id": "010c2790a6e5f1f7d3633f655a37edb107732c65",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/Jansen130/mcp-forge",
+  "title": "Jansen130/mcp-forge",
+  "author": "Jansen130",
+  "publishedAt": "2026-10-19T06:31:32.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "A complete MCP server template that include vitamins (oauth authentication included)",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "golang",
+      "http",
+      "jwt-validation",
+      "mcp-server",
+      "middleware",
+      "oauth2",
+      "rfc-8414",
+      "rfc-9728",
+      "stdio",
+      "template",
+      "tools"
+    ],
+    "language": "Go",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-10-19T06:35:19Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-19T08:11:33.608Z",
+  "statut": "nouveau"
+}

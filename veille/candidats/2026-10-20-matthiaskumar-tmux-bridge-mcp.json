@@ -1,0 +1,36 @@
+{
+  "id": "a959bb24e05721c54b73fa05378ae1c5506b2739",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/MatthiasKumar/tmux-bridge-mcp",
+  "title": "MatthiasKumar/tmux-bridge-mcp",
+  "author": "MatthiasKumar",
+  "publishedAt": "2026-10-20T09:04:27.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Standalone MCP server for cross-pane AI agent communication via tmux. Lets Claude Code, Gemini CLI, Codex, and Kimi CLI talk to each other through tmux panes.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "ai-agents",
+      "claude-code",
+      "codex",
+      "cross-pane",
+      "developer-tools",
+      "gemini-cli",
+      "kimi",
+      "mcp",
+      "mcp-server",
+      "multi-agent",
+      "terminal",
+      "tmux"
+    ],
+    "language": "TypeScript",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-10-20T09:04:37Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-20T09:07:57.978Z",
+  "statut": "nouveau"
+}

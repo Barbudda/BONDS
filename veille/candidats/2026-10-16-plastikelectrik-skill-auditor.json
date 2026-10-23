@@ -1,0 +1,32 @@
+{
+  "id": "886865a51cb7d89f28ba66f99afa36749332b970",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Plastikelectrik/skill-auditor",
+  "title": "Plastikelectrik/skill-auditor",
+  "author": "Plastikelectrik",
+  "publishedAt": "2026-10-16T03:23:14.000Z",
+  "stars": 1,
+  "score": 5,
+  "description": "Review the security of agent skills and MCP servers before installing them",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "claude",
+      "claude-code",
+      "claude-skills",
+      "mcp",
+      "prompt-injection",
+      "security",
+      "static-analysis"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-16T03:24:54Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-16T08:10:48.711Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "67ab4172fa049993644aa87acb44859e36160c6e",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/PiotrMirza/skills-janitor",
+  "title": "PiotrMirza/skills-janitor",
+  "author": "PiotrMirza",
+  "publishedAt": "2026-10-18T06:58:06.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Tinder for your Claude Code skills, subagents and MCP servers. Swipe away what wastes context, scan for prompt injection, get honest token costs. Fixes what it finds and actually deletes. Zero dependencies, Claude Code + Codex.",
+  "raw": {
+    "topic": "claude-code-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "claude",
+      "claude-code",
+      "claude-code-marketplace",
+      "claude-code-skills",
+      "cli",
+      "developer-tools",
+      "marketplace",
+      "openai-codex",
+      "productivity",
+      "tui"
+    ],
+    "language": "Shell",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-10-18T07:06:05Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-18T09:22:03.943Z",
+  "statut": "nouveau"
+}

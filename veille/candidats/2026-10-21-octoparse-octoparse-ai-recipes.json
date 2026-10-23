@@ -1,0 +1,39 @@
+{
+  "id": "88ad441bba465e957599668dcd58deab18a6f55e",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/octoparse/octoparse-ai-recipes",
+  "title": "octoparse/octoparse-ai-recipes",
+  "author": "octoparse",
+  "publishedAt": "2026-10-21T07:32:17.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Collect web data with Octoparse, analyze it with your AI agent (Claude Code / Codex / MCP)",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "ai-agent",
+      "amazon",
+      "claude",
+      "claude-ai",
+      "claude-code",
+      "claude-plugin",
+      "codex",
+      "data-extraction",
+      "google-maps",
+      "mcp",
+      "mcp-server",
+      "octoparse",
+      "review-analysis",
+      "voc",
+      "web-scraping"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-21T07:48:07Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-21T08:19:14.864Z",
+  "statut": "nouveau"
+}

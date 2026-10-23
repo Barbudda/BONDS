@@ -1,0 +1,39 @@
+{
+  "id": "b9e41c77ee900ed51894498c70baf2243df0ce9a",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/pt9912/hetzner-viper",
+  "title": "pt9912/hetzner-viper",
+  "author": "pt9912",
+  "publishedAt": "2026-10-21T04:51:03.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "VIPER (VIrtual PERson): one command sets up a disposable Hetzner Cloud server where the code agent Claude Code works in your Git repo – one machine per repo, hardened SSH, host CA, Cloudflare DNS, gh.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "ai-agent",
+      "bash",
+      "claude-code",
+      "cloud-init",
+      "cloudflare-dns",
+      "coding-agent",
+      "devops",
+      "github-cli",
+      "hetzner",
+      "hetzner-cloud",
+      "infrastructure-as-code",
+      "remote-development",
+      "ssh",
+      "ssh-certificates",
+      "vscode-remote-ssh"
+    ],
+    "language": "Shell",
+    "license": "MIT",
+    "pushed_at": "2026-10-21T08:15:23Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-21T08:19:14.864Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "fb4b7a666d9f27f4361aee0f24ccd1cb961b0333",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/vtcdotcom/vtc-mcp",
+  "title": "vtcdotcom/vtc-mcp",
+  "author": "vtcdotcom",
+  "publishedAt": "2026-10-22T00:43:04.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "VTC Spaces MCP server: connect AI assistants (Claude, Cursor, ChatGPT and more) to VTC Spaces. Hosted at https://mcp.vtc.com/mcp",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "cursor-plugin",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "vtc"
+    ],
+    "language": null,
+    "license": "Apache-2.0",
+    "pushed_at": "2026-10-22T01:16:30Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-22T07:00:05.888Z",
+  "statut": "nouveau"
+}

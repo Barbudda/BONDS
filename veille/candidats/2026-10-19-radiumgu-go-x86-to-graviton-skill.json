@@ -1,0 +1,33 @@
+{
+  "id": "25ddf1462fdc2d5c99afffdbd7ac825581493613",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/RadiumGu/go-x86-to-graviton-skill",
+  "title": "RadiumGu/go-x86-to-graviton-skill",
+  "author": "RadiumGu",
+  "publishedAt": "2026-10-19T04:33:40.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent Skill for migrating Go applications from x86 to AWS Graviton (ARM64). Targets cgo, amd64-only build constraints, non-Go artifacts, and the behavioral differences that compile cleanly then fail in production.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "aarch64",
+      "agent-skills",
+      "arm64",
+      "aws-graviton",
+      "cgo",
+      "go",
+      "golang",
+      "kiro",
+      "migration"
+    ],
+    "language": "Shell",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-10-19T08:07:27Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-19T08:11:33.608Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "6f5eefa67f25942923ae24938df5de9de0b4c292",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/aaronlopez51/doc-scraper",
+  "title": "aaronlopez51/doc-scraper",
+  "author": "aaronlopez51",
+  "publishedAt": "2026-10-18T09:22:03.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Go web crawler to scrape documentation sites and convert content to clean Markdown for LLM ingestion (RAG, training data).",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "data-preparation",
+      "documentation",
+      "golang-cli",
+      "llm",
+      "mcp",
+      "mcp-server",
+      "web-crawler",
+      "web-scraper"
+    ],
+    "language": "Go",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-10-18T09:22:23Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-18T09:22:03.943Z",
+  "statut": "nouveau"
+}

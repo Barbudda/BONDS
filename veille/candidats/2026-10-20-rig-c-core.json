@@ -1,0 +1,41 @@
+{
+  "id": "21fcd4735283f7af21b9e7196da5ab1e3d7bf98e",
+  "source": "npm",
+  "kind": "skill",
+  "url": "https://www.npmjs.com/package/@rig-c/core",
+  "title": "@rig-c/core",
+  "author": "GitHub Actions",
+  "publishedAt": "2026-10-19T22:25:56.329Z",
+  "stars": 0,
+  "score": 3,
+  "description": "AI-authored 2D rigging and animation, verified before it is written. rigc compiles a rig spec into skeleton data in the Spine 4.3 format, gates it with named assertions held to a spine-core round trip's verdicts, and emits nothing that fails. Ships as an",
+  "raw": {
+    "version": "2.64.1",
+    "repository": "https://github.com/rig-c/core",
+    "homepage": "https://github.com/rig-c/core#readme",
+    "license": "MIT",
+    "keywords": [
+      "spine",
+      "spine2d",
+      "skeletal-animation",
+      "rig",
+      "compiler",
+      "skeleton-json",
+      "atlas",
+      "validator",
+      "codegen",
+      "ai-agents",
+      "cli",
+      "spine-2d",
+      "ai",
+      "animation",
+      "rigging",
+      "agent-skill",
+      "claude"
+    ],
+    "downloadsWeekly": 1490,
+    "keyword": "agent-skill"
+  },
+  "collecteLe": "2026-10-20T09:07:57.978Z",
+  "statut": "nouveau"
+}

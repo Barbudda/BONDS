@@ -1,0 +1,29 @@
+{
+  "id": "d019db8a172b1c0512206358b6a84b1aff54ff3e",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/wavekat/skills",
+  "title": "wavekat/skills",
+  "author": "wavekat",
+  "publishedAt": "2026-10-19T06:06:33.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "WaveKat skills and Claude Code plugins: phone calls and call flows with the wk CLI.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "claude-plugin",
+      "voice",
+      "wavekat"
+    ],
+    "language": "Shell",
+    "license": "MIT",
+    "pushed_at": "2026-10-19T06:59:04Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-19T08:11:33.608Z",
+  "statut": "nouveau"
+}

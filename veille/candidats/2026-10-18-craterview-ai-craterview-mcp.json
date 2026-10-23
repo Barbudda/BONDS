@@ -1,0 +1,26 @@
+{
+  "id": "b899dfe702eda6ae02194b9cd0f42c83cb13a356",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://craterview.ai/guides/connect-an-assistant",
+  "title": "CraterView (ai.craterview/mcp)",
+  "author": "ai.craterview",
+  "publishedAt": "2026-10-17T03:33:07.715Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Enlarge, restore and retouch photos from your assistant, billed to your CraterView account.",
+  "raw": {
+    "name": "ai.craterview/mcp",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://craterview.ai/guides/connect-an-assistant",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-17T03:33:07.715907Z"
+  },
+  "collecteLe": "2026-10-18T09:22:03.943Z",
+  "statut": "nouveau"
+}

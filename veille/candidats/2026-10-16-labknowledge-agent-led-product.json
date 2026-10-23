@@ -1,0 +1,32 @@
+{
+  "id": "3c0a56be97dfc5a62ef59aa7b4ea5a62c50a0058",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/labKnowledge/agent-led-product",
+  "title": "labKnowledge/agent-led-product",
+  "author": "labKnowledge",
+  "publishedAt": "2026-10-16T03:50:08.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent skill: score any software product for agent readiness and convert it into an agent-led product (MCP, CLI, agent docs, approvals, per-action pricing, MCP Apps UI).",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-readiness",
+      "agent-skills",
+      "agents",
+      "claude-code",
+      "llms-txt",
+      "mcp",
+      "mcp-apps",
+      "skills"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-16T03:51:48Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-16T08:10:48.711Z",
+  "statut": "nouveau"
+}

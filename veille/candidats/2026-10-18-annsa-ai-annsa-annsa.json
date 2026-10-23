@@ -1,0 +1,31 @@
+{
+  "id": "12bbc0cd24d6a4485394734ef2ca5b5e82fed0bd",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://annsa.ai/",
+  "title": "Annsa (ai.annsa/annsa)",
+  "author": "ai.annsa",
+  "publishedAt": "2026-10-16T05:47:05.346Z",
+  "stars": 0,
+  "score": 2,
+  "description": "The source of direction for your agents: what to build next, its spec and the calls you made.",
+  "raw": {
+    "name": "ai.annsa/annsa",
+    "version": "1.0.3",
+    "repository": null,
+    "websiteUrl": "https://annsa.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [
+      {
+        "registryType": "npm",
+        "identifier": "annsa"
+      }
+    ],
+    "status": "active",
+    "updatedAt": "2026-10-16T05:47:05.34641Z"
+  },
+  "collecteLe": "2026-10-18T09:22:03.943Z",
+  "statut": "nouveau"
+}

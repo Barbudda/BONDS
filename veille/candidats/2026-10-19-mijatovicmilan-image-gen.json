@@ -1,0 +1,33 @@
+{
+  "id": "f629bfded11cf7ad8dd3e9245b346bd53a0e7719",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/mijatovicmilan/image-gen",
+  "title": "mijatovicmilan/image-gen",
+  "author": "mijatovicmilan",
+  "publishedAt": "2026-10-19T05:50:15.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Generate and edit images in Claude Code with your ChatGPT plan, via Codex. No API key needed.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "chatgpt",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-skills",
+      "codex",
+      "gpt-image",
+      "image-generation",
+      "openai"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-10-19T07:48:15Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-19T08:11:33.608Z",
+  "statut": "nouveau"
+}

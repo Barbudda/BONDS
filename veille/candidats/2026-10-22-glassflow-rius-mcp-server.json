@@ -1,0 +1,30 @@
+{
+  "id": "be3b9f0ec5e9a0d8881115d6d212004f389a3a4d",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/glassflow/rius-mcp-server",
+  "title": "glassflow/rius-mcp-server",
+  "author": "glassflow",
+  "publishedAt": "2026-10-22T07:00:31.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Rius MCP server: query your AI agents' traces, errors, cost and alerts from Copilot, Claude Code, Cursor or any MCP client. Hosted at mcp.eu.console.rius-glassflow.com.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "llm",
+      "mcp",
+      "mcp-server",
+      "observability",
+      "opentelemetry"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-10-22T07:00:32Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-22T07:00:05.888Z",
+  "statut": "nouveau"
+}

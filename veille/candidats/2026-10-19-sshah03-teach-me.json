@@ -1,0 +1,34 @@
+{
+  "id": "466f29531f2a6913ba240bcf0dc75d359db38f6c",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/sshah03/teach-me",
+  "title": "sshah03/teach-me",
+  "author": "sshah03",
+  "publishedAt": "2026-10-19T02:09:50.000Z",
+  "stars": 3,
+  "score": 4,
+  "description": "A Claude Code plugin that explains the ideas behind a pull request with a short lesson, an interactive diagram and a quiz.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "claude-code",
+      "claude-code-plugin",
+      "claude-code-plugins",
+      "claude-skills",
+      "code-review",
+      "education",
+      "interactive-diagrams",
+      "learning",
+      "llm",
+      "pull-requests"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-19T06:12:13Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-19T08:11:33.608Z",
+  "statut": "nouveau"
+}

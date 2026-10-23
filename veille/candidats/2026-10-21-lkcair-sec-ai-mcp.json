@@ -1,0 +1,34 @@
+{
+  "id": "92fe5ffcc6894c2d7a65639a44dbf81ccfa2c0fe",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/lkcair/sec-ai-mcp",
+  "title": "lkcair/sec-ai-mcp",
+  "author": "lkcair",
+  "publishedAt": "2026-10-21T02:44:39.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "SEC EDGAR MCP server with 22 tools on the official sec.gov APIs: 10-K, 10-Q, 8-K, filing text in pages or search, full-text search, XBRL facts, insiders, 13D/13G and 13F. One command: uvx sec-finance-ai@latest. Powered by sec-finance-ai, thousands of downloads on ClawHub and OpenWebUI.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "claude",
+      "edgar",
+      "finance",
+      "llm",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "sec",
+      "sec-edgar",
+      "xbrl"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-21T04:59:44Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-21T08:19:14.864Z",
+  "statut": "nouveau"
+}

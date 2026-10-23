@@ -1,0 +1,39 @@
+{
+  "id": "039a9698f06777f11f929eefea49ca52858d1be5",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/EmirhanOzl/playproof",
+  "title": "EmirhanOzl/playproof",
+  "author": "EmirhanOzl",
+  "publishedAt": "2026-10-22T00:44:29.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Eyes and hands for browser games: frame-by-frame contact sheets, onion skins and before/after diffs on a virtual clock, crash-hunting monkey tests, phone layout checks and frame pacing. For coding agents and people.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "animation",
+      "canvas",
+      "claude-code",
+      "codex",
+      "game-development",
+      "html5-games",
+      "mcp",
+      "phaser",
+      "playtesting",
+      "playwright",
+      "testing",
+      "threejs",
+      "webgl"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-22T05:16:02Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-22T07:00:05.888Z",
+  "statut": "nouveau"
+}

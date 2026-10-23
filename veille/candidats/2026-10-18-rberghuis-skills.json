@@ -1,0 +1,30 @@
+{
+  "id": "2eedc57d978403a301c095c0f3174f7108829d68",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/rberghuis/skills",
+  "title": "rberghuis/skills",
+  "author": "rberghuis",
+  "publishedAt": "2026-10-18T07:12:30.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent Skills by Robbert Berghuis. Install as a Copilot, Claude Code or Codex plugin, or with npx skills add rberghuis/skills.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "codex",
+      "github-copilot",
+      "skills",
+      "skills-sh"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-10-18T08:31:28Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-18T09:22:03.943Z",
+  "statut": "nouveau"
+}

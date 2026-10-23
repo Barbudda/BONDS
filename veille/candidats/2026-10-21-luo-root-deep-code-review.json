@@ -1,0 +1,36 @@
+{
+  "id": "cbf2e14a8e9cb115c3a7a2608a5b0f5a25bafac6",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Luo-root/deep-code-review",
+  "title": "Luo-root/deep-code-review",
+  "author": "Luo-root",
+  "publishedAt": "2026-10-21T03:19:31.000Z",
+  "stars": 1,
+  "score": 3,
+  "description": "Evidence-driven, multi-dimension code review skill: 7 dimensions, falsification gates, change-type playbooks, and a reviewable output contract.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skill",
+      "agent-skills",
+      "ai-agent",
+      "claude-skills",
+      "code-quality",
+      "code-review",
+      "developer-tools",
+      "llm",
+      "mavis",
+      "prompt-engineering",
+      "pull-request-review",
+      "static-analysis"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-21T07:35:57Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-21T08:19:14.864Z",
+  "statut": "nouveau"
+}

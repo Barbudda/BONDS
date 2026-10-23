@@ -1,0 +1,35 @@
+{
+  "id": "94c3d44adf3653af1f2f4ca5c90b2681f78034c2",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/alphaparkinc/genpark-graph-cycle-deadlock-detector-skill",
+  "title": "alphaparkinc/genpark-graph-cycle-deadlock-detector-skill",
+  "author": "alphaparkinc",
+  "publishedAt": "2026-10-21T07:14:50.000Z",
+  "stars": 7,
+  "score": 5,
+  "description": "Tarjan strongly connected components cycle and deadlock detector for multi-agent DAG execution workflows",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "dag-validator",
+      "deadlock-detection",
+      "dependency-graph",
+      "graph-cycle-detector",
+      "mcp",
+      "multi-agent-workflows",
+      "orchestration",
+      "python-standard-library",
+      "tarjan-algorithm",
+      "topological-sort"
+    ],
+    "language": "Python",
+    "license": null,
+    "pushed_at": "2026-10-21T07:15:20Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-21T08:19:14.864Z",
+  "statut": "nouveau"
+}

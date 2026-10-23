@@ -1,0 +1,33 @@
+{
+  "id": "af1f47e5a0d13f86f9cfad4a1228a18627d20c02",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/dantoniomarte/inxt-agent",
+  "title": "dantoniomarte/inxt-agent",
+  "author": "dantoniomarte",
+  "publishedAt": "2026-10-22T03:11:34.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Agent access to Internxt Drive: E2EE transfers, universal-link + headless login, stable JSON CLI contract, 18-tool MCP server for any agent harness (pi, Claude Code, Codex, OpenCode, OpenClaw, DeepSeek Harness, Gemini, Cursor, Windsurf, VS Code).",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "agent",
+      "cli",
+      "drive",
+      "e2ee",
+      "encryption",
+      "internxt",
+      "mcp",
+      "mcp-server",
+      "typescript"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-22T03:11:47Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-22T07:00:05.888Z",
+  "statut": "nouveau"
+}

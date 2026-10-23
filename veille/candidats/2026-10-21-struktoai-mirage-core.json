@@ -1,0 +1,36 @@
+{
+  "id": "a1e023f5e36f8543ad8b9500d34a7efdb59b1a46",
+  "source": "npm",
+  "kind": "skill",
+  "url": "https://www.npmjs.com/package/@struktoai/mirage-core",
+  "title": "@struktoai/mirage-core",
+  "author": "strukto",
+  "publishedAt": "2026-10-20T17:20:20.383Z",
+  "stars": 0,
+  "score": 3,
+  "description": "A Unified Virtual Filesystem For AI Agents",
+  "raw": {
+    "version": "0.0.7",
+    "repository": "https://github.com/strukto-ai/mirage",
+    "homepage": "https://github.com/strukto-ai/mirage#readme",
+    "license": "Apache-2.0",
+    "keywords": [
+      "bash",
+      "fuse",
+      "typescript",
+      "workspace",
+      "ai-agents",
+      "agent-sandbox",
+      "langchain",
+      "virtual-filesystem",
+      "llm-agents",
+      "agent-tools",
+      "claude-code",
+      "openai-agents"
+    ],
+    "downloadsWeekly": 18185,
+    "keyword": "claude-code"
+  },
+  "collecteLe": "2026-10-21T08:19:14.864Z",
+  "statut": "nouveau"
+}

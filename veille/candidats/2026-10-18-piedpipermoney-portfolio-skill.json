@@ -1,0 +1,30 @@
+{
+  "id": "155e040031ffc2bda25c9c58e02c1ded200dd7ed",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/PiedPiperMoney/portfolio-skill",
+  "title": "PiedPiperMoney/portfolio-skill",
+  "author": "PiedPiperMoney",
+  "publishedAt": "2026-10-18T03:12:02.000Z",
+  "stars": 1,
+  "score": 5,
+  "description": "Навык «Портфель» для ИИ-агентов (DeepSeek Harness, Claude Code): личный дашборд инвестиций у вас на компьютере — стоимость, доходность, сравнение с индексом Мосбиржи, дивиденды",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "deepseek",
+      "investments",
+      "moex",
+      "portfolio"
+    ],
+    "language": "JavaScript",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-10-18T07:44:29Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-18T09:22:03.943Z",
+  "statut": "nouveau"
+}

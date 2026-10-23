@@ -1,0 +1,32 @@
+{
+  "id": "8b2372d9e4a221f7b0ee596060fb5529d92e7b46",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/trang299/doc-scraper",
+  "title": "trang299/doc-scraper",
+  "author": "trang299",
+  "publishedAt": "2026-10-18T09:22:52.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Go web crawler to scrape documentation sites and convert content to clean Markdown for LLM ingestion (RAG, training data).",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "data-preparation",
+      "documentation",
+      "golang-cli",
+      "llm",
+      "mcp",
+      "mcp-server",
+      "web-crawler",
+      "web-scraper"
+    ],
+    "language": null,
+    "license": "NOASSERTION",
+    "pushed_at": "2026-10-18T09:23:02Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-18T09:22:03.943Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "30a40ba99f3fd30e7eb87ff2ee6bf11263d762e4",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/rzhang569/study-guide",
+  "title": "rzhang569/study-guide",
+  "author": "rzhang569",
+  "publishedAt": "2026-10-22T03:35:29.000Z",
+  "stars": 1,
+  "score": 4,
+  "description": "Agent Skill that builds interactive exam review pages from course slides: cited notes, practice with per-option explanations, timed mock exams, mistake notebook, progress-driven drills.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "exam-prep",
+      "study-tools"
+    ],
+    "language": "HTML",
+    "license": "MIT",
+    "pushed_at": "2026-10-22T05:39:25Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-22T07:00:05.888Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "b5992dd076b831524cee40898ff0f60cfc2c1e3b",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Asherzzzz/Cook",
+  "title": "Asherzzzz/Cook",
+  "author": "Asherzzzz",
+  "publishedAt": "2026-10-19T06:57:00.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "给 agent 用的家宴规划技能：菜单、采购清单、分到分钟的出餐时间线",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "chinese-cuisine",
+      "claude-code",
+      "codex",
+      "cooking",
+      "meal-planning"
+    ],
+    "language": "HTML",
+    "license": "MIT",
+    "pushed_at": "2026-10-19T08:11:53Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-19T08:11:33.608Z",
+  "statut": "nouveau"
+}

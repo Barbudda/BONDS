@@ -1,0 +1,43 @@
+{
+  "id": "a6bd6a6e9a6ab14c94564fe8f6b5eeef4e6f33f3",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/Laura7453/pubmed-mcp-server",
+  "title": "Laura7453/pubmed-mcp-server",
+  "author": "Laura7453",
+  "publishedAt": "2026-10-18T09:21:50.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Search PubMed/Europe PMC, fetch articles and full text (PMC/EPMC/Unpaywall), citations, MeSH terms via MCP. STDIO or Streamable HTTP.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "ai-tools",
+      "bioinformatics",
+      "biomedical",
+      "citations",
+      "cyanheads",
+      "e-utilities",
+      "europe-pmc",
+      "full-text",
+      "mcp",
+      "mcp-server",
+      "mesh",
+      "model-context-protocol",
+      "ncbi",
+      "open-access",
+      "pubmed",
+      "pubmed-api",
+      "typescript",
+      "unpaywall"
+    ],
+    "language": "TypeScript",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-10-18T09:22:02Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-18T09:22:03.943Z",
+  "statut": "nouveau"
+}

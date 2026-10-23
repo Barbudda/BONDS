@@ -1,0 +1,26 @@
+{
+  "id": "5ee6a8f5d7c2d4b7eaa410167fd5226c4ef44f72",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://apify.com/cybernative-ai/upgrade-xray",
+  "title": "Upgrade X-Ray: npm & PyPI dependency update diff (ai.cybernative/upgrade-xray)",
+  "author": "ai.cybernative",
+  "publishedAt": "2026-10-16T10:17:53.568Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Diff two npm/PyPI versions or lockfiles: new install scripts, network/shell/eval calls, new deps.",
+  "raw": {
+    "name": "ai.cybernative/upgrade-xray",
+    "version": "0.1.7",
+    "repository": null,
+    "websiteUrl": "https://apify.com/cybernative-ai/upgrade-xray",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-16T10:17:53.568057Z"
+  },
+  "collecteLe": "2026-10-18T09:22:03.943Z",
+  "statut": "nouveau"
+}

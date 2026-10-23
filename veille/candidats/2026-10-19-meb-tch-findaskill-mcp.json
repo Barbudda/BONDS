@@ -1,0 +1,35 @@
+{
+  "id": "dc2f32548fcbcd7ad7a8a4642e6acd3b53385674",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/MEB-TCH/findaskill-mcp",
+  "title": "MEB-TCH/findaskill-mcp",
+  "author": "MEB-TCH",
+  "publishedAt": "2026-10-19T00:18:11.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Find skills and MCP servers for your AI coding agent. Read-only discovery, lightweight results, simple setup.",
+  "raw": {
+    "topic": "claude-code-skills",
+    "topics": [
+      "ai-agent-skills",
+      "ai-agent-skills-library",
+      "claude-code",
+      "claude-code-skill",
+      "claude-code-skills",
+      "cursor",
+      "developer-tools",
+      "developer-tools-ai-agent",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-19T02:23:10Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-19T08:11:33.608Z",
+  "statut": "nouveau"
+}

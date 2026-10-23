@@ -1,0 +1,29 @@
+{
+  "id": "fb5af35ed0662aa6252ed5154b9a76d3d8085b3c",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/MrMiniMIze/edit-reel",
+  "title": "MrMiniMIze/edit-reel",
+  "author": "MrMiniMIze",
+  "publishedAt": "2026-10-19T08:03:08.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Claude Code plugin: auto-edit raw phone clips into a ~60s vertical reel (silent mp4 + editable CapCut project)",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "capcut",
+      "claude-code",
+      "claude-code-plugin",
+      "ffmpeg",
+      "video-editing"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-19T08:12:22Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-19T08:11:33.608Z",
+  "statut": "nouveau"
+}

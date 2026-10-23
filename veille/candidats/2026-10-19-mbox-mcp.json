@@ -1,0 +1,36 @@
+{
+  "id": "aeb5d406f233238d50f462a5d0c3d6208988a306",
+  "source": "npm",
+  "kind": "mcp",
+  "url": "https://www.npmjs.com/package/mbox-mcp",
+  "title": "mbox-mcp",
+  "author": "koleharvey",
+  "publishedAt": "2026-10-18T13:28:25.601Z",
+  "stars": 0,
+  "score": 3,
+  "description": "MCP server for local email archives — search and read Google Takeout .mbox exports and .eml files entirely on your machine. No OAuth, no IMAP, no cloud.",
+  "raw": {
+    "version": "0.1.2",
+    "repository": "https://github.com/koleharv/mbox-mcp",
+    "homepage": "https://github.com/koleharv/mbox-mcp#readme",
+    "license": "MIT",
+    "keywords": [
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "mbox",
+      "eml",
+      "email",
+      "google-takeout",
+      "thunderbird",
+      "archive",
+      "privacy",
+      "local",
+      "claude"
+    ],
+    "downloadsWeekly": 77,
+    "keyword": "mcp-server"
+  },
+  "collecteLe": "2026-10-19T08:11:33.608Z",
+  "statut": "nouveau"
+}

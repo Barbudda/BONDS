@@ -1,0 +1,30 @@
+{
+  "id": "beead4ff6cdc919a43354ea4bfaab1a4b14f9149",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/hustudy1/work-review",
+  "title": "hustudy1/work-review",
+  "author": "hustudy1",
+  "publishedAt": "2026-10-21T06:15:34.000Z",
+  "stars": 0,
+  "score": 1,
+  "description": "Claude Code 플러그인: 작업 담당(메인 모델)과 검증 담당(Sonnet 서브에이전트)을 나눠 통과할 때까지 작업 → 검증 → 수정을 반복",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "ai-agents",
+      "claude-code",
+      "claude-code-plugin",
+      "code-review",
+      "multi-agent",
+      "subagents"
+    ],
+    "language": "Shell",
+    "license": null,
+    "pushed_at": "2026-10-21T07:47:53Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-21T08:19:14.864Z",
+  "statut": "nouveau"
+}

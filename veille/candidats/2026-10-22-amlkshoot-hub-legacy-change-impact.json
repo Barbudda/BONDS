@@ -1,0 +1,33 @@
+{
+  "id": "e35e44925adbef6e221613e81e89dd18c5a7af86",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/amlkshoot-hub/legacy-change-impact",
+  "title": "amlkshoot-hub/legacy-change-impact",
+  "author": "amlkshoot-hub",
+  "publishedAt": "2026-10-22T02:36:36.000Z",
+  "stars": 1,
+  "score": 3,
+  "description": "在改老代码之前摸清影响面：三层引用扫描（L1/L2/L3）、P0-P3 定级、回归清单与回滚点。给 AI 编码助手用的 skill。",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "claude-code",
+      "claude-skills",
+      "code-review",
+      "impact-analysis",
+      "legacy-code",
+      "powershell",
+      "static-analysis"
+    ],
+    "language": "PowerShell",
+    "license": "MIT",
+    "pushed_at": "2026-10-22T03:08:26Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-22T07:00:05.888Z",
+  "statut": "nouveau"
+}

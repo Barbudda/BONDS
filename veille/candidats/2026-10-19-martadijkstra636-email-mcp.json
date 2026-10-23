@@ -1,0 +1,39 @@
+{
+  "id": "41c922bd633a7f39dcba7ca8694e3e354fd60e96",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/martadijkstra636/email-mcp",
+  "title": "martadijkstra636/email-mcp",
+  "author": "martadijkstra636",
+  "publishedAt": "2026-10-19T06:28:21.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Email MCP server with full IMAP + SMTP support — read, search, send, manage, and organize email from any AI assistant via the Model Context Protocol",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai",
+      "claude",
+      "email",
+      "imap",
+      "imapflow",
+      "llm",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "nodejs",
+      "nodemailer",
+      "protonmail",
+      "protonmail-bridge",
+      "smtp",
+      "typescript"
+    ],
+    "language": "TypeScript",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-10-19T06:37:44Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-19T08:11:33.608Z",
+  "statut": "nouveau"
+}

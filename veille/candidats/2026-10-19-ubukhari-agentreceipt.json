@@ -1,0 +1,39 @@
+{
+  "id": "28859033c60179f322c6c832b6a08da3208a0973",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/ubukhari/agentreceipt",
+  "title": "ubukhari/agentreceipt",
+  "author": "ubukhari",
+  "publishedAt": "2026-10-19T08:11:11.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "A readable receipt of what your agent did this week, from your own logs: Claude Cowork, Claude Code and Codex, plus Zapier, Make or n8n run exports, by folder: sends, writes, deletes, approvals, failures, tokens, cost. Local; sends nothing.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "activity-log",
+      "agent-history",
+      "ai-agents",
+      "audit-log",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-cowork",
+      "cli",
+      "codex",
+      "cowork",
+      "make",
+      "n8n",
+      "receipt",
+      "typescript",
+      "zapier"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-19T08:11:18Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-19T08:11:33.608Z",
+  "statut": "nouveau"
+}

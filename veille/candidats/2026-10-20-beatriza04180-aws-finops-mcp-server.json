@@ -1,0 +1,31 @@
+{
+  "id": "7cbaecf67070040b2885229a958b82e2d6266e5b",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/beatriza04180/aws-finops-mcp-server",
+  "title": "beatriza04180/aws-finops-mcp-server",
+  "author": "beatriza04180",
+  "publishedAt": "2026-10-20T09:05:50.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "An MCP (Model Context Protocol) server that brings powerful AWS FinOps capabilities directly into your AI assistant. Analyze cloud costs, audit for waste, and get budget insights using natural language, all while keeping your credentials secure on your local machine.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai",
+      "aws",
+      "cloud",
+      "cost",
+      "finops",
+      "llm",
+      "mcp-server"
+    ],
+    "language": "Python",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-10-20T09:08:53Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-20T09:07:57.978Z",
+  "statut": "nouveau"
+}

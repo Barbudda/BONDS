@@ -1,0 +1,31 @@
+{
+  "id": "fc82d9333533f1911775f6fd5bbc73fe082cc30b",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/fangdididi/reclaim-runbook",
+  "title": "fangdididi/reclaim-runbook",
+  "author": "fangdididi",
+  "publishedAt": "2026-10-21T06:12:30.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Agent skill for taking back control of devices and apps you own: prior-work search, read-only baseline, do/undo/check steps, device-verified changes and a one-command restore (EN + 中文)",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "claude-skills",
+      "debloat",
+      "interoperability",
+      "local-control",
+      "right-to-repair",
+      "skill-md"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-21T06:12:35Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-21T08:19:14.864Z",
+  "statut": "nouveau"
+}

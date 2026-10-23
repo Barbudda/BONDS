@@ -1,0 +1,21 @@
+{
+  "id": "f1176ff7010d20d59064a22c86ceb335509f11d9",
+  "source": "hn",
+  "kind": "inconnu",
+  "url": "https://face.kodel.com.br/",
+  "title": "Show HN: Face, a browser window over agents that keeps the plan in files",
+  "author": "JCKodel",
+  "publishedAt": "2026-10-15T12:29:09.000Z",
+  "stars": 1,
+  "score": 3,
+  "description": "Hi HN, I'm the author. FACE is a single Go binary. You run `face` in the folder that holds your projects and it serves a page on 127.0.0.1. It speaks ACP (the Agent Client Protocol that Zed published) to the official CLI of the agent you already use: Claude Code, Codex, Copilot, Cursor, OpenCode, Qw",
+  "raw": {
+    "objectID": "50102683",
+    "hnUrl": "https://news.ycombinator.com/item?id=50102683",
+    "points": 1,
+    "num_comments": 0,
+    "query": "claude code"
+  },
+  "collecteLe": "2026-10-16T08:10:48.711Z",
+  "statut": "nouveau"
+}

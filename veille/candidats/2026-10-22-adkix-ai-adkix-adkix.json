@@ -1,0 +1,26 @@
+{
+  "id": "840f064d9643dc11ef2a202b2b9b88cc54d7c7eb",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://adkix.ai/developers",
+  "title": "adkix (ai.adkix/adkix)",
+  "author": "ai.adkix",
+  "publishedAt": "2026-10-21T10:30:19.621Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Turn a website into a short 9:16 video ad: script, cast, voice, shots, music. Asks before spending.",
+  "raw": {
+    "name": "ai.adkix/adkix",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://adkix.ai/developers",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-21T10:30:19.62174Z"
+  },
+  "collecteLe": "2026-10-22T07:00:05.888Z",
+  "statut": "nouveau"
+}

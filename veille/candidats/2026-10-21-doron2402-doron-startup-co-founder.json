@@ -1,0 +1,28 @@
+{
+  "id": "6db8a6ca2bcd44cd8b09a21bde3dfdc6c253a210",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/doron2402/doron-startup-co-founder",
+  "title": "doron2402/doron-startup-co-founder",
+  "author": "doron2402",
+  "publishedAt": "2026-10-21T07:52:05.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Claude Code skill: a startup co-founder that asks one question at a time and builds your Startup Plan (problem, ICP, v0/v1/v10, TAM, GTM, pricing, fundraising)",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "claude-skill",
+      "startup"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-21T07:52:13Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-21T08:19:14.864Z",
+  "statut": "nouveau"
+}

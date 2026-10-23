@@ -1,0 +1,36 @@
+{
+  "id": "7bc30862956801f1359fa8c243e269e3a5efdc98",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/SeanShaffer88/LocalAI",
+  "title": "SeanShaffer88/LocalAI",
+  "author": "SeanShaffer88",
+  "publishedAt": "2026-10-18T02:15:38.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Free local AI coding for Windows: Rust controller, automatic model benchmarking, private toolchains, dark/red UI, optional REA/Ghidra and Vercel skills.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "benchmark",
+      "coding-assistant",
+      "developer-tools",
+      "ghidra",
+      "installer",
+      "local-ai",
+      "offline-ai",
+      "ollama",
+      "opencode",
+      "rust",
+      "windows"
+    ],
+    "language": "Rust",
+    "license": "GPL-3.0",
+    "pushed_at": "2026-10-18T09:18:32Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-18T09:22:03.943Z",
+  "statut": "nouveau"
+}

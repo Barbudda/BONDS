@@ -1,0 +1,26 @@
+{
+  "id": "b93661fff36f3cf881e6a1b256bc72e7c42aef82",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://www.caimera.ai/",
+  "title": "Caimera (ai.caimera/workflows)",
+  "author": "ai.caimera",
+  "publishedAt": "2026-10-19T09:53:29.403Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Build and run AI product photography workflows: on-model shots, catalog images, prints and edits.",
+  "raw": {
+    "name": "ai.caimera/workflows",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://www.caimera.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-19T09:53:29.403708Z"
+  },
+  "collecteLe": "2026-10-21T08:19:14.864Z",
+  "statut": "nouveau"
+}

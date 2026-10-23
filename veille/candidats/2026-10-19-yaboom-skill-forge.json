@@ -1,0 +1,32 @@
+{
+  "id": "0737bd161937f6743ea0b417944a883d38b81405",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/YaBoom/skill-forge",
+  "title": "YaBoom/skill-forge",
+  "author": "YaBoom",
+  "publishedAt": "2026-10-19T01:31:28.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Turn a completed workflow into a tested, publish-ready Agent Skill for Claude Code and Codex",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "claude-code",
+      "claude-plugin",
+      "codex",
+      "openai-codex",
+      "skill-creator",
+      "workflow-automation"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-19T01:38:03Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-19T08:11:33.608Z",
+  "statut": "nouveau"
+}

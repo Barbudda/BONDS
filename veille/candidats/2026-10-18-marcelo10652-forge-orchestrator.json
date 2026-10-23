@@ -1,0 +1,43 @@
+{
+  "id": "fc08160ec9b76b755dbc699844cbca3b9c8588e3",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/marcelo10652/forge-orchestrator",
+  "title": "marcelo10652/forge-orchestrator",
+  "author": "marcelo10652",
+  "publishedAt": "2026-10-18T09:22:01.000Z",
+  "stars": 0,
+  "score": 1,
+  "description": "NXTG-Forge orchestrator: multi-AI task orchestration with file locking, knowledge capture and drift detection. Rust. Stage: internal.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "agent-orchestration",
+      "ai",
+      "ai-agents",
+      "ai-coding",
+      "ai-governance",
+      "claude",
+      "cli",
+      "codex",
+      "developer-tools",
+      "devops",
+      "drift-detection",
+      "gemini",
+      "governance",
+      "llm",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "orchestration",
+      "rust"
+    ],
+    "language": "Rust",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-10-18T09:22:16Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-18T09:22:03.943Z",
+  "statut": "nouveau"
+}

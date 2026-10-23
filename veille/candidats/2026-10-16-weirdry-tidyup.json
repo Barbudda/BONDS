@@ -1,0 +1,32 @@
+{
+  "id": "052f3533f18a184de73b7501ab6ccbd4c63b9a26",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/weirdry/tidyup",
+  "title": "weirdry/tidyup",
+  "author": "weirdry",
+  "publishedAt": "2026-10-16T07:46:50.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "An agent skill that keeps disk headroom on macOS dev machines: finds regenerable build output and caches, shows what is safe to remove, and deletes only what you approve.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "claude-code",
+      "codex",
+      "developer-tools",
+      "disk-cleanup",
+      "disk-space",
+      "macos"
+    ],
+    "language": null,
+    "license": null,
+    "pushed_at": "2026-10-16T08:07:36Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-16T08:10:48.711Z",
+  "statut": "nouveau"
+}

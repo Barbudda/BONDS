@@ -1,0 +1,30 @@
+{
+  "id": "0441ce029087ca63f4de51938cae08a0bdb8acba",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/rdyfug333/Research-Checkpoint-Protocol-skills",
+  "title": "rdyfug333/Research-Checkpoint-Protocol-skills",
+  "author": "rdyfug333",
+  "publishedAt": "2026-10-19T04:06:22.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Lightweight research checkpoint and session recovery protocol for Codex agents. Preserve scientific decisions, experiment evidence, and Git state across context compaction.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "checkpoint",
+      "codex",
+      "context-management",
+      "reproducibility",
+      "research-workflow"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-10-19T06:36:17Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-19T08:11:33.608Z",
+  "statut": "nouveau"
+}

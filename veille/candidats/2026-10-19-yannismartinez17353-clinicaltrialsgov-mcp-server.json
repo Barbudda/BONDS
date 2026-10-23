@@ -1,0 +1,38 @@
+{
+  "id": "8e1065802c408a1dd2782ed3bff9742ff9d1be9e",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/yannismartinez17353/clinicaltrialsgov-mcp-server",
+  "title": "yannismartinez17353/clinicaltrialsgov-mcp-server",
+  "author": "yannismartinez17353",
+  "publishedAt": "2026-10-19T06:32:27.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Search ClinicalTrials.gov trials, retrieve study details and results, and match patients to eligible trials via MCP. STDIO or Streamable HTTP.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agent",
+      "bioinformatics",
+      "clinical-trials",
+      "clinicaltrials-gov",
+      "cyanheads",
+      "eligibility-criteria",
+      "health-tech",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "patient-matching",
+      "research-tools",
+      "trial-finder",
+      "typescript"
+    ],
+    "language": "TypeScript",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-10-19T06:32:41Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-19T08:11:33.608Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "57e13a67ff6c210b5481f5dd85aab02913633348",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Baig71126/mcp-image",
+  "title": "Baig71126/mcp-image",
+  "author": "Baig71126",
+  "publishedAt": "2026-10-20T08:56:28.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "MCP server for AI image generation and editing with automatic prompt optimization and quality presets. Supports Nano Banana (Gemini), OpenAI GPT Image, and BytePlus Seedream.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-tools",
+      "claude-code",
+      "codex",
+      "gemini",
+      "generative-ai",
+      "gpt-image-2",
+      "gpt-image-2-5",
+      "image-editing",
+      "image-generation",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "nano-banana",
+      "prompt-optimization",
+      "seedream"
+    ],
+    "language": "TypeScript",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-10-20T08:56:40Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-20T09:07:57.978Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "29de13f86edabbcc7ce639c20d765c28e350dada",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/robinxxd/kiro-skills",
+  "title": "robinxxd/kiro-skills",
+  "author": "robinxxd",
+  "publishedAt": "2026-10-16T06:29:57.000Z",
+  "stars": 1,
+  "score": 4,
+  "description": "Kiro AI 技能集合：代码评审 / DBA 表结构评审 / 数仓模型评审 / 测试用例生成 / UI 设计评审 / 用户故事拆分 / 写作风格",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-skills",
+      "code-review",
+      "data-warehouse",
+      "dimensional-modeling",
+      "kiro",
+      "testing",
+      "ui-review",
+      "writing"
+    ],
+    "language": null,
+    "license": null,
+    "pushed_at": "2026-10-16T07:50:19Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-16T08:10:48.711Z",
+  "statut": "nouveau"
+}

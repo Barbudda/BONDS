@@ -1,0 +1,36 @@
+{
+  "id": "8780216284701bfe8c4c585452efa7b097173a04",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/lojekq/PingWhen",
+  "title": "lojekq/PingWhen",
+  "author": "lojekq",
+  "publishedAt": "2026-10-21T02:37:34.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Windows tray app: a toast on your PC or a Telegram message from your own bot when a process exits, a file stops growing or the PC goes quiet. MCP server and Claude Code hooks for AI agents.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "claude-code",
+      "csharp",
+      "dotnet",
+      "mcp-server",
+      "notifications",
+      "portable",
+      "productivity",
+      "telegram-bot",
+      "tray-app",
+      "windows",
+      "windows-11",
+      "wpf"
+    ],
+    "language": "C#",
+    "license": "MIT",
+    "pushed_at": "2026-10-21T04:49:21Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-21T08:19:14.864Z",
+  "statut": "nouveau"
+}

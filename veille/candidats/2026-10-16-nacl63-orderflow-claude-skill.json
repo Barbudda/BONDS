@@ -1,0 +1,43 @@
+{
+  "id": "c683cd9c4c89df534df2a3940ee2a326e833839a",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/NaCl63/Orderflow-Claude-skill",
+  "title": "NaCl63/Orderflow-Claude-skill",
+  "author": "NaCl63",
+  "publishedAt": "2026-10-16T04:44:03.000Z",
+  "stars": 1,
+  "score": 4,
+  "description": "Evidence-graded order-flow & footprint skill for Claude. Reads footprint, DOM, profile and CVD screenshots, separates what’s measured from what’s inferred, and shows what flow is actually useful for, without making trade calls.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "claude-skills",
+      "claude-skills-creator",
+      "claude-skills-hub",
+      "claude-skills-library",
+      "footprint",
+      "footprint-analysis",
+      "footprint-candles",
+      "footprint-chart",
+      "footprint-charts",
+      "footprints",
+      "market-microstructure",
+      "market-microstructure-analysis",
+      "market-microstructure-theory",
+      "orderflow",
+      "orderflow-imbalance",
+      "orderflow-project",
+      "orderflowticks",
+      "trading-bot-2026",
+      "trading-strategy-simulation"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-16T04:57:26Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-16T08:10:48.711Z",
+  "statut": "nouveau"
+}

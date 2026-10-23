@@ -1,0 +1,39 @@
+{
+  "id": "9e9522cf868b4ef34699315e952dac9ec1bb6a26",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/ubukhari/rd-ledger",
+  "title": "ubukhari/rd-ledger",
+  "author": "ubukhari",
+  "publishedAt": "2026-10-19T07:09:18.000Z",
+  "stars": 0,
+  "score": 1,
+  "description": "R&D tax-credit evidence from your git history: a tax year's commits by component and person, and the commits that look like experimentation (reverts, unmerged branches, spikes, benchmarks), each traced to its commit, in a dated pack for your accountant. Local; no account, no LLM. Not tax advice.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "claude-code-plugin",
+      "cli",
+      "evidence",
+      "form-6765",
+      "git",
+      "git-history",
+      "github-action",
+      "mcp",
+      "mcp-server",
+      "rd-tax-credit",
+      "research-credit",
+      "section-41",
+      "startup",
+      "tax",
+      "typescript"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-19T07:09:28Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-19T08:11:33.608Z",
+  "statut": "nouveau"
+}

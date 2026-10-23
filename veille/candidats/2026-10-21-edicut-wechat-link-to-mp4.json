@@ -1,0 +1,33 @@
+{
+  "id": "b93ca1b3ceadc49b514ff23529e845781c76cb19",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/Edicut/wechat-link-to-mp4",
+  "title": "Edicut/wechat-link-to-mp4",
+  "author": "Edicut",
+  "publishedAt": "2026-10-21T07:48:41.000Z",
+  "stars": 1,
+  "score": 2,
+  "description": "WeChat Channels (视频号) link → decrypted mp4 + transcript + contact sheets. Windows, includes a Claude Code skill.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "claude-code",
+      "claude-code-skill",
+      "mitmproxy",
+      "python",
+      "video-downloader",
+      "wechat",
+      "wechat-channels",
+      "whisper",
+      "windows"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-21T08:08:49Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-21T08:19:14.864Z",
+  "statut": "nouveau"
+}

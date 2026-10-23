@@ -1,0 +1,38 @@
+{
+  "id": "97933c6b9c7405a56cb2d1f86fd466b8355f3d65",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/IndianAppGuy/cueedit-agent",
+  "title": "IndianAppGuy/cueedit-agent",
+  "author": "IndianAppGuy",
+  "publishedAt": "2026-10-22T06:45:20.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Let your AI agent run your Instagram: post reels, reply to comments, DM everyone who comments LINK. Skill + MCP for Claude Code, Codex, OpenClaw, Hermes, Cursor, Gemini CLI.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "auto-dm",
+      "claude-code",
+      "claude-code-plugin",
+      "codex",
+      "facebook",
+      "gemini-cli-extension",
+      "instagram",
+      "instagram-automation",
+      "mcp",
+      "mcp-server",
+      "openclaw",
+      "openclaw-skills",
+      "social-media"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-22T06:58:44Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-22T07:00:05.888Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "a98d0134e78712789bacecab76862d82e0ed84e8",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/yilinwang0203-lab/crew-review-studio",
+  "title": "yilinwang0203-lab/crew-review-studio",
+  "author": "yilinwang0203-lab",
+  "publishedAt": "2026-10-22T03:19:01.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Local AI code review workflow, reusable skill, and dark evidence dashboard for DSH and Codex.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-code-review",
+      "codex",
+      "deepseek"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-22T06:32:13Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-22T07:00:05.888Z",
+  "statut": "nouveau"
+}

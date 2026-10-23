@@ -1,0 +1,29 @@
+{
+  "id": "180671b317e6bfc3635eb36e8bf672efc701be92",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/SundaePorkCutlet/lecture-companion",
+  "title": "SundaePorkCutlet/lecture-companion",
+  "author": "SundaePorkCutlet",
+  "publishedAt": "2026-10-21T07:51:27.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Study subtitled lectures with a separate AI question chat and combined notes. A self-contained Codex/Claude Code skill for Aside and ego.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "codex",
+      "lectures",
+      "study-notes"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-21T07:52:21Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-21T08:19:14.864Z",
+  "statut": "nouveau"
+}

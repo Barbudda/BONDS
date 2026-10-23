@@ -1,0 +1,38 @@
+{
+  "id": "a7a274d8bab86ddae1274b372b052518e9aea408",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/kimlonger/chatgpt-code-bridge-mcp",
+  "title": "kimlonger/chatgpt-code-bridge-mcp",
+  "author": "kimlonger",
+  "publishedAt": "2026-10-19T08:06:29.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Turn ChatGPT and MCP-capable web chats into local coding assistants. Read and edit code, run tests, switch projects without reconnecting, resume tasks, review diffs and roll back changes. Windows launcher with optional AppContainer isolation; no model API key required.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agent",
+      "ai-coding",
+      "chatgpt",
+      "claude",
+      "cloudflare-tunnel",
+      "code-editing",
+      "coding-assistant",
+      "developer-tools",
+      "local-development",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "python",
+      "windows"
+    ],
+    "language": "Python",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-10-19T08:11:41Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-19T08:11:33.608Z",
+  "statut": "nouveau"
+}

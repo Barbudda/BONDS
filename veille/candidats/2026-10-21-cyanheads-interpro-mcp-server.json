@@ -1,0 +1,35 @@
+{
+  "id": "1f5995885130b7757c1144f4b13fa41f5a29d2a3",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/cyanheads/interpro-mcp-server",
+  "title": "cyanheads/interpro-mcp-server",
+  "author": "cyanheads",
+  "publishedAt": "2026-10-21T02:45:11.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Search InterPro entries, map protein domains and functional sites, and find proteins by domain via MCP. STDIO or Streamable HTTP.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "ai-tools",
+      "bioinformatics",
+      "cyanheads",
+      "interpro",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "pfam",
+      "protein-domains",
+      "typescript"
+    ],
+    "language": "TypeScript",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-10-21T07:43:54Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-21T08:19:14.864Z",
+  "statut": "nouveau"
+}

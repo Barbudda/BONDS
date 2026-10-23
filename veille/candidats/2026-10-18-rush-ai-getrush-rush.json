@@ -1,0 +1,26 @@
+{
+  "id": "458bd3484dd52e5b29f31dfa752444308998d3ce",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://getrush.ai/",
+  "title": "Rush (ai.getrush/rush)",
+  "author": "ai.getrush",
+  "publishedAt": "2026-10-17T15:18:32.826Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Hand Rush a task: an agent does the work in its own cloud sandbox and returns a PR, report or files.",
+  "raw": {
+    "name": "ai.getrush/rush",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://getrush.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-17T15:18:32.82608Z"
+  },
+  "collecteLe": "2026-10-18T09:22:03.943Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "32e2cc8a82f00685c0128154daea64d84e470329",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/ouquoi/claude_mod_notification",
+  "title": "ouquoi/claude_mod_notification",
+  "author": "ouquoi",
+  "publishedAt": "2026-10-19T06:36:26.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Claude Code plugin that notifies you on your desktop and phone (via ntfy) when Claude has finished or is waiting for your answer. No tokens used.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "claude-code",
+      "claude-code-plugin",
+      "notifications",
+      "ntfy"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-19T07:21:11Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-19T08:11:33.608Z",
+  "statut": "nouveau"
+}

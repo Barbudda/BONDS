@@ -1,0 +1,30 @@
+{
+  "id": "70ab9b2cec79aca1aa0fd9013f8a78fe69165a2a",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/cygnixlabs-cmd/cygnix-seo-skills",
+  "title": "cygnixlabs-cmd/cygnix-seo-skills",
+  "author": "cygnixlabs-cmd",
+  "publishedAt": "2026-10-18T08:42:15.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Free SEO, GEO & AEO agent skills (SKILL.md) for Claude Code, Codex & Cursor: keyword clustering, search intent, cannibalization, content decay, llms.txt check, AI visibility score.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "aeo",
+      "agent-skills",
+      "claude-code-skill",
+      "geo",
+      "mcp",
+      "seo"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-18T08:42:19Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-18T09:22:03.943Z",
+  "statut": "nouveau"
+}

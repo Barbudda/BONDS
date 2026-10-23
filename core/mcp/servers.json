@@ -293,7 +293,7 @@
       "url": "https://mcp.semrush.com/v2/mcp",
       "bonds": {
         "statut": "non-testé",
-        "note": "Relevé dans RushPilot et Terouva le 2026-10-23, vérifié (POST 401 : la route existe et exige une autorisation). Aucun processus local, donc immunisé au problème stdio de Windows. Un compte Semrush est nécessaire.",
+        "note": "Relevé dans RushPilot et Terouva le 2026-10-23. URL confirmée sur developer.semrush.com le 2026-10-23 : c'est /v2/mcp, pas /v1/mcp (que des pages en cache donnent encore) ni /claude/v1/mcp (annuaire tiers) — les trois répondent 401, seule la doc officielle tranche. Installé chez Hugo au scope user le 2026-10-23 : `claude mcp add semrush https://mcp.semrush.com/v2/mcp -t http -s user`, puis `/mcp` → Semrush → Authenticate (OAuth 2.1, pas de clé à stocker). Aucun processus local, donc immunisé au problème stdio de Windows. Un compte Semrush est nécessaire.",
         "secret": [],
         "categories": [
           "vitrine-premium",

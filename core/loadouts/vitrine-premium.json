@@ -59,6 +59,10 @@
     "seo-audit-canaux",
     "seo-technique",
     "seo-vagues-sourcees",
+    "recherche-mots-cles",
+    "ecart-concurrentiel",
+    "metriques-seo",
+    "semrush-mcp",
     "web-performance",
     "ai-seo",
     "modern-web-guidance",
@@ -79,7 +83,8 @@
     "playwright",
     "chrome-devtools",
     "figma",
-    "prodcheck"
+    "prodcheck",
+    "semrush"
   ],
   "design_md": true,
   "template": "CLAUDE.vitrine-premium.md",
@@ -88,6 +93,7 @@
     "figma est conditionnel : son entrée du catalogue déclare un secret. Sans la variable d'environnement correspondante, retirer l'entrée de .mcp.json du projet plutôt que d'y coller une valeur.",
     "img2threejs tourne en Python stdlib : vérifier « python --version » sur la machine avant de s'en servir ; son statut dans le manifeste dit s'il a été testé sous Windows.",
     "design_md = true : equip copie un DESIGN.md de référence dans .claude/design-md/ ; c'est la graine de la direction artistique, à adapter au projet, jamais à copier tel quel.",
-    "Le core est un réservoir (décision du 2026-09-09) : après l'équipement, `/skill-doctor` montre les skills jamais invoqués ; retirer du projet ceux qui ne servent pas."
+    "Le core est un réservoir (décision du 2026-09-09) : après l'équipement, `/skill-doctor` montre les skills jamais invoqués ; retirer du projet ceux qui ne servent pas.",
+    "Le MCP semrush donne les chiffres (volume, difficulté, positions, liens) mais exige un compte Semrush et une authentification OAuth en session (/mcp). Sans lui la bibliothèque SEO tourne quand même : recherche-mots-cles et ecart-concurrentiel sont écrits pour s'en passer, et metriques-seo sert à lire n'importe quel export. Traffic Analytics et Audience Analytics ne sont pas dans la formule d'Hugo : ne pas les promettre."
   ]
 }

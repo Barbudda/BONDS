@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "genere_le": "2026-10-23T18:21:44.918Z",
-  "bondsCommit": "fc2362053b6526857d3575aefc17801c01622711",
+  "genere_le": "2026-10-24T10:53:15.885Z",
+  "bondsCommit": "2f778d953b88c45f238edb910c3ea925def40104",
   "compte": {
-    "core": 127,
+    "core": 131,
     "annexe": 747
   },
   "assets": [
@@ -2229,6 +2229,41 @@
       }
     },
     {
+      "id": "skill:ecart-concurrentiel",
+      "type": "skill",
+      "tier": "core",
+      "name": "ecart-concurrentiel",
+      "path": "core/skills/ecart-concurrentiel",
+      "description": "Trouver ce que les concurrents captent et qu'on ne capte pas - identifier les vrais concurrents par la SERP (pas par une liste fournie), relever leur arborescence par sitemap.xml et titres, regrouper par thème, comparer au registre de pages, et choisir où attaquer. Inclut les recettes d'algèbre d'ensembles de domain_domains quand le MCP Semrush est disponible. À utiliser quand on demande une analyse de concurrence SEO, un écart de mots-clés, « que font les concurrents », ou qu'on cadre le contenu d'un site vitrine, local ou SaaS.",
+      "hash": "4af4dfe9b6b8930e5f359a2a388d6f61e5f271b3",
+      "tools": [],
+      "source": "local:BONDS",
+      "sourceType": "local",
+      "licence": null,
+      "langue": "fr",
+      "statut": "vérifié",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [
+        "seo",
+        "concurrence",
+        "ecart-mots-cles",
+        "sitemap",
+        "serp",
+        "liens",
+        "semrush"
+      ],
+      "categories": [
+        "vitrine-premium",
+        "saas-webapp",
+        "landing-conversion"
+      ],
+      "resume_fr": "Trouver ce que les concurrents captent et qu'on ne capte pas : identifier les vrais concurrents par la SERP, relever leur arborescence par sitemap et titres, regrouper par thème, croiser avec son registre, choisir l'angle d'attaque. Recettes d'algèbre d'ensembles de domain_domains quand le MCP Semrush est là.",
+      "importe_le": "2026-10-24",
+      "derniere_verif": "2026-10-24",
+      "note": "Rédigé pour BONDS le 2026-10-24. Les recettes domain_domains et backlinks_comparison viennent des schémas relevés sur le MCP officiel le 2026-10-23 (algèbre des signes * + - / et contrainte de longueur égale des tableaux targets/target_types). La méthode manuelle par sitemap reste le chemin par défaut : elle ne coûte rien et montre l'architecture, pas seulement les requêtes."
+    },
+    {
       "id": "skill:ecc-backend-patterns",
       "type": "skill",
       "tier": "core",
@@ -2946,6 +2981,41 @@
       "note": ""
     },
     {
+      "id": "skill:metriques-seo",
+      "type": "skill",
+      "tier": "core",
+      "name": "metriques-seo",
+      "path": "core/skills/metriques-seo",
+      "description": "Ce que veut dire chaque métrique SEO et comment la lire sans se tromper - volume, CPC, densité concurrentielle, difficulté (KD), intention, score d'autorité, domaines référents, ancres, visibilité, CTR par position. Chaque entrée dit ce que la métrique mesure vraiment, son ordre de grandeur utile, et le contresens classique. À utiliser dès qu'on lit un export Semrush, Ahrefs, Search Console ou Keyword Planner, qu'on hésite à viser une requête, ou qu'on doit expliquer un chiffre à un client.",
+      "hash": "92e4d06f6f2ad403c6aef4250cf07d9e1162e9eb",
+      "tools": [],
+      "source": "local:BONDS",
+      "sourceType": "local",
+      "licence": null,
+      "langue": "fr",
+      "statut": "vérifié",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [
+        "seo",
+        "metriques",
+        "mots-cles",
+        "liens",
+        "search-console",
+        "lecture-de-donnees"
+      ],
+      "categories": [
+        "vitrine-premium",
+        "saas-webapp",
+        "landing-conversion",
+        "app-premium"
+      ],
+      "resume_fr": "Ce que mesure vraiment chaque métrique SEO et comment la lire : volume, CPC, densité concurrentielle, difficulté, intention, score d'autorité, domaines référents, ancres, visibilité, CTR par position. Chaque entrée donne l'ordre de grandeur utile et le contresens classique.",
+      "importe_le": "2026-10-24",
+      "derniere_verif": "2026-10-24",
+      "note": "Rédigé pour BONDS d'après le vocabulaire exact des schémas du MCP Semrush (colonnes export_columns et champs de filtre relevés le 2026-10-23), pour pouvoir lire un export même sans abonnement. Sert de socle à recherche-mots-cles et ecart-concurrentiel. Le piège de competitive_density (densité d'annonceurs payants, pas difficulté SEO) est la raison première de ce skill."
+    },
+    {
       "id": "skill:modern-web-guidance",
       "type": "skill",
       "tier": "core",
@@ -3082,6 +3152,41 @@
       "note": "repris de ~/.second/skills/react-design-craft"
     },
     {
+      "id": "skill:recherche-mots-cles",
+      "type": "skill",
+      "tier": "core",
+      "name": "recherche-mots-cles",
+      "path": "core/skills/recherche-mots-cles",
+      "description": "Construire un registre de requêtes cibles sans abonnement SEO - les sources gratuites (Search Console, autocomplétion, « Autres questions posées », recherches associées, Trends, Keyword Planner, forums), la lecture de SERP qui remplace l'indice de difficulté, le classement par intention, et la priorisation par gain attendu. Produit un tableau requête / intention / demande / difficulté / page cible. À utiliser quand on demande « sur quels mots-clés se positionner », avant d'écrire une page ou une vague de contenu, ou pour cadrer le SEO d'un site vitrine, local ou SaaS.",
+      "hash": "2d9ccfdd8d82b37c532ea800e3fb12a6695826bb",
+      "tools": [],
+      "source": "local:BONDS",
+      "sourceType": "local",
+      "licence": null,
+      "langue": "fr",
+      "statut": "vérifié",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [
+        "seo",
+        "mots-cles",
+        "search-console",
+        "serp",
+        "intention",
+        "local",
+        "longue-traine"
+      ],
+      "categories": [
+        "vitrine-premium",
+        "saas-webapp",
+        "landing-conversion"
+      ],
+      "resume_fr": "Construire un registre de requêtes cibles sans abonnement : sources gratuites (Search Console, autocomplétion, questions posées, Trends, Keyword Planner, forums), lecture de SERP en six questions à la place de l'indice de difficulté, classement par intention, priorisation par gain sur effort.",
+      "importe_le": "2026-10-24",
+      "derniere_verif": "2026-10-24",
+      "note": "Rédigé pour BONDS le 2026-10-24 : le volet quantitatif manquait aux sept skills SEO du core, tous qualitatifs. Pensé pour le local francophone d'Hugo (Premium Care, Les Saveurs du Coing), où la longue traîne vaut mieux que les têtes de requêtes. Le livrable se branche sur le registre de pages de seo-vagues-sourcees."
+    },
+    {
       "id": "skill:scroll-cinema",
       "type": "skill",
       "tier": "core",
@@ -3167,6 +3272,41 @@
       "importe_le": "2026-09-09",
       "derniere_verif": "2026-09-09",
       "note": "déjà utilisé par Esthetique Nautique"
+    },
+    {
+      "id": "skill:semrush-mcp",
+      "type": "skill",
+      "tier": "core",
+      "name": "semrush-mcp",
+      "path": "core/skills/semrush-mcp",
+      "description": "Piloter le MCP Semrush sans gaspiller d'unités - les 10 toolkits et 66 rapports, le parcours en trois temps (découverte, schéma, exécution), la grammaire des paramètres (bases régionales, filtres, colonnes), l'algèbre d'ensembles de l'écart de mots-clés, les appels groupés qui remplacent cent appels unitaires, et la lecture des codes d'erreur. À utiliser dès qu'on veut des chiffres Semrush - volume, difficulté, positions, concurrents, liens - ou qu'un rapport renvoie une erreur. Sans abonnement actif, voir `metriques-seo`, `recherche-mots-cles` et `ecart-concurrentiel`, qui font le même travail sans API.",
+      "hash": "3a93302ba01bcae66eea884fe2599500bab6c74c",
+      "tools": [],
+      "source": "local:BONDS",
+      "sourceType": "local",
+      "licence": null,
+      "langue": "fr",
+      "statut": "vérifié",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [
+        "seo",
+        "semrush",
+        "mcp",
+        "mots-cles",
+        "liens",
+        "concurrence",
+        "economie-unites"
+      ],
+      "categories": [
+        "vitrine-premium",
+        "saas-webapp",
+        "landing-conversion"
+      ],
+      "resume_fr": "Piloter le MCP Semrush sans gaspiller d'unités : les 10 toolkits et 66 rapports, le parcours découverte / schéma / exécution, la grammaire des paramètres (bases régionales, filtres serveur, colonnes), l'algèbre d'ensembles de l'écart de mots-clés, les appels groupés jusqu'à 100 requêtes, et la lecture des codes d'erreur.",
+      "importe_le": "2026-10-24",
+      "derniere_verif": "2026-10-24",
+      "note": "Rédigé d'après les appels de découverte et les schémas du MCP officiel le 2026-10-23/24, sur le compte d'Hugo : catalogue vérifié rapport par rapport. Deux toolkits annoncés par Semrush répondent no_subscription sur sa formule (traffic_overview, audience_research) et sont documentés comme tels. Le catalogue complet est dans references/rapports.md, pour éviter de repayer un aller-retour de découverte."
     },
     {
       "id": "skill:seo-aeo-best-practices",

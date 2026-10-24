@@ -49,6 +49,10 @@
     "emil-review-animations",
     "seo-technique",
     "seo-vagues-sourcees",
+    "recherche-mots-cles",
+    "ecart-concurrentiel",
+    "metriques-seo",
+    "semrush-mcp",
     "web-performance",
     "modern-web-guidance",
     "ux-writing",
@@ -66,7 +70,8 @@
     "playwright",
     "chrome-devtools",
     "supabase",
-    "prodcheck"
+    "prodcheck",
+    "semrush"
   ],
   "design_md": true,
   "template": "CLAUDE.saas-webapp.md",
@@ -75,6 +80,7 @@
     "Si un projet est détecté à la fois vitrine-premium et saas-webapp (Next + Supabase + gsap, par exemple), saas-webapp prime : le backend impose plus de contraintes que la vitrine, et les skills de craft y sont déjà.",
     "Les skills supabase et supabase-postgres-best-practices viennent de RankForge ; ils s'appliquent aussi à un Postgres nu (Neon, Prisma) pour la partie requêtes et index.",
     "design_md = true : DESIGN.md sert ici de design system (tokens, composants, états), pas de manifeste artistique ; le tenir à jour à chaque nouvel écran.",
-    "Le MCP supabase attend SUPABASE_ACCESS_TOKEN (jeton personnel gratuit) et SUPABASE_PROJECT_REF dans l'environnement ; il démarre en lecture seule."
+    "Le MCP supabase attend SUPABASE_ACCESS_TOKEN (jeton personnel gratuit) et SUPABASE_PROJECT_REF dans l'environnement ; il démarre en lecture seule.",
+    "Le MCP semrush donne les chiffres (volume, difficulté, positions, liens) mais exige un compte Semrush et une authentification OAuth en session (/mcp). Sans lui la bibliothèque SEO tourne quand même : recherche-mots-cles et ecart-concurrentiel sont écrits pour s'en passer, et metriques-seo sert à lire n'importe quel export. Traffic Analytics et Audience Analytics ne sont pas dans la formule d'Hugo : ne pas les promettre."
   ]
 }

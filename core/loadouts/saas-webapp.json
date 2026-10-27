@@ -53,6 +53,7 @@
     "ecart-concurrentiel",
     "metriques-seo",
     "semrush-mcp",
+    "septune-audit",
     "web-performance",
     "modern-web-guidance",
     "ux-writing",
@@ -71,7 +72,8 @@
     "chrome-devtools",
     "supabase",
     "prodcheck",
-    "semrush"
+    "semrush",
+    "septune"
   ],
   "design_md": true,
   "template": "CLAUDE.saas-webapp.md",

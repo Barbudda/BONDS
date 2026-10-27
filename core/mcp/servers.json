@@ -288,12 +288,27 @@
         "importe_le": "2026-09-09"
       }
     },
+    "septune": {
+      "type": "http",
+      "url": "https://www.septune.dev/api/mcp",
+      "bonds": {
+        "statut": "vérifié",
+        "note": "Outil d'Hugo (dépôt Desktop/RankForge, app hébergée septune.dev). Vérifié le 2026-10-27 : initialize et tools/list répondent **sans aucune authentification**, et un audit_page réel sur septune.dev rend des scores mesurés. 8 outils : audit_site (crawl déterministe, marche sur un serveur de dev local, 24 pages max côté hébergé), audit_page, compare_sites (régressions SEO entre production et préproduction, les écarts d'environnement sont écartés), get_fix_template (patch en diff unifié par framework), list_rules (62 règles), seo_docs, geo_audit (quels robots IA robots.txt laisse entrer, recherche contre entraînement), generate_llms_txt. Aucune IA, aucune clé, aucune télémétrie. Le CLI `npx septune` n'est PAS encore publié sur npm (404 le 2026-10-27) et le dépôt Barbudda/septune est privé ou absent : ne pas promettre la voie npx tant que ce n'est pas publié.",
+        "secret": [],
+        "categories": [
+          "vitrine-premium",
+          "saas-webapp",
+          "landing-conversion"
+        ],
+        "resume_fr": "Audit SEO technique déterministe sans clé ni IA : 62 règles mesurées, comparaison production / préproduction pour attraper une régression avant le push, audit des robots IA et génération de llms.txt."
+      }
+    },
     "semrush": {
       "type": "http",
       "url": "https://mcp.semrush.com/v2/mcp",
       "bonds": {
-        "statut": "non-testé",
-        "note": "Relevé dans RushPilot et Terouva le 2026-10-23. URL confirmée sur developer.semrush.com le 2026-10-23 : c'est /v2/mcp, pas /v1/mcp (que des pages en cache donnent encore) ni /claude/v1/mcp (annuaire tiers) — les trois répondent 401, seule la doc officielle tranche. Installé chez Hugo au scope user le 2026-10-23 : `claude mcp add semrush https://mcp.semrush.com/v2/mcp -t http -s user`, puis `/mcp` → Semrush → Authenticate (OAuth 2.1, pas de clé à stocker). Aucun processus local, donc immunisé au problème stdio de Windows. Un compte Semrush est nécessaire.",
+        "statut": "vérifié",
+        "note": "Relevé dans RushPilot et Terouva le 2026-10-23. URL confirmée sur developer.semrush.com le 2026-10-23 : c'est /v2/mcp, pas /v1/mcp (que des pages en cache donnent encore) ni /claude/v1/mcp (annuaire tiers) — les trois répondent 401, seule la doc officielle tranche. Installé chez Hugo au scope user le 2026-10-23 : `claude mcp add semrush https://mcp.semrush.com/v2/mcp -t http -s user`, puis `/mcp` → Semrush → Authenticate (OAuth 2.1, pas de clé à stocker). Vérifié le 2026-10-23 : 10 toolkits et 66 rapports répondent ; traffic_overview et audience_research renvoient no_subscription sur la formule d'Hugo. Aucun processus local, donc immunisé au problème stdio de Windows. Un compte Semrush est nécessaire.",
         "secret": [],
         "categories": [
           "vitrine-premium",

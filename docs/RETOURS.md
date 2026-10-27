@@ -635,3 +635,60 @@ cinq lignes, et seule la première porte le mot « Interdit ».
 d'interdiction (`interdit`, `proscrit`, `liste noire`, `ne jamais`, `à éviter`…) est muet jusqu'au
 bloc suivant. Même esprit que les blocs de code et que `IGNORER_CHEMINS` : l'audit juge ce que le
 projet livre, jamais ce qu'il écrit sur lui-même. Figé par `tests/fixtures-consignes`.
+
+**R85. Dégrader proprement vaut mieux que planter, et ça se conçoit.** *(Septune, AngeXdetailing, Trading — 2026-10-27)*
+Trois projets sans rapport ont inventé la même règle. Septune sans `ANTHROPIC_API_KEY` répond en
+mode `corpus` (extraits de doc) au lieu de tomber. AngeXdetailing affiche « À renseigner » et rend
+le bouton non cliquable quand un champ de contact est vide, au lieu d'afficher un lien mort.
+Trading exige que son pont TradingView fonctionne alors que TradingView n'est pas installé, et que
+tout tourne hors ligne sur des données de synthèse.
+**Règle** : toute dépendance externe — clé, service, fichier, matériel — a un comportement de repli
+**dessiné**, pas un plantage. Le repli dit ce qui manque, il ne fait pas semblant. C'est le même
+principe que les états vide / chargement / erreur du loadout : l'absence est un état à designer.
+
+**R86. Le travail de jugement tourne sur l'abonnement de l'utilisateur.** *(RankForge `docs/adr/0001`, 2026-10-26)*
+Septune sait appeler Claude pour trois fonctions, aucune vendue. Une clé en production aurait fait
+grandir la facture avec l'usage gratuit, sans recette en face. La décision : pas de clé, et le
+jugement — réécrire un titre, choisir une ancre — se fait chez l'utilisateur, dont l'assistant
+appelle le serveur MCP et travaille sur son propre abonnement.
+**Règle** : c'est exactement l'architecture de BONDS (scripts déterministes, intelligence dans la
+session), validée de son côté par un produit commercial. Deux garde-fous repris : si une clé est
+posée un jour, **fixer d'abord un plafond de dépense** côté console pour que l'API refuse et que le
+code retombe sur ses réponses déterministes ; et se rappeler que des compteurs vivant dans la
+mémoire d'une instance **freinent un abus mais ne comptent pas** — le vrai plafond est celui de
+l'hébergeur.
+
+**R87. Le trou se voit, il ne s'invente pas — et ça demande un mécanisme.** *(AngeXdetailing, 2026-10-27)*
+BONDS interdit déjà d'inventer une date, un chiffre ou un nom pour combler un vide. AngeXdetailing
+donne le mécanisme qui le rend vrai : tout le contenu vit dans `src/data/site.ts` et
+`src/data/services.ts` comme source de vérité unique, les valeurs non confirmées portent un drapeau
+`placeholder: true`, et un champ vide se rend en « À renseigner » non cliquable.
+**Règle** : une règle d'honnêteté sans mécanisme se perd au troisième commit. Centraliser le
+contenu hors des composants, marquer l'incertain dans la donnée, et faire que le rendu d'un vide
+soit **visible** — pour l'auteur comme pour le client.
+
+**R88. Un README ne promet que ce qui est publié.** *(RankForge, relevé le 2026-10-27)*
+Le README de Septune porte un badge npm et ouvre sur `npx septune audit https://your-site.com`,
+puis annonce que le CLI « vit maintenant dans son propre dépôt public ». Au 2026-10-27,
+`registry.npmjs.org/septune` répond 404 et `api.github.com/repos/Barbudda/septune` répond 404. La
+première instruction que lit un visiteur échoue donc, et le dépôt annoncé est introuvable.
+**Règle** : une commande d'installation et un lien de dépôt se vérifient avant d'être écrits, puis
+à chaque fois qu'on les cite ailleurs. Dans BONDS, un asset ne se catalogue pas sur une promesse :
+l'entrée `septune` documente le MCP hébergé (vérifié) et dit explicitement que la voie `npx` n'est
+pas encore ouverte.
+
+**R89. Un one-liner inline qui casse crée des fichiers parasites que personne ne voit.** *(Prospect AirBNB, relevé le 2026-10-27)*
+À la racine du projet traînent cinq fichiers nommés `({})))`, `m[0])))`, `m[0]).slice(0`,
+`p.normalized` et `r.ok).length`. Ce sont des fragments de JavaScript : un `node -e` passé au shell
+dont les parenthèses et les guillemets ont cassé, les `)` et `>` ont été lus comme des
+redirections, et le shell a créé des fichiers. Personne ne l'a remarqué.
+**Règle** : dès qu'un script inline contient des parenthèses, des accolades, `$` ou des guillemets
+imbriqués, l'écrire dans un fichier du scratchpad et l'exécuter par son chemin. Et après une série
+de commandes de ce genre, un `git status` suffit à voir les dégâts.
+
+**R90. Le propriétaire doit pouvoir changer son prix sans ouvrir un composant.** *(AngeXdetailing, 2026-10-27)*
+Son README porte un tableau « Je veux changer… / Fichier » : téléphone et réseaux, formules et
+prix, photos de la galerie, couleurs et polices, chacun avec le seul fichier à toucher.
+**Règle** : un site livré à un artisan se double de cette table. Elle ne coûte rien à écrire quand
+le contenu est déjà centralisé (voir R87), elle évite la demande de modification à 30 € six mois
+plus tard, et elle prouve que le projet a été pensé pour être tenu — pas seulement livré.

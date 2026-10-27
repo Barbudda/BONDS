@@ -40,6 +40,10 @@
 - **Lis un fichier avant de l'écraser** : les modèles récents peuvent réécrire un fichier jamais lu dans la
   session ; relis-le d'abord, puis édite au plus juste.
 - Style de sortie **« Concise »** conseillé (`/config` → Output style) : résultats d'abord, sans narration.
+- **Pas de script inline tordu** : dès qu'un `node -e` ou un `python -c` passé au shell contient
+  parenthèses, accolades, `$` ou guillemets imbriqués, l'écrire dans un fichier temporaire et
+  l'exécuter par son chemin. Un one-liner qui casse fait lire `)` et `>` comme des redirections et
+  **crée des fichiers parasites** que personne ne remarque ; un `git status` après coup les montre.
 - **Petits lots séquentiels** : les rafales d'appels parallèles se télescopent sur cette machine.
 - **Windows 11 + OneDrive** : pas de dépendance native, pas de symlink, chemins entre guillemets.
   Préférer le Bash tool aux commandes PowerShell.

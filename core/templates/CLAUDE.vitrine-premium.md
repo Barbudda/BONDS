@@ -41,6 +41,10 @@ tiennent, prends la moins attendue mais défendable, justifie-la en une phrase, 
 - **Lis un fichier avant de l'écraser** : les modèles récents peuvent réécrire un fichier jamais lu dans la
   session ; relis-le d'abord, puis édite au plus juste.
 - Style de sortie **« Concise »** conseillé (`/config` → Output style) : résultats d'abord, sans narration.
+- **Pas de script inline tordu** : dès qu'un `node -e` ou un `python -c` passé au shell contient
+  parenthèses, accolades, `$` ou guillemets imbriqués, l'écrire dans un fichier temporaire et
+  l'exécuter par son chemin. Un one-liner qui casse fait lire `)` et `>` comme des redirections et
+  **crée des fichiers parasites** que personne ne remarque ; un `git status` après coup les montre.
 - **Petits lots séquentiels** : les rafales d'appels parallèles se télescopent sur cette machine.
 - **Windows 11 + OneDrive** : pas de dépendance native, pas de symlink, chemins entre guillemets.
   Préférer le Bash tool aux commandes PowerShell.
@@ -50,6 +54,14 @@ tiennent, prends la moins attendue mais défendable, justifie-la en une phrase, 
 
 - **Rien d'inventé pour combler un trou** : ni date, ni chiffre, ni nom. Le trou se documente en
   commentaire d'en-tête du fichier de contenu et se redemande à l'auteur.
+- **Une source de vérité par domaine de contenu**, hors des composants : `src/data/site.ts`
+  (contacts, navigation, SEO), `src/data/services.ts` (formules, prix). Aucun texte ni prix écrit
+  en dur dans un composant. Les valeurs non confirmées portent un drapeau `placeholder: true`, et
+  un champ vide se rend en « À renseigner » **non cliquable** plutôt qu'en lien mort : le trou est
+  visible pour l'auteur comme pour le client, au lieu d'être comblé par une invention.
+- **Un tableau « Je veux changer… / Fichier » dans le README** : téléphone et réseaux, formules et
+  prix, photos, couleurs et polices, chacun avec le seul fichier à toucher. Le propriétaire doit
+  pouvoir changer son prix sans ouvrir un composant.
 - **Les questions à l'auteur se posent en prose**, toutes d'un coup, groupées par thème. Pas de
   liste de choix fermés : on y perd tout ce que l'auteur aurait raconté autour.
 - **Chaque image qui n'est pas de l'auteur porte son crédit** sous elle (auteur, licence, lien),
@@ -76,8 +88,15 @@ tiennent, prends la moins attendue mais défendable, justifie-la en une phrase, 
    une densité (aérée ou dense, pas les deux). Consigner le résultat dans `DESIGN.md`.
 3. **Exécution / vérification** : le skill `impeccable` (argument `shape`) (structure) → `craft` (finition) →
    `audit` / `critique` sur chaque page. Un audit rouge se corrige, il ne se commente pas.
-4. **Preuve** : `playwright-cli` captures desktop / tablette / mobile + Lighthouse via
-   `chrome-devtools` (`lighthouse_audit`). Les chiffres vont dans la PR ou le message de fin.
+4. **Preuve** : `playwright-cli` captures aux trois paliers, nommées pour être relues —
+   `audit-desktop-1440.png`, `audit-tablet-768.png`, `audit-mobile-375.png`, plus
+   `audit-desktop-1440-full.png` pour la page entière et `audit-<section>.png` pour un détail
+   contesté (convention d'Esthétique Nautique). Puis Lighthouse via `chrome-devtools`
+   (`lighthouse_audit`). Les chiffres vont dans la PR ou le message de fin. **Et les captures se
+   regardent** : une capture prise et non lue ne prouve rien.
+5. **Porte anti-régression** : avant un push qui touche aux routes, métadonnées, `robots.txt`,
+   sitemap ou canoniques, `compare_sites` du MCP `septune` entre la production et le serveur local
+   (skill `septune-audit`). Une refonte qui perd un `h1` par section ne se voit pas à l'œil.
 
 ## Règles de craft (fusion de `react-design-craft` ; en cas de conflit, ce bloc prime)
 

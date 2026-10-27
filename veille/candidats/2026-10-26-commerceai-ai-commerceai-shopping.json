@@ -1,0 +1,26 @@
+{
+  "id": "5117c7452d25dac6f28e60d5c06f9959211fd3ae",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://registry.modelcontextprotocol.io/v0/servers/ai.commerceai%2Fshopping",
+  "title": "CommerceAI (ai.commerceai/shopping)",
+  "author": "ai.commerceai",
+  "publishedAt": "2026-10-26T06:17:16.685Z",
+  "stars": 0,
+  "score": 2,
+  "description": "The E-commerce Marketplace For Every AI Agent. A Governed Catalog Of 600M+ US Products.",
+  "raw": {
+    "name": "ai.commerceai/shopping",
+    "version": "1.0.1",
+    "repository": null,
+    "websiteUrl": null,
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-26T06:17:16.685867Z"
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

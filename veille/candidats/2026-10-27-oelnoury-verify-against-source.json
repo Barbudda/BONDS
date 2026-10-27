@@ -1,0 +1,27 @@
+{
+  "id": "c6973f83bf389a1ef71ae15a1a878f956dd99f43",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/oelnoury/verify-against-source",
+  "title": "oelnoury/verify-against-source",
+  "author": "oelnoury",
+  "publishedAt": "2026-10-27T04:22:09.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "A Claude skill that traces every claim in a draft back to a source before it is called done.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "ai-workflows",
+      "claude",
+      "claude-skills"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-10-27T04:23:32Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-27T12:09:17.752Z",
+  "statut": "nouveau"
+}

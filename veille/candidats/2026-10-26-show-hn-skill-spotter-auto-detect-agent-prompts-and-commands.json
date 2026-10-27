@@ -1,0 +1,21 @@
+{
+  "id": "08efbef01cfec75f680f7e10d09c1840753889dd",
+  "source": "hn",
+  "kind": "inconnu",
+  "url": "https://github.com/ykisana/skill-spotter",
+  "title": "Show HN: Skill-spotter, auto detect agent prompts and commands to create skills",
+  "author": "ykisana",
+  "publishedAt": "2026-10-26T06:48:10.000Z",
+  "stars": 2,
+  "score": 3,
+  "description": "Skill-spotter auto detects commands and prompts you type. It detects variations such as 'push these changes' and 'get these changes pushed'. Using both word comparison and the actual actions you agent performs. It also adds to your Claude.md if that's more applicable than creating a skill. Just savi",
+  "raw": {
+    "objectID": "50239988",
+    "hnUrl": "https://news.ycombinator.com/item?id=50239988",
+    "points": 2,
+    "num_comments": 0,
+    "query": "claude skill"
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

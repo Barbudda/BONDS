@@ -1,0 +1,36 @@
+{
+  "id": "9a0d8158ce6bd7001579854111ce48105355c8d8",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/SUPERD6/relayline",
+  "title": "SUPERD6/relayline",
+  "author": "SUPERD6",
+  "publishedAt": "2026-10-23T01:57:04.000Z",
+  "stars": 0,
+  "score": 0,
+  "description": "Coding agents (Claude Code, Codex, Gemini CLI) as each other's lead and sub-agent: shared memory, the cheapest model likely to finish each piece, checked and reviewed, with the receipt. Command: ccx.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "agent-orchestration",
+      "ai-agents",
+      "claude-code",
+      "cli",
+      "codex",
+      "developer-tools",
+      "gemini-cli",
+      "llm",
+      "multi-agent",
+      "python",
+      "shared-memory",
+      "token-cost"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-26T07:50:53Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

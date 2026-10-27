@@ -1,0 +1,21 @@
+{
+  "id": "f27e3f2e5bb206b608b2beb409e5f66814d54887",
+  "source": "hn",
+  "kind": "inconnu",
+  "url": "https://github.com/carson-katri/geometry-script",
+  "title": "Show HN: A Blender addon that makes Claude twice as efficient at using nodes",
+  "author": "carson-katri",
+  "publishedAt": "2026-10-25T21:50:46.000Z",
+  "stars": 1,
+  "score": 3,
+  "description": "I originally made this addon 4 years ago, but recently discovered that coding agents love it. The addon adds a scripting API for Blender’s node trees, such as Geometry Nodes or Shader Nodes. It generates a function and related types for every node in Blender. Then the agent (or you) can write script",
+  "raw": {
+    "objectID": "50236380",
+    "hnUrl": "https://news.ycombinator.com/item?id=50236380",
+    "points": 1,
+    "num_comments": 1,
+    "query": "claude skill"
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

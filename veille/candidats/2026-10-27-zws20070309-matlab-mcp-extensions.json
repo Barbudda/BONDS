@@ -1,0 +1,29 @@
+{
+  "id": "81b190361ffa3c2b3b890a4e4f475527be2fab00",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/zws20070309/matlab-mcp-extensions",
+  "title": "zws20070309/matlab-mcp-extensions",
+  "author": "zws20070309",
+  "publishedAt": "2026-10-27T10:15:51.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "MATLAB MCP Server 扩展层：基于官方 matlab/matlab-mcp-server v0.15.0，零修改官方代码，经 --extension-file 扩到 37 个工具（32 自研 .m）+ schema 修复代理（properties 补齐 / TIMEOUT 与续行陷阱语义增补）",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "extensions",
+      "matlab",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol"
+    ],
+    "language": "MATLAB",
+    "license": "MIT",
+    "pushed_at": "2026-10-27T10:30:51Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-27T12:09:17.752Z",
+  "statut": "nouveau"
+}

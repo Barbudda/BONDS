@@ -1,0 +1,26 @@
+{
+  "id": "f22d33702c8c33dc9e07f64b98267b4b7fa631fa",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://celestio.ai/ai",
+  "title": "Celestio (ai.celestio/celestio)",
+  "author": "ai.celestio",
+  "publishedAt": "2026-10-24T07:37:01.216Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Birth charts and personal astrology readings, plus compatibility between two people's charts.",
+  "raw": {
+    "name": "ai.celestio/celestio",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://celestio.ai/ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-24T07:37:01.216303Z"
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

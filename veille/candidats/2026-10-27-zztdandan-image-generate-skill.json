@@ -1,0 +1,32 @@
+{
+  "id": "420c09d05306e8008ca90d6edc1d021646720314",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/zztdandan/image-generate-skill",
+  "title": "zztdandan/image-generate-skill",
+  "author": "zztdandan",
+  "publishedAt": "2026-10-27T11:24:00.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Two standalone agent skills for image generation: img-gen (direct HTTP image gen/edit, 23 presets, $0.03/image auto chain) and gpt-icon-generate (icon sheet → transparent PNG icon pack). No MCP server, no SDK.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "claude-code",
+      "gpt-image",
+      "icon-generator",
+      "image-generation",
+      "nano-banana",
+      "skills"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-27T11:24:12Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-27T12:09:17.752Z",
+  "statut": "nouveau"
+}

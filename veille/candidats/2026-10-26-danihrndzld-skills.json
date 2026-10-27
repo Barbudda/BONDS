@@ -1,0 +1,32 @@
+{
+  "id": "dfd7b140e77711dc15b809e9328ce2d393a66f8e",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/danihrndzld/skills",
+  "title": "danihrndzld/skills",
+  "author": "danihrndzld",
+  "publishedAt": "2026-10-24T17:57:35.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent skills for unit, integration, e2e and CI/CD testing with JUnit, HTML and PDF reports, plus Spanish anti-slop and exam writing",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "agent-skills",
+      "ci-cd",
+      "claude-code",
+      "claude-plugin",
+      "e2e-testing",
+      "test-reports",
+      "testing",
+      "unit-testing"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-25T20:41:23Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

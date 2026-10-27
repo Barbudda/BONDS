@@ -1,0 +1,20 @@
+{
+  "id": "27b067f2e1fb95dc3298cd910de3bf73a903a2ec",
+  "source": "atom-feeds",
+  "kind": "cli",
+  "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.310",
+  "title": "anthropics/claude-code — Claude Code v2.1.310",
+  "author": null,
+  "publishedAt": "2026-10-23T23:38:43.000Z",
+  "stars": 0,
+  "score": 8,
+  "description": "• Added the Monitor tool and plugin monitors on Bedrock, Vertex, and Foundry, and when telemetry or nonessential traffic is disabled; long foreground sleeps are now blocked there too • Fixed requests failing behind some gateways and compatible servers that reject the effort-2025-11-24 beta value or",
+  "raw": {
+    "repo": "anthropics/claude-code",
+    "feed": "changelog",
+    "feedUrl": "https://raw.githubusercontent.com/anthropics/claude-code/main/feed.xml",
+    "entryId": "https://github.com/anthropics/claude-code/releases/tag/v2.1.310"
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

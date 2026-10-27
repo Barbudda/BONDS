@@ -1,0 +1,32 @@
+{
+  "id": "95aef6d23027483dc766565509c106b7a21b8dc1",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/Makkov-design/ytlens",
+  "title": "Makkov-design/ytlens",
+  "author": "Makkov-design",
+  "publishedAt": "2026-10-25T23:58:59.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Let your AI assistant actually watch YouTube: MCP server + Claude Code plugin that analyzes videos (frames + audio) with Google Gemini.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "claude-code",
+      "claude-code-plugin",
+      "gemini",
+      "mcp",
+      "mcp-server",
+      "transcript",
+      "video-analysis",
+      "youtube"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-26T06:06:50Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

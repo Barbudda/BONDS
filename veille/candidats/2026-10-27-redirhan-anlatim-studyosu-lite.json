@@ -1,0 +1,30 @@
+{
+  "id": "5cb739d6a630c3b1a4ff80557c5522b0e416dacc",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/redirhan/anlatim-studyosu-lite",
+  "title": "redirhan/anlatim-studyosu-lite",
+  "author": "redirhan",
+  "publishedAt": "2026-10-27T06:06:04.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Claude Code skill: konu araştır → kaynaklı, düzenlenebilir PowerPoint + konuşmacı notu + özet PDF (öğretmenler ve öğrenciler için, ücretsiz, MIT)",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "claude-skills",
+      "education",
+      "pptx",
+      "turkish"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-27T07:45:24Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-27T12:09:17.752Z",
+  "statut": "nouveau"
+}

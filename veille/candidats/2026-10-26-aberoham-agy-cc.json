@@ -1,0 +1,30 @@
+{
+  "id": "f0ff0c976c7397d6dae288a755c119780c6af97a",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/aberoham/agy-cc",
+  "title": "aberoham/agy-cc",
+  "author": "aberoham",
+  "publishedAt": "2026-10-24T12:41:02.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Claude Code plugin that hands review, planning and rescue work to Google's Antigravity CLI (agy) as isolated background jobs",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "antigravity",
+      "antigravity-cli",
+      "antigravity-plugin",
+      "claude-code-plugin",
+      "claude-plugin",
+      "codex-plugin"
+    ],
+    "language": "Python",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-10-24T19:57:00Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

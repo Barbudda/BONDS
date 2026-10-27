@@ -1,0 +1,30 @@
+{
+  "id": "415715f95a9e09737b02cbb8a3bbff61fe207148",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/aaryavvatts-lab/everythingslideshow",
+  "title": "aaryavvatts-lab/everythingslideshow",
+  "author": "aaryavvatts-lab",
+  "publishedAt": "2026-10-26T00:07:18.000Z",
+  "stars": 1,
+  "score": 4,
+  "description": "One-command slideshow studio for Claude Code: understands the request, picks from ~100 slide skills, builds, checks in three rounds, and proves it did what you asked.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "claude-skills",
+      "powerpoint",
+      "presentations",
+      "slides"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-26T00:48:41Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

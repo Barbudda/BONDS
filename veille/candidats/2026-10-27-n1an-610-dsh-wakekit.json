@@ -1,0 +1,32 @@
+{
+  "id": "84e8d5dcc4218facee962baf7b981d1c53bc0987",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/N1an-610/dsh-wakekit",
+  "title": "N1an-610/dsh-wakekit",
+  "author": "N1an-610",
+  "publishedAt": "2026-10-27T10:04:01.000Z",
+  "stars": 1,
+  "score": 1,
+  "description": "给会聊很久、又常被清空的 AI 配一套不会忘事的底子：记忆库、原文归档、醒来包。零依赖、可拷走、不联网，支持关键词检索与可选的语义检索。",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-memory",
+      "chatbot-memory",
+      "mcp-server",
+      "nodejs",
+      "python",
+      "semantic-search",
+      "wake-prompt",
+      "zero-dependency"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-27T10:30:17Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-27T12:09:17.752Z",
+  "statut": "nouveau"
+}

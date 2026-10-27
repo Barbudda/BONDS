@@ -1,0 +1,21 @@
+{
+  "id": "e1d6620ed039c1ee5e18865b56c7c1b6c366bca3",
+  "source": "hn",
+  "kind": "inconnu",
+  "url": "https://buildnotes.releases.sh/",
+  "title": "Show HN: Buildnotes – Turn pull requests into \"how it's made\" posts",
+  "author": "zachdunn",
+  "publishedAt": "2026-10-22T18:27:28.000Z",
+  "stars": 2,
+  "score": 2,
+  "description": "I've been working on a way to take existing pull requests and turn them into \"How It's Made\" style content you can use outside of Github. buildnotes is an agent skill that reads a feature's issues, PRs, commits and reviews, then produces a post with real figures. Those include flow diagrams, annotat",
+  "raw": {
+    "objectID": "50199219",
+    "hnUrl": "https://news.ycombinator.com/item?id=50199219",
+    "points": 2,
+    "num_comments": 2,
+    "query": "agent skills"
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

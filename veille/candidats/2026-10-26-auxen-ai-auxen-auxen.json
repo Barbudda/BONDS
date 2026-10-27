@@ -1,0 +1,26 @@
+{
+  "id": "14b273d42af28cc0e1124ae76f277e32eda98de6",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/auxen-ai/auxen-mcp",
+  "title": "Auxen (ai.auxen/auxen)",
+  "author": "ai.auxen",
+  "publishedAt": "2026-10-25T21:26:06.279Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Hire AI workers that run on schedule, report back and act with your OK. Or deploy private models.",
+  "raw": {
+    "name": "ai.auxen/auxen",
+    "version": "1.2.0",
+    "repository": "https://github.com/auxen-ai/auxen-mcp",
+    "websiteUrl": "https://auxen.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-25T21:26:06.279692Z"
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

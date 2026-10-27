@@ -1,0 +1,35 @@
+{
+  "id": "1a2cfd97f4ae55fb1ddaafcf8629b7f7cc13f492",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/issgy/chatcut-bilingual-speech",
+  "title": "issgy/chatcut-bilingual-speech",
+  "author": "issgy",
+  "publishedAt": "2026-10-24T05:54:10.000Z",
+  "stars": 1,
+  "score": 5,
+  "description": "把英文演讲里的励志金句，剪成中英双语短视频的 Agent Skill：自动选题、剪演讲片段、配双语字幕、随机插入风景空镜，成品存本地。支持 Claude Code / Codex / WorkBuddy。",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "b-roll",
+      "bilingual-subtitles",
+      "chatcut",
+      "claude-code",
+      "codex",
+      "motivational-quotes",
+      "short-video",
+      "video-editing",
+      "workbuddy"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-10-26T06:50:46Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "533ee8682a6ff37950ac863b00cc5698baadd083",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/slopographic/claude-plugin",
+  "title": "slopographic/claude-plugin",
+  "author": "slopographic",
+  "publishedAt": "2026-10-25T18:59:21.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Use the Slopographic browser apps from Claude Code and other AI apps: their real commands, your files in and results out. Local only.",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "browser",
+      "claude-code",
+      "claude-plugin",
+      "mcp",
+      "mcp-server",
+      "pdf",
+      "photo-editor"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-25T18:59:36Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

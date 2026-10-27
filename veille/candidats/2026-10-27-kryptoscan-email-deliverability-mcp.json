@@ -1,0 +1,32 @@
+{
+  "id": "dc2a225e49ec44396337534767d12dddea3e7615",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/kryptoscan/email-deliverability-mcp",
+  "title": "kryptoscan/email-deliverability-mcp",
+  "author": "kryptoscan",
+  "publishedAt": "2026-10-27T03:29:50.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "MCP server that checks email deliverability: SPF, DKIM, DMARC, blocklists and Gmail/Yahoo sender requirements.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "claude",
+      "deliverability",
+      "dkim",
+      "dmarc",
+      "email",
+      "mcp",
+      "mcp-server",
+      "spf"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-27T03:51:19Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-27T12:09:17.752Z",
+  "statut": "nouveau"
+}

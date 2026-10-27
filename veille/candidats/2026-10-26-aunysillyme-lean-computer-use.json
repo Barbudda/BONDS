@@ -1,0 +1,39 @@
+{
+  "id": "317b8946f43950f5548256f5628e8bc0185203fb",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/aunysillyme/lean-computer-use",
+  "title": "aunysillyme/lean-computer-use",
+  "author": "aunysillyme",
+  "publishedAt": "2026-10-25T09:56:28.000Z",
+  "stars": 1,
+  "score": 4,
+  "description": "Background Mac computer control for AI agents: desk tools, a fresh runner subagent, retry guards and a transcript token meter, installed with one command",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "accessibility",
+      "agent-skills",
+      "ai-agents",
+      "claude-code",
+      "cli",
+      "computer-use",
+      "cua",
+      "cua-driver",
+      "developer-tools",
+      "macos",
+      "macos-automation",
+      "native-apps",
+      "npm",
+      "subagents",
+      "token-efficiency"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-26T07:07:57Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

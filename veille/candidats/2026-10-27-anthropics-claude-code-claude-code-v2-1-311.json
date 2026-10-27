@@ -1,0 +1,20 @@
+{
+  "id": "38313c82af265d422265ed5903bda4d4dc4048da",
+  "source": "atom-feeds",
+  "kind": "cli",
+  "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.311",
+  "title": "anthropics/claude-code — Claude Code v2.1.311",
+  "author": null,
+  "publishedAt": "2026-10-26T21:51:04.000Z",
+  "stars": 0,
+  "score": 7,
+  "description": "• Added --hold-idle-file and --max-hold-min to self-hosted-runner, to keep an idle session while your host reports processes it left running • Added a tip for the Explanatory output style, shown when you ask Claude for explanations • Fixed long freezes at startup and after reading or editing files w",
+  "raw": {
+    "repo": "anthropics/claude-code",
+    "feed": "changelog",
+    "feedUrl": "https://raw.githubusercontent.com/anthropics/claude-code/main/feed.xml",
+    "entryId": "https://github.com/anthropics/claude-code/releases/tag/v2.1.311"
+  },
+  "collecteLe": "2026-10-27T12:09:17.752Z",
+  "statut": "nouveau"
+}

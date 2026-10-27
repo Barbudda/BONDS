@@ -1,0 +1,29 @@
+{
+  "id": "220fd8a58a58fa7ae05f83dc4b4cdda07410a9e2",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/bibi8bi/claude-escort",
+  "title": "bibi8bi/claude-escort",
+  "author": "bibi8bi",
+  "publishedAt": "2026-10-25T15:16:14.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "给 Claude Code 用的护航模式：一句「护航 <活>」跑完五步闭环，只在该停的地方停。 A Claude Code skill + subagent set that runs a five-step loop and stops only at defined checkpoints.",
+  "raw": {
+    "topic": "claude-code-skills",
+    "topics": [
+      "ai-agents",
+      "claude-code",
+      "claude-code-skills",
+      "subagents",
+      "workflow"
+    ],
+    "language": "Shell",
+    "license": "MIT",
+    "pushed_at": "2026-10-26T02:12:44Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

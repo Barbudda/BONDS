@@ -1,0 +1,30 @@
+{
+  "id": "0b9445e8d0677e31cd10e623368be5dbf786a2f2",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/BlueX888/auto-contribute",
+  "title": "BlueX888/auto-contribute",
+  "author": "BlueX888",
+  "publishedAt": "2026-10-27T07:53:34.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "An agent skill that makes your AI a contributor maintainers actually want: verify, fix, get an independent review, then open the PR. Works with Claude Code and Codex.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "claude-code",
+      "codex",
+      "github",
+      "open-source"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-27T09:34:48Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-27T12:09:17.752Z",
+  "statut": "nouveau"
+}

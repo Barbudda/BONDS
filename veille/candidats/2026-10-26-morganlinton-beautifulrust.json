@@ -1,0 +1,30 @@
+{
+  "id": "5a88eac68d321c13b0e7cce3268d3969bd98626a",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/morganlinton/BeautifulRust",
+  "title": "morganlinton/BeautifulRust",
+  "author": "morganlinton",
+  "publishedAt": "2026-10-23T03:01:11.000Z",
+  "stars": 908,
+  "score": 7,
+  "description": "A Claude Code plugin that teaches Claude to write idiomatic, robust Rust",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "claude-code",
+      "claude-plugin",
+      "claude-skills",
+      "coding-agent",
+      "rust",
+      "style-guide"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-26T02:27:21Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

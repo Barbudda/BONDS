@@ -1,0 +1,29 @@
+{
+  "id": "94eaa2110ad70913dbf3832ac37f973cbd0f4e19",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/sxpohh/information-gather-motion",
+  "title": "sxpohh/information-gather-motion",
+  "author": "sxpohh",
+  "publishedAt": "2026-10-27T05:36:50.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "信息归位 Motion Skill：一句话制作产品介绍动画，缺少截图或可读项目时由Agent询问素材入口。",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "codex",
+      "gsap",
+      "motion-graphics",
+      "product-video"
+    ],
+    "language": "JavaScript",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-10-27T07:24:38Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-27T12:09:17.752Z",
+  "statut": "nouveau"
+}

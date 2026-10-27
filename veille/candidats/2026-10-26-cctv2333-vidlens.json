@@ -1,0 +1,36 @@
+{
+  "id": "7e177636fc9d3dfd7c821ab4206ae1427cdfca41",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/cctv2333/vidlens",
+  "title": "cctv2333/vidlens",
+  "author": "cctv2333",
+  "publishedAt": "2026-10-25T08:31:57.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Local, no-upload video forensics toolkit and MCP server: metadata, chapters, frames, subtitle-first transcripts, 527-class sound tags and comment analysis. Never downloads the whole video.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "audio-analysis",
+      "bilibili",
+      "ffmpeg",
+      "mcp",
+      "mcp-server",
+      "python",
+      "sherpa-onnx",
+      "sound-events",
+      "speech-to-text",
+      "video-analysis",
+      "whisper",
+      "youtube"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-26T07:58:22Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

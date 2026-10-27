@@ -1,0 +1,32 @@
+{
+  "id": "ac0557b5a49a13a9f2936ff402624af0adf89cbb",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/CapyKkuing/naver-mail-mcp",
+  "title": "CapyKkuing/naver-mail-mcp",
+  "author": "CapyKkuing",
+  "publishedAt": "2026-10-25T06:06:53.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "네이버 메일을 Gmail MCP와 같은 도구로 쓰는 MCP 서버. Claude·Grok·Meta Muse·ChatGPT·Codex에 연결해 메일 읽기·요약·검색·답장 (IMAP/SMTP, Cloudflare Workers)",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "claude",
+      "cloudflare-workers",
+      "gmail",
+      "imap",
+      "mcp",
+      "mcp-server",
+      "naver",
+      "naver-mail"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-26T07:06:53Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

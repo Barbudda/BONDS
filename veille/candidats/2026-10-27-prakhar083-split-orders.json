@@ -1,0 +1,31 @@
+{
+  "id": "55870ba68b1a3829ab8813c5ccc680daf3973576",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/prakhar083/split-orders",
+  "title": "prakhar083/split-orders",
+  "author": "prakhar083",
+  "publishedAt": "2026-10-27T08:21:38.000Z",
+  "stars": 1,
+  "score": 5,
+  "description": "Claude Code skill: pull Zepto (MCP), Amazon Now and Blinkit orders, separate shared from personal items, and post the split to Splitwise.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "ai-agent",
+      "claude-code",
+      "claude-skills",
+      "mcp",
+      "playwright",
+      "splitwise",
+      "typescript"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-27T08:21:47Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-27T12:09:17.752Z",
+  "statut": "nouveau"
+}

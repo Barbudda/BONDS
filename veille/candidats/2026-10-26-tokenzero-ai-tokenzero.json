@@ -1,0 +1,40 @@
+{
+  "id": "b7638adafc07504a662b09c45b6ed5edd9164d0a",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/tokenzero-ai/tokenzero",
+  "title": "tokenzero-ai/tokenzero",
+  "author": "tokenzero-ai",
+  "publishedAt": "2026-10-25T19:09:07.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Zero-config BYOK LLM cost optimization gateway, CLI & MCP server — cut OpenAI, Anthropic, Gemini, xAI Grok & DeepSeek spend by 40-72% with Ed25519 cryptographic savings receipts.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "anthropic",
+      "claude-code",
+      "cost-optimization",
+      "cursor",
+      "deepseek",
+      "finops",
+      "gemini",
+      "llm",
+      "llm-router",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "openai",
+      "prompt-caching",
+      "xai"
+    ],
+    "language": "JavaScript",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-10-26T06:12:26Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

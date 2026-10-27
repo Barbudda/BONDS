@@ -1,0 +1,26 @@
+{
+  "id": "f28707377cef9d1958b90f1b550686b3ecc86709",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://devicelink.ai/",
+  "title": "DeviceLink (ai.devicelink/dlink)",
+  "author": "ai.devicelink",
+  "publishedAt": "2026-10-25T22:37:55.345Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Read and search folders on your own computer with explicit consent. Files are never uploaded.",
+  "raw": {
+    "name": "ai.devicelink/dlink",
+    "version": "1.0.1",
+    "repository": null,
+    "websiteUrl": "https://devicelink.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-25T22:37:55.345471Z"
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

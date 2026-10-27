@@ -1,0 +1,29 @@
+{
+  "id": "2650b5bfec69c769c97efedea9780b1874cfe718",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/kisnner26/detective-skill",
+  "title": "kisnner26/detective-skill",
+  "author": "kisnner26",
+  "publishedAt": "2026-10-26T04:51:27.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "skill de claude code para investigar casos reales con método",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "claude-code",
+      "claude-skills",
+      "fact-checking",
+      "investigation",
+      "osint"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-10-26T05:35:40Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

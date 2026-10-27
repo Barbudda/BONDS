@@ -1,0 +1,36 @@
+{
+  "id": "629089f4fd23ddbe8a8c4f2525094bc0db7deabb",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/morehao/dsh-skills-console",
+  "title": "morehao/dsh-skills-console",
+  "author": "morehao",
+  "publishedAt": "2026-10-23T07:30:13.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "统一管理本地技能的安装、更新、删除与接入，让同一份技能在多个 Agent 间复用。A skill manager for DeepSeek Harness: install, update, remove, link and toggle agent skills.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "cordis",
+      "deepseek-harness",
+      "developer-tools",
+      "dsh",
+      "dsh-plugin",
+      "skill-installer",
+      "skill-management",
+      "skill-viewer",
+      "skills",
+      "skills-manager"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-26T07:59:30Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

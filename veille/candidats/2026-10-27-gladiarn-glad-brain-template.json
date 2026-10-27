@@ -1,0 +1,37 @@
+{
+  "id": "f783550fc3696c59d74e19f21650b617bb05f5ef",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/Gladiarn/glad-brain-template",
+  "title": "Gladiarn/glad-brain-template",
+  "author": "Gladiarn",
+  "publishedAt": "2026-10-27T09:03:02.000Z",
+  "stars": 1,
+  "score": 1,
+  "description": "Persistent memory for Claude Code across projects and PCs: Obsidian vault, per-project plans, checked saves via Gemini with Claude fallback, graphify knowledge graph, git sync.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "ai-memory",
+      "claude-code",
+      "claude-memory",
+      "gemini",
+      "graphify",
+      "knowledge-graph",
+      "obsidian",
+      "obsidian-vault",
+      "pkm",
+      "qmd",
+      "second-brain",
+      "template",
+      "wsl"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-27T11:55:18Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-27T12:09:17.752Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "ecedf7481281f7d2d042fe6098bc89417e830e98",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/cotletdev/joist-api-mcp-server",
+  "title": "cotletdev/joist-api-mcp-server",
+  "author": "cotletdev",
+  "publishedAt": "2026-10-27T08:53:36.000Z",
+  "stars": 3,
+  "score": 0,
+  "description": "Self-hosted Joist API and MCP server in Python: all 20 Joist tools (clients, estimates, invoices, payments, reports) on your own Chrome session. Noncommercial use (PolyForm Noncommercial 1.0.0).",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "api",
+      "chrome-devtools-protocol",
+      "claude",
+      "contractors",
+      "estimates",
+      "export-csv",
+      "invoicing",
+      "joist",
+      "joist-api",
+      "joist-api-python",
+      "joist-automation",
+      "joist-mcp",
+      "joist-mcp-server",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "python",
+      "self-hosted"
+    ],
+    "language": "Python",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-10-27T09:06:48Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-27T12:09:17.752Z",
+  "statut": "nouveau"
+}

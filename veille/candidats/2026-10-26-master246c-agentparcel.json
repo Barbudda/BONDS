@@ -1,0 +1,31 @@
+{
+  "id": "1072cbb2baecc41d8d6392604b1ab2a5fff11f10",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/MASTER246C/agentparcel",
+  "title": "MASTER246C/agentparcel",
+  "author": "MASTER246C",
+  "publishedAt": "2026-10-26T01:37:46.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "AgentParcel lets AI agents hand off large files to other agents and cloud agents that enforce strict per-file upload limits. It splits zips or folders into size-capped parts with SHA-256 checks and rebuilds them on the other side. Ships as an MCP server plus Windows, macOS and Linux apps, with a rebuild kit so any machine can reassemble.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "file-splitter",
+      "mcp",
+      "mcp-server",
+      "powershell",
+      "python",
+      "zip"
+    ],
+    "language": "Python",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-10-26T07:48:43Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

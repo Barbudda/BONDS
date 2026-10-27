@@ -1,0 +1,30 @@
+{
+  "id": "7daa7c80ea7f6e5f7ae057d00a8b1f9ce3e8480c",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/HenricTBoehm/webde-readonly-mcp",
+  "title": "HenricTBoehm/webde-readonly-mcp",
+  "author": "HenricTBoehm",
+  "publishedAt": "2026-10-25T11:51:21.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Security-focused, read-only WEB.DE IMAP client with a local MCP server for Codex. Search emails, reconstruct threads, and retrieve attachments without modifying mailbox state.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "email",
+      "imap",
+      "imap-client",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-26T07:38:46Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

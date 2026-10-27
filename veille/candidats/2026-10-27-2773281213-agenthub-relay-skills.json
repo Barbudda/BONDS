@@ -1,0 +1,30 @@
+{
+  "id": "47992b89a4117c32575e7526af5d9bbd6b3bc012",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/2773281213/agenthub-relay-skills",
+  "title": "2773281213/agenthub-relay-skills",
+  "author": "2773281213",
+  "publishedAt": "2026-10-27T11:55:43.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "agenthub-relay 三条版本线（Codex / Claude Code / Antigravity 执行）各自封装为 Claude Code skill，自带 vendor 快照与离线测试。",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "antigravity",
+      "claude-code",
+      "codex",
+      "multi-agent",
+      "orchestration",
+      "skills"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-27T11:55:54Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-27T12:09:17.752Z",
+  "statut": "nouveau"
+}

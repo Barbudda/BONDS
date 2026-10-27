@@ -1,0 +1,32 @@
+{
+  "id": "c74931df641e387ddf98f29a637bda13dc7b9558",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Worker1245/code-rule-skill",
+  "title": "Worker1245/code-rule-skill",
+  "author": "Worker1245",
+  "publishedAt": "2026-10-23T18:15:52.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Claude Code skill with language-agnostic rules for writing, refactoring and reviewing code: structure, readability, secure coding (OWASP, NIST SSDF), cleanup and performance. Updates itself from your corrections and proposes a cleanup every 90 days.",
+  "raw": {
+    "topic": "claude-code-skills",
+    "topics": [
+      "claude",
+      "claude-ai",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-code-skill",
+      "claude-code-skills",
+      "claude-plugin",
+      "claude-skills"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-10-23T18:16:34Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

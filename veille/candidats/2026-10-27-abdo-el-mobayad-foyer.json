@@ -1,0 +1,32 @@
+{
+  "id": "5ef234fc85e848c79a76e4e1462835cbf61085fd",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/Abdo-El-Mobayad/Foyer",
+  "title": "Abdo-El-Mobayad/Foyer",
+  "author": "Abdo-El-Mobayad",
+  "publishedAt": "2026-10-27T11:46:42.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Companion app for wikis and repos you run through Claude Code and other AI agents. Replaces Obsidian and VS Code for reading: instant file search, Markdown, HTML, CSV and spreadsheet previews, live updates as the agent writes. Your terminal does the work, Foyer shows it.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "claude-code",
+      "desktop-app",
+      "file-viewer",
+      "knowledge-base",
+      "markdown",
+      "note-taking",
+      "obsidian-alternative",
+      "tauri"
+    ],
+    "language": "TypeScript",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-10-27T11:58:07Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-27T12:09:17.752Z",
+  "statut": "nouveau"
+}

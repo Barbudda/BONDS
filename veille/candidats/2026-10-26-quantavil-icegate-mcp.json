@@ -1,0 +1,34 @@
+{
+  "id": "c4c31c30cf670ebcf1263fd1f7f021863e259a29",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/quantavil/icegate-mcp",
+  "title": "quantavil/icegate-mcp",
+  "author": "quantavil",
+  "publishedAt": "2026-10-26T07:43:02.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "MCP server for ICEGATE (Indian Customs): shipping bill status, import duty calculator, CBIC exchange rates, CODES directory, trade guides, GSTIN status. For Claude, Codex and other MCP clients.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "bun",
+      "cbic",
+      "claude",
+      "codex",
+      "customs",
+      "icegate",
+      "indian-customs",
+      "mcp",
+      "mcp-server",
+      "typescript"
+    ],
+    "language": "TypeScript",
+    "license": "GPL-3.0",
+    "pushed_at": "2026-10-26T07:44:47Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

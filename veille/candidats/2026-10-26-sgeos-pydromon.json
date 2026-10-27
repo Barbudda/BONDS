@@ -1,0 +1,31 @@
+{
+  "id": "8f1a4fd821d20a99563c1ec492cdbdffaa74a0eb",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/sgeos/pydromon",
+  "title": "sgeos/pydromon",
+  "author": "sgeos",
+  "publishedAt": "2026-10-25T01:31:23.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Python prototype of Dromon, a multi-agent harness daemon",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "agent-harness",
+      "claude-code",
+      "codex",
+      "daemon",
+      "mcp",
+      "multi-agent",
+      "python"
+    ],
+    "language": "Python",
+    "license": "0BSD",
+    "pushed_at": "2026-10-26T07:59:37Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

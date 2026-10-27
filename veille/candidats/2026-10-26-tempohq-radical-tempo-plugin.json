@@ -1,0 +1,28 @@
+{
+  "id": "3c4936bac03d1fb54adb6ab46001266c31564f58",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/tempohq/radical-tempo-plugin",
+  "title": "tempohq/radical-tempo-plugin",
+  "author": "tempohq",
+  "publishedAt": "2026-10-26T03:57:03.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Radical Tempo plugin for Claude: turn long-form video into clips, covers, and posts, and read back how they perform.",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "claude-plugin",
+      "mcp",
+      "social-media",
+      "video"
+    ],
+    "language": null,
+    "license": "Apache-2.0",
+    "pushed_at": "2026-10-26T03:57:17Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

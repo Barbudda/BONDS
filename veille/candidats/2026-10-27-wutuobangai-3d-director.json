@@ -1,0 +1,32 @@
+{
+  "id": "389273d08bfc7982fa7b5dc6a2654778944f1b9a",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/wutuobangai/3d-director",
+  "title": "wutuobangai/3d-director",
+  "author": "wutuobangai",
+  "publishedAt": "2026-10-27T12:04:02.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "3D 动画导演 Agent Skill：一句话做出低多边形小城解说动画（Blender 5 + Claude Code / Codex），含镜头/打光/美术/动画专业知识与可跑脚本 · by Happy AI",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "3d-animation",
+      "agent-skills",
+      "blender",
+      "claude-code",
+      "codex",
+      "explainer-video",
+      "low-poly",
+      "motion-design"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-27T12:04:10Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-27T12:09:17.752Z",
+  "statut": "nouveau"
+}

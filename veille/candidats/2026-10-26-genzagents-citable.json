@@ -1,0 +1,29 @@
+{
+  "id": "278edd39f135045cb76a7690b3d82f9af440e845",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/genzagents/citable",
+  "title": "genzagents/citable",
+  "author": "genzagents",
+  "publishedAt": "2026-10-25T23:20:04.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Can ChatGPT, Claude and Perplexity read and cite your site? Checks robots.txt, edge blocks (fetches as each bot), llms.txt, schema, JS-only content. Zero dependencies. Also an MCP server.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "aeo",
+      "ai-search",
+      "llms-txt",
+      "mcp-server",
+      "robots-txt"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-26T05:28:06Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

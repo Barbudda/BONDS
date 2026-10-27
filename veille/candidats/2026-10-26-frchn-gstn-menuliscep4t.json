@@ -1,0 +1,34 @@
+{
+  "id": "7ca7b2891019c12183c5810badaa0696f9c0725f",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/FRCHN-GSTN/MenulisCep4t",
+  "title": "FRCHN-GSTN/MenulisCep4t",
+  "author": "FRCHN-GSTN",
+  "publishedAt": "2026-10-23T02:22:04.000Z",
+  "stars": 6,
+  "score": 5,
+  "description": "Engine dokumen akademik Indonesia untuk AI Agents: preset kampus build Typst+Pandoc, penyunting EYD V/KBBI, deteksi pola AI, cek rujukan OpenAlex/Crossref, MCP server. Gabungan dari github.com/muadzhdz/laporan-generator + github.com/nothinx/naskah-id + github.com/blader/humanizer (MIT).",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "academic-writing",
+      "agent-skills",
+      "ai-agents",
+      "eyd",
+      "indonesian",
+      "mcp",
+      "pandoc",
+      "skripsi",
+      "thesis-generator",
+      "typst"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-26T07:48:01Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

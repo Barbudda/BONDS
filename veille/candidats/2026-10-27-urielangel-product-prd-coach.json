@@ -1,0 +1,32 @@
+{
+  "id": "368f84cf473507dc302aa757d3fbde7c7ecc6582",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/UrielAngel/product-prd-coach",
+  "title": "UrielAngel/product-prd-coach",
+  "author": "UrielAngel",
+  "publishedAt": "2026-10-27T10:37:33.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "An Agent Skill that coaches product managers from a vague requirement to a review-ready PRD, without letting AI invent what you never asked for.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "agent-skills-standard",
+      "claude-code",
+      "codex",
+      "cursor",
+      "gemini-cli",
+      "prd",
+      "product-management"
+    ],
+    "language": "Shell",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-10-27T11:08:38Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-27T12:09:17.752Z",
+  "statut": "nouveau"
+}

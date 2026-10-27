@@ -1,0 +1,31 @@
+{
+  "id": "bdef5d51a9eb68f0b412949e9545c2520db15cd9",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/AugmentEVzero/fabric-verify-mcp",
+  "title": "Fabric Verify (ai.augmentev/fabric-verify)",
+  "author": "ai.augmentev",
+  "publishedAt": "2026-10-23T15:47:33.197Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Signed, publicly logged records of what your AI agent did, with proofs anyone can check offline.",
+  "raw": {
+    "name": "ai.augmentev/fabric-verify",
+    "version": "0.2.1",
+    "repository": "https://github.com/AugmentEVzero/fabric-verify-mcp",
+    "websiteUrl": "https://augmentev.com/fabric-verify",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [
+      {
+        "registryType": "npm",
+        "identifier": "@augmentev/fabric-verify-mcp"
+      }
+    ],
+    "status": "active",
+    "updatedAt": "2026-10-23T15:47:33.197422Z"
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

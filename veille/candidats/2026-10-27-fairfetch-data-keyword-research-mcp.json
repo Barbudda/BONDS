@@ -1,0 +1,30 @@
+{
+  "id": "df06aed1c84a86da7fc0f9b63a449a0652bfe374",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/fairfetch-data/keyword-research-mcp",
+  "title": "fairfetch-data/keyword-research-mcp",
+  "author": "fairfetch-data",
+  "publishedAt": "2026-10-27T05:30:01.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Remote MCP server: keyword research (autocomplete, search volume, difficulty, Google Trends), paid per call via Apify",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "google-trends",
+      "keyword-research",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "seo"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-10-27T05:30:10Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-27T12:09:17.752Z",
+  "statut": "nouveau"
+}

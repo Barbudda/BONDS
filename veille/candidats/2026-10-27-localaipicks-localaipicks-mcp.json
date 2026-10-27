@@ -1,0 +1,31 @@
+{
+  "id": "2e2edb466e4401a49322bdaaddfd82518858406b",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/localaipicks/localaipicks-mcp",
+  "title": "localaipicks/localaipicks-mcp",
+  "author": "localaipicks",
+  "publishedAt": "2026-10-27T08:45:41.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Remote MCP server and agent skill for Local AI Picks: open-weight models that fit your hardware",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "claude-skills",
+      "local-llm",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "skill-md"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-10-27T08:45:48Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-27T12:09:17.752Z",
+  "statut": "nouveau"
+}

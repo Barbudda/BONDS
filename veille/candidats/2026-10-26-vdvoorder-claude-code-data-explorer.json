@@ -1,0 +1,31 @@
+{
+  "id": "cf5a84b818bf30abc974fb5e7482e0b456dba833",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/vdvoorder/claude-code-data-explorer",
+  "title": "vdvoorder/claude-code-data-explorer",
+  "author": "vdvoorder",
+  "publishedAt": "2026-10-26T07:47:16.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "A Claude Code mod that shows the tables Claude runs into in a side pane, with sort, filter, grouping, data bars and copy",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "claude-code",
+      "claude-code-plugin",
+      "csv",
+      "data",
+      "pane",
+      "query",
+      "table"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-26T07:47:22Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

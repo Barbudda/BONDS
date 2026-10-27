@@ -1,0 +1,38 @@
+{
+  "id": "a5045c9398fd3a0e9a023010a415b337126cd6d2",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/kkU1444/tollgate",
+  "title": "kkU1444/tollgate",
+  "author": "kkU1444",
+  "publishedAt": "2026-10-27T02:48:58.000Z",
+  "stars": 1,
+  "score": 3,
+  "description": "Zero-dependency MCP gateway: 16 deterministic gates, budget escrow with clawback, Ed25519-signed approvals, hash-chained audit. Governance for AI agents that touch money.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "agentic-ai",
+      "ai-agent",
+      "ai-safety",
+      "audit-log",
+      "budget-control",
+      "ed25519",
+      "fintech",
+      "governance",
+      "llm-security",
+      "mcp",
+      "mcp-server",
+      "policy-engine",
+      "prompt-injection",
+      "python"
+    ],
+    "language": "Python",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-10-27T10:53:09Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-27T12:09:17.752Z",
+  "statut": "nouveau"
+}

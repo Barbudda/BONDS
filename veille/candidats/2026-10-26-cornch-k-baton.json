@@ -1,0 +1,35 @@
+{
+  "id": "62d2287d4494d5bd7c632fa7da872367cce7f4b9",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/cornch-k/baton",
+  "title": "cornch-k/baton",
+  "author": "cornch-k",
+  "publishedAt": "2026-10-25T11:19:58.000Z",
+  "stars": 2,
+  "score": 5,
+  "description": "Agent relay loops for Claude Code: fresh subagents with different models and stances pass the baton through your repo.",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "claude",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-code-skill",
+      "claude-plugin",
+      "claude-skills",
+      "skills",
+      "subagent",
+      "subagent-driven-development",
+      "subagents",
+      "workflow"
+    ],
+    "language": null,
+    "license": "Apache-2.0",
+    "pushed_at": "2026-10-25T16:32:56Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

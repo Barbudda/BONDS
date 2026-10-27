@@ -1,0 +1,31 @@
+{
+  "id": "a777c2f8cd0ae49d555e371bda4beebc07f4afa8",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/GuillaumeOj/orchestrator",
+  "title": "GuillaumeOj/orchestrator",
+  "author": "GuillaumeOj",
+  "publishedAt": "2026-10-27T08:12:06.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Local-first macOS app (Tauri + Rust) to run software projects with teams of Claude Code agents in isolated git worktrees, pacing work so a Claude Max plan lasts the week.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "ai-agents",
+      "claude-code",
+      "git-worktree",
+      "macos",
+      "rust",
+      "svelte",
+      "tauri"
+    ],
+    "language": "Rust",
+    "license": null,
+    "pushed_at": "2026-10-27T12:06:12Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-27T12:09:17.752Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "8150b66816c99086b9e597c6596bc6d54b81076c",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/MaximeRumpler/Make_Clean_PPTX",
+  "title": "MaximeRumpler/Make_Clean_PPTX",
+  "author": "MaximeRumpler",
+  "publishedAt": "2026-10-24T23:03:20.000Z",
+  "stars": 1,
+  "score": 4,
+  "description": "Agent skill for clean, sober PowerPoint decks: 54 slide designs, 60 charts and diagrams, 1,900 icons. Give your AI assistant your notes, get back a professional PPTX.",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "claude-plugin",
+      "claude-skills",
+      "eupl",
+      "libreoffice",
+      "odt",
+      "odt-files",
+      "odt-generation",
+      "powerpoint",
+      "ppt",
+      "ppt-generator",
+      "pptx",
+      "presentation",
+      "python",
+      "slides"
+    ],
+    "language": "Python",
+    "license": "EUPL-1.2",
+    "pushed_at": "2026-10-25T15:49:20Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

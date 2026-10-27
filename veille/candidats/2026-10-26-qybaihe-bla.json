@@ -1,0 +1,34 @@
+{
+  "id": "e8bb9b5c5c77cf7ddd427ff4c4ff9f459ad679db",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/qybaihe/bla",
+  "title": "qybaihe/bla",
+  "author": "qybaihe",
+  "publishedAt": "2026-10-25T05:25:45.000Z",
+  "stars": 2,
+  "score": 3,
+  "description": "🛡️ BLA (Blind LLM Agents) — Adversarial defense shield that protects binaries, Electron apps, JS bundles, Python, and WebAssembly against AI reverse-engineering agents like REA. Poison -> Exhaust -> Hallucinate.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "adversarial-ai",
+      "claude-code",
+      "cursor",
+      "electron-security",
+      "llm-security",
+      "mcp",
+      "mcp-server",
+      "obfuscation",
+      "reverse-engineering",
+      "webassembly"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-26T07:55:13Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

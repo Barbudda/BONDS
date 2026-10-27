@@ -1,0 +1,26 @@
+{
+  "id": "6e5c9974d597d546326e7a8fa26b4f5cc1dc4d94",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/BumbleBox/bumblebox-mcp",
+  "title": "BumbleBox (ai.bumblebox/mail)",
+  "author": "ai.bumblebox",
+  "publishedAt": "2026-10-22T15:55:00.506Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Search and triage all your mailboxes; draft replies and campaigns; send only as you allow.",
+  "raw": {
+    "name": "ai.bumblebox/mail",
+    "version": "2.1.0",
+    "repository": "https://github.com/BumbleBox/bumblebox-mcp",
+    "websiteUrl": "https://bumblebox.ai/integrations",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-22T15:55:00.506548Z"
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

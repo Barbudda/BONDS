@@ -1,0 +1,32 @@
+{
+  "id": "7568123e8ce8e53e321d92d87892334390fcdce5",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/valheru7/vodkit",
+  "title": "valheru7/vodkit",
+  "author": "valheru7",
+  "publishedAt": "2026-10-26T02:28:51.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Claude Code skill for Twitch VODs: metadata, audio and frame-accurate clips without downloading whole streams.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "claude",
+      "claude-code",
+      "claude-skills",
+      "ffmpeg",
+      "streaming",
+      "twitch",
+      "vod",
+      "yt-dlp"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-26T02:29:41Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

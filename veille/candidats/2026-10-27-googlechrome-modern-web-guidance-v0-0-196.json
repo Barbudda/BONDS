@@ -1,0 +1,20 @@
+{
+  "id": "1df656328d4fae4948a71412a1eee999f187ac0e",
+  "source": "atom-feeds",
+  "kind": "plugin",
+  "url": "https://github.com/GoogleChrome/modern-web-guidance/releases/tag/v0.0.196",
+  "title": "GoogleChrome/modern-web-guidance — v0.0.196",
+  "author": "chrome-devrel-infra[bot]",
+  "publishedAt": "2026-10-26T15:30:03.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Release Notes: v0.0.196 🆕 New Guides Added a new guide for sort-high-precision-timestamps explaining how to accurately sort microsecond- and nanosecond-level timestamps in JavaScript without precision loss or floating-point comparison errors. Added a new guide for secure-external-subresources cover",
+  "raw": {
+    "repo": "GoogleChrome/modern-web-guidance",
+    "feed": "releases",
+    "feedUrl": "https://github.com/GoogleChrome/modern-web-guidance/releases.atom",
+    "entryId": "tag:github.com,2008:Repository/1189825116/v0.0.196"
+  },
+  "collecteLe": "2026-10-27T12:09:17.752Z",
+  "statut": "nouveau"
+}

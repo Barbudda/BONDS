@@ -1,0 +1,30 @@
+{
+  "id": "e6b33a06e669b9e3ceb7d9633d76100804cb5def",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/louiscalata/agiw-mcp",
+  "title": "louiscalata/agiw-mcp",
+  "author": "louiscalata",
+  "publishedAt": "2026-10-24T19:54:05.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Local MCP server: a readiness check, consent-gated Jev checks and Nisi workflow runs on your own local models.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "claude-code",
+      "local-llm",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol"
+    ],
+    "language": "Python",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-10-26T07:34:05Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

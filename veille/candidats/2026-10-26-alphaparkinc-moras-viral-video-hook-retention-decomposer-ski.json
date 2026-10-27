@@ -1,0 +1,36 @@
+{
+  "id": "bcaa41d8737a8cda0dd72849c0d163bc6b013541",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/alphaparkinc/moras-viral-video-hook-retention-decomposer-skill",
+  "title": "alphaparkinc/moras-viral-video-hook-retention-decomposer-skill",
+  "author": "alphaparkinc",
+  "publishedAt": "2026-10-26T06:22:27.000Z",
+  "stars": 7,
+  "score": 5,
+  "description": "Short-form video script structure deconstructor analyzing 0-3s hook retention hazard, pacing decay, and audience drop-off curves",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "agent-skills",
+      "ai-agent",
+      "content-agent",
+      "creator-economy",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "python",
+      "social-commerce",
+      "tiktok-shop",
+      "video-analytics",
+      "zero-dependency"
+    ],
+    "language": "Python",
+    "license": null,
+    "pushed_at": "2026-10-26T06:22:49Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

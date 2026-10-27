@@ -1,0 +1,21 @@
+{
+  "id": "0fbc0ec197e00383ee735499701ac1c9462c137e",
+  "source": "hn",
+  "kind": "inconnu",
+  "url": "https://news.ycombinator.com/item?id=50219641",
+  "title": "Took apart Claude Code, then turned it into a free course on harness engineering",
+  "author": "pauliusztin",
+  "publishedAt": "2026-10-24T09:48:38.000Z",
+  "stars": 6,
+  "score": 3,
+  "description": "The fastest way to learn harness engineering? Build Claude Code from scratch. Why harness engineering? LangChain kept the same model and changed only the harness. Their coding agent went from 53% to 67% on Terminal-Bench, a top coding-agent benchmark. From outside the top 30 to the top 5. Same model",
+  "raw": {
+    "objectID": "50219641",
+    "hnUrl": "https://news.ycombinator.com/item?id=50219641",
+    "points": 6,
+    "num_comments": 0,
+    "query": "claude code"
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

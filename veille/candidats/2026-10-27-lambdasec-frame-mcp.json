@@ -1,0 +1,31 @@
+{
+  "id": "dd7d8f676635fa3635346b4f913e453b5c11e3ee",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/lambdasec/frame-mcp",
+  "title": "lambdasec/frame-mcp",
+  "author": "lambdasec",
+  "publishedAt": "2026-10-27T08:12:59.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "MCP server for the Frame security scanner: scan, verify, fix, exploit, framework packs and the separation logic solver, from any MCP client.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "claude-code",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "sast",
+      "security",
+      "vulnerability-scanner"
+    ],
+    "language": "Python",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-10-27T09:22:37Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-27T12:09:17.752Z",
+  "statut": "nouveau"
+}

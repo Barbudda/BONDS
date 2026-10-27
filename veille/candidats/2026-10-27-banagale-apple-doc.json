@@ -1,0 +1,36 @@
+{
+  "id": "6496204880a53cf104e96c5f2d18a03482850cf1",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/banagale/apple-doc",
+  "title": "banagale/apple-doc",
+  "author": "banagale",
+  "publishedAt": "2026-10-27T07:01:29.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Apple developer docs for AI coding agents (Claude Code, Codex, Cursor): offline, bounded lookups of API declarations and availability from the copy macOS keeps on disk",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "apple",
+      "claude-code",
+      "cli",
+      "codex",
+      "documentation",
+      "llm-tools",
+      "macos",
+      "offline",
+      "swift",
+      "xcode"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-27T09:36:53Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-27T12:09:17.752Z",
+  "statut": "nouveau"
+}

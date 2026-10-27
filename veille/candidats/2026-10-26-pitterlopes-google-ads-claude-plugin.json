@@ -1,0 +1,29 @@
+{
+  "id": "3b57e699eaad50c339960ad7aa06e2dc37ab7336",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/PitterLopes/google-ads-claude-plugin",
+  "title": "PitterLopes/google-ads-claude-plugin",
+  "author": "PitterLopes",
+  "publishedAt": "2026-10-23T17:42:56.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Plugin para o Claude criar, auditar e otimizar campanhas do Google Ads (skills + validador de CSV do Google Ads Editor)",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "claude",
+      "claude-code",
+      "claude-plugin",
+      "google-ads",
+      "ppc"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-23T18:46:51Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

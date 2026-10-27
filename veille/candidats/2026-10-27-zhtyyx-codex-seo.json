@@ -1,0 +1,31 @@
+{
+  "id": "a2aba86559e6e8062a4ea67e82ee1261e16a4cfb",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/zhtyyx/codex-seo",
+  "title": "zhtyyx/codex-seo",
+  "author": "zhtyyx",
+  "publishedAt": "2026-10-27T08:59:34.000Z",
+  "stars": 5,
+  "score": 6,
+  "description": "Free, open-source SEO audits inside OpenAI Codex CLI. Port of claude-seo: 26 skills, 19 specialist roles, technical SEO / schema / GEO / local / ecommerce.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-seo-port",
+      "codex",
+      "codex-cli",
+      "openai",
+      "seo",
+      "seo-audit"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-27T10:02:03Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-27T12:09:17.752Z",
+  "statut": "nouveau"
+}

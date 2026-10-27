@@ -1,0 +1,29 @@
+{
+  "id": "e3b4cccdcdf1ac169bdc2b645880872c680a034a",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/eldrego/claude-dev-workflow",
+  "title": "eldrego/claude-dev-workflow",
+  "author": "eldrego",
+  "publishedAt": "2026-10-26T07:41:03.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Claude Code plugin: plan, write, review and commit with skills for planning, clean JS/TS, code review and Conventional Commits",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "anthropic",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-code-skills",
+      "claude-skills"
+    ],
+    "language": "Shell",
+    "license": "MIT",
+    "pushed_at": "2026-10-26T07:41:09Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

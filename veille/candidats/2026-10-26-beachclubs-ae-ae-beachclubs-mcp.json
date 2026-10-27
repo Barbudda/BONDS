@@ -1,0 +1,26 @@
+{
+  "id": "7bb88ce2ac46fe2bde8bf0d9b58f7c61d4bb70a6",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://www.beachclubs.ae/mcp-server",
+  "title": "BeachClubs.ae (ae.beachclubs/mcp)",
+  "author": "ae.beachclubs",
+  "publishedAt": "2026-10-23T16:09:50.932Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Search UAE beach clubs, day pass prices, amenities, opening hours and events across all 7 emirates.",
+  "raw": {
+    "name": "ae.beachclubs/mcp",
+    "version": "0.3.0",
+    "repository": null,
+    "websiteUrl": "https://www.beachclubs.ae/mcp-server",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-23T16:09:50.932635Z"
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "20fb78e744a09e4f60d94fce4e85dcc5d7c996e1",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/ottuck/diagram-polish",
+  "title": "ottuck/diagram-polish",
+  "author": "ottuck",
+  "publishedAt": "2026-10-24T02:52:05.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "A Claude Code skill that turns plain diagrams, like a Mermaid block in a README, into clean, consistent architecture diagrams. JSON in, SVG/PNG out.",
+  "raw": {
+    "topic": "claude-code-skills",
+    "topics": [
+      "agent-skills",
+      "architecture-diagram",
+      "claude-code",
+      "claude-code-skills",
+      "diagram",
+      "mermaid"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-24T04:39:00Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

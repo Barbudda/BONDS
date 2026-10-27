@@ -1,0 +1,30 @@
+{
+  "id": "3db187dfbca25d9a1188f0215d945f2baf5fc0c1",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/NaxFur/reel-studio",
+  "title": "NaxFur/reel-studio",
+  "author": "NaxFur",
+  "publishedAt": "2026-10-27T08:19:36.000Z",
+  "stars": 1,
+  "score": 4,
+  "description": "Make the orange-robot sketch reels from Instagram: one storyboard.json in, a finished 9:16 reel out. Procedural Blender + Claude Code, no AI video.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "blender",
+      "claude-code",
+      "claude-skills",
+      "instagram-reels",
+      "procedural-animation",
+      "short-form-video"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-27T09:04:15Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-27T12:09:17.752Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "31f6192a935fed61d0074c5289244c0d2d83700b",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/novgar21/humanizer21",
+  "title": "novgar21/humanizer21",
+  "author": "novgar21",
+  "publishedAt": "2026-10-25T11:59:05.000Z",
+  "stars": 2,
+  "score": 2,
+  "description": "Turkmen language humanizer: removes AI tells and fixes Turkmen spelling, grammar and punctuation. Works with Claude, ChatGPT, Grok and Gemini.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-skill",
+      "codex-skill",
+      "deepseek-skill-openclaw",
+      "grok-skill",
+      "humanizer",
+      "language",
+      "nlp",
+      "opencode-skills",
+      "proofreading",
+      "turkmen",
+      "turkmen-language",
+      "turkmen-nlp",
+      "turkmenistan"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-26T07:59:10Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

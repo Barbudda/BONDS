@@ -1,0 +1,36 @@
+{
+  "id": "ee4baf52e3300586a857d8b819d5fbc1e077b802",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Sausagedev07/agent-teams",
+  "title": "Sausagedev07/agent-teams",
+  "author": "Sausagedev07",
+  "publishedAt": "2026-10-26T03:42:41.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Claude skill: your session orchestrates a team of subagents, each with its own model (haiku · sonnet · opus).",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "claude",
+      "claude-ai",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-code-skill",
+      "claude-plugin",
+      "claude-skills",
+      "multi",
+      "multi-agent",
+      "orchestration",
+      "orchestrator",
+      "subagents"
+    ],
+    "language": "Markdown",
+    "license": "MIT",
+    "pushed_at": "2026-10-26T04:16:31Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

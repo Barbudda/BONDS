@@ -1,0 +1,38 @@
+{
+  "id": "b4deec5f33954aafe637f221038089a5c04c0eb9",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/ssinder/bioinformatics-agent-skills",
+  "title": "ssinder/bioinformatics-agent-skills",
+  "author": "ssinder",
+  "publishedAt": "2026-10-25T13:05:31.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent Skills for computational biology — RNA-seq, single-cell, protein structure, molecular dynamics, peptide design, literature mining and publication figures. Turn any AI coding agent into a computational biology assistant.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "agent-skills-standard",
+      "bioinformatics",
+      "claude-code",
+      "claude-skills",
+      "computational-biology",
+      "literature-mining",
+      "molecular-dynamics",
+      "peptide-design",
+      "protein-structure",
+      "research-tools",
+      "rna-seq",
+      "scientific-visualization",
+      "single-cell"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-26T06:39:16Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

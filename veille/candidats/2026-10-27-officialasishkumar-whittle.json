@@ -1,0 +1,31 @@
+{
+  "id": "abcb53ea8cd6b81e464d6b72586919f870583cbd",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/officialasishkumar/whittle",
+  "title": "officialasishkumar/whittle",
+  "author": "officialasishkumar",
+  "publishedAt": "2026-10-27T11:49:01.000Z",
+  "stars": 0,
+  "score": 1,
+  "description": "Make coding agents read less. A local proxy + CLI that compresses logs, test output, JSON and diffs before the model sees them, with a dashboard that shows what was cut.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "ai-agents",
+      "claude-code",
+      "developer-tools",
+      "llm",
+      "nextjs",
+      "token-optimization",
+      "typescript"
+    ],
+    "language": "TypeScript",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-10-27T11:49:09Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-27T12:09:17.752Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "d85b259ea5bc893db0eb3db59c60168d45659400",
+  "source": "atom-feeds",
+  "kind": "cli",
+  "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.309",
+  "title": "anthropics/claude-code — Claude Code v2.1.309",
+  "author": null,
+  "publishedAt": "2026-10-22T22:18:33.000Z",
+  "stars": 0,
+  "score": 7,
+  "description": "• Fixed sandboxed Bash commands on macOS and Linux running the shell's startup files outside the sandbox before each command • Fixed macOS sandbox denyWrite glob patterns not applying at a path's real location when the pattern's folder is reached through a symlink • Fixed sandboxed commands and auto",
+  "raw": {
+    "repo": "anthropics/claude-code",
+    "feed": "changelog",
+    "feedUrl": "https://raw.githubusercontent.com/anthropics/claude-code/main/feed.xml",
+    "entryId": "https://github.com/anthropics/claude-code/releases/tag/v2.1.309"
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

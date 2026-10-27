@@ -1,0 +1,33 @@
+{
+  "id": "84c7cc94fd0d0df718b22c0dfea3a6203be38a5c",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/RowanXB/academic-vocabulary-anki",
+  "title": "RowanXB/academic-vocabulary-anki",
+  "author": "RowanXB",
+  "publishedAt": "2026-10-25T14:05:36.000Z",
+  "stars": 5,
+  "score": 5,
+  "description": "Agent skill that turns English academic vocabulary into sense-specific Anki cards through AnkiConnect",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "anki",
+      "ankiconnect",
+      "claude-code",
+      "codex",
+      "english-learning",
+      "flashcards",
+      "spaced-repetition",
+      "vocabulary"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-26T07:02:54Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

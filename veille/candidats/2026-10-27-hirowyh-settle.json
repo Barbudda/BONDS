@@ -1,0 +1,35 @@
+{
+  "id": "6fbc3ea9f76c5fe85ef61b2b8be461cf8eb68655",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/hirowyh/settle",
+  "title": "hirowyh/settle",
+  "author": "hirowyh",
+  "publishedAt": "2026-10-27T04:25:47.000Z",
+  "stars": 2,
+  "score": 4,
+  "description": "Describe a piece of interface in plain words, and your coding agent builds it with motion that settles, in a look of its own.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "animation",
+      "astro",
+      "claude-code",
+      "claude-skills",
+      "frontend",
+      "motion-design",
+      "react",
+      "svelte",
+      "ui-components",
+      "vue"
+    ],
+    "language": "JavaScript",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-10-27T04:40:51Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-27T12:09:17.752Z",
+  "statut": "nouveau"
+}

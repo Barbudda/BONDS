@@ -1,0 +1,31 @@
+{
+  "id": "1356e34f414f8e060162de18e4c74f66dc6f4674",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/kennywu411-dev/sober",
+  "title": "kennywu411-dev/sober",
+  "author": "kennywu411-dev",
+  "publishedAt": "2026-10-27T10:39:59.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "How often did your coding agent actually verify what it claimed? Deterministic audit of Claude Code / Codex session logs, plus hooks that stop stale 'tests pass' claims.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "ai-agents",
+      "claude-code",
+      "codex",
+      "developer-tools",
+      "hooks",
+      "reproducibility",
+      "verification"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-27T11:57:07Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-27T12:09:17.752Z",
+  "statut": "nouveau"
+}

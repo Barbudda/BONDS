@@ -1,0 +1,42 @@
+{
+  "id": "5ab786146aec898c9c8f529dfea97851c8037daf",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/dorsaltegmentum/lt-suite",
+  "title": "dorsaltegmentum/lt-suite",
+  "author": "dorsaltegmentum",
+  "publishedAt": "2026-10-24T11:32:42.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent skills for ADInstruments Lt modules: setup, capture, drafting, supervised fill that never submits, export, accessible mechanism diagrams. Claude Code, Codex, Gemini CLI and more.",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "accessibility",
+      "agent-skills",
+      "antigravity",
+      "chrome-extension",
+      "chromium",
+      "claude-code",
+      "claude-plugin",
+      "codex",
+      "drawio",
+      "education",
+      "gemini-cli",
+      "gemma",
+      "llama",
+      "llm",
+      "medicine",
+      "medicine-applications",
+      "physiology",
+      "qwen"
+    ],
+    "language": "Python",
+    "license": "AGPL-3.0",
+    "pushed_at": "2026-10-25T20:56:16Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

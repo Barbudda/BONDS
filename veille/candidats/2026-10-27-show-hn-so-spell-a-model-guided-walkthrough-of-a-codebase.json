@@ -1,0 +1,21 @@
+{
+  "id": "4eaa4c687d8497d08702ec41f9954315439a3481",
+  "source": "hn",
+  "kind": "inconnu",
+  "url": "https://github.com/anthonyclarka2/sothspell",
+  "title": "Show HN: Sóþspell, a model-guided walkthrough of a codebase",
+  "author": "bloopernova",
+  "publishedAt": "2026-10-26T15:05:31.000Z",
+  "stars": 1,
+  "score": -2,
+  "description": "I kept finding myself wanting a way to get talked through the code that a model had created, which led to me making Sóþspell (old English, \"Truth Story\"). You give it a git repo locally or via URL, and it creates a tour of the repo in a web page, with the aim of it explaining the whole thing. There'",
+  "raw": {
+    "objectID": "50245022",
+    "hnUrl": "https://news.ycombinator.com/item?id=50245022",
+    "points": 1,
+    "num_comments": 0,
+    "query": "claude code"
+  },
+  "collecteLe": "2026-10-27T12:09:17.752Z",
+  "statut": "nouveau"
+}

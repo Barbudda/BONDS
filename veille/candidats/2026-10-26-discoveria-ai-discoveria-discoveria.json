@@ -1,0 +1,26 @@
+{
+  "id": "2997bd344c3517a9290fd79d327af9a66083ece9",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://discoveria.ai/",
+  "title": "DiscoverIA (ai.discoveria/discoveria)",
+  "author": "ai.discoveria",
+  "publishedAt": "2026-10-22T13:25:05.159Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Read-only registry of AI-assisted scientific claims and where their evaluation stands (fr/en)",
+  "raw": {
+    "name": "ai.discoveria/discoveria",
+    "version": "0.1.0",
+    "repository": null,
+    "websiteUrl": "https://discoveria.ai/",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-22T13:25:05.159968Z"
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

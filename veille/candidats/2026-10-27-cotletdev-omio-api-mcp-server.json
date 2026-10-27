@@ -1,0 +1,43 @@
+{
+  "id": "10c174257d3bcee9c1dc67b2b2122648bd583f08",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/cotletdev/omio-api-mcp-server",
+  "title": "cotletdev/omio-api-mcp-server",
+  "author": "cotletdev",
+  "publishedAt": "2026-10-27T08:54:01.000Z",
+  "stars": 3,
+  "score": 3,
+  "description": "Self-hosted Omio API and MCP server in Python: all 16 Omio tools (train, bus and flight search, fares, cheapest day, booking up to checkout, saved travelers) on your own Chrome session. Noncommercial use (PolyForm Noncommercial 1.0.0).",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "api",
+      "bus-tickets",
+      "chrome-devtools-protocol",
+      "claude",
+      "export-csv",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "omio",
+      "omio-api",
+      "omio-api-python",
+      "omio-mcp",
+      "omio-mcp-server",
+      "python",
+      "rail",
+      "self-hosted",
+      "train-tickets",
+      "travel",
+      "trip-search"
+    ],
+    "language": "Python",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-10-27T09:06:46Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-27T12:09:17.752Z",
+  "statut": "nouveau"
+}

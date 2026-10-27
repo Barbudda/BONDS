@@ -1,0 +1,32 @@
+{
+  "id": "a3d0f6371db502a9bd26cd49714d2d36d702cbc0",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/subimpact/data-mcp",
+  "title": "subimpact/data-mcp",
+  "author": "subimpact",
+  "publishedAt": "2026-10-24T11:22:47.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "MCP server: Google SERP + AI Overviews, AI Mode, SEA news mentions, Maps, Jobs, Trends and more via subimpact Apify actors",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-overviews",
+      "apify",
+      "google-serp",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "southeast-asia",
+      "web-scraping"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-26T06:10:57Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

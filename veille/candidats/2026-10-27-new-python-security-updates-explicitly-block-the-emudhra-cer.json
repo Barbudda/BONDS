@@ -1,0 +1,21 @@
+{
+  "id": "cb8a2a60ae70771cd1b8002b7f8e9fda8651496f",
+  "source": "hn",
+  "kind": "inconnu",
+  "url": "https://news.ycombinator.com/item?id=50255510",
+  "title": "New Python security updates explicitly block the eMudhra certificates by SPKI",
+  "author": "zahlman",
+  "publishedAt": "2026-10-27T07:03:55.000Z",
+  "stars": 2,
+  "score": -2,
+  "description": "Thanks to Python core developer (and Python 3.14 and 3.15 release manager) Hugo van Kemenade on the main Python discussion forums for the heads-up[0]. The patch[1] is contributed by Christian Heimes (with Claude assistance), former core developer who spearheaded the discussion on the bug tracker[2]",
+  "raw": {
+    "objectID": "50255510",
+    "hnUrl": "https://news.ycombinator.com/item?id=50255510",
+    "points": 2,
+    "num_comments": 0,
+    "query": "claude skill"
+  },
+  "collecteLe": "2026-10-27T12:09:17.752Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "9d9d73c3d11dad5afc002660d4e3735496d2d018",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/ANAMASGARD/issue-finder",
+  "title": "ANAMASGARD/issue-finder",
+  "author": "ANAMASGARD",
+  "publishedAt": "2026-10-27T08:29:54.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Issue finder and bug hunter for any codebase (CLI, library, web app, API, mobile, infra). Syncs the primary branch, runs the project like a real user, and reports only reproduced bugs with a confidence score.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "bug-hunter",
+      "bug-hunting",
+      "issue-finder",
+      "qa",
+      "security"
+    ],
+    "language": "Shell",
+    "license": "GPL-3.0",
+    "pushed_at": "2026-10-27T09:24:49Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-27T12:09:17.752Z",
+  "statut": "nouveau"
+}

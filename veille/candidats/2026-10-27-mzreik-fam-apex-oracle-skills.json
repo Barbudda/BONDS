@@ -1,0 +1,29 @@
+{
+  "id": "535b417e693ee55e303f4ddd14536cdec9de2794",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/mzreik-fam/apex-oracle-skills",
+  "title": "mzreik-fam/apex-oracle-skills",
+  "author": "mzreik-fam",
+  "publishedAt": "2026-10-27T11:32:43.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Skills for Oracle APEX and Oracle Database development with AI coding assistants: safe APEXlang deploys, UX, PL/SQL, schema design, audit",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "agent-skills",
+      "apex",
+      "claude-code",
+      "oracle",
+      "plsql"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-27T11:49:31Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-27T12:09:17.752Z",
+  "statut": "nouveau"
+}

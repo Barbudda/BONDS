@@ -1,0 +1,35 @@
+{
+  "id": "7fec5638e8455cc64c569cac1f18c9bf056ba339",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/stohirov/review-architecture",
+  "title": "stohirov/review-architecture",
+  "author": "stohirov",
+  "publishedAt": "2026-10-24T16:48:55.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Claude Code skill that finds system-design bugs (double charges, dual writes, unsafe retries) in your codebase or design doc, proves each one, and proposes the smallest fix.",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "agent-skills",
+      "architecture",
+      "claude-code",
+      "claude-plugin",
+      "claude-skills",
+      "code-review",
+      "kafka",
+      "microservices",
+      "software-architecture",
+      "spring-boot",
+      "system-design"
+    ],
+    "language": "Java",
+    "license": "MIT",
+    "pushed_at": "2026-10-24T21:00:43Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

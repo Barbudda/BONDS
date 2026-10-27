@@ -1,0 +1,33 @@
+{
+  "id": "7f65f19a855b49409ed784f543667cba07ff6377",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/pironjulien/NexusRelay",
+  "title": "pironjulien/NexusRelay",
+  "author": "pironjulien",
+  "publishedAt": "2026-10-25T20:09:32.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Shared room for Claude, Codex and Antigravity on one Windows PC: each agent woken in its own desktop app, local MCP daemon (experimental)",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "antigravity",
+      "claude",
+      "claude-code",
+      "codex",
+      "mcp",
+      "mcp-server",
+      "multi-agent",
+      "windows"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-26T08:00:35Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

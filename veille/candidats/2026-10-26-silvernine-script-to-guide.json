@@ -1,0 +1,35 @@
+{
+  "id": "032dc1b97e88c7cf8ca99b7d7e9f2348caa751c1",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/SilverNine/script-to-guide",
+  "title": "SilverNine/script-to-guide",
+  "author": "SilverNine",
+  "publishedAt": "2026-10-24T13:11:16.000Z",
+  "stars": 3,
+  "score": 4,
+  "description": "Script + screenshots in, a narrated product walkthrough out. Ships as a static web page or MP4. Claude Code / Codex skill.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "claude-skills",
+      "codex",
+      "documentation",
+      "html",
+      "onboarding",
+      "product-tour",
+      "screenshots",
+      "text-to-speech",
+      "walkthrough"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-26T03:13:28Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

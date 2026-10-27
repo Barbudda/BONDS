@@ -1,0 +1,33 @@
+{
+  "id": "c0691cd2d1efd77eff2fd347c8ecd1e1e2624d6d",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/RS-at/industrial-training-lab",
+  "title": "RS-at/industrial-training-lab",
+  "author": "RS-at",
+  "publishedAt": "2026-10-27T11:24:58.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "电工实训 MCP + Blender 工业建模 MCP + Agent Skills，用于 Claude Code / Codex 的电工与工业自动化教学实训",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "blender",
+      "claude-code",
+      "education",
+      "electrical-engineering",
+      "industrial-automation",
+      "mcp",
+      "mcp-server",
+      "plc"
+    ],
+    "language": "HTML",
+    "license": "MIT",
+    "pushed_at": "2026-10-27T11:31:31Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-27T12:09:17.752Z",
+  "statut": "nouveau"
+}

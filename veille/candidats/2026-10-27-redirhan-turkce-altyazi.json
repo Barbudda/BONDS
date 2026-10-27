@@ -1,0 +1,30 @@
+{
+  "id": "beca36d45aff33f939260214241098d479876610",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/redirhan/turkce-altyazi",
+  "title": "redirhan/turkce-altyazi",
+  "author": "redirhan",
+  "publishedAt": "2026-10-27T06:01:14.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Claude Code skill: Türkçe kelime zamanlı altyazı — İ/ı düzeltme, dolgu kırpma, SRT/ASS + yakılmış MP4 (ücretsiz, MIT)",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "claude-skills",
+      "subtitles",
+      "turkish",
+      "whisper"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-27T07:45:14Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-27T12:09:17.752Z",
+  "statut": "nouveau"
+}

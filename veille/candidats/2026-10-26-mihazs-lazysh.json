@@ -1,0 +1,40 @@
+{
+  "id": "91a00df61c926320c6f2677e87b51acf1f39ea01",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/mihazs/lazysh",
+  "title": "mihazs/lazysh",
+  "author": "mihazs",
+  "publishedAt": "2026-10-24T18:47:18.000Z",
+  "stars": 1,
+  "score": 2,
+  "description": "Cross-platform SSH terminal and AI coding-agent workspace for Android, iOS, macOS, Linux and Windows. Built with Rust, Tauri 2, React and xterm.js. In development.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "ai-agents",
+      "ai-terminal",
+      "android",
+      "claude-code",
+      "coding-agents",
+      "cross-platform",
+      "ios",
+      "remote-development",
+      "rust",
+      "sftp",
+      "ssh",
+      "ssh-client",
+      "tauri",
+      "terminal",
+      "terminal-emulator",
+      "tmux"
+    ],
+    "language": "C++",
+    "license": "GPL-3.0",
+    "pushed_at": "2026-10-26T08:00:48Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

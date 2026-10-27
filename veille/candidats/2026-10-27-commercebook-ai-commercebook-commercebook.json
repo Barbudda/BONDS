@@ -1,0 +1,26 @@
+{
+  "id": "741ba6e99cdaafe2154699b3865d5a883605e036",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://commercebook.ai/for-agents",
+  "title": "CommerceBook (ai.commercebook/commercebook)",
+  "author": "ai.commercebook",
+  "publishedAt": "2026-10-26T19:43:51.050Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Search and buy products from sellers and verified warehouses, sell surplus stock, post requests.",
+  "raw": {
+    "name": "ai.commercebook/commercebook",
+    "version": "0.3.0",
+    "repository": null,
+    "websiteUrl": "https://commercebook.ai/for-agents",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-26T19:43:51.050791Z"
+  },
+  "collecteLe": "2026-10-27T12:09:17.752Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "9660f414d172da35ee4dceaee65551189c5ec071",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/pawanptu/dev-decide",
+  "title": "pawanptu/dev-decide",
+  "author": "pawanptu",
+  "publishedAt": "2026-10-24T16:50:23.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Open-source, Jev-style decision engine for Claude Code: typed, calibrated decisions (choice, score, yes/no + confidence) to route requests to agents and skills, triage issues and gate PRs. Local in milliseconds, asks Claude only when unsure, learns from use. Plugin, CLI and HTTP API.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "agent-routing",
+      "ai-agents",
+      "anthropic",
+      "claude",
+      "claude-code",
+      "claude-code-plugin",
+      "code-review",
+      "decision-engine",
+      "decision-model",
+      "developer-tools",
+      "guardrails",
+      "jev",
+      "jev-alternative",
+      "llm",
+      "llm-routing",
+      "pull-request",
+      "triage",
+      "typed-decisions"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-26T07:51:25Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

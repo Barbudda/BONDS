@@ -1,0 +1,30 @@
+{
+  "id": "659eb99db5e80184724e34a39bb4f3ad0546fe21",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/Muluk-m/clip-ferry",
+  "title": "Muluk-m/clip-ferry",
+  "author": "Muluk-m",
+  "publishedAt": "2026-10-27T06:07:00.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Send screenshots from your Mac to Claude Code on a remote machine over SSH · 经 SSH 把截图送给远端的 Claude Code",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "claude-code",
+      "clipboard",
+      "macos",
+      "menubar",
+      "screenshot",
+      "ssh"
+    ],
+    "language": "Go",
+    "license": "MIT",
+    "pushed_at": "2026-10-27T12:08:57Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-27T12:09:17.752Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "a75202162f0bed62b5a8b3dccf816cf197eef73f",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/e1dred/agent-skills",
+  "title": "e1dred/agent-skills",
+  "author": "e1dred",
+  "publishedAt": "2026-10-25T01:58:34.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent Skills that help AI agents such as Claude Code drive desktop apps well.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "agentic-skills",
+      "claude-code",
+      "claude-skills",
+      "deckcraft",
+      "gridcraft",
+      "onlyoffice",
+      "photocraft",
+      "wordcraft"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-26T02:28:16Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

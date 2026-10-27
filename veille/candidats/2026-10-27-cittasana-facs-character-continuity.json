@@ -1,0 +1,32 @@
+{
+  "id": "f3ba8fe917a85fe2ba2c2050768e5c45d3d058af",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Cittasana/facs-character-continuity",
+  "title": "Cittasana/facs-character-continuity",
+  "author": "Cittasana",
+  "publishedAt": "2026-10-27T08:27:06.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent Skill for Claude: keep AI-generated characters consistent across images, angles, expressions and short video scenes. FACS-informed character sheets, expression cards, generator-ready prompts and an identity review gate.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-image-generation",
+      "ai-video",
+      "character-consistency",
+      "claude-code-plugin",
+      "claude-skills",
+      "facs",
+      "prompt-engineering"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-10-27T09:00:38Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-27T12:09:17.752Z",
+  "statut": "nouveau"
+}

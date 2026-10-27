@@ -1,0 +1,28 @@
+{
+  "id": "bdd5fc903b991b2440c5604a857a03bd54e72f18",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/LivinTribunal/babysit-pr-skill",
+  "title": "LivinTribunal/babysit-pr-skill",
+  "author": "LivinTribunal",
+  "publishedAt": "2026-10-27T11:32:46.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "A Claude Code skill: carry a pull request to ready, then keep it mergeable until a person merges it.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "ai-agents",
+      "claude-code",
+      "developer-tools",
+      "github-actions"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-27T11:32:52Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-27T12:09:17.752Z",
+  "statut": "nouveau"
+}

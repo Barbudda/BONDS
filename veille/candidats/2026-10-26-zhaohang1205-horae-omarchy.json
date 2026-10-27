@@ -1,0 +1,31 @@
+{
+  "id": "311121d52a5317932512756fb5ac609a452b1c6f",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/zhaohang1205/horae-omarchy",
+  "title": "zhaohang1205/horae-omarchy",
+  "author": "zhaohang1205",
+  "publishedAt": "2026-10-26T07:54:21.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Horae GTD task manager integration skill and setup kit for Omarchy (Arch Linux + Hyprland + Quickshell)",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "gtd",
+      "horae",
+      "hyprland",
+      "omarchy",
+      "skills",
+      "skills-sh"
+    ],
+    "language": "Shell",
+    "license": "GPL-3.0",
+    "pushed_at": "2026-10-26T07:54:28Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

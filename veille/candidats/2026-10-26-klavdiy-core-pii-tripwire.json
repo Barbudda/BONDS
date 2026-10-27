@@ -1,0 +1,29 @@
+{
+  "id": "05721bf16b935f445ea9cddcaa9b5d9a8ef86c38",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/klavdiy-core/pii-tripwire",
+  "title": "klavdiy-core/pii-tripwire",
+  "author": "klavdiy-core",
+  "publishedAt": "2026-10-24T15:42:05.000Z",
+  "stars": 0,
+  "score": 1,
+  "description": "A Claude Code hook that stops your phone numbers, emails and ID numbers from leaving in outbound tool calls. Your list is salted hashes only.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "claude-code",
+      "hooks",
+      "pii",
+      "privacy",
+      "python"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-26T07:48:54Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

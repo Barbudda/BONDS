@@ -1,0 +1,29 @@
+{
+  "id": "c510084595f5f9849c058b76f1ce6395daca79a4",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/pipeworx-io/mcp-dchub",
+  "title": "pipeworx-io/mcp-dchub",
+  "author": "pipeworx-io",
+  "publishedAt": "2026-10-27T04:29:09.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "DC Hub -- data-center site selection, power and grid intelligence. Live per-request proxy of DC Hub's published data layer. No data is stored here.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "dchub",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "pipeworx"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-27T04:29:13Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-27T12:09:17.752Z",
+  "statut": "nouveau"
+}

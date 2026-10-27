@@ -1,0 +1,32 @@
+{
+  "id": "c32a7f9f002d29b2703d26bd4c195aa7a50b4dc3",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/AWEI-73/trace-code-lines",
+  "title": "AWEI-73/trace-code-lines",
+  "author": "AWEI-73",
+  "publishedAt": "2026-10-24T16:17:02.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Code-line tracing skill for Claude Code / Codex: static map, isolated runs with stand-ins, check cards, route maps, maintenance sheet. 查線技能",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "claude-skills",
+      "code-analysis",
+      "codex",
+      "dependency-analysis",
+      "developer-tools",
+      "static-analysis"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-26T01:51:26Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

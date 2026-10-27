@@ -1,0 +1,30 @@
+{
+  "id": "d53a3489ec928aaa3411e47752ba68bb1e6f9668",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/Flunker-cmd/home-health-check",
+  "title": "Flunker-cmd/home-health-check",
+  "author": "Flunker-cmd",
+  "publishedAt": "2026-10-26T07:53:08.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Claude Code plugin: read-only health checks for a Raspberry Pi/Linux server, a home router or mesh, and a Windows PC",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "claude-code",
+      "claude-code-plugin",
+      "health-check",
+      "home-network",
+      "pi-hole",
+      "raspberry-pi"
+    ],
+    "language": "PowerShell",
+    "license": "MIT",
+    "pushed_at": "2026-10-26T07:53:13Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

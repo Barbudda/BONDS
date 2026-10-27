@@ -1,0 +1,31 @@
+{
+  "id": "c4ee95159cc8ef7156bf3fd2ef92cf84b8a9deee",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/youngman2007/courseware-cn-annotator",
+  "title": "youngman2007/courseware-cn-annotator",
+  "author": "youngman2007",
+  "publishedAt": "2026-10-27T02:32:58.000Z",
+  "stars": 4,
+  "score": 3,
+  "description": "把课件 PDF 变成中文学习包的 Claude Skill",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "chinese",
+      "claude-code",
+      "claude-skills",
+      "courseware",
+      "education",
+      "pdf",
+      "python"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-27T03:25:01Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-27T12:09:17.752Z",
+  "statut": "nouveau"
+}

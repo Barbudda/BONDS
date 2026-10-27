@@ -1,0 +1,32 @@
+{
+  "id": "5c8d402620666b317ee4e043515e89c237e1131a",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/panglezym/show-receipts",
+  "title": "panglezym/show-receipts",
+  "author": "panglezym",
+  "publishedAt": "2026-10-24T05:47:14.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "发布前拿你自己的材料核对文档里的每条说法：每条带证据，核不动的不乱判 · A Claude Code skill that audits claims against your own evidence",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "chinese",
+      "claude-code",
+      "claude-skills",
+      "documentation",
+      "fact-checking",
+      "llm-evaluation",
+      "readme"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-26T01:37:41Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

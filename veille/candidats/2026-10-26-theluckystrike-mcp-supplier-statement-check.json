@@ -1,0 +1,41 @@
+{
+  "id": "4eb3d0f167bdbbb99e7e42b938a416db0dabceaf",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/theluckystrike/mcp-supplier-statement-check",
+  "title": "theluckystrike/mcp-supplier-statement-check",
+  "author": "theluckystrike",
+  "publishedAt": "2026-10-26T06:44:53.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Model Context Protocol (MCP) server for supplier statement and vendor statement open-item reconciliation checks against a supplied accounts payable ledger, with exact reference evidence. Compare supplied supplier statement and AP ledger open items, with complete exact-key evidence. Works with Claude Desktop, Claude Code and Cursor.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "accounts-payable",
+      "ai",
+      "claude",
+      "claude-code",
+      "claude-desktop",
+      "cursor",
+      "invoice-reconciliation",
+      "llm",
+      "local-first",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "nodejs",
+      "open-items",
+      "supplier-statement",
+      "typescript",
+      "vendor-statement"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-26T07:00:27Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

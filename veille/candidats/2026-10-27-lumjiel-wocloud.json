@@ -1,0 +1,43 @@
+{
+  "id": "2c80db401e5e5eb346fc20d9e7fd4152e7974849",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/Lumjiel/wocloud",
+  "title": "Lumjiel/wocloud",
+  "author": "Lumjiel",
+  "publishedAt": "2026-10-27T06:48:32.000Z",
+  "stars": 1,
+  "score": 3,
+  "description": "联通云盘（wocloud / wopan）第三方 CLI + MCP Server｜38 个命令、25 个 MCP 工具，零依赖、多端可用，让 AI 直接操作云盘",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agent",
+      "backup",
+      "china-unicom",
+      "cli",
+      "cloud-drive",
+      "cloud-storage",
+      "command-line",
+      "cross-platform",
+      "llm-tools",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "netdisk",
+      "nodejs",
+      "termux",
+      "unicom",
+      "wocloud",
+      "wopan",
+      "zero-dependency"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-27T07:16:55Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-27T12:09:17.752Z",
+  "statut": "nouveau"
+}

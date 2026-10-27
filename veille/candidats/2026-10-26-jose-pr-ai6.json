@@ -1,0 +1,30 @@
+{
+  "id": "d4c0c03bce093a2d4c3bac60823285fdee6c5134",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/jose-pr/ai6",
+  "title": "jose-pr/ai6",
+  "author": "jose-pr",
+  "publishedAt": "2026-10-24T05:28:27.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Self-hosted control plane for coding agents: Stations run Claude Code and Codex Sessions for your Operations' Missions. Rust daemon, public API, Flutter operator app.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "agent-orchestration",
+      "ai-agents",
+      "claude-code",
+      "codex",
+      "flutter",
+      "rust"
+    ],
+    "language": "Rust",
+    "license": "MPL-2.0",
+    "pushed_at": "2026-10-26T07:47:12Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

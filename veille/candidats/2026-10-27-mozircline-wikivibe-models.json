@@ -1,0 +1,31 @@
+{
+  "id": "b7f0ddb4b2f80d9f60d6e803394ed090a0d676ef",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/mozircline/wikivibe-models",
+  "title": "mozircline/wikivibe-models",
+  "author": "mozircline",
+  "publishedAt": "2026-10-27T09:16:50.000Z",
+  "stars": 2,
+  "score": 4,
+  "description": "Agent skill: fix and sync WikiVibe models for OpenCode 2 and omp — chat-completions provider, full catalog, keyless references.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "llm",
+      "omp",
+      "openai-compatible",
+      "opencode",
+      "wikivibe"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-27T09:48:19Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-27T12:09:17.752Z",
+  "statut": "nouveau"
+}

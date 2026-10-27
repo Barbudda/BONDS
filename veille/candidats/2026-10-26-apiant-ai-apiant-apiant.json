@@ -1,0 +1,26 @@
+{
+  "id": "bea0bd0564f1c0c4de534e4aec831e925f0bc1c1",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://apiant.ai/",
+  "title": "APIANT (ai.apiant/apiant)",
+  "author": "ai.apiant",
+  "publishedAt": "2026-10-24T18:42:59.060Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Build, run and manage APIANT automations across hundreds of apps.",
+  "raw": {
+    "name": "ai.apiant/apiant",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://apiant.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-24T18:42:59.060609Z"
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

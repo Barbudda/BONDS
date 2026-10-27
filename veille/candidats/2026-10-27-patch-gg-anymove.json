@@ -1,0 +1,32 @@
+{
+  "id": "9b06379cfa9a496474a57b0e0ae3f490b508301e",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/patch-gg/anymove",
+  "title": "patch-gg/anymove",
+  "author": "patch-gg",
+  "publishedAt": "2026-10-27T08:00:42.000Z",
+  "stars": 47,
+  "score": 6,
+  "description": "Motion capture for any creature from one AI video: two cameras in one frame, a DINOv2 joint reader, the rig fitted in both views, a GLB out.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "animation",
+      "blender",
+      "claude-code-plugin",
+      "dinov2",
+      "gamedev",
+      "generative-ai",
+      "motion-capture"
+    ],
+    "language": "Python",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-10-27T08:49:46Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-27T12:09:17.752Z",
+  "statut": "nouveau"
+}

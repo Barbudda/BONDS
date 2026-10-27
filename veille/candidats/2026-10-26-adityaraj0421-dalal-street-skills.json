@@ -1,0 +1,38 @@
+{
+  "id": "7641e07c7a73e6f340325e1403c0849f2f841a9c",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Adityaraj0421/dalal-street-skills",
+  "title": "Adityaraj0421/dalal-street-skills",
+  "author": "Adityaraj0421",
+  "publishedAt": "2026-10-26T06:28:30.000Z",
+  "stars": 1,
+  "score": 4,
+  "description": "Claude skills for NSE & BSE: scan, plan, replay 10,000x and size every Indian trade, with STT, circuit bands, the 3:15 closing auction and your broker's square-off built in. Paper by default.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "ai-agents",
+      "backtesting",
+      "bse",
+      "claude-code",
+      "claude-skills",
+      "indian-stock-market",
+      "kite",
+      "nifty",
+      "nse",
+      "paper-trading",
+      "python",
+      "stock-market",
+      "trading",
+      "zerodha"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-26T06:30:45Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

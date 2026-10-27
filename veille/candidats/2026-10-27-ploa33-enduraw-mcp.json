@@ -1,0 +1,34 @@
+{
+  "id": "fc7d95f531d94900d5bcfc1abf701283fa6b4ce4",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/ploa33/enduraw-MCP",
+  "title": "ploa33/enduraw-MCP",
+  "author": "ploa33",
+  "publishedAt": "2026-10-27T09:35:14.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Model Context Protocol (MCP) server for Enduraw. Connect AI assistants to your runner matrix, performance data, training history and enduraw race catalog.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "endurance",
+      "garmin",
+      "mcp",
+      "mcp-server",
+      "running",
+      "sports",
+      "sports-analytics",
+      "sports-data",
+      "strava",
+      "trail"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-27T10:30:36Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-27T12:09:17.752Z",
+  "statut": "nouveau"
+}

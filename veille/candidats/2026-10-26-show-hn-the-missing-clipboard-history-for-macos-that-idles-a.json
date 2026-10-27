@@ -1,0 +1,21 @@
+{
+  "id": "d872be0f8f1eeb820f876e34249ec64e2d42ad36",
+  "source": "hn",
+  "kind": "inconnu",
+  "url": "https://roush.io/paste-buff",
+  "title": "Show HN: The missing clipboard history for macOS that idles at 16 MB",
+  "author": "jjroush",
+  "publishedAt": "2026-10-24T18:15:23.000Z",
+  "stars": 4,
+  "score": -2,
+  "description": "Been using Raycast solely for it's paste history feature. When profiling saw high memory usage and decided to see how performant I could make a tool that only does paste history. Had Claude start with Tauri, GPUI then finally appkit code.",
+  "raw": {
+    "objectID": "50223715",
+    "hnUrl": "https://news.ycombinator.com/item?id=50223715",
+    "points": 4,
+    "num_comments": 0,
+    "query": "claude code"
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "4c4c5be73eb3a833356f15471ec8b875fb11c537",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/prakhar083/splitwise-mcp",
+  "title": "prakhar083/splitwise-mcp",
+  "author": "prakhar083",
+  "publishedAt": "2026-10-27T08:37:22.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "MCP server for Splitwise: let Claude, Cursor and other MCP clients add expenses, split bills exactly, check balances and settle up.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agent",
+      "claude",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "splitwise",
+      "typescript"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-27T08:37:29Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-27T12:09:17.752Z",
+  "statut": "nouveau"
+}

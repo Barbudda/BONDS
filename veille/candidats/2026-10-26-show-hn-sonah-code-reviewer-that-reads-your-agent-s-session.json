@@ -1,0 +1,21 @@
+{
+  "id": "119638d383f20716c6ccbc1e6421cb195d4002bc",
+  "source": "hn",
+  "kind": "inconnu",
+  "url": "https://github.com/getsonah/sonah",
+  "title": "Show HN: Sonah, code reviewer that reads your agent's session, not only the diff",
+  "author": "abhinavsoni",
+  "publishedAt": "2026-10-23T14:05:33.000Z",
+  "stars": 1,
+  "score": 2,
+  "description": "Hey Everyone, After getting frustrated by Claude rewriting key functions and still making the test pass, was tinkering around with a review tool, that would track the assumptions and decisions the agent took, without me digging through the entire session. So ended up building Sonah. Sonah is basical",
+  "raw": {
+    "objectID": "50209232",
+    "hnUrl": "https://news.ycombinator.com/item?id=50209232",
+    "points": 1,
+    "num_comments": 0,
+    "query": "claude skill"
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

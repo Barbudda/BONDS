@@ -1,0 +1,32 @@
+{
+  "id": "d27ce0fc4da2fd90584afcbeb48dda6a47c9bfa9",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/jatinder14/hookpost-mcp",
+  "title": "jatinder14/hookpost-mcp",
+  "author": "jatinder14",
+  "publishedAt": "2026-10-26T05:32:56.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Hookpost by Hookstep: hosted MCP server, CLI and n8n node to draft and schedule social media posts from Claude, Cursor, VS Code and Gemini CLI.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "chatgpt",
+      "claude",
+      "gemini-cli-extension",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "n8n-community-node",
+      "social-media-scheduler"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-26T07:11:07Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "39573fe3197b684d9221ffc9547d11fabb7bd62b",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/suryanshgupta9933/repo-crew",
+  "title": "suryanshgupta9933/repo-crew",
+  "author": "suryanshgupta9933",
+  "publishedAt": "2026-10-23T06:54:27.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Audit your codebase and generate a crew of specialist subagents for it — one per domain, each starting from a committed knowledge file, plus a decision ledger and an orchestrator routing block.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-coding",
+      "claude-code",
+      "context-management",
+      "devtools",
+      "subagents"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-26T07:17:17Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

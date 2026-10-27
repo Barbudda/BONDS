@@ -1,0 +1,37 @@
+{
+  "id": "4c588be700fb99c0a6c0ea56de1e554f1bd18bf4",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/airdropfi/autoshort-skills",
+  "title": "airdropfi/autoshort-skills",
+  "author": "airdropfi",
+  "publishedAt": "2026-10-27T07:29:54.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Portable Agent Skills for making faceless short videos with the AutoShort or StoryShort MCP server (Claude Code, Codex, Gemini CLI, Cursor).",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "agent-skills-pack",
+      "claude-code-skills",
+      "claude-skills",
+      "codex-skills",
+      "faceless-video",
+      "gemini-cli",
+      "mcp",
+      "model-context-protocol",
+      "short-video",
+      "skill-md",
+      "skills",
+      "video-generation"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-27T07:40:28Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-27T12:09:17.752Z",
+  "statut": "nouveau"
+}

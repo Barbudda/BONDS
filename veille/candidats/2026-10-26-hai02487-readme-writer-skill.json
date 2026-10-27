@@ -1,0 +1,32 @@
+{
+  "id": "ca063beb2f2c9ee68bbb6f7b40d92a8987d16aae",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/hai02487/readme-writer-skill",
+  "title": "hai02487/readme-writer-skill",
+  "author": "hai02487",
+  "publishedAt": "2026-10-25T10:39:44.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "An agent skill that writes a landing-page README for a small open-source repo — from the repo's actual code, never invented features.",
+  "raw": {
+    "topic": "claude-code-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "claude-code",
+      "claude-code-skills",
+      "developer-tools",
+      "markdown",
+      "open-source",
+      "readme"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-25T10:44:02Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

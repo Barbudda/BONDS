@@ -1,0 +1,42 @@
+{
+  "id": "89e160e3cf932766548eebae8fc4ba82be4094fe",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Lusona/ai-skills",
+  "title": "Lusona/ai-skills",
+  "author": "Lusona",
+  "publishedAt": "2026-10-24T19:38:39.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Skills and native plugins for Claude Code, Codex, and Xcode that guide AI agents through planning, implementation, and verification with clear authorization and TDD policies.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "ai-assisted-development",
+      "ai-skills",
+      "ai-workflows",
+      "claude",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-code-skills",
+      "claude-skills",
+      "codex",
+      "codex-skill",
+      "codex-skills",
+      "developer-tools",
+      "software-engineering",
+      "test-driven-development",
+      "workflow",
+      "xcode"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-26T07:07:27Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

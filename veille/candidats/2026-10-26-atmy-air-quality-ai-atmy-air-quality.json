@@ -1,0 +1,31 @@
+{
+  "id": "93b013f15ece644b2963d25de4ae59fd0d1230a5",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://atmy.ai/air-quality/api",
+  "title": "Atmy air quality (ai.atmy/air-quality)",
+  "author": "ai.atmy",
+  "publishedAt": "2026-10-23T15:52:08.919Z",
+  "stars": 0,
+  "score": -1,
+  "description": "PM2.5 now, daily history, forecast and country rankings for 300+ cities from citizen sensors.",
+  "raw": {
+    "name": "ai.atmy/air-quality",
+    "version": "1.0.1",
+    "repository": null,
+    "websiteUrl": "https://atmy.ai/air-quality/api/",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [
+      {
+        "registryType": "npm",
+        "identifier": "atmy-mcp"
+      }
+    ],
+    "status": "active",
+    "updatedAt": "2026-10-23T15:52:08.919581Z"
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "5dd1f4aee17ba071c6f679eea95e778c0b04425f",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/terrelllouis056-gi/amazon-data-api",
+  "title": "terrelllouis056-gi/amazon-data-api",
+  "author": "terrelllouis056-gi",
+  "publishedAt": "2026-10-25T09:39:12.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Amazon product, search, review and best-seller data for 23 marketplaces: JS client + MCP server",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "amazon",
+      "amazon-api",
+      "amazon-best-sellers",
+      "amazon-product-api",
+      "amazon-reviews",
+      "amazon-scraper",
+      "mcp",
+      "mcp-server",
+      "pa-api",
+      "paapi5",
+      "rapidapi"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-26T07:44:33Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

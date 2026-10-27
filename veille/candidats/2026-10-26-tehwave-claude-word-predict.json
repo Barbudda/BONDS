@@ -1,0 +1,27 @@
+{
+  "id": "dbcd34e5f48c917c0572a6bd160bb5c34abefbc3",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/tehwave/claude-word-predict",
+  "title": "tehwave/claude-word-predict",
+  "author": "tehwave",
+  "publishedAt": "2026-10-25T08:29:03.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Phone-keyboard word prediction for the Claude Code prompt box. No AI.",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "claude-code",
+      "claude-mod",
+      "claude-plugin"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-25T09:02:32Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

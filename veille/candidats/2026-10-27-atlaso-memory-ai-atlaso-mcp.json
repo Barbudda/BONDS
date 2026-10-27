@@ -1,0 +1,26 @@
+{
+  "id": "e056cca15a8b0d932a01c45083cc52601628e6b4",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/atlaso-labs/mcp",
+  "title": "Atlaso Memory (ai.atlaso/mcp)",
+  "author": "ai.atlaso",
+  "publishedAt": "2026-10-26T08:47:17.391Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Atlaso, the AI memory layer: one shared, persistent memory for every AI tool you connect.",
+  "raw": {
+    "name": "ai.atlaso/mcp",
+    "version": "1.0.2",
+    "repository": "https://github.com/atlaso-labs/mcp",
+    "websiteUrl": "https://www.atlaso.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-26T08:47:17.391431Z"
+  },
+  "collecteLe": "2026-10-27T12:09:17.752Z",
+  "statut": "nouveau"
+}

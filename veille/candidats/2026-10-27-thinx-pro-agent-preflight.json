@@ -1,0 +1,34 @@
+{
+  "id": "ab177a2ea60bf8a0181dfed62116eb07ff937775",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/thinx-pro/agent-preflight",
+  "title": "thinx-pro/agent-preflight",
+  "author": "thinx-pro",
+  "publishedAt": "2026-10-27T01:44:55.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "16 Claude Code skills that check what your coding agent won't: leaked API keys in session logs, blast radius, plugin capabilities, real session cost, tests that pass without the fix. Offline, zero deps.",
+  "raw": {
+    "topic": "claude-code-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-code-skills",
+      "codex",
+      "coding-agents",
+      "llm-cost",
+      "secrets",
+      "security"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-27T01:54:06Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-27T12:09:17.752Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "f14aea6e48f1f095151f5cb32076f7ffdd15246f",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Alpha-Park/moras-koc-creator-attribution-leakage-auditor-skill",
+  "title": "Alpha-Park/moras-koc-creator-attribution-leakage-auditor-skill",
+  "author": "Alpha-Park",
+  "publishedAt": "2026-10-26T06:28:04.000Z",
+  "stars": 7,
+  "score": 4,
+  "description": "Social commerce affiliate attribution auditor comparing last-touch vs time-decay multi-touch models to detect creator revenue leakage",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agent",
+      "content-agent",
+      "creator-economy",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "python",
+      "social-commerce",
+      "tiktok-shop",
+      "video-analytics",
+      "zero-dependency"
+    ],
+    "language": "Python",
+    "license": null,
+    "pushed_at": "2026-10-26T06:28:28Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

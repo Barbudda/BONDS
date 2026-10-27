@@ -1,0 +1,28 @@
+{
+  "id": "75756ac3a593adf52739ab41d86ec00d904e7825",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/e1dred/onlyoffice-skill",
+  "title": "e1dred/onlyoffice-skill",
+  "author": "e1dred",
+  "publishedAt": "2026-10-24T22:53:02.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "ONLYOFFICE agent skills",
+  "raw": {
+    "topic": "claude-code-skills",
+    "topics": [
+      "artcraft",
+      "claude-code",
+      "claude-code-skills",
+      "onlyoffice"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-25T01:56:47Z",
+    "archived": true,
+    "fork": false
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

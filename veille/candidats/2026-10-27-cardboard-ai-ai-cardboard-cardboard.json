@@ -1,0 +1,26 @@
+{
+  "id": "b6725a9ca2888d5f8925ea712e0e1c10fcae8b5a",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://docs.cardboard.ai/mcp",
+  "title": "Cardboard AI (ai.cardboard/cardboard)",
+  "author": "ai.cardboard",
+  "publishedAt": "2026-10-26T17:59:44.826Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Edit your own videos by chatting in Claude or ChatGPT: cut, caption, add music and export.",
+  "raw": {
+    "name": "ai.cardboard/cardboard",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://docs.cardboard.ai/mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-26T17:59:44.826089Z"
+  },
+  "collecteLe": "2026-10-27T12:09:17.752Z",
+  "statut": "nouveau"
+}

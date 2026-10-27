@@ -1,0 +1,29 @@
+{
+  "id": "803eddc5e6c0e9246c5aa6a02412bf2b2b61d722",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/AppleBoiy/research-dossier",
+  "title": "AppleBoiy/research-dossier",
+  "author": "AppleBoiy",
+  "publishedAt": "2026-10-27T11:57:31.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Agent skill: turn papers into a visual, citation-checked literature review (HTML, Markdown, pandoc, BibTeX).",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "literature-review",
+      "research-tools",
+      "skill-md"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-27T11:57:37Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-27T12:09:17.752Z",
+  "statut": "nouveau"
+}

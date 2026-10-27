@@ -1,0 +1,30 @@
+{
+  "id": "6762081657bccaf088aac5e2232e00a0cb9071cf",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/redirhan/claude-music-video-skill",
+  "title": "redirhan/claude-music-video-skill",
+  "author": "redirhan",
+  "publishedAt": "2026-10-27T05:04:45.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Claude Code skill: song folder analysis (beats, bars, drums, energy) + 2D dance music video planning — free, MIT",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "beat-detection",
+      "claude-code",
+      "claude-skills",
+      "music-video",
+      "turkish"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-27T07:45:02Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-27T12:09:17.752Z",
+  "statut": "nouveau"
+}

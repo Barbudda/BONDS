@@ -1,0 +1,26 @@
+{
+  "id": "db9c971d72821a741f228c51ffa31cee862fe8a1",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://ase.academy/agentic-engineering/periodic-system",
+  "title": "Agentic Engineering Periodic System (academy.ase/periodic-system)",
+  "author": "academy.ase",
+  "publishedAt": "2026-10-22T20:23:57.545Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Practices for building software with coding agents, each with a test you check on your repo.",
+  "raw": {
+    "name": "academy.ase/periodic-system",
+    "version": "2026.4.1",
+    "repository": null,
+    "websiteUrl": "https://ase.academy/agentic-engineering/periodic-system/",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-22T20:23:57.545065Z"
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

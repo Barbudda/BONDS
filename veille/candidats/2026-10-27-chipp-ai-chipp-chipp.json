@@ -1,0 +1,26 @@
+{
+  "id": "c1d18aef8cd496cb48a961b0d809218d440ec05f",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://chipp.ai/docs/guides/mcp/sub-mcps",
+  "title": "Chipp (ai.chipp/chipp)",
+  "author": "ai.chipp",
+  "publishedAt": "2026-10-27T01:46:46.284Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Every Chipp tool in one MCP (large). For one area at a time, use the ai.chipp/chipp-* servers.",
+  "raw": {
+    "name": "ai.chipp/chipp",
+    "version": "1.1.0",
+    "repository": null,
+    "websiteUrl": "https://chipp.ai/docs/guides/mcp/sub-mcps",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-27T01:46:46.284721Z"
+  },
+  "collecteLe": "2026-10-27T12:09:17.752Z",
+  "statut": "nouveau"
+}

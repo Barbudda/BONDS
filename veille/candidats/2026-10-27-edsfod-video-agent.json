@@ -1,0 +1,30 @@
+{
+  "id": "8e1204427c8866aa3bf9b2190fa22ce1bc7e6c34",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/edsfod/video-agent",
+  "title": "edsfod/video-agent",
+  "author": "edsfod",
+  "publishedAt": "2026-10-27T05:40:25.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "总结任何视频：提取字幕和代表画面，用 Claude Code、Codex 或模型 API 写出带时间点的总结（Windows）",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "claude-code",
+      "electron",
+      "subtitles",
+      "video-summarization",
+      "windows",
+      "yt-dlp"
+    ],
+    "language": "JavaScript",
+    "license": "AGPL-3.0",
+    "pushed_at": "2026-10-27T12:04:22Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-27T12:09:17.752Z",
+  "statut": "nouveau"
+}

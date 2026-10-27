@@ -1,0 +1,26 @@
+{
+  "id": "689c4f6fe298a784d7617eadf173505f93a7f098",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://aistlabs.ai/",
+  "title": "AISTLabs (ai.aistlabs/aistlabs)",
+  "author": "ai.aistlabs",
+  "publishedAt": "2026-10-23T15:12:36.437Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Video, image and audio generation on top AI models for agents, with an AI director built in.",
+  "raw": {
+    "name": "ai.aistlabs/aistlabs",
+    "version": "1.43.0",
+    "repository": null,
+    "websiteUrl": "https://aistlabs.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-23T15:12:36.437461Z"
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

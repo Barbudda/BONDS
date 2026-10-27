@@ -1,0 +1,36 @@
+{
+  "id": "04de7e8b30d1aaf35564536c2eb3ea8dc630a301",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/sanketkokate712/php2shell-fix",
+  "title": "sanketkokate712/php2shell-fix",
+  "author": "sanketkokate712",
+  "publishedAt": "2026-10-23T18:19:14.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Claude Code skill + scripts to find, patch and verify PHP2Shell (CVE-2026-109618, CVE-2026-109619) on any PHP server",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "claude-code",
+      "claude-plugin",
+      "claude-skill",
+      "cve-2026-109618",
+      "cve-2026-109619",
+      "devops",
+      "php",
+      "php-security",
+      "php2shell",
+      "security",
+      "sysadmin",
+      "vulnerability-scanner"
+    ],
+    "language": "PHP",
+    "license": "MIT",
+    "pushed_at": "2026-10-23T18:25:25Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

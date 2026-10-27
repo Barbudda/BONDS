@@ -1,0 +1,29 @@
+{
+  "id": "4fcfbd707fb0315dade90142d42c2c88e7445d21",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/content-mill/claude-plugin-bluesky",
+  "title": "content-mill/claude-plugin-bluesky",
+  "author": "content-mill",
+  "publishedAt": "2026-10-24T13:54:16.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Schedule and publish Bluesky posts from chat: write posts within the 300-character limit, add images or video, preview each one, and track what's scheduled. Bluesky scheduler by Content Mill.",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "bluesky",
+      "claude-code",
+      "claude-plugin",
+      "mcp",
+      "social-media-scheduler"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-10-24T14:19:31Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

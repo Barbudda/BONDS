@@ -1,0 +1,36 @@
+{
+  "id": "a51628b452e8085e503283ef89455aeeac17828e",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/rtdesignstudio/cemainou",
+  "title": "rtdesignstudio/cemainou",
+  "author": "rtdesignstudio",
+  "publishedAt": "2026-10-27T05:57:46.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "The work log your team's AI agents write. A self-hosted web app plus an MCP server: daily updates drafted from git and the session, tasks, time measured from agent sessions, project context and client access. Works with Claude Code, Cursor, Codex, Gemini CLI, Claude and ChatGPT. Free for any team.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "claude-code",
+      "cursor",
+      "filament",
+      "laravel",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "project-management",
+      "self-hosted",
+      "time-tracking",
+      "work-log"
+    ],
+    "language": "PHP",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-10-27T09:25:54Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-27T12:09:17.752Z",
+  "statut": "nouveau"
+}

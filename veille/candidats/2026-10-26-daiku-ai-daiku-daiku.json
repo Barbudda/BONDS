@@ -1,0 +1,26 @@
+{
+  "id": "3eda380ffce913fea9a178c34f4d30b581bc3052",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://daiku.ai/",
+  "title": "Daiku (ai.daiku/daiku)",
+  "author": "ai.daiku",
+  "publishedAt": "2026-10-26T07:44:25.416Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Your own browser in the cloud, logged in to your sites, shared by you and your AI.",
+  "raw": {
+    "name": "ai.daiku/daiku",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://daiku.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-26T07:44:25.41698Z"
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

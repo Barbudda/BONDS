@@ -1,0 +1,30 @@
+{
+  "id": "f29dc6848bdb5fcc80de38d5fab55c3e35bc8733",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/csepulvedai/libro-3d-interactivo",
+  "title": "csepulvedai/libro-3d-interactivo",
+  "author": "csepulvedai",
+  "publishedAt": "2026-10-27T12:02:50.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Skill para Claude Code: libros educativos interactivos en 3D tipo pop-up (Three.js), con narración en voz chilena y cursor guía. Ejemplo: Ondas y sismos, Física 1.° medio.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "claude-code",
+      "claude-skill",
+      "educacion",
+      "fisica",
+      "libro-interactivo",
+      "threejs"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-27T12:02:56Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-27T12:09:17.752Z",
+  "statut": "nouveau"
+}

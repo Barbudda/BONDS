@@ -1,0 +1,20 @@
+{
+  "id": "80bbe18949da88e3f42bf800fa7fd435f9d2b3bc",
+  "source": "atom-feeds",
+  "kind": "skill",
+  "url": "https://github.com/Leonxlnx/taste-skill/releases/tag/v2.1.5",
+  "title": "Leonxlnx/taste-skill — tasteskill v2.1.5",
+  "author": "Leonxlnx",
+  "publishedAt": "2026-10-24T23:44:17.000Z",
+  "stars": 0,
+  "score": 6,
+  "description": "Fixes from the community. Thanks to everyone who reported and sent them. Safe text in charts and split headings (#160, #169, thanks @jcastilla89 and @Pablolakotek): charts.js and the Stage.split fallback escape the text they insert, so a label or heading from user data can no longer inject markup. N",
+  "raw": {
+    "repo": "Leonxlnx/taste-skill",
+    "feed": "releases",
+    "feedUrl": "https://github.com/Leonxlnx/taste-skill/releases.atom",
+    "entryId": "tag:github.com,2008:Repository/1162099055/v2.1.5"
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

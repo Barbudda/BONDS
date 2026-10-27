@@ -1,0 +1,29 @@
+{
+  "id": "497d4ce04105846fe0051016aa99a718aefc11f9",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/asimokat/iprwise-claude-eklenti",
+  "title": "asimokat/iprwise-claude-eklenti",
+  "author": "asimokat",
+  "publishedAt": "2026-10-24T12:49:02.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "IPRwise plugin for Claude: country IP facts with official sources, international filing routes, IP attorney directory, IP office news and Nice 2027 checks.",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "claude-plugin",
+      "intellectual-property",
+      "mcp",
+      "patent",
+      "trademark"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-10-25T12:29:43Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "bddcdc992fffbf3fa955652c642961317814970c",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/archie-ib-dev/local-grounding-mcp",
+  "title": "archie-ib-dev/local-grounding-mcp",
+  "author": "archie-ib-dev",
+  "publishedAt": "2026-10-27T07:18:17.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Privacy-first visual grounding fallback with local inference and DOM-visual hybrid routing for MCP browser agents.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "apple-silicon",
+      "browser-agent",
+      "browser-agents",
+      "chrome-agent",
+      "computer-use",
+      "computer-use-agent",
+      "computer-use-agents",
+      "local-inference",
+      "mcp",
+      "mcp-server",
+      "mcp-tools",
+      "privacy",
+      "pytorch",
+      "visual-grounding"
+    ],
+    "language": "Python",
+    "license": "AGPL-3.0",
+    "pushed_at": "2026-10-27T09:43:18Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-27T12:09:17.752Z",
+  "statut": "nouveau"
+}

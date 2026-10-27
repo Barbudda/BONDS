@@ -1,0 +1,37 @@
+{
+  "id": "ea44b696b0d41c32f1a76d8f5dfc73cc306fafa8",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/egrm07/varyz-claude-plugin",
+  "title": "egrm07/varyz-claude-plugin",
+  "author": "egrm07",
+  "publishedAt": "2026-10-23T23:43:38.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Varyz plugin for Claude: bring your saved preferences and approved project history into Claude.",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "agent-memory",
+      "ai-agents",
+      "ai-memory",
+      "claude",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-marketplace",
+      "claude-plugin",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "remote-mcp",
+      "user-preferences"
+    ],
+    "language": null,
+    "license": "AGPL-3.0",
+    "pushed_at": "2026-10-23T23:43:44Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

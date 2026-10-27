@@ -1,0 +1,34 @@
+{
+  "id": "db5bb8f9605d290cbc050f2a7aa9a7057cfc2e2d",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/umbrasec-labs/umbra-blue",
+  "title": "umbrasec-labs/umbra-blue",
+  "author": "umbrasec-labs",
+  "publishedAt": "2026-10-23T07:53:03.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "77 defensive security skills for Claude Code: drop-in SKILL.md files for detection engineering, incident response, threat hunting and hardening",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "ai-agents",
+      "blue-team",
+      "claude-code",
+      "claude-skills",
+      "defensive-security",
+      "detection-engineering",
+      "incident-response",
+      "security-automation",
+      "sigma-rules",
+      "threat-hunting"
+    ],
+    "language": "Python",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-10-26T06:04:04Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

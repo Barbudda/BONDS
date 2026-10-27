@@ -1,0 +1,30 @@
+{
+  "id": "e4ac2549867df51ac07b0f0ffc6e1f8ad5f16cae",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/ilkcankose/deburr",
+  "title": "ilkcankose/deburr",
+  "author": "ilkcankose",
+  "publishedAt": "2026-10-27T07:01:20.000Z",
+  "stars": 1,
+  "score": 5,
+  "description": "Take the rough edges off AI-built interfaces. An agent skill for smooth, considered UI that works with your brand, not over it.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "accessibility",
+      "agent-skills",
+      "claude-code",
+      "design-engineering",
+      "motion",
+      "ui-design"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-27T10:52:08Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-27T12:09:17.752Z",
+  "statut": "nouveau"
+}

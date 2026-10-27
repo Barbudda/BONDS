@@ -1,0 +1,26 @@
+{
+  "id": "acb46dca48a13f940d9e35039c01ce44b7c88023",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://appgoat.ai/",
+  "title": "AppGoat (ai.appgoat/mcp)",
+  "author": "ai.appgoat",
+  "publishedAt": "2026-10-23T17:34:02.044Z",
+  "stars": 0,
+  "score": 2,
+  "description": "App Store and Google Play data: apps, reviews, keywords, charts, competitors, ASO playbooks.",
+  "raw": {
+    "name": "ai.appgoat/mcp",
+    "version": "0.2.0",
+    "repository": null,
+    "websiteUrl": "https://appgoat.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-23T17:34:02.044944Z"
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

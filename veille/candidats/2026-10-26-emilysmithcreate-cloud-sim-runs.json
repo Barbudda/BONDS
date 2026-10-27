@@ -1,0 +1,37 @@
+{
+  "id": "7dfd6e928a7edeeb1f5418386d84db26a1ffd956",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/EmilySmithCreate/cloud-sim-runs",
+  "title": "EmilySmithCreate/cloud-sim-runs",
+  "author": "EmilySmithCreate",
+  "publishedAt": "2026-10-23T18:33:29.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "An AI agent skill for running batches of simulations on rented AWS cloud CPUs. Push a queue file to GitHub, and Actions submits one AWS Batch (Fargate) job per run. Push small files to check status, fetch results or cancel. Includes Terraform, workflows, cost limits and a physics demo checked against an exact answer. No AWS keys on your laptop",
+  "raw": {
+    "topic": "claude-code-skills",
+    "topics": [
+      "agent-skills",
+      "aws-batch",
+      "aws-batch-setup",
+      "claude-code",
+      "claude-code-skill",
+      "claude-code-skills",
+      "computational-physics",
+      "fargate",
+      "github-actions",
+      "ising-model",
+      "monte-carlo",
+      "simulation",
+      "terraform"
+    ],
+    "language": "HCL",
+    "license": "MIT",
+    "pushed_at": "2026-10-23T20:50:36Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

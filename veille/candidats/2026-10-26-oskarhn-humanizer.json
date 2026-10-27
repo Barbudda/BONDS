@@ -1,0 +1,29 @@
+{
+  "id": "095211f3418f10ecfe08d9c8c277e835673124a5",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Oskarhn/humanizer",
+  "title": "Oskarhn/humanizer",
+  "author": "Oskarhn",
+  "publishedAt": "2026-10-26T07:16:14.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "A prose-editing skill for Codex and Claude Code that preserves facts, uncertainty, citations, and author voice.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "codex",
+      "humanizer",
+      "writing"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-26T07:23:46Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

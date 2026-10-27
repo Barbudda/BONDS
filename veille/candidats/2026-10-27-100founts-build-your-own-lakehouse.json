@@ -1,0 +1,36 @@
+{
+  "id": "55607f2e5d6a9a82592bf61de24e176aa022743d",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/100FOUNTS/build-your-own-lakehouse",
+  "title": "100FOUNTS/build-your-own-lakehouse",
+  "author": "100FOUNTS",
+  "publishedAt": "2026-10-27T10:56:28.000Z",
+  "stars": 1,
+  "score": 1,
+  "description": "Learn data engineering by building a lakehouse from dirty raw files: bronze, silver, gold, a model, orchestration and an API (Parquet, DuckDB, dbt, scikit-learn, Dagster, FastAPI). Step-by-step guide, automatic checks, optional Claude Code mentor mode.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "claude-code",
+      "dagster",
+      "data-engineering",
+      "dbt",
+      "duckdb",
+      "fastapi",
+      "lakehouse",
+      "learn-by-doing",
+      "medallion-architecture",
+      "parquet",
+      "predictive-maintenance",
+      "scikit-learn"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-27T11:44:01Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-27T12:09:17.752Z",
+  "statut": "nouveau"
+}

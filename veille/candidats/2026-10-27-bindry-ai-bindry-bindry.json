@@ -1,0 +1,26 @@
+{
+  "id": "9a007998f79d95ebc1bbb5c3789925e13b8165d8",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://bindry.ai/plugins/mcp",
+  "title": "Bindry (ai.bindry/bindry)",
+  "author": "ai.bindry",
+  "publishedAt": "2026-10-26T18:47:25.112Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Versioned skills and Binders for AI assistants. Requires a Bindry account and workspace API key.",
+  "raw": {
+    "name": "ai.bindry/bindry",
+    "version": "0.3.0",
+    "repository": null,
+    "websiteUrl": "https://bindry.ai/plugins/mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-26T18:47:25.112117Z"
+  },
+  "collecteLe": "2026-10-27T12:09:17.752Z",
+  "statut": "nouveau"
+}

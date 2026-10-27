@@ -1,0 +1,30 @@
+{
+  "id": "e7c453fd5c84b470b0f59fb857623374e22c8724",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/Ravi-prabakaran/BukuStudio",
+  "title": "Ravi-prabakaran/BukuStudio",
+  "author": "Ravi-prabakaran",
+  "publishedAt": "2026-10-24T21:38:26.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Turn a story and a child's drawings into a publish-ready Amazon KDP book. A Claude Code plugin; no API keys needed.",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "childrens-books",
+      "claude-code",
+      "claude-plugin",
+      "kdp",
+      "picture-book",
+      "self-publishing"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-24T21:38:46Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

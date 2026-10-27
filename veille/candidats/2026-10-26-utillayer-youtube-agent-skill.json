@@ -1,0 +1,37 @@
+{
+  "id": "2d99c817cf934f9da5ebcf6d3969a5fc56c75c5a",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/utillayer/youtube-agent-skill",
+  "title": "utillayer/youtube-agent-skill",
+  "author": "utillayer",
+  "publishedAt": "2026-10-24T11:03:07.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Check a YouTube video before you upload it: score the hook, test the title against the thumbnail, cut dead air from the transcript, find where viewers drop off, and pull Shorts from long videos. Works in Claude Code, Codex and claude.ai.",
+  "raw": {
+    "topic": "claude-code-skills",
+    "topics": [
+      "agent-skills",
+      "claude",
+      "claude-code-plugin",
+      "claude-code-skills",
+      "claude-skills",
+      "content-creation",
+      "copywriting",
+      "creator-tools",
+      "thumnail",
+      "video-editing",
+      "youtube",
+      "youtube-seo",
+      "youtube-shorts"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-24T11:22:19Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

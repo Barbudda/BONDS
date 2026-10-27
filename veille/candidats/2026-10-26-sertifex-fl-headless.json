@@ -1,0 +1,36 @@
+{
+  "id": "fba6621e2a135d623fbaecb3ce4ed122cbc725c9",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/sertifex/fl-headless",
+  "title": "sertifex/fl-headless",
+  "author": "sertifex",
+  "publishedAt": "2026-10-26T02:28:19.000Z",
+  "stars": 1,
+  "score": 2,
+  "description": "Free MCP server that lets Claude work with FL Studio: read and edit projects, compose, mix, render and explain what it did - an ease-of-use tool for every music lover. Windows. Beta.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "accessibility",
+      "claude",
+      "claude-desktop",
+      "daw",
+      "fl-studio",
+      "mcp",
+      "mcp-server",
+      "midi",
+      "model-context-protocol",
+      "music-production",
+      "python",
+      "windows"
+    ],
+    "language": "Python",
+    "license": "GPL-3.0",
+    "pushed_at": "2026-10-26T06:58:27Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "16de289d410d8b7ee0a0ec00a27289c9956365f7",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/redirhan/b2b-eposta",
+  "title": "redirhan/b2b-eposta",
+  "author": "redirhan",
+  "publishedAt": "2026-10-27T07:22:50.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Claude Code skill: İYS ve KVKK'ya uygun, kişiselleştirilmiş B2B tanıtım e-postası + takip + uyum kontrol listesi (Türkiye, bilgilendirme amaçlı, ücretsiz, MIT)",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "claude-skills",
+      "cold-email",
+      "turkish"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-27T07:45:38Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-27T12:09:17.752Z",
+  "statut": "nouveau"
+}

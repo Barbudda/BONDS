@@ -1,0 +1,31 @@
+{
+  "id": "0ec42939fa3d34cc8c3ba8b1bfc5491948f26bdd",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/scrapall/scrapall-agent-skills",
+  "title": "scrapall/scrapall-agent-skills",
+  "author": "scrapall",
+  "publishedAt": "2026-10-27T06:47:45.000Z",
+  "stars": 1,
+  "score": 5,
+  "description": "Scrapall agent skills: public social data from TikTok, Instagram, YouTube, Facebook, Reddit, X and more for Claude Code, Cursor, Codex and Hermes. Star = +20 free credits.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "ai-agents",
+      "claude-skills",
+      "instagram-api",
+      "mcp",
+      "scraping",
+      "social-media",
+      "tiktok-api"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-10-27T07:27:19Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-27T12:09:17.752Z",
+  "statut": "nouveau"
+}

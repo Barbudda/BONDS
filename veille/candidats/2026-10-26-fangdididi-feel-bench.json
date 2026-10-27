@@ -1,0 +1,30 @@
+{
+  "id": "d42125822dfc073d61e873880618460d10f154e1",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/fangdididi/feel-bench",
+  "title": "fangdididi/feel-bench",
+  "author": "fangdididi",
+  "publishedAt": "2026-10-23T21:18:10.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent skill: tune game feel with numbers - feel spec in tiles/seconds, fixed-tick jump sim, level reach check, latency from slow-mo video, blind A/B sign test. EN + 中文",
+  "raw": {
+    "topic": "claude-code-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code-skills",
+      "game-development",
+      "game-feel",
+      "platformer",
+      "playtesting"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-23T21:18:15Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "f4039e948fa70075555a0b087e6bf6b25e518be4",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/umutyesildal/berlin-job-search",
+  "title": "umutyesildal/berlin-job-search",
+  "author": "umutyesildal",
+  "publishedAt": "2026-10-23T21:09:10.000Z",
+  "stars": 7,
+  "score": 4,
+  "description": "AI job-search coach for Berlin and the rest of Germany: find jobs, check German/visa/salary requirements, write a Lebenslauf or CV, practise interviews, track applications. Works in Claude Code, Codex, Cursor, Gemini CLI, OpenCode and ChatGPT.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agent",
+      "berlin",
+      "bewerbung",
+      "blue-card",
+      "career",
+      "chatgpt",
+      "claude-code",
+      "codex",
+      "cv",
+      "gemini-cli",
+      "germany",
+      "job-search",
+      "lebenslauf",
+      "mcp",
+      "opencode"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-26T06:50:26Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

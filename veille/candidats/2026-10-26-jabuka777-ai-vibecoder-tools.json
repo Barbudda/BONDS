@@ -1,0 +1,38 @@
+{
+  "id": "c5fd65963bbb79f741b885cd0b2a50a3a748a577",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/jabuka777/ai-vibecoder-tools",
+  "title": "jabuka777/ai-vibecoder-tools",
+  "author": "jabuka777",
+  "publishedAt": "2026-10-25T13:03:48.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Рабочие инструменты, собранные вайбкодингом с ИИ-агентами (Claude Code). Zoom Meeting Agent: ИИ-агент в Zoom — локальная расшифровка whisper, ответы в чате, выжимка встречи.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "ai-agents",
+      "ai-tools",
+      "claude-code",
+      "faster-whisper",
+      "llm",
+      "meeting-assistant",
+      "meeting-bot",
+      "meeting-summary",
+      "playwright",
+      "transcription",
+      "vibecoding",
+      "whisper",
+      "zoom",
+      "zoom-bot"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-26T07:51:20Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

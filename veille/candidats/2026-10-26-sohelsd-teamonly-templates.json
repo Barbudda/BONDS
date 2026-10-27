@@ -1,0 +1,36 @@
+{
+  "id": "3330665260924febb9f68c37ec22a5002c3a307f",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/sohelsd/teamonly-templates",
+  "title": "sohelsd/teamonly-templates",
+  "author": "sohelsd",
+  "publishedAt": "2026-10-26T00:55:03.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Internal tool templates for Claude Code and Cursor, deployed behind your company login with TeamOnly",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agents-md",
+      "ai-coding",
+      "claude-code",
+      "claude-skills",
+      "cloudflare-workers",
+      "company-login",
+      "cursor",
+      "hono",
+      "internal-tools",
+      "react",
+      "templates",
+      "vibe-coding"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-26T04:55:26Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

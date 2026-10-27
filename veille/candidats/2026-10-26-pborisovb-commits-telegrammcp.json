@@ -1,0 +1,31 @@
+{
+  "id": "a86993d2537706422defbccdebd8db375af6ce8f",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/pborisovb-commits/TelegramMCP",
+  "title": "pborisovb-commits/TelegramMCP",
+  "author": "pborisovb-commits",
+  "publishedAt": "2026-10-24T19:18:41.000Z",
+  "stars": 1,
+  "score": 2,
+  "description": "Telegram MCP server via official TDLib: QR login, chats, folders and messages. Local Docker setup.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-assistant",
+      "docker",
+      "mcp",
+      "mcp-server",
+      "python",
+      "tdlib",
+      "telegram"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-26T07:15:49Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

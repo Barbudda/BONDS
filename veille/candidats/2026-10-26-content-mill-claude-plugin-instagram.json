@@ -1,0 +1,29 @@
+{
+  "id": "de79e4cf171b642b45f268a8bb5b22bd792e5f2c",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/content-mill/claude-plugin-instagram",
+  "title": "content-mill/claude-plugin-instagram",
+  "author": "content-mill",
+  "publishedAt": "2026-10-24T13:54:33.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Schedule and publish Instagram posts from chat: write captions, upload photos and carousels, preview each post, and track what's scheduled or published. Instagram scheduler by Content Mill.",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "claude-code",
+      "claude-plugin",
+      "instagram",
+      "mcp",
+      "social-media-scheduler"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-10-24T14:19:36Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

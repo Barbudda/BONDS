@@ -1,0 +1,30 @@
+{
+  "id": "cabbd8cda2fa378e1f668420ede329eba63efe0c",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/scalation-ai/oneshot",
+  "title": "scalation-ai/oneshot",
+  "author": "scalation-ai",
+  "publishedAt": "2026-10-27T07:27:56.000Z",
+  "stars": 1,
+  "score": 5,
+  "description": "Product films from your product's real screens, rendered from code. An agent skill for Claude Code and other agents.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "claude-skills",
+      "motion-graphics",
+      "product-video",
+      "video"
+    ],
+    "language": "JavaScript",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-10-27T11:03:21Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-27T12:09:17.752Z",
+  "statut": "nouveau"
+}

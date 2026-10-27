@@ -1,0 +1,21 @@
+{
+  "id": "1b9dd360d4aff2b95a0553763fea5b3ee6e6146c",
+  "source": "hn",
+  "kind": "inconnu",
+  "url": "https://news.ycombinator.com/item?id=50249397",
+  "title": "Tell HN: Claude Code now detects bugs in its own code",
+  "author": "jmathai",
+  "publishedAt": "2026-10-26T19:13:56.000Z",
+  "stars": 3,
+  "score": 2,
+  "description": "Claude Code now detects bugs in itself and offers to submit them to Anthropic. This did not cause the session to crash - so it's different than crash reports. It detected behavior that may not have been intended. This is a product in itself...the ability to identify behavioral anomalies that might b",
+  "raw": {
+    "objectID": "50249397",
+    "hnUrl": "https://news.ycombinator.com/item?id=50249397",
+    "points": 3,
+    "num_comments": 1,
+    "query": "claude skill"
+  },
+  "collecteLe": "2026-10-27T12:09:17.752Z",
+  "statut": "nouveau"
+}

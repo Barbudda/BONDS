@@ -1,0 +1,28 @@
+{
+  "id": "547679f2bf82a931278acba70bd7fe0bfd557b5e",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/lidaye910416/prompt-polish",
+  "title": "lidaye910416/prompt-polish",
+  "author": "lidaye910416",
+  "publishedAt": "2026-10-25T13:42:37.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "把选定的提示词改写成可直接执行的产物：goal 模式出完成条件串，flow 模式出 Workflow 任务规格",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "claude-code",
+      "claude-plugin",
+      "claude-skills",
+      "prompt-engineering"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-25T13:46:38Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

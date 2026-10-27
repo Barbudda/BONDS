@@ -1,0 +1,26 @@
+{
+  "id": "a167510c6971a4cae00f8bc35b7675923ae51ad2",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://registry.modelcontextprotocol.io/v0/servers/ai.eventgen%2Feventgen",
+  "title": "EventGen (ai.eventgen/eventgen)",
+  "author": "ai.eventgen",
+  "publishedAt": "2026-10-23T09:45:44.072Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Manage permitted EventGen events through account OAuth and reviewed actions.",
+  "raw": {
+    "name": "ai.eventgen/eventgen",
+    "version": "0.1.0",
+    "repository": null,
+    "websiteUrl": null,
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-23T09:45:44.072435Z"
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

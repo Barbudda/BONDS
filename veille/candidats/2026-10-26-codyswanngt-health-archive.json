@@ -1,0 +1,29 @@
+{
+  "id": "704104b9607b88f80db7703e90b996e1f1b6bcf6",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/CodySwannGT/health-archive",
+  "title": "CodySwannGT/health-archive",
+  "author": "CodySwannGT",
+  "publishedAt": "2026-10-24T15:19:33.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Source-backed personal health archive for AI assistants: database of record, queryable ontology, multi-user OAuth MCP connector, skills and plugins",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "claude-plugin",
+      "fhir",
+      "health",
+      "mcp",
+      "postgresql"
+    ],
+    "language": "Python",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-10-25T15:56:30Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

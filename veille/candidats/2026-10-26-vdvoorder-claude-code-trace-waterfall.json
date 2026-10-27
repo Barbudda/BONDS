@@ -1,0 +1,31 @@
+{
+  "id": "4397017dcaaea01be2279735347b6e4f175331f7",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/vdvoorder/claude-code-trace-waterfall",
+  "title": "vdvoorder/claude-code-trace-waterfall",
+  "author": "vdvoorder",
+  "publishedAt": "2026-10-26T07:47:29.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "A Claude Code mod that draws each turn as a live waterfall in a side pane: model calls, tool calls and subagents on one time axis, with duration and estimated cost",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "claude-code",
+      "claude-code-plugin",
+      "cost",
+      "pane",
+      "timeline",
+      "trace",
+      "waterfall"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-26T07:47:35Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

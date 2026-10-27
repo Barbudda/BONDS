@@ -1,0 +1,39 @@
+{
+  "id": "924f7fdfde831f82a9af1d3b6416a4ba8b12001e",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/anon5376/fine-design",
+  "title": "anon5376/fine-design",
+  "author": "anon5376",
+  "publishedAt": "2026-10-24T13:09:50.000Z",
+  "stars": 6,
+  "score": 6,
+  "description": "React design system on Base UI, Tailwind v4 and Motion, shipped as a shadcn registry: 42 components, 7 blocks, three themes, and a Claude Code plugin. MIT.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "accessibility",
+      "agent-skills",
+      "base-ui",
+      "claude-code-plugin",
+      "design-system",
+      "mcp",
+      "motion",
+      "nextjs",
+      "react",
+      "shadcn",
+      "shadcn-registry",
+      "shadcn-ui",
+      "tailwind-v4",
+      "tailwindcss",
+      "ui-components"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-26T07:08:56Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "88881336588fb629746eb99309e6c6f8270f2e7f",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/awesome-proof-of-effect/proof-of-effect",
+  "title": "awesome-proof-of-effect/proof-of-effect",
+  "author": "awesome-proof-of-effect",
+  "publishedAt": "2026-10-27T09:01:57.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Agent skill that proves config, CLI-flag and env-var changes actually take effect",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ci",
+      "claude-code",
+      "configuration",
+      "developer-tools"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-27T09:10:13Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-27T12:09:17.752Z",
+  "statut": "nouveau"
+}

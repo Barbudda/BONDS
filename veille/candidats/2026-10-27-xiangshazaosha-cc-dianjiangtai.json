@@ -1,0 +1,29 @@
+{
+  "id": "401dc973e77ae7076e0bbae83bcaaa180e647570",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/xiangshazaosha/cc-dianjiangtai",
+  "title": "xiangshazaosha/cc-dianjiangtai",
+  "author": "xiangshazaosha",
+  "publishedAt": "2026-10-27T07:19:16.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Claude Code 原生子 Agent 轻量编排：Opus 主控拆单，Sonnet 单个/并行实现，一个全新 Sonnet 统一审核与测试。纯 Markdown，无跨端 MCP 或常驻服务。",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "0bsd",
+      "agent-orchestration",
+      "agent-skills",
+      "claude-code",
+      "subagents"
+    ],
+    "language": null,
+    "license": "0BSD",
+    "pushed_at": "2026-10-27T11:51:54Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-27T12:09:17.752Z",
+  "statut": "nouveau"
+}

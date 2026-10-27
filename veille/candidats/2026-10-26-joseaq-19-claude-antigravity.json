@@ -1,0 +1,33 @@
+{
+  "id": "aaea1a2d96134cb4649e625c11a431aecb81af7f",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/JoseAQ-19/claude-antigravity",
+  "title": "JoseAQ-19/claude-antigravity",
+  "author": "JoseAQ-19",
+  "publishedAt": "2026-10-24T21:39:15.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Bidirectional live bridge & multimodal plugin between Claude Code and Google Antigravity 2.0: session teleport (/agy:transfer & /agy:pull), video/audio eyes (/agy:media), isolated worktree races, plan critique, quota HUD & memory sync.",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "antigravity",
+      "claude-code",
+      "claude-plugin",
+      "developer-tools",
+      "gemini",
+      "git-worktree",
+      "multimodal"
+    ],
+    "language": "JavaScript",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-10-25T11:10:59Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

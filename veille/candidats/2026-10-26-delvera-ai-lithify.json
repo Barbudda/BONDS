@@ -1,0 +1,32 @@
+{
+  "id": "ef6137734f39edd4fd64267d8cd192d84c09681f",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/delvera-ai/lithify",
+  "title": "delvera-ai/lithify",
+  "author": "delvera-ai",
+  "publishedAt": "2026-10-23T08:52:33.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Self-hardening agent harnesses: Harness²-style Propose→Probe→Compose with dynamic k for Claude Code, Codex and Antigravity",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "agents",
+      "antigravity",
+      "claude-code",
+      "codex",
+      "developer-tools",
+      "harness",
+      "self-improvement"
+    ],
+    "language": "Python",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-10-26T07:23:31Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

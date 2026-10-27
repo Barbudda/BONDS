@@ -1,0 +1,26 @@
+{
+  "id": "63498c402cefa590c22d0261581e4dad62bb8303",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://dripmetrics.ai/",
+  "title": "DripMetrics (ai.dripmetrics/mcp)",
+  "author": "ai.dripmetrics",
+  "publishedAt": "2026-10-24T01:46:47.950Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Institutional-grade market microstructure, a cent at a time. x402: Base USDC or Robinhood USDG.",
+  "raw": {
+    "name": "ai.dripmetrics/mcp",
+    "version": "1.0.2",
+    "repository": null,
+    "websiteUrl": "https://dripmetrics.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-24T01:46:47.950973Z"
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

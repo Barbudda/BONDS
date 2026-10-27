@@ -1,0 +1,33 @@
+{
+  "id": "b59f4e94f176e911f68719050fb950ebf8a2269d",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/atlantisgq/aliyun-bailian-balance-codex",
+  "title": "atlantisgq/aliyun-bailian-balance-codex",
+  "author": "atlantisgq",
+  "publishedAt": "2026-10-27T05:13:59.000Z",
+  "stars": 0,
+  "score": 1,
+  "description": "Codex 插件：在左侧常驻面板查看阿里云账户余额与现金代金券（BSS OpenAPI 只读）",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "aliyun",
+      "aliyun-bailian",
+      "bailian",
+      "codex",
+      "codex-plugin",
+      "dpapi",
+      "mcp",
+      "mcp-server",
+      "windows"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-27T05:24:01Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-27T12:09:17.752Z",
+  "statut": "nouveau"
+}

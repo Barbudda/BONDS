@@ -1,0 +1,36 @@
+{
+  "id": "4a74c99ed58c24a9463b141c9e3b937c34d44ca8",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/gabrielmlow21/dub-agent",
+  "title": "gabrielmlow21/dub-agent",
+  "author": "gabrielmlow21",
+  "publishedAt": "2026-10-27T02:17:07.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Dub a voice-over into another language with an AI agent: TTS timed to the original speaker, one profile per client",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "bahasa-melayu",
+      "claude-code",
+      "dubbing",
+      "elevenlabs",
+      "localization",
+      "malay",
+      "python",
+      "speech-alignment",
+      "text-to-speech",
+      "whisper"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-27T09:00:03Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-27T12:09:17.752Z",
+  "statut": "nouveau"
+}

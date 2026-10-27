@@ -1,0 +1,34 @@
+{
+  "id": "ca9424aeecc396fbd943cce1d881b9c661b0e3a0",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/nubison/amaranth10-mcp",
+  "title": "nubison/amaranth10-mcp",
+  "author": "nubison",
+  "publishedAt": "2026-10-27T01:16:15.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Claude에서 더존 아마란스10의 메일·일정·전자결재를 조회하고 회의실을 예약하는 MCP 서버",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "amaranth10",
+      "claude",
+      "claude-code",
+      "claude-desktop",
+      "douzone",
+      "groupware",
+      "mcp",
+      "mcp-server",
+      "mcpb",
+      "model-context-protocol"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-27T07:23:37Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-27T12:09:17.752Z",
+  "statut": "nouveau"
+}

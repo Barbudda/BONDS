@@ -1,0 +1,29 @@
+{
+  "id": "add4bc9dca119113ab35f46c96177a989e1319cc",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/AppleBoiy/claim-conflict-finder",
+  "title": "AppleBoiy/claim-conflict-finder",
+  "author": "AppleBoiy",
+  "publishedAt": "2026-10-27T11:57:23.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Agent skill: extract claims from research papers and show where and why they disagree, with an evidence matrix and RDF graph.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "literature-review",
+      "research-tools",
+      "skill-md"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-27T11:57:29Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-27T12:09:17.752Z",
+  "statut": "nouveau"
+}

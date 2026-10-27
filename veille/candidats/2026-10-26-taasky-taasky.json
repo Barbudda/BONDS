@@ -1,0 +1,32 @@
+{
+  "id": "be8e059b01f83706de2677233b3103cbf37bfd32",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/taasky/taasky",
+  "title": "taasky/taasky",
+  "author": "taasky",
+  "publishedAt": "2026-10-25T09:56:45.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Taasky on your own machine: your agent sessions check what they agree on, you confirm. npx @taasky/taasky local",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "claude-code",
+      "codex",
+      "coding-agents",
+      "human-in-the-loop",
+      "local-first",
+      "mcp",
+      "mcp-server"
+    ],
+    "language": "TypeScript",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-10-26T07:56:49Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

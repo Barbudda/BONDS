@@ -1,0 +1,28 @@
+{
+  "id": "b7795e192c39bef25572b3921889154acd6dfb76",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/johnarndt/john-lab",
+  "title": "johnarndt/john-lab",
+  "author": "johnarndt",
+  "publishedAt": "2026-10-25T20:16:31.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "John Arndt's Claude skills for building and shipping: feature audit, lane orchestration, safe cutover, CVE triage, store submissions, release receipts, writers' room and more.",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "claude",
+      "claude-code",
+      "claude-plugin",
+      "claude-skills"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-25T20:54:30Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

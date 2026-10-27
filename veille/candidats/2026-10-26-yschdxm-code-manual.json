@@ -1,0 +1,32 @@
+{
+  "id": "45739ba8b63ea30f09094becfff4f6a4ce3b6cdf",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/yschdxm/code-manual",
+  "title": "yschdxm/code-manual",
+  "author": "yschdxm",
+  "publishedAt": "2026-10-25T10:03:34.000Z",
+  "stars": 1,
+  "score": 2,
+  "description": "从源码注释生成自更新的单文件 HTML 代码手册",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "ai-agents",
+      "claude-code",
+      "claude-skills",
+      "code-documentation",
+      "documentation",
+      "llm",
+      "python",
+      "single-file-html"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-26T04:49:24Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

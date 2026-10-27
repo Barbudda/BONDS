@@ -1,0 +1,29 @@
+{
+  "id": "2d52ffdb2093439f35e8394562744b73375ae232",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/sepehr071/iran-gold-mcp",
+  "title": "sepehr071/iran-gold-mcp",
+  "author": "sepehr071",
+  "publishedAt": "2026-10-27T07:58:06.000Z",
+  "stars": 5,
+  "score": 3,
+  "description": "Unofficial read-only live 18k gold prices on Iranian sites: Milli.gold, Wallgold, Melligold, Daric.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "gold",
+      "iran",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-27T10:42:58Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-27T12:09:17.752Z",
+  "statut": "nouveau"
+}

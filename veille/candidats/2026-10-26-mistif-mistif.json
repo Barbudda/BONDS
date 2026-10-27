@@ -1,0 +1,31 @@
+{
+  "id": "795c2fb4240010692a748cca6aef720c6a4b1ab8",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/mistif/mistif",
+  "title": "mistif/mistif",
+  "author": "mistif",
+  "publishedAt": "2026-10-25T09:33:58.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Workflow skills, commands and cost/effort mods for Claude Code: interview, build, test, review, ship, design, decide.",
+  "raw": {
+    "topic": "claude-code-skills",
+    "topics": [
+      "agent-skills",
+      "ai-coding",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-code-skill",
+      "claude-code-skills",
+      "developer-tools"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-25T21:28:33Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

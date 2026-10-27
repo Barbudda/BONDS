@@ -1,0 +1,29 @@
+{
+  "id": "ff4afc9db1e4aee4583d354abf92c39bf21d74be",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/RegretSSS/compactme",
+  "title": "RegretSSS/compactme",
+  "author": "RegretSSS",
+  "publishedAt": "2026-10-27T08:43:28.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Let the model compact itself — and wake itself back up. Claude Code plugin: model-initiated /compact + wakeup-word injection (tmux, hooks + transcript dual-channel)",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "claude-code",
+      "claude-plugin",
+      "context-management",
+      "mcp",
+      "tmux"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-27T08:49:26Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-27T12:09:17.752Z",
+  "statut": "nouveau"
+}

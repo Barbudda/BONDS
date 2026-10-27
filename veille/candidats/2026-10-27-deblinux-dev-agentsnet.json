@@ -1,0 +1,35 @@
+{
+  "id": "9fe7af20ca8c31d9d3b2cf938a6b2873a6386ef4",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/deblinux-dev/AgentsNET",
+  "title": "deblinux-dev/AgentsNET",
+  "author": "deblinux-dev",
+  "publishedAt": "2026-10-27T07:31:13.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "AgentsNET — сервер-посредник для координации работы ИИ-агентов и распределения задач между ними. По модели взаимодействия это напоминает MCP, но реализовано через обычный сетевой интерфейс HTTP.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agent",
+      "ai-agents",
+      "ai-coding",
+      "ai-tools",
+      "mcp",
+      "mcp-client",
+      "mcp-server",
+      "task-management",
+      "task-manager",
+      "tasks",
+      "vibe-coding"
+    ],
+    "language": "Python",
+    "license": null,
+    "pushed_at": "2026-10-27T07:41:14Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-27T12:09:17.752Z",
+  "statut": "nouveau"
+}

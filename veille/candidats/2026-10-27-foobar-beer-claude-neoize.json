@@ -1,0 +1,29 @@
+{
+  "id": "04b62c329bf317b5b9cd5a641c34dd103bb85869",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/foobar-beer/claude-neoize",
+  "title": "foobar-beer/claude-neoize",
+  "author": "foobar-beer",
+  "publishedAt": "2026-10-27T08:56:20.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Turn a codebase and its hard-won knowledge into a local Neo4j graph Claude Code queries by relevance. A plugin.",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "claude-code",
+      "claude-plugin",
+      "knowledge-graph",
+      "mcp",
+      "neo4j"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-27T11:36:43Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-27T12:09:17.752Z",
+  "statut": "nouveau"
+}

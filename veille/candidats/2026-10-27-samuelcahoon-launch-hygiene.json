@@ -1,0 +1,32 @@
+{
+  "id": "faaf5cc4d568667ee7ef24975d492bd49a5c8eae",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/samuelcahoon/launch-hygiene",
+  "title": "samuelcahoon/launch-hygiene",
+  "author": "samuelcahoon",
+  "publishedAt": "2026-10-27T03:49:38.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "A Claude skill that checks your launch messaging everywhere it lives and tells you if it's safe to ship. For solo PMMs on Claude and Notion.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "claude",
+      "claude-skills",
+      "go-to-market",
+      "launch",
+      "messaging",
+      "notion",
+      "product-marketing"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-27T05:19:31Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-27T12:09:17.752Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "026d2df609a099f752ddeca5b10d1dd57a9fdb23",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/deepanshujangra/be-more-ambitious",
+  "title": "deepanshujangra/be-more-ambitious",
+  "author": "deepanshujangra",
+  "publishedAt": "2026-10-27T07:35:08.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "A Claude skill that turns the request you typed into the one you meant: it stretches it along Altitude, Depth and Range (from Felix Rieseberg's essay), sets a hard target, and names an outside check.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agent",
+      "claude",
+      "claude-code",
+      "claude-code-skills",
+      "claude-skills",
+      "prompt-engineering"
+    ],
+    "language": "Shell",
+    "license": "MIT",
+    "pushed_at": "2026-10-27T07:42:17Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-27T12:09:17.752Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "714b3e55e204359036f3c502d8c91538a67f3840",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/bydradev/gh-agent-kit",
+  "title": "bydradev/gh-agent-kit",
+  "author": "bydradev",
+  "publishedAt": "2026-10-27T05:09:08.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "GitHub Issues as the backlog for coding agents: Triage, pull request review and security scan, installed as plain files you review.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "code-review",
+      "github-actions",
+      "issue-triage",
+      "mcp-server",
+      "security-scanning"
+    ],
+    "language": "JavaScript",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-10-27T09:56:02Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-27T12:09:17.752Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "b3eef44a2c940d317acdc4501ddc368dfe40e2d0",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/otisbase/otis-claude-plugin",
+  "title": "otisbase/otis-claude-plugin",
+  "author": "otisbase",
+  "publishedAt": "2026-10-25T15:26:20.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Otis plugin for Claude, Cowork and Claude Code: the Otisbase MCP connection and billing skills",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "billing",
+      "claude-code",
+      "claude-plugin",
+      "invoicing",
+      "mcp",
+      "mcp-server"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-10-25T15:26:26Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

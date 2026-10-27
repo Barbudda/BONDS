@@ -1,0 +1,34 @@
+{
+  "id": "336cb7c710e9bea94eea1ecbecaf89a0ec2dc490",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/lokeshdaiya/cloud-pricing-calculator",
+  "title": "lokeshdaiya/cloud-pricing-calculator",
+  "author": "lokeshdaiya",
+  "publishedAt": "2026-10-26T05:29:09.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Claude skill that builds estimates on the official Azure and AWS pricing calculators: share links, exports and per-service costs from a JSON spec.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "aws",
+      "azure",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-skills",
+      "cloud-cost",
+      "finops",
+      "playwright",
+      "pricing-calculator"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-26T05:53:28Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "d753db892326aad1dc20a069312465854ccb29a6",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/zhouchunyuan-cn/dailyhot-mcp",
+  "title": "zhouchunyuan-cn/dailyhot-mcp",
+  "author": "zhouchunyuan-cn",
+  "publishedAt": "2026-10-24T07:29:21.000Z",
+  "stars": 1,
+  "score": 4,
+  "description": "中文热榜聚合 MCP：知乎/百度/头条/B站/HN/GitHub Trending 等 9 源，MCP+CLI+库三层接入。CI 每日实测源可用性，徽章实时显示在线数。",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "bilibili",
+      "chinese",
+      "cli",
+      "hacker-news",
+      "hot-news",
+      "llm",
+      "mcp",
+      "mcp-server",
+      "python",
+      "trending",
+      "zhihu"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-26T07:12:05Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

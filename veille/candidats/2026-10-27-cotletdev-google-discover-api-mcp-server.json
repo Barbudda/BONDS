@@ -1,0 +1,42 @@
+{
+  "id": "3fcac3e038bff19857c63f9805004de5fcfc982b",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/cotletdev/google-discover-api-mcp-server",
+  "title": "cotletdev/google-discover-api-mcp-server",
+  "author": "cotletdev",
+  "publishedAt": "2026-10-27T08:45:23.000Z",
+  "stars": 3,
+  "score": 3,
+  "description": "Self-hosted Google Discover API and MCP server in Python: all 3 tools (read the Discover feed, check a domain in it, collect up to 300 cards) with no Google account. Noncommercial use (PolyForm Noncommercial 1.0.0).",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "api",
+      "claude",
+      "discover-feed",
+      "export-csv",
+      "google-discover",
+      "google-discover-api",
+      "google-discover-feed",
+      "google-discover-mcp",
+      "google-discover-scraper",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "news",
+      "protobuf",
+      "python",
+      "scraper",
+      "self-hosted",
+      "seo"
+    ],
+    "language": "Python",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-10-27T09:07:08Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-27T12:09:17.752Z",
+  "statut": "nouveau"
+}

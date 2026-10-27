@@ -1,0 +1,36 @@
+{
+  "id": "7924d2b10df193511f682ddac346f9a5ac390865",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/emersonsklar/firsttake",
+  "title": "emersonsklar/firsttake",
+  "author": "emersonsklar",
+  "publishedAt": "2026-10-25T17:30:36.000Z",
+  "stars": 2,
+  "score": 5,
+  "description": "Free, open-source Claude Code skill for video shoots: verified card offload, footage QC, multi-camera sync with no shared timecode, and edit, grade, mix, captions and delivery. No editing software required.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-skills",
+      "davinci-resolve",
+      "ffmpeg",
+      "filmmaking",
+      "footage-qc",
+      "offload",
+      "premiere-pro",
+      "video-editing",
+      "video-production"
+    ],
+    "language": "Python",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-10-26T00:26:43Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

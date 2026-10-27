@@ -1,0 +1,31 @@
+{
+  "id": "6236d82b89dad12c4da729fec020ec429eacc5fb",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/tomeraitz/cv-assistant",
+  "title": "tomeraitz/cv-assistant",
+  "author": "tomeraitz",
+  "publishedAt": "2026-10-26T05:28:12.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Claude Code skill that keeps your master resume up to date and tailors it to job postings using a team of worker subagents.",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "ats",
+      "claude-code",
+      "claude-code-skill",
+      "claude-plugin",
+      "cv",
+      "job-search",
+      "resume"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-26T05:28:17Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

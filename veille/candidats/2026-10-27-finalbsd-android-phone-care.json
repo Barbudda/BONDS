@@ -1,0 +1,29 @@
+{
+  "id": "083246298ec2db03a0438b4f846dffdbf02acb5d",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/finalbsd/android-phone-care",
+  "title": "finalbsd/android-phone-care",
+  "author": "finalbsd",
+  "publishedAt": "2026-10-27T07:36:13.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "用 Claude Code、Codex 等智能体，通过 adb 帮爸妈清理和设置安卓手机：体检、删 App、关推送和广告、调大字、紧急呼叫，可一键恢复。",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "adb",
+      "agent-skills",
+      "android",
+      "claude-code",
+      "elderly-care"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-27T07:44:32Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-27T12:09:17.752Z",
+  "statut": "nouveau"
+}

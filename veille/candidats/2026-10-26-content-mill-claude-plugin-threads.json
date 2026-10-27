@@ -1,0 +1,29 @@
+{
+  "id": "ceef51f7b2f8916c1743e522fda95d5e6fd320ea",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/content-mill/claude-plugin-threads",
+  "title": "content-mill/claude-plugin-threads",
+  "author": "content-mill",
+  "publishedAt": "2026-10-24T13:54:51.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Schedule and publish Threads posts from chat: write posts within the 500-character limit, add photos or video, preview each one, and track what's scheduled. Threads scheduler by Content Mill.",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "claude-code",
+      "claude-plugin",
+      "mcp",
+      "social-media-scheduler",
+      "threads"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-10-24T14:19:41Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

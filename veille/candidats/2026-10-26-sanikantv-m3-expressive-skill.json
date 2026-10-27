@@ -1,0 +1,37 @@
+{
+  "id": "519b7d8f8d1b25dcf58b3105bf8ef13f6ef2f39a",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/sanikantv/m3-expressive-skill",
+  "title": "sanikantv/m3-expressive-skill",
+  "author": "sanikantv",
+  "publishedAt": "2026-10-26T05:13:13.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent skill for Claude Code, Codex, Cursor and Copilot that writes Material 3 Expressive Jetpack Compose code that compiles. Checked against material3 1.5.0-beta02.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "android",
+      "claude-code",
+      "claude-skill",
+      "codex",
+      "compose-ui",
+      "cursor",
+      "github-copilot",
+      "jetpack-compose",
+      "kotlin",
+      "material-3-expressive",
+      "material-design",
+      "material3"
+    ],
+    "language": "Kotlin",
+    "license": "MIT",
+    "pushed_at": "2026-10-26T07:49:25Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

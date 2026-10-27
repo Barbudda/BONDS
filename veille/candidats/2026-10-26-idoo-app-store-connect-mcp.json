@@ -1,0 +1,37 @@
+{
+  "id": "d2aa12bc351c54f6d734135c3b6fd82a33d8b3f6",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/idoo/app-store-connect-mcp",
+  "title": "idoo/app-store-connect-mcp",
+  "author": "idoo",
+  "publishedAt": "2026-10-25T20:31:39.000Z",
+  "stars": 1,
+  "score": 3,
+  "description": "MCP server for App Store Connect. Read-only by default, asks before anything goes public.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "app-store-connect",
+      "claude",
+      "cursor",
+      "fastlane-alternative",
+      "golang",
+      "indie-dev",
+      "ios",
+      "macos",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "testflight"
+    ],
+    "language": "Go",
+    "license": "MIT",
+    "pushed_at": "2026-10-26T06:47:32Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

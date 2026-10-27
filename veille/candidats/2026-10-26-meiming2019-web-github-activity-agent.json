@@ -1,0 +1,33 @@
+{
+  "id": "1fcc1ef6dba36677d168b02d622a0754140ea443",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/meiming2019-web/github-activity-agent",
+  "title": "meiming2019-web/github-activity-agent",
+  "author": "meiming2019-web",
+  "publishedAt": "2026-10-23T12:15:05.000Z",
+  "stars": 1,
+  "score": 4,
+  "description": "Verifiable NL2SQL agent: self-hosted MCP server, 3-config A/B/C experiment, deterministic offline grading, re-run noise audit (DeepSeek + DuckDB)",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "agent-evaluation",
+      "deepseek",
+      "deepseek-api",
+      "duckdb",
+      "llm-agents",
+      "mcp",
+      "mcp-server",
+      "nl2sql",
+      "text-to-sql"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-26T07:07:43Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

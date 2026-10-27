@@ -1,0 +1,28 @@
+{
+  "id": "24576a223d7335e1fb2c97a49866412eac1ec0eb",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/zdraveski/project-memory",
+  "title": "zdraveski/project-memory",
+  "author": "zdraveski",
+  "publishedAt": "2026-10-27T07:54:00.000Z",
+  "stars": 0,
+  "score": 1,
+  "description": "Helps Claude Code remember your work between conversations. It picks up where you left off, keeps long tasks on track when a conversation is compacted, saves every version of its notes so a lost one can come back, and shares lessons across your projects.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "claude-code",
+      "claude-code-plugin",
+      "hooks",
+      "memory"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-27T11:51:44Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-27T12:09:17.752Z",
+  "statut": "nouveau"
+}

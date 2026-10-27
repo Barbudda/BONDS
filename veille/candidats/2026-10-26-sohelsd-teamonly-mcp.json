@@ -1,0 +1,36 @@
+{
+  "id": "b75fe40347aa3fb858b8304e2c891a1331ee17c3",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/sohelsd/teamonly-mcp",
+  "title": "sohelsd/teamonly-mcp",
+  "author": "sohelsd",
+  "publishedAt": "2026-10-26T06:01:13.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "MCP server for TeamOnly: deploy AI-built internal apps behind your company login from Claude Code, Cursor, Claude Desktop or VS Code",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-coding",
+      "claude-code",
+      "claude-desktop",
+      "cloudflare-workers",
+      "company-login",
+      "cursor",
+      "deploy",
+      "internal-tools",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "vibe-coding"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-26T07:30:03Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

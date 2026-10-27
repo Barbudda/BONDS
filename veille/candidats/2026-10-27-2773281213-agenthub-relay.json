@@ -1,0 +1,31 @@
+{
+  "id": "ba3a370ec908b6f3871d9ea5b671cd343ee8e8f1",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/2773281213/agenthub-relay",
+  "title": "2773281213/agenthub-relay",
+  "author": "2773281213",
+  "publishedAt": "2026-10-27T09:14:57.000Z",
+  "stars": 0,
+  "score": 1,
+  "description": "Claude Code 主调度器：复杂任务交 Codex、简单任务交 DeepSeek V4 Flash，等待期每 55 分钟保活 prompt cache。",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "claude-code",
+      "codex",
+      "deepseek",
+      "multi-agent",
+      "nodejs",
+      "orchestration",
+      "prompt-cache"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-27T11:54:39Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-27T12:09:17.752Z",
+  "statut": "nouveau"
+}

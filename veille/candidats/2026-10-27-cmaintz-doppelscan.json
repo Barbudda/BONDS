@@ -1,0 +1,42 @@
+{
+  "id": "0c067e59c07b39338bfa4c0e98c3132c8981598c",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/CMaintz/doppelscan",
+  "title": "CMaintz/doppelscan",
+  "author": "CMaintz",
+  "publishedAt": "2026-10-27T08:33:39.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Fast, syntax-aware duplicate code finder for coding agents: renamed clones, helper parameters and templates, as a CLI and an MCP server. Rust + tree-sitter.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "claude-code",
+      "cli",
+      "clone-detection",
+      "code-duplication",
+      "code-quality",
+      "coding-agent",
+      "copy-paste-detector",
+      "developer-tools",
+      "dry",
+      "duplicate-code",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "refactoring",
+      "rust",
+      "static-analysis",
+      "tree-sitter"
+    ],
+    "language": "Rust",
+    "license": "MIT",
+    "pushed_at": "2026-10-27T10:02:07Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-27T12:09:17.752Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "3c6307dd688fcfa17bd3347c75642e1ac36b96ff",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/alphaparkinc/moras-tiktok-shop-trend-burst-detector-skill",
+  "title": "alphaparkinc/moras-tiktok-shop-trend-burst-detector-skill",
+  "author": "alphaparkinc",
+  "publishedAt": "2026-10-26T06:23:36.000Z",
+  "stars": 7,
+  "score": 3,
+  "description": "Algorithmic e-commerce trend detector calculating daily sales velocity, acceleration inflection, and creator adoption saturation",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "agent-skills",
+      "ai-agent",
+      "content-agent",
+      "creator-economy",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "python",
+      "social-commerce",
+      "tiktok-shop",
+      "video-analytics",
+      "zero-dependency"
+    ],
+    "language": "Python",
+    "license": null,
+    "pushed_at": "2026-10-26T06:23:56Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

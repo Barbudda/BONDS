@@ -1,0 +1,30 @@
+{
+  "id": "396950fd06d4187495db85891ae0bc48a218f8fa",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/AndreiuMarchenko/refactor-TypeScript-React-skill",
+  "title": "AndreiuMarchenko/refactor-TypeScript-React-skill",
+  "author": "AndreiuMarchenko",
+  "publishedAt": "2026-10-27T11:49:57.000Z",
+  "stars": 1,
+  "score": 5,
+  "description": "Audit and refactor TypeScript/React module architecture using authoritative documentation, explicit ownership and verified behavior, without copying legacy design. Use for architecture cleanup, contract typing, lifecycle and dependency refactoring.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "clean-architecture",
+      "code-quality",
+      "react",
+      "refactoring",
+      "typescript"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-10-27T11:50:03Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-27T12:09:17.752Z",
+  "statut": "nouveau"
+}

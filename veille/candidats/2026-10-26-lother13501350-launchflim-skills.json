@@ -1,0 +1,30 @@
+{
+  "id": "827959ed036e96d3f54966825636621ce03e7ea7",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Lother13501350/launchflim-skills",
+  "title": "Lother13501350/launchflim-skills",
+  "author": "Lother13501350",
+  "publishedAt": "2026-10-26T05:09:21.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Claude Code skills for motion design written in code — logo-layers: logo picture → animatable layered SVG parts + pen centre lines, rendered to MP4/GIF.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "claude-code",
+      "claude-skills",
+      "logo-animation",
+      "motion-design",
+      "potrace",
+      "svg"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-26T05:09:26Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

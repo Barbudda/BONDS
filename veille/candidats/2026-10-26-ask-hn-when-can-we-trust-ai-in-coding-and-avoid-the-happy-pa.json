@@ -1,0 +1,21 @@
+{
+  "id": "a0a0fa1b82ab2338f7abe7fd6145f69a0999a0e9",
+  "source": "hn",
+  "kind": "inconnu",
+  "url": "https://news.ycombinator.com/item?id=50209084",
+  "title": "Ask HN: When can we trust AI in coding, and avoid the happy path issue?",
+  "author": "abalgir",
+  "publishedAt": "2026-10-23T13:57:34.000Z",
+  "stars": 2,
+  "score": 1,
+  "description": "I have a question, and I hope you can clarify it. Consider this scenario: Claude code runs on a desktop to develop a solution, and its directive requires Codex to test everything it does under a different directive. The Codex directive is to refute Claude's test results, maintain its own test ledger",
+  "raw": {
+    "objectID": "50209084",
+    "hnUrl": "https://news.ycombinator.com/item?id=50209084",
+    "points": 2,
+    "num_comments": 7,
+    "query": "claude code"
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

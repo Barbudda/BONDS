@@ -1,0 +1,32 @@
+{
+  "id": "7268a61bf8827e996e87711801d7d3ec0b86c8ec",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/janhorecny/hookmint",
+  "title": "janhorecny/hookmint",
+  "author": "janhorecny",
+  "publishedAt": "2026-10-25T08:57:24.000Z",
+  "stars": 0,
+  "score": 1,
+  "description": "Long YouTube videos in, ready-to-post Shorts out. Local app: AI finds the hooks (Claude Code or Codex on your own plan), renders 9:16 clips with captions, schedules uploads.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "ai",
+      "claude-code",
+      "content-creation",
+      "fastapi",
+      "ffmpeg",
+      "shorts",
+      "video-clipping",
+      "youtube-shorts"
+    ],
+    "language": "Python",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-10-26T08:01:18Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

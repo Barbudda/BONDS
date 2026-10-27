@@ -1,0 +1,33 @@
+{
+  "id": "b172b270d7953e206dc8ce663ef4b35659c40a38",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Arkalin/Stepify",
+  "title": "Arkalin/Stepify",
+  "author": "Arkalin",
+  "publishedAt": "2026-10-26T06:42:43.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Learn a codebase, one checkpoint at a time: from a runnable MVP to the complete system. An agent skill for Claude Code, Codex, and more.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "claude-code",
+      "codebase-exploration",
+      "codebase-learning",
+      "codex",
+      "developer-tools",
+      "git",
+      "learning-by-doing"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-26T07:49:46Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

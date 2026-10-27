@@ -1,0 +1,37 @@
+{
+  "id": "c8b3dcbf8d28a444998f8d7ba661c3adb67d3003",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/Alexays/Lilo",
+  "title": "Alexays/Lilo",
+  "author": "Alexays",
+  "publishedAt": "2026-10-24T09:05:52.000Z",
+  "stars": 1,
+  "score": 4,
+  "description": "A Mac browser on WebKit, not Chromium, that still runs Chrome extensions. Arc-style Spaces, terminal tabs, and a built-in MCP server so your AI agents browse beside you. MIT, no account.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "appkit",
+      "arc-browser",
+      "browser",
+      "browser-automation",
+      "chrome-extensions",
+      "claude-code",
+      "macos",
+      "mcp",
+      "mcp-server",
+      "sidebar",
+      "swift",
+      "webkit"
+    ],
+    "language": "Swift",
+    "license": "MIT",
+    "pushed_at": "2026-10-26T08:00:58Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

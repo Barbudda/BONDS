@@ -1,0 +1,32 @@
+{
+  "id": "f41ec9c0ea1aa3477cbbd9cb4798fd5770581c7c",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/ja-plus/x11-computer-use",
+  "title": "ja-plus/x11-computer-use",
+  "author": "ja-plus",
+  "publishedAt": "2026-10-27T10:13:09.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Agent Skill for X11 desktop control: xdotool mouse/keyboard + ImageMagick screenshots, coordinate scaling, crosshair verification, CJK clipboard input.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "automation",
+      "computer-use",
+      "deepin",
+      "linux",
+      "screenshot",
+      "x11",
+      "xdotool"
+    ],
+    "language": "Shell",
+    "license": "MIT",
+    "pushed_at": "2026-10-27T10:20:23Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-27T12:09:17.752Z",
+  "statut": "nouveau"
+}

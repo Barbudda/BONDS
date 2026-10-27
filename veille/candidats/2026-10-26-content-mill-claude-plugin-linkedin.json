@@ -1,0 +1,29 @@
+{
+  "id": "d9cc0909b8ca5c41b092a6633127e8e17f4f4c93",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/content-mill/claude-plugin-linkedin",
+  "title": "content-mill/claude-plugin-linkedin",
+  "author": "content-mill",
+  "publishedAt": "2026-10-24T13:54:41.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Schedule and publish LinkedIn posts from chat: write posts up to 3,000 characters, add images or video, preview each one, and track what's scheduled. LinkedIn scheduler by Content Mill.",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "claude-code",
+      "claude-plugin",
+      "linkedin",
+      "mcp",
+      "social-media-scheduler"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-10-24T14:19:38Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

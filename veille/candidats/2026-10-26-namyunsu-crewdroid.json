@@ -1,0 +1,33 @@
+{
+  "id": "5514ccc0e629fd521c7d43821d078b2f0665a477",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/namyunsu/crewdroid",
+  "title": "namyunsu/crewdroid",
+  "author": "namyunsu",
+  "publishedAt": "2026-10-23T07:01:08.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Lightweight headless Android emulator for AI coding agents (vibe coding): boots in seconds, small RAM/disk, any Android version or screen, screenshots + accessibility tree via CLI/MCP.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "android",
+      "android-emulator",
+      "claude-code",
+      "concurrency-testing",
+      "emulator",
+      "mcp",
+      "mcp-server",
+      "mobile-testing"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-26T07:09:23Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

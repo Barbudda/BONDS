@@ -1,0 +1,32 @@
+{
+  "id": "2debd32bad00cdd78346e2982a2b0d045e0a0087",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/gabry848/ghostty-mcp",
+  "title": "gabry848/ghostty-mcp",
+  "author": "gabry848",
+  "publishedAt": "2026-10-27T08:08:10.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "MCP server that lets AI agents drive Ghostty terminals on macOS: open, type, read, wait, and run Claude Code or Codex sessions",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "claude-code",
+      "codex",
+      "ghostty",
+      "macos",
+      "mcp",
+      "mcp-server",
+      "terminal"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-27T08:08:25Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-27T12:09:17.752Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "917f32d1e0fc561f573df6929761c9f2429b9cce",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/denyakortunov/family-travel-editor",
+  "title": "denyakortunov/family-travel-editor",
+  "author": "denyakortunov",
+  "publishedAt": "2026-10-26T06:26:39.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "AI video editing skill for travel videos and family films in DaVinci Resolve. Organize camera and drone footage, plan stories, draft voiceover and apply timecoded feedback with Codex.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-video-editing",
+      "codex",
+      "davinci-resolve",
+      "family-films",
+      "travel-video",
+      "video-editing",
+      "voiceover"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-26T07:03:36Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

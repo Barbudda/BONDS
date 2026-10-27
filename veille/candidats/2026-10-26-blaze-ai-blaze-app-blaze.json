@@ -1,0 +1,26 @@
+{
+  "id": "3903216494dca4b7f65f674faa54a647b1d3befe",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://www.blaze.ai/mcp",
+  "title": "Blaze (ai.blaze.app/blaze)",
+  "author": "ai.blaze.app",
+  "publishedAt": "2026-10-24T20:56:21.784Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Create, edit, and schedule social media posts, carousels, videos, blogs, and emails.",
+  "raw": {
+    "name": "ai.blaze.app/blaze",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://www.blaze.ai/mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-24T20:56:21.784105Z"
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

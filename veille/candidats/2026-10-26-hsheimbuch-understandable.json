@@ -1,0 +1,34 @@
+{
+  "id": "b43ee5c18ba15dc3efcb5517546ed51541da019e",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/hsheimbuch/understandable",
+  "title": "hsheimbuch/understandable",
+  "author": "hsheimbuch",
+  "publishedAt": "2026-10-24T08:21:59.000Z",
+  "stars": 3,
+  "score": 4,
+  "description": "Stops Claude from writing dense, hard-to-follow prose. A Claude Code skill based on research into why AI-generated text is hard to read.",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-code-skill",
+      "claude-plugin",
+      "claude-skills",
+      "plain-language",
+      "psycholinguistics",
+      "readability",
+      "writing"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-10-24T08:22:10Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "7de691106a1742a483965e734ee78bacf7cd5f25",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/cadeos/apud",
+  "title": "cadeos/apud",
+  "author": "cadeos",
+  "publishedAt": "2026-10-27T08:42:51.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "IIIF-grounded, citable vision for historical documents: region crops for VLMs, W3C annotations out. Python library + MCP server.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "digital-humanities",
+      "htr",
+      "iiif",
+      "manuscripts",
+      "mcp",
+      "mcp-server",
+      "vision-language-models",
+      "web-annotation"
+    ],
+    "language": "Python",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-10-27T09:49:05Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-27T12:09:17.752Z",
+  "statut": "nouveau"
+}

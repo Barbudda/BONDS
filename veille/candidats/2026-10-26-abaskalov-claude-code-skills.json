@@ -1,0 +1,28 @@
+{
+  "id": "48b178803d39a1493ae13bf760eccf84b06afacf",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/abaskalov/claude-code-skills",
+  "title": "abaskalov/claude-code-skills",
+  "author": "abaskalov",
+  "publishedAt": "2026-10-23T06:30:41.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Claude Code skills from my own setup: defect closure, measurement, layout audit, web app testing",
+  "raw": {
+    "topic": "claude-code-skills",
+    "topics": [
+      "ai-agents",
+      "claude-code",
+      "claude-code-skills",
+      "playwright"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-23T06:30:47Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "9dfc4445fea08c0e973e1843a4b21424b85260d4",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/Hussnain-Butt/mcp-store-assistant",
+  "title": "Hussnain-Butt/mcp-store-assistant",
+  "author": "Hussnain-Butt",
+  "publishedAt": "2026-10-27T05:43:35.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Secure MCP server that connects Claude to an online store's products, orders, sales and stock",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agent",
+      "claude",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "typescript"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-27T06:43:54Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-27T12:09:17.752Z",
+  "statut": "nouveau"
+}

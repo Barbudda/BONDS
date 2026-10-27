@@ -1,0 +1,29 @@
+{
+  "id": "1e12e1e19e54df67ea9a07387c47276802adc6b5",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/AntonioBlago/claude-context-guard",
+  "title": "AntonioBlago/claude-context-guard",
+  "author": "AntonioBlago",
+  "publishedAt": "2026-10-25T08:09:32.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Claude Code hook + skill: warns when your context gets expensive and carries a handoff briefing across /clear",
+  "raw": {
+    "topic": "claude-code-skills",
+    "topics": [
+      "ai-coding",
+      "claude-code",
+      "claude-code-hooks",
+      "claude-code-skills",
+      "context-window"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-25T11:23:31Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

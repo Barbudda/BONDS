@@ -1,0 +1,26 @@
+{
+  "id": "6d8181882bb4c981ef9a541cd5d2da558360c93c",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://bugtape.ai/agents",
+  "title": "BugTape demo (ai.bugtape/bugtape-demo)",
+  "author": "ai.bugtape",
+  "publishedAt": "2026-10-26T21:05:21.874Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Read-only sample shop with captured bug evidence. No account or key needed.",
+  "raw": {
+    "name": "ai.bugtape/bugtape-demo",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://bugtape.ai/agents/",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-26T21:05:21.874154Z"
+  },
+  "collecteLe": "2026-10-27T12:09:17.752Z",
+  "statut": "nouveau"
+}

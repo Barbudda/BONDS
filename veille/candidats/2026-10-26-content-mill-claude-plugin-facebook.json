@@ -1,0 +1,29 @@
+{
+  "id": "b7297e8b908ed17d05977b7551ab44f678282c55",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/content-mill/claude-plugin-facebook",
+  "title": "content-mill/claude-plugin-facebook",
+  "author": "content-mill",
+  "publishedAt": "2026-10-24T13:54:25.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Schedule and publish Facebook Page posts from chat: write posts, add photos or video, preview each one, and track what's scheduled or published. Facebook scheduler by Content Mill.",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "claude-code",
+      "claude-plugin",
+      "facebook",
+      "mcp",
+      "social-media-scheduler"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-10-24T14:19:33Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

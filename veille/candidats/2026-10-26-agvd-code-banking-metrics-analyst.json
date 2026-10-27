@@ -1,0 +1,30 @@
+{
+  "id": "88877f91139c775ab51978f36a5082cf483ae416",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/AGVD-CODE/Banking-Metrics-Analyst",
+  "title": "AGVD-CODE/Banking-Metrics-Analyst",
+  "author": "AGVD-CODE",
+  "publishedAt": "2026-10-25T15:29:19.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Skill de Claude que analiza las métricas de los bancos argentinos como un estratega senior: datos oficiales del BCRA e INDEC, cuotas, brechas, rentabilidad, mora y macro, con revisión independiente y oportunidades de negocio dimensionadas.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "argentina",
+      "banking",
+      "bcra",
+      "claude",
+      "claude-skills",
+      "data-analysis"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-26T00:34:04Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

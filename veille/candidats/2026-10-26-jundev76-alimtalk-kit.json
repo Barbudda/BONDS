@@ -1,0 +1,30 @@
+{
+  "id": "dd655e58e095304c71eb42d0d12a83c33f6abb3b",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/JunDev76/alimtalk-kit",
+  "title": "JunDev76/alimtalk-kit",
+  "author": "JunDev76",
+  "publishedAt": "2026-10-26T07:45:04.000Z",
+  "stars": 1,
+  "score": 4,
+  "description": "카카오 알림톡(이미지형) 템플릿·이미지를 규격에 맞게 만들고 SOLAPI solactl로 등록·발송까지 돕는 Agent Skill",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "alimtalk",
+      "claude-code",
+      "kakao",
+      "korean",
+      "solapi"
+    ],
+    "language": "JavaScript",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-10-26T07:45:11Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

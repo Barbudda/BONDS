@@ -1,0 +1,41 @@
+{
+  "id": "95eb56ded230d5668bfb4e9369500c837e533dc7",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/anksarvesh-lgtm/agent-guard",
+  "title": "anksarvesh-lgtm/agent-guard",
+  "author": "anksarvesh-lgtm",
+  "publishedAt": "2026-10-23T15:11:36.000Z",
+  "stars": 1,
+  "score": 4,
+  "description": "Resilient, zero-telemetry local Model Context Protocol (MCP) server, keep-awake lease supervisor, and Antigravity Stop hook for reliable autonomous AI pair programming.",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "antigravity",
+      "antigravity-ai",
+      "antigravity-cli",
+      "antigravity-extension",
+      "antigravity-ide",
+      "antigravity-plugin",
+      "antigravity-skill",
+      "antigravity-skills",
+      "antigravity-tools",
+      "claude-ai",
+      "claude-api",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-code-skill",
+      "claude-desktop",
+      "claude-plugin",
+      "claude-skills"
+    ],
+    "language": "Python",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-10-24T16:14:17Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

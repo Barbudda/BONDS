@@ -1,0 +1,36 @@
+{
+  "id": "88ec6672c0fddaac0e56ca5fe92da434adc94879",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/juzorei/game-re-skills",
+  "title": "juzorei/game-re-skills",
+  "author": "juzorei",
+  "publishedAt": "2026-10-26T00:49:38.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent skills for game reverse engineering: pointer chains, AOB signatures, Unreal/Unity offsets, memory readers, patch-day recovery. Plus sigtool, a CLI that verifies the results.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "aob",
+      "cheat-engine",
+      "claude-code",
+      "claude-skills",
+      "codex",
+      "game-modding",
+      "il2cpp",
+      "reverse-engineering",
+      "signature-scanning",
+      "unity",
+      "unreal-engine"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-26T00:51:20Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

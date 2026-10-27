@@ -1,0 +1,34 @@
+{
+  "id": "8cfb1c93471c56468f9eb2604cbb40604c795a19",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/aaronhaddad/garmin-connect-mcp-claude-connector",
+  "title": "aaronhaddad/garmin-connect-mcp-claude-connector",
+  "author": "aaronhaddad",
+  "publishedAt": "2026-10-24T15:00:44.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Homemade (voybzz) Garmin connect MCP for Claude",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "claude",
+      "claude-desktop",
+      "claude-plugin",
+      "fitness",
+      "garmin",
+      "garmin-api",
+      "garmin-connect",
+      "garmin-data",
+      "garmin-watch",
+      "mcp"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-24T23:57:22Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

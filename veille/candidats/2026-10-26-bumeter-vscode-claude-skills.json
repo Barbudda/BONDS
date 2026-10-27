@@ -1,0 +1,38 @@
+{
+  "id": "70ef0aa22c8ea4d875c988080f77deeb812c48fd",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/bumeter/vscode-claude-skills",
+  "title": "bumeter/vscode-claude-skills",
+  "author": "bumeter",
+  "publishedAt": "2026-10-24T14:50:17.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Claude Code Skills Manager for VS Code: install Agent Skills from skills.sh, enable, disable and remove them, and see uses and token cost per skill. Kiro too.",
+  "raw": {
+    "topic": "claude-code-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "anthropic",
+      "bumeter",
+      "claude",
+      "claude-code",
+      "claude-code-skills",
+      "claude-skills",
+      "developer-tools",
+      "kiro",
+      "llm",
+      "skill-manager",
+      "skills-sh",
+      "vscode-extension"
+    ],
+    "language": "TypeScript",
+    "license": "GPL-3.0",
+    "pushed_at": "2026-10-25T09:36:06Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "857430c240f1d0ba59f60b2f2718db3cf7bbf6f8",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/TwistedAndy/twee-mcp",
+  "title": "TwistedAndy/twee-mcp",
+  "author": "TwistedAndy",
+  "publishedAt": "2026-10-26T07:50:34.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "MCP server for WordPress and WooCommerce with OAuth 2.1, so Claude, ChatGPT, and other AI clients can manage content, media, ACF blocks, and products, plus AI-powered batch content generation.",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "chatgpt",
+      "claude",
+      "claude-plugin",
+      "mcp",
+      "mcp-server",
+      "mcp-tools",
+      "woocommerce",
+      "woocommerce-plugin",
+      "wordpress",
+      "wordpress-api",
+      "wordpress-plugin"
+    ],
+    "language": "PHP",
+    "license": "MIT",
+    "pushed_at": "2026-10-26T07:55:11Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "2674c2cb7ecce5a5a36920971ccb2963f431346a",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/fangdididi/cold-read-spec",
+  "title": "fangdididi/cold-read-spec",
+  "author": "fangdididi",
+  "publishedAt": "2026-10-26T00:12:54.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Write the spec first, then prove a zero-context reader can build from it: numbered requirements with worked examples, a cold-read quiz scored MATCH/MISREAD/GAP, and a spec-to-test trace that catches drift. EN + 中文.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "claude-skills",
+      "codex-skills",
+      "requirements",
+      "spec-driven-development",
+      "tdd"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-26T00:12:59Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

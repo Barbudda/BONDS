@@ -1,0 +1,34 @@
+{
+  "id": "3f19b1d68789476602bbc41dcaa33083c94aa560",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/thinx-pro/pythonic-skills",
+  "title": "thinx-pro/pythonic-skills",
+  "author": "thinx-pro",
+  "publishedAt": "2026-10-27T08:53:05.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "🐍 Agent Skills that make coding agents write and review robust, modern Python — measured with/without (69/70 vs 59/70) — plus a ruff config proven rule by rule.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "best-practices",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-skills",
+      "code-review",
+      "codex",
+      "coding-agents",
+      "python",
+      "ruff"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-27T08:53:12Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-27T12:09:17.752Z",
+  "statut": "nouveau"
+}

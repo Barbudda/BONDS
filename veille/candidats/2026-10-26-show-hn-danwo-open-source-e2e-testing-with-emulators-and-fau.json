@@ -1,0 +1,21 @@
+{
+  "id": "4298750fc65d9fe05bc1dfdbd0a787cdc3bca7b1",
+  "source": "hn",
+  "kind": "inconnu",
+  "url": "https://github.com/carbonmeai/danwo",
+  "title": "Show HN: Dánwò – Open-source E2E testing with emulators and fault injection",
+  "author": "faithfulojebiyi",
+  "publishedAt": "2026-10-23T20:06:32.000Z",
+  "stars": 3,
+  "score": 1,
+  "description": "Hi HN, I'm Faithful. I built dánwò, an open-source (Apache-2.0) end-to-end testing framework for web and mobile apps, written in TypeScript. The problem: a UI test can click \"Pay\", see \"Payment successful\" and pass, while the card was charged twice, the webhook was handled twice, or the receipt emai",
+  "raw": {
+    "objectID": "50214578",
+    "hnUrl": "https://news.ycombinator.com/item?id=50214578",
+    "points": 3,
+    "num_comments": 0,
+    "query": "claude skill"
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

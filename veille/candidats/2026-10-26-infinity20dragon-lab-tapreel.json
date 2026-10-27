@@ -1,0 +1,39 @@
+{
+  "id": "02a66fb3cba19ddef7c89090517028033f3b4e3d",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/infinity20dragon-lab/tapreel",
+  "title": "infinity20dragon-lab/tapreel",
+  "author": "infinity20dragon-lab",
+  "publishedAt": "2026-10-24T20:31:35.000Z",
+  "stars": 2,
+  "score": 4,
+  "description": "Narrated how-to videos of any web app: record the real app, add a natural local voice, and get a captioned film. Claude Code plugin.",
+  "raw": {
+    "topic": "claude-code-skills",
+    "topics": [
+      "ai-agents",
+      "automation",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-code-skills",
+      "documentation",
+      "ffmpeg",
+      "how-to-video",
+      "mcp",
+      "playwright",
+      "screen-recording",
+      "text-to-speech",
+      "tutorial-videos",
+      "video-generation",
+      "voice-over"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-24T21:43:17Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

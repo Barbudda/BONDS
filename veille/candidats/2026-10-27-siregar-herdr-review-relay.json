@@ -1,0 +1,28 @@
+{
+  "id": "eaf9ecb912ef6afbe18be2eea42d12d27cfd4eda",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/Siregar/herdr-review-relay",
+  "title": "Siregar/herdr-review-relay",
+  "author": "Siregar",
+  "publishedAt": "2026-10-27T11:59:19.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "herdr plugin: QA agents review the Engineering agent's PR, and their reviews go back to Engineering in one prompt.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "claude-code",
+      "code-review",
+      "herdr-plugin",
+      "opencode"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-27T12:06:18Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-27T12:09:17.752Z",
+  "statut": "nouveau"
+}

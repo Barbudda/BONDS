@@ -1,0 +1,31 @@
+{
+  "id": "809bdf20bf0a80d7767d61687180e73de60262bd",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/iFredOS/cc-starship",
+  "title": "iFredOS/cc-starship",
+  "author": "iFredOS",
+  "publishedAt": "2026-10-26T07:45:22.000Z",
+  "stars": 0,
+  "score": 1,
+  "description": "A colorful Claude Code status bar and a matching shell prompt, drawn by Starship. One program installs, switches looks and uninstalls cleanly on macOS and Windows.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "claude-code",
+      "nerd-fonts",
+      "powershell",
+      "prompt",
+      "starship",
+      "statusline",
+      "zsh"
+    ],
+    "language": "TypeScript",
+    "license": "GPL-3.0",
+    "pushed_at": "2026-10-26T07:45:29Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

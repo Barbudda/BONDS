@@ -1,0 +1,35 @@
+{
+  "id": "0f77826bafa2464ae352ca80ab9e061a1b70c2aa",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/Leo145x/kirby",
+  "title": "Leo145x/kirby",
+  "author": "Leo145x",
+  "publishedAt": "2026-10-25T18:54:27.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Find skills, plugins and MCP servers in your GitHub stars and star lists or through a public GitHub search, and install the one you pick at the scope you choose. For Claude Code and Codex.",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-plugin",
+      "claude-skills",
+      "codex",
+      "codex-plugin",
+      "github-stars",
+      "mcp",
+      "mcp-server",
+      "skill-discovery"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-25T22:05:38Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

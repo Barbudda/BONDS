@@ -1,0 +1,21 @@
+{
+  "id": "c560b95a3e26b3cf827bf0221f0d9761f4e03f6d",
+  "source": "hn",
+  "kind": "inconnu",
+  "url": "https://github.com/gantoine/muxer",
+  "title": "Show HN: Muxer – Control cmux terminals from Android",
+  "author": "gassi",
+  "publishedAt": "2026-10-25T18:25:22.000Z",
+  "stars": 1,
+  "score": 2,
+  "description": "Hey HN! As an avid user of cmux ( https:&#x2F;&#x2F;cmux.com&#x2F; ), I wanted a way to control terminal and agent sessions from my Android phone, so I built Muxer. The app talks to a tiny relay over HTTPS, that then talks to cmux through its local socket, and gives you to ability to: - Answer agent",
+  "raw": {
+    "objectID": "50234491",
+    "hnUrl": "https://news.ycombinator.com/item?id=50234491",
+    "points": 1,
+    "num_comments": 0,
+    "query": "claude code"
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

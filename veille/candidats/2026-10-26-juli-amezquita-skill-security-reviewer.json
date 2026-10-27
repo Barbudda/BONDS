@@ -1,0 +1,31 @@
+{
+  "id": "4ab7b0306b3cbd3577c4cee3dcb3b0d58c0b3ffc",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/juli-amezquita/skill-security-reviewer",
+  "title": "juli-amezquita/skill-security-reviewer",
+  "author": "juli-amezquita",
+  "publishedAt": "2026-10-26T00:41:34.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Security review for third-party Claude skills and plugins before you install them. Deterministic preflight + guided semantic audit: prompt injection, agent-tool abuse, load-time execution, hidden Unicode, exfiltration. Zero dependencies.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-security",
+      "claude",
+      "claude-code",
+      "claude-skills",
+      "prompt-injection",
+      "supply-chain-security"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-26T02:20:00Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

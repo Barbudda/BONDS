@@ -1,0 +1,29 @@
+{
+  "id": "475486ec7ba6e2b327632c6f140e912f163f068c",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/content-mill/claude-plugin-x",
+  "title": "content-mill/claude-plugin-x",
+  "author": "content-mill",
+  "publishedAt": "2026-10-24T13:55:02.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Schedule and publish X (Twitter) posts from chat: write tweets within the 280-character limit, attach images, preview each post, and track what's scheduled or published. X scheduler by Content Mill.",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "claude-code",
+      "claude-plugin",
+      "mcp",
+      "social-media-scheduler",
+      "x"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-10-24T14:26:45Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

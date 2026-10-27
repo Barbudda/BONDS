@@ -1,0 +1,30 @@
+{
+  "id": "afe08bb278a62b7befca1800f806f141b3f38426",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/mrhy7176/cloudgpu-mcp",
+  "title": "mrhy7176/cloudgpu-mcp",
+  "author": "mrhy7176",
+  "publishedAt": "2026-10-27T04:14:06.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "CloudGPU MCP server: let MCP clients rent a per-minute GPU, run a job, download results and shut it down.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agent",
+      "cloud-gpu",
+      "gpu",
+      "mcp",
+      "mcp-server",
+      "model-api"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-27T04:35:11Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-27T12:09:17.752Z",
+  "statut": "nouveau"
+}

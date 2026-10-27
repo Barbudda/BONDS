@@ -1,0 +1,36 @@
+{
+  "id": "787f36ce5e56ee222f34877e6f1b3344693bde1f",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/jangviktor-web/nanhuaijin",
+  "title": "jangviktor-web/nanhuaijin",
+  "author": "jangviktor-web",
+  "publishedAt": "2026-10-23T08:54:44.000Z",
+  "stars": 3,
+  "score": 4,
+  "description": "南怀瑾视角的国学思维Agent Skill，基于南怀瑾先生著作讲稿开发，蒸馏论语、孟子、老子、庄子、金刚经、心经、易经、禅宗、道家、儒家、佛家、修养身心等48部著作全文（约862万字）+ 16个速查卡 + 8个应用案例，三教归一、经史合参、实修实证，先破后立、善讲故事打比方的讲演风格",
+  "raw": {
+    "topic": "claude-code-skills",
+    "topics": [
+      "agent-skill",
+      "agent-skills",
+      "buddhism",
+      "chinese-classics",
+      "chinese-culture",
+      "claude-code-skills",
+      "confucianism",
+      "guoxue",
+      "nanhuaijin",
+      "openclaw",
+      "taoism",
+      "traditional-culture"
+    ],
+    "language": "Python",
+    "license": "MulanPSL-2.0",
+    "pushed_at": "2026-10-23T16:23:24Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

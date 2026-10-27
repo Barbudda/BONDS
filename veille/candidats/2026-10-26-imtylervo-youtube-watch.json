@@ -1,0 +1,32 @@
+{
+  "id": "f73d3895bb0dde1a12b74baa08e0588150620297",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/imtylervo/youtube-watch",
+  "title": "imtylervo/youtube-watch",
+  "author": "imtylervo",
+  "publishedAt": "2026-10-26T00:07:27.000Z",
+  "stars": 1,
+  "score": 3,
+  "description": "Let Claude watch a video: transcript, content-aware frames and contact sheets in one pass",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "ai-agents",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-skills",
+      "transcript",
+      "video-understanding",
+      "whisper",
+      "youtube"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-26T04:12:20Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

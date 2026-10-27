@@ -1,0 +1,36 @@
+{
+  "id": "441e5fe41efb1b1cdc8e18d610a3d382793a961a",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/bjeanes/heddle",
+  "title": "bjeanes/heddle",
+  "author": "bjeanes",
+  "publishedAt": "2026-10-25T21:25:46.000Z",
+  "stars": 0,
+  "score": 1,
+  "description": "A LSP \"proxy\" which can relay messages to a configured backend based on its directory, designed with container-based workflows in mind (e.g. LSPs in a container, with remapping of path names between LSP client/server)",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "developer-tools",
+      "language-server",
+      "language-server-protocol",
+      "lsp",
+      "lsp-client",
+      "lsp-server",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "monorepo",
+      "polyglot",
+      "proxy"
+    ],
+    "language": "Clojure",
+    "license": null,
+    "pushed_at": "2026-10-26T06:24:02Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "3ecf58403f2486697d6063d53c48eb06fda3ec36",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/edsmashd/be-unreasonably-ambitious",
+  "title": "edsmashd/be-unreasonably-ambitious",
+  "author": "edsmashd",
+  "publishedAt": "2026-10-27T00:27:20.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "A Claude skill that asks for what you would never ask a human helper, and proves the result. Plugin marketplace, sources and a blind eval record.",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "claude",
+      "claude-code",
+      "claude-plugin",
+      "claude-skills"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-27T00:28:13Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-27T12:09:17.752Z",
+  "statut": "nouveau"
+}

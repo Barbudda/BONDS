@@ -1,0 +1,33 @@
+{
+  "id": "f9bd65405d4c7e04a19d70725dec7c3b54976345",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/MauricioRodCar/Levelset",
+  "title": "MauricioRodCar/Levelset",
+  "author": "MauricioRodCar",
+  "publishedAt": "2026-10-26T06:07:26.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Desktop trading cockpit for the day-trader-skill pack: clear entry, stop loss and take profit on every ticket, and the full pipeline behind it. Tauri + React + Python. EN/ES.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "claude-skills",
+      "day-trading",
+      "desktop-app",
+      "fastapi",
+      "python",
+      "react",
+      "tauri",
+      "trading",
+      "typescript"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-26T07:44:26Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

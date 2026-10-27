@@ -1,0 +1,35 @@
+{
+  "id": "3a9f05e08d4b98545465659a533364b29e008ec5",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/lijishuang/skill-forge",
+  "title": "lijishuang/skill-forge",
+  "author": "lijishuang",
+  "publishedAt": "2026-10-27T07:44:59.000Z",
+  "stars": 1,
+  "score": 5,
+  "description": "Turn any SKILL.md into a working browser tool — generate adaptive UI and run skills with any OpenAI-compatible LLM. Chrome MV3 extension + single-file standalone.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "browser-extension",
+      "chrome-extension",
+      "claude-skills",
+      "developer-tools",
+      "generative-ui",
+      "llm",
+      "mv3",
+      "openai",
+      "prompt-engineering",
+      "skill-md"
+    ],
+    "language": "HTML",
+    "license": "MIT",
+    "pushed_at": "2026-10-27T07:45:38Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-27T12:09:17.752Z",
+  "statut": "nouveau"
+}

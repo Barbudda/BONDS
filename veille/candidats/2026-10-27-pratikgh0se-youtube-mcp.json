@@ -1,0 +1,33 @@
+{
+  "id": "25895634e81232b685d7e7b54e54d6f904587442",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/pratikgh0se/youtube-mcp",
+  "title": "pratikgh0se/youtube-mcp",
+  "author": "pratikgh0se",
+  "publishedAt": "2026-10-27T02:42:18.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "A local-first MCP server that lets AI assistants search YouTube, manage your channel and read your analytics, and asks you to approve every change first.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "claude",
+      "local-first",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "typescript",
+      "youtube",
+      "youtube-api",
+      "youtube-data-api"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-27T09:32:50Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-27T12:09:17.752Z",
+  "statut": "nouveau"
+}

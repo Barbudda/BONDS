@@ -1,0 +1,29 @@
+{
+  "id": "a3e85fa956acc48122cfede945e0ee79857b96fb",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/PresentJay/code-doctor",
+  "title": "PresentJay/code-doctor",
+  "author": "PresentJay",
+  "publishedAt": "2026-10-26T07:40:54.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Read and steer agent-made code changes in your existing Claude Code or Codex workflow.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "code-review",
+      "codex",
+      "mcp"
+    ],
+    "language": "JavaScript",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-10-26T07:43:32Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-26T08:00:05.270Z",
+  "statut": "nouveau"
+}

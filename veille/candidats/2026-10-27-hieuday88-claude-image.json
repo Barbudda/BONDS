@@ -1,0 +1,33 @@
+{
+  "id": "4129a001957fb2d33ec122b9bc828847a4bbd963",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/hieuday88/claude-image",
+  "title": "hieuday88/claude-image",
+  "author": "hieuday88",
+  "publishedAt": "2026-10-27T02:09:03.000Z",
+  "stars": 1,
+  "score": 5,
+  "description": "Claude Code skill that generates images via the Antigravity CLI (agy), powered by Google's Gemini image model. No paid API key.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-coding-agent",
+      "anthropic-claude",
+      "claude-ai",
+      "claude-code",
+      "claude-code-skills",
+      "claude-skills",
+      "developer-tools",
+      "gemini-cli-skills"
+    ],
+    "language": null,
+    "license": null,
+    "pushed_at": "2026-10-27T02:34:24Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-27T12:09:17.752Z",
+  "statut": "nouveau"
+}

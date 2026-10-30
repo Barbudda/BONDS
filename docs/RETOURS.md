@@ -763,3 +763,28 @@ il est unique (deux accents retombent dans l'arc-en-ciel du n°4), et il se juge
 n°1 ou le néon du n°29. Ajouté à `banques-references`, avec l'obligation de passer la paire
 texte/accent au vérificateur de contraste : un rose ou un orange vif sur blanc échoue presque
 toujours le 4,5:1.
+
+**R97. Un prompt qui liste des défauts produit un site propre et interchangeable.** *(Terouva, 2026-10-30)*
+Le premier prompt de refonte graphique de Terouva disait : « le `DESIGN.md` est juste, fais-le
+tenir », puis énumérait huit constats vérifiés par capture. Il a été exécuté (commit `964d841`), les
+tics ont disparu, le mobile a retrouvé sa navigation — et Hugo a répondu que ça n'avait pas marché,
+qu'il voulait « énormément de personnalité ». Il avait raison : retirer ce qui dépasse ne crée rien.
+Un audit dit ce qui ne va pas, une direction artistique dit ce qui doit exister ; ce sont deux
+documents, et le second ne se déduit pas du premier.
+**Règle** : un prompt de refonte **impose un parti pris nommable en une phrase**, puis en déduit la
+typographie, les tokens mesurés, une grammaire de section fermée (n coquilles, chacune au plus deux
+fois, jamais deux fois de suite) et le détail composant par composant. Les constats d'audit viennent
+après, en appui. Et quand deux lectures d'une référence mènent à deux sites opposés, on pose la
+question avant d'écrire : ici, une question à deux options a évité un second prompt pour rien.
+
+**R98. La vraie cause d'un rendu « généré » est la répétition de la composition, pas le composant.**
+*(Terouva, 2026-10-30)*
+Sur Terouva, chaque section était bien dessinée et la page sentait quand même le gabarit : toutes
+répétaient « titre serif à gauche, bloc de contenu à droite ». Ce défaut est invisible quand on
+travaille écran par écran, et c'est celui que le visiteur ressent en trois défilements. Les
+maquettes du reel « i make websites » font l'inverse : plein cadre, puis paragraphe seul dans le
+vide, puis bande sombre dense, puis index à filets, puis mosaïque inégale.
+**Règle** : écrire la **grammaire de section** avant les sections, et poser deux contraintes
+vérifiables à la relecture — aucune coquille deux fois de suite, et deux sections consécutives ne
+démarrent jamais à la même colonne de la grille. Trois éléments au moins doivent traverser une
+limite de section : le chevauchement est ce qui distingue une page composée d'une page empilée.

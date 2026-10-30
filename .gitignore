@@ -18,3 +18,6 @@ desktop.ini
 # extraite vit dans docs/PAS-IA.md, docs/RETOURS.md et les skills. 4,5 Mo de mp4 n'ont
 # rien à faire dans l'armurerie.
 videos_instagram/
+
+# Captures Playwright (MCP) : jetables, jamais un asset.
+.playwright-mcp/

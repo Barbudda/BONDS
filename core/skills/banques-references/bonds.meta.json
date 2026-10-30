@@ -1,0 +1,15 @@
+{
+  "source": "local:BONDS",
+  "sourceType": "local",
+  "licence": null,
+  "langue": "fr",
+  "statut": "vérifié",
+  "runtime": "markdown",
+  "plateformes": [],
+  "tags": ["design", "references", "typographie", "couleur", "motion", "icones", "textures", "3d", "anti-ia", "accessibilite"],
+  "categories": ["vitrine-premium", "saas-webapp", "landing-conversion", "app-premium"],
+  "resume_fr": "Répertoire de banques de références visuelles gratuites rangées par décision : composition, typographie, couleur, mouvement, icônes, texture, 3D, images, primitives accessibles. Chaque entrée dit quel défaut elle aide à fuir, avec licence et coût, plus le protocole des trois sources pour s'en servir sans produire un pastiche.",
+  "importe_le": "2026-10-30",
+  "derniere_verif": "2026-10-30",
+  "note": "Rédigé pour BONDS le 2026-10-30 à la demande d'Hugo (« un meilleur répertoire contre l'AI slope »). Les 58 candidats ont été vérifiés par code HTTP : 52 répondent 200, 5 existent mais refusent les appels automatisés (Unsplash 401, Pexels et Shadertoy 403, SiteInspire et SVG Repo 429) et sont signalés comme tels, 1 injoignable (collletttttivo.it, 000 avec et sans www) a été écarté plutôt que listé mort — règle R88. Chaque catégorie est rattachée aux signaux vibecodés qu'elle aide à fuir, et trois catégories portent un avertissement parce que leurs outils produisent aussi du défaut : textures, générateurs de formes, photo de stock."
+}

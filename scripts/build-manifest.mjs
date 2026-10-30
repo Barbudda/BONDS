@@ -35,7 +35,7 @@ import {
 import { log, parseArgs } from "./lib/log.mjs";
 
 /** Packs reconnus dans annexe/ (un pack = une origine). Un autre nom n'est qu'un avertissement. */
-export const PACKS = ["hermes", "superpowers", "ecc", "ruflo", "second", "autres"];
+export const PACKS = ["hermes", "superpowers", "ecc", "ruflo", "second", "claude-seo", "autres"];
 
 /** Étage annexe des MCP et des DESIGN.md : consultables, jamais injectés par equip (facultatifs sur disque). */
 export const ANNEXE_MCP = join(P.annexe, "mcp", "servers.json");

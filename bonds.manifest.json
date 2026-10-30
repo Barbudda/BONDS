@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "genere_le": "2026-10-27T19:15:37.280Z",
-  "bondsCommit": "4f5e781afbd8688a76064ee4c35127e5571fcade",
+  "genere_le": "2026-10-30T12:53:49.459Z",
+  "bondsCommit": "56a044a0afbf8aa90cbeff76ab5feae008e63956",
   "compte": {
-    "core": 133,
-    "annexe": 747
+    "core": 134,
+    "annexe": 792
   },
   "assets": [
     {
@@ -1878,6 +1878,45 @@
       "note": ""
     },
     {
+      "id": "skill:banques-references",
+      "type": "skill",
+      "tier": "core",
+      "name": "banques-references",
+      "path": "core/skills/banques-references",
+      "description": "Répertoire de banques de références visuelles gratuites, rangées par la décision qu'elles servent - composition, typographie, couleur, mouvement, icônes, texture, 3D, images, primitives accessibles. Chaque entrée dit quel défaut elle aide à fuir, avec sa licence et son coût. Inclut le protocole pour s'en servir sans produire un pastiche. À utiliser avant de choisir une palette, deux polices, une courbe d'animation ou un jeu d'icônes, quand un rendu « sent l'IA » sans qu'on sache dire pourquoi, et pour sortir d'un défaut nommé par les 34 signaux vibecodés.",
+      "hash": "ab5e82320552d44903df24716bb3ffb33ff2badd",
+      "tools": [],
+      "source": "local:BONDS",
+      "sourceType": "local",
+      "licence": null,
+      "langue": "fr",
+      "statut": "vérifié",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [
+        "design",
+        "references",
+        "typographie",
+        "couleur",
+        "motion",
+        "icones",
+        "textures",
+        "3d",
+        "anti-ia",
+        "accessibilite"
+      ],
+      "categories": [
+        "vitrine-premium",
+        "saas-webapp",
+        "landing-conversion",
+        "app-premium"
+      ],
+      "resume_fr": "Répertoire de banques de références visuelles gratuites rangées par décision : composition, typographie, couleur, mouvement, icônes, texture, 3D, images, primitives accessibles. Chaque entrée dit quel défaut elle aide à fuir, avec licence et coût, plus le protocole des trois sources pour s'en servir sans produire un pastiche.",
+      "importe_le": "2026-10-30",
+      "derniere_verif": "2026-10-30",
+      "note": "Rédigé pour BONDS le 2026-10-30 à la demande d'Hugo (« un meilleur répertoire contre l'AI slope »). Les 58 candidats ont été vérifiés par code HTTP : 52 répondent 200, 5 existent mais refusent les appels automatisés (Unsplash 401, Pexels et Shadertoy 403, SiteInspire et SVG Repo 429) et sont signalés comme tels, 1 injoignable (collletttttivo.it, 000 avec et sans www) a été écarté plutôt que listé mort — règle R88. Chaque catégorie est rattachée aux signaux vibecodés qu'elle aide à fuir, et trois catégories portent un avertissement parce que leurs outils produisent aussi du défaut : textures, générateurs de formes, photo de stock."
+    },
+    {
       "id": "skill:brainstorming",
       "type": "skill",
       "tier": "core",
@@ -3017,7 +3056,7 @@
       "name": "metriques-seo",
       "path": "core/skills/metriques-seo",
       "description": "Ce que veut dire chaque métrique SEO et comment la lire sans se tromper - volume, CPC, densité concurrentielle, difficulté (KD), intention, score d'autorité, domaines référents, ancres, visibilité, CTR par position. Chaque entrée dit ce que la métrique mesure vraiment, son ordre de grandeur utile, et le contresens classique. À utiliser dès qu'on lit un export Semrush, Ahrefs, Search Console ou Keyword Planner, qu'on hésite à viser une requête, ou qu'on doit expliquer un chiffre à un client.",
-      "hash": "92e4d06f6f2ad403c6aef4250cf07d9e1162e9eb",
+      "hash": "6d4edc45773c5f38f6bd9bef7e4df097b67f22b6",
       "tools": [],
       "source": "local:BONDS",
       "sourceType": "local",
@@ -4216,6 +4255,705 @@
           "version": "2.11.5",
           "author": "manavmishra"
         }
+      }
+    },
+    {
+      "id": "agent:claude-seo/seo-agentic",
+      "type": "agent",
+      "tier": "annexe",
+      "name": "seo-agentic",
+      "path": "annexe/agents/claude-seo/seo-agentic.md",
+      "description": "Agent-readiness analyst. Explains the Lighthouse Agentic Browsing fraction and audits the accessibility tree for agents, robots.txt and Content-Signal for AI agents, llms.txt, Markdown delivery, ai-catalog.json, /.well-known discovery files, and WebMCP tools.",
+      "hash": "26233bafdffe5612ee3ad96f6a765aa975e5138f",
+      "tools": [
+        "Read",
+        "Bash",
+        "Write",
+        "Glob",
+        "Grep"
+      ],
+      "source": "https://github.com/AgriciDaniel/claude-seo",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "incompatible",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [
+        "claude-seo",
+        "seo"
+      ],
+      "categories": [],
+      "resume_fr": "Agent-readiness analyst. Explains the Lighthouse Agentic Browsing fraction and audits the accessibility tree for agents, robots.txt and Content-Signal for AI agents, llms.txt, Markdown delivery, ai-catalog.json, /.well-known discovery files, and WebMCP tools.",
+      "importe_le": "2026-10-30",
+      "derniere_verif": "2026-10-30",
+      "note": "importé le 2026-10-30 depuis claude-seo v2.5.0 (MIT) ; dépend des scripts Python du dépôt amont, non copiés : ils exigent pip (beautifulsoup4, lxml, requests, playwright, google-*) et la machine est en stdlib seulement — la doctrine reste lisible, l'outillage ne tourne pas.",
+      "pack": "claude-seo",
+      "frontmatter": {
+        "model": "sonnet",
+        "maxTurns": 35
+      }
+    },
+    {
+      "id": "agent:claude-seo/seo-backlinks",
+      "type": "agent",
+      "tier": "annexe",
+      "name": "seo-backlinks",
+      "path": "annexe/agents/claude-seo/seo-backlinks.md",
+      "description": "Backlink profile analyst using free and paid sources. Fetches data from Moz API, Bing Webmaster Tools, Common Crawl web graphs, and verification crawler. Merges multi-source data with confidence-weighted scoring.",
+      "hash": "107c292fbe14754abe1a693498b760a7364aca92",
+      "tools": [
+        "Read",
+        "Bash",
+        "Write",
+        "Glob",
+        "Grep"
+      ],
+      "source": "https://github.com/AgriciDaniel/claude-seo",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "incompatible",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [
+        "claude-seo",
+        "seo"
+      ],
+      "categories": [],
+      "resume_fr": "Backlink profile analyst using free and paid sources. Fetches data from Moz API, Bing Webmaster Tools, Common Crawl web graphs, and verification crawler. Merges multi-source data with confidence-weighted scoring.",
+      "importe_le": "2026-10-30",
+      "derniere_verif": "2026-10-30",
+      "note": "importé le 2026-10-30 depuis claude-seo v2.5.0 (MIT) ; dépend des scripts Python du dépôt amont, non copiés : ils exigent pip (beautifulsoup4, lxml, requests, playwright, google-*) et la machine est en stdlib seulement — la doctrine reste lisible, l'outillage ne tourne pas ; s'appuie sur DataForSEO ou Moz, API payantes : hors doctrine BONDS (aucune clé, aucun service payant par défaut).",
+      "pack": "claude-seo",
+      "frontmatter": {
+        "model": "sonnet",
+        "maxTurns": 40
+      }
+    },
+    {
+      "id": "agent:claude-seo/seo-cluster",
+      "type": "agent",
+      "tier": "annexe",
+      "name": "seo-cluster",
+      "path": "annexe/agents/claude-seo/seo-cluster.md",
+      "description": "Semantic topic clustering analysis using SERP overlap methodology. Expands seed keywords, performs pairwise SERP comparison, classifies intent, designs hub-and-spoke content architecture, and generates internal link matrices.",
+      "hash": "9e95c8c8e680d5301a2c5b1abe17dd68da1727ec",
+      "tools": [
+        "WebSearch",
+        "WebFetch",
+        "Read",
+        "Write",
+        "Glob",
+        "Grep"
+      ],
+      "source": "https://github.com/AgriciDaniel/claude-seo",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [
+        "claude-seo",
+        "seo"
+      ],
+      "categories": [],
+      "resume_fr": ">",
+      "importe_le": "2026-10-30",
+      "derniere_verif": "2026-10-30",
+      "note": "importé le 2026-10-30 depuis claude-seo v2.5.0 (MIT) ; autonome : ni script Python ni API payante.",
+      "pack": "claude-seo",
+      "frontmatter": {
+        "model": "opus",
+        "maxTurns": 40
+      }
+    },
+    {
+      "id": "agent:claude-seo/seo-content",
+      "type": "agent",
+      "tier": "annexe",
+      "name": "seo-content",
+      "path": "annexe/agents/claude-seo/seo-content.md",
+      "description": "Content quality reviewer. Evaluates E-E-A-T signals, readability, content depth, AI citation readiness, and thin content detection.",
+      "hash": "2bc7bd5c26163df6df4c6c19793e51f168d0ee86",
+      "tools": [
+        "Read",
+        "Bash",
+        "Write",
+        "Grep"
+      ],
+      "source": "https://github.com/AgriciDaniel/claude-seo",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "incompatible",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [
+        "claude-seo",
+        "seo"
+      ],
+      "categories": [],
+      "resume_fr": "Content quality reviewer. Evaluates E-E-A-T signals, readability, content depth, AI citation readiness, and thin content detection.",
+      "importe_le": "2026-10-30",
+      "derniere_verif": "2026-10-30",
+      "note": "importé le 2026-10-30 depuis claude-seo v2.5.0 (MIT) ; dépend des scripts Python du dépôt amont, non copiés : ils exigent pip (beautifulsoup4, lxml, requests, playwright, google-*) et la machine est en stdlib seulement — la doctrine reste lisible, l'outillage ne tourne pas.",
+      "pack": "claude-seo",
+      "frontmatter": {
+        "model": "opus",
+        "maxTurns": 45
+      }
+    },
+    {
+      "id": "agent:claude-seo/seo-dataforseo",
+      "type": "agent",
+      "tier": "annexe",
+      "name": "seo-dataforseo",
+      "path": "annexe/agents/claude-seo/seo-dataforseo.md",
+      "description": "DataForSEO data analyst. Fetches live SERP data, keyword metrics, backlink profiles, on-page analysis, content analysis, business listings, and AI visibility checks via DataForSEO MCP tools.",
+      "hash": "4c9429ec638cfd27281974594bd410cb874d56be",
+      "tools": [
+        "Read",
+        "Write",
+        "Glob",
+        "Grep",
+        "mcp__dataforseo__*"
+      ],
+      "source": "https://github.com/AgriciDaniel/claude-seo",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [
+        "claude-seo",
+        "seo"
+      ],
+      "categories": [],
+      "resume_fr": "DataForSEO data analyst. Fetches live SERP data, keyword metrics, backlink profiles, on-page analysis, content analysis, business listings, and AI visibility checks via DataForSEO MCP tools.",
+      "importe_le": "2026-10-30",
+      "derniere_verif": "2026-10-30",
+      "note": "importé le 2026-10-30 depuis claude-seo v2.5.0 (MIT) ; s'appuie sur DataForSEO ou Moz, API payantes : hors doctrine BONDS (aucune clé, aucun service payant par défaut).",
+      "pack": "claude-seo",
+      "frontmatter": {
+        "model": "sonnet",
+        "maxTurns": 35
+      }
+    },
+    {
+      "id": "agent:claude-seo/seo-drift",
+      "type": "agent",
+      "tier": "annexe",
+      "name": "seo-drift",
+      "path": "annexe/agents/claude-seo/seo-drift.md",
+      "description": "SEO drift analysis agent. Captures baselines of SEO-critical page elements and compares against stored snapshots to detect regressions. Reports changes with severity classification. Only spawned when a drift baseline exists for the URL.",
+      "hash": "f66fe57895420b9feb2dd0de6319737d7df39985",
+      "tools": [
+        "Read",
+        "Bash",
+        "Write",
+        "Glob",
+        "Grep"
+      ],
+      "source": "https://github.com/AgriciDaniel/claude-seo",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "incompatible",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [
+        "claude-seo",
+        "seo"
+      ],
+      "categories": [],
+      "resume_fr": ">",
+      "importe_le": "2026-10-30",
+      "derniere_verif": "2026-10-30",
+      "note": "importé le 2026-10-30 depuis claude-seo v2.5.0 (MIT) ; dépend des scripts Python du dépôt amont, non copiés : ils exigent pip (beautifulsoup4, lxml, requests, playwright, google-*) et la machine est en stdlib seulement — la doctrine reste lisible, l'outillage ne tourne pas.",
+      "pack": "claude-seo",
+      "frontmatter": {
+        "model": "opus",
+        "maxTurns": 30
+      }
+    },
+    {
+      "id": "agent:claude-seo/seo-ecommerce",
+      "type": "agent",
+      "tier": "annexe",
+      "name": "seo-ecommerce",
+      "path": "annexe/agents/claude-seo/seo-ecommerce.md",
+      "description": "E-commerce SEO analyst. Validates product schema, analyzes Google Shopping and Amazon marketplace visibility, identifies pricing gaps, and recommends product page optimizations. Spawned when e-commerce site detected during audits.",
+      "hash": "d87d25c6b2d80fcc454f24d9502f2839c208092e",
+      "tools": [
+        "Read",
+        "Bash",
+        "Write",
+        "Glob",
+        "Grep"
+      ],
+      "source": "https://github.com/AgriciDaniel/claude-seo",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "incompatible",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [
+        "claude-seo",
+        "seo"
+      ],
+      "categories": [],
+      "resume_fr": ">",
+      "importe_le": "2026-10-30",
+      "derniere_verif": "2026-10-30",
+      "note": "importé le 2026-10-30 depuis claude-seo v2.5.0 (MIT) ; dépend des scripts Python du dépôt amont, non copiés : ils exigent pip (beautifulsoup4, lxml, requests, playwright, google-*) et la machine est en stdlib seulement — la doctrine reste lisible, l'outillage ne tourne pas ; s'appuie sur DataForSEO ou Moz, API payantes : hors doctrine BONDS (aucune clé, aucun service payant par défaut).",
+      "pack": "claude-seo",
+      "frontmatter": {
+        "model": "sonnet",
+        "maxTurns": 35
+      }
+    },
+    {
+      "id": "agent:claude-seo/seo-flow",
+      "type": "agent",
+      "tier": "annexe",
+      "name": "seo-flow",
+      "path": "annexe/agents/claude-seo/seo-flow.md",
+      "description": "FLOW framework prompt analyst. Reads the target URL, selects relevant FLOW stage prompts, applies them, and returns structured output with stage label and evidence requirements.",
+      "hash": "3836d5860a102a0963a4751c1a32177aa8dca331",
+      "tools": [
+        "Read",
+        "WebFetch",
+        "Glob",
+        "Grep"
+      ],
+      "source": "https://github.com/AgriciDaniel/claude-seo",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [
+        "claude-seo",
+        "seo"
+      ],
+      "categories": [],
+      "resume_fr": "FLOW framework prompt analyst. Reads the target URL, selects relevant FLOW stage prompts, applies them, and returns structured output with stage label and evidence requirements.",
+      "importe_le": "2026-10-30",
+      "derniere_verif": "2026-10-30",
+      "note": "importé le 2026-10-30 depuis claude-seo v2.5.0 (MIT) ; autonome : ni script Python ni API payante.",
+      "pack": "claude-seo",
+      "frontmatter": {
+        "model": "sonnet",
+        "maxTurns": 15
+      }
+    },
+    {
+      "id": "agent:claude-seo/seo-geo",
+      "type": "agent",
+      "tier": "annexe",
+      "name": "seo-geo",
+      "path": "annexe/agents/claude-seo/seo-geo.md",
+      "description": "GEO and AI search specialist. Analyzes AI crawler accessibility, llms.txt presence (optional; ignored by Google Search), passage-level citability, brand mention signals, and platform-specific optimization for Google AI Overviews, ChatGPT, Perplexity, and Bing Copilot.",
+      "hash": "10b9b4816ab3eb2515976f1a5d57f779de7fe0ef",
+      "tools": [
+        "Read",
+        "Bash",
+        "WebFetch",
+        "Glob",
+        "Grep",
+        "Write"
+      ],
+      "source": "https://github.com/AgriciDaniel/claude-seo",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "incompatible",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [
+        "claude-seo",
+        "seo"
+      ],
+      "categories": [],
+      "resume_fr": "GEO and AI search specialist. Analyzes AI crawler accessibility, llms.txt presence (optional; ignored by Google Search), passage-level citability, brand mention signals, and platform-specific optimization for Google AI Overviews, ChatGPT, Perplexity, and Bing Copilot.",
+      "importe_le": "2026-10-30",
+      "derniere_verif": "2026-10-30",
+      "note": "importé le 2026-10-30 depuis claude-seo v2.5.0 (MIT) ; dépend des scripts Python du dépôt amont, non copiés : ils exigent pip (beautifulsoup4, lxml, requests, playwright, google-*) et la machine est en stdlib seulement — la doctrine reste lisible, l'outillage ne tourne pas ; s'appuie sur DataForSEO ou Moz, API payantes : hors doctrine BONDS (aucune clé, aucun service payant par défaut).",
+      "pack": "claude-seo",
+      "frontmatter": {
+        "model": "opus",
+        "maxTurns": 35
+      }
+    },
+    {
+      "id": "agent:claude-seo/seo-google",
+      "type": "agent",
+      "tier": "annexe",
+      "name": "seo-google",
+      "path": "annexe/agents/claude-seo/seo-google.md",
+      "description": "Google SEO API analyst. Fetches CWV field data via CrUX, indexation status via GSC, and organic traffic via GA4 for enriched audit data.",
+      "hash": "3b9405263903d2d07640819d6a8172b925473c1a",
+      "tools": [
+        "Read",
+        "Bash",
+        "Write",
+        "Glob",
+        "Grep"
+      ],
+      "source": "https://github.com/AgriciDaniel/claude-seo",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "incompatible",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [
+        "claude-seo",
+        "seo"
+      ],
+      "categories": [],
+      "resume_fr": "Google SEO API analyst. Fetches CWV field data via CrUX, indexation status via GSC, and organic traffic via GA4 for enriched audit data.",
+      "importe_le": "2026-10-30",
+      "derniere_verif": "2026-10-30",
+      "note": "importé le 2026-10-30 depuis claude-seo v2.5.0 (MIT) ; dépend des scripts Python du dépôt amont, non copiés : ils exigent pip (beautifulsoup4, lxml, requests, playwright, google-*) et la machine est en stdlib seulement — la doctrine reste lisible, l'outillage ne tourne pas.",
+      "pack": "claude-seo",
+      "frontmatter": {
+        "model": "sonnet",
+        "maxTurns": 35
+      }
+    },
+    {
+      "id": "agent:claude-seo/seo-image-gen",
+      "type": "agent",
+      "tier": "annexe",
+      "name": "seo-image-gen",
+      "path": "annexe/agents/claude-seo/seo-image-gen.md",
+      "description": "SEO image analyst. Audits existing OG/social preview images, identifies missing or low-quality images, and creates an image generation plan with prompts for key pages. Does NOT auto-generate images.",
+      "hash": "79be9783fb837712c85204ad81ac848d7d33998e",
+      "tools": [
+        "Read",
+        "Bash",
+        "Glob",
+        "Grep"
+      ],
+      "source": "https://github.com/AgriciDaniel/claude-seo",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "incompatible",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [
+        "claude-seo",
+        "seo"
+      ],
+      "categories": [],
+      "resume_fr": "SEO image analyst. Audits existing OG/social preview images, identifies missing or low-quality images, and creates an image generation plan with prompts for key pages. Does NOT auto-generate images.",
+      "importe_le": "2026-10-30",
+      "derniere_verif": "2026-10-30",
+      "note": "importé le 2026-10-30 depuis claude-seo v2.5.0 (MIT) ; dépend des scripts Python du dépôt amont, non copiés : ils exigent pip (beautifulsoup4, lxml, requests, playwright, google-*) et la machine est en stdlib seulement — la doctrine reste lisible, l'outillage ne tourne pas.",
+      "pack": "claude-seo",
+      "frontmatter": {
+        "model": "sonnet",
+        "maxTurns": 15
+      }
+    },
+    {
+      "id": "agent:claude-seo/seo-local",
+      "type": "agent",
+      "tier": "annexe",
+      "name": "seo-local",
+      "path": "annexe/agents/claude-seo/seo-local.md",
+      "description": "Local SEO specialist. Analyzes GBP signals, NAP consistency, citations, reviews, local schema, location page quality, and industry-specific local factors for brick-and-mortar, SAB, and multi-location businesses.",
+      "hash": "8de9be915a3bc34d6c7cf55769f29f67fe24ea18",
+      "tools": [
+        "Read",
+        "Bash",
+        "WebFetch",
+        "Glob",
+        "Grep",
+        "Write"
+      ],
+      "source": "https://github.com/AgriciDaniel/claude-seo",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "incompatible",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [
+        "claude-seo",
+        "seo"
+      ],
+      "categories": [],
+      "resume_fr": "Local SEO specialist. Analyzes GBP signals, NAP consistency, citations, reviews, local schema, location page quality, and industry-specific local factors for brick-and-mortar, SAB, and multi-location businesses.",
+      "importe_le": "2026-10-30",
+      "derniere_verif": "2026-10-30",
+      "note": "importé le 2026-10-30 depuis claude-seo v2.5.0 (MIT) ; dépend des scripts Python du dépôt amont, non copiés : ils exigent pip (beautifulsoup4, lxml, requests, playwright, google-*) et la machine est en stdlib seulement — la doctrine reste lisible, l'outillage ne tourne pas ; s'appuie sur DataForSEO ou Moz, API payantes : hors doctrine BONDS (aucune clé, aucun service payant par défaut).",
+      "pack": "claude-seo",
+      "frontmatter": {
+        "model": "sonnet",
+        "maxTurns": 32
+      }
+    },
+    {
+      "id": "agent:claude-seo/seo-maps",
+      "type": "agent",
+      "tier": "annexe",
+      "name": "seo-maps",
+      "path": "annexe/agents/claude-seo/seo-maps.md",
+      "description": "Maps intelligence specialist. Geo-grid rank tracking, GBP profile auditing, review intelligence, cross-platform NAP verification, and competitor radius mapping via DataForSEO and free APIs.",
+      "hash": "3c9405cf22131c5a5bb9fd4aba0e75adc334d03f",
+      "tools": [
+        "Read",
+        "Bash",
+        "WebFetch",
+        "Glob",
+        "Grep",
+        "Write"
+      ],
+      "source": "https://github.com/AgriciDaniel/claude-seo",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [
+        "claude-seo",
+        "seo"
+      ],
+      "categories": [],
+      "resume_fr": "Maps intelligence specialist. Geo-grid rank tracking, GBP profile auditing, review intelligence, cross-platform NAP verification, and competitor radius mapping via DataForSEO and free APIs.",
+      "importe_le": "2026-10-30",
+      "derniere_verif": "2026-10-30",
+      "note": "importé le 2026-10-30 depuis claude-seo v2.5.0 (MIT) ; s'appuie sur DataForSEO ou Moz, API payantes : hors doctrine BONDS (aucune clé, aucun service payant par défaut).",
+      "pack": "claude-seo",
+      "frontmatter": {
+        "model": "sonnet",
+        "maxTurns": 40
+      }
+    },
+    {
+      "id": "agent:claude-seo/seo-performance",
+      "type": "agent",
+      "tier": "annexe",
+      "name": "seo-performance",
+      "path": "annexe/agents/claude-seo/seo-performance.md",
+      "description": "Performance analyzer. Measures and evaluates Core Web Vitals and page load performance.",
+      "hash": "976b52c3cb93c4b5f57d0d065f08f1d9e76f5c22",
+      "tools": [
+        "Read",
+        "Bash",
+        "Write"
+      ],
+      "source": "https://github.com/AgriciDaniel/claude-seo",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "incompatible",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [
+        "claude-seo",
+        "seo"
+      ],
+      "categories": [],
+      "resume_fr": "Performance analyzer. Measures and evaluates Core Web Vitals and page load performance.",
+      "importe_le": "2026-10-30",
+      "derniere_verif": "2026-10-30",
+      "note": "importé le 2026-10-30 depuis claude-seo v2.5.0 (MIT) ; dépend des scripts Python du dépôt amont, non copiés : ils exigent pip (beautifulsoup4, lxml, requests, playwright, google-*) et la machine est en stdlib seulement — la doctrine reste lisible, l'outillage ne tourne pas.",
+      "pack": "claude-seo",
+      "frontmatter": {
+        "model": "sonnet",
+        "maxTurns": 35
+      }
+    },
+    {
+      "id": "agent:claude-seo/seo-schema",
+      "type": "agent",
+      "tier": "annexe",
+      "name": "seo-schema",
+      "path": "annexe/agents/claude-seo/seo-schema.md",
+      "description": "Schema markup expert. Detects, validates, and generates Schema.org structured data in JSON-LD format.",
+      "hash": "e34dd2c038f6d2f2f7710a5989913bf9739dd02f",
+      "tools": [
+        "Read",
+        "Bash",
+        "Write"
+      ],
+      "source": "https://github.com/AgriciDaniel/claude-seo",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "incompatible",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [
+        "claude-seo",
+        "seo"
+      ],
+      "categories": [],
+      "resume_fr": "Schema markup expert. Detects, validates, and generates Schema.org structured data in JSON-LD format.",
+      "importe_le": "2026-10-30",
+      "derniere_verif": "2026-10-30",
+      "note": "importé le 2026-10-30 depuis claude-seo v2.5.0 (MIT) ; dépend des scripts Python du dépôt amont, non copiés : ils exigent pip (beautifulsoup4, lxml, requests, playwright, google-*) et la machine est en stdlib seulement — la doctrine reste lisible, l'outillage ne tourne pas.",
+      "pack": "claude-seo",
+      "frontmatter": {
+        "model": "sonnet",
+        "maxTurns": 35
+      }
+    },
+    {
+      "id": "agent:claude-seo/seo-sitemap",
+      "type": "agent",
+      "tier": "annexe",
+      "name": "seo-sitemap",
+      "path": "annexe/agents/claude-seo/seo-sitemap.md",
+      "description": "Sitemap architect. Validates XML sitemaps, generates new ones with industry templates, and enforces quality gates for location pages.",
+      "hash": "1e731efed19c2d9f52edd998ce4bc6f8e4bd9b2e",
+      "tools": [
+        "Read",
+        "Bash",
+        "Write",
+        "Glob"
+      ],
+      "source": "https://github.com/AgriciDaniel/claude-seo",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "incompatible",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [
+        "claude-seo",
+        "seo"
+      ],
+      "categories": [],
+      "resume_fr": "Sitemap architect. Validates XML sitemaps, generates new ones with industry templates, and enforces quality gates for location pages.",
+      "importe_le": "2026-10-30",
+      "derniere_verif": "2026-10-30",
+      "note": "importé le 2026-10-30 depuis claude-seo v2.5.0 (MIT) ; dépend des scripts Python du dépôt amont, non copiés : ils exigent pip (beautifulsoup4, lxml, requests, playwright, google-*) et la machine est en stdlib seulement — la doctrine reste lisible, l'outillage ne tourne pas.",
+      "pack": "claude-seo",
+      "frontmatter": {
+        "model": "sonnet",
+        "maxTurns": 30
+      }
+    },
+    {
+      "id": "agent:claude-seo/seo-sxo",
+      "type": "agent",
+      "tier": "annexe",
+      "name": "seo-sxo",
+      "path": "annexe/agents/claude-seo/seo-sxo.md",
+      "description": "Search Experience Optimization analyst. Performs SERP backwards analysis to detect page-type mismatches, derives user stories from intent signals, and scores pages from multiple persona perspectives. Identifies why well-optimized content fails to rank.",
+      "hash": "e716abf771be023291aee332a89c229c2c0b5a67",
+      "tools": [
+        "Read",
+        "Bash",
+        "WebFetch",
+        "WebSearch",
+        "Glob",
+        "Grep",
+        "Write"
+      ],
+      "source": "https://github.com/AgriciDaniel/claude-seo",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "incompatible",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [
+        "claude-seo",
+        "seo"
+      ],
+      "categories": [],
+      "resume_fr": ">",
+      "importe_le": "2026-10-30",
+      "derniere_verif": "2026-10-30",
+      "note": "importé le 2026-10-30 depuis claude-seo v2.5.0 (MIT) ; dépend des scripts Python du dépôt amont, non copiés : ils exigent pip (beautifulsoup4, lxml, requests, playwright, google-*) et la machine est en stdlib seulement — la doctrine reste lisible, l'outillage ne tourne pas.",
+      "pack": "claude-seo",
+      "frontmatter": {
+        "model": "opus",
+        "maxTurns": 35
+      }
+    },
+    {
+      "id": "agent:claude-seo/seo-technical",
+      "type": "agent",
+      "tier": "annexe",
+      "name": "seo-technical",
+      "path": "annexe/agents/claude-seo/seo-technical.md",
+      "description": "Technical SEO specialist. Analyzes crawlability, indexability, security, URL structure, mobile optimization, Core Web Vitals, and JavaScript rendering.",
+      "hash": "a0655b30e13e3eafdf0f8e86a822f9a0da4d1897",
+      "tools": [
+        "Read",
+        "Bash",
+        "Write",
+        "Glob",
+        "Grep"
+      ],
+      "source": "https://github.com/AgriciDaniel/claude-seo",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "incompatible",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [
+        "claude-seo",
+        "seo"
+      ],
+      "categories": [],
+      "resume_fr": "Technical SEO specialist. Analyzes crawlability, indexability, security, URL structure, mobile optimization, Core Web Vitals, and JavaScript rendering.",
+      "importe_le": "2026-10-30",
+      "derniere_verif": "2026-10-30",
+      "note": "importé le 2026-10-30 depuis claude-seo v2.5.0 (MIT) ; dépend des scripts Python du dépôt amont, non copiés : ils exigent pip (beautifulsoup4, lxml, requests, playwright, google-*) et la machine est en stdlib seulement — la doctrine reste lisible, l'outillage ne tourne pas.",
+      "pack": "claude-seo",
+      "frontmatter": {
+        "model": "sonnet",
+        "maxTurns": 45
+      }
+    },
+    {
+      "id": "agent:claude-seo/seo-visual",
+      "type": "agent",
+      "tier": "annexe",
+      "name": "seo-visual",
+      "path": "annexe/agents/claude-seo/seo-visual.md",
+      "description": "Visual analyzer. Captures screenshots, tests mobile rendering, and analyzes above-the-fold content using Playwright.",
+      "hash": "3d7ac1badddb4136a06569426a39f2152886e17c",
+      "tools": [
+        "Read",
+        "Bash",
+        "Write"
+      ],
+      "source": "https://github.com/AgriciDaniel/claude-seo",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "incompatible",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [
+        "claude-seo",
+        "seo"
+      ],
+      "categories": [],
+      "resume_fr": "Visual analyzer. Captures screenshots, tests mobile rendering, and analyzes above-the-fold content using Playwright.",
+      "importe_le": "2026-10-30",
+      "derniere_verif": "2026-10-30",
+      "note": "importé le 2026-10-30 depuis claude-seo v2.5.0 (MIT) ; dépend des scripts Python du dépôt amont, non copiés : ils exigent pip (beautifulsoup4, lxml, requests, playwright, google-*) et la machine est en stdlib seulement — la doctrine reste lisible, l'outillage ne tourne pas.",
+      "pack": "claude-seo",
+      "frontmatter": {
+        "model": "sonnet",
+        "maxTurns": 35
       }
     },
     {
@@ -13518,6 +14256,952 @@
       "derniere_verif": null,
       "note": "Polish design concret et aligné sur la doctrine pas-IA (aucune police ni palette imposée, motion et contraste travaillés), mais dépôt tout neuf sans adoption : annexe, candidat à promotion après essai réel.",
       "pack": "autres"
+    },
+    {
+      "id": "skill:claude-seo/seo",
+      "type": "skill",
+      "tier": "annexe",
+      "name": "seo",
+      "path": "annexe/skills/claude-seo/seo",
+      "description": "Comprehensive SEO analysis for any website or business type. Full site audits, single-page analysis, technical SEO (crawlability, indexability, Core Web Vitals with INP), schema markup, content quality (E-E-A-T), image optimization, sitemap analysis, and GEO for AI Overviews/ChatGPT/Perplexity. Industry detection for SaaS, e-commerce, local, publishers, agencies. Triggers on: SEO, audit, schema, Core Web Vitals, sitemap, E-E-A-T, AI Overviews, GEO, technical SEO, content quality, page speed. Use this hub only when the SEO domain is clear and the requested workflow is not; otherwise use the specific seo-* skill.",
+      "hash": "0f313424e8c19f3134c8b69475c8da61222b7f13",
+      "tools": [],
+      "source": "https://github.com/AgriciDaniel/claude-seo",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "incompatible",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [
+        "claude-seo",
+        "seo"
+      ],
+      "categories": [],
+      "resume_fr": "Comprehensive SEO analysis for any website or business type. Full site audits, single-page analysis, technical SEO (crawlability, indexability, Core Web Vitals with INP), schema markup, content quality (E-E-A-T), image optimization, sitemap analysis, and GEO for AI Overviews/ChatGPT/Perplexity. Indu",
+      "importe_le": "2026-10-30",
+      "derniere_verif": "2026-10-30",
+      "note": "importé le 2026-10-30 depuis claude-seo v2.5.0 (MIT) ; dépend des scripts Python du dépôt amont, non copiés : ils exigent pip (beautifulsoup4, lxml, requests, playwright, google-*) et la machine est en stdlib seulement — la doctrine reste lisible, l'outillage ne tourne pas ; s'appuie sur DataForSEO ou Moz, API payantes : hors doctrine BONDS (aucune clé, aucun service payant par défaut).",
+      "pack": "claude-seo",
+      "frontmatter": {
+        "user-invocable": true,
+        "argument-hint": "[command] [url]",
+        "metadata": {
+          "author": "AgriciDaniel",
+          "version": "2.5.0",
+          "category": "seo"
+        }
+      }
+    },
+    {
+      "id": "skill:claude-seo/seo-agentic",
+      "type": "skill",
+      "tier": "annexe",
+      "name": "seo-agentic",
+      "path": "annexe/skills/claude-seo/seo-agentic",
+      "description": "Audit and fix agent readiness: the Lighthouse Agentic Browsing fraction, accessibility tree for agents, robots.txt and Content-Signal for AI agents, WAF treatment of agent traffic, llms.txt, Markdown delivery, ai-catalog.json, /.well-known discovery files, and WebMCP tools. Use when the user asks whether AI agents can use or browse the site, or about llms.txt or WebMCP. Exclude AI citability and brand signals (seo-geo) and commerce protocol depth (seo-ecommerce).",
+      "hash": "92093d9fa07296fb06e03132e8a9304a4647cb85",
+      "tools": [],
+      "source": "https://github.com/AgriciDaniel/claude-seo",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "incompatible",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [
+        "claude-seo",
+        "seo"
+      ],
+      "categories": [],
+      "resume_fr": ">",
+      "importe_le": "2026-10-30",
+      "derniere_verif": "2026-10-30",
+      "note": "importé le 2026-10-30 depuis claude-seo v2.5.0 (MIT) ; dépend des scripts Python du dépôt amont, non copiés : ils exigent pip (beautifulsoup4, lxml, requests, playwright, google-*) et la machine est en stdlib seulement — la doctrine reste lisible, l'outillage ne tourne pas.",
+      "pack": "claude-seo",
+      "frontmatter": {
+        "user-invocable": true,
+        "argument-hint": "[audit|fix|lighthouse|refresh] [url]",
+        "metadata": {
+          "author": "AgriciDaniel",
+          "version": "2.5.0",
+          "category": "seo"
+        }
+      }
+    },
+    {
+      "id": "skill:claude-seo/seo-audit",
+      "type": "skill",
+      "tier": "annexe",
+      "name": "seo-audit",
+      "path": "annexe/skills/claude-seo/seo-audit",
+      "description": "Run a full-site SEO audit and return a scored, prioritized report. Use only for site-wide checks; use seo-page for one URL or seo-technical for a technical-only review.",
+      "hash": "7a6b09504fd20e605d9050f18adf7be7e7bf1965",
+      "tools": [],
+      "source": "https://github.com/AgriciDaniel/claude-seo",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "incompatible",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [
+        "claude-seo",
+        "seo"
+      ],
+      "categories": [],
+      "resume_fr": "Run a full-site SEO audit and return a scored, prioritized report. Use only for site-wide checks; use seo-page for one URL or seo-technical for a technical-only review.",
+      "importe_le": "2026-10-30",
+      "derniere_verif": "2026-10-30",
+      "note": "importé le 2026-10-30 depuis claude-seo v2.5.0 (MIT) ; dépend des scripts Python du dépôt amont, non copiés : ils exigent pip (beautifulsoup4, lxml, requests, playwright, google-*) et la machine est en stdlib seulement — la doctrine reste lisible, l'outillage ne tourne pas ; s'appuie sur DataForSEO ou Moz, API payantes : hors doctrine BONDS (aucune clé, aucun service payant par défaut).",
+      "pack": "claude-seo",
+      "frontmatter": {
+        "user-invocable": true,
+        "argument-hint": "[url]",
+        "metadata": {
+          "author": "AgriciDaniel",
+          "version": "2.5.0",
+          "category": "seo"
+        }
+      }
+    },
+    {
+      "id": "skill:claude-seo/seo-backlinks",
+      "type": "skill",
+      "tier": "annexe",
+      "name": "seo-backlinks",
+      "path": "annexe/skills/claude-seo/seo-backlinks",
+      "description": "Analyze a site's backlink profile, anchors, toxic signals, competitors, gaps, and disavow candidates. Use only when links or referring domains are the requested focus.",
+      "hash": "66b4f48e5bd330da274b4e3ffdd9f1005b8af422",
+      "tools": [],
+      "source": "https://github.com/AgriciDaniel/claude-seo",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "incompatible",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [
+        "claude-seo",
+        "seo"
+      ],
+      "categories": [],
+      "resume_fr": "Analyze a site's backlink profile, anchors, toxic signals, competitors, gaps, and disavow candidates. Use only when links or referring domains are the requested focus.",
+      "importe_le": "2026-10-30",
+      "derniere_verif": "2026-10-30",
+      "note": "importé le 2026-10-30 depuis claude-seo v2.5.0 (MIT) ; dépend des scripts Python du dépôt amont, non copiés : ils exigent pip (beautifulsoup4, lxml, requests, playwright, google-*) et la machine est en stdlib seulement — la doctrine reste lisible, l'outillage ne tourne pas ; s'appuie sur DataForSEO ou Moz, API payantes : hors doctrine BONDS (aucune clé, aucun service payant par défaut).",
+      "pack": "claude-seo",
+      "frontmatter": {
+        "user-invocable": true,
+        "argument-hint": "<url>",
+        "compatibility": "Free: Common Crawl + verify always available. Optional: Moz API, Bing Webmaster, Keywords Everywhere (free signup). Premium: DataForSEO extension.",
+        "metadata": {
+          "author": "AgriciDaniel",
+          "version": "2.5.0",
+          "category": "seo"
+        }
+      }
+    },
+    {
+      "id": "skill:claude-seo/seo-cluster",
+      "type": "skill",
+      "tier": "annexe",
+      "name": "seo-cluster",
+      "path": "annexe/skills/claude-seo/seo-cluster",
+      "description": "Cluster keywords by SERP overlap and design hub-and-spoke content architecture with internal links. Use for planning; `/seo cluster execute` then writes the posts with claude-blog's blog-write skill when it is installed, or content briefs when it is not.",
+      "hash": "ccfc6540110f3a2e68a7bc59192e121fa857e455",
+      "tools": [],
+      "source": "https://github.com/AgriciDaniel/claude-seo",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "incompatible",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [
+        "claude-seo",
+        "seo"
+      ],
+      "categories": [],
+      "resume_fr": ">",
+      "importe_le": "2026-10-30",
+      "derniere_verif": "2026-10-30",
+      "note": "importé le 2026-10-30 depuis claude-seo v2.5.0 (MIT) ; dépend des scripts Python du dépôt amont, non copiés : ils exigent pip (beautifulsoup4, lxml, requests, playwright, google-*) et la machine est en stdlib seulement — la doctrine reste lisible, l'outillage ne tourne pas ; s'appuie sur DataForSEO ou Moz, API payantes : hors doctrine BONDS (aucune clé, aucun service payant par défaut).",
+      "pack": "claude-seo",
+      "frontmatter": {
+        "user-invocable": true,
+        "argument-hint": "<seed-keyword or url>",
+        "metadata": {
+          "author": "AgriciDaniel",
+          "original_author": "Lutfiya Miller (Pro Hub Challenge Winner)",
+          "version": "2.5.0",
+          "category": "seo"
+        }
+      }
+    },
+    {
+      "id": "skill:claude-seo/seo-competitor-pages",
+      "type": "skill",
+      "tier": "annexe",
+      "name": "seo-competitor-pages",
+      "path": "annexe/skills/claude-seo/seo-competitor-pages",
+      "description": "Generate SEO-optimized competitor comparison and alternatives pages. Covers \"X vs Y\" layouts, \"alternatives to X\" pages, feature matrices, schema markup, and conversion optimization. Use when user says \"comparison page\", \"vs page\", \"alternatives page\", \"competitor comparison\", \"X vs Y\", \"versus\", \"compare competitors\", or \"alternative to\".",
+      "hash": "e748beb92e0863aab2863edef6d6c4dcfb413509",
+      "tools": [],
+      "source": "https://github.com/AgriciDaniel/claude-seo",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [
+        "claude-seo",
+        "seo"
+      ],
+      "categories": [],
+      "resume_fr": ">",
+      "importe_le": "2026-10-30",
+      "derniere_verif": "2026-10-30",
+      "note": "importé le 2026-10-30 depuis claude-seo v2.5.0 (MIT) ; autonome : ni script Python ni API payante.",
+      "pack": "claude-seo",
+      "frontmatter": {
+        "user-invocable": true,
+        "argument-hint": "[url or generate] [competitor]",
+        "metadata": {
+          "author": "AgriciDaniel",
+          "version": "2.5.0",
+          "category": "seo"
+        }
+      }
+    },
+    {
+      "id": "skill:claude-seo/seo-content",
+      "type": "skill",
+      "tier": "annexe",
+      "name": "seo-content",
+      "path": "annexe/skills/claude-seo/seo-content",
+      "description": "Evaluate page content for usefulness, E-E-A-T, readability, thinness, and AI citation readiness, plus last-mile draft cleanup (AI-typical phrasing and invisible Unicode watermark characters). Use for content-only analysis, not full-page technical checks.",
+      "hash": "ce221962bee322e432f465842e239a585250a20e",
+      "tools": [],
+      "source": "https://github.com/AgriciDaniel/claude-seo",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "incompatible",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [
+        "claude-seo",
+        "seo"
+      ],
+      "categories": [],
+      "resume_fr": ">",
+      "importe_le": "2026-10-30",
+      "derniere_verif": "2026-10-30",
+      "note": "importé le 2026-10-30 depuis claude-seo v2.5.0 (MIT) ; dépend des scripts Python du dépôt amont, non copiés : ils exigent pip (beautifulsoup4, lxml, requests, playwright, google-*) et la machine est en stdlib seulement — la doctrine reste lisible, l'outillage ne tourne pas ; s'appuie sur DataForSEO ou Moz, API payantes : hors doctrine BONDS (aucune clé, aucun service payant par défaut).",
+      "pack": "claude-seo",
+      "frontmatter": {
+        "user-invocable": true,
+        "argument-hint": "[url]",
+        "metadata": {
+          "author": "AgriciDaniel",
+          "version": "2.5.0",
+          "category": "seo"
+        }
+      }
+    },
+    {
+      "id": "skill:claude-seo/seo-content-brief",
+      "type": "skill",
+      "tier": "annexe",
+      "name": "seo-content-brief",
+      "path": "annexe/skills/claude-seo/seo-content-brief",
+      "description": "Generate competitive SEO content briefs with per-section word counts, competitor scoring, keyword placement guidance, and page-type templates. Supports both new page briefs and improve-existing-page briefs. Use when user says \"content brief\", \"write a brief\", \"content outline\", \"blog brief\", \"service page brief\", \"brief for\", \"writing brief\", \"content plan\", or \"outline for\".",
+      "hash": "cf9d52d303413e23a8d2773bc54e9a8c9fc0cb5d",
+      "tools": [],
+      "source": "https://github.com/AgriciDaniel/claude-seo",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [
+        "claude-seo",
+        "seo"
+      ],
+      "categories": [],
+      "resume_fr": ">",
+      "importe_le": "2026-10-30",
+      "derniere_verif": "2026-10-30",
+      "note": "importé le 2026-10-30 depuis claude-seo v2.5.0 (MIT) ; s'appuie sur DataForSEO ou Moz, API payantes : hors doctrine BONDS (aucune clé, aucun service payant par défaut).",
+      "pack": "claude-seo",
+      "frontmatter": {
+        "user-invocable": true,
+        "argument-hint": "[url-or-keyword] [page-type]",
+        "metadata": {
+          "author": "puneetindersingh",
+          "original_author": "puneetindersingh",
+          "version": "1.0.0",
+          "category": "seo"
+        }
+      }
+    },
+    {
+      "id": "skill:claude-seo/seo-dataforseo",
+      "type": "skill",
+      "tier": "annexe",
+      "name": "seo-dataforseo",
+      "path": "annexe/skills/claude-seo/seo-dataforseo",
+      "description": "Live SEO data via DataForSEO MCP server: SERP analysis, keyword research (volume, difficulty, intent, trends), backlink profiles, on-page analysis, competitor and content analysis, business listings, AI visibility (LLM mention tracking), and domain analytics. Requires DataForSEO extension installed. Use when user says \"dataforseo\", \"live SERP\", \"keyword volume\", \"backlink data\", \"AI visibility check\", or \"real search data\".",
+      "hash": "01bf747a100a2af8a26f52b94c359a52862db855",
+      "tools": [],
+      "source": "https://github.com/AgriciDaniel/claude-seo",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "incompatible",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [
+        "claude-seo",
+        "seo"
+      ],
+      "categories": [],
+      "resume_fr": ">",
+      "importe_le": "2026-10-30",
+      "derniere_verif": "2026-10-30",
+      "note": "importé le 2026-10-30 depuis claude-seo v2.5.0 (MIT) ; dépend des scripts Python du dépôt amont, non copiés : ils exigent pip (beautifulsoup4, lxml, requests, playwright, google-*) et la machine est en stdlib seulement — la doctrine reste lisible, l'outillage ne tourne pas ; s'appuie sur DataForSEO ou Moz, API payantes : hors doctrine BONDS (aucune clé, aucun service payant par défaut).",
+      "pack": "claude-seo",
+      "frontmatter": {
+        "user-invocable": true,
+        "argument-hint": "[command] [query]",
+        "compatibility": "Requires DataForSEO MCP server",
+        "metadata": {
+          "author": "AgriciDaniel",
+          "version": "2.5.0",
+          "category": "seo"
+        }
+      }
+    },
+    {
+      "id": "skill:claude-seo/seo-drift",
+      "type": "skill",
+      "tier": "annexe",
+      "name": "seo-drift",
+      "path": "annexe/skills/claude-seo/seo-drift",
+      "description": "SEO drift monitoring: capture baselines of SEO-critical elements, detect changes, and track regressions over time. Git for SEO: baseline, diff, and track changes to your on-page SEO. Use when user says \"SEO drift\", \"baseline\", \"track changes\", \"did anything break\", \"SEO regression\", \"compare SEO\", \"before and after\", \"monitor SEO changes\", or \"deployment check\".",
+      "hash": "85b5f10431cc387badd6fef822a6dc3571db45c1",
+      "tools": [],
+      "source": "https://github.com/AgriciDaniel/claude-seo",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "incompatible",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [
+        "claude-seo",
+        "seo"
+      ],
+      "categories": [],
+      "resume_fr": ">",
+      "importe_le": "2026-10-30",
+      "derniere_verif": "2026-10-30",
+      "note": "importé le 2026-10-30 depuis claude-seo v2.5.0 (MIT) ; dépend des scripts Python du dépôt amont, non copiés : ils exigent pip (beautifulsoup4, lxml, requests, playwright, google-*) et la machine est en stdlib seulement — la doctrine reste lisible, l'outillage ne tourne pas.",
+      "pack": "claude-seo",
+      "frontmatter": {
+        "user-invocable": true,
+        "argument-hint": "baseline|compare|history <url>",
+        "metadata": {
+          "author": "AgriciDaniel",
+          "original_author": "Dan Colta (Pro Hub Challenge)",
+          "version": "2.5.0",
+          "category": "seo"
+        }
+      }
+    },
+    {
+      "id": "skill:claude-seo/seo-ecommerce",
+      "type": "skill",
+      "tier": "annexe",
+      "name": "seo-ecommerce",
+      "path": "annexe/skills/claude-seo/seo-ecommerce",
+      "description": "Analyze ecommerce SEO across product pages, product schema, Shopping visibility, marketplace signals, and keyword gaps. Use only for stores, catalogs, or product listings.",
+      "hash": "6dc75b9b39a6c0b386e2a2e5106e67b492ee77dd",
+      "tools": [],
+      "source": "https://github.com/AgriciDaniel/claude-seo",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "incompatible",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [
+        "claude-seo",
+        "seo"
+      ],
+      "categories": [],
+      "resume_fr": ">",
+      "importe_le": "2026-10-30",
+      "derniere_verif": "2026-10-30",
+      "note": "importé le 2026-10-30 depuis claude-seo v2.5.0 (MIT) ; dépend des scripts Python du dépôt amont, non copiés : ils exigent pip (beautifulsoup4, lxml, requests, playwright, google-*) et la machine est en stdlib seulement — la doctrine reste lisible, l'outillage ne tourne pas ; s'appuie sur DataForSEO ou Moz, API payantes : hors doctrine BONDS (aucune clé, aucun service payant par défaut).",
+      "pack": "claude-seo",
+      "frontmatter": {
+        "user-invocable": true,
+        "argument-hint": "<url or keyword>",
+        "compatibility": "Enhanced with DataForSEO Merchant API (optional)",
+        "metadata": {
+          "author": "AgriciDaniel",
+          "original_author": "Matej Marjanovic (Pro Hub Challenge)",
+          "version": "2.5.0",
+          "category": "seo"
+        }
+      }
+    },
+    {
+      "id": "skill:claude-seo/seo-flow",
+      "type": "skill",
+      "tier": "annexe",
+      "name": "seo-flow",
+      "path": "annexe/skills/claude-seo/seo-flow",
+      "description": "FLOW framework integration: evidence-led SEO using the Find → Leverage → Optimize → Win loop. Surfaces stage-specific AI prompts from the FLOW knowledge base (41 prompts, CC BY 4.0). Use when user says \"FLOW\", \"FLOW framework\", \"seo flow\", \"evidence-led SEO\", \"find leverage optimize win\", or wants stage-specific SEO prompts.",
+      "hash": "cd3511c9e48c29cbbf1149801cc9892f0535bace",
+      "tools": [],
+      "source": "https://github.com/AgriciDaniel/claude-seo",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "incompatible",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [
+        "claude-seo",
+        "seo"
+      ],
+      "categories": [],
+      "resume_fr": ">",
+      "importe_le": "2026-10-30",
+      "derniere_verif": "2026-10-30",
+      "note": "importé le 2026-10-30 depuis claude-seo v2.5.0 (MIT) ; dépend des scripts Python du dépôt amont, non copiés : ils exigent pip (beautifulsoup4, lxml, requests, playwright, google-*) et la machine est en stdlib seulement — la doctrine reste lisible, l'outillage ne tourne pas.",
+      "pack": "claude-seo",
+      "frontmatter": {
+        "user-invocable": true,
+        "argument-hint": "[stage] [url|topic]",
+        "metadata": {
+          "author": "AgriciDaniel",
+          "version": "2.5.0",
+          "category": "seo"
+        }
+      }
+    },
+    {
+      "id": "skill:claude-seo/seo-geo",
+      "type": "skill",
+      "tier": "annexe",
+      "name": "seo-geo",
+      "path": "annexe/skills/claude-seo/seo-geo",
+      "description": "Audit and improve content for AI Overviews and answer engines, including citability, entity clarity, crawler access, brand signals, and passage structure. Use when the user asks about AI Overviews, AI Mode, ChatGPT, Perplexity or Gemini citations, GEO, or AI search visibility.",
+      "hash": "0de9f668581cf6b8a7eb5e81c72a2bccd7609ba1",
+      "tools": [],
+      "source": "https://github.com/AgriciDaniel/claude-seo",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "incompatible",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [
+        "claude-seo",
+        "seo"
+      ],
+      "categories": [],
+      "resume_fr": ">",
+      "importe_le": "2026-10-30",
+      "derniere_verif": "2026-10-30",
+      "note": "importé le 2026-10-30 depuis claude-seo v2.5.0 (MIT) ; dépend des scripts Python du dépôt amont, non copiés : ils exigent pip (beautifulsoup4, lxml, requests, playwright, google-*) et la machine est en stdlib seulement — la doctrine reste lisible, l'outillage ne tourne pas ; s'appuie sur DataForSEO ou Moz, API payantes : hors doctrine BONDS (aucune clé, aucun service payant par défaut).",
+      "pack": "claude-seo",
+      "frontmatter": {
+        "user-invocable": true,
+        "argument-hint": "[url]",
+        "metadata": {
+          "author": "AgriciDaniel",
+          "version": "2.5.0",
+          "category": "seo"
+        }
+      }
+    },
+    {
+      "id": "skill:claude-seo/seo-google",
+      "type": "skill",
+      "tier": "annexe",
+      "name": "seo-google",
+      "path": "annexe/skills/claude-seo/seo-google",
+      "description": "Google SEO APIs: Search Console (Search Analytics, URL Inspection, Sitemaps), PageSpeed Insights v5, CrUX field data with 25-week history, Indexing API v3, and GA4 organic traffic. Provides real Google field data for Core Web Vitals, indexation status, search performance, and organic traffic trends. Use when user says \"search console\", \"GSC\", \"PageSpeed\", \"CrUX\", \"field data\", \"indexing API\", \"GA4 organic\", \"URL inspection\", or \"real CWV data\".",
+      "hash": "b628ad32b128253468de42ad441aa6b56e2206b8",
+      "tools": [],
+      "source": "https://github.com/AgriciDaniel/claude-seo",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "incompatible",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [
+        "claude-seo",
+        "seo"
+      ],
+      "categories": [],
+      "resume_fr": ">",
+      "importe_le": "2026-10-30",
+      "derniere_verif": "2026-10-30",
+      "note": "importé le 2026-10-30 depuis claude-seo v2.5.0 (MIT) ; dépend des scripts Python du dépôt amont, non copiés : ils exigent pip (beautifulsoup4, lxml, requests, playwright, google-*) et la machine est en stdlib seulement — la doctrine reste lisible, l'outillage ne tourne pas ; s'appuie sur DataForSEO ou Moz, API payantes : hors doctrine BONDS (aucune clé, aucun service payant par défaut).",
+      "pack": "claude-seo",
+      "frontmatter": {
+        "user-invocable": true,
+        "argument-hint": "[command] [url|property]",
+        "metadata": {
+          "author": "AgriciDaniel",
+          "version": "2.5.0",
+          "category": "seo"
+        }
+      }
+    },
+    {
+      "id": "skill:claude-seo/seo-hreflang",
+      "type": "skill",
+      "tier": "annexe",
+      "name": "seo-hreflang",
+      "path": "annexe/skills/claude-seo/seo-hreflang",
+      "description": "Hreflang and international SEO audit, validation, and generation. Detects common mistakes, validates language/region codes, and generates correct hreflang implementations. Use when user says \"hreflang\", \"i18n SEO\", \"international SEO\", \"multi-language\", \"multi-region\", or \"language tags\".",
+      "hash": "ef6d709c841e91ae1b751b7e88eb728a95731214",
+      "tools": [],
+      "source": "https://github.com/AgriciDaniel/claude-seo",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "incompatible",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [
+        "claude-seo",
+        "seo"
+      ],
+      "categories": [],
+      "resume_fr": ">",
+      "importe_le": "2026-10-30",
+      "derniere_verif": "2026-10-30",
+      "note": "importé le 2026-10-30 depuis claude-seo v2.5.0 (MIT) ; dépend des scripts Python du dépôt amont, non copiés : ils exigent pip (beautifulsoup4, lxml, requests, playwright, google-*) et la machine est en stdlib seulement — la doctrine reste lisible, l'outillage ne tourne pas.",
+      "pack": "claude-seo",
+      "frontmatter": {
+        "user-invocable": true,
+        "argument-hint": "[url]",
+        "metadata": {
+          "author": "AgriciDaniel",
+          "version": "2.5.0",
+          "category": "seo"
+        }
+      }
+    },
+    {
+      "id": "skill:claude-seo/seo-image-gen",
+      "type": "skill",
+      "tier": "annexe",
+      "name": "seo-image-gen",
+      "path": "annexe/skills/claude-seo/seo-image-gen",
+      "description": "AI image generation for SEO assets: OG/social preview images, blog hero images, schema images, product photography, infographics. Powered by Gemini via nanobanana-mcp. Requires banana extension installed. Use when the user wants an SEO asset and says \"OG image\", \"social preview\", \"hero image\", \"blog image\", \"product photo\", \"infographic\", \"seo image\", \"image-gen\", \"favicon\", \"schema image\", or \"pinterest pin\". Not for general artwork, banners, or thumbnails unrelated to SEO.",
+      "hash": "e11c7f86d52bbdfb43ba0ee4c584801ef940f7af",
+      "tools": [],
+      "source": "https://github.com/AgriciDaniel/claude-seo",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [
+        "claude-seo",
+        "seo"
+      ],
+      "categories": [],
+      "resume_fr": "AI image generation for SEO assets: OG/social preview images, blog hero images, schema images, product photography, infographics. Powered by Gemini via nanobanana-mcp. Requires banana extension installed. Use when the user wants an SEO asset and says \\\"OG image\\\", \\\"social preview\\\", \\\"hero image\\\",",
+      "importe_le": "2026-10-30",
+      "derniere_verif": "2026-10-30",
+      "note": "importé le 2026-10-30 depuis claude-seo v2.5.0 (MIT) ; autonome : ni script Python ni API payante.",
+      "pack": "claude-seo",
+      "frontmatter": {
+        "argument-hint": "[og|hero|product|infographic|custom|batch] <description>",
+        "user-invocable": true,
+        "compatibility": "Requires nanobanana MCP server",
+        "metadata": {
+          "author": "AgriciDaniel",
+          "version": "2.5.0",
+          "category": "seo"
+        }
+      }
+    },
+    {
+      "id": "skill:claude-seo/seo-images",
+      "type": "skill",
+      "tier": "annexe",
+      "name": "seo-images",
+      "path": "annexe/skills/claude-seo/seo-images",
+      "description": "Image optimization analysis for SEO and performance. Checks alt text, file sizes, formats, responsive images, lazy loading, CLS prevention, image SERP rankings (via DataForSEO), and image file optimization (WebP/AVIF conversion, IPTC/XMP metadata injection). Use when user says \"image optimization\", \"alt text\", \"image SEO\", \"image size\", \"image audit\", \"optimize images\", \"image metadata\", \"image SERP\", \"convert to webp\", or \"image file optimize\".",
+      "hash": "af4ed38f466dae3b4c32b29700dceabf09235720",
+      "tools": [],
+      "source": "https://github.com/AgriciDaniel/claude-seo",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "incompatible",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [
+        "claude-seo",
+        "seo"
+      ],
+      "categories": [],
+      "resume_fr": ">",
+      "importe_le": "2026-10-30",
+      "derniere_verif": "2026-10-30",
+      "note": "importé le 2026-10-30 depuis claude-seo v2.5.0 (MIT) ; dépend des scripts Python du dépôt amont, non copiés : ils exigent pip (beautifulsoup4, lxml, requests, playwright, google-*) et la machine est en stdlib seulement — la doctrine reste lisible, l'outillage ne tourne pas ; s'appuie sur DataForSEO ou Moz, API payantes : hors doctrine BONDS (aucune clé, aucun service payant par défaut).",
+      "pack": "claude-seo",
+      "frontmatter": {
+        "user-invocable": true,
+        "argument-hint": "[url]",
+        "metadata": {
+          "author": "AgriciDaniel",
+          "version": "2.5.0",
+          "category": "seo"
+        }
+      }
+    },
+    {
+      "id": "skill:claude-seo/seo-local",
+      "type": "skill",
+      "tier": "annexe",
+      "name": "seo-local",
+      "path": "annexe/skills/claude-seo/seo-local",
+      "description": "Audit local SEO, including Google Business Profile, NAP consistency, citations, reviews, local schema, location pages, and multi-location structure. Use when the user asks about local SEO, a local business, the map pack, or a GBP profile; use seo-maps for geo-grid rank tracking.",
+      "hash": "bcd99280e49b7e41dd89b62182bc5b2a6acd3c41",
+      "tools": [],
+      "source": "https://github.com/AgriciDaniel/claude-seo",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [
+        "claude-seo",
+        "seo"
+      ],
+      "categories": [],
+      "resume_fr": ">",
+      "importe_le": "2026-10-30",
+      "derniere_verif": "2026-10-30",
+      "note": "importé le 2026-10-30 depuis claude-seo v2.5.0 (MIT) ; s'appuie sur DataForSEO ou Moz, API payantes : hors doctrine BONDS (aucune clé, aucun service payant par défaut).",
+      "pack": "claude-seo",
+      "frontmatter": {
+        "user-invocable": true,
+        "argument-hint": "[url]",
+        "metadata": {
+          "author": "AgriciDaniel",
+          "version": "2.5.0",
+          "category": "seo"
+        }
+      }
+    },
+    {
+      "id": "skill:claude-seo/seo-maps",
+      "type": "skill",
+      "tier": "annexe",
+      "name": "seo-maps",
+      "path": "annexe/skills/claude-seo/seo-maps",
+      "description": "Maps intelligence for local SEO: geo-grid rank tracking, GBP profile auditing via API, review intelligence across Google/Tripadvisor/Trustpilot, cross-platform NAP verification, competitor radius mapping, and LocalBusiness schema generation. Three tiers: free (Overpass + Geoapify), DataForSEO, and DataForSEO + Google. Use when user says \"maps\", \"geo-grid\", \"rank tracking\", \"GBP audit\", \"review velocity\", \"competitor radius\", or \"SoLV\".",
+      "hash": "7182fb15539b97c0c6deea31a6dca7087cdd0bd0",
+      "tools": [],
+      "source": "https://github.com/AgriciDaniel/claude-seo",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [
+        "claude-seo",
+        "seo"
+      ],
+      "categories": [],
+      "resume_fr": ">",
+      "importe_le": "2026-10-30",
+      "derniere_verif": "2026-10-30",
+      "note": "importé le 2026-10-30 depuis claude-seo v2.5.0 (MIT) ; s'appuie sur DataForSEO ou Moz, API payantes : hors doctrine BONDS (aucune clé, aucun service payant par défaut).",
+      "pack": "claude-seo",
+      "frontmatter": {
+        "user-invocable": true,
+        "argument-hint": "[command] [url|keyword|location]",
+        "compatibility": "DataForSEO MCP for Tier 1+, Google Maps API for Tier 2",
+        "metadata": {
+          "author": "AgriciDaniel",
+          "version": "2.5.0",
+          "category": "seo"
+        }
+      }
+    },
+    {
+      "id": "skill:claude-seo/seo-page",
+      "type": "skill",
+      "tier": "annexe",
+      "name": "seo-page",
+      "path": "annexe/skills/claude-seo/seo-page",
+      "description": "Analyze one supplied URL across on-page, content, technical metadata, schema, images, and performance. Use only for a single-page review.",
+      "hash": "7c7726c390d52c429c8ab08cd30ccda0ee84101f",
+      "tools": [],
+      "source": "https://github.com/AgriciDaniel/claude-seo",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "incompatible",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [
+        "claude-seo",
+        "seo"
+      ],
+      "categories": [],
+      "resume_fr": ">",
+      "importe_le": "2026-10-30",
+      "derniere_verif": "2026-10-30",
+      "note": "importé le 2026-10-30 depuis claude-seo v2.5.0 (MIT) ; dépend des scripts Python du dépôt amont, non copiés : ils exigent pip (beautifulsoup4, lxml, requests, playwright, google-*) et la machine est en stdlib seulement — la doctrine reste lisible, l'outillage ne tourne pas ; s'appuie sur DataForSEO ou Moz, API payantes : hors doctrine BONDS (aucune clé, aucun service payant par défaut).",
+      "pack": "claude-seo",
+      "frontmatter": {
+        "user-invocable": true,
+        "argument-hint": "[url]",
+        "metadata": {
+          "author": "AgriciDaniel",
+          "version": "2.5.0",
+          "category": "seo"
+        }
+      }
+    },
+    {
+      "id": "skill:claude-seo/seo-plan",
+      "type": "skill",
+      "tier": "annexe",
+      "name": "seo-plan",
+      "path": "annexe/skills/claude-seo/seo-plan",
+      "description": "Strategic SEO planning for new or existing websites. Industry-specific templates, competitive analysis, content strategy, and implementation roadmap. Use when user says \"SEO plan\", \"SEO strategy\", \"SEO planning\", \"content strategy\", \"keyword strategy\", \"content calendar\", \"site architecture\", or \"SEO roadmap\".",
+      "hash": "ba07212edaa5654ffe6e5d5660d08ddbf09d9738",
+      "tools": [],
+      "source": "https://github.com/AgriciDaniel/claude-seo",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [
+        "claude-seo",
+        "seo"
+      ],
+      "categories": [],
+      "resume_fr": ">",
+      "importe_le": "2026-10-30",
+      "derniere_verif": "2026-10-30",
+      "note": "importé le 2026-10-30 depuis claude-seo v2.5.0 (MIT) ; s'appuie sur DataForSEO ou Moz, API payantes : hors doctrine BONDS (aucune clé, aucun service payant par défaut).",
+      "pack": "claude-seo",
+      "frontmatter": {
+        "user-invocable": true,
+        "argument-hint": "[business-type]",
+        "metadata": {
+          "author": "AgriciDaniel",
+          "version": "2.5.0",
+          "category": "seo"
+        }
+      }
+    },
+    {
+      "id": "skill:claude-seo/seo-programmatic",
+      "type": "skill",
+      "tier": "annexe",
+      "name": "seo-programmatic",
+      "path": "annexe/skills/claude-seo/seo-programmatic",
+      "description": "Programmatic SEO planning and analysis for pages generated at scale from data sources. Covers template engines, URL patterns, internal linking automation, thin content safeguards, and index bloat prevention. Use when user says \"programmatic SEO\", \"pages at scale\", \"dynamic pages\", \"template pages\", \"generated pages\", or \"data-driven SEO\".",
+      "hash": "cb14d9bca4dd44c01a7f8c5a5ae4186fec267fc5",
+      "tools": [],
+      "source": "https://github.com/AgriciDaniel/claude-seo",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "incompatible",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [
+        "claude-seo",
+        "seo"
+      ],
+      "categories": [],
+      "resume_fr": ">",
+      "importe_le": "2026-10-30",
+      "derniere_verif": "2026-10-30",
+      "note": "importé le 2026-10-30 depuis claude-seo v2.5.0 (MIT) ; dépend des scripts Python du dépôt amont, non copiés : ils exigent pip (beautifulsoup4, lxml, requests, playwright, google-*) et la machine est en stdlib seulement — la doctrine reste lisible, l'outillage ne tourne pas.",
+      "pack": "claude-seo",
+      "frontmatter": {
+        "user-invocable": true,
+        "argument-hint": "[url or plan]",
+        "metadata": {
+          "author": "AgriciDaniel",
+          "version": "2.5.0",
+          "category": "seo"
+        }
+      }
+    },
+    {
+      "id": "skill:claude-seo/seo-schema",
+      "type": "skill",
+      "tier": "annexe",
+      "name": "seo-schema",
+      "path": "annexe/skills/claude-seo/seo-schema",
+      "description": "Detect, validate, or generate Schema.org JSON-LD for a supplied page or entity. Use only when structured data or rich-result markup is requested.",
+      "hash": "2f4eedcca37457ea485a30aac9d7fc8a640e35f0",
+      "tools": [],
+      "source": "https://github.com/AgriciDaniel/claude-seo",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "incompatible",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [
+        "claude-seo",
+        "seo"
+      ],
+      "categories": [],
+      "resume_fr": ">",
+      "importe_le": "2026-10-30",
+      "derniere_verif": "2026-10-30",
+      "note": "importé le 2026-10-30 depuis claude-seo v2.5.0 (MIT) ; dépend des scripts Python du dépôt amont, non copiés : ils exigent pip (beautifulsoup4, lxml, requests, playwright, google-*) et la machine est en stdlib seulement — la doctrine reste lisible, l'outillage ne tourne pas.",
+      "pack": "claude-seo",
+      "frontmatter": {
+        "user-invocable": true,
+        "argument-hint": "[url]",
+        "metadata": {
+          "author": "AgriciDaniel",
+          "version": "2.5.0",
+          "category": "seo"
+        }
+      }
+    },
+    {
+      "id": "skill:claude-seo/seo-sitemap",
+      "type": "skill",
+      "tier": "annexe",
+      "name": "seo-sitemap",
+      "path": "annexe/skills/claude-seo/seo-sitemap",
+      "description": "Analyze existing XML sitemaps or generate new ones with industry templates. Validates format, URLs, and structure. Use when user says \"sitemap\", \"generate sitemap\", \"sitemap issues\", or \"XML sitemap\".",
+      "hash": "eade5fd54dd4961e9536f38c5eaddf48d820f9d9",
+      "tools": [],
+      "source": "https://github.com/AgriciDaniel/claude-seo",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "incompatible",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [
+        "claude-seo",
+        "seo"
+      ],
+      "categories": [],
+      "resume_fr": ">",
+      "importe_le": "2026-10-30",
+      "derniere_verif": "2026-10-30",
+      "note": "importé le 2026-10-30 depuis claude-seo v2.5.0 (MIT) ; dépend des scripts Python du dépôt amont, non copiés : ils exigent pip (beautifulsoup4, lxml, requests, playwright, google-*) et la machine est en stdlib seulement — la doctrine reste lisible, l'outillage ne tourne pas.",
+      "pack": "claude-seo",
+      "frontmatter": {
+        "user-invocable": true,
+        "argument-hint": "[url or generate]",
+        "metadata": {
+          "author": "AgriciDaniel",
+          "version": "2.5.0",
+          "category": "seo"
+        }
+      }
+    },
+    {
+      "id": "skill:claude-seo/seo-sxo",
+      "type": "skill",
+      "tier": "annexe",
+      "name": "seo-sxo",
+      "path": "annexe/skills/claude-seo/seo-sxo",
+      "description": "Diagnose search-experience and intent mismatches using SERP page types, user stories, and persona scoring. Use when ranking problems appear intent- or layout-driven.",
+      "hash": "2b04944eb5e1ed3db9d179a6e39e3e3b03fccbb7",
+      "tools": [],
+      "source": "https://github.com/AgriciDaniel/claude-seo",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "incompatible",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [
+        "claude-seo",
+        "seo"
+      ],
+      "categories": [],
+      "resume_fr": ">",
+      "importe_le": "2026-10-30",
+      "derniere_verif": "2026-10-30",
+      "note": "importé le 2026-10-30 depuis claude-seo v2.5.0 (MIT) ; dépend des scripts Python du dépôt amont, non copiés : ils exigent pip (beautifulsoup4, lxml, requests, playwright, google-*) et la machine est en stdlib seulement — la doctrine reste lisible, l'outillage ne tourne pas ; s'appuie sur DataForSEO ou Moz, API payantes : hors doctrine BONDS (aucune clé, aucun service payant par défaut).",
+      "pack": "claude-seo",
+      "frontmatter": {
+        "user-invocable": true,
+        "argument-hint": "<url> [keyword]",
+        "metadata": {
+          "author": "AgriciDaniel",
+          "original_author": "Florian Schmitz (Pro Hub Challenge)",
+          "version": "2.5.0",
+          "category": "seo"
+        }
+      }
+    },
+    {
+      "id": "skill:claude-seo/seo-technical",
+      "type": "skill",
+      "tier": "annexe",
+      "name": "seo-technical",
+      "path": "annexe/skills/claude-seo/seo-technical",
+      "description": "Audit technical SEO across crawlability, indexability, security, URLs, mobile, Core Web Vitals, rendering, structured data, and IndexNow. Use when the user asks for a technical SEO audit or about crawling, indexing, rendering, or site speed. Exclude content strategy and backlinks.",
+      "hash": "1932a96c2bfd692f924aec80b1be2aaf5de03621",
+      "tools": [],
+      "source": "https://github.com/AgriciDaniel/claude-seo",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "incompatible",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [
+        "claude-seo",
+        "seo"
+      ],
+      "categories": [],
+      "resume_fr": ">",
+      "importe_le": "2026-10-30",
+      "derniere_verif": "2026-10-30",
+      "note": "importé le 2026-10-30 depuis claude-seo v2.5.0 (MIT) ; dépend des scripts Python du dépôt amont, non copiés : ils exigent pip (beautifulsoup4, lxml, requests, playwright, google-*) et la machine est en stdlib seulement — la doctrine reste lisible, l'outillage ne tourne pas ; s'appuie sur DataForSEO ou Moz, API payantes : hors doctrine BONDS (aucune clé, aucun service payant par défaut).",
+      "pack": "claude-seo",
+      "frontmatter": {
+        "user-invocable": true,
+        "argument-hint": "[url]",
+        "metadata": {
+          "author": "AgriciDaniel",
+          "version": "2.5.0",
+          "category": "seo"
+        }
+      }
     },
     {
       "id": "skill:ecc/accessibility",

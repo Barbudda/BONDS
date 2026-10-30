@@ -1,0 +1,18 @@
+{
+  "source": "https://github.com/AgriciDaniel/claude-seo",
+  "sourceType": "github",
+  "licence": "MIT",
+  "langue": "en",
+  "statut": "incompatible",
+  "runtime": "markdown",
+  "plateformes": [],
+  "tags": [
+    "claude-seo",
+    "seo"
+  ],
+  "categories": [],
+  "resume_fr": "Agent-readiness analyst. Explains the Lighthouse Agentic Browsing fraction and audits the accessibility tree for agents, robots.txt and Content-Signal for AI agents, llms.txt, Markdown delivery, ai-catalog.json, /.well-known discovery files, and WebMCP tools.",
+  "importe_le": "2026-10-30",
+  "derniere_verif": "2026-10-30",
+  "note": "importé le 2026-10-30 depuis claude-seo v2.5.0 (MIT) ; dépend des scripts Python du dépôt amont, non copiés : ils exigent pip (beautifulsoup4, lxml, requests, playwright, google-*) et la machine est en stdlib seulement — la doctrine reste lisible, l'outillage ne tourne pas."
+}

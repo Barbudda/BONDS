@@ -692,3 +692,37 @@ prix, photos de la galerie, couleurs et polices, chacun avec le seul fichier à 
 **Règle** : un site livré à un artisan se double de cette table. Elle ne coûte rien à écrire quand
 le contenu est déjà centralisé (voir R87), elle évite la demande de modification à 30 € six mois
 plus tard, et elle prouve que le projet a été pensé pour être tenu — pas seulement livré.
+
+**R91. Un gros plugin tiers s'évalue par ses dépendances avant son contenu.** *(claude-seo, 2026-10-30)*
+`AgriciDaniel/claude-seo` v2.5.0 (MIT) annonce 26 sous-skills et 19 sous-agents de SEO : du volume
+sérieux, et de la vraie doctrine. Mais ses skills appellent 60 scripts Python dont le
+`requirements.txt` exige vingt paquets `pip` (beautifulsoup4, lxml, requests, playwright,
+trafilatura, matplotlib, numpy, weasyprint, openpyxl, pillow, cinq paquets `google-*`), avec un
+plancher Python 3.11 — la machine est en **stdlib seulement**, Python 3.10 et 3.14. Et 23 des 45
+assets s'appuient sur DataForSEO ou Moz, des API payantes.
+**Règle** : pour un asset tiers volumineux, lire `requirements.txt`, les `import` et les mentions
+d'API **avant** de lire la doctrine — ça décide de l'étage. Ici : la doctrine Markdown (186
+fichiers) va dans `annexe/skills/claude-seo/` et `annexe/agents/claude-seo/`, statut
+`incompatible` pour les 35 qui dépendent des scripts, et **aucun script Python n'est copié** :
+importer un outillage qui ne peut pas tourner, c'est promettre ce qui n'existe pas (R88). Un
+nouveau pack annexe se déclare aussi dans `PACKS` de `build-manifest.mjs`, sinon le manifeste
+avertit à chaque génération.
+
+**R92. La pépite d'un plugin inutilisable peut valoir l'import entier.** *(claude-seo, 2026-10-30)*
+Dans ce même plugin, `skills/seo/references/free-backlink-sources.md` compare les sources de
+données de liens **gratuites** (Moz en formule libre, Bing Webmaster, Common Crawl, vérification
+par crawl) avec une pondération de confiance, et porte cette règle : avec Common Crawl pour seule
+source, **ne produire aucun score de santé** — ni plafonné, ni « approximatif ». C'est exactement
+la doctrine d'honnêteté de BONDS, appliquée à un domaine que `metriques-seo` ne couvrait pas.
+**Règle** : un pack rejeté pour ses dépendances se lit quand même. La partie extraite est traduite,
+créditée (source et licence) dans le skill core qui l'accueille, et l'original reste en annexe —
+c'est à ça que sert l'étage consultable.
+
+**R93. Les banques de références ne se listent pas sans vérifier, ni sans avertissement.** *(2026-10-30)*
+Les 58 candidats du nouveau répertoire `banques-references` ont été passés au code HTTP : 52
+répondent, 5 existent mais refusent les appels automatisés (401, 403, 429) et sont signalés comme
+tels, 1 était injoignable et a été écarté au lieu d'être listé mort.
+**Règle** : trois catégories portent un avertissement parce que leurs outils **produisent** le
+défaut qu'on fuit — générateurs de textures et de formes, et surtout la photo de stock, qui est un
+signal vibecodé à part entière. Un répertoire anti-IA qui ne dit pas lesquelles de ses entrées sont
+dangereuses fabrique le problème qu'il prétend résoudre.

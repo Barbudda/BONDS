@@ -13,3 +13,8 @@ tmp/
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# Vidéos sources envoyées par Hugo (matière d'entrée, pas un asset) : la connaissance
+# extraite vit dans docs/PAS-IA.md, docs/RETOURS.md et les skills. 4,5 Mo de mp4 n'ont
+# rien à faire dans l'armurerie.
+videos_instagram/

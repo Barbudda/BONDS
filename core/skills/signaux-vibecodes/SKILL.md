@@ -1,6 +1,6 @@
 ---
 name: signaux-vibecodes
-description: Les 34 signaux qui font dire « site vibecodé » (30 du reel aj.on.ai 2026, 4 relevés sur les projets), chacun avec sa sévérité, la raison pour laquelle il sent l'IA et l'alternative concrète. À utiliser avant de designer une page (choisir palette, typographie et icônes hors défauts), pendant la revue d'une UI, et dans /bonds audit. Complète Impeccable et la checklist PAS-IA de BONDS.
+description: Les 38 signaux qui font dire « site vibecodé » (30 du reel aj.on.ai 2026, 4 relevés sur les projets, 4 de deux reels d'avant/après), chacun avec sa sévérité, la raison pour laquelle il sent l'IA et l'alternative concrète. À utiliser avant de designer une page (choisir palette, typographie et icônes hors défauts), pendant la revue d'une UI, et dans /bonds audit. Complète Impeccable et la checklist PAS-IA de BONDS.
 ---
 
 # Signaux « vibecodé »
@@ -8,7 +8,7 @@ description: Les 34 signaux qui font dire « site vibecodé » (30 du reel aj.on
 Un site « vibecodé » se reconnaît en une seconde. Pas parce qu'il est laid : parce qu'il empile les
 valeurs par défaut de tous les générateurs (starter Next, shadcn, Tailwind, lucide, Inter, dégradé
 violet, trois cartes). Chaque défaut pris seul est anodin ; leur accumulation signe l'IA. Ce skill
-liste les 34 signaux : les 30 du reel « 30 reasons your site looks vibecoded » (aj.on.ai, 2026), retenu par
+liste les 38 signaux : les 30 du reel « 30 reasons your site looks vibecoded » (aj.on.ai, 2026), retenu par
 Hugo comme référence, avec deux niveaux :
 
 - **BLOQUANT** : jamais dans un projet fini. `/bonds audit` refuse le verdict « fini » tant qu'il
@@ -64,7 +64,7 @@ Choisis hors défauts et écris-le, sinon le défaut gagne à la première ligne
 4. Le rapport liste les BLOQUANT restants (1, 4, 7, 9, 12, 15, 26, 27) ; le verdict suit la
    checklist PAS-IA de BONDS (`docs/PAS-IA.md`).
 
-## Les 34 signaux
+## Les 38 signaux
 
 Numérotation du reel, reprise par les détecteurs de `scripts/audit.mjs`.
 
@@ -99,6 +99,8 @@ Numérotation du reel, reprise par les détecteurs de `scripts/audit.mjs`.
 | 11 | Bande colorée à gauche (`border-l-4 border-<couleur>`) | AVERTISSEMENT | le callout Notion / Tailwind UI recopié | hiérarchie par l'espacement, la graisse et la taille |
 | 13 | Grille bento (« bento » dans les classes ou composants, `col-span-2` / `row-span-2` mélangés) | AVERTISSEMENT | mode 2023-2024 servie par défaut ; le contenu est forcé dans les cases | grille éditoriale dont les colonnes suivent le contenu |
 | 17 | Trois tarifs Starter / Pro / Enterprise | AVERTISSEMENT | structure de pricing générique, souvent sans produit derrière | une ou deux offres réelles, ou devis expliqué |
+| 35 | Appel à l'action qui ne dit pas ce qu'il fait (« Solution → », « En savoir plus », « Discover ») | AVERTISSEMENT | le bouton par défaut d'un gabarit : il n'engage à rien | un verbe et un objet : « Voir les tarifs », « Demander un devis » |
+| 38 | Navigation cachée derrière un menu burger sur grand écran, plus un bouton vague à la place des vrais chemins | AVERTISSEMENT | on masque une arborescence qu'on n'a pas pensée | les trois ou quatre destinations réelles visibles, nommées |
 | 19 | Arrondis mous partout (`rounded-2xl` / `rounded-3xl`, 10 occurrences ou plus) | AVERTISSEMENT | tout en bulle, aucune tension ; forme de starter | un rayon unique et petit tenu partout, ou angles vifs |
 
 ### Effets et décor
@@ -123,6 +125,8 @@ Numérotation du reel, reprise par les détecteurs de `scripts/audit.mjs`.
 | 21 | Pas de squelettes de chargement (aucun Skeleton ni `animate-pulse` dans une app à données) | AVERTISSEMENT | l'état intermédiaire n'a pas été pensé ; « Loading… » ou saut de layout | squelettes à la forme du contenu, dimensions réservées |
 | 31 | Le livrable s'explique à son lecteur (« une page, quatre rubriques, comme la fiche 1 le demande », « à lire en vingt secondes ») | BLOQUANT | le raisonnement de fabrication a fui dans le rendu : personne n'écrit ça à un client | le pourquoi dans les commentaires du code, jamais dans la page |
 | 32 | « On » pour un groupe identifiable dans un texte à la première personne (« on filme l'expert » quand c'est l'auteur et ses associés) | AVERTISSEMENT | distance impersonnelle là où un humain dirait « nous » | « nous » dès que le groupe est nommable ; « on » gardé pour les tournures générales |
+| 36 | Titre de hero qui décrit au lieu d'affirmer (« Designed with your body's natural biological processes in mind. » contre « Built around your natural biology. ») | AVERTISSEMENT | le modèle paraphrase le brief au lieu de trancher | une affirmation courte et spécifique ; le détail descend dans le paragraphe |
+| 37 | Photo de stock de professionnels souriants (blouses, poignée de main, réunion ensoleillée) | AVERTISSEMENT | l'image ne dit rien du client et se reconnaît d'un coup d'œil | une vraie photo du client, datée et créditée ; sinon une surface travaillée plutôt qu'une image creuse |
 | 33 | Un fichier cité dans le contenu qui n'existe pas dans `public/` (cadre vide, image muette) | BLOQUANT | le chemin a été inventé ou un dossier renommé sans relire les références | chaque chemin vérifié ; `/bonds audit` le fait mécaniquement |
 
 ### Légal

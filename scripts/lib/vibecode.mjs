@@ -1,10 +1,14 @@
-// scripts/lib/vibecode.mjs — les 30 signaux « vibecodé » (docs/PAS-IA.md, section dédiée).
+// scripts/lib/vibecode.mjs — les 38 signaux « vibecodé » (docs/PAS-IA.md, section dédiée).
 //
 // Détecteurs DÉTERMINISTES (regex, comptages) sur les fichiers texte d'un projet web. Ils ne prouvent
-// rien : ils signalent des défauts de starter que la revue visuelle confirme ou écarte. Sévérités
-// fixées au cadrage : BLOQUANT = {1, 4, 7, 9, 12, 15, 26, 27} (26/27 seulement si le site collecte des
-// données), tout le reste AVERTISSEMENT. Les messages citent le numéro du reel : « [n°22] … ».
-// Le signal 18 (démo réelle du produit) n'a qu'un test grossier ; il reste surtout une revue visuelle.
+// rien : ils signalent des défauts de starter que la revue visuelle confirme ou écarte. Les sévérités
+// vivent dans BLOQUANTS ci-dessous (26/27 seulement si le site collecte des données), tout le reste
+// est un AVERTISSEMENT. Les messages citent le numéro du reel : « [n°22] … ».
+//
+// Cinq signaux n'ont pas de détecteur (MANUELS) : ils se lisent à l'œil. Le 18 (démo réelle du
+// produit) n'a qu'un test grossier et reste surtout une revue visuelle. Un signal sans détecteur
+// est déclaré comme tel plutôt que mécanisé de travers : un comptage de mots a été écrit pour le
+// 36 puis retiré, parce qu'il relevait de bons titres et ratait le mauvais exemple d'origine.
 
 import { extname, join, relative, basename } from "node:path";
 import { existsSync, readdirSync } from "node:fs";
@@ -23,13 +27,17 @@ export const SIGNAUX = {
   // l'audit ne pouvait donc pas les rapporter (relevé sur Atomik-Panda, 2026-10-23).
   31: "le livrable s'explique à son lecteur", 32: "« on » pour un groupe identifiable",
   33: "fichier cité absent de public/", 34: "surlignage tactile par défaut sur fond sombre",
+  // 35 à 38 : relevés sur deux reels d'avant/après envoyés par Hugo le 2026-10-30. Même origine
+  // que les 30 premiers (un praticien qui démonte des pages), et mêmes défauts de starter.
+  35: "appel à l'action qui ne dit pas ce qu'il fait", 36: "titre de hero qui décrit au lieu d'affirmer",
+  37: "photo de stock de professionnels souriants", 38: "navigation cachée sur grand écran",
 };
 /**
  * Signaux sans détecteur déterministe : ils restent à la revue visuelle et au skill
  * `signaux-vibecodes`. Déclarés ici pour que la table reste alignée sur docs/PAS-IA.md, et pour que
  * `npm run test-audit` ne les exige pas sur les fixtures.
  */
-export const MANUELS = new Set([31, 32]);
+export const MANUELS = new Set([31, 32, 36, 37, 38]);
 
 const MAX_PAR_SIGNAL = 10;
 const EXT_PROSE = new Set([".md", ".mdx", ".txt", ".html", ".htm"]);
@@ -270,6 +278,29 @@ export function verifierSignaux(r, proj, fichiers, lireTexte) {
   if (fondSombre && !textesContiennent(textes, /-webkit-tap-highlight-color/)) {
     signaler(34, null, null, "fond sombre sans -webkit-tap-highlight-color : pavé clair au doigt sur mobile");
   }
+
+  // 35 : un bouton doit dire ce qui se passe quand on clique. « Solution → », « En savoir plus »
+  // n'engagent à rien et se retrouvent sur toutes les pages générées. Une occurrence peut être
+  // légitime ; c'est la répétition qui trahit le gabarit, d'où le seuil.
+  const CTA_VIDE = /(?:^|>)\s*(?:→\s*)?(en savoir plus|learn more|discover|découvrir|get started|commencer|explorer?|read more|lire la suite|voir plus|see more|click here|cliquez ici|solutions?|essayer|try it)\s*(?:→|->|»|&rarr;|&gt;)?\s*(?:<|$)/gi;
+  const ctasVides = new Map();
+  for (const [f, text] of textes) {
+    if (!EXT_COMPOSANT.has(extname(f)) && !EXT_PROSE.has(extname(f))) continue;
+    for (const m of text.matchAll(CTA_VIDE)) {
+      const libelle = m[1].toLowerCase();
+      if (!ctasVides.has(libelle)) ctasVides.set(libelle, f);
+    }
+  }
+  if (ctasVides.size >= 2) {
+    const [, premier] = [...ctasVides][0];
+    signaler(35, premier, null, `${ctasVides.size} libellés d'action vides (${[...ctasVides.keys()].slice(0, 4).join(", ")}) : un bouton dit ce qu'il fait`);
+  }
+
+  // 36 n'a volontairement pas de détecteur. Un comptage de mots sur le h1 a été écrit puis retiré
+  // le 2026-10-30 : il relevait « Les pièces de votre dossier, et celles qu'un bailleur ne peut pas
+  // demander » (Terouva, 14 mots), qui est un bon titre, et ratait « Designed with your body's
+  // natural biological processes in mind. » (9 mots), qui est le mauvais exemple du reel d'origine.
+  // Ce n'est pas la longueur qui trahit, c'est le flou : la lecture reste humaine.
 
   // Légal (26, 27) : bloquant seulement si le site collecte des données.
   if (aMarkup) {

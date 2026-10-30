@@ -726,3 +726,40 @@ tels, 1 était injoignable et a été écarté au lieu d'être listé mort.
 défaut qu'on fuit — générateurs de textures et de formes, et surtout la photo de stock, qui est un
 signal vibecodé à part entière. Un répertoire anti-IA qui ne dit pas lesquelles de ses entrées sont
 dangereuses fabrique le problème qu'il prétend résoudre.
+
+**R94. Une vidéo se lit en planches-contact, pas en la regardant.** *(trois reels, 2026-10-30)*
+Hugo a envoyé trois reels Instagram. Instagram sert un mur de connexion aux requêtes automatisées
+(les trois URL rendent 200 avec la seule coquille de login, sans `og:description`), et je ne sais
+pas regarder une vidéo. Mais `ffmpeg` est installé sur la machine : une image par seconde,
+assemblée en planche-contact de 16 vignettes par `tile=4x4`, rend un reel de 32 secondes lisible en
+**deux lectures d'image** au lieu de trente-deux. Les sous-titres incrustés se reconstituent mot à
+mot, et les pastilles de couleur gardent leurs codes hex. Pour un détail illisible, un `crop` à la
+seconde voulue, en pleine résolution.
+**Règle** : une vidéo fournie en fichier est exploitable. `ffmpeg -vf "fps=1,scale=400:-1,tile=4x4"`
+d'abord, `crop` ensuite sur ce qu'on veut relire. L'audio, lui, reste hors de portée sans
+dépendance : tout ce qui n'est pas à l'écran est perdu, et il faut le dire.
+
+**R95. Un signal qui ne se mécanise pas bien se déclare manuel.** *(signal n°36, 2026-10-30)*
+Les reels ont donné quatre signaux (n° 35 à 38). Le n°36, « titre de hero qui décrit au lieu
+d'affirmer », a d'abord été mécanisé par un comptage de mots sur le `h1`. Contrôlé sur trois vrais
+projets, il relevait « Les pièces de votre dossier, et celles qu'un bailleur ne peut pas demander »
+(Terouva, 14 mots), qui est un bon titre, et il ratait « Designed with your body's natural
+biological processes in mind. » (9 mots), le mauvais exemple du reel. Le détecteur mesurait la
+longueur alors que le défaut est le flou.
+**Règle** : tout nouveau détecteur se passe sur deux ou trois projets réels avant d'entrer, pas
+seulement sur les fixtures — les fixtures prouvent qu'il se déclenche, les vrais projets prouvent
+qu'il ne crie pas. S'il crie, il devient `MANUEL`. Cinq signaux sur 38 le sont désormais, et c'est
+un bon chiffre : un avertissement qui se trompe finit ignoré, et l'audit entier avec lui.
+
+**R96. L'accent inattendu, et pourquoi ce n'est pas le signal n°1.** *(reel couleur, 2026-10-30)*
+Le troisième reel montre trois fois le même geste : deux couleurs de base sages, plus **un** accent
+qui surprend — Sky Blue et blanc plus du rose vif ; Midnight Black et Electric Blue plus Cantaloupe
+Orange `#FC734D` ; Deep Blue `#09318D` et blanc plus du rose bonbon. BONDS demandait déjà « 1 accent
+fort + 2-3 neutres riches » sans dire **d'où vient l'effet** : il vient de l'écart entre l'accent et
+les bases, pas de l'intensité de l'accent.
+**Règle** : l'accent n'est pas une variante de la base (un bleu clair près d'un bleu est du bruit),
+il est unique (deux accents retombent dans l'arc-en-ciel du n°4), et il se juge sur sa **surface**
+— un bouton, un trait, un chiffre, jamais un fond de section, sinon c'est le dégradé violent du
+n°1 ou le néon du n°29. Ajouté à `banques-references`, avec l'obligation de passer la paire
+texte/accent au vérificateur de contraste : un rose ou un orange vif sur blanc échoue presque
+toujours le 4,5:1.

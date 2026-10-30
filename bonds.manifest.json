@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "genere_le": "2026-10-30T12:53:49.459Z",
-  "bondsCommit": "56a044a0afbf8aa90cbeff76ab5feae008e63956",
+  "genere_le": "2026-10-30T14:28:00.424Z",
+  "bondsCommit": "af9f0c53fd3e5643b6d66d7bc0d5c37a5dc603ea",
   "compte": {
     "core": 134,
     "annexe": 792
@@ -1883,8 +1883,8 @@
       "tier": "core",
       "name": "banques-references",
       "path": "core/skills/banques-references",
-      "description": "Répertoire de banques de références visuelles gratuites, rangées par la décision qu'elles servent - composition, typographie, couleur, mouvement, icônes, texture, 3D, images, primitives accessibles. Chaque entrée dit quel défaut elle aide à fuir, avec sa licence et son coût. Inclut le protocole pour s'en servir sans produire un pastiche. À utiliser avant de choisir une palette, deux polices, une courbe d'animation ou un jeu d'icônes, quand un rendu « sent l'IA » sans qu'on sache dire pourquoi, et pour sortir d'un défaut nommé par les 34 signaux vibecodés.",
-      "hash": "ab5e82320552d44903df24716bb3ffb33ff2badd",
+      "description": "Répertoire de banques de références visuelles gratuites, rangées par la décision qu'elles servent - composition, typographie, couleur, mouvement, icônes, texture, 3D, images, primitives accessibles. Chaque entrée dit quel défaut elle aide à fuir, avec sa licence et son coût. Inclut le protocole pour s'en servir sans produire un pastiche. À utiliser avant de choisir une palette, deux polices, une courbe d'animation ou un jeu d'icônes, quand un rendu « sent l'IA » sans qu'on sache dire pourquoi, et pour sortir d'un défaut nommé par les 38 signaux vibecodés.",
+      "hash": "c60b0043d82b684356648b16d912d922fcfbd8a5",
       "tools": [],
       "source": "local:BONDS",
       "sourceType": "local",
@@ -3631,8 +3631,8 @@
       "tier": "core",
       "name": "signaux-vibecodes",
       "path": "core/skills/signaux-vibecodes",
-      "description": "Les 34 signaux qui font dire « site vibecodé » (30 du reel aj.on.ai 2026, 4 relevés sur les projets), chacun avec sa sévérité, la raison pour laquelle il sent l'IA et l'alternative concrète. À utiliser avant de designer une page (choisir palette, typographie et icônes hors défauts), pendant la revue d'une UI, et dans /bonds audit. Complète Impeccable et la checklist PAS-IA de BONDS.",
-      "hash": "d7d267a352de973965823ec714105b44c53c406b",
+      "description": "Les 38 signaux qui font dire « site vibecodé » (30 du reel aj.on.ai 2026, 4 relevés sur les projets, 4 de deux reels d'avant/après), chacun avec sa sévérité, la raison pour laquelle il sent l'IA et l'alternative concrète. À utiliser avant de designer une page (choisir palette, typographie et icônes hors défauts), pendant la revue d'une UI, et dans /bonds audit. Complète Impeccable et la checklist PAS-IA de BONDS.",
+      "hash": "026e28ef2601feae248434b109ce94074d78ceeb",
       "tools": [],
       "source": "local",
       "sourceType": "local",
@@ -3650,7 +3650,7 @@
         "vitrine-premium",
         "saas-webapp"
       ],
-      "resume_fr": "Les 34 signaux qui font dire « site vibecodé » (30 du reel aj.on.ai 2026, 4 relevés sur les projets), avec sévérité, raison et alternative, plus un protocole avant / pendant / après pour designer hors défauts.",
+      "resume_fr": "Les 38 signaux qui font dire « site vibecodé » (30 du reel aj.on.ai 2026, 4 relevés sur les projets, 4 de deux reels d'avant/après), avec sévérité, raison et alternative, plus un protocole avant / pendant / après pour designer hors défauts.",
       "importe_le": "2026-09-09",
       "derniere_verif": "2026-09-09",
       "note": "rédigé pour BONDS d'après le reel « 30 reasons your site looks vibecoded »"

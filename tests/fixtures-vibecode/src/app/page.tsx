@@ -57,6 +57,14 @@ export default function Home() {
         <blockquote>“Simply the best.” — Sarah K.</blockquote>
       </section>
 
+      {/* n°35 : deux libellés d'action qui n'engagent à rien. Le titre ci-dessous illustre le
+          n°36, qui n'a pas de détecteur : la longueur ne mesure pas le flou, la lecture est humaine. */}
+      <section className="cta">
+        <h1>The calm workspace that helps modern teams capture, organize and revisit everything they learn together</h1>
+        <a href="/features">En savoir plus</a>
+        <a href="/pricing">Discover</a>
+      </section>
+
       <form action="/api/newsletter">
         <input type="email" placeholder="you@example.com" />
         <button type="submit">Subscribe</button>

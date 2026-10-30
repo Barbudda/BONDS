@@ -78,7 +78,7 @@ d'Hugo consignée dans `bonds-lock.json` (`derogations`).
   commits granulaires et crédibles.
 - **Perf / a11y** : LCP < 2,5 s, CLS < 0,1, INP < 200 ms, contraste AA, `prefers-reduced-motion`
   respecté.
-- **Signaux vibecodés** : les 34 signaux du skill `signaux-vibecodes`, remontés par `/bonds audit`.
+- **Signaux vibecodés** : les 38 signaux du skill `signaux-vibecodes`, remontés par `/bonds audit`.
 
 ## Arsenal installé
 

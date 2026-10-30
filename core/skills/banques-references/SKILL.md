@@ -1,6 +1,6 @@
 ---
 name: banques-references
-description: Répertoire de banques de références visuelles gratuites, rangées par la décision qu'elles servent - composition, typographie, couleur, mouvement, icônes, texture, 3D, images, primitives accessibles. Chaque entrée dit quel défaut elle aide à fuir, avec sa licence et son coût. Inclut le protocole pour s'en servir sans produire un pastiche. À utiliser avant de choisir une palette, deux polices, une courbe d'animation ou un jeu d'icônes, quand un rendu « sent l'IA » sans qu'on sache dire pourquoi, et pour sortir d'un défaut nommé par les 34 signaux vibecodés.
+description: Répertoire de banques de références visuelles gratuites, rangées par la décision qu'elles servent - composition, typographie, couleur, mouvement, icônes, texture, 3D, images, primitives accessibles. Chaque entrée dit quel défaut elle aide à fuir, avec sa licence et son coût. Inclut le protocole pour s'en servir sans produire un pastiche. À utiliser avant de choisir une palette, deux polices, une courbe d'animation ou un jeu d'icônes, quand un rendu « sent l'IA » sans qu'on sache dire pourquoi, et pour sortir d'un défaut nommé par les 38 signaux vibecodés.
 ---
 
 # Banques de références gratuites
@@ -84,6 +84,39 @@ Contre les signaux #1 (dégradé violent), #3 (violet-noir), #29 (néon) et #30 
 
 **L'erreur à éviter** : choisir une palette avant d'avoir un fond. Le fond teinté ou texturé
 (jamais blanc pur) décide de tout le reste.
+
+### La règle des deux bases et de l'accent inattendu
+
+Relevée le 2026-10-30 sur un reel d'avant/après envoyé par Hugo, et cohérente avec ce que BONDS
+exige déjà (« 1 accent fort + 2-3 neutres riches ») — mais elle dit la chose qui manquait :
+**l'accent doit surprendre par rapport aux bases.** Deux couleurs sûres rendent une page correcte ;
+c'est la troisième, inattendue, qui la rend mémorable.
+
+Les trois exemples montrés, avec leurs codes, comme matière à comparer :
+
+| Les deux bases | L'accent inattendu | Ce que ça change |
+|---|---|---|
+| Sky Blue `#0593C6` + White `#FCFFFF` | **Hot Pink** | « correct » devient « on s'arrête de défiler » |
+| Midnight Black `#02070A` + Electric Blue `#0297DE` | **Cantaloupe Orange `#FC734D`** | « propre » devient « ça a l'air cher » |
+| Deep Blue `#09318D` + Pure White | **Bubblegum Pink** | un SaaS d'entreprise de plus devient reconnaissable |
+
+Trois observations qui en font une règle utilisable, pas un truc :
+
+1. **Les bases restent sages.** Un bleu et un blanc, un noir et un bleu : rien d'audacieux. Toute
+   l'audace tient dans une seule couleur, sur une faible surface. C'est ce qui la rend tenable sur
+   un site de client — et ce qui la distingue du dégradé violent du signal n°1, qui, lui, étale
+   deux teintes saturées sur tout un hero.
+2. **L'accent n'est pas une variante de la base.** Un bleu plus clair à côté d'un bleu n'est pas un
+   accent, c'est du bruit. L'orange contre le bleu, le rose contre le bleu marine : c'est l'écart
+   qui porte l'effet.
+3. **Un seul.** Deux accents s'annulent, et la page retombe dans l'arc-en-ciel que le signal n°4
+   relève.
+
+**Le piège, et il est sérieux** : ce reel montre des maquettes, pas des sites livrés. Un rose vif
+mal posé donne exactement le rendu néon du signal n°29. L'accent se juge sur sa **surface** (un
+bouton, un trait, un chiffre — jamais un fond de section) et sur son **contraste réel** : passer la
+paire texte/accent au vérificateur de contraste avant de l'adopter, parce qu'un rose ou un orange
+vif sur blanc échoue presque toujours le 4,5:1.
 
 ## Mouvement
 

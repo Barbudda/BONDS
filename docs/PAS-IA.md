@@ -9,10 +9,10 @@
 - **[BLOQUANT]** : le projet ne peut pas être déclaré fini tant que le point échoue.
 - **[AVERTISSEMENT]** : signalé dans le rapport, n'empêche pas la livraison.
 - Outils cités : `scripts/audit.mjs` (partie déterministe : grep, README, commits, secrets et les
-  détecteurs numérotés des 34 signaux « vibecodé »), Impeccable `/audit` et `/critique` (skill
+  détecteurs numérotés des 38 signaux « vibecodé »), Impeccable `/audit` et `/critique` (skill
   `impeccable`), `playwright-cli` (captures et parcours), `chrome-devtools` (`lighthouse_audit`,
   trace perf, émulation), `hermes-humanizer` (réécriture du texte), `git log`.
-- « Signal n » renvoie à la table « Les 34 signaux « vibecodé » » plus bas. Le skill core
+- « Signal n » renvoie à la table « Les 38 signaux « vibecodé » » plus bas. Le skill core
   `signaux-vibecodes` la porte dans les projets, avec le pourquoi et les alternatives.
 - « Retour Rn » renvoie à `docs/RETOURS.md`, la mémoire de terrain : l'incident qui a fait
   naître le critère y est raconté, avec le projet et la date.
@@ -112,7 +112,7 @@ où chacun a correspondu à un défaut trouvé sur un site qu'on croyait propre 
 | BLOQUANT | Ce que la page promet existe : une capture, une démonstration ou une animation montre le produit réel, jamais une maquette présentée comme tel | relecture croisée page / produit |
 | AVERTISSEMENT | Un texte généré par le produit a été relu avec **plusieurs profils**, pas seulement celui de la démonstration (retour R53) | essai manuel du générateur |
 
-## Les 34 signaux « vibecodé »
+## Les 38 signaux « vibecodé »
 
 Source : reel « 30 reasons your site looks vibecoded » (aj.on.ai, 2026), adopté par Hugo comme
 référence. Un signal **BLOQUANT** n'a pas sa place dans un projet fini. Un signal **AVERTISSEMENT**
@@ -157,6 +157,10 @@ partout. Détection : « audit.mjs n° X » désigne le détecteur du même num�
 | 32 | « On » pour un groupe identifiable dans un texte à la première personne (« on filme l'expert » quand c'est l'auteur et ses associés) | AVERTISSEMENT | relecture | « nous » dès que le groupe est nommable ; « on » gardé pour les tournures générales |
 | 33 | Un fichier cité dans le contenu qui n'existe pas dans `public/` (cadre vide, image muette) | BLOQUANT | `audit.mjs` n° 33 de vérification des médias, avant chaque déploiement | chaque chemin vérifié ; un renommage de dossier ne se voit pas autrement |
 | 34 | Surlignage tactile par défaut sur un site sombre (pavé clair à l'appui) | AVERTISSEMENT | appui tactile sur un lien, en émulation | `-webkit-tap-highlight-color: transparent` et un vrai état `:active` |
+| 35 | Appel à l'action qui ne dit pas ce qu'il fait (« Solution → », « En savoir plus », « Discover », « Commencer ») | AVERTISSEMENT | `audit.mjs` n° 35, à partir de deux libellés vides distincts | un verbe et un objet : « Voir les tarifs », « Lire l'étude », « Demander un devis » |
+| 36 | Titre de hero qui décrit au lieu d'affirmer (« Designed with your body's natural biological processes in mind. » plutôt que « Built around your natural biology. ») | AVERTISSEMENT | lecture humaine — **pas de détecteur**, voir la note ci-dessous | une affirmation courte et spécifique ; le détail va dans le paragraphe, pas dans le titre |
+| 37 | Photo de stock de professionnels souriants (équipe en blouse, poignée de main, réunion ensoleillée) | AVERTISSEMENT | revue visuelle | une vraie photo du client, datée et créditée ; à défaut, une surface travaillée plutôt qu'une image creuse |
+| 38 | Navigation cachée derrière un menu burger sur grand écran, et un seul bouton vague à la place des vrais chemins | AVERTISSEMENT | revue visuelle à 1440 px | les trois ou quatre destinations réelles visibles, et des boutons qui nomment leur destination |
 
 Bloquants de cette table : 1, 4, 7, 9, 12, 15, 31, 33, et 26-27 dès que le site collecte quoi que ce soit.
 
@@ -172,3 +176,10 @@ Bloquants de cette table : 1, 4, 7, 9, 12, 15, 31, 33, et 26-27 dès que le site
   repropose à la validation.
 - Le rapport d'audit se termine toujours par la liste des BLOQUANT restants, leur outil de
   vérification et, s'il y en a, les dérogations actives.
+
+**Pourquoi le n° 36 n'a pas de détecteur.** Un comptage de mots sur le `h1` a été écrit puis retiré
+le 2026-10-30 : il relevait « Les pièces de votre dossier, et celles qu'un bailleur ne peut pas
+demander » (Terouva, 14 mots), qui est un bon titre, et ratait « Designed with your body's natural
+biological processes in mind. » (9 mots), qui est le mauvais exemple d'origine. Ce n'est pas la
+longueur qui trahit, c'est le flou. Un signal se déclare manuel plutôt que d'être mécanisé de
+travers : un avertissement qui crie à tort finit ignoré, et l'audit entier avec lui.

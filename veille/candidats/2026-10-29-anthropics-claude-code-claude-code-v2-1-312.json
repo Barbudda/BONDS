@@ -1,0 +1,20 @@
+{
+  "id": "3fa83c67bd726680668e5d1f4eb3252935fd9cc1",
+  "source": "atom-feeds",
+  "kind": "cli",
+  "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.312",
+  "title": "anthropics/claude-code — Claude Code v2.1.312",
+  "author": null,
+  "publishedAt": "2026-10-27T20:23:56.000Z",
+  "stars": 0,
+  "score": 7,
+  "description": "• Added oidc.user_id_claim to the Claude apps gateway, to identify people by an id_token claim other than sub, such as Microsoft Entra ID's oid • Added click to send: in fullscreen, clicking the \"to send now\" hint under a queued message sends it right away, as its key does • Fixed managed settings a",
+  "raw": {
+    "repo": "anthropics/claude-code",
+    "feed": "changelog",
+    "feedUrl": "https://raw.githubusercontent.com/anthropics/claude-code/main/feed.xml",
+    "entryId": "https://github.com/anthropics/claude-code/releases/tag/v2.1.312"
+  },
+  "collecteLe": "2026-10-29T11:20:18.808Z",
+  "statut": "nouveau"
+}

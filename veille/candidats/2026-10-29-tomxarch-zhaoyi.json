@@ -1,0 +1,34 @@
+{
+  "id": "b3b8c14a04a175fb50b174e471a38cf130a1e6b0",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/tomxarch/zhaoyi",
+  "title": "tomxarch/zhaoyi",
+  "author": "tomxarch",
+  "publishedAt": "2026-10-28T07:47:06.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "照译 ZhaoYi：保留排版的文档翻译插件，支持 Word、PDF（含扫描件）、Excel 等 | Layout-preserving document translation for Claude Code, Codex, Gemini CLI and other agents",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "claude-plugin",
+      "codex",
+      "document-translation",
+      "docx",
+      "gemini-cli",
+      "ocr",
+      "pdf",
+      "translation"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-28T08:30:57Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-29T11:20:18.808Z",
+  "statut": "nouveau"
+}

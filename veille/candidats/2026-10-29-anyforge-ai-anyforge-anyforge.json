@@ -1,0 +1,31 @@
+{
+  "id": "8f002b6ed8413c4203ef06dae5b3177d5ae03905",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://anyforge.ai/docs?page=mcp-server",
+  "title": "AnyForge (ai.anyforge/anyforge)",
+  "author": "ai.anyforge",
+  "publishedAt": "2026-10-28T22:21:35.020Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Approve plans, track initiatives and work items, and steer AI engineering crews in AnyForge.",
+  "raw": {
+    "name": "ai.anyforge/anyforge",
+    "version": "3.14.4",
+    "repository": null,
+    "websiteUrl": "https://anyforge.ai/docs?page=mcp-server",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [
+      {
+        "registryType": "npm",
+        "identifier": "@anyforge/mcp-server"
+      }
+    ],
+    "status": "active",
+    "updatedAt": "2026-10-28T22:21:35.02098Z"
+  },
+  "collecteLe": "2026-10-29T11:20:18.808Z",
+  "statut": "nouveau"
+}

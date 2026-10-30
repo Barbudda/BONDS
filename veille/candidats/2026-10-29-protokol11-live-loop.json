@@ -1,0 +1,30 @@
+{
+  "id": "938ffa4f4cee5c8caca606ca6c8db5d7d830c832",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/protokol11/live-loop",
+  "title": "protokol11/live-loop",
+  "author": "protokol11",
+  "publishedAt": "2026-10-28T16:00:51.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "One unattended command that runs a desktop app, captures its output, decides pass or fail, and cleans up.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "ai-coding-agent",
+      "claude-code",
+      "coding-agent",
+      "skills"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-29T10:25:13Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-29T11:20:18.808Z",
+  "statut": "nouveau"
+}

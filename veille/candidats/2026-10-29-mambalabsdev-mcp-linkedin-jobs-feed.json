@@ -1,0 +1,34 @@
+{
+  "id": "acc9bcaa1957d45e88948d054f25b46c579393d0",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/mambalabsdev/mcp-linkedin-jobs-feed",
+  "title": "mambalabsdev/mcp-linkedin-jobs-feed",
+  "author": "mambalabsdev",
+  "publishedAt": "2026-10-29T09:58:27.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "MCP server for LinkedIn Jobs Feed. Search LinkedIn jobs by keyword and location and get one row per job with the employer website domain, description, seniority, and applicants. No login. Runs on Apify. Clay-ready output.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "apify",
+      "clay",
+      "company-domain",
+      "hiring-signals",
+      "job-search",
+      "jobs",
+      "linkedin-jobs",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-29T09:58:35Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-29T11:20:18.808Z",
+  "statut": "nouveau"
+}

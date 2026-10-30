@@ -1,0 +1,34 @@
+{
+  "id": "96193d02a68c0697d20b5fc2ced880a5b8e9f3fe",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/tujinCode/agent-bridge",
+  "title": "tujinCode/agent-bridge",
+  "author": "tujinCode",
+  "publishedAt": "2026-10-29T09:38:35.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Expose existing Spring Boot services as governed AI-agent tools. Annotation is the contract: JSON Schema is derived from the method signature so it cannot drift, and caller identity reaches your existing @PreAuthorize.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "agentic-ai",
+      "ai-agents",
+      "annotation-driven",
+      "java",
+      "json-schema",
+      "llm",
+      "mcp",
+      "mcp-server",
+      "spring-boot",
+      "spring-security"
+    ],
+    "language": "Java",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-10-29T11:16:03Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-29T11:20:18.808Z",
+  "statut": "nouveau"
+}

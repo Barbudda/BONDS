@@ -1,0 +1,31 @@
+{
+  "id": "d30322f391653ecd9b0ec1a9cd1f2e258697f35d",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/alexnguyenhao/skill-van-ban-chinh-phu",
+  "title": "alexnguyenhao/skill-van-ban-chinh-phu",
+  "author": "alexnguyenhao",
+  "publishedAt": "2026-10-28T03:52:18.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Skill AI soạn thảo văn bản hành chính Việt Nam theo Nghị định 30/2020/NĐ-CP: thể thức 14 ô, thể loại, ngôn ngữ, viết hoa, checklist, sinh .docx",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "ai-skill",
+      "claude-skills",
+      "legal-drafting",
+      "nghi-dinh-30",
+      "opencode",
+      "van-ban-hanh-chinh",
+      "vietnam"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-29T07:55:48Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-29T11:20:18.808Z",
+  "statut": "nouveau"
+}

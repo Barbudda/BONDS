@@ -1,0 +1,30 @@
+{
+  "id": "e1d3b80106343d8a42b123c4bb75c903bd5a88b6",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/lotuseeds/chem-depict",
+  "title": "lotuseeds/chem-depict",
+  "author": "lotuseeds",
+  "publishedAt": "2026-10-29T11:05:49.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "药物化学结构式图板：SMILES → ACS 1996 风格结构式 HTML 图板（一键复制 SMILES / 600 dpi 透明图 / SVG 矢量）｜Claude Code plugin & RDKit library",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "chemistry",
+      "claude-code",
+      "claude-code-plugin",
+      "medicinal-chemistry",
+      "rdkit",
+      "smiles"
+    ],
+    "language": "Python",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-10-29T11:05:56Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-29T11:20:18.808Z",
+  "statut": "nouveau"
+}

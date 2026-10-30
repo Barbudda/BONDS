@@ -1,0 +1,39 @@
+{
+  "id": "dcfbc7feb8bac511fd91b54ece2f8dee83a06924",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/shahriar-ahmed-seam/LexCompiler",
+  "title": "shahriar-ahmed-seam/LexCompiler",
+  "author": "shahriar-ahmed-seam",
+  "publishedAt": "2026-10-28T10:22:52.000Z",
+  "stars": 1,
+  "score": 2,
+  "description": "Neuro-Symbolic Law-to-AST Compiler, Microsoft Z3 Formal Verifier, 12-MCP Suite, Contextual+Graph RAG, and Autonomous PR Enforcer (JusticeSphere AI / ComplianceOS)",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ast-analysis",
+      "compliance-as-code",
+      "contextual-rag",
+      "ed25519",
+      "graph-rag",
+      "legaltech",
+      "mcp-server",
+      "model-context-protocol",
+      "neuro-symbolic-ai",
+      "ollama",
+      "opa-rego",
+      "sarif",
+      "smt-lib2",
+      "typescript",
+      "z3-solver"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-29T10:03:46Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-29T11:20:18.808Z",
+  "statut": "nouveau"
+}

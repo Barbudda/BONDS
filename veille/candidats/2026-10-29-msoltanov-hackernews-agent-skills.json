@@ -1,0 +1,33 @@
+{
+  "id": "a54da91ff31ce3110119f1e6728b8b4458daa92c",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/msoltanov/hackernews-agent-skills",
+  "title": "msoltanov/hackernews-agent-skills",
+  "author": "msoltanov",
+  "publishedAt": "2026-10-29T11:04:04.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Read-only Hacker News research skills for AI agents, with source checks, submission reviews, discussion analysis, and standalone Python helpers.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "developer-tools",
+      "hacker-news",
+      "hackernews",
+      "llm",
+      "python",
+      "read-only",
+      "research-tools"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-29T11:04:11Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-29T11:20:18.808Z",
+  "statut": "nouveau"
+}

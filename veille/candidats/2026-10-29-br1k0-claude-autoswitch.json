@@ -1,0 +1,28 @@
+{
+  "id": "f5cf89666942cc5211a0007757584403de53c0ef",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/BR1K0/claude-autoswitch",
+  "title": "BR1K0/claude-autoswitch",
+  "author": "BR1K0",
+  "publishedAt": "2026-10-29T09:16:06.000Z",
+  "stars": 0,
+  "score": 1,
+  "description": "Claude Auto Switch for Mac and Windows (Windows is new, lightly tested): automatic cheapest-model switching for the Claude Code desktop app",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "claude",
+      "claude-code",
+      "cost-optimization",
+      "llm-routing"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-29T11:16:21Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-29T11:20:18.808Z",
+  "statut": "nouveau"
+}

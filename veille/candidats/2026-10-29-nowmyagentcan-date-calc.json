@@ -1,0 +1,30 @@
+{
+  "id": "f520305cb29a44657105092e37c83f128f50b7d1",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/nowmyagentcan/date-calc",
+  "title": "nowmyagentcan/date-calc",
+  "author": "nowmyagentcan",
+  "publishedAt": "2026-10-29T03:55:26.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Count business days with official public holidays, add workdays, and convert dates between calendars. Offline CLI, local page and MCP server.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "business-days",
+      "calendar-converter",
+      "date-calculator",
+      "mcp-server",
+      "public-holidays",
+      "workdays"
+    ],
+    "language": "Rust",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-10-29T10:51:41Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-29T11:20:18.808Z",
+  "statut": "nouveau"
+}

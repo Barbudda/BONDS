@@ -1,0 +1,34 @@
+{
+  "id": "646a852cbd91b9c2c237eea9fb3b4ff8b1c78cde",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/jachai/session-guide",
+  "title": "jachai/session-guide",
+  "author": "jachai",
+  "publishedAt": "2026-10-28T14:13:53.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "One Claude Code session that guides your parallel sessions: a single ledger, decisions routed through it, relays to workers, self-paced wakeups, clean handoffs.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "ai-agents",
+      "anthropic",
+      "claude",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-skills",
+      "developer-tools",
+      "multi-agent",
+      "orchestration",
+      "python"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-29T10:06:53Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-29T11:20:18.808Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "3db639c48ba57bd91ce8a2406e253c51b5e0e4e0",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/JUTZUGC/ziwei-doushu",
+  "title": "JUTZUGC/ziwei-doushu",
+  "author": "JUTZUGC",
+  "publishedAt": "2026-10-29T04:13:49.000Z",
+  "stars": 1,
+  "score": 4,
+  "description": "紫微斗数复刻：Web + MCP + Skill，基于 MIT 排盘引擎与官方 v4.0 数据集（CC BY 4.0），支持百度搭子",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "ai-agents",
+      "astrology",
+      "chinese-astrology",
+      "claude-skills",
+      "mcp",
+      "nextjs",
+      "ziwei",
+      "ziwei-doushu"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-29T09:26:49Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-29T11:20:18.808Z",
+  "statut": "nouveau"
+}

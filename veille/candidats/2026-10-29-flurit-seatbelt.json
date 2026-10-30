@@ -1,0 +1,34 @@
+{
+  "id": "ecc2cb77ae8f028441966e97cb1b8fb672bca3a3",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/Flurit/seatbelt",
+  "title": "Flurit/seatbelt",
+  "author": "Flurit",
+  "publishedAt": "2026-10-28T03:18:23.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Deterministic local allow/ask/block hook for coding agents (Claude Code, Codex) acting on Terraform and OpenTofu infrastructure",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "ai-agents",
+      "aws",
+      "claude-code",
+      "codex",
+      "devsecops",
+      "guardrails",
+      "infrastructure-as-code",
+      "opentofu",
+      "security",
+      "terraform"
+    ],
+    "language": "Go",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-10-29T11:18:53Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-29T11:20:18.808Z",
+  "statut": "nouveau"
+}

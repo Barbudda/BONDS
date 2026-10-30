@@ -1,0 +1,36 @@
+{
+  "id": "240a715b8b369ddb5cfa8eb2d416fe867057ca03",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/diego-salomon/job-search-kit",
+  "title": "diego-salomon/job-search-kit",
+  "author": "diego-salomon",
+  "publishedAt": "2026-10-28T14:27:27.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "A job search run with Claude Code: an intake interview, base CV, LinkedIn, searches, scan rounds, one folder per application and a tracker. No personal data.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ats",
+      "automation",
+      "career",
+      "claude-code",
+      "cli",
+      "cover-letter",
+      "job-board",
+      "job-search",
+      "nodejs",
+      "python",
+      "resume"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-29T10:20:57Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-29T11:20:18.808Z",
+  "statut": "nouveau"
+}

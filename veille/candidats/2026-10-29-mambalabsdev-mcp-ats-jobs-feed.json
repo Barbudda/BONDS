@@ -1,0 +1,36 @@
+{
+  "id": "d167daedb773e428386fc55b886e811223a76f32",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/mambalabsdev/mcp-ats-jobs-feed",
+  "title": "mambalabsdev/mcp-ats-jobs-feed",
+  "author": "mambalabsdev",
+  "publishedAt": "2026-10-29T09:57:02.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "MCP server for ATS Jobs Feed. Every open job for a list of companies from their own Greenhouse, Lever, Ashby, Workday, and 13 other ATS boards, one row per job with the company domain. Runs on Apify. Clay-ready output.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "apify",
+      "ashby",
+      "ats",
+      "clay",
+      "greenhouse",
+      "hiring-signals",
+      "jobs",
+      "lever",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "workday"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-29T09:57:10Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-29T11:20:18.808Z",
+  "statut": "nouveau"
+}

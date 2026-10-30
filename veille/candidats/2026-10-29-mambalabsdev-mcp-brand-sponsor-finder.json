@@ -1,0 +1,35 @@
+{
+  "id": "f9d64e371ced2d005c1271eb380a956724198823",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/mambalabsdev/mcp-brand-sponsor-finder",
+  "title": "mambalabsdev/mcp-brand-sponsor-finder",
+  "author": "mambalabsdev",
+  "publishedAt": "2026-10-29T09:57:14.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "MCP server for Brand Sponsor Finder. Find brands that pay creators in a niche, from YouTube descriptions, podcast show notes, newsletters, event sponsor pages, partnership jobs, and creator programs, with evidence links. Runs on Apify.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "apify",
+      "brand-sponsors",
+      "clay",
+      "creator-economy",
+      "influencer-marketing",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "podcast",
+      "sponsorship",
+      "youtube"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-29T10:04:46Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-29T11:20:18.808Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "5dca8ce2f003aaef4bdb9e6cc4b93d5153210441",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/genclass-dev/genclass-plugin",
+  "title": "genclass-dev/genclass-plugin",
+  "author": "genclass-dev",
+  "publishedAt": "2026-10-28T07:02:35.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "GenClass plugin for Claude Code, Codex, Cursor and Gemini CLI: see the race, replay it, prove the fix. Assembled from genclass-dev/GenClass-lib.",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "agent-skills",
+      "claude-code-plugin",
+      "claude-plugin",
+      "codex-plugin",
+      "debugging",
+      "frontend",
+      "gemini-cli-extension",
+      "mcp",
+      "mcp-server",
+      "playwright",
+      "race-condition"
+    ],
+    "language": "JavaScript",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-10-28T19:49:16Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-29T11:20:18.808Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "05fffe4c87bad280a1174c7bf60c7b1b1e393c7f",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/mambalabsdev/mcp-ai-answer-visibility-tracker",
+  "title": "mambalabsdev/mcp-ai-answer-visibility-tracker",
+  "author": "mambalabsdev",
+  "publishedAt": "2026-10-29T09:56:26.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "MCP server for AI Answer Visibility Tracker. Check whether Google AI Overviews, ChatGPT, Claude, Perplexity, and Gemini name and cite a brand for the questions buyers ask: sample rows, named and cited rates per question, competitor rates, cited sources. Runs on Apify. Clay-ready output.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-overviews",
+      "ai-visibility",
+      "apify",
+      "brand-monitoring",
+      "chatgpt",
+      "clay",
+      "generative-engine-optimization",
+      "geo",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "perplexity"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-29T10:04:44Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-29T11:20:18.808Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "0d1a10650a30041efa6fe32dfcb5d1a7df119f99",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/zapzapapi/zapzap-mcp",
+  "title": "zapzapapi/zapzap-mcp",
+  "author": "zapzapapi",
+  "publishedAt": "2026-10-29T07:33:30.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "MCP server for ZapZap API: send WhatsApp messages and manage instances from Claude, Cursor and other AI agents (25 tools).",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "claude",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "n8n",
+      "whatsapp",
+      "whatsapp-api"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-29T10:29:57Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-29T11:20:18.808Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "24d70b9c2a3d1a26e6c668aacdafb553f3b45ffe",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://aiphotoanimator.ai/mcp",
+  "title": "AI Photo Animator (ai.aiphotoanimator/photo-animator)",
+  "author": "ai.aiphotoanimator",
+  "publishedAt": "2026-10-29T09:31:50.651Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Animate photos into AI videos: viral effects, old photo restoration, text to video, AI images.",
+  "raw": {
+    "name": "ai.aiphotoanimator/photo-animator",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://aiphotoanimator.ai/mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-29T09:31:50.651364Z"
+  },
+  "collecteLe": "2026-10-29T11:20:18.808Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "703a45566f7104370d6b1d1a679e61a020e679e1",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/naoanao/safe-agent-mcp",
+  "title": "naoanao/safe-agent-mcp",
+  "author": "naoanao",
+  "publishedAt": "2026-10-29T06:24:45.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Free read-only MCP server: audit API-key privileges, check idempotency patterns, explain AI-agent guard patterns.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agent",
+      "ai-safety",
+      "claude",
+      "guardrails",
+      "llm",
+      "mcp",
+      "mcp-server",
+      "python"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-29T10:58:28Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-29T11:20:18.808Z",
+  "statut": "nouveau"
+}

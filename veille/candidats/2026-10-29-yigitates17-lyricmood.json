@@ -1,0 +1,34 @@
+{
+  "id": "385cd5f681c3354e839c6ba31626994ab1cbc179",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/yigitates17/lyricmood",
+  "title": "yigitates17/lyricmood",
+  "author": "yigitates17",
+  "publishedAt": "2026-10-29T10:41:20.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Lyrics-aware personal music assistant: MCP server + any-LLM terminal chat over Spotify, LRCLIB, Last.fm & ReccoBeats. Understand what songs mean, find lyrically similar tracks, build mood playlists.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "embeddings",
+      "litellm",
+      "llm",
+      "lyrics",
+      "mcp",
+      "mcp-server",
+      "music",
+      "music-recommendation",
+      "python",
+      "spotify"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-29T11:11:17Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-29T11:20:18.808Z",
+  "statut": "nouveau"
+}

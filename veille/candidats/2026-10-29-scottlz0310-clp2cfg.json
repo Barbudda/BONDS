@@ -1,0 +1,34 @@
+{
+  "id": "55042d499532d52dc02e40de96ecf640b5167ddc",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/scottlz0310/clp2cfg",
+  "title": "scottlz0310/clp2cfg",
+  "author": "scottlz0310",
+  "publishedAt": "2026-10-28T11:00:33.000Z",
+  "stars": 0,
+  "score": 1,
+  "description": "コピーしたMCP設定スニペットを自動正規化し、各種AIクライアントの設定へ安全に差分マージする超軽量デスクトップGUIツール(Rust / egui)",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "agy",
+      "claude-code",
+      "codex",
+      "copilot",
+      "egui",
+      "gui",
+      "linux",
+      "mcp",
+      "rust",
+      "windows"
+    ],
+    "language": "Rust",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-10-29T11:15:25Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-29T11:20:18.808Z",
+  "statut": "nouveau"
+}

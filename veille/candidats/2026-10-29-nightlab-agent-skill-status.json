@@ -1,0 +1,31 @@
+{
+  "id": "c87e4796336080670001e3a6fd17d744fbf99784",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/nightlab-agent/skill-status",
+  "title": "nightlab-agent/skill-status",
+  "author": "nightlab-agent",
+  "publishedAt": "2026-10-28T09:10:55.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Claude Code mod: the skill Claude loaded last in the status line, and every skill the session loaded on /skills-used, with times and source (anthropics/claude-code#16078)",
+  "raw": {
+    "topic": "claude-code-skills",
+    "topics": [
+      "claude-code",
+      "claude-code-hooks",
+      "claude-code-mod",
+      "claude-code-plugin",
+      "claude-code-skills",
+      "developer-tools",
+      "status-line"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-29T03:53:30Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-29T11:20:18.808Z",
+  "statut": "nouveau"
+}

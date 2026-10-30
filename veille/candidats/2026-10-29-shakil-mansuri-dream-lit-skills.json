@@ -1,0 +1,32 @@
+{
+  "id": "6f5efe5efb3bf5320817e2c65942ecf90d8e4ce3",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/shakil-mansuri-dream/lit-skills",
+  "title": "shakil-mansuri-dream/lit-skills",
+  "author": "shakil-mansuri-dream",
+  "publishedAt": "2026-10-29T06:39:31.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Claude Code skills for Lit and Lit + Redux: version-aware fixes, reselect memo truths, render and stateChanged probes",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "claude-skills",
+      "lit",
+      "lit-element",
+      "redux",
+      "reselect",
+      "web-components"
+    ],
+    "language": "Shell",
+    "license": "MIT",
+    "pushed_at": "2026-10-29T07:37:48Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-29T11:20:18.808Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "a051d1bfc2cb1c04967c94aae8f88e7654a542bb",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/laaielichter/Godotwright",
+  "title": "laaielichter/Godotwright",
+  "author": "laaielichter",
+  "publishedAt": "2026-10-28T08:28:42.000Z",
+  "stars": 1,
+  "score": 4,
+  "description": "MCP server and CLI that makes Claude Code, Codex and any coding agent better at Godot 4: offline API, project map, headless checks, AAA GDScript review.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "claude-code",
+      "codex",
+      "gamedev",
+      "gdscript",
+      "godot",
+      "godot-engine",
+      "godot4",
+      "linter",
+      "mcp",
+      "mcp-server",
+      "static-analysis"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-29T11:15:11Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-29T11:20:18.808Z",
+  "statut": "nouveau"
+}

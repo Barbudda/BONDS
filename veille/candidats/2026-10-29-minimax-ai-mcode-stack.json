@@ -1,0 +1,30 @@
+{
+  "id": "76c843e9c8ad82e7abc5ba05afce9f2b947ccc9e",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/MiniMax-AI/mcode-stack",
+  "title": "MiniMax-AI/mcode-stack",
+  "author": "MiniMax-AI",
+  "publishedAt": "2026-10-28T02:17:41.000Z",
+  "stars": 372,
+  "score": 6,
+  "description": "The workflows and skills the MiniMax Code team uses to build MiniMax Code. Open source, install and use.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-coding",
+      "claude-skills",
+      "coding-agent",
+      "harness-engineering",
+      "minimax-code"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-29T11:03:27Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-29T11:20:18.808Z",
+  "statut": "nouveau"
+}

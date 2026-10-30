@@ -1,11 +1,11 @@
 {
   "atom-feeds": {
-    "lastRun": "2026-10-27T12:09:17.752Z"
+    "lastRun": "2026-10-29T11:20:18.808Z"
   },
   "awesome-diff": {
     "lists": {
       "VoltAgent/awesome-design-md": {
-        "hash": "20f71fc2cd8089beac686bc7ac25bfcc92d8050c",
+        "hash": "c6931fa8f3f12aba10bc1ed0855fee8a99756d21",
         "links": [
           "VoltAgent/voltagent",
           "VoltAgent/official-mcp-servers"
@@ -313,7 +313,7 @@
         ]
       },
       "VoltAgent/awesome-agent-skills": {
-        "hash": "c9ff83ba4126041ca6162816ed3fb24b37e9673d",
+        "hash": "ea233b7d966ebe5e3c4debb319a5800fa77b6ecf",
         "links": [
           "VoltAgent/voltagent",
           "user-attachments/assets",
@@ -607,7 +607,47 @@
           "Aurite-ai/agent-verifier",
           "finom/vovk",
           "MetaMask/agent-skills",
-          "nexscope-ai/eCommerce-Skills"
+          "nexscope-ai/eCommerce-Skills",
+          "vercel-labs/agent-skills",
+          "AbubakrChan/product-launch-motion",
+          "posteyai/skills",
+          "Hyacehila/humanizer-zh-next",
+          "open-salesblink/skill",
+          "dreammis/social-auto-upload",
+          "checkout-page/ecommerce-skills",
+          "shalintripathi/saas-marketing-agents",
+          "emotixco/claude-skills-founder",
+          "karero/croftweaver",
+          "coupler-io/skills",
+          "teableio/agent-skills",
+          "cbrock84/headcount",
+          "luchasarie/bro-skill",
+          "radres/call-me",
+          "ysskrishna/ai-agent-skills",
+          "AugustusW/audio-tldr-skill",
+          "MSG91/m91-skill",
+          "kklimuk/docx-cli",
+          "777genius/agent-notifications",
+          "kochetkov-ma/claude-brewcode",
+          "supercorp-ai/supercov",
+          "edonadei/caliper",
+          "tushaarmehtaa/tushar-skills",
+          "sno-ai/sno-station-skills",
+          "rlaope/oh-my-hermes",
+          "fullselfbrowsing/FSB",
+          "first-fluke/oh-my-agent",
+          "Cap-go/capgo-skills",
+          "beastlabai/multi-llm-plugin",
+          "EricJujianZou/rederive",
+          "laolaoshiren/claude-code-skills-zh",
+          "RAKKUNN/vicem",
+          "JayPokale/Chisle",
+          "wiltodelta/remove-ai-watermarks",
+          "hyperb1iss/unifly",
+          "verdikta/verdikta-applications",
+          "jgsystemsconsulting/jgs-se-knowledge-packs",
+          "KalarisLabs/research-agent-skills",
+          "danoszz/penthera"
         ]
       },
       "punkpeye/awesome-mcp-servers": {
@@ -5500,16 +5540,16 @@
         ]
       }
     },
-    "lastRun": "2026-10-27T12:09:17.752Z"
+    "lastRun": "2026-10-29T11:20:18.808Z"
   },
   "github-search": {
-    "lastRun": "2026-10-27T12:09:17.752Z"
+    "lastRun": "2026-10-29T11:20:18.808Z"
   },
   "github-trending": {
-    "lastRun": "2026-10-27T12:09:17.752Z"
+    "lastRun": "2026-10-29T11:20:18.808Z"
   },
   "hn": {
-    "lastRun": "2026-10-27T12:09:17.752Z"
+    "lastRun": "2026-10-29T11:20:18.808Z"
   },
   "marketplaces": {
     "plugins": {
@@ -8116,17 +8156,17 @@
         "zyte-web-data"
       ]
     },
-    "lastRun": "2026-10-27T12:09:17.752Z"
+    "lastRun": "2026-10-29T11:20:18.808Z"
   },
   "mcp-registry": {
-    "cursor": "2026-09-06T22:46:50.23247Z",
-    "lastRun": "2026-10-27T12:09:17.752Z"
+    "cursor": "2026-09-07T00:14:34.354258Z",
+    "lastRun": "2026-10-29T11:20:18.808Z"
   },
   "npm": {
-    "lastRun": "2026-10-27T12:09:17.752Z"
+    "lastRun": "2026-10-29T11:20:18.808Z"
   },
   "rss": {
-    "lastRun": "2026-10-27T12:09:17.752Z"
+    "lastRun": "2026-10-29T11:20:18.808Z"
   },
   "best-skills": {
     "vus": [
@@ -8317,6 +8357,6 @@
       "skills.sh:mattpocock/chief-of-staff",
       "skills.sh:emilkowalski/animate"
     ],
-    "lastRun": "2026-10-27T12:09:17.752Z"
+    "lastRun": "2026-10-29T11:20:18.808Z"
   }
 }

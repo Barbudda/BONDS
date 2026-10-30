@@ -1,0 +1,26 @@
+{
+  "id": "1ff9f41b85bc12f2326f64d77d93e2c6d8e6333f",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://compi.ai/",
+  "title": "compi (ai.compi/compi)",
+  "author": "ai.compi",
+  "publishedAt": "2026-10-28T04:26:13.205Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Connects AI agents to a Hyperliquid account through compi, with user set limits and paper mode.",
+  "raw": {
+    "name": "ai.compi/compi",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://compi.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-28T04:26:13.205292Z"
+  },
+  "collecteLe": "2026-10-29T11:20:18.808Z",
+  "statut": "nouveau"
+}

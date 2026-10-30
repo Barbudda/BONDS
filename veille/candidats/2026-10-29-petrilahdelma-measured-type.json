@@ -1,0 +1,39 @@
+{
+  "id": "6953f502261ee4d1b6a685a0216dd03374119533",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/PetriLahdelma/measured-type",
+  "title": "PetriLahdelma/measured-type",
+  "author": "PetriLahdelma",
+  "publishedAt": "2026-10-29T07:34:17.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent skill for web typography: Bringhurst applied to modern CSS, with claims measured in the browser and a baseline eval suite",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "accessibility",
+      "agent-evaluation",
+      "agent-skills",
+      "ai-coding",
+      "claude-code",
+      "css",
+      "design-systems",
+      "developer-tools",
+      "fonts",
+      "i18n",
+      "opentype",
+      "playwright",
+      "rtl",
+      "typography",
+      "web-typography"
+    ],
+    "language": "CSS",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-10-29T11:20:00Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-29T11:20:18.808Z",
+  "statut": "nouveau"
+}

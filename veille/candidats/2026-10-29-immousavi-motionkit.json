@@ -1,0 +1,34 @@
+{
+  "id": "603e9cb9b72096a6d351e447f222fd38df6028f1",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/immousavi/motionkit",
+  "title": "immousavi/motionkit",
+  "author": "immousavi",
+  "publishedAt": "2026-10-29T10:16:15.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "A motion studio for any AI agent — kinetic-typography reels drawn in code: canvas + three.js + WebGL post, a beat-locked synthesized score, headless-Chrome frames, ffmpeg encode. Installs as a skill into Claude Code, Codex, Cursor, ZCode and 70+ agents.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "canvas",
+      "claude-code",
+      "ffmpeg",
+      "kinetic-typography",
+      "motion-graphics",
+      "persian",
+      "rtl",
+      "video-generation"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-29T10:17:54Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-29T11:20:18.808Z",
+  "statut": "nouveau"
+}

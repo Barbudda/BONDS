@@ -1,0 +1,34 @@
+{
+  "id": "fca34bcb88eb081dfef866a4acb1663c1c4142aa",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/Asholamide/quiqsol-mcp",
+  "title": "Asholamide/quiqsol-mcp",
+  "author": "Asholamide",
+  "publishedAt": "2026-10-28T11:56:15.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Connect QuiQSol to Claude, ChatGPT, Cursor and any AI agent: MCP server (stdio) and the quiqsol CLI. MIT.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "chatgpt",
+      "claude",
+      "cli",
+      "crm",
+      "cursor",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "quiqsol"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-29T09:56:30Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-29T11:20:18.808Z",
+  "statut": "nouveau"
+}

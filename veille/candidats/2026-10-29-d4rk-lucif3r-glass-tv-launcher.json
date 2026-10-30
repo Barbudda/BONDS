@@ -1,0 +1,38 @@
+{
+  "id": "5e7fbfe761eeaaf381d2d41d642cb5b5f32e5dc5",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/d4rk-lucif3r/glass-tv-launcher",
+  "title": "d4rk-lucif3r/glass-tv-launcher",
+  "author": "d4rk-lucif3r",
+  "publishedAt": "2026-10-29T09:31:50.000Z",
+  "stars": 1,
+  "score": 2,
+  "description": "Apple TV-style launcher for Android TV, with a built-in MCP server so AI assistants can control your TV",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "android-tv",
+      "android-tv-application",
+      "android-tv-apps",
+      "android-tv-launcher",
+      "kotlin",
+      "kotlin-android",
+      "kotlin-coroutines",
+      "kotlin-multiplatform",
+      "mcp",
+      "mcp-client",
+      "mcp-server",
+      "mcp-tools",
+      "tvos",
+      "tvos-alternative"
+    ],
+    "language": "Kotlin",
+    "license": "MIT",
+    "pushed_at": "2026-10-29T10:59:48Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-29T11:20:18.808Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "44c533013f17b62d217dd4c09263c454be61df04",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://day-trade.ai/connect-your-ai-agent",
+  "title": "Day Trade AI (ai.day-trade/dtai)",
+  "author": "ai.day-trade",
+  "publishedAt": "2026-10-28T21:53:13.834Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Day Trade AI signals, analyses, journal and rule checks for your AI agent. Never places trades.",
+  "raw": {
+    "name": "ai.day-trade/dtai",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://day-trade.ai/connect-your-ai-agent",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-28T21:53:13.834371Z"
+  },
+  "collecteLe": "2026-10-29T11:20:18.808Z",
+  "statut": "nouveau"
+}

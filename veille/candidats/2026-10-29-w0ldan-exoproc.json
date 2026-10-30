@@ -1,0 +1,38 @@
+{
+  "id": "29829d551bfed4683865169786be1644255aff1d",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/w0ldan/exoproc",
+  "title": "w0ldan/exoproc",
+  "author": "w0ldan",
+  "publishedAt": "2026-10-28T20:27:46.000Z",
+  "stars": 55,
+  "score": 4,
+  "description": "TypeScript toolkit for Windows x64 native systems programming, memory manipulation, and process instrumentation.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "binary-analysis",
+      "claude-code",
+      "cli",
+      "codex",
+      "decompiler",
+      "developer-tools",
+      "dynamic-analysis",
+      "llm",
+      "mcp",
+      "model-context-protocol",
+      "reverse-enginnering",
+      "static-analysis"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-29T10:46:47Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-29T11:20:18.808Z",
+  "statut": "nouveau"
+}

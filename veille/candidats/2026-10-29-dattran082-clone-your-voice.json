@@ -1,0 +1,37 @@
+{
+  "id": "b2904420baadd3385a635f7aa937b7ed2c86c213",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/DatTran082/clone-your-voice",
+  "title": "DatTran082/clone-your-voice",
+  "author": "DatTran082",
+  "publishedAt": "2026-10-29T06:50:18.000Z",
+  "stars": 2,
+  "score": 2,
+  "description": "Clone your voice on Apple Silicon: local text-to-speech with voice cloning (VoxCPM2) and speech-to-text (Whisper) on MLX, as an MCP server for Claude. No cloud, no API keys.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "apple-silicon",
+      "claude",
+      "local-first",
+      "mcp",
+      "mcp-server",
+      "mlx",
+      "speech-to-text",
+      "text-to-speech",
+      "tts",
+      "vietnamese",
+      "voice-cloning",
+      "voxcpm",
+      "whisper"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-29T10:08:27Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-29T11:20:18.808Z",
+  "statut": "nouveau"
+}

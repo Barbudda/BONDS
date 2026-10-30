@@ -1,0 +1,28 @@
+{
+  "id": "8a674e06184605a9e01d61656c83e7e9bcc8e50a",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/menteout-ai/radar-de-modelo",
+  "title": "menteout-ai/radar-de-modelo",
+  "author": "menteout-ai",
+  "publishedAt": "2026-10-28T19:59:23.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Avisa con una pregunta Sí/No cuando otro modelo o nivel de esfuerzo de Claude encajaría mejor con cada mensaje.",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "claude-code",
+      "claude-plugin",
+      "productividad",
+      "radar-de-modelo"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-29T09:22:35Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-29T11:20:18.808Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "8b11dfdac9a2503fe79c3dab94b51986ef306c33",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Fallen-leaves089/fullstack-health-check",
+  "title": "Fallen-leaves089/fullstack-health-check",
+  "author": "Fallen-leaves089",
+  "publishedAt": "2026-10-29T01:28:46.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Host-neutral Agent Skill for periodic full-stack health checks: history-first review, build/container regression, P0-P3 findings. PolyForm Noncommercial 1.0.0; commercial licensing negotiable at chenshuidelaye@qq.com.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "code-review",
+      "codex",
+      "codex-skill",
+      "commercial-license",
+      "cross-platform",
+      "devops",
+      "fullstack",
+      "health-check",
+      "noncommercial",
+      "polyform-noncommercial",
+      "powershell",
+      "pre-release",
+      "python",
+      "release-signing",
+      "sanitization",
+      "windows"
+    ],
+    "language": "Python",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-10-29T10:34:40Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-29T11:20:18.808Z",
+  "statut": "nouveau"
+}

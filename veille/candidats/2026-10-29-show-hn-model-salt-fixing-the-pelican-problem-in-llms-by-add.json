@@ -1,0 +1,21 @@
+{
+  "id": "26ecf5e8a688e59a1ce1c93423f022a7e258ff23",
+  "source": "hn",
+  "kind": "inconnu",
+  "url": "https://modelsalt.com/",
+  "title": "Show HN: Model Salt, fixing the pelican problem in LLMs by adding entropy",
+  "author": "Benjaminsen",
+  "publishedAt": "2026-10-27T13:42:03.000Z",
+  "stars": 1,
+  "score": -2,
+  "description": "I have been frustrated with how repetitive the output of LLMs is. Even at maximum temperature, asking the same prompt ten times gives functionally the same result each time, as discussed here: https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50090443 That’s not surprising considering how LLMs wor",
+  "raw": {
+    "objectID": "50259180",
+    "hnUrl": "https://news.ycombinator.com/item?id=50259180",
+    "points": 1,
+    "num_comments": 0,
+    "query": "mcp server"
+  },
+  "collecteLe": "2026-10-29T11:20:18.808Z",
+  "statut": "nouveau"
+}

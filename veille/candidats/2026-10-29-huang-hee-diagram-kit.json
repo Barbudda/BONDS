@@ -1,0 +1,29 @@
+{
+  "id": "59af52735e9dc0208ced629b36394aefd64c1444",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/huang-hee/diagram-kit",
+  "title": "huang-hee/diagram-kit",
+  "author": "huang-hee",
+  "publishedAt": "2026-10-29T01:51:49.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "给 AI agent 用的画图与配图 skill：48 种图型、12 套通用配色、按角色取色，输出 Mermaid / draw.io / CSS / 图表代码的配色",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "diagram",
+      "drawio",
+      "mermaid"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-29T10:58:55Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-29T11:20:18.808Z",
+  "statut": "nouveau"
+}

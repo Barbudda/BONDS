@@ -1,0 +1,32 @@
+{
+  "id": "bd9b13df2c72d2bbdd9ad3ab8c7fa8365db351c5",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/yanxinwu946/pdf-translate",
+  "title": "yanxinwu946/pdf-translate",
+  "author": "yanxinwu946",
+  "publishedAt": "2026-10-29T06:32:27.000Z",
+  "stars": 1,
+  "score": 3,
+  "description": "PDF论文翻译skill。",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "academic",
+      "agent-skills",
+      "babeldoc",
+      "claude-code",
+      "grok",
+      "pdf",
+      "pdf2zh",
+      "translation"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-29T10:55:21Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-29T11:20:18.808Z",
+  "statut": "nouveau"
+}

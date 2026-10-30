@@ -1,0 +1,33 @@
+{
+  "id": "81830cd08399b51f6be473dbdf399c0d6d62ca89",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/YahyaLendani/opus-tuner-claude-skill",
+  "title": "YahyaLendani/opus-tuner-claude-skill",
+  "author": "YahyaLendani",
+  "publishedAt": "2026-10-28T10:09:00.000Z",
+  "stars": 8,
+  "score": 5,
+  "description": "Cost control for long Claude Code sessions on Windows, macOS and Linux: tiered context ceilings, a blocking handoff gate, and effort gears.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "claude",
+      "claude-code",
+      "claude-code-skill",
+      "claude-skills",
+      "context-window",
+      "cost-optimization",
+      "hooks",
+      "powershell",
+      "token-optimization"
+    ],
+    "language": "PowerShell",
+    "license": "MIT",
+    "pushed_at": "2026-10-29T08:45:47Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-29T11:20:18.808Z",
+  "statut": "nouveau"
+}

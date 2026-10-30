@@ -1,0 +1,35 @@
+{
+  "id": "2d91cf18daa465d34e25494375a8bb5c500fe734",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/GabrieleDattile/agent-superpowers",
+  "title": "GabrieleDattile/agent-superpowers",
+  "author": "GabrieleDattile",
+  "publishedAt": "2026-10-29T11:04:19.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Production-grade, battle-tested skills for autonomous AI software engineers. Compatible with Claude Code, Cursor, Windsurf, Gemini CLI, Copilot, and MCP.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "autonomous-agents",
+      "claude-code",
+      "cursor",
+      "debugging",
+      "developer-tools",
+      "mcp",
+      "model-context-protocol",
+      "python",
+      "security"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-29T11:04:45Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-29T11:20:18.808Z",
+  "statut": "nouveau"
+}

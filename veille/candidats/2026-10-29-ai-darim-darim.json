@@ -1,0 +1,26 @@
+{
+  "id": "5673356cac9a3ce9703f7ee35444603f55fd8834",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/SLAtech-IL/darim-mcp",
+  "title": "Дарим (ai.darim/darim)",
+  "author": "ai.darim",
+  "publishedAt": "2026-10-29T09:16:49.944Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Russian group greeting cards: create, invite signers, track; split a gift, holiday dates.",
+  "raw": {
+    "name": "ai.darim/darim",
+    "version": "1.1.1",
+    "repository": "https://github.com/SLAtech-IL/darim-mcp",
+    "websiteUrl": "https://www.darim.ai/dlya-assistentov/",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-29T09:16:49.944515Z"
+  },
+  "collecteLe": "2026-10-29T11:20:18.808Z",
+  "statut": "nouveau"
+}

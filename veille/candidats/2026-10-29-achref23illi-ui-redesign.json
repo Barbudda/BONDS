@@ -1,0 +1,42 @@
+{
+  "id": "53cc060a3e0075d1f82171c1095cd431a1d8801d",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Achref23illi/ui-redesign",
+  "title": "Achref23illi/ui-redesign",
+  "author": "Achref23illi",
+  "publishedAt": "2026-10-29T09:20:54.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent skill that turns a vibe-coded app into a designed one: audits your design system, proposes one merged system, and redesigns layer by layer on a new git branch. Web + mobile. Claude Code, Codex, Cursor, Gemini CLI. By Achref Arabi.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "claude-code",
+      "claude-skills",
+      "codex",
+      "cursor",
+      "design-system",
+      "design-tokens",
+      "frontend",
+      "gemini-cli",
+      "liquid-glass",
+      "react-native",
+      "redesign",
+      "shadcn-ui",
+      "tailwindcss",
+      "ui-design",
+      "ux-design",
+      "vibe-coding"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-29T09:21:01Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-29T11:20:18.808Z",
+  "statut": "nouveau"
+}

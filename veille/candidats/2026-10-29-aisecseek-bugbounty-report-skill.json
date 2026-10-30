@@ -1,0 +1,34 @@
+{
+  "id": "18e022a09ec4eabbddac9f0aba4398de193e5b0e",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/AiSecSeek/bugbounty-report-skill",
+  "title": "AiSecSeek/bugbounty-report-skill",
+  "author": "AiSecSeek",
+  "publishedAt": "2026-10-29T09:23:19.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Bug bounty report skill: HackerOne / Bugcrowd / Intigriti / YesWeHack formats, severity mapping (CVSS/VRT), JSON -> Markdown report generator",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "bug-bounty",
+      "bugcrowd",
+      "claude-skills",
+      "cvss",
+      "hackerone",
+      "intigriti",
+      "security",
+      "vulnerability-reports",
+      "yeswehack"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-29T09:24:03Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-29T11:20:18.808Z",
+  "statut": "nouveau"
+}

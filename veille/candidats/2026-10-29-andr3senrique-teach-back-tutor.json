@@ -1,0 +1,30 @@
+{
+  "id": "e896232ae762ebbfb5b91078c634d916ae426e2a",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/andr3sEnrique/teach-back-tutor",
+  "title": "andr3sEnrique/teach-back-tutor",
+  "author": "andr3sEnrique",
+  "publishedAt": "2026-10-29T10:26:44.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Study skill for Claude Code & other agents: teach first (audio lesson), learner explains back, then Socratic feedback. Any language.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "claude-skills",
+      "feynman-technique",
+      "learning",
+      "study"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-29T11:02:33Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-29T11:20:18.808Z",
+  "statut": "nouveau"
+}

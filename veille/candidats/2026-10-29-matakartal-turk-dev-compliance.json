@@ -1,0 +1,29 @@
+{
+  "id": "12abff93aacf9f499eb97f7ca01e74dc6f5249ce",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/matakartal/turk-dev-compliance",
+  "title": "matakartal/turk-dev-compliance",
+  "author": "matakartal",
+  "publishedAt": "2026-10-29T10:06:39.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Türk geliştiriciler için açık kaynak KVKK ve mevzuat uyum Agent Skill'i (Claude Code)",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "compliance",
+      "kvkk",
+      "turkey"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-29T10:06:46Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-29T11:20:18.808Z",
+  "statut": "nouveau"
+}

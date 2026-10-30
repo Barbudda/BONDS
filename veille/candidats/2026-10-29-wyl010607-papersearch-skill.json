@@ -1,0 +1,38 @@
+{
+  "id": "162c8db123ec06869c5defb7525dd0428b08a8e1",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/wyl010607/papersearch-skill",
+  "title": "wyl010607/papersearch-skill",
+  "author": "wyl010607",
+  "publishedAt": "2026-10-29T04:54:36.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "给 AI 编程助手（Claude Code、Codex、WorkBuddy 等）装的文献工具包：查文献（arXiv、谷歌学术、知网等）、下载论文 PDF、导出参考文献",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "academic-search",
+      "agent-skills",
+      "arxiv",
+      "claude-code",
+      "cnki",
+      "deepseek",
+      "google-scholar",
+      "literature-review",
+      "openalex",
+      "paper-download",
+      "qwen-code",
+      "semantic-scholar",
+      "workbuddy",
+      "zcode"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-29T11:14:19Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-29T11:20:18.808Z",
+  "statut": "nouveau"
+}

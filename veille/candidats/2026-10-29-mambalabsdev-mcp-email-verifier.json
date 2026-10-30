@@ -1,0 +1,36 @@
+{
+  "id": "4235ad7fb620f48237ec0af8888cc5b817847f08",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/mambalabsdev/mcp-email-verifier",
+  "title": "mambalabsdev/mcp-email-verifier",
+  "author": "mambalabsdev",
+  "publishedAt": "2026-10-29T09:57:27.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "MCP server for Email Verifier. Verify email lists on your own ZeroBounce, NeverBounce, MillionVerifier, BounceBan, or Reoon key: one flat row per address with a valid, invalid, catch all, risky, or unknown verdict plus role, free, and disposable flags. Runs on Apify. Clay-ready output.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "apify",
+      "bounce",
+      "clay",
+      "deliverability",
+      "email-verification",
+      "email-verifier",
+      "mcp",
+      "mcp-server",
+      "millionverifier",
+      "model-context-protocol",
+      "neverbounce",
+      "zerobounce"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-29T09:58:50Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-29T11:20:18.808Z",
+  "statut": "nouveau"
+}

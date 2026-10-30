@@ -1,0 +1,36 @@
+{
+  "id": "8440ba3123d45bbb4fa6f49d5b33f4dfb785c28b",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/mambalabsdev/mcp-recent-funding-rounds-feed",
+  "title": "mambalabsdev/mcp-recent-funding-rounds-feed",
+  "author": "mambalabsdev",
+  "publishedAt": "2026-10-29T09:59:07.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "MCP server for Recent Funding Rounds Feed. Find US companies that just raised private funding, from SEC Form D filings: company, domain, amount raised and offered, securities, investors count, executives and directors, address, and phone, filtered by date, state, industry, and size. Runs on Apify. Clay-ready output.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "apify",
+      "clay",
+      "form-d",
+      "funding-rounds",
+      "lead-generation",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "recently-funded",
+      "sec-edgar",
+      "startups",
+      "venture-capital"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-29T10:00:24Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-29T11:20:18.808Z",
+  "statut": "nouveau"
+}

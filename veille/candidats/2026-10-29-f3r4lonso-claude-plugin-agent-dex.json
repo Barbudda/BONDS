@@ -1,0 +1,31 @@
+{
+  "id": "89bf10769782b50ba0e2d90fe4c52165c8cef72f",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/f3r4lonso/claude-plugin-agent-dex",
+  "title": "f3r4lonso/claude-plugin-agent-dex",
+  "author": "f3r4lonso",
+  "publishedAt": "2026-10-29T01:49:09.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Coleccionador, entrenador y orquestador de agentes de IA para Claude Code: Dex, Sala en vivo, chat con permisos, workflows con humano en el circuito y Glosario de GitHub.",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "agents",
+      "ai-agents",
+      "claude-code",
+      "claude-plugin",
+      "fastapi",
+      "react",
+      "skills"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-29T02:20:55Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-29T11:20:18.808Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "548802787bc50a20991bfbec64a6d07c211fd0ad",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/hai02487/sitemap-audit-skill",
+  "title": "hai02487/sitemap-audit-skill",
+  "author": "hai02487",
+  "publishedAt": "2026-10-28T09:07:20.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Audit sitemap.xml and robots.txt for duplicate, blocked, noindex, and canonical-mismatched URLs — and report only the checks you actually ran.",
+  "raw": {
+    "topic": "claude-code-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "claude-code",
+      "claude-code-skills",
+      "mit",
+      "open-source",
+      "seo",
+      "sitemap"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-28T10:39:40Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-29T11:20:18.808Z",
+  "statut": "nouveau"
+}

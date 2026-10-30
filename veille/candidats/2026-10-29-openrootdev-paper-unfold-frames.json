@@ -1,0 +1,32 @@
+{
+  "id": "63fd292c091871727173ce687e77c07e61d1f1cf",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/OpenRootdev/paper-unfold-frames",
+  "title": "OpenRootdev/paper-unfold-frames",
+  "author": "OpenRootdev",
+  "publishedAt": "2026-10-29T09:47:38.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Crumpled paper ball → flat note, frame by frame: an AI-agent skill that makes photo-real paper-unfold stop-motion from GPT-image keyframes.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "animation",
+      "claude-skill",
+      "hyperframes",
+      "motion-graphics",
+      "paper",
+      "remotion",
+      "stop-motion"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-29T10:11:22Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-29T11:20:18.808Z",
+  "statut": "nouveau"
+}

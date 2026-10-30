@@ -1,0 +1,26 @@
+{
+  "id": "094845d120c4240080b473c2147399e4f9f842eb",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://cleanvoice.ai/mcp",
+  "title": "Cleanvoice (ai.cleanvoice/cleanvoice)",
+  "author": "ai.cleanvoice",
+  "publishedAt": "2026-10-29T10:04:39.733Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Remove noise, cut filler words and add Studio Sound to audio and video, with transcripts.",
+  "raw": {
+    "name": "ai.cleanvoice/cleanvoice",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://cleanvoice.ai/mcp/",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-29T10:04:39.733182Z"
+  },
+  "collecteLe": "2026-10-29T11:20:18.808Z",
+  "statut": "nouveau"
+}

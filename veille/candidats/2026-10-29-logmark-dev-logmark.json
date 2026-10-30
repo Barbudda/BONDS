@@ -1,0 +1,32 @@
+{
+  "id": "c169da83807947d0fce5bd183f33745ee8106ac7",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/logmark-dev/logmark",
+  "title": "logmark-dev/logmark",
+  "author": "logmark-dev",
+  "publishedAt": "2026-10-29T09:02:59.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "LogMark Engine: open-source, local-first memory for you and your coding agents. Plain markdown, typed when written, no tool rewrites your words.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "agent-memory",
+      "ai-agents",
+      "claude-code",
+      "cli",
+      "local-first",
+      "markdown",
+      "mcp",
+      "mcp-server"
+    ],
+    "language": "C#",
+    "license": "AGPL-3.0",
+    "pushed_at": "2026-10-29T10:01:42Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-29T11:20:18.808Z",
+  "statut": "nouveau"
+}

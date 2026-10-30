@@ -1,0 +1,30 @@
+{
+  "id": "5e7587c72e09953976951557788421391e2f6bfd",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/bagdaer1/claude-skill-13-week-cash-flow-forecast",
+  "title": "bagdaer1/claude-skill-13-week-cash-flow-forecast",
+  "author": "bagdaer1",
+  "publishedAt": "2026-10-28T12:50:33.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Free Claude Skill: build and check a 13-week cash flow forecast from a CSV. Sample data and expected totals included.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "accounting",
+      "cash-flow",
+      "claude",
+      "claude-skills",
+      "finance",
+      "forecasting"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-29T10:36:33Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-29T11:20:18.808Z",
+  "statut": "nouveau"
+}

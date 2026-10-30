@@ -1,0 +1,36 @@
+{
+  "id": "bae3e64ad4403fa6efad97d41ce38636ad221bee",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/KamijoToma/chelaile-mcp",
+  "title": "KamijoToma/chelaile-mcp",
+  "author": "KamijoToma",
+  "publishedAt": "2026-10-29T10:15:48.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "MCP server for 车来了 (Chelaile) realtime bus & metro data — fork with full-day first-stop departure predictions",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "bus",
+      "chelaile",
+      "china",
+      "llm",
+      "mcp",
+      "mcp-server",
+      "metro",
+      "model-context-protocol",
+      "public-transport",
+      "realtime",
+      "transit",
+      "typescript"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-29T10:59:34Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-29T11:20:18.808Z",
+  "statut": "nouveau"
+}

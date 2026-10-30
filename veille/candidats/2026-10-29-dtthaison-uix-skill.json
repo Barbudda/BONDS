@@ -1,0 +1,32 @@
+{
+  "id": "e4c4a353e6fa74800958e738f6722ea4ee07751a",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/dtthaison/uix-skill",
+  "title": "dtthaison/uix-skill",
+  "author": "dtthaison",
+  "publishedAt": "2026-10-29T07:21:19.000Z",
+  "stars": 1,
+  "score": 5,
+  "description": "A design skill for coding agents: picks an art direction, writes DESIGN.md, builds UI and checks it (web, iOS, Android; 22 stacks; free tools only)",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "accessibility",
+      "agent-skills",
+      "claude-code",
+      "codex",
+      "design-system",
+      "react-native",
+      "swiftui",
+      "ui-design"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-29T11:05:42Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-29T11:20:18.808Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "01e9f85a76e171bed214814e3d84b564aa53f655",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/WizardHowlhaha/kernel-lore-hunter",
+  "title": "WizardHowlhaha/kernel-lore-hunter",
+  "author": "WizardHowlhaha",
+  "publishedAt": "2026-10-29T08:27:39.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Turn an article, a commit, or a kernel symbol into the real patchset, the real LKML thread, and a verified merge status. Works around the Anubis bot-wall on lore.kernel.org, git.kernel.org and lkml.org.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agent",
+      "claude-skills",
+      "kernel",
+      "kernel-development",
+      "linux",
+      "linux-kernel",
+      "lkml",
+      "lore",
+      "mainline",
+      "patch",
+      "patchset"
+    ],
+    "language": "Shell",
+    "license": "MIT",
+    "pushed_at": "2026-10-29T09:47:49Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-29T11:20:18.808Z",
+  "statut": "nouveau"
+}

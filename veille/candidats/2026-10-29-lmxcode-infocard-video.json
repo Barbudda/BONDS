@@ -1,0 +1,32 @@
+{
+  "id": "6448e363e40266a179e62ecf8c76d1e2efdbe183",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/lmxcode/infocard-video",
+  "title": "lmxcode/infocard-video",
+  "author": "lmxcode",
+  "publishedAt": "2026-10-28T13:11:01.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "信息卡短视频全自动流水线 · agent 技能包：口播 TTS + HTML/CSS 信息卡渲染 + BGM + 字幕，一条 60s 成片现金成本约 0.2 元 | Infocard short-video pipeline as an agent skill",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai",
+      "claude-skills",
+      "ffmpeg",
+      "minimax",
+      "short-video",
+      "tts",
+      "video-generation"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-29T07:28:51Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-29T11:20:18.808Z",
+  "statut": "nouveau"
+}

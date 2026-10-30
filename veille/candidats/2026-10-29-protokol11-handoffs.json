@@ -1,0 +1,30 @@
+{
+  "id": "deaa2172ea28335338d8038918bb7e3db4768e88",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/protokol11/handoffs",
+  "title": "protokol11/handoffs",
+  "author": "protokol11",
+  "publishedAt": "2026-10-28T16:01:00.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "hands-off writes a state-transfer document when a session pauses; hands-on resumes the work from it.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "ai-coding-agent",
+      "claude-code",
+      "coding-agent",
+      "skills"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-10-29T10:25:09Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-29T11:20:18.808Z",
+  "statut": "nouveau"
+}

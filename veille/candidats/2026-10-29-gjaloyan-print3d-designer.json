@@ -1,0 +1,36 @@
+{
+  "id": "8ce1fa2a47f67374ef1e7993a84c66359c28c489",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/gjaloyan/print3d-designer",
+  "title": "gjaloyan/print3d-designer",
+  "author": "gjaloyan",
+  "publishedAt": "2026-10-28T11:14:11.000Z",
+  "stars": 1,
+  "score": 5,
+  "description": "Agent skill (Claude Code, Hermes, Codex, Cursor...) that designs, checks and slices 3D-printable models in code with build123d",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "3d-printing",
+      "agent-skills",
+      "bambu-studio",
+      "build123d",
+      "cad",
+      "claude-code-plugin",
+      "claude-skills",
+      "fdm",
+      "figurines",
+      "multicolor",
+      "orcaslicer",
+      "slicer"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-29T08:09:42Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-29T11:20:18.808Z",
+  "statut": "nouveau"
+}

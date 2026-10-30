@@ -1,0 +1,32 @@
+{
+  "id": "de1b2bb6b54455acf7a5d2011e9ef544dacb85ef",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/baibesh/devkit-skills",
+  "title": "baibesh/devkit-skills",
+  "author": "baibesh",
+  "publishedAt": "2026-10-29T11:01:53.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Curated agent skills for fullstack teams: Angular, React, Next.js + Java / Spring Boot. Claude Code marketplace, npx skills, Codex.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "angular",
+      "claude-code",
+      "java",
+      "nextjs",
+      "react",
+      "spring-boot",
+      "typescript"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-29T11:02:01Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-29T11:20:18.808Z",
+  "statut": "nouveau"
+}

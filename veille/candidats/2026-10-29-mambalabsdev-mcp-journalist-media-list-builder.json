@@ -1,0 +1,35 @@
+{
+  "id": "e7dc4bda2df234c93d822487a0bf24b311664ba7",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/mambalabsdev/mcp-journalist-media-list-builder",
+  "title": "mambalabsdev/mcp-journalist-media-list-builder",
+  "author": "mambalabsdev",
+  "publishedAt": "2026-10-29T09:57:44.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "MCP server for Journalist and Media List Builder. Find journalists who recently wrote about your topics from news bylines: name, outlet, author page, article count, and latest article as proof. Runs on Apify. Clay-ready output.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "apify",
+      "clay",
+      "journalists",
+      "mcp",
+      "mcp-server",
+      "media-list",
+      "model-context-protocol",
+      "outreach",
+      "pr",
+      "press",
+      "reporters"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-29T10:04:51Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-29T11:20:18.808Z",
+  "statut": "nouveau"
+}

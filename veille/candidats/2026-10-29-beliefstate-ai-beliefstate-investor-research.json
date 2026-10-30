@@ -1,0 +1,27 @@
+{
+  "id": "d9b2f5a5f77099a1f0dfc8fd735d3f0a527b3d60",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/Antcolombo/beliefstate-agent-integrations",
+  "title": "BeliefState (ai.beliefstate/investor-research)",
+  "author": "ai.beliefstate",
+  "publishedAt": "2026-10-27T22:38:44.911Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Stock research and investor research for trading agents. 16 x402 tools; data from 0.02 USDC on Base.",
+  "raw": {
+    "name": "ai.beliefstate/investor-research",
+    "version": "1.0.3",
+    "repository": "https://github.com/Antcolombo/beliefstate-agent-integrations",
+    "websiteUrl": "https://docs.beliefstate.ai/guides/mcp-server",
+    "remotes": [
+      "streamable-http",
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-27T22:38:44.911304Z"
+  },
+  "collecteLe": "2026-10-29T11:20:18.808Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "a605677d257174aceeb40a937e1ea824227bd582",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/dridcad/medidor-claude",
+  "title": "dridcad/medidor-claude",
+  "author": "dridcad",
+  "publishedAt": "2026-10-29T11:05:04.000Z",
+  "stars": 0,
+  "score": 1,
+  "description": "Widget para a barra de tarefas do Windows 10 que mostra o uso do Claude Code (sessão de 5 h e semanal), com mascote que muda conforme o uso. Não oficial.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "claude",
+      "claude-code",
+      "taskbar",
+      "widget",
+      "windows"
+    ],
+    "language": "C#",
+    "license": "MIT",
+    "pushed_at": "2026-10-29T11:05:41Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-29T11:20:18.808Z",
+  "statut": "nouveau"
+}

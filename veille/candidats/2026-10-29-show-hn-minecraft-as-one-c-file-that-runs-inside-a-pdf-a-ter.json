@@ -1,0 +1,21 @@
+{
+  "id": "147d8b09a452445101a09947a7dfb68a67ff7326",
+  "source": "hn",
+  "kind": "inconnu",
+  "url": "https://github.com/pragyaangaur/Can-It-Run-Minecraft",
+  "title": "Show HN: Minecraft as one C file that runs inside a PDF, a terminal and a Kindle",
+  "author": "pragyaangaur",
+  "publishedAt": "2026-10-27T12:13:35.000Z",
+  "stars": 2,
+  "score": -2,
+  "description": "This is basically the doomgeneric idea but applied to Minecraft (its first version rd-132211 that came out on 13 May 2009). It's one freestanding C file with no includes and no memory allocation. It runs in a terminal, over telnet as shared multiplayer, as a 20 KB wasm module, inside a PDF on Chrome",
+  "raw": {
+    "objectID": "50257980",
+    "hnUrl": "https://news.ycombinator.com/item?id=50257980",
+    "points": 2,
+    "num_comments": 0,
+    "query": "claude code"
+  },
+  "collecteLe": "2026-10-29T11:20:18.808Z",
+  "statut": "nouveau"
+}

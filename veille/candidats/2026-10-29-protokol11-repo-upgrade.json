@@ -1,0 +1,30 @@
+{
+  "id": "8c66434ecd521c72409e8d60d8a77e69f891eb5e",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/protokol11/repo-upgrade",
+  "title": "protokol11/repo-upgrade",
+  "author": "protokol11",
+  "publishedAt": "2026-10-28T16:01:36.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "setup-repo + upgrade-repo: give an AI-coding-agent project a standard skeleton stamped from one principle catalog.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "ai-coding-agent",
+      "claude-code",
+      "coding-agent",
+      "skills"
+    ],
+    "language": "PowerShell",
+    "license": "MIT",
+    "pushed_at": "2026-10-29T10:25:24Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-29T11:20:18.808Z",
+  "statut": "nouveau"
+}

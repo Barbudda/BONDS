@@ -1,0 +1,34 @@
+{
+  "id": "e21c1235656c02aa8ea1fd273613912571cc6c9e",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/M1nu0x0/claude-turn-duration",
+  "title": "M1nu0x0/claude-turn-duration",
+  "author": "M1nu0x0",
+  "publishedAt": "2026-10-29T06:02:05.000Z",
+  "stars": 3,
+  "score": 2,
+  "description": "Draws the terminal's turn-duration line (✻ Worked for 5s · done 14:48) beneath answers in Claude Desktop. KR/EN/JP README",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "claude",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-desktop",
+      "claude-mods",
+      "claude-plugin",
+      "hooks",
+      "plugin-marketplace",
+      "turn-duration",
+      "typescript"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-29T10:28:24Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-29T11:20:18.808Z",
+  "statut": "nouveau"
+}

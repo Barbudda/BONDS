@@ -1,0 +1,34 @@
+{
+  "id": "0de5e2f300e7155feeda10e9f0017543585cd429",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/joboyx/my-skills-anywhere",
+  "title": "joboyx/my-skills-anywhere",
+  "author": "joboyx",
+  "publishedAt": "2026-10-29T04:36:34.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Claude Code mod: open the menu of your own skills when you type / in the middle of a message (workaround for anthropics/claude-code#95268).",
+  "raw": {
+    "topic": "claude-code-skills",
+    "topics": [
+      "ai-agents",
+      "anthropic",
+      "autocomplete",
+      "claude-code",
+      "claude-code-mod",
+      "claude-code-plugin",
+      "claude-code-skills",
+      "developer-tools",
+      "skills",
+      "slash-commands"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-29T07:02:25Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-29T11:20:18.808Z",
+  "statut": "nouveau"
+}

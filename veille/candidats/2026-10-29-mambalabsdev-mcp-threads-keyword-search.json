@@ -1,0 +1,34 @@
+{
+  "id": "5cdfa2053df3315177917927691e4e86d67f9430",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/mambalabsdev/mcp-threads-keyword-search",
+  "title": "mambalabsdev/mcp-threads-keyword-search",
+  "author": "mambalabsdev",
+  "publishedAt": "2026-10-29T09:59:45.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "MCP server for Threads Keyword Search. Threads posts that contain your keywords, with author, date, likes, replies, and link, deduped across keywords. No login or key. Runs on Apify. Clay-ready output.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "apify",
+      "clay",
+      "keyword-search",
+      "lead-generation",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "social-listening",
+      "threads",
+      "threads-scraper"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-29T10:01:04Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-29T11:20:18.808Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "a75e24141d9d287e8ea6ce2c1f46488b4464de26",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/dtthaison/muse-mcp",
+  "title": "dtthaison/muse-mcp",
+  "author": "dtthaison",
+  "publishedAt": "2026-10-29T03:35:47.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "MCP server that lets Claude Code generate images and chat through your own muse.ai account",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "chrome-automation",
+      "claude-code",
+      "mcp",
+      "muse-ai"
+    ],
+    "language": "Go",
+    "license": "MIT",
+    "pushed_at": "2026-10-29T11:14:55Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-29T11:20:18.808Z",
+  "statut": "nouveau"
+}

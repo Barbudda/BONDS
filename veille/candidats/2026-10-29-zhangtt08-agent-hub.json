@@ -1,0 +1,38 @@
+{
+  "id": "25cbf49e0dc23b21db759a5d25b9ec7f83913ba2",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/zhangtt08/agent-hub",
+  "title": "zhangtt08/agent-hub",
+  "author": "zhangtt08",
+  "publishedAt": "2026-10-29T09:09:48.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "🛡️ 免费开源的本地 AI 编程 Agent 对话与资产管理中枢：一键扫描、检索、归档与清理 Codex / Claude Code / Antigravity / Qoder 等会话，释放海量磁盘空间，基于 Tauri 极速桌面端，附 MCP 接口！",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "antigravity",
+      "claude-code",
+      "codex",
+      "desktop-app",
+      "developer-tools",
+      "disk-cleaner",
+      "mcp",
+      "mcp-server",
+      "privacy",
+      "rust",
+      "session-manager",
+      "tauri",
+      "windows"
+    ],
+    "language": "JavaScript",
+    "license": null,
+    "pushed_at": "2026-10-29T10:27:36Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-29T11:20:18.808Z",
+  "statut": "nouveau"
+}

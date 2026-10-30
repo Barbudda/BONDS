@@ -1,0 +1,30 @@
+{
+  "id": "3bd81e810c199e861b088406e8351172f165370a",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/protokol11/violence-fix",
+  "title": "protokol11/violence-fix",
+  "author": "protokol11",
+  "publishedAt": "2026-10-28T16:01:27.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Turns principle violations found in review into scoped, testable fix specs, fixes them slice by slice, and re-checks the fix for new violations.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "ai-coding-agent",
+      "claude-code",
+      "coding-agent",
+      "skills"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-10-29T10:25:30Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-29T11:20:18.808Z",
+  "statut": "nouveau"
+}

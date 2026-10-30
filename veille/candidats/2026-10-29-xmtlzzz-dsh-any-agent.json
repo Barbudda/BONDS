@@ -1,0 +1,34 @@
+{
+  "id": "d0b0af3a8467345d5977b5462e45e35a4c981cfb",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/xmtlzzz/dsh-any-agent",
+  "title": "xmtlzzz/dsh-any-agent",
+  "author": "xmtlzzz",
+  "publishedAt": "2026-10-29T08:19:14.000Z",
+  "stars": 1,
+  "score": 3,
+  "description": "MCP server that drives DeepSeek Harness (DSH) as a long-lived coding agent from any MCP client — resume-aware, interruptible, approval-capable.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "agent-client-protocol",
+      "ai-agent",
+      "claude-code",
+      "codex",
+      "coding-agent",
+      "deepseek",
+      "deepseek-harness",
+      "dsh",
+      "mcp",
+      "model-context-protocol"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-29T11:21:32Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-29T11:20:18.808Z",
+  "statut": "nouveau"
+}

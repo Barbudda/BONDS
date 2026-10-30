@@ -1,0 +1,40 @@
+{
+  "id": "222bc6a71cc754dd9d9be803049026f573499107",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Tygors/predeploy-checks",
+  "title": "Tygors/predeploy-checks",
+  "author": "Tygors",
+  "publishedAt": "2026-10-28T06:05:11.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Five pre-deploy checks for AI-built apps: shipped secrets, tests that don't test, regressions, contract drift, and broken previews. Agent skills for Claude Code, Cursor, and Codex.",
+  "raw": {
+    "topic": "claude-code-skills",
+    "topics": [
+      "agent-skills",
+      "ai-coding",
+      "claude-code",
+      "claude-code-skills",
+      "codex",
+      "contract-testing",
+      "cursor",
+      "cursor-skills",
+      "devtools",
+      "predeploy",
+      "preview-testing",
+      "quality-assurance",
+      "regression-testing",
+      "secret-scanning",
+      "test-audit",
+      "vibe-coding"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-10-28T14:27:13Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-29T11:20:18.808Z",
+  "statut": "nouveau"
+}

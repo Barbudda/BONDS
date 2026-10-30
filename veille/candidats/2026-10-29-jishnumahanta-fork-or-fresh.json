@@ -1,0 +1,30 @@
+{
+  "id": "78216cf9f50124a30b781ba4a639930a34225713",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/jishnumahanta/fork-or-fresh",
+  "title": "jishnumahanta/fork-or-fresh",
+  "author": "jishnumahanta",
+  "publishedAt": "2026-10-29T10:48:41.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent Skill: search GitHub before you build. Compare the top 3 (license, last commit, stars), then fork or build fresh. Works with Claude Code, Codex, Cursor and other Agent Skills agents.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "claude-code-plugin",
+      "codex",
+      "cursor",
+      "open-source"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-10-29T11:00:11Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-29T11:20:18.808Z",
+  "statut": "nouveau"
+}

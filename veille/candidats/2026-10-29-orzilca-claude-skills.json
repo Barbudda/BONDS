@@ -1,0 +1,34 @@
+{
+  "id": "66002fbb5d7af34a90bf6551b704d07e4b5aca0a",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/orzilca/claude-skills",
+  "title": "orzilca/claude-skills",
+  "author": "orzilca",
+  "publishedAt": "2026-10-28T07:51:37.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Skills for Claude Code",
+  "raw": {
+    "topic": "claude-code-skills",
+    "topics": [
+      "agent-skills",
+      "anthropic",
+      "claude",
+      "claude-code",
+      "claude-code-skills",
+      "claude-skills",
+      "disk-cleanup",
+      "disk-space",
+      "macos",
+      "skills"
+    ],
+    "language": "Shell",
+    "license": null,
+    "pushed_at": "2026-10-28T08:08:10Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-29T11:20:18.808Z",
+  "statut": "nouveau"
+}

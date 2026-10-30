@@ -1,0 +1,29 @@
+{
+  "id": "31ed769f8f80c330c12b118dabf2a0d0c8a78b4c",
+  "source": "npm",
+  "kind": "skill",
+  "url": "https://www.npmjs.com/package/task-ledger",
+  "title": "task-ledger",
+  "author": "GitHub Actions",
+  "publishedAt": "2026-10-29T07:52:55.535Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Task-ledger skill for coding agents: per-workspace progress tracking (ledger/pool.json + owners/<hash>.json shards + owners.json index, history, worklog) driven by a CLI script. Standalone install for CodeBuddy and other agents; also bundled inside the ds",
+  "raw": {
+    "version": "1.3.45",
+    "repository": "https://github.com/cq-guojia/dsh-task-ledger",
+    "homepage": "https://github.com/cq-guojia/dsh-task-ledger#readme",
+    "license": "MIT",
+    "keywords": [
+      "skill",
+      "agent-skill",
+      "task-ledger",
+      "progress",
+      "todo"
+    ],
+    "downloadsWeekly": 6420,
+    "keyword": "agent-skill"
+  },
+  "collecteLe": "2026-10-29T11:20:18.808Z",
+  "statut": "nouveau"
+}

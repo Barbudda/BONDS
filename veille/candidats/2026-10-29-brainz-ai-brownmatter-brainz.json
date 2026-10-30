@@ -1,0 +1,26 @@
+{
+  "id": "0b1d8337246cbaa6912e08785915ce6d015f872c",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://brainz.brownmatter.ai/",
+  "title": "Brainz (ai.brownmatter/brainz)",
+  "author": "ai.brownmatter",
+  "publishedAt": "2026-10-29T01:18:05.327Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Shared product-knowledge graph for AI agent fleets — vault tools + agent self-signup over MCP.",
+  "raw": {
+    "name": "ai.brownmatter/brainz",
+    "version": "0.1.0",
+    "repository": null,
+    "websiteUrl": "https://brainz.brownmatter.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-29T01:18:05.327919Z"
+  },
+  "collecteLe": "2026-10-29T11:20:18.808Z",
+  "statut": "nouveau"
+}

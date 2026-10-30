@@ -1,0 +1,34 @@
+{
+  "id": "ef4a3ff6614bda35ec80391c9b2bfd4398683be7",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/dev-rishabh/storyscope-writing",
+  "title": "dev-rishabh/storyscope-writing",
+  "author": "dev-rishabh",
+  "publishedAt": "2026-10-29T04:27:24.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Claude Code skill: write prose without the narrative fingerprints of AI text, based on StoryScope (arXiv 2604.03136)",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "agent-skills",
+      "ai-detection",
+      "ai-writing",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-plugin",
+      "claude-skill",
+      "humanize",
+      "llm",
+      "writing"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-10-29T04:33:08Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-29T11:20:18.808Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "1120683a311cd37bd1f5d2c1fd48afe092bfedc2",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/ribato22/vibecheck",
+  "title": "ribato22/vibecheck",
+  "author": "ribato22",
+  "publishedAt": "2026-10-28T04:28:35.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "🚦 Pre-launch security audit for AI-built apps. Catches leaked API keys, missing Supabase RLS, open Firebase rules and billing abuse. Launch Score + GO/NO-GO, guided fixes, secret guard. Claude Code plugin & Agent Skills.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-security",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-skills",
+      "codex",
+      "cursor",
+      "firebase",
+      "launch-checklist",
+      "nextjs",
+      "secrets-detection",
+      "security",
+      "security-audit",
+      "stripe",
+      "supabase",
+      "vibe-coding"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-29T07:04:49Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-29T11:20:18.808Z",
+  "statut": "nouveau"
+}

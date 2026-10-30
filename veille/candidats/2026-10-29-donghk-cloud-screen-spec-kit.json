@@ -1,0 +1,38 @@
+{
+  "id": "d485c2cd4eecc5b507c114df19926f2e5c64fe81",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/donghk-cloud/screen-spec-kit",
+  "title": "donghk-cloud/screen-spec-kit",
+  "author": "donghk-cloud",
+  "publishedAt": "2026-10-29T08:19:08.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "기획서 한 벌 → 화면설계서(SB) · 플로우 맵 · Claude Design 캔버스 · 자동 검수. Claude Code plugin for Korean admin-site screen specs.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "admin-dashboard",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-design",
+      "claude-skills",
+      "flow-map",
+      "korean",
+      "qa-automation",
+      "requirements-traceability",
+      "screen-spec",
+      "storyboard",
+      "ux-design",
+      "wbs",
+      "wireframe"
+    ],
+    "language": "HTML",
+    "license": "MIT",
+    "pushed_at": "2026-10-29T08:36:17Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-29T11:20:18.808Z",
+  "statut": "nouveau"
+}

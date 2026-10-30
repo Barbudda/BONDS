@@ -1,0 +1,29 @@
+{
+  "id": "0e2c5d0147e786c2a34ac2e8803af2ba9aab0f47",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/coworkingview/coworkingview-mcp",
+  "title": "coworkingview/coworkingview-mcp",
+  "author": "coworkingview",
+  "publishedAt": "2026-10-28T20:06:35.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Remote MCP server for coworking spaces, private offices and prices in 70+ cities. No API key.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "coworking",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "office-space"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-10-29T10:18:06Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-29T11:20:18.808Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "cc7bebbf39a350c720621d95e243ca27f199d53c",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/Jayzilva/FDE-forward-deployed-engineering-skill",
+  "title": "Jayzilva/FDE-forward-deployed-engineering-skill",
+  "author": "Jayzilva",
+  "publishedAt": "2026-10-29T07:23:29.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Universal Forward Deployed Engineering (FDE) skill and Claude Code plugin: classify any engagement on six axes and produce the right artifact, from discovery to prototype tour to handoff.",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "claude-plugin",
+      "claude-skill",
+      "fde",
+      "forward-deployed-engineering",
+      "fspark",
+      "product-tour",
+      "prototyping",
+      "user-feedback"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-29T09:58:53Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-29T11:20:18.808Z",
+  "statut": "nouveau"
+}

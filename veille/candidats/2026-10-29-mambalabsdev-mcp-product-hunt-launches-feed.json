@@ -1,0 +1,34 @@
+{
+  "id": "72321a77227cf8504120b4de8c6aedce30311aab",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/mambalabsdev/mcp-product-hunt-launches-feed",
+  "title": "mambalabsdev/mcp-product-hunt-launches-feed",
+  "author": "mambalabsdev",
+  "publishedAt": "2026-10-29T09:58:52.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "MCP server for Product Hunt Launches Feed. Daily Product Hunt launches with maker names, website, company domain, X and LinkedIn, votes, and topics. Runs on Apify. Clay-ready output.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "apify",
+      "clay",
+      "launches",
+      "lead-generation",
+      "makers",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "product-hunt",
+      "startups"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-29T09:59:58Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-29T11:20:18.808Z",
+  "statut": "nouveau"
+}

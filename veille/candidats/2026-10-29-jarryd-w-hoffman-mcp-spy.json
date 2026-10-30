@@ -1,0 +1,42 @@
+{
+  "id": "aebc3631a837205269c720907981a2822d48281a",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/Jarryd-W-Hoffman/mcp-spy",
+  "title": "Jarryd-W-Hoffman/mcp-spy",
+  "author": "Jarryd-W-Hoffman",
+  "publishedAt": "2026-10-28T11:07:44.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "See what your AI agent and its MCP servers say to each other. A local proxy that records Model Context Protocol traffic, with a live web UI, token costs, replay, schema validation, mocks and secret redaction.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "claude",
+      "claude-code",
+      "cli",
+      "debugging",
+      "devtools",
+      "inspector",
+      "json-rpc",
+      "llm",
+      "mcp",
+      "mcp-server",
+      "mcp-tools",
+      "model-context-protocol",
+      "nodejs",
+      "observability",
+      "proxy",
+      "sqlite",
+      "typescript"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-29T10:44:51Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-29T11:20:18.808Z",
+  "statut": "nouveau"
+}

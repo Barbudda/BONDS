@@ -1,0 +1,39 @@
+{
+  "id": "e105fc89b184617b11aaadd5649f2e5e92398523",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/sshah03/resurrect-anything",
+  "title": "sshah03/resurrect-anything",
+  "author": "sshah03",
+  "publishedAt": "2026-10-29T07:40:22.000Z",
+  "stars": 2,
+  "score": 4,
+  "description": "A Claude Code skill that brings back things that are gone (lost Flash games, dead apps and sites, discontinued foods) from whatever traces survive.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-skills",
+      "digital-archaeology",
+      "digital-preservation",
+      "flash-games",
+      "game-preservation",
+      "geocities",
+      "lost-media",
+      "nostalgia",
+      "retro",
+      "software-preservation",
+      "wayback-machine",
+      "web-archiving"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-29T07:46:59Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-29T11:20:18.808Z",
+  "statut": "nouveau"
+}

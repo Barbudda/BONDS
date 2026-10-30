@@ -1,0 +1,39 @@
+{
+  "id": "967d272e6117090f2b4c0761cbcabc7554347008",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/zhangtt08/ai-flow",
+  "title": "zhangtt08/ai-flow",
+  "author": "zhangtt08",
+  "publishedAt": "2026-10-29T09:09:03.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "🤖 免费开源的本地多 AI 协同与定时任务工作台：一键免 API Key 调度本机已登录的 ChatGPT / Claude / Gemini / DeepSeek 网页端，全自动跨模型提问、热点聚合与日报合成，附桌面端与 MCP 接口！",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai",
+      "automation",
+      "chatgpt",
+      "claude",
+      "daily-report",
+      "deepseek",
+      "desktop-app",
+      "gemini",
+      "llm",
+      "local-first",
+      "mcp-server",
+      "multi-agent",
+      "tauri",
+      "web-scraping",
+      "workflow"
+    ],
+    "language": "JavaScript",
+    "license": null,
+    "pushed_at": "2026-10-29T10:27:32Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-29T11:20:18.808Z",
+  "statut": "nouveau"
+}

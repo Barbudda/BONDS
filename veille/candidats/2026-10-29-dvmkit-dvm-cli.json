@@ -1,0 +1,35 @@
+{
+  "id": "9fa73c8110f5e327135af2b3865c97f28fd11bd6",
+  "source": "npm",
+  "kind": "skill",
+  "url": "https://www.npmjs.com/package/@dvmkit/dvm-cli",
+  "title": "@dvmkit/dvm-cli",
+  "author": "GitHub Actions",
+  "publishedAt": "2026-10-29T10:11:57.217Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Command-line client and agent skill for Digital Vending Machines: pay-per-use HTTPS services AI agents can find, pay, and call with no account or API key",
+  "raw": {
+    "version": "0.11.3",
+    "repository": "https://github.com/dvmkit/dvm-cli",
+    "homepage": "https://dvmkit.com/docs/dvm-cli",
+    "license": "Apache-2.0",
+    "keywords": [
+      "dvm",
+      "digital-vending-machine",
+      "cli",
+      "ai-agents",
+      "agent-skill",
+      "agent-payments",
+      "pay-per-use",
+      "x402",
+      "cashu",
+      "lightning",
+      "nostr-wallet-connect"
+    ],
+    "downloadsWeekly": 976,
+    "keyword": "agent-skill"
+  },
+  "collecteLe": "2026-10-29T11:20:18.808Z",
+  "statut": "nouveau"
+}

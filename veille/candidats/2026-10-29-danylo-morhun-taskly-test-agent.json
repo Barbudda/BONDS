@@ -1,0 +1,33 @@
+{
+  "id": "3684e8d84a323ba165eb784d6e67862e14bf1a9f",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/danylo-morhun/taskly-test-agent",
+  "title": "danylo-morhun/taskly-test-agent",
+  "author": "danylo-morhun",
+  "publishedAt": "2026-10-29T09:15:30.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "AI unit-test agent (Claude Code) with reusable skills and an agentic GitHub PR workflow, built on the Taskly full-stack app",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "ai-agents",
+      "claude-code",
+      "express",
+      "github-actions",
+      "mutation-testing",
+      "react",
+      "test-generation",
+      "unit-testing",
+      "vitest"
+    ],
+    "language": "TypeScript",
+    "license": null,
+    "pushed_at": "2026-10-29T11:18:38Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-29T11:20:18.808Z",
+  "statut": "nouveau"
+}

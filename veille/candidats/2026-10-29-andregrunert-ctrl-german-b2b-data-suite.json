@@ -1,0 +1,38 @@
+{
+  "id": "cdad5f539b603462a02f7182ea20b0962da3658b",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/andregrunert-ctrl/german-b2b-data-suite",
+  "title": "andregrunert-ctrl/german-b2b-data-suite",
+  "author": "andregrunert-ctrl",
+  "publishedAt": "2026-10-29T08:58:47.000Z",
+  "stars": 0,
+  "score": 0,
+  "description": "Official DACH & German B2B Data, Compliance & PropTech API Suite (Handelsregister KYB, § 5 DDG Impressum Enricher, ZVG Foreclosures, Bund.de Tenders, B2B Leads & ZUGFeRD XRechnung) – Ready for n8n, Make & AI Agents (MCP)",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "apify",
+      "b2b-leads",
+      "dach",
+      "germany",
+      "handelsregister",
+      "impressum",
+      "lead-generation",
+      "mcp-server",
+      "n8n",
+      "proptech",
+      "public-tenders",
+      "xrechnung",
+      "zugferd",
+      "zvg-portal"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-10-29T10:45:06Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-29T11:20:18.808Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "8a4a457d91b6bcb9710a2342f06ea4a1ffadd71f",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/farena-ai/sara",
+  "title": "farena-ai/sara",
+  "author": "farena-ai",
+  "publishedAt": "2026-10-28T03:17:03.000Z",
+  "stars": 2,
+  "score": 1,
+  "description": "Sara: a self-hosted AI companion with a personality you choose, who is also a real coding partner. Chats, remembers, plans, reads your documents, and builds and tests software in a sandbox, on your own server, with any model, local or cloud. MIT, zero runtime dependencies.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-assistant",
+      "ai-companion",
+      "chatbot",
+      "coding-agent",
+      "home-assistant",
+      "llm",
+      "local-llm",
+      "mcp",
+      "mcp-server",
+      "nodejs",
+      "ollama",
+      "openai-compatible",
+      "personal-assistant",
+      "privacy",
+      "self-hosted",
+      "typescript",
+      "voice-assistant",
+      "zero-dependencies"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-29T10:21:14Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-29T11:20:18.808Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "65e884ae3947399ed7d052d425ee418d2fe86af9",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://dispatcher.bobos.ai/docs/connect",
+  "title": "Bobos Dispatcher (ai.bobos/dispatcher)",
+  "author": "ai.bobos",
+  "publishedAt": "2026-10-28T14:20:47.937Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Run every client's AI from one console: workspaces, roles, MCP tools, approvals and spend.",
+  "raw": {
+    "name": "ai.bobos/dispatcher",
+    "version": "0.9.0",
+    "repository": null,
+    "websiteUrl": "https://dispatcher.bobos.ai/docs/connect",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-28T14:20:47.937242Z"
+  },
+  "collecteLe": "2026-10-29T11:20:18.808Z",
+  "statut": "nouveau"
+}

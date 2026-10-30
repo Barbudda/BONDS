@@ -1,0 +1,28 @@
+{
+  "id": "e94346c1b1a1431881cd5c3ca9bc6ccae9a569f6",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/delmarstudios/job-search-skills",
+  "title": "delmarstudios/job-search-skills",
+  "author": "delmarstudios",
+  "publishedAt": "2026-10-29T11:09:23.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Claude Code skills for an honest, high-volume job search: daily search pipeline, one-page resume builder, fact-check gate, recruiter outreach, form-answer bank.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "claude-code",
+      "claude-skills",
+      "job-search",
+      "resume"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-29T11:09:39Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-29T11:20:18.808Z",
+  "statut": "nouveau"
+}

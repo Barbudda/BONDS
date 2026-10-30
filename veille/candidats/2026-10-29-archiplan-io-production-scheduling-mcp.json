@@ -1,0 +1,33 @@
+{
+  "id": "1cb787a40b4cdd244297e61f2cc7352b2e12c62c",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/ArchiPlan-io/production-scheduling-mcp",
+  "title": "ArchiPlan-io/production-scheduling-mcp",
+  "author": "ArchiPlan-io",
+  "publishedAt": "2026-10-29T09:13:43.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "MCP server that gives AI assistants a real production scheduler (OR-Tools CP-SAT). Plan machines, downtime and due dates from Claude, ChatGPT or Cursor.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "claude",
+      "cp-sat",
+      "gantt",
+      "job-shop-scheduling",
+      "manufacturing",
+      "mcp",
+      "mcp-server",
+      "or-tools",
+      "production-scheduling"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-29T10:23:35Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-29T11:20:18.808Z",
+  "statut": "nouveau"
+}

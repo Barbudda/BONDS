@@ -1,0 +1,32 @@
+{
+  "id": "1f82b3b1813b45d15832449914c16a14b2d0dd9a",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/Infinite-Monkey-Lab/shared-agent-memory",
+  "title": "Infinite-Monkey-Lab/shared-agent-memory",
+  "author": "Infinite-Monkey-Lab",
+  "publishedAt": "2026-10-29T06:09:23.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "本地共享长期记忆 MCP：让 Codex、Claude Code 等客户端共用 SQLite 记忆，支持中文检索、版本历史与 Markdown 导出。",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "agent-memory",
+      "claude-code",
+      "codex",
+      "developer-tools",
+      "mcp",
+      "nodejs",
+      "research-tools",
+      "sqlite"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-29T11:11:16Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-29T11:20:18.808Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "c7d66b5d9278b7c31b9cd76b3bdcf04485c25768",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/mambalabsdev/mcp-substack-scraper",
+  "title": "mambalabsdev/mcp-substack-scraper",
+  "author": "mambalabsdev",
+  "publishedAt": "2026-10-29T09:56:03.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "MCP server for Substack Scraper. Read Substack publications and posts, or search Substack by keyword: subscriber counts, paid plan prices, and every post with date, paid flag, likes, comments, and restacks. Runs on Apify. Clay-ready output.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "apify",
+      "clay",
+      "creator-economy",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "newsletter",
+      "sponsorship",
+      "substack",
+      "substack-scraper"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-29T10:04:48Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-29T11:20:18.808Z",
+  "statut": "nouveau"
+}

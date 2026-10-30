@@ -1,0 +1,30 @@
+{
+  "id": "982f95a50d1ea4e46875693a9fb4db31be058766",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/jhwanchoi/ai-public-housing-analysis",
+  "title": "jhwanchoi/ai-public-housing-analysis",
+  "author": "jhwanchoi",
+  "publishedAt": "2026-10-29T00:20:51.000Z",
+  "stars": 1,
+  "score": 3,
+  "description": "한국 공공임대·청약 공고를 내 조건으로 분석하는 Claude Code 플러그인",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "claude-code",
+      "claude-plugin",
+      "korea",
+      "lh",
+      "public-housing",
+      "sh"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-29T00:36:01Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-29T11:20:18.808Z",
+  "statut": "nouveau"
+}

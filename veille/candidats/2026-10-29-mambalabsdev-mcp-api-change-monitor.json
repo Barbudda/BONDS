@@ -1,0 +1,34 @@
+{
+  "id": "5aec11aea85ab2777ad4cece6687d948810a04bd",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/mambalabsdev/mcp-api-change-monitor",
+  "title": "mambalabsdev/mcp-api-change-monitor",
+  "author": "mambalabsdev",
+  "publishedAt": "2026-10-29T09:56:36.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "MCP server for API Change Monitor. Watch the APIs you depend on and get only what changed since the last run: changelog entries tagged as deprecations or breaking changes, status incidents, OpenAPI diffs, and Sunset headers. Runs on Apify.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "api-monitoring",
+      "apify",
+      "changelog",
+      "deprecation",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "openapi",
+      "status-page",
+      "sunset-header"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-29T09:57:42Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-29T11:20:18.808Z",
+  "statut": "nouveau"
+}

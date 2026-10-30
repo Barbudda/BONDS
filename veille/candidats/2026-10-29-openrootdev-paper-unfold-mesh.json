@@ -1,0 +1,32 @@
+{
+  "id": "f74c4645f978d7b9fc9b6f2d9f677b46846f10df",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/OpenRootdev/paper-unfold-mesh",
+  "title": "OpenRootdev/paper-unfold-mesh",
+  "author": "OpenRootdev",
+  "publishedAt": "2026-10-29T09:47:44.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Paper that crumples, folds or rolls, then opens frame by frame, drawn in code: an AI-agent skill for procedural paper-unfold animation.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "animation",
+      "claude-skill",
+      "hyperframes",
+      "motion-graphics",
+      "paper",
+      "remotion",
+      "stop-motion"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-10-29T10:11:25Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-29T11:20:18.808Z",
+  "statut": "nouveau"
+}

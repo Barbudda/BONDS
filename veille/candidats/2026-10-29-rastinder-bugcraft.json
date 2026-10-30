@@ -1,0 +1,43 @@
+{
+  "id": "0fcbb83ec4fa1998921df366b890971e3a278a4b",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/rastinder/bugcraft",
+  "title": "rastinder/bugcraft",
+  "author": "rastinder",
+  "publishedAt": "2026-10-29T05:10:05.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "One gated bug-fixing skill for AI coding agents: 10 enforced gates (B0-B9), a machine-checked bug file, and a live soak that babysits your script until no new bug appears. Bundles DeepCraft (TDDAB methodology + GATE 6).",
+  "raw": {
+    "topic": "claude-code-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "bug-fixing",
+      "claude-code",
+      "claude-code-skills",
+      "code-review",
+      "codex",
+      "debugging",
+      "developer-tools",
+      "exploratory-testing",
+      "gemini-cli",
+      "llm",
+      "opencode",
+      "prompt-engineering",
+      "quality-assurance",
+      "root-cause-analysis",
+      "skill-md",
+      "soak-testing",
+      "tdd"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-29T05:10:12Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-29T11:20:18.808Z",
+  "statut": "nouveau"
+}

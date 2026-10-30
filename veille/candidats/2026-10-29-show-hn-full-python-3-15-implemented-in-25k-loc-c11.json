@@ -1,0 +1,21 @@
+{
+  "id": "771d2563c7b697f708353cd1b5f0e6ab5ec11c72",
+  "source": "hn",
+  "kind": "inconnu",
+  "url": "https://news.ycombinator.com/item?id=50281226",
+  "title": "Show HN: Full Python 3.15 Implemented in 25k LoC C11",
+  "author": "soasme",
+  "publishedAt": "2026-10-28T21:35:19.000Z",
+  "stars": 4,
+  "score": 1,
+  "description": "I burned about $500 for this fun project: Small Python. Initial PoC used 3 resets of Codex in one session but all later development happens in Claude Code, also in one Opus 5.5 session over three days. The outcome is a quickjs-like implementation for Python. Almost full Python 3.15 language features",
+  "raw": {
+    "objectID": "50281226",
+    "hnUrl": "https://news.ycombinator.com/item?id=50281226",
+    "points": 4,
+    "num_comments": 4,
+    "query": "claude code"
+  },
+  "collecteLe": "2026-10-29T11:20:18.808Z",
+  "statut": "nouveau"
+}

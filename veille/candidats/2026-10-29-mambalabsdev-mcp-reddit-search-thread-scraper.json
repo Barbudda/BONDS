@@ -1,0 +1,34 @@
+{
+  "id": "eecc4929427a04627257fca220f55ba524d7b9b1",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/mambalabsdev/mcp-reddit-search-thread-scraper",
+  "title": "mambalabsdev/mcp-reddit-search-thread-scraper",
+  "author": "mambalabsdev",
+  "publishedAt": "2026-10-29T09:59:19.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "MCP server for Reddit Search and Thread Scraper. Reddit posts and comments by keyword, subreddit, or thread URL, with exact term matching. No Reddit login or API key. Runs on Apify. Clay-ready output.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "apify",
+      "clay",
+      "lead-generation",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "reddit",
+      "reddit-scraper",
+      "social-listening",
+      "subreddit"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-29T10:00:38Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-29T11:20:18.808Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "7a5601c8eb3d4784f85d913219f78fe3f42f91a5",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/diskspaceai/claude-plugin",
+  "title": "diskspaceai/claude-plugin",
+  "author": "diskspaceai",
+  "publishedAt": "2026-10-28T15:20:32.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "DiskSpace AI plugin for Claude: free up space on your Mac safely, with 7-day undo",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "claude-plugin",
+      "disk-cleaner",
+      "macos",
+      "mcp"
+    ],
+    "language": "Shell",
+    "license": "MIT",
+    "pushed_at": "2026-10-28T20:01:55Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-29T11:20:18.808Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "3ca6d3811b7b885a69875715d7ad3d7db7edb69b",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/JeongHyunsung/papercinema",
+  "title": "JeongHyunsung/papercinema",
+  "author": "JeongHyunsung",
+  "publishedAt": "2026-10-29T10:28:03.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Your paper as cinema, not slides. A Claude Code skill that turns a CS/EE research paper into a narrated, code-rendered 4K60 explainer film and slide figures, checked against the paper by an independent reviewer agent.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "ai-agents",
+      "claude-code",
+      "claude-skills",
+      "eda",
+      "explainer-video",
+      "motion-graphics",
+      "paper-to-video",
+      "pycairo",
+      "research-paper",
+      "scientific-visualization"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-29T11:03:36Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-29T11:20:18.808Z",
+  "statut": "nouveau"
+}

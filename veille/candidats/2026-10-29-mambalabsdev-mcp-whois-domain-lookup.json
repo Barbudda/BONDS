@@ -1,0 +1,32 @@
+{
+  "id": "315555fdfd6ec006b2d93db2fa3acea1b8aac32c",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/mambalabsdev/mcp-whois-domain-lookup",
+  "title": "mambalabsdev/mcp-whois-domain-lookup",
+  "author": "mambalabsdev",
+  "publishedAt": "2026-10-29T09:59:57.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "MCP server for WHOIS Domain Lookup. Registrar, creation and expiry dates, domain age, status, nameservers, and DNSSEC per domain from each registry's RDAP or WHOIS server. No key. Runs on Apify.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "apify",
+      "domain-age",
+      "domain-expiry",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "rdap",
+      "whois"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-29T10:01:10Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-29T11:20:18.808Z",
+  "statut": "nouveau"
+}

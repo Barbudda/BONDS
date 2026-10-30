@@ -1,0 +1,20 @@
+{
+  "id": "4aa9d4b9383d73776b79df28dd47f4871709ff59",
+  "source": "atom-feeds",
+  "kind": "skill",
+  "url": "https://github.com/mattpocock/skills/releases/tag/v1.3.2",
+  "title": "mattpocock/skills — v1.3.2",
+  "author": "github-actions[bot]",
+  "publishedAt": "2026-10-29T10:27:41.000Z",
+  "stars": 0,
+  "score": 8,
+  "description": "Patch Changes #1194 b645f47 Thanks @mattpocock! - ask-matt now reads a skill's SKILL.md before stating what it does or recommending a step be skipped, instead of trusting its own one-line summaries (#614). #1304 5beb35b Thanks @mattpocock! - chief-of-staff now keeps its memory in an LLM wiki (an ind",
+  "raw": {
+    "repo": "mattpocock/skills",
+    "feed": "releases",
+    "feedUrl": "https://github.com/mattpocock/skills/releases.atom",
+    "entryId": "tag:github.com,2008:Repository/1148788086/v1.3.2"
+  },
+  "collecteLe": "2026-10-29T11:20:18.808Z",
+  "statut": "nouveau"
+}

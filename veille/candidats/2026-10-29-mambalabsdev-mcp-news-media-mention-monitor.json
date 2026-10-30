@@ -1,0 +1,35 @@
+{
+  "id": "fe8898385c81e6eee6b05b5db84de1c11f39b175",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/mambalabsdev/mcp-news-media-mention-monitor",
+  "title": "mambalabsdev/mcp-news-media-mention-monitor",
+  "author": "mambalabsdev",
+  "publishedAt": "2026-10-29T09:58:40.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "MCP server for News and Media Mention Monitor. Watch Google News for companies, brands, people, or topics: one row per article with outlet, date, sentiment, and the publisher URL, only new articles per run. Runs on Apify. Clay-ready output.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "apify",
+      "brand-mentions",
+      "clay",
+      "competitor-monitoring",
+      "google-news",
+      "mcp",
+      "mcp-server",
+      "media-monitoring",
+      "model-context-protocol",
+      "news",
+      "pr"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-29T10:04:50Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-29T11:20:18.808Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "d6303fea079b3f7ab839a4da94ed7d625ad973bd",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/hearth-project/hearth-cli",
+  "title": "hearth-project/hearth-cli",
+  "author": "hearth-project",
+  "publishedAt": "2026-10-28T18:40:55.000Z",
+  "stars": 1,
+  "score": 3,
+  "description": "A portable workspace for coding agents: Codex / Claude Code / Comate conversations, skills, credentials and setup follow you to any machine. Self-hosted, end-to-end encrypted.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "backup",
+      "claude-code",
+      "codex",
+      "coding-agents",
+      "end-to-end-encryption",
+      "go",
+      "mcp",
+      "self-hosted",
+      "skills",
+      "sync"
+    ],
+    "language": "Go",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-10-29T11:00:13Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-29T11:20:18.808Z",
+  "statut": "nouveau"
+}

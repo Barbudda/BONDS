@@ -1,0 +1,43 @@
+{
+  "id": "712b1e3248477544461f2f516b59dc785c465d95",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/rezearcher/jobs-mcp-server",
+  "title": "rezearcher/jobs-mcp-server",
+  "author": "rezearcher",
+  "publishedAt": "2026-10-29T09:12:05.000Z",
+  "stars": 0,
+  "score": 1,
+  "description": "Zero-dependency MCP server: live, normalized job postings across 8 ATS platforms (Greenhouse, Lever, Ashby, SmartRecruiters, Workday, Recruitee, Workable, BambooHR) with company auto-detection. No API key, no account — for Claude Desktop, Cursor & AI agents.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agent",
+      "ashby",
+      "ats",
+      "claude",
+      "cursor",
+      "greenhouse",
+      "hiring",
+      "job-search",
+      "jobs",
+      "lever",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "modelcontextprotocol",
+      "recruitee",
+      "recruiting",
+      "smartrecruiters",
+      "workable",
+      "workday"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-10-29T11:17:23Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-29T11:20:18.808Z",
+  "statut": "nouveau"
+}

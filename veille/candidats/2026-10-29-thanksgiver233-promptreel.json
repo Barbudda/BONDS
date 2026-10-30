@@ -1,0 +1,33 @@
+{
+  "id": "0f4d85a19e6a644e840025656a41762777e40eb6",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/Thanksgiver233/PromptReel",
+  "title": "Thanksgiver233/PromptReel",
+  "author": "Thanksgiver233",
+  "publishedAt": "2026-10-28T04:53:24.000Z",
+  "stars": 1,
+  "score": 3,
+  "description": "PromptReel 是一个视频提示词中枢，解决跨平台反复查找、改写模板的问题。同一个创意，可灵要写成五段式，海螺要先给 `[Push in]` 括号运镜，MiniMax H3 要拆成 `[Shot N]` 加音景与配乐，Sora 则要转成英文并声明音频。PromptReel 把这些差异沉淀成 15 套模板：填一次创意、主体、动作与场景，就能得到按所选平台结构重排的整体提示词，以及景别递进、运镜不重复的分镜脚本。除网页外还提供命令行与 MCP 服务，并支持自定义模板。",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "agent-skills",
+      "ai-video",
+      "claude-plugin",
+      "dsh-plugin",
+      "gemini-cli-extension",
+      "mcp-server",
+      "model-context-protocol",
+      "prompt-engineering",
+      "video-generation"
+    ],
+    "language": "HTML",
+    "license": "MIT",
+    "pushed_at": "2026-10-28T11:51:58Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-10-29T11:20:18.808Z",
+  "statut": "nouveau"
+}

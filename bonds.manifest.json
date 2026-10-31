@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "genere_le": "2026-10-30T14:28:00.424Z",
-  "bondsCommit": "af9f0c53fd3e5643b6d66d7bc0d5c37a5dc603ea",
+  "genere_le": "2026-10-31T18:14:10.152Z",
+  "bondsCommit": "7126dc7fcf5e1612737d09705b35c8e2187d1e1a",
   "compte": {
-    "core": 134,
+    "core": 136,
     "annexe": 792
   },
   "assets": [
@@ -1977,6 +1977,49 @@
       }
     },
     {
+      "id": "skill:copie-de-reference",
+      "type": "skill",
+      "tier": "core",
+      "name": "copie-de-reference",
+      "path": "core/skills/copie-de-reference",
+      "description": "La méthode pour copier franchement une image de référence envoyée par le client, calque par calque, puis l'étendre à toute la page. À utiliser quand la demande dit « copie », « fais-le ressembler », « exactement comme sur la photo », et qu'une maquette ou une capture accompagne la demande. Couvre l'inventaire préalable, la traduction dans la matière du projet, la fonction donnée au décor, la composition du mobile et la preuve par captures côte à côte. Née de Terouva (octobre 2026).",
+      "hash": "3da599ff7be2aee16fa3565675305a5a89c67909",
+      "tools": [],
+      "source": "local",
+      "sourceType": "local",
+      "licence": "MIT",
+      "langue": "fr",
+      "statut": "vérifié",
+      "runtime": "markdown",
+      "plateformes": [
+        "win32",
+        "darwin",
+        "linux"
+      ],
+      "tags": [
+        "direction-artistique",
+        "copie",
+        "reference",
+        "maquette",
+        "mise-en-page"
+      ],
+      "categories": [
+        "vitrine-premium",
+        "app-premium"
+      ],
+      "resume_fr": "La méthode pour copier franchement une image de référence envoyée par le client : inventaire des calques avant le code, traduction dans la matière du projet, fonction donnée au décor, extension à toute la page, composition propre au mobile, et preuve par captures côte à côte.",
+      "importe_le": "2026-10-31",
+      "derniere_verif": "2026-10-31",
+      "note": "vérifié dans Terouva : accueil de terouva.com copié de haut en bas sur la maquette envoyée par Hugo le 31 octobre 2026, menu, pied de page et vidéo de promotion compris. Les deux étapes manquantes relevées sur ce chantier (inventaire préalable, page entière) sont devenues les retours R99 et R100.",
+      "frontmatter": {
+        "version": "1.0.0",
+        "metadata": {
+          "auteur": "BONDS",
+          "tags": "direction-artistique copie reference maquette mise-en-page"
+        }
+      }
+    },
+    {
       "id": "skill:copywriting",
       "type": "skill",
       "tier": "core",
@@ -3256,6 +3299,50 @@
       "note": "Rédigé pour BONDS le 2026-10-24 : le volet quantitatif manquait aux sept skills SEO du core, tous qualitatifs. Pensé pour le local francophone d'Hugo (Premium Care, Les Saveurs du Coing), où la longue traîne vaut mieux que les têtes de requêtes. Le livrable se branche sur le registre de pages de seo-vagues-sourcees."
     },
     {
+      "id": "skill:rideau-de-lumiere",
+      "type": "skill",
+      "tier": "core",
+      "name": "rideau-de-lumiere",
+      "path": "core/skills/rideau-de-lumiere",
+      "description": "La recette mesurée d'un hero en aurore, en CSS pur : champ de couleur plein cadre, stries verticales, rideau d'égaliseur masqué par une silhouette calculée, bouton rond en vitre, flèches, panneaux en perspective et écho au pied de page. À utiliser quand une page d'accueil doit porter une matière lumineuse qui tienne sur un téléphone, sans image, sans canevas et sans bibliothèque d'animation. Vérifiée sur terouva.com (octobre 2026).",
+      "hash": "ec3fd2ca3ec5d1e6476e02147afcd1ef4ef2aeb7",
+      "tools": [],
+      "source": "local",
+      "sourceType": "local",
+      "licence": "MIT",
+      "langue": "fr",
+      "statut": "vérifié",
+      "runtime": "markdown",
+      "plateformes": [
+        "win32",
+        "darwin",
+        "linux"
+      ],
+      "tags": [
+        "css",
+        "degrade",
+        "hero",
+        "lumiere",
+        "masque",
+        "animation"
+      ],
+      "categories": [
+        "vitrine-premium",
+        "app-premium"
+      ],
+      "resume_fr": "La recette mesurée d'un hero en aurore, en CSS pur : champ de couleur plein cadre à huit arrêts, stries verticales à deux pas, rideau d'égaliseur masqué par une silhouette SVG calculée au module, bouton rond en vitre sombre, flèches, panneaux en perspective et écho au pied de page. Aucune image, aucun canevas, aucune bibliothèque.",
+      "importe_le": "2026-10-31",
+      "derniere_verif": "2026-10-31",
+      "note": "vérifié dans Terouva : l'accueil de terouva.com tourne sur cette recette depuis le 31 octobre 2026. Lighthouse 100 en accessibilité, bonnes pratiques et SEO sur mobile et sur ordinateur, LCP mobile de 0,87 s avec le processeur ralenti 4 fois, CLS à 0, aucune image chargée par le hero. Captures du résultat dans references/.",
+      "frontmatter": {
+        "version": "1.0.0",
+        "metadata": {
+          "auteur": "BONDS",
+          "tags": "css degrade hero lumiere masque animation"
+        }
+      }
+    },
+    {
       "id": "skill:scroll-cinema",
       "type": "skill",
       "tier": "core",
@@ -4085,7 +4172,7 @@
       "name": "video-promo-muette",
       "path": "core/skills/video-promo-muette",
       "description": "Fabriquer une vidéo de présentation muette (MP4) à partir d'une page HTML, image par image, de façon déterministe. À utiliser quand un projet a besoin d'une animation de promotion pour les réseaux, Product Hunt ou sa propre page d'accueil, sans caméra, sans montage et sans banque d'images. Couvre le storyboard muet, le moteur de rendu piloté par le temps, l'assemblage ffmpeg, les formats 16:9 et 1:1, et la mise en ligne du lecteur. Né de Terouva (octobre 2026).",
-      "hash": "78cd5308780b249caa775f3fc939edc22e4bc718",
+      "hash": "69746568c70de1b8e30b280ff063e0d1da84f70e",
       "tools": [],
       "source": "local",
       "sourceType": "local",
@@ -4111,8 +4198,8 @@
       ],
       "resume_fr": "Fabriquer une vidéo de promotion muette (MP4, 16:9 et 1:1) depuis une page HTML pilotée par le temps : storyboard muet, rendu image par image déterministe, assemblage ffmpeg sans fichiers intermédiaires, et intégration du lecteur en ruban avec plein écran.",
       "importe_le": "2026-10-12",
-      "derniere_verif": "2026-10-12",
-      "note": "vérifié dans Terouva : deux animations de 29 s produites (1920×1080 et 1080×1080, 1,4 et 1,2 Mo), lecteur en ruban mis en ligne sur terouva.com. Dépend de ffmpeg installé sur la machine et d'un Chromium déjà présent (playwright-core, aucun téléchargement)."
+      "derniere_verif": "2026-10-31",
+      "note": "vérifié dans Terouva : deux animations de 29 s produites (1920x1080 et 1080x1080). Refaites le 31 octobre 2026 dans le design en aurore de l'accueil, avec les calques du site (champ, chaleur, stries, rideau) pilotés par le minutage : le master 1080p est passé de 1,4 à 6,4 Mo, et le script sort lui-même la copie 720p (2,3 Mo) et l'affiche publiées sur terouva.com. Dépend de ffmpeg installé sur la machine et d'un Chromium déjà présent (playwright-core, aucun téléchargement)."
     },
     {
       "id": "skill:visual-performance-optimizer",

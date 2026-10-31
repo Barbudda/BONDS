@@ -1,6 +1,6 @@
 ---
 name: rideau-de-lumiere
-description: La recette mesurée d'un hero en aurore, en CSS pur : champ de couleur plein cadre, stries verticales, rideau d'égaliseur masqué par une silhouette calculée, bouton rond en vitre, flèches, panneaux en perspective et écho au pied de page. À utiliser quand une page d'accueil doit porter une matière lumineuse qui tienne sur un téléphone, sans image, sans canevas et sans bibliothèque d'animation. Vérifiée sur terouva.com (octobre 2026).
+description: "La recette mesurée d'un hero en aurore, en CSS pur : champ de couleur plein cadre, stries verticales, rideau d'égaliseur masqué par une silhouette calculée, bouton rond en vitre, flèches, panneaux en perspective et écho au pied de page. À utiliser quand une page d'accueil doit porter une matière lumineuse qui tienne sur un téléphone, sans image, sans canevas et sans bibliothèque d'animation. Vérifiée sur terouva.com (octobre 2026)."
 version: 1.0.0
 license: MIT
 metadata:

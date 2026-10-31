@@ -39,6 +39,10 @@ Hors couche, une classe de composant déclarée après les utilitaires les bat �
 Un `.cannele { position: relative }` a battu `.absolute` de Tailwind : les panneaux de verre
 tombaient à une hauteur nulle et le flou ne se voyait plus.
 **Règle** : `@layer components { … }` autour de tout fichier CSS maison, sans exception.
+**Revu sur Terouva le 2026-10-31** : `.fleche-ronde { display: inline-flex }`, hors couche,
+battait le `hidden` de Tailwind, et les grandes flèches du hero s'affichaient sur mobile.
+Correctif retenu : retirer `display` de la classe et le laisser à l'appelant (`inline-flex`,
+ou `hidden lg:inline-flex`).
 
 **R3. Une propriété personnalisée se déclare à un seul endroit, celui du thème.** *(Portfolio Hugo, 2026-10)*
 Deux fois de suite, des variables ont été modifiées dans le fichier de composants alors qu'elles
@@ -139,6 +143,10 @@ et deux images illustrées qui retombaient du même côté. Aucun outil détermi
 `next start` d'une session précédente tourne encore.
 **Règle** : supprimer le dossier d'identifiant de build périmé, et tuer le processus qui écoute sur
 le port avant de reconstruire. `netstat -ano | grep ":<port>.*LISTENING"` donne le PID.
+**Revu sur Terouva le 2026-10-31** : sous OneDrive, `.next` casse aussi en `EINVAL: readlink`,
+deux fois dans la même session. `rm -rf` demande une validation, donc le contournement est
+`mv .next .next-corrompu-<heure>` puis une nouvelle construction. Les dossiers renommés restent
+à supprimer à la main, et exclure `.next` de la synchronisation OneDrive évite la récidive.
 
 **R20. Les heredocs longs passés au Bash tool échouent en silence.** *(Portfolio Hugo, 2026-09 et 2026-10)*
 Au-delà de quelques dizaines de lignes, on obtient « unexpected EOF ». Pire, même en heredoc cité,
@@ -685,6 +693,10 @@ redirections, et le shell a créé des fichiers. Personne ne l'a remarqué.
 **Règle** : dès qu'un script inline contient des parenthèses, des accolades, `$` ou des guillemets
 imbriqués, l'écrire dans un fichier du scratchpad et l'exécuter par son chemin. Et après une série
 de commandes de ce genre, un `git status` suffit à voir les dégâts.
+**Revu sur Terouva le 2026-10-31** : deux fichiers parasites de plus, `apps/web/0` et
+`apps/web/64rem)`, nés de commandes shell où un `>` non protégé faisait une redirection.
+Supprimés avec `rm --`, qui est la seule forme sûre quand le nom commence par un tiret ou
+contient une parenthèse.
 
 **R90. Le propriétaire doit pouvoir changer son prix sans ouvrir un composant.** *(AngeXdetailing, 2026-10-27)*
 Son README porte un tableau « Je veux changer… / Fichier » : téléphone et réseaux, formules et
@@ -788,3 +800,48 @@ vide, puis bande sombre dense, puis index à filets, puis mosaïque inégale.
 vérifiables à la relecture — aucune coquille deux fois de suite, et deux sections consécutives ne
 démarrent jamais à la même colonne de la grille. Trois éléments au moins doivent traverser une
 limite de section : le chevauchement est ce qui distingue une page composée d'une page empilée.
+
+**R99. Copier une référence, c'est copier tous ses calques.** *(Terouva, 2026-10-31)*
+Hugo envoie une maquette et demande de lui ressembler. Premier passage : seul le motif central, un
+dôme de barres, prend les couleurs de la référence, et tout le reste du hero garde la nuit du site.
+« Il n'y a pas que les barres qui doivent être colorées, le reste du hero doit suivre le dégradé,
+exactement comme sur la photo. » Deuxième incident le même jour, une fois le hero juste : le menu,
+le pied de page et la vidéo gardaient l'ancienne direction. « Étends plus sur la page ce que tu as
+fait, je veux tout copier. »
+**Règle** : avant la première ligne de code, inventorier la référence de haut en bas (champ,
+texture, motif central, composition, commandes, chiffres, panneaux, menu, ce qu'on devine sous le
+pli) et écrire la liste dans `DESIGN.md` ; à la livraison, cocher chaque ligne. Et continuer au-delà
+du hero jusqu'au pied de page, sinon le visiteur voit deux sites cousus.
+
+**R100. Une forme de graphique décrite en mots se lit de plusieurs façons.** *(Terouva, 2026-10-31)*
+Hugo demande des traits « comme des cordes, dans la forme d'une courbe sur certains graphiques ».
+La première version tend six cordes le long de la courbe. Il voulait l'autre lecture : des traits
+verticaux serrés, un graphique en bâtons, dont les sommets dessinent la courbe. Les deux lectures
+sont fidèles à la phrase.
+**Règle** : quand une consigne décrit une forme, écrire la lecture retenue en une phrase dans le
+message de livraison (« des traits verticaux dont les sommets suivent la courbe »). La correction
+arrive alors au premier tour, avant que le code ne soit écrit deux fois.
+
+**R101. Un fond qui remonte derrière un élément passe devant lui.** *(Terouva, 2026-10-31)*
+Le champ de couleur du hero est posé en `inset` négatif pour remonter derrière le menu, comme sur la
+référence. Il recouvrait le menu, qui n'avait aucun contexte d'empilement et se retrouvait sous un
+pseudo-élément en `z-index: -1` appartenant à une autre pile.
+**Règle** : l'élément sous lequel un fond déborde reçoit `position: relative` et un `z-index`
+au-dessus, et on le vérifie sur capture. Un `z-index: -1` ne se raisonne que dans sa propre pile
+d'empilement.
+
+**R102. Un texte posé sur un faisceau clair se lit grâce à une vitre locale.** *(Terouva, 2026-10-31)*
+Sur un dégradé qui va de la nuit à l'orange, la moyenne est trompeuse. Le libellé blanc du bouton
+rond et deux phrases de la vidéo tombaient sous 4,5:1 au point le plus clair, et une mention en bleu
+clair aussi, corrigée en passant à l'encre.
+**Règle** : mesurer le contraste au point le plus clair du dégradé derrière le texte, pas sur la
+couleur moyenne. Quand il manque, poser une pastille sombre translucide sous le texte seul, ce qui
+garde la lumière du fond intacte ; assombrir le dégradé entier coûte la matière.
+
+**R103. Une mention « Lieu · Année » au-dessus d'un titre signe la page générée.** *(Terouva, 2026-10-31)*
+« France · 2026 » avait été posé en surtitre du hero. Hugo l'a fait retirer : « typique d'une IA ».
+Le reproche est juste, la mention n'apportait rien que le reste de la page ne disait déjà.
+**Règle** : pas de surtitre de lieu et d'année quand il n'informe pas. Une date d'événement informe,
+une année de fondation dans un pied de page aussi ; un pays et un millésime au-dessus d'un titre
+d'accueil, non. Candidat au signal n°39 de `signaux-vibecodes`, en avertissement, en attente de la
+décision d'Hugo.

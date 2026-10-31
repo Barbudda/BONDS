@@ -1,0 +1,25 @@
+{
+  "source": "local",
+  "sourceType": "local",
+  "licence": "MIT",
+  "langue": "fr",
+  "statut": "vérifié",
+  "runtime": "markdown",
+  "plateformes": ["win32", "darwin", "linux"],
+  "tags": [
+    "css",
+    "degrade",
+    "hero",
+    "lumiere",
+    "masque",
+    "animation"
+  ],
+  "categories": [
+    "vitrine-premium",
+    "app-premium"
+  ],
+  "resume_fr": "La recette mesurée d'un hero en aurore, en CSS pur : champ de couleur plein cadre à huit arrêts, stries verticales à deux pas, rideau d'égaliseur masqué par une silhouette SVG calculée au module, bouton rond en vitre sombre, flèches, panneaux en perspective et écho au pied de page. Aucune image, aucun canevas, aucune bibliothèque.",
+  "importe_le": "2026-10-31",
+  "derniere_verif": "2026-10-31",
+  "note": "vérifié dans Terouva : l'accueil de terouva.com tourne sur cette recette depuis le 31 octobre 2026. Lighthouse 100 en accessibilité, bonnes pratiques et SEO sur mobile et sur ordinateur, LCP mobile de 0,87 s avec le processeur ralenti 4 fois, CLS à 0, aucune image chargée par le hero. Captures du résultat dans references/."
+}

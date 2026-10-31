@@ -57,6 +57,43 @@ conséquences :
 Le fichier `assets/promo.html` est un gabarit complet et commenté : minutage par plan, fonctions
 d'amorti, et un mode lecture libre pour vérifier à l'œil dans un navigateur.
 
+## La couleur raconte le récit
+
+Le gabarit reprend les calques du site qu'il annonce : `#champ`, `#chaleur`, `#etoiles`, `#stries`,
+`#rideau` (recette dans le skill `rideau-de-lumiere`). Ces calques ne sont pas un décor fixe : leur
+intensité suit le scénario.
+
+Sur Terouva, la chaleur orange reste entre 0,12 et 0,18 tant que la vidéo parle du problème, monte à
+0,9 à 9,2 secondes quand le produit entre en scène, et finit à 1 sur la marque. Le rideau suit son
+propre minutage : bas pendant le problème, levé quand l'outil arrive, à son maximum sur la signature.
+
+```js
+const HAUTEUR_RIDEAU = [[0, 0.04], [1.6, 0.32], [7.4, 0.32], [8.8, 0.92], [26.9, 0.92], [28.2, 1.1]];
+const CHALEUR = [[0, 0.12], [7.4, 0.18], [9.2, 0.9], [26.9, 0.9], [28.2, 1]];
+
+/** Une valeur qui suit des paliers [instant, valeur], lissée entre deux. */
+function paliers(t, points) { … }
+```
+
+Tout passe par `paliers(t, points)`, donc le fond reste piloté par le temps comme le reste, et un
+rendu partiel à un instant donné montre la bonne couleur.
+
+**Une vitre derrière tout texte posé sur le clair.** La classe `.vitre` donne au texte une pastille
+sombre translucide en pilule. Sans elle, deux phrases de la vidéo passaient sous 4,5:1 au moment où
+le rideau est levé.
+
+```css
+.vitre {
+  display: inline-flex;
+  padding: 14px 30px;
+  border-radius: 999px;
+  background: rgb(8 17 32 / 0.6);
+  border: 1px solid rgb(255 255 255 / 0.16);
+  backdrop-filter: blur(12px);
+  text-shadow: none;
+}
+```
+
 ```js
 const MINUTAGE = [
   [0.0, 0.7, 3.6, 4.1],   // [apparition, fin d'apparition, début de sortie, fin de sortie]
@@ -84,7 +121,16 @@ Trois décisions à ne pas refaire :
   images sortent dans la police de secours.
 
 Réglages de sortie qui lisent partout : `libx264`, `yuv420p`, `-crf 18`, `-movflags +faststart`.
-Une animation de 29 secondes pèse environ 1,4 Mo.
+
+**Le script fabrique aussi la copie du site et son affiche.** En 16:9, il sort le master en 1080p,
+puis une copie 720p (`-crf 23`, `+faststart`) et une affiche JPEG prise à un instant choisi, là où
+l'image raconte le produit. Plus aucune commande ffmpeg à lancer à la main, et plus de copie
+oubliée après une correction du gabarit.
+
+**Le poids dépend de ce qu'il y a dans le fond.** Sur un fond sobre, 29 secondes en 1080p pèsent
+environ 1,4 Mo. Un dégradé plein cadre et des stries coûtent cher à l'encodage : la même durée est
+passée à 6,4 Mo, et la copie 720p à 2,3 Mo sans perte visible dans le lecteur. Mesurer avant de
+promettre un poids.
 
 ## Vérifier avant de rendre
 

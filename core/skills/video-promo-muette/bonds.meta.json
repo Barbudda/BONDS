@@ -5,7 +5,11 @@
   "langue": "fr",
   "statut": "vérifié",
   "runtime": "node",
-  "plateformes": ["win32", "darwin", "linux"],
+  "plateformes": [
+    "win32",
+    "darwin",
+    "linux"
+  ],
   "tags": [
     "video",
     "animation",
@@ -19,6 +23,6 @@
   ],
   "resume_fr": "Fabriquer une vidéo de promotion muette (MP4, 16:9 et 1:1) depuis une page HTML pilotée par le temps : storyboard muet, rendu image par image déterministe, assemblage ffmpeg sans fichiers intermédiaires, et intégration du lecteur en ruban avec plein écran.",
   "importe_le": "2026-10-12",
-  "derniere_verif": "2026-10-12",
-  "note": "vérifié dans Terouva : deux animations de 29 s produites (1920×1080 et 1080×1080, 1,4 et 1,2 Mo), lecteur en ruban mis en ligne sur terouva.com. Dépend de ffmpeg installé sur la machine et d'un Chromium déjà présent (playwright-core, aucun téléchargement)."
+  "derniere_verif": "2026-10-31",
+  "note": "vérifié dans Terouva : deux animations de 29 s produites (1920x1080 et 1080x1080). Refaites le 31 octobre 2026 dans le design en aurore de l'accueil, avec les calques du site (champ, chaleur, stries, rideau) pilotés par le minutage : le master 1080p est passé de 1,4 à 6,4 Mo, et le script sort lui-même la copie 720p (2,3 Mo) et l'affiche publiées sur terouva.com. Dépend de ffmpeg installé sur la machine et d'un Chromium déjà présent (playwright-core, aucun téléchargement)."
 }

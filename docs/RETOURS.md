@@ -843,5 +843,6 @@ garde la lumière du fond intacte ; assombrir le dégradé entier coûte la mati
 Le reproche est juste, la mention n'apportait rien que le reste de la page ne disait déjà.
 **Règle** : pas de surtitre de lieu et d'année quand il n'informe pas. Une date d'événement informe,
 une année de fondation dans un pied de page aussi ; un pays et un millésime au-dessus d'un titre
-d'accueil, non. Candidat au signal n°39 de `signaux-vibecodes`, en avertissement, en attente de la
-décision d'Hugo.
+d'accueil, non. Devenu le signal n°39 de `signaux-vibecodes`, en avertissement, le 2026-10-31. Son premier
+détecteur exigeait un titre à côté et ratait le vrai cas, où la mention vivait dans un fichier de
+contenu : voir R95, le piège a été pris une deuxième fois.

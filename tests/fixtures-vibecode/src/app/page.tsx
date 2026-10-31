@@ -9,6 +9,7 @@ export default function Home() {
     <main className="min-h-screen bg-zinc-950 text-white">
       <section className="hero relative overflow-hidden bg-gradient-to-r from-purple-600 to-pink-500 dot-grid">
         <div className="absolute -top-20 left-10 h-72 w-72 rounded-full bg-purple-500/40 blur-3xl" />
+        <p className="eyebrow">San Francisco · 2025</p>
         <h1 className="bg-gradient-to-r from-purple-400 via-pink-400 to-cyan-400 bg-clip-text text-transparent">
           It's not a to-do list, it's a second brain.
         </h1>

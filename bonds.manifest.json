@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "genere_le": "2026-10-31T18:14:10.152Z",
-  "bondsCommit": "7126dc7fcf5e1612737d09705b35c8e2187d1e1a",
+  "genere_le": "2026-10-31T18:21:51.013Z",
+  "bondsCommit": "0bbeaa308a1aef439770b337be19a0eff144c8e6",
   "compte": {
     "core": 136,
     "annexe": 792
@@ -3718,8 +3718,8 @@
       "tier": "core",
       "name": "signaux-vibecodes",
       "path": "core/skills/signaux-vibecodes",
-      "description": "Les 38 signaux qui font dire « site vibecodé » (30 du reel aj.on.ai 2026, 4 relevés sur les projets, 4 de deux reels d'avant/après), chacun avec sa sévérité, la raison pour laquelle il sent l'IA et l'alternative concrète. À utiliser avant de designer une page (choisir palette, typographie et icônes hors défauts), pendant la revue d'une UI, et dans /bonds audit. Complète Impeccable et la checklist PAS-IA de BONDS.",
-      "hash": "026e28ef2601feae248434b109ce94074d78ceeb",
+      "description": "Les 39 signaux qui font dire « site vibecodé » (30 du reel aj.on.ai 2026, 4 relevés sur les projets, 4 de deux reels d'avant/après), chacun avec sa sévérité, la raison pour laquelle il sent l'IA et l'alternative concrète. À utiliser avant de designer une page (choisir palette, typographie et icônes hors défauts), pendant la revue d'une UI, et dans /bonds audit. Complète Impeccable et la checklist PAS-IA de BONDS.",
+      "hash": "29d0cdd1a3f6688727cdcff0eb6aa95571296486",
       "tools": [],
       "source": "local",
       "sourceType": "local",
@@ -3737,7 +3737,7 @@
         "vitrine-premium",
         "saas-webapp"
       ],
-      "resume_fr": "Les 38 signaux qui font dire « site vibecodé » (30 du reel aj.on.ai 2026, 4 relevés sur les projets, 4 de deux reels d'avant/après), avec sévérité, raison et alternative, plus un protocole avant / pendant / après pour designer hors défauts.",
+      "resume_fr": "Les 39 signaux qui font dire « site vibecodé » (30 du reel aj.on.ai 2026, 4 relevés sur les projets, 4 de deux reels d'avant/après, 1 du chantier de l'aurore), avec sévérité, raison et alternative, plus un protocole avant / pendant / après pour designer hors défauts.",
       "importe_le": "2026-09-09",
       "derniere_verif": "2026-09-09",
       "note": "rédigé pour BONDS d'après le reel « 30 reasons your site looks vibecoded »"

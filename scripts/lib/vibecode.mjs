@@ -31,6 +31,8 @@ export const SIGNAUX = {
   // que les 30 premiers (un praticien qui démonte des pages), et mêmes défauts de starter.
   35: "appel à l'action qui ne dit pas ce qu'il fait", 36: "titre de hero qui décrit au lieu d'affirmer",
   37: "photo de stock de professionnels souriants", 38: "navigation cachée sur grand écran",
+  // 39 : relevé par Hugo sur Terouva le 2026-10-31, « typique d'une IA ».
+  39: "surtitre « Lieu · Année » au-dessus d'un titre",
 };
 /**
  * Signaux sans détecteur déterministe : ils restent à la revue visuelle et au skill
@@ -294,6 +296,30 @@ export function verifierSignaux(r, proj, fichiers, lireTexte) {
   if (ctasVides.size >= 2) {
     const [, premier] = [...ctasVides][0];
     signaler(35, premier, null, `${ctasVides.size} libellés d'action vides (${[...ctasVides.keys()].slice(0, 4).join(", ")}) : un bouton dit ce qu'il fait`);
+  }
+
+  // 39 : « France \u00b7 2026 » posé en surtitre d'un hero. Un pays et un millésime ne disent rien
+  // que le reste de la page ne dise déjà, et la tournure revient sur quantité de pages générées.
+  //
+  // Première version écrite le 2026-10-31 : elle exigeait un `<h1>` à moins de 600 signes. Elle
+  // passait les fixtures et ratait le vrai cas, où la mention vivait dans `lib/content.ts`, loin
+  // de tout titre (règle R95). On cherche donc le littéral partout, en le contraignant : la chaîne
+  // entière vaut « Mot(s) séparateur Année », et le séparateur n'est jamais un tiret, sinon les
+  // clés de citation du genre `KC-STAR-STYLE-1915` se déclenchent. Avertissement, parce qu'une
+  // date d'événement informe et reste légitime.
+  const SURTITRE_LIEU_ANNEE =
+    /(["'`>])\s*([\p{Lu}][\p{L}'\u2019]{1,14}(?:[\s-][\p{L}'\u2019]{1,14}){0,2})\s*[\u00b7\u2022|,\u2013\u2014]\s*((?:19|20)\d{2})\s*(["'`<])/gu;
+  for (const [f, text] of textes) {
+    const ext = extname(f);
+    if (!EXT_COMPOSANT.has(ext) && !EXT_CODE.has(ext)) continue;
+    for (const m of text.matchAll(SURTITRE_LIEU_ANNEE)) {
+      // Une ligne de pied de page porte sa marque de droits : elle, c'est une date de publication.
+      const autour = text.slice(Math.max(0, m.index - 160), m.index + 160);
+      if (/\u00a9|copyright|tous droits|all rights/i.test(autour)) continue;
+      const ligne = text.slice(0, m.index).split("\n").length;
+      signaler(39, f, ligne, `« ${m[2]} \u00b7 ${m[3]} » : un lieu et un millésime au-dessus d'un titre n'informent pas`);
+      break;
+    }
   }
 
   // 36 n'a volontairement pas de détecteur. Un comptage de mots sur le h1 a été écrit puis retiré

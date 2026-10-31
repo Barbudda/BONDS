@@ -1,6 +1,6 @@
 ---
 name: signaux-vibecodes
-description: Les 38 signaux qui font dire « site vibecodé » (30 du reel aj.on.ai 2026, 4 relevés sur les projets, 4 de deux reels d'avant/après), chacun avec sa sévérité, la raison pour laquelle il sent l'IA et l'alternative concrète. À utiliser avant de designer une page (choisir palette, typographie et icônes hors défauts), pendant la revue d'une UI, et dans /bonds audit. Complète Impeccable et la checklist PAS-IA de BONDS.
+description: Les 39 signaux qui font dire « site vibecodé » (30 du reel aj.on.ai 2026, 4 relevés sur les projets, 4 de deux reels d'avant/après), chacun avec sa sévérité, la raison pour laquelle il sent l'IA et l'alternative concrète. À utiliser avant de designer une page (choisir palette, typographie et icônes hors défauts), pendant la revue d'une UI, et dans /bonds audit. Complète Impeccable et la checklist PAS-IA de BONDS.
 ---
 
 # Signaux « vibecodé »
@@ -8,7 +8,7 @@ description: Les 38 signaux qui font dire « site vibecodé » (30 du reel aj.on
 Un site « vibecodé » se reconnaît en une seconde. Pas parce qu'il est laid : parce qu'il empile les
 valeurs par défaut de tous les générateurs (starter Next, shadcn, Tailwind, lucide, Inter, dégradé
 violet, trois cartes). Chaque défaut pris seul est anodin ; leur accumulation signe l'IA. Ce skill
-liste les 38 signaux : les 30 du reel « 30 reasons your site looks vibecoded » (aj.on.ai, 2026), retenu par
+liste les 39 signaux : les 30 du reel « 30 reasons your site looks vibecoded » (aj.on.ai, 2026), retenu par
 Hugo comme référence, avec deux niveaux :
 
 - **BLOQUANT** : jamais dans un projet fini. `/bonds audit` refuse le verdict « fini » tant qu'il
@@ -64,7 +64,7 @@ Choisis hors défauts et écris-le, sinon le défaut gagne à la première ligne
 4. Le rapport liste les BLOQUANT restants (1, 4, 7, 9, 12, 15, 26, 27) ; le verdict suit la
    checklist PAS-IA de BONDS (`docs/PAS-IA.md`).
 
-## Les 38 signaux
+## Les 39 signaux
 
 Numérotation du reel, reprise par les détecteurs de `scripts/audit.mjs`.
 
@@ -101,6 +101,7 @@ Numérotation du reel, reprise par les détecteurs de `scripts/audit.mjs`.
 | 17 | Trois tarifs Starter / Pro / Enterprise | AVERTISSEMENT | structure de pricing générique, souvent sans produit derrière | une ou deux offres réelles, ou devis expliqué |
 | 35 | Appel à l'action qui ne dit pas ce qu'il fait (« Solution → », « En savoir plus », « Discover ») | AVERTISSEMENT | le bouton par défaut d'un gabarit : il n'engage à rien | un verbe et un objet : « Voir les tarifs », « Demander un devis » |
 | 38 | Navigation cachée derrière un menu burger sur grand écran, plus un bouton vague à la place des vrais chemins | AVERTISSEMENT | on masque une arborescence qu'on n'a pas pensée | les trois ou quatre destinations réelles visibles, nommées |
+| 39 | Surtitre « Lieu · Année » au-dessus d'un titre d'accueil (« France · 2026 ») | AVERTISSEMENT | la mention habille le titre sans rien apprendre, et revient partout | rien, ou une mention qui informe : une date d'événement, un statut comme « Bientôt disponible » |
 | 19 | Arrondis mous partout (`rounded-2xl` / `rounded-3xl`, 10 occurrences ou plus) | AVERTISSEMENT | tout en bulle, aucune tension ; forme de starter | un rayon unique et petit tenu partout, ou angles vifs |
 
 ### Effets et décor

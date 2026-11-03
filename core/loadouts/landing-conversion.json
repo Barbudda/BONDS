@@ -37,6 +37,7 @@
     "$note": "Les chemins i18n réels de Subworker (src/app/[lang], src/i18n) manquaient : il ne se détectait pas lui-même. Signaux forts depuis le 2026-10-23."
   },
   "skills": [
+    "rendu-serveur",
     "cro",
     "copie-de-reference",
     "rideau-de-lumiere",
@@ -48,7 +49,9 @@
     "supabase",
     "supabase-postgres-best-practices",
     "ecc-backend-patterns",
-    "ecc-security-review"
+    "ecc-security-review",
+    "motionsites-web-builder",
+    "landing-page-design"
   ],
   "agents": [
     "design-craft-expert",

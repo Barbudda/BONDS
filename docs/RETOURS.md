@@ -896,3 +896,16 @@ fichiers.
 **Règle** : `--max-sous-assets=N`, défaut inchangé à quinze, et l'avertissement nomme toujours ce
 qui est omis. Au passage, le localisateur reconnaît maintenant les dépôts qui posent un dossier par
 skill **à la racine**, sans `skills/` (relevé sur `tushaarmehtaa/tushar-skills`, trente-cinq skills).
+
+**R108. Un détecteur de dissimulation se déclenche sur les outils qui la combattent.** *(BONDS, 2026-11-03)*
+Quatrième occurrence du même piège, après R105. Le motif `texte-invisible` ajouté au garde pour
+répondre à une demande d'Hugo (« vérifie qu'il n'y ait pas de prompt caché ») a relevé cinq
+bloquants dans le core, tous dans `avoid-ai-writing` : son fichier `detector/patterns.js` contient
+les caractères de largeur nulle à l'intérieur d'un `replace`, parce que son travail est de les
+retirer. Avant lui, le premier jet du contrôle manuel criait sur presque tous les fichiers des
+dépôts examinés : c'étaient des BOM en tête et des retours chariot Windows, donc rien.
+**Règle** : un motif qui cherche une dissimulation exclut d'office le BOM en tête de fichier, les
+fins de ligne, le liant d'emoji U+200D et les marques bidirectionnelles U+200E et U+200F, et il
+porte une fausse piste sur le vocabulaire de détection (`strip`, `replace`, `zero-width`, `U+200B`).
+Vérifier avant d'alerter : sur ce lot, l'alerte venait quatre fois sur cinq de l'outil de mesure,
+pas du corpus.

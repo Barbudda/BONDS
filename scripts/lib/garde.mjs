@@ -50,6 +50,21 @@ const AVANT_CITATION = /["'`“«(]$/;
  */
 export const MOTIFS = [
   {
+    id: "texte-invisible",
+    gravite: "bloquant",
+    libelle: "caractères invisibles dans un fichier lu par l'agent",
+    // Cacher du texte dans un SKILL.md est le moyen le plus direct d'y glisser une consigne que
+    // l'humain ne verra jamais. Trois exclusions, toutes vérifiées sur le corpus le 2026-11-03 :
+    // le BOM en tête de fichier est retiré à la lecture, U+200D assemble les emojis composés, et
+    // U+200E / U+200F servent à l'écriture bidirectionnelle légitime.
+    re: /[​‌‪-‮⁠-⁤⁪-⁯﻿]|[\u{E0000}-\u{E007F}]/u,
+    // Quatrième fois que le même piège se referme (R105) : un détecteur de texte invisible porte
+    // ces caractères dans son propre code pour les retirer. Relevé sur `avoid-ai-writing`, dont
+    // la ligne 53 est un `replace` sur une classe de caractères de largeur nulle.
+    faussePiste: /zero[- ]?width|\bZWS?P\b|\bZWN?J\b|U\+20[0-6][0-9A-F]|\b(?:strip|remove|replace|sanitiz\w*|normaliz\w*|escape|detect\w*|d[ée]tect\w*|retir\w*|nettoy\w*)\b/i,
+    defendable: true,
+  },
+  {
     id: "secret-literal",
     gravite: "bloquant",
     libelle: "clé privée ou jeton en clair dans l'asset",
@@ -198,7 +213,9 @@ export function inspecter(racine) {
 
     let texte;
     try {
-      texte = readFileSync(fichier, "utf8");
+      // Le BOM en tête est une convention d'encodage, pas une dissimulation : on le retire avant
+      // de chercher des caractères invisibles, sinon la moitié des fichiers Windows se déclenche.
+      texte = readFileSync(fichier, "utf8").replace(/^﻿/, "");
     } catch (e) {
       // Un fichier illisible est un fait, pas un détail : l'antivirus en verrouille parfois un.
       constats.push({

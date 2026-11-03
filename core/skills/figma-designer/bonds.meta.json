@@ -1,0 +1,19 @@
+{
+  "source": "https://github.com/elayadesign/ai-design-skills/tree/HEAD/skills/figma-designer",
+  "sourceType": "github",
+  "licence": "MIT",
+  "langue": "en",
+  "statut": "non-testé",
+  "runtime": "markdown",
+  "plateformes": [],
+  "tags": [],
+  "categories": [
+    "vitrine-premium",
+    "app-premium",
+    "landing-conversion"
+  ],
+  "resume_fr": "Les règles d'un designer pour travailler dans Figma par le MCP : variables réelles, styles de texte, auto layout et composants, sur un système fixe (échelle typographique et rayons Tailwind, jetons d'espacement, jetons de couleur à deux couches, règles de boutons et d'états).",
+  "importe_le": "2026-11-03",
+  "derniere_verif": null,
+  "note": "Dépôt envoyé par Hugo le 2026-11-03. Complète figma-to-premium-code, qui fait le chemin inverse : celui-ci conçoit dans Figma, l'autre transforme un fichier Figma en code."
+}

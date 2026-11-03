@@ -1,0 +1,18 @@
+{
+  "source": "https://github.com/Motionsites-AI/claude-skill/tree/HEAD/plugins/motionsites-web-builder/skills/motionsites-web-builder",
+  "sourceType": "github",
+  "licence": "MIT (instructions, références, scripts) ; examples/ et media/ sous droits MotionSites",
+  "langue": "en",
+  "statut": "non-testé",
+  "runtime": "markdown",
+  "plateformes": [],
+  "tags": [],
+  "categories": [
+    "vitrine-premium",
+    "landing-conversion"
+  ],
+  "resume_fr": "Construire des sites et des heros cinématographiques, ou des prompts détaillés pour Lovable, Bolt et v0 : quarante et un exemples primés, une bibliothèque de médias réels, des fiches de technique (3D et WebGL, défilement, mise en page, vidéo) et une boucle capture puis correction.",
+  "importe_le": "2026-11-03",
+  "derniere_verif": null,
+  "note": "Envoyé par Hugo le 2026-11-03, contrôlé par le garde-barrière : aucun motif. ATTENTION LICENCE : seuls les instructions, références et scripts sont MIT. Les 41 exemples de examples/ et les médias de media/ restent © MotionSites : utilisables pour construire des sites, y compris pour des clients, mais INTERDITS à la revente ou à la redistribution comme collection de prompts ou de médias. BONDS n'a aucun dépôt distant, donc rien n'est redistribué ; ne pas publier BONDS tel quel. Les exemples pointent aussi vers des images hébergées chez des tiers (CloudFront, higgs.ai) : les rapatrier avant usage client, un lien chaud casse."
+}

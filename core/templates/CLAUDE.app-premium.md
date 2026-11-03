@@ -130,6 +130,23 @@ Huit **BLOQUANT**, numérotés comme dans `/bonds audit` (catégorie « Signaux 
 Les 22 autres (AVERTISSEMENT) : skill `signaux-vibecodes` et `/bonds audit`. Pour une app, les plus
 tentants sont #3 (fond blanc pur), #10 (Inter), #19 (tout arrondi), #21 (pas de squelette), #28 (hover partout).
 
+## Rendu serveur (décision d'architecture, pas une optimisation)
+
+**Tout rend côté serveur. Le client est une exception, nommée et justifiée.** Un contenu qui
+n'existe qu'après l'hydratation est invisible pour GPTBot, ClaudeBot et PerplexityBot, qui
+n'exécutent pas le JavaScript, et arrive en retard pour Google.
+
+- Statique par défaut ; serveur à la demande quand le contenu dépend de la requête ; client
+  seulement pour ce dont l'état n'a de sens que dans le navigateur.
+- `"use client"` se pose sur la feuille, jamais sur la page. Un composant client accepte des
+  enfants serveur : c'est la sortie quand un conteneur a besoin d'état mais pas son contenu.
+- Les données se lisent avec `await` dans un composant serveur, jamais dans un `useEffect`.
+- Les métadonnées passent par `generateMetadata`, jamais par du JavaScript client.
+- **Critère de fin, vérifiable** : une phrase prise au milieu de chaque page importante se
+  retrouve dans `curl -s <url>`. Si elle n'y est pas, la page n'est pas rendue côté serveur.
+
+Détail, pièges et vérifications : skill `rendu-serveur`.
+
 ## Barre perf et accessibilité (bloquante)
 
 | Mesure | Seuil | Outil |

@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "genere_le": "2026-11-03T10:35:42.905Z",
-  "bondsCommit": "ba2776ba2954f9daaccac087cd78123b65c2f483",
+  "genere_le": "2026-11-03T15:17:04.884Z",
+  "bondsCommit": "525c2b17cf6fb855d6c8055084c34a2894815ff8",
   "compte": {
-    "core": 254,
+    "core": 258,
     "annexe": 811
   },
   "assets": [
@@ -3334,6 +3334,33 @@
       "note": "repris de ~/.second/skills/executing-plans"
     },
     {
+      "id": "skill:figma-designer",
+      "type": "skill",
+      "tier": "core",
+      "name": "figma-designer",
+      "path": "core/skills/figma-designer",
+      "description": "Design inside Figma the way this designer does: real variables, text styles, auto layout and components, on a fixed visual system (Tailwind type and radius scale, spacing tokens, two-layer color tokens, button and state rules). Use this skill whenever you create, edit or review anything in a Figma file through the Figma MCP: screens, landing pages, components, mockups, design systems, tokens, or any UI. Use it even when the user doesn't name the skill and only says things like 'design a page in Figma', 'make a button component', 'mock this up' or shares a figma.com link. Load it before writing any use_figma code.",
+      "hash": "11e8e34da903da6c3818f47d320c014c74dc4918",
+      "tools": [],
+      "source": "https://github.com/elayadesign/ai-design-skills/tree/HEAD/skills/figma-designer",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "vitrine-premium",
+        "app-premium",
+        "landing-conversion"
+      ],
+      "resume_fr": "Les règles d'un designer pour travailler dans Figma par le MCP : variables réelles, styles de texte, auto layout et composants, sur un système fixe (échelle typographique et rayons Tailwind, jetons d'espacement, jetons de couleur à deux couches, règles de boutons et d'états).",
+      "importe_le": "2026-11-03",
+      "derniere_verif": null,
+      "note": "Dépôt envoyé par Hugo le 2026-11-03. Complète figma-to-premium-code, qui fait le chemin inverse : celui-ci conçoit dans Figma, l'autre transforme un fichier Figma en code."
+    },
+    {
       "id": "skill:figma-to-premium-code",
       "type": "skill",
       "tier": "core",
@@ -3546,11 +3573,11 @@
       "note": "GSAP est nommé dans le loadout vitrine-premium sans skill dédié ; source officielle. (balayage écosystème du 2026-09-09) Promu en core le 2026-09-09 (décision d'Hugo : le core est le réservoir, BONDS pioche par projet)."
     },
     {
-      "id": "skill:hallmark--hallmark",
+      "id": "skill:hallmark",
       "type": "skill",
       "tier": "core",
       "name": "hallmark",
-      "path": "core/skills/hallmark--hallmark",
+      "path": "core/skills/hallmark",
       "description": "Design skill for websites and new pages that look designed, not generated. Use when the user asks to build or design something new, or names Hallmark. Never use it on an existing design unless the user names Hallmark, as in `/hallmark redesign <path>`.",
       "hash": "15296a928ae268c4c3ac40459ff6b3ba775c4f4b",
       "tools": [],
@@ -4161,6 +4188,32 @@
       "frontmatter": {
         "disable-model-invocation": true
       }
+    },
+    {
+      "id": "skill:landing-page-design",
+      "type": "skill",
+      "tier": "core",
+      "name": "landing-page-design",
+      "path": "core/skills/landing-page-design",
+      "description": "Complete system for building high converting landing pages: intake questions, page structure, layout selection, conversion copywriting, SEO, plus strict visual rules for typography, spacing, corner radius, backgrounds, hero layout, icons, and motion. Use this skill whenever building, editing, styling, reviewing, or writing copy for ANY landing page, marketing site, web UI, page section, component, or prototype, even when the user does not mention design, conversion, tokens, or a design system. Always consult it before choosing page sections, headlines, CTAs, fonts, font sizes, spacing values, border radii, background colors, icons, or transitions.",
+      "hash": "c601237b4eff35bff4b078a4e06a833c149fa0f9",
+      "tools": [],
+      "source": "https://github.com/elayadesign/ai-design-skills/tree/HEAD/skills/landing-page-design",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "landing-conversion",
+        "vitrine-premium"
+      ],
+      "resume_fr": "Système complet de landing page : questions de cadrage, structure de page, choix de mise en page, rédaction de conversion, référencement, puis des règles visuelles strictes sur la typographie, l'espacement, les rayons, les fonds, le hero, les icônes et le mouvement.",
+      "importe_le": "2026-11-03",
+      "derniere_verif": null,
+      "note": "Dépôt envoyé par Hugo le 2026-11-03. Un seul système cohérent là où BONDS avait des morceaux épars (seo-landing, cro, copywriting, tushar-web--landing-page)."
     },
     {
       "id": "skill:launch",
@@ -5128,6 +5181,32 @@
       "note": ""
     },
     {
+      "id": "skill:motionsites-web-builder",
+      "type": "skill",
+      "tier": "core",
+      "name": "motionsites-web-builder",
+      "path": "core/skills/motionsites-web-builder",
+      "description": "Build award-level, cinematic websites, landing pages and hero sections, or detailed prompts for Lovable, Bolt and v0, using top MotionSites designs, real media and a screenshot-and-fix loop.",
+      "hash": "a3401a43f501b5e1e98e474fab4416d17d5c8e6a",
+      "tools": [],
+      "source": "https://github.com/Motionsites-AI/claude-skill/tree/HEAD/plugins/motionsites-web-builder/skills/motionsites-web-builder",
+      "sourceType": "github",
+      "licence": "MIT (instructions, références, scripts) ; examples/ et media/ sous droits MotionSites",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "vitrine-premium",
+        "landing-conversion"
+      ],
+      "resume_fr": "Construire des sites et des heros cinématographiques, ou des prompts détaillés pour Lovable, Bolt et v0 : quarante et un exemples primés, une bibliothèque de médias réels, des fiches de technique (3D et WebGL, défilement, mise en page, vidéo) et une boucle capture puis correction.",
+      "importe_le": "2026-11-03",
+      "derniere_verif": null,
+      "note": "Envoyé par Hugo le 2026-11-03, contrôlé par le garde-barrière : aucun motif. ATTENTION LICENCE : seuls les instructions, références et scripts sont MIT. Les 41 exemples de examples/ et les médias de media/ restent © MotionSites : utilisables pour construire des sites, y compris pour des clients, mais INTERDITS à la revente ou à la redistribution comme collection de prompts ou de médias. BONDS n'a aucun dépôt distant, donc rien n'est redistribué ; ne pas publier BONDS tel quel. Les exemples pointent aussi vers des images hébergées chez des tiers (CloudFront, higgs.ai) : les rapatrier avant usage client, un lien chaud casse."
+    },
+    {
       "id": "skill:no-ai-slop",
       "type": "skill",
       "tier": "core",
@@ -5281,6 +5360,52 @@
       "importe_le": "2026-10-24",
       "derniere_verif": "2026-10-24",
       "note": "Rédigé pour BONDS le 2026-10-24 : le volet quantitatif manquait aux sept skills SEO du core, tous qualitatifs. Pensé pour le local francophone d'Hugo (Premium Care, Les Saveurs du Coing), où la longue traîne vaut mieux que les têtes de requêtes. Le livrable se branche sur le registre de pages de seo-vagues-sourcees."
+    },
+    {
+      "id": "skill:rendu-serveur",
+      "type": "skill",
+      "tier": "core",
+      "name": "rendu-serveur",
+      "path": "core/skills/rendu-serveur",
+      "description": "Garantir qu'un site rend son contenu côté serveur, et le prouver. À utiliser au démarrage d'un projet web, avant de choisir un framework ou d'écrire une page, et à chaque fois qu'une page affiche son contenu après coup, qu'un robot ne voit rien, ou qu'une citation par un moteur de réponse manque. Couvre le choix de rendu page par page, la frontière client, la vérification sans JavaScript, et les pièges qui annulent le rendu serveur sans prévenir.",
+      "hash": "8fd1d142ac2e375c9716c4122e9a0f276d456262",
+      "tools": [],
+      "source": "local",
+      "sourceType": "local",
+      "licence": "MIT",
+      "langue": "fr",
+      "statut": "vérifié",
+      "runtime": "markdown",
+      "plateformes": [
+        "win32",
+        "darwin",
+        "linux"
+      ],
+      "tags": [
+        "ssr",
+        "rendu-serveur",
+        "seo",
+        "next",
+        "astro",
+        "performance"
+      ],
+      "categories": [
+        "vitrine-premium",
+        "saas-webapp",
+        "landing-conversion",
+        "app-premium"
+      ],
+      "resume_fr": "Garantir qu'un site rend son contenu côté serveur et le prouver : choix du mode de rendu page par page, frontière client posée le plus bas possible, pièges qui annulent le rendu serveur sans prévenir, et trois vérifications sans outil payant dont la lecture du HTML brut.",
+      "importe_le": "2026-11-03",
+      "derniere_verif": "2026-11-03",
+      "note": "vérifié dans Terouva : l'accueil et les onze guides rendent leur contenu dans le HTML brut, ce que la commande curl du skill confirme. Le piège n°1 du skill (révélation au défilement qui sort blanc à l'impression) vient de ce projet, où une capture pleine page sortait vide sous le hero. Écrit le 2026-11-03 à la demande d'Hugo, pour que les futurs projets soient rendus côté serveur par défaut.",
+      "frontmatter": {
+        "version": "1.0.0",
+        "metadata": {
+          "auteur": "BONDS",
+          "tags": "ssr rendu-serveur seo next astro performance"
+        }
+      }
     },
     {
       "id": "skill:rideau-de-lumiere",

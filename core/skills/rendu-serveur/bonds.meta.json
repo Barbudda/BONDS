@@ -1,0 +1,27 @@
+{
+  "source": "local",
+  "sourceType": "local",
+  "licence": "MIT",
+  "langue": "fr",
+  "statut": "vérifié",
+  "runtime": "markdown",
+  "plateformes": ["win32", "darwin", "linux"],
+  "tags": [
+    "ssr",
+    "rendu-serveur",
+    "seo",
+    "next",
+    "astro",
+    "performance"
+  ],
+  "categories": [
+    "vitrine-premium",
+    "saas-webapp",
+    "landing-conversion",
+    "app-premium"
+  ],
+  "resume_fr": "Garantir qu'un site rend son contenu côté serveur et le prouver : choix du mode de rendu page par page, frontière client posée le plus bas possible, pièges qui annulent le rendu serveur sans prévenir, et trois vérifications sans outil payant dont la lecture du HTML brut.",
+  "importe_le": "2026-11-03",
+  "derniere_verif": "2026-11-03",
+  "note": "vérifié dans Terouva : l'accueil et les onze guides rendent leur contenu dans le HTML brut, ce que la commande curl du skill confirme. Le piège n°1 du skill (révélation au défilement qui sort blanc à l'impression) vient de ce projet, où une capture pleine page sortait vide sous le hero. Écrit le 2026-11-03 à la demande d'Hugo, pour que les futurs projets soient rendus côté serveur par défaut."
+}

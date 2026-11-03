@@ -1,6 +1,6 @@
 ---
 name: trimming-session-vantage
-description: Use when auditing or cleaning prose that reads like a leaked reasoning transcript: dead citations to drafts or discussions ("(decision 7)", "design §4.7"), change narration ("used to", "no longer", "the old X"), stack or review vantage ("a later PR in this stack", "rejected in review"), comments arguing their own correctness, control-flow narration, or unmarked hedges. DO NOT invoke to shorten prose generally — route that to ledger:writing-complete-propositions.
+description: "Use when auditing or cleaning prose that reads like a leaked reasoning transcript: dead citations to drafts or discussions (\"(decision 7)\", \"design §4.7\"), change narration (\"used to\", \"no longer\", \"the old X\"), stack or review vantage (\"a later PR in this stack\", \"rejected in review\"), comments arguing their own correctness, control-flow narration, or unmarked hedges. DO NOT invoke to shorten prose generally — route that to ledger:writing-complete-propositions."
 ---
 
 # Trimming session vantage

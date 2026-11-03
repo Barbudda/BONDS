@@ -14,5 +14,7 @@
     "context": "setheerwagen/mcp modelmanager 🐍 🏠 Manage a local model machine: pull/remove Ollama models, switch the inference service between models, and run LoRA fine tuning jobs. pip install mcp modelmanager"
   },
   "collecteLe": "2026-09-14T07:15:58.117Z",
-  "statut": "nouveau"
+  "statut": "rejeté",
+  "decideLe": "2026-11-03T15:28:53.205Z",
+  "raison": "palier de score 7 : serveur MCP de registre, sans rapport avec le métier web et sans usage établi"
 }

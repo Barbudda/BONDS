@@ -15,5 +15,7 @@
     "language": "Go"
   },
   "collecteLe": "2026-09-14T07:15:58.117Z",
-  "statut": "nouveau"
+  "statut": "rejeté",
+  "decideLe": "2026-11-03T15:28:53.034Z",
+  "raison": "exige une clé de modèle, et BONDS a déjà security-audit et ecc-security-review"
 }

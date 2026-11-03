@@ -30,5 +30,7 @@
     "fork": false
   },
   "collecteLe": "2026-09-28T07:09:06.043Z",
-  "statut": "nouveau"
+  "statut": "rejeté",
+  "decideLe": "2026-11-03T15:28:53.165Z",
+  "raison": "exige des clés Gemini et ElevenLabs"
 }

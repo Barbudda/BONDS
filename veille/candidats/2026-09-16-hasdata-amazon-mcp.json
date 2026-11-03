@@ -14,5 +14,7 @@
     "context": "HasData/amazon mcp 📇 ☁️ Remote MCP server for Amazon: keyword search, product details by ASIN, product reviews, seller profiles and seller catalogues across marketplaces, as JSON."
   },
   "collecteLe": "2026-09-16T07:00:05.817Z",
-  "statut": "nouveau"
+  "statut": "rejeté",
+  "decideLe": "2026-11-03T15:28:53.421Z",
+  "raison": "application complète, pas un asset injectable"
 }

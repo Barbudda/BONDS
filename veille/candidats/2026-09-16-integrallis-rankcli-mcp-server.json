@@ -14,5 +14,16 @@
     "context": "integrallis/rankcli mcp server 📇 🏠 ☁️ Free SEO + GEO (AI search) analysis, 13 tools: Core Web Vitals, structured data, security headers, mobile SEO, image audits, internal linking, and AI crawler ac"
   },
   "collecteLe": "2026-09-16T07:00:05.817Z",
-  "statut": "nouveau"
+  "statut": "admis",
+  "tier": "core",
+  "destination": [
+    "core/skills/rankcli--check-site-before-deploy",
+    "core/skills/rankcli--fix-seo-regressions",
+    "core/skills/rankcli--is-my-site-blocked-from-ai-search",
+    "core/skills/rankcli--seo-audit",
+    "core/skills/rankcli--seo-ci-gate"
+  ],
+  "admisLe": "2026-11-03T15:28:53.349Z",
+  "decideLe": "2026-11-03T15:28:53.350Z",
+  "raison": "Complète septune-audit et metriques-seo, et tourne en local sans compte. Seuls les outils à URL distante passent par la version hébergée, qui demande une clé."
 }

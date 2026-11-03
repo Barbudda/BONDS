@@ -14,5 +14,7 @@
     "context": "ToolTrace io/mcp server 🎖️ 📇 ☁️ Web page data for agents: scrape to Markdown, extract metadata, links and JSON LD schema, audit on page SEO, detect tech stacks, and validate XML sitemaps. Free tier,"
   },
   "collecteLe": "2026-09-14T07:15:58.117Z",
-  "statut": "nouveau"
+  "statut": "rejeté",
+  "decideLe": "2026-11-03T15:28:53.213Z",
+  "raison": "clé d'API obligatoire, mille crédits par mois"
 }

@@ -14,5 +14,7 @@
     "context": "flight master dast/aviation data mcp 🎖️ 📇 ☁️ Official aviation data MCP by Flight Master DAST (航班管家 DAST), providing flight status, route search, onboard comfort, delay and cancellation risk, 48 hou"
   },
   "collecteLe": "2026-09-16T07:00:05.817Z",
-  "statut": "nouveau"
+  "statut": "rejeté",
+  "decideLe": "2026-11-03T15:28:53.259Z",
+  "raison": "palier de score 7 : serveur MCP de registre, sans rapport avec le métier web et sans usage établi"
 }

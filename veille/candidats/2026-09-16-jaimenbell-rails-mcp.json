@@ -14,5 +14,7 @@
     "context": "jaimenbell/rails mcp 🐍 🏠 Self hosted default deny action registry, append only spend intent ledger and human sign off audit trail, exposed as MCP tools. Provides the schema and audit trail for gatin"
   },
   "collecteLe": "2026-09-16T07:00:05.817Z",
-  "statut": "nouveau"
+  "statut": "rejeté",
+  "decideLe": "2026-11-03T15:28:53.351Z",
+  "raison": "palier de score 7 : serveur MCP de registre, sans rapport avec le métier web et sans usage établi"
 }

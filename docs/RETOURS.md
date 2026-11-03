@@ -909,3 +909,20 @@ fins de ligne, le liant d'emoji U+200D et les marques bidirectionnelles U+200E e
 porte une fausse piste sur le vocabulaire de détection (`strip`, `replace`, `zero-width`, `U+200B`).
 Vérifier avant d'alerter : sur ce lot, l'alerte venait quatre fois sur cinq de l'outil de mesure,
 pas du corpus.
+
+**R109. Une description de skill contient presque toujours un deux-points, et YAML la refuse.** *(BONDS, 2026-11-03)*
+`description: Audit SEO : 62 règles` est lu par YAML comme une table imbriquée, donc le frontmatter
+devient invalide et `build-manifest` refuse l'asset en core. Le cas s'est présenté trois fois : sur
+un skill maison le 2026-10-31, sur un skill importé le 2026-11-03, et sur deux assets d'annexe
+cassés depuis des semaines que personne n'avait vus parce que l'annexe ne bloque pas.
+**Règle** : `node scripts/reparer-frontmatter.mjs --ecrire` quote la description quand, et seulement
+quand, le frontmatter est déjà invalide. Un frontmatter qui se lit n'est jamais réécrit. À lancer
+après chaque import, avant `npm run manifest`.
+
+**R110. Un outil qui invente ses verdicts est pire que pas d'outil.** *(veille, 2026-11-03)*
+Le lot du palier 7 contenait `apatureai/bastion`, un serveur MCP de revue visuelle d'interface. Sans
+clé de modèle, il ne refuse pas de répondre : **il rend des verdicts fictifs**. Un audit qui invente
+ses constats passe la porte, donne confiance, et oriente des décisions de design sur du vide.
+**Règle** : à l'admission, chercher ce que l'outil fait quand sa dépendance manque. Refuser
+net celui qui simule au lieu d'échouer. C'est le même principe que la règle d'honnêteté R50 sur les
+faux témoignages, appliquée à l'outillage.

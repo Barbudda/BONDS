@@ -29,5 +29,22 @@
     "fork": false
   },
   "collecteLe": "2026-10-04T07:00:05.128Z",
-  "statut": "nouveau"
+  "statut": "admis",
+  "tier": "core",
+  "destination": [
+    "core/skills/replica--replica-architect",
+    "core/skills/replica--replica-backend",
+    "core/skills/replica--replica-brand",
+    "core/skills/replica--replica-build",
+    "core/skills/replica--replica-deploy",
+    "core/skills/replica--replica-design",
+    "core/skills/replica--replica-diff",
+    "core/skills/replica--replica-entrepreneur",
+    "core/skills/replica--replica-launch",
+    "core/skills/replica--replica-recon",
+    "core/skills/replica--replica-test"
+  ],
+  "admisLe": "2026-11-03T15:28:53.163Z",
+  "decideLe": "2026-11-03T15:28:53.163Z",
+  "raison": "Prolonge directement copie-de-reference : là où notre skill donne la méthode de copie d'une image, celui-ci outille la copie d'une application entière. Aucune clé requise pour l'outil."
 }

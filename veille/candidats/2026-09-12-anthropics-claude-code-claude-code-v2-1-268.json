@@ -16,5 +16,7 @@
     "entryId": "https://github.com/anthropics/claude-code/releases/tag/v2.1.268"
   },
   "collecteLe": "2026-09-12T07:00:04.981Z",
-  "statut": "nouveau"
+  "statut": "rejeté",
+  "decideLe": "2026-11-03T15:28:53.015Z",
+  "raison": "le CLI lui-même, pas un asset"
 }

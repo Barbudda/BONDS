@@ -14,5 +14,7 @@
     "context": "gba3124/anyhook mcp 🎖️ 📇 ☁️ 🏠 Creates a live webhook endpoint an agent can receive on, then reads the real deliveries back. The first call works without an account or a key, and the endpoint keeps "
   },
   "collecteLe": "2026-09-16T07:00:05.817Z",
-  "statut": "nouveau"
+  "statut": "rejeté",
+  "decideLe": "2026-11-03T15:28:53.265Z",
+  "raison": "palier de score 7 : serveur MCP de registre, sans rapport avec le métier web et sans usage établi"
 }

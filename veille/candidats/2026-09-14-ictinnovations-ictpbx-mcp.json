@@ -14,5 +14,7 @@
     "context": "ictinnovations/ictpbx mcp 📇 🏠 🍎 🪟 🐧 MCP server for ICTPBX, a multi tenant IP PBX built on ICTCore and FreeSWITCH. Reports PBX statistics and lists extensions, DIDs, providers and tenants over the"
   },
   "collecteLe": "2026-09-14T07:15:58.117Z",
-  "statut": "nouveau"
+  "statut": "rejeté",
+  "decideLe": "2026-11-03T15:28:53.195Z",
+  "raison": "palier de score 7 : serveur MCP de registre, sans rapport avec le métier web et sans usage établi"
 }

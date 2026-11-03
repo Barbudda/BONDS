@@ -14,5 +14,7 @@
     "context": "rampify dev/rampify mcp 📇 ☁️ The SEO MCP server that acts on your data, not just reads it: crawl your site, find where you're invisible in AI answers, generate the meta/schema/content fix as a spec, "
   },
   "collecteLe": "2026-09-14T07:15:58.117Z",
-  "statut": "nouveau"
+  "statut": "rejeté",
+  "decideLe": "2026-11-03T15:28:53.201Z",
+  "raison": "compte OAuth relié à la Search Console obligatoire"
 }

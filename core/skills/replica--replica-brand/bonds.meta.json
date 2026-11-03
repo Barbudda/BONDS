@@ -1,0 +1,18 @@
+{
+  "source": "https://github.com/jakeschincariol/replica-skill",
+  "sourceType": "github",
+  "licence": "MIT",
+  "langue": "en",
+  "statut": "non-testé",
+  "runtime": "markdown",
+  "plateformes": [],
+  "tags": [],
+  "categories": [
+    "vitrine-premium",
+    "app-premium"
+  ],
+  "resume_fr": "Onze skills pour cloner une application : rétro-ingénierie de l'interface et des parcours, reconstruction, puis comparaison avec l'original.",
+  "importe_le": "2026-11-03",
+  "derniere_verif": null,
+  "note": "Prolonge directement copie-de-reference : là où notre skill donne la méthode de copie d'une image, celui-ci outille la copie d'une application entière. Aucune clé requise pour l'outil."
+}

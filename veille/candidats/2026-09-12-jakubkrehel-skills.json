@@ -15,5 +15,25 @@
     "language": "Markdown"
   },
   "collecteLe": "2026-09-12T07:00:04.981Z",
-  "statut": "nouveau"
+  "statut": "admis",
+  "tier": "core",
+  "destination": [
+    "core/skills/krehel-ui--better-accessibility",
+    "core/skills/krehel-ui--better-colors",
+    "core/skills/krehel-ui--better-interface",
+    "core/skills/krehel-ui--better-layout",
+    "core/skills/krehel-ui--better-typography",
+    "core/skills/krehel-ui--better-ui",
+    "core/skills/krehel-ui--better-writing",
+    "core/skills/krehel-ui--break",
+    "core/skills/krehel-ui--build-design",
+    "core/skills/krehel-ui--explain-interface",
+    "core/skills/krehel-ui--interface-review",
+    "core/skills/krehel-ui--state-machine",
+    "core/skills/krehel-ui--teardown",
+    "core/skills/krehel-ui--variant"
+  ],
+  "admisLe": "2026-11-03T10:32:45.891Z",
+  "decideLe": "2026-11-03T10:32:45.891Z",
+  "raison": "cœur de métier, markdown ou npx, licence claire (choix d'Hugo du 2026-11-03)"
 }

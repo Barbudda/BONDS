@@ -14,5 +14,7 @@
     "context": "aurite ai/agent verifier Reviews AI agent code for secrets, unbounded loops, hallucinated tools"
   },
   "collecteLe": "2026-10-26T08:00:05.270Z",
-  "statut": "nouveau"
+  "statut": "rejeté",
+  "decideLe": "2026-11-03T10:32:48.187Z",
+  "raison": "revue de code d'agents, doublon de security-audit admis ce matin"
 }

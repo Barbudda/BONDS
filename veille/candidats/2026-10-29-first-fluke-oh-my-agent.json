@@ -14,5 +14,7 @@
     "context": "first fluke/oh my agent Harness skills linked into Claude Code, Codex, Cursor and more"
   },
   "collecteLe": "2026-10-29T11:20:18.808Z",
-  "statut": "nouveau"
+  "statut": "rejeté",
+  "decideLe": "2026-11-03T10:32:48.198Z",
+  "raison": "dépend de bun et écrit hors du projet, dont ~/.claude.json"
 }

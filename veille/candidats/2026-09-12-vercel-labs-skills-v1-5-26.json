@@ -16,5 +16,10 @@
     "entryId": "tag:github.com,2008:Repository/1134543109/v1.5.26"
   },
   "collecteLe": "2026-09-12T07:00:04.981Z",
-  "statut": "nouveau"
+  "statut": "admis",
+  "tier": "core",
+  "destination": "core/skills/skills-cli--find-skills",
+  "admisLe": "2026-11-03T10:32:45.924Z",
+  "decideLe": "2026-11-03T10:32:45.924Z",
+  "raison": "outil d'installation de skills (choix d'Hugo du 2026-11-03)"
 }

@@ -14,5 +14,20 @@
     "context": "vercel labs/composition patterns Scalable React composition patterns for reusable component APIs"
   },
   "collecteLe": "2026-10-29T11:20:18.808Z",
-  "statut": "nouveau"
+  "statut": "admis",
+  "tier": "core",
+  "destination": [
+    "core/skills/vercel-agent-skills--composition-patterns",
+    "core/skills/vercel-agent-skills--deploy-to-vercel",
+    "core/skills/vercel-agent-skills--react-best-practices",
+    "core/skills/vercel-agent-skills--react-native-skills",
+    "core/skills/vercel-agent-skills--react-view-transitions",
+    "core/skills/vercel-agent-skills--vercel-cli-with-tokens",
+    "core/skills/vercel-agent-skills--vercel-optimize",
+    "core/skills/vercel-agent-skills--web-design-guidelines",
+    "core/skills/vercel-agent-skills--writing-guidelines"
+  ],
+  "admisLe": "2026-11-03T10:32:49.661Z",
+  "decideLe": "2026-11-03T10:32:49.661Z",
+  "raison": "cœur de métier, markdown ou npx, licence claire (choix d'Hugo du 2026-11-03)"
 }

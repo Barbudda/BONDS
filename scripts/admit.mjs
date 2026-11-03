@@ -30,6 +30,7 @@
 //   --dry-run            n'écrit rien dans BONDS (ni core/, ni annexe/, ni veille/) ; les clones dans le
 //                        dossier temporaire sont tout de même faits pour prévisualiser ce qui serait copié
 //   --tmp=<dossier>      dossier des clones (défaut : BONDS_ADMIT_TMP, sinon <tmp système>/bonds-admit)
+//   --max-sous-assets=N  plafond de sous-assets copiés par dépôt (défaut 15, max 200)
 //   --ignorer-garde      passe outre le garde-barrière (motifs bloquants signalés, asset copié quand même)
 //
 // Garde-barrière : avant toute copie, l'asset cloné est contrôlé par scripts/lib/garde.mjs
@@ -56,7 +57,13 @@ import { ANNEXE_DESIGN_MD, ANNEXE_MCP } from "./build-manifest.mjs";
 const DECISIONS = ["rejeter", "plus-tard", "admettre-core", "admettre-annexe"];
 const KINDS_GIT = new Set(["skill", "cli", "plugin", "agent", "design"]);
 const KINDS = new Set([...KINDS_GIT, "mcp"]);
-const MAX_SOUS_ASSETS = 15;
+// Plafond par defaut. Un depot qui porte trente skills en perdrait la moitie en silence :
+// `--max-sous-assets=N` le releve, et l'avertissement nomme toujours ce qui est omis.
+const MAX_SOUS_ASSETS_DEFAUT = 15;
+let MAX_SOUS_ASSETS = MAX_SOUS_ASSETS_DEFAUT;
+export function reglerPlafond(n) {
+  if (Number.isInteger(n) && n > 0 && n <= 200) MAX_SOUS_ASSETS = n;
+}
 const NOTE_MANUEL = "installation manuelle requise";
 const PACK = "autres";
 
@@ -193,6 +200,12 @@ export function localiserAssets(root, { kind, name, subpath }) {
     const dirs = skillDirsIn(join(root, d));
     if (dirs.length) return collection("skill", dirs);
   }
+  // Certains dépôts posent un dossier par skill directement à la racine, sans `skills/`
+  // (relevé sur tushaarmehtaa/tushar-skills, trente-cinq skills, le 2026-11-03). On exige
+  // au moins deux dossiers porteurs d'un SKILL.md pour ne pas confondre avec un dépôt
+  // ordinaire qui contiendrait un exemple isolé.
+  const racine = skillDirsIn(root);
+  if (racine.length >= 2) return collection("skill", racine);
   throw new Error("aucun SKILL.md trouvé (racine, skills/ ou .claude/skills/) : précise install.subpath");
 }
 
@@ -668,6 +681,8 @@ function main() {
   }
 
   const tmp = resolve(texte(args.tmp) || process.env.BONDS_ADMIT_TMP || join(tmpdir(), "bonds-admit"));
+  const plafondDemande = Number(args["max-sous-assets"]);
+  if (plafondDemande) reglerPlafond(plafondDemande);
   const ctx = new Contexte({ dryRun: Boolean(args["dry-run"]), force: Boolean(args.force), onlyTier: args["only-tier"] ?? null, tmp, ignorerGarde: Boolean(args["ignorer-garde"]) });
   log.info(`${decisions.length} décision(s) · racine ${toPosix(P.root)} · clones dans ${toPosix(tmp)}${ctx.dryRun ? " · DRY-RUN" : ""}${ctx.force ? " · FORCE" : ""}`);
 

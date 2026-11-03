@@ -14,5 +14,7 @@
     "context": "prisma/skills Official Prisma skills: ORM, Postgres, Compute and migrations"
   },
   "collecteLe": "2026-10-13T07:00:06.201Z",
-  "statut": "nouveau"
+  "statut": "rejeté",
+  "decideLe": "2026-11-03T10:32:47.966Z",
+  "raison": "utile seulement sur un projet Prisma, qu'aucun des tiens n'utilise"
 }

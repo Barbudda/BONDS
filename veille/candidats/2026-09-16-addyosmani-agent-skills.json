@@ -15,5 +15,36 @@
     "language": "JavaScript"
   },
   "collecteLe": "2026-09-16T07:00:05.817Z",
-  "statut": "nouveau"
+  "statut": "admis",
+  "tier": "core",
+  "destination": [
+    "core/skills/addyosmani-engineering--api-and-interface-design",
+    "core/skills/addyosmani-engineering--browser-testing-with-devtools",
+    "core/skills/addyosmani-engineering--ci-cd-and-automation",
+    "core/skills/addyosmani-engineering--code-review-and-quality",
+    "core/skills/addyosmani-engineering--code-simplification",
+    "core/skills/addyosmani-engineering--constraint-driven-development",
+    "core/skills/addyosmani-engineering--context-engineering",
+    "core/skills/addyosmani-engineering--debugging-and-error-recovery",
+    "core/skills/addyosmani-engineering--deprecation-and-migration",
+    "core/skills/addyosmani-engineering--documentation-and-adrs",
+    "core/skills/addyosmani-engineering--doubt-driven-development",
+    "core/skills/addyosmani-engineering--frontend-ui-engineering",
+    "core/skills/addyosmani-engineering--git-workflow-and-versioning",
+    "core/skills/addyosmani-engineering--idea-refine",
+    "core/skills/addyosmani-engineering--incremental-implementation",
+    "core/skills/addyosmani-engineering--interview-me",
+    "core/skills/addyosmani-engineering--observability-and-instrumentation",
+    "core/skills/addyosmani-engineering--performance-optimization",
+    "core/skills/addyosmani-engineering--planning-and-task-breakdown",
+    "core/skills/addyosmani-engineering--security-and-hardening",
+    "core/skills/addyosmani-engineering--shipping-and-launch",
+    "core/skills/addyosmani-engineering--source-driven-development",
+    "core/skills/addyosmani-engineering--spec-driven-development",
+    "core/skills/addyosmani-engineering--test-driven-development",
+    "core/skills/addyosmani-engineering--using-agent-skills"
+  ],
+  "admisLe": "2026-11-03T10:35:12.616Z",
+  "decideLe": "2026-11-03T10:35:12.616Z",
+  "raison": "cœur de métier, markdown ou npx, licence claire (choix d'Hugo du 2026-11-03)"
 }

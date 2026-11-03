@@ -14,5 +14,7 @@
     "context": "777genius/agent notifications Send desktop attention and progress alerts during agent tasks"
   },
   "collecteLe": "2026-10-29T11:20:18.808Z",
-  "statut": "nouveau"
+  "statut": "rejeté",
+  "decideLe": "2026-11-03T10:32:48.191Z",
+  "raison": "installeur bash et binaire Go, pour des notifications de bureau"
 }

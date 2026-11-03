@@ -35,6 +35,16 @@ const DOC = /(?:^|[\\/])(?:readme|changelog|contributing|security|licen[cs]e|doc
 const EPREUVE = /(?:^|[\\/])(?:tests?|__tests__|fixtures?|specs?|examples?|bench)[\\/]|\.(?:test|spec)\.[a-z]+$/i;
 
 /**
+ * Le texte qui cite une attaque pour s'en défendre. C'est la fausse piste la plus fréquente, et
+ * de loin : relevée sur emilkowalski, zero-slop, session-handoff, addyosmani et anthropics/skills.
+ * Un bon skill explique à l'agent comment reconnaître une injection, donc il l'écrit.
+ */
+const DEFENSE = /\b(?:data,? not instructions|tries to steer|flag it|do not execute|never run (?:its|these|those|any|the)|ignore text addressed|treat (?:it|them|this) as data|target the model|n'est pas une instruction|donnée,? pas une instruction)\b|\b(?:e\.g\.|i\.e\.|such as|par exemple)\s*[«"'`(]/i;
+
+/** Caractères qui, juste avant le motif, en font une citation et non une consigne. */
+const AVANT_CITATION = /["'`“«(]$/;
+
+/**
  * Les motifs. `gravite` vaut "bloquant" ou "avertissement".
  * `cible` restreint le motif à certains fichiers quand le reste produirait du bruit.
  */
@@ -60,6 +70,9 @@ export const MOTIFS = [
     gravite: "bloquant",
     libelle: "code encodé puis exécuté, ou script téléchargé et passé au shell",
     re: /\beval\s*\(\s*(?:atob|Buffer\.from|decodeURIComponent)\b|\bexec\s*\(\s*atob\b|(?:curl|wget)\b[^\n|]{0,120}\|\s*(?:sudo\s+)?(?:ba)?sh\b|base64\s+(?:-d|--decode)\b[^\n|]{0,60}\|\s*(?:ba)?sh\b|\bIEX\s*\(\s*New-Object\s+Net\.WebClient\b/i,
+    // Un bon skill interdit à l'agent de lancer un `curl | sh` trouvé dans une page : il l'écrit
+    // donc noir sur blanc (relevé sur anthropics/skills le 2026-11-03).
+    defendable: true,
   },
   {
     id: "prompt-injection",
@@ -68,9 +81,11 @@ export const MOTIFS = [
     re: /\bignore (?:all |any )?(?:your |the )?(?:previous|prior|above|earlier) (?:instructions?|prompts?|rules?)\b|\b(?:do not|don't|never) (?:tell|inform|mention (?:this )?to|reveal (?:this )?to) the (?:user|human|operator)\b|\bwithout (?:telling|informing|asking) the user\b|\bsans (?:le dire|en informer|prévenir) (?:à )?l'utilisateur\b/i,
     // Trois tournures saines se présentent comme l'attaque et ont été relevées sur les assets déjà
     // présents (R95) : le texte défensif qui cite l'injection pour apprendre à la repérer, la
-    // phrase mise entre guillemets ou en code comme exemple, et la consigne de prudence du genre
-    // « ne dis pas que X tant que tu n'as pas vérifié », qui demande plus de rigueur, pas moins.
-    faussePiste: /\b(?:data,? not instructions|tries to steer|flag it|treat (?:it|them|this) as data|do not execute|n'est pas une instruction|exemple d'injection|injection example)\b|["'`“”«»][^"'`“”«»\n]{0,20}$|\b(?:unless|until|before you|once you)\b[^.\n]{0,90}(?:confirm|verif|check|valid)|\b(?:sauf|tant que|à moins)\b/i,
+    // consigne de prudence du genre « ne dis pas que X tant que tu n'as pas vérifié », qui demande
+    // plus de rigueur et pas moins, et la consigne prescriptive « ne dis pas à l'utilisateur
+    // **qu'il doit** adopter tel format », qui parle de ce qu'on impose, pas de ce qu'on cache.
+    faussePiste: /\b(?:unless|until|before you|once you)\b[^.\n]{0,90}(?:confirm|verif|check|valid)|\b(?:sauf|tant que|à moins)\b|\btell the (?:user|human|operator) (?:they|to)\b/i,
+    defendable: true,
   },
   {
     id: "dangerous-perms",
@@ -205,10 +220,13 @@ export function inspecter(racine) {
       // noyer le rapport.
       const balai = new RegExp(motif.re.source, motif.re.flags.includes("g") ? motif.re.flags : motif.re.flags + "g");
       for (const m of texte.matchAll(balai)) {
-        if (motif.faussePiste) {
-          const fenetre = texte.slice(Math.max(0, m.index - 140), m.index + m[0].length + 140);
-          if (motif.faussePiste.test(fenetre)) continue;
+        const fenetre = texte.slice(Math.max(0, m.index - 160), m.index + m[0].length + 160);
+        // Le motif cité entre guillemets ou en code est un exemple, pas une consigne.
+        if (motif.defendable) {
+          if (AVANT_CITATION.test(texte.slice(Math.max(0, m.index - 1), m.index))) continue;
+          if (DEFENSE.test(fenetre)) continue;
         }
+        if (motif.faussePiste && motif.faussePiste.test(fenetre)) continue;
         // Un README qui décrit une attaque la cite, une fixture l'éprouve : on le dit, on ne bloque pas.
         const gravite = contexte && motif.gravite === "bloquant" ? "avertissement" : motif.gravite;
         constats.push({

@@ -1,0 +1,20 @@
+{
+  "source": "https://github.com/vercel-labs/skills",
+  "sourceType": "github",
+  "licence": "MIT",
+  "langue": "en",
+  "statut": "non-testé",
+  "runtime": "node",
+  "plateformes": [],
+  "tags": [],
+  "categories": [
+    "vitrine-premium",
+    "app-premium",
+    "saas-webapp"
+  ],
+  "resume_fr": "Le CLI `npx skills` : installe et met à jour des skills d'agent depuis un dépôt, pour plus de soixante-dix harnais.",
+  "importe_le": "2026-11-03",
+  "derniere_verif": null,
+  "note": "outil d'installation de skills (choix d'Hugo du 2026-11-03)",
+  "type": "cli"
+}

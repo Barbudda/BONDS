@@ -875,3 +875,24 @@ tête masque un vrai constat plus bas. Les fichiers de documentation et les fixt
 rétrogradent un bloquant en signalement. Et quand une fausse piste est générale, on affine le motif ;
 une exception dans `core/garde-exceptions.json` ne sert qu'au cas vraiment particulier. C'est R95
 appliqué à la sécurité, où la tentation d'un motif large est la plus forte.
+
+**R106. Le score de la veille ignore ce qui est déjà dans la banque.** *(BONDS, 2026-11-03)*
+Premier tri d'un lot de 100 : trois des mieux notés étaient déjà importés. `mattpocock/skills`
+(310 k étoiles) a fourni seize assets en septembre, `Leonxlnx/taste-skill` sept, et
+`microsoft/playwright-cli` est en core comme CLI. Le dédoublonnage comparait l'URL du candidat à la
+source exacte des assets, alors que les sources portent un sous-chemin
+(`.../taste-skill/tree/main/skills/taste-skill`) : la comparaison échouait toujours.
+**Règle** : comparer sur le **dépôt** (`proprietaire/depot`), pas sur l'URL complète, et le faire
+avant de lire quoi que ce soit. Sur ce lot, le tri déterministe a écarté 92 candidats sans lecture
+(entrées de flux pointant sur un commit, doublons, déjà présents) : c'est ce qui rend un lot de 100
+traitable en une session.
+
+**R107. Un plafond silencieux ampute toujours ce qu'on voulait.** *(BONDS, 2026-11-03)*
+`admit.mjs` coupait à quinze sous-assets par dépôt. Sur ce lot, il laissait tomber
+`test-driven-development`, `performance-optimization` et `security-and-hardening` chez addyosmani,
+et `seo`, `typography-audit`, `ui-animation`, `ui-design` chez mblode : précisément les skills pour
+lesquels le dépôt avait été retenu. Le plafond ne trie pas, il coupe dans l'ordre du système de
+fichiers.
+**Règle** : `--max-sous-assets=N`, défaut inchangé à quinze, et l'avertissement nomme toujours ce
+qui est omis. Au passage, le localisateur reconnaît maintenant les dépôts qui posent un dossier par
+skill **à la racine**, sans `skills/` (relevé sur `tushaarmehtaa/tushar-skills`, trente-cinq skills).

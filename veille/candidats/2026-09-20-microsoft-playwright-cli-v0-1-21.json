@@ -16,5 +16,7 @@
     "entryId": "tag:github.com,2008:Repository/273562379/v0.1.21"
   },
   "collecteLe": "2026-09-20T08:08:55.899Z",
-  "statut": "nouveau"
+  "statut": "rejeté",
+  "decideLe": "2026-11-03T10:32:45.936Z",
+  "raison": "déjà dans BONDS : le CLI playwright-cli est en core"
 }

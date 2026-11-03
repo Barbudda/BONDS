@@ -14,5 +14,7 @@
     "context": "AbubakrChan/product launch motion Website URL to 60 fps launch video with music."
   },
   "collecteLe": "2026-10-29T11:20:18.808Z",
-  "statut": "nouveau"
+  "statut": "rejeté",
+  "decideLe": "2026-11-03T10:32:48.195Z",
+  "raison": "exige Playwright, ffmpeg, Node et Python ensemble"
 }

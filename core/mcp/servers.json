@@ -335,6 +335,24 @@
         ],
         "resume_fr": "Audit de sécurité des serveurs MCP et du contexte agent : instructions cachées dans les descriptions d'outils, texte Unicode invisible, collisions de noms, et détection des changements après coup par empreinte SHA-256."
       }
+    },
+    "better-design": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "better-design-mcp"
+      ],
+      "bonds": {
+        "statut": "non-testé",
+        "note": "serveur MCP de design (choix d'Hugo du 2026-11-03)",
+        "secret": [],
+        "categories": [
+          "vitrine-premium",
+          "app-premium"
+        ],
+        "resume_fr": "Serveur MCP de design : registre de composants shadcn et trente et un thèmes de marque. Demande la création d'une clé gratuite au premier lancement.",
+        "importe_le": "2026-11-03"
+      }
     }
   }
 }

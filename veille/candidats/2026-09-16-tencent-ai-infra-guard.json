@@ -14,5 +14,7 @@
     "context": "Tencent/aig agent redteam One command Agent red team security assessment skill"
   },
   "collecteLe": "2026-09-16T07:00:05.817Z",
-  "statut": "nouveau"
+  "statut": "rejeté",
+  "decideLe": "2026-11-03T10:32:45.929Z",
+  "raison": "plateforme Docker de red-teaming, sans authentification"
 }

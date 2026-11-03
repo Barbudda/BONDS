@@ -1,0 +1,34 @@
+{
+  "id": "edcb36a07b029e0c900aa659abb3cc3e65937487",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/nuttakulsv/review-katas",
+  "title": "nuttakulsv/review-katas",
+  "author": "nuttakulsv",
+  "publishedAt": "2026-11-01T06:56:55.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Code review practice: realistic PRs with planted problems. Your AI agent plays the author, pushes back, then debriefs what you caught, missed, and how your comments landed. Also works as a mini benchmark for AI reviewers.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-code-review",
+      "claude-code",
+      "code-review",
+      "katas",
+      "mentoring",
+      "practice",
+      "pull-requests",
+      "software-engineering",
+      "staff-engineer"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-11-01T06:57:00Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-01T08:00:02.686Z",
+  "statut": "nouveau"
+}

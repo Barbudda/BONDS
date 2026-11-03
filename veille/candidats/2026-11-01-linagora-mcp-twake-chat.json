@@ -1,0 +1,35 @@
+{
+  "id": "9e78bf3cf63ff0402527e1da5711e845be71a56c",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/linagora/mcp-twake-chat",
+  "title": "linagora/mcp-twake-chat",
+  "author": "linagora",
+  "publishedAt": "2026-11-01T06:48:50.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "MCP server for Twake.ai Chat (Matrix): give any AI assistant secure, end-to-end encrypted access to your Twake Chat conversations",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "chat",
+      "e2ee",
+      "linagora",
+      "matrix",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "open-source",
+      "sovereign",
+      "twake",
+      "twake-ai"
+    ],
+    "language": "TypeScript",
+    "license": "AGPL-3.0",
+    "pushed_at": "2026-11-01T07:10:05Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-01T08:00:02.686Z",
+  "statut": "nouveau"
+}

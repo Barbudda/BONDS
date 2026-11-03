@@ -1,0 +1,29 @@
+{
+  "id": "e581989608fc3881dd2466f87b0959c9caa6839f",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/lingyired/background-ui-testing",
+  "title": "lingyired/background-ui-testing",
+  "author": "lingyired",
+  "publishedAt": "2026-11-02T04:45:58.000Z",
+  "stars": 1,
+  "score": 5,
+  "description": "Agent Skill for non-disruptive UI testing: capability checks, bounded evidence, and ownership-aware cleanup.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "accessibility",
+      "agent-skills",
+      "computer-use",
+      "macos",
+      "ui-testing"
+    ],
+    "language": "Python",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-11-02T05:15:27Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-02T08:11:55.749Z",
+  "statut": "nouveau"
+}

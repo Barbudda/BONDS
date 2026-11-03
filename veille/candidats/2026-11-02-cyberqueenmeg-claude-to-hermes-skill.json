@@ -1,0 +1,34 @@
+{
+  "id": "57169f1af60fb73a21ccac13f37f2b00a073eb90",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/cyberqueenmeg/claude-to-hermes-skill",
+  "title": "cyberqueenmeg/claude-to-hermes-skill",
+  "author": "cyberqueenmeg",
+  "publishedAt": "2026-11-02T01:11:04.000Z",
+  "stars": 1,
+  "score": 5,
+  "description": "Convert Claude Code skills into Hermes skills and install them.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "claude",
+      "claude-code-skill",
+      "claude-code-skills",
+      "claude-skills",
+      "converter",
+      "hermes-agent",
+      "hermes-plugin",
+      "hermes-skill",
+      "hermes-skills",
+      "python"
+    ],
+    "language": "Python",
+    "license": null,
+    "pushed_at": "2026-11-02T01:19:01Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-02T08:11:55.749Z",
+  "statut": "nouveau"
+}

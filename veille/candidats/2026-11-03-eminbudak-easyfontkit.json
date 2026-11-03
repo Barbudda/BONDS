@@ -1,0 +1,37 @@
+{
+  "id": "00e448705a3999f421b8152d15a29c5b72c04f84",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/EminBudak/easyfontkit",
+  "title": "EminBudak/easyfontkit",
+  "author": "EminBudak",
+  "publishedAt": "2026-11-03T05:22:18.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Find the fonts a website really uses, save the font files with their licenses, and get the closest free match for the paid ones.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "chrome-devtools-protocol",
+      "claude-code",
+      "codex",
+      "cursor",
+      "design",
+      "font-license",
+      "fonts",
+      "google-fonts",
+      "skills",
+      "typography",
+      "webfonts"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-11-03T05:22:26Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-03T08:00:02.625Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "7543dd50702893eb53ff41768dace5726b7ce846",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/dmarigliano/architecture-audit-111",
+  "title": "dmarigliano/architecture-audit-111",
+  "author": "dmarigliano",
+  "publishedAt": "2026-11-02T02:29:57.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Agent Skill para Claude e Codex: auditoria read-only de aplicações SaaS contra 111 controles de arquitetura, segurança e operação (ARC-001 a ARC-111), com backlog de ações e parecer de fechamento.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "architecture-audit",
+      "claude-code",
+      "claude-skills",
+      "codex",
+      "saas-security"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-11-02T02:35:02Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-02T08:11:55.749Z",
+  "statut": "nouveau"
+}

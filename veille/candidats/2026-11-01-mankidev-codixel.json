@@ -1,0 +1,42 @@
+{
+  "id": "a5079c9544e844b191eb876a32bc0795119d5a2d",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/mankidev/codixel",
+  "title": "mankidev/codixel",
+  "author": "mankidev",
+  "publishedAt": "2026-10-31T18:31:02.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Claude Code skill for making pixel art with AI: from a reference image to an animated sprite, plus a small JavaScript pixel core with game-ready fire, smoke and beam effects.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "8bit",
+      "agent-skills",
+      "ai",
+      "ai-art",
+      "claude-code",
+      "claude-skill",
+      "dithering",
+      "game-development",
+      "game-effects",
+      "gamedev",
+      "indie-game",
+      "javascript",
+      "particle-effects",
+      "pixel-art",
+      "pixel-art-tools",
+      "retro",
+      "sprite-animation",
+      "sprites"
+    ],
+    "language": "JavaScript",
+    "license": "GPL-3.0",
+    "pushed_at": "2026-11-01T07:56:51Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-01T08:00:02.686Z",
+  "statut": "nouveau"
+}

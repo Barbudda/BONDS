@@ -1,0 +1,29 @@
+{
+  "id": "afa8bbe8e45c87829f884bb5ab53aced1247a58a",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/ruinosus/house-lights",
+  "title": "ruinosus/house-lights",
+  "author": "ruinosus",
+  "publishedAt": "2026-11-02T00:23:22.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Five Claude skills for showing an idea to people: teach it by drawing (chalk-talk), present it (back-of-napkin), rehearse an incident (dress-rehearsal), map a way of working (gates-and-handoffs) and a customer journey (service-blueprint).",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code-plugin",
+      "claude-skills",
+      "drawing",
+      "explainer"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-11-02T00:24:00Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-02T08:11:55.749Z",
+  "statut": "nouveau"
+}

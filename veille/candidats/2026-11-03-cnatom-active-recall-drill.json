@@ -1,0 +1,29 @@
+{
+  "id": "9e98e999f16819553822dcf250bb44f59ed542dc",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/cnatom/active-recall-drill",
+  "title": "cnatom/active-recall-drill",
+  "author": "cnatom",
+  "publishedAt": "2026-11-03T02:31:15.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Offline spaced-repetition drill with predict-then-reveal, shipped as an agent skill and a plain CLI.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "cli",
+      "learning",
+      "python",
+      "spaced-repetition"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-03T07:34:12Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-03T08:00:02.625Z",
+  "statut": "nouveau"
+}

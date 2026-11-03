@@ -1,0 +1,31 @@
+{
+  "id": "0f25a2999b10c6e4d569e175c63387eef277a44e",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/jhwanchoi/ai-k8s-make-believe",
+  "title": "jhwanchoi/ai-k8s-make-believe",
+  "author": "jhwanchoi",
+  "publishedAt": "2026-11-02T07:50:24.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "클러스터 없이 진짜인 척 돌아가는 CKA 연습용 비공식 시뮬레이터",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "certification",
+      "cka",
+      "claude-code",
+      "claude-plugin",
+      "k8s",
+      "kubernetes",
+      "simulator"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-02T08:09:20Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-02T08:11:55.749Z",
+  "statut": "nouveau"
+}

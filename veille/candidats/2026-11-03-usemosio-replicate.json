@@ -1,0 +1,29 @@
+{
+  "id": "941f15375d302a11df495dfbfb59b69781e3ece7",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/usemosio/replicate",
+  "title": "usemosio/replicate",
+  "author": "usemosio",
+  "publishedAt": "2026-11-03T07:02:51.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent skills + CLI to replicate any video or its style, and turn it into a STYLE.md or a reusable skill",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "hyperframes",
+      "motion-graphics",
+      "video"
+    ],
+    "language": "Python",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-11-03T07:40:12Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-03T08:00:02.625Z",
+  "statut": "nouveau"
+}

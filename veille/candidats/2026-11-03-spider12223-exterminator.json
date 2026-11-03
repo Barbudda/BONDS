@@ -1,0 +1,29 @@
+{
+  "id": "e8aca8aa5ab5565521a3c257a663e63bb3bff5b4",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/spider12223/exterminator",
+  "title": "spider12223/exterminator",
+  "author": "spider12223",
+  "publishedAt": "2026-11-03T07:43:21.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Claude skill that fixes bugs at the root cause, then hunts down every sibling of the same bug. Includes an eval lab.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "claude-skills",
+      "debugging",
+      "llm-evals"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-03T07:45:20Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-03T08:00:02.625Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "c0f8ff567012146db141503b8d9b54d89c30a248",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/smjae96/api-change-spec",
+  "title": "smjae96/api-change-spec",
+  "author": "smjae96",
+  "publishedAt": "2026-11-01T07:23:34.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "백엔드 API 변경점을 프론트엔드 개발자에게 전달할 명세 문서로 정리해 주는 Claude 스킬",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "claude",
+      "claude-code",
+      "claude-skills"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-11-01T07:56:19Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-01T08:00:02.686Z",
+  "statut": "nouveau"
+}

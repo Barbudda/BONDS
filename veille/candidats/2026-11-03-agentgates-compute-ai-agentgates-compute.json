@@ -1,0 +1,26 @@
+{
+  "id": "2b3d289d619990b39e83ebccede206c520de5ba7",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/agentgates-ai/agentgates",
+  "title": "Agentgates Compute (ai.agentgates/compute)",
+  "author": "ai.agentgates",
+  "publishedAt": "2026-11-03T05:11:05.753Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Confidential VMs (Intel TDX) by the hour, paid in USDC over x402: live plans, prices, how to buy.",
+  "raw": {
+    "name": "ai.agentgates/compute",
+    "version": "1.0.2",
+    "repository": "https://github.com/agentgates-ai/agentgates",
+    "websiteUrl": "https://agentgates.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-11-03T05:11:05.753727Z"
+  },
+  "collecteLe": "2026-11-03T08:00:02.625Z",
+  "statut": "nouveau"
+}

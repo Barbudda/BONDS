@@ -1,0 +1,30 @@
+{
+  "id": "8540bfcf032a8a7a0711bda6578caac55c382763",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/RiyasaatAhmed/generate-custom-resume",
+  "title": "RiyasaatAhmed/generate-custom-resume",
+  "author": "RiyasaatAhmed",
+  "publishedAt": "2026-11-01T07:59:21.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent skill that tailors a truthful resume, cover letter, and outreach to a job post. Works in Claude Code, Cursor, Antigravity, Codex, and more.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code-plugin",
+      "cover-letter",
+      "cursor-plugin",
+      "job-search",
+      "resume"
+    ],
+    "language": "Python",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-11-01T07:59:29Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-01T08:00:02.686Z",
+  "statut": "nouveau"
+}

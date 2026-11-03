@@ -1,0 +1,30 @@
+{
+  "id": "a697baa9f8af8c8bfcd70f8c378b099c9058e942",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/xg75693/zcode-plugins",
+  "title": "xg75693/zcode-plugins",
+  "author": "xg75693",
+  "publishedAt": "2026-11-02T03:16:24.000Z",
+  "stars": 1,
+  "score": 4,
+  "description": "ZCode 插件集：从 git 提交记录自动生成结构化中文周报/日报 | ZCode plugin: generate Chinese weekly/daily work reports from git commits",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "chinese",
+      "claude-code",
+      "codex",
+      "weekly-report",
+      "zcode"
+    ],
+    "language": "Shell",
+    "license": "MIT",
+    "pushed_at": "2026-11-02T06:29:50Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-02T08:11:55.749Z",
+  "statut": "nouveau"
+}

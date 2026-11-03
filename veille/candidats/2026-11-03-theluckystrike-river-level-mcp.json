@@ -1,0 +1,38 @@
+{
+  "id": "8ab5db3b2c44480702f20c74036d8065236d39dc",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/theluckystrike/river-level-mcp",
+  "title": "theluckystrike/river-level-mcp",
+  "author": "theluckystrike",
+  "publishedAt": "2026-11-03T07:45:08.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "MCP server: live US river levels, streamflow and flood forecasts from USGS stream gauges and NWS (no API key)",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-tools",
+      "claude",
+      "flood-forecast",
+      "hydrology",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "nws",
+      "river-level",
+      "river-levels",
+      "stream-gauge",
+      "streamflow",
+      "usgs",
+      "water-data"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-11-03T07:45:15Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-03T08:00:02.625Z",
+  "statut": "nouveau"
+}

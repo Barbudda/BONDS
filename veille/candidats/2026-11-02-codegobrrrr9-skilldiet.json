@@ -1,0 +1,32 @@
+{
+  "id": "c18b1acceb91e8cbdc4a2d2121d8ede9060046a8",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/codegobrrrr9/skilldiet",
+  "title": "codegobrrrr9/skilldiet",
+  "author": "codegobrrrr9",
+  "publishedAt": "2026-11-02T00:42:11.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "What your agent skills cost you every session, which ones overlap, and which never fire. Measures the skill listing in tokens, reads your logs, parks unused skills reversibly.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "claude-skills",
+      "codex",
+      "context-window",
+      "cursor",
+      "skills",
+      "tokens"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-11-02T01:02:43Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-02T08:11:55.749Z",
+  "statut": "nouveau"
+}

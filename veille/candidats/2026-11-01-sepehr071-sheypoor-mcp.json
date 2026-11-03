@@ -1,0 +1,37 @@
+{
+  "id": "7cb774e2441a46afd3c19a1c4b2182f16c80d09d",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/sepehr071/sheypoor-mcp",
+  "title": "sepehr071/sheypoor-mcp",
+  "author": "sepehr071",
+  "publishedAt": "2026-11-01T07:01:06.000Z",
+  "stars": 0,
+  "score": 0,
+  "description": "Unofficial read-only MCP server for Sheypoor (sheypoor.com), Iran's classifieds: search ads, ad details, price summaries for cars, real estate and goods. No API key. For Claude, Cursor, Copilot.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "classifieds",
+      "claude",
+      "iran",
+      "marketplace",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "persian",
+      "price-comparison",
+      "real-estate",
+      "sheypoor",
+      "sheypoor-com",
+      "used-cars"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-01T07:10:43Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-01T08:00:02.686Z",
+  "statut": "nouveau"
+}

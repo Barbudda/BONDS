@@ -1,0 +1,29 @@
+{
+  "id": "72f475b2c01528b55f358de7b7798c983f325b03",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/m4bwav/marketwright",
+  "title": "m4bwav/marketwright",
+  "author": "m4bwav",
+  "publishedAt": "2026-11-03T02:25:29.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Honest marketing for indie games: launch plans, Steam store page reviews, trailer cut lists and where to post, with sourced numbers and an ethics check. Claude Code plugin.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code-plugin",
+      "game-marketing",
+      "indie-games",
+      "steam"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-03T05:30:16Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-03T08:00:02.625Z",
+  "statut": "nouveau"
+}

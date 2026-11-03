@@ -1,0 +1,38 @@
+{
+  "id": "ff9b9a1095be7085463c2289bdf932a1cb91e685",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/sepehr071/gamefa-mcp",
+  "title": "sepehr071/gamefa-mcp",
+  "author": "sepehr071",
+  "publishedAt": "2026-11-01T07:00:08.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Unofficial read-only MCP server for Gamefa (gamefa.com), the Persian game and film site: news, reviews with scores, game and film profiles, upcoming releases. No API key. For Claude, Cursor, Copilot.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "cinema",
+      "claude",
+      "farsi",
+      "game-news",
+      "game-reviews",
+      "gamefa",
+      "gamefa-com",
+      "iran",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "persian",
+      "release-calendar",
+      "video-games"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-01T07:07:32Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-01T08:00:02.686Z",
+  "statut": "nouveau"
+}

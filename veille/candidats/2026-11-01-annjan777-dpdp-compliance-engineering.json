@@ -1,0 +1,43 @@
+{
+  "id": "969044a223ae5eb594118838c0f251fe221dc0b4",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/annjan777/dpdp-compliance-engineering",
+  "title": "annjan777/dpdp-compliance-engineering",
+  "author": "annjan777",
+  "publishedAt": "2026-10-30T20:00:48.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent skill for India's DPDP Act: AI coding agents assess applicability, find privacy gaps, implement fixes and prove them with tests. Benchmarked.",
+  "raw": {
+    "topic": "claude-code-skills",
+    "topics": [
+      "agent-evaluation",
+      "agent-skills",
+      "ai-agents",
+      "benchmark",
+      "claude-code",
+      "claude-code-skills",
+      "claude-skills",
+      "compliance-as-code",
+      "compliance-automation",
+      "data-protection",
+      "dpdp",
+      "dpdp-act",
+      "dpdpa",
+      "india",
+      "llm-evaluation",
+      "privacy-by-design",
+      "privacy-engineering",
+      "python",
+      "security"
+    ],
+    "language": "Python",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-10-31T16:28:26Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-01T08:00:02.686Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "c9ab7706a002ddd5757104f0653189f8660f4298",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/tamkimd/anti-rea",
+  "title": "tamkimd/anti-rea",
+  "author": "tamkimd",
+  "publishedAt": "2026-11-03T06:38:24.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Evidence-driven Python toolkit for application hardening against AI reverse engineering, with BLA defenses, REA-based assessment, CLI, MCP server, and portable Agent Skill.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-security",
+      "anti-rea",
+      "anti-reverse-engineering",
+      "application-hardening",
+      "blind-llm-agents",
+      "llm-security",
+      "mcp",
+      "obfuscation",
+      "python",
+      "reverse-engineering",
+      "software-protection"
+    ],
+    "language": "Python",
+    "license": null,
+    "pushed_at": "2026-11-03T06:38:33Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-03T08:00:02.625Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "b6397c6f11e2e8dea99107e248f22af90868abfb",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/grejojoby/kaizen-dev",
+  "title": "grejojoby/kaizen-dev",
+  "author": "grejojoby",
+  "publishedAt": "2026-11-03T06:16:49.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "A portable coding-agent skill: inspect first, make the smallest complete change, verify it, and report evidence.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "coding-agents",
+      "developer-tools",
+      "kaizen",
+      "software-engineering"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-03T06:29:38Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-03T08:00:02.625Z",
+  "statut": "nouveau"
+}

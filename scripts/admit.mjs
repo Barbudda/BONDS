@@ -30,6 +30,11 @@
 //   --dry-run            n'écrit rien dans BONDS (ni core/, ni annexe/, ni veille/) ; les clones dans le
 //                        dossier temporaire sont tout de même faits pour prévisualiser ce qui serait copié
 //   --tmp=<dossier>      dossier des clones (défaut : BONDS_ADMIT_TMP, sinon <tmp système>/bonds-admit)
+//   --ignorer-garde      passe outre le garde-barrière (motifs bloquants signalés, asset copié quand même)
+//
+// Garde-barrière : avant toute copie, l'asset cloné est contrôlé par scripts/lib/garde.mjs
+// (injection de prompt, exfiltration, obfuscation, secrets, binaires, hooks d'installation).
+// Un motif bloquant refuse la copie et l'explique. Rien n'est exécuté pendant le contrôle.
 //
 // Termine par un tableau (admis core / admis annexe / rejetés / plus-tard / erreurs). Code 1 s'il y a
 // au moins une erreur. Ensuite : `npm run manifest` puis `npm run doctor`.
@@ -45,6 +50,7 @@ import {
 } from "./lib/fs.mjs";
 import { CATEGORIES, RUNTIMES, defaultMeta } from "./lib/manifest.mjs";
 import { log, parseArgs } from "./lib/log.mjs";
+import { inspecter, formater, chargerExceptions, appliquerExceptions } from "./lib/garde.mjs";
 import { ANNEXE_DESIGN_MD, ANNEXE_MCP } from "./build-manifest.mjs";
 
 const DECISIONS = ["rejeter", "plus-tard", "admettre-core", "admettre-annexe"];
@@ -291,11 +297,13 @@ const COMMENT_ANNEXE = "Catalogue MCP annexe : consultable, jamais injecté par 
 // ---------------------------------------------------------------------------------------------
 
 class Contexte {
-  constructor({ dryRun, force, onlyTier, tmp }) {
+  constructor({ dryRun, force, onlyTier, tmp, ignorerGarde = false }) {
     this.dryRun = dryRun;
     this.force = force;
     this.onlyTier = onlyTier;
     this.tmp = tmp;
+    this.ignorerGarde = ignorerGarde;
+    this.exceptions = chargerExceptions(join(P.core, "garde-exceptions.json"));
     this.rejets = readJson(P.veilleRejets, { ids: [], urls: [] });
     this.rejets.ids = Array.isArray(this.rejets.ids) ? this.rejets.ids : [];
     this.rejets.urls = Array.isArray(this.rejets.urls) ? this.rejets.urls : [];
@@ -416,6 +424,18 @@ function admettreDepot(d, ctx, { tier, cand, notes, avert }) {
     const dest = destinationPour(a.type, tier, a.name);
     const existe = a.type === "skill" ? isDir(dest) : isFile(dest);
     if (existe && !ctx.force) { erreurs.push(`${rel(dest)} existe déjà (--force pour écraser)`); continue; }
+    // Garde-barriere : on ne copie pas dans BONDS un asset qui porte un motif bloquant. Le
+    // controle lit les fichiers du clone, il n'en execute aucun. Voir scripts/lib/garde.mjs.
+    const garde = appliquerExceptions(inspecter(a.src), `${tier}/skills/${a.name}`, ctx.exceptions ?? []);
+    for (const c of garde.constats.filter((x) => x.gravite !== "bloquant")) {
+      avert(`${a.name} : [${c.id}] ${c.fichier}${c.ligne ? ":" + c.ligne : ""} — ${c.libelle}`);
+    }
+    if (garde.bloquants && !ctx.ignorerGarde) {
+      const detail = formater(garde.constats.filter((x) => x.gravite === "bloquant")).join(" ; ");
+      erreurs.push(`${a.name} : refuse par le garde-barriere — ${detail}`);
+      continue;
+    }
+    if (garde.bloquants) avert(`${a.name} : ${garde.bloquants} motif(s) bloquant(s) passes outre (--ignorer-garde)`);
     const mainFile = a.type === "skill" ? join(a.src, "SKILL.md") : a.src;
     const meta = sidecarPour(d, { root: cloneDir, src: a.src, mainFile, repo: { source, sourceType: repo.sourceType }, avert });
     if (a.type !== "skill") delete meta.type;
@@ -648,7 +668,7 @@ function main() {
   }
 
   const tmp = resolve(texte(args.tmp) || process.env.BONDS_ADMIT_TMP || join(tmpdir(), "bonds-admit"));
-  const ctx = new Contexte({ dryRun: Boolean(args["dry-run"]), force: Boolean(args.force), onlyTier: args["only-tier"] ?? null, tmp });
+  const ctx = new Contexte({ dryRun: Boolean(args["dry-run"]), force: Boolean(args.force), onlyTier: args["only-tier"] ?? null, tmp, ignorerGarde: Boolean(args["ignorer-garde"]) });
   log.info(`${decisions.length} décision(s) · racine ${toPosix(P.root)} · clones dans ${toPosix(tmp)}${ctx.dryRun ? " · DRY-RUN" : ""}${ctx.force ? " · FORCE" : ""}`);
 
   const rows = [];

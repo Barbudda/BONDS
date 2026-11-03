@@ -1,0 +1,29 @@
+{
+  "id": "0ea25c4e120debd86d208f3090f5936ad5fd6b32",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/bj0322/study-with-ai",
+  "title": "bj0322/study-with-ai",
+  "author": "bj0322",
+  "publishedAt": "2026-11-03T05:09:30.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Claude Code plugins for studying: turn lecture slides, PDFs and notes into complete page-by-page explanations, podcast scripts and MP3 audio (OpenAI TTS).",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "claude-code",
+      "claude-skills",
+      "podcast",
+      "study",
+      "text-to-speech"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-03T06:03:13Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-03T08:00:02.625Z",
+  "statut": "nouveau"
+}

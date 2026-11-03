@@ -1,0 +1,32 @@
+{
+  "id": "a45d67a09d69ca9875033120f1c11af90029c2b0",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/D0NO1/repo-archaeologist",
+  "title": "D0NO1/repo-archaeologist",
+  "author": "D0NO1",
+  "publishedAt": "2026-11-01T05:48:32.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Excavate legacy codebases into an interactive dig report - change hotspots, dependency graph, domain glossary from comments, refactoring risk map. Zero dependencies, one Python script.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "code-analysis",
+      "developer-tools",
+      "git",
+      "legacy-code",
+      "onboarding",
+      "refactoring",
+      "static-analysis"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-01T05:49:49Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-01T08:00:02.686Z",
+  "statut": "nouveau"
+}

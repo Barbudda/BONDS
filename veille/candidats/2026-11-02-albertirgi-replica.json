@@ -1,0 +1,34 @@
+{
+  "id": "04426e77cb376de828ed82d945b949e4edadeddb",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/albertirgi/replica",
+  "title": "albertirgi/replica",
+  "author": "albertirgi",
+  "publishedAt": "2026-11-02T06:38:19.000Z",
+  "stars": 4,
+  "score": 5,
+  "description": "Rebuild any UI from a reference and prove it with a score. An Agent Skill for Claude Code and other coding agents: captures a site, screenshot or screen recording, then scores the clone on layout, style, pixels and motion until it passes.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "coding-agents",
+      "design-to-code",
+      "frontend",
+      "pixel-perfect",
+      "playwright",
+      "ui-cloning",
+      "visual-regression",
+      "web-animation"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-11-02T06:51:29Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-02T08:11:55.749Z",
+  "statut": "nouveau"
+}

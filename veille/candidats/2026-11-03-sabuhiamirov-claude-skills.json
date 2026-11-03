@@ -1,0 +1,38 @@
+{
+  "id": "95ea82c71691a085593eb2d223f6e50dea87c327",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/sabuhiamirov/claude-skills",
+  "title": "sabuhiamirov/claude-skills",
+  "author": "sabuhiamirov",
+  "publishedAt": "2026-11-03T06:02:58.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Claude Code skills for mobile developers: generate iOS and Android app icons (AppIcon.appiconset, adaptive icons) and sign Android APKs with any keystore.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "adaptive-icon",
+      "android",
+      "apk",
+      "apk-signing",
+      "apksigner",
+      "app-icon",
+      "app-icon-generator",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-skill",
+      "claude-skills",
+      "flutter",
+      "ios",
+      "react-native"
+    ],
+    "language": "HTML",
+    "license": "MIT",
+    "pushed_at": "2026-11-03T06:45:51Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-03T08:00:02.625Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "16774fb77654e4595a761bc009d2641b885a0342",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/ragsbit/scribe",
+  "title": "ragsbit/scribe",
+  "author": "ragsbit",
+  "publishedAt": "2026-11-01T03:05:21.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Claude Code plugin: every 10 turns Claude stops, asks what it learned, and writes it where the next session will find it.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "agent-memory",
+      "ai-agents",
+      "claude-code",
+      "claude-code-plugin",
+      "knowledge-management"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-01T07:38:40Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-01T08:00:02.686Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "2f7f101c6932826a98b50e9fd0af32c105d9db09",
+  "source": "npm",
+  "kind": "skill",
+  "url": "https://www.npmjs.com/package/viasocket-apps",
+  "title": "viasocket-apps",
+  "author": "viasocketdevelopers",
+  "publishedAt": "2026-11-02T13:34:29.893Z",
+  "stars": 0,
+  "score": 4,
+  "description": "viaSocket for your product and your coding agent: let your users connect any of 2,300+ apps, run actions and react to events; an AI assistant on any model with your endpoints as tools; AI memory per user; login, teams and organisations; automations per us",
+  "raw": {
+    "version": "0.17.1",
+    "repository": "https://github.com/Walkover-Web-Solution/viasocket-apps",
+    "homepage": "https://github.com/Walkover-Web-Solution/viasocket-apps#readme",
+    "license": "MIT",
+    "keywords": [
+      "viasocket",
+      "integrations",
+      "automation",
+      "ai-agent",
+      "ai-memory",
+      "login",
+      "oauth",
+      "api",
+      "webhooks",
+      "slack",
+      "github",
+      "google-sheets",
+      "agent-skill",
+      "langchain",
+      "vercel-ai-sdk"
+    ],
+    "downloadsWeekly": 1083,
+    "keyword": "agent-skill"
+  },
+  "collecteLe": "2026-11-03T08:00:02.625Z",
+  "statut": "nouveau"
+}

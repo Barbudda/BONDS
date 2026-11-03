@@ -1,0 +1,34 @@
+{
+  "id": "fcc0bf9b7bca2ee7920e7c1c230d9cad20ed08ff",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/GDriem/dotnet-eol-guard",
+  "title": "GDriem/dotnet-eol-guard",
+  "author": "GDriem",
+  "publishedAt": "2026-11-01T05:34:55.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Find and fix end-of-life .NET runtimes, unpatched runtime CVEs and vulnerable NuGet packages. Scanner + AI agent playbook (Claude Code, Codex, Copilot, Cursor).",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "csharp",
+      "cve",
+      "dotnet",
+      "dotnet10",
+      "eol",
+      "github-actions",
+      "nuget",
+      "security"
+    ],
+    "language": "C#",
+    "license": "MIT",
+    "pushed_at": "2026-11-01T05:44:26Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-01T08:00:02.686Z",
+  "statut": "nouveau"
+}

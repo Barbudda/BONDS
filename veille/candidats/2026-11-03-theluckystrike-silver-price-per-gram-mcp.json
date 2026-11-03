@@ -1,0 +1,37 @@
+{
+  "id": "4ed8cf1c764ac7568bf680bd2ab2d78725cdb1ca",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/theluckystrike/silver-price-per-gram-mcp",
+  "title": "theluckystrike/silver-price-per-gram-mcp",
+  "author": "theluckystrike",
+  "publishedAt": "2026-11-03T07:36:49.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "MCP server: live silver price per gram by fineness, sterling and junk silver coin melt value, gold silver ratio",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-tools",
+      "bullion",
+      "claude",
+      "gold-silver-ratio",
+      "junk-silver",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "precious-metals",
+      "silver",
+      "silver-price",
+      "silver-price-per-gram",
+      "sterling-silver"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-11-03T07:36:57Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-03T08:00:02.625Z",
+  "statut": "nouveau"
+}

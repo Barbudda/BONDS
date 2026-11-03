@@ -1,0 +1,36 @@
+{
+  "id": "9369ac3bcb5f22c87977c1bf680991b555055bf3",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/alphaparkinc/genpark-personal-agent-pulmonary-dynamic-flow-volume-loop-meff-skill",
+  "title": "alphaparkinc/genpark-personal-agent-pulmonary-dynamic-flow-volume-loop-meff-skill",
+  "author": "alphaparkinc",
+  "publishedAt": "2026-11-03T05:14:29.000Z",
+  "stars": 7,
+  "score": 5,
+  "description": "Deterministic personal agent skill for calculating Spirometry Maximum Mid-Expiratory Flow (FEF25-75/MMEF) and FEF50/FIF50 ratio.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agent",
+      "genpark",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "openclaw",
+      "personal-agent",
+      "production-ready",
+      "productivity",
+      "python",
+      "wellness",
+      "zero-dependency"
+    ],
+    "language": "Python",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-11-03T05:15:00Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-03T08:00:02.625Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "56c395a602164b4497410145f7091b615b8f2603",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/0x1q2s/sp1cyreverse",
+  "title": "0x1q2s/sp1cyreverse",
+  "author": "0x1q2s",
+  "publishedAt": "2026-11-02T04:47:39.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent skill for reconstructing Java classes from JVM memory dumps - HotSpot metaspace, bytecode de-quickening, lazy body decryption, native lifting, and Minecraft client recovery. Built for Claude Code, Codex and OpenCode.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "bytecode",
+      "claude-code",
+      "codex",
+      "fabric",
+      "hotspot",
+      "java",
+      "jvm",
+      "metaspace",
+      "minecraft",
+      "minidump",
+      "reverse-engineering",
+      "security-research"
+    ],
+    "language": "PowerShell",
+    "license": "MIT",
+    "pushed_at": "2026-11-02T04:47:46Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-02T08:11:55.749Z",
+  "statut": "nouveau"
+}

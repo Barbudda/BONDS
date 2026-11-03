@@ -1,0 +1,28 @@
+{
+  "id": "15caaddd74d781308b46283d14a8bd4b028a15b2",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/YadavSanjay/ClaudeConfig-Public",
+  "title": "YadavSanjay/ClaudeConfig-Public",
+  "author": "YadavSanjay",
+  "publishedAt": "2026-11-01T03:01:09.000Z",
+  "stars": 1,
+  "score": 4,
+  "description": "Claude Code setup for solo engineering: evidence-backed review, locked test-first development, cost tracking and read-only GitHub access for agents",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "claude-plugin",
+      "cost-estimation",
+      "review-tools",
+      "tdd-python"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-01T03:01:47Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-01T08:00:02.686Z",
+  "statut": "nouveau"
+}

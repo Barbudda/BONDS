@@ -1,0 +1,36 @@
+{
+  "id": "e51e3cd86c41d7ed1eb8d1d5052f5b4425d86fe1",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Sakura025/dsh-skill-picker",
+  "title": "Sakura025/dsh-skill-picker",
+  "author": "Sakura025",
+  "publishedAt": "2026-11-02T05:27:24.000Z",
+  "stars": 1,
+  "score": 5,
+  "description": "Skill picker and in-app installer for the DeepSeek Harness composer: browse by lifecycle phase, search in Chinese or English, insert as /name, install from repo, URL, pasted text, or the skills.sh registry.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agent",
+      "composer",
+      "deepseek",
+      "deepseek-harness",
+      "dsh-plugin",
+      "i18n",
+      "javascript",
+      "llm-tools",
+      "skill-installer",
+      "skill-picker",
+      "zh-cn"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-11-02T05:33:30Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-02T08:11:55.749Z",
+  "statut": "nouveau"
+}

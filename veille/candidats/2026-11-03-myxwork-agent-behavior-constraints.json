@@ -1,0 +1,30 @@
+{
+  "id": "41782d6c77d56601d58747b2869bdac8e28d0157",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/myxwork/agent-behavior-constraints",
+  "title": "myxwork/agent-behavior-constraints",
+  "author": "myxwork",
+  "publishedAt": "2026-11-03T07:42:00.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "A behavior constraint layer for AI agent teams: keeps execution inside the requested scope, and refuses to trade scope for cost.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent",
+      "ai-agents",
+      "claude-skills",
+      "governance",
+      "llm",
+      "prompt-engineering"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-11-03T07:55:11Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-03T08:00:02.625Z",
+  "statut": "nouveau"
+}

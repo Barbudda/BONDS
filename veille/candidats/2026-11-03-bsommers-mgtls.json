@@ -1,0 +1,41 @@
+{
+  "id": "a2c06b5f4257e9c2236c5fbe41153bcabdce832e",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/bsommers/mgtls",
+  "title": "bsommers/mgtls",
+  "author": "bsommers",
+  "publishedAt": "2026-11-03T04:34:48.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Zero-CGO Go 1.26 CLI & MCP Server for X.509 PKI, Mutual TLS (mTLS), OpenSSH User/Host CAs, Free Public ACME v2, and 7 target platform scaffolds (FastAPI, Spring Boot, MCP, NGINX, Vite, Proxmox VE, OpenSSH)",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "acme",
+      "certificate-authority",
+      "fastapi",
+      "golang",
+      "letsencrypt",
+      "mcp",
+      "mcp-server",
+      "mtls",
+      "nginx",
+      "openssh",
+      "pki",
+      "proxmox",
+      "security",
+      "springboot",
+      "ssh-ca",
+      "tls",
+      "vite"
+    ],
+    "language": "Go",
+    "license": "MIT",
+    "pushed_at": "2026-11-03T05:35:10Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-03T08:00:02.625Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "baf6d40603a15c2814eed467248211c0f4285d83",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://aigamedev.ai/agents",
+  "title": "aigamedev.ai (ai.aigamedev/aigamedev)",
+  "author": "ai.aigamedev",
+  "publishedAt": "2026-11-02T18:09:46.714Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Game-design skills for AI agents: describe a problem, get the right skill. Plus free sound effects.",
+  "raw": {
+    "name": "ai.aigamedev/aigamedev",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://aigamedev.ai/agents/",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-11-02T18:09:46.714971Z"
+  },
+  "collecteLe": "2026-11-03T08:00:02.625Z",
+  "statut": "nouveau"
+}

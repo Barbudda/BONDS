@@ -1,0 +1,32 @@
+{
+  "id": "e5357f90629c7d355cd84bd395d3ac096a9096d2",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/Wolfe-Jam/rust-mcp-preflight",
+  "title": "Wolfe-Jam/rust-mcp-preflight",
+  "author": "Wolfe-Jam",
+  "publishedAt": "2026-11-01T07:00:03.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Check an MCP Registry listing before you publish: the README mcp-name line on crates.io, server.json cargo rules, and the server name.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "crates-io",
+      "developer-tools",
+      "mcp",
+      "mcp-registry",
+      "mcp-server",
+      "model-context-protocol",
+      "rmcp",
+      "rust"
+    ],
+    "language": "Rust",
+    "license": "MIT",
+    "pushed_at": "2026-11-01T07:08:52Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-01T08:00:02.686Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "a86a41ae89aaf85289027185cc1422fdab134b2f",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/AnwarAndargie/productwright",
+  "title": "AnwarAndargie/productwright",
+  "author": "AnwarAndargie",
+  "publishedAt": "2026-11-02T06:20:58.000Z",
+  "stars": 3,
+  "score": 5,
+  "description": "Agent skills that take a product from idea to launch: spec, plan, test-first milestones, parallel agents, independent review, release, and operations. Works on any stack, agent, OS, and product.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "agents",
+      "claude-code",
+      "code-review",
+      "codex",
+      "coding-agents",
+      "cursor",
+      "devops",
+      "git-worktree",
+      "parallel-agents",
+      "spec-driven-development",
+      "tdd"
+    ],
+    "language": "Shell",
+    "license": "MIT",
+    "pushed_at": "2026-11-02T06:33:19Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-02T08:11:55.749Z",
+  "statut": "nouveau"
+}

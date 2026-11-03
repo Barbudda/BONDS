@@ -1,0 +1,39 @@
+{
+  "id": "191ffca71d5410ed5f99506a0bc55b3f5bc7c701",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/D0NO1/skill-eval",
+  "title": "D0NO1/skill-eval",
+  "author": "D0NO1",
+  "publishedAt": "2026-11-01T05:32:08.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Regression test harness for agent skills: tasks + graders + baseline gates.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent",
+      "agent-skills",
+      "agents",
+      "ai-agents",
+      "ci",
+      "claude-code",
+      "eval",
+      "evaluation",
+      "llm",
+      "llm-agents",
+      "llm-evaluation",
+      "python",
+      "regression-testing",
+      "skills",
+      "testing"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-01T05:52:19Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-01T08:00:02.686Z",
+  "statut": "nouveau"
+}

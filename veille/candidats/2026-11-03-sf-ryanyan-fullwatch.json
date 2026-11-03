@@ -1,0 +1,28 @@
+{
+  "id": "db402288509d9e93a795e9312c0f419911c0f6ed",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/sf-ryanyan/fullwatch",
+  "title": "sf-ryanyan/fullwatch",
+  "author": "sf-ryanyan",
+  "publishedAt": "2026-11-03T00:23:15.000Z",
+  "stars": 1,
+  "score": 3,
+  "description": "Claude skill that reads the full YouTube transcript before taking notes.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "claude-skills",
+      "video-summary",
+      "youtube",
+      "youtube-transcript"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-03T00:28:29Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-03T08:00:02.625Z",
+  "statut": "nouveau"
+}

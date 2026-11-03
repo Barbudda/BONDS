@@ -1,0 +1,38 @@
+{
+  "id": "87b582014a5314fa65ed47d3cd423729b462fa30",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/prograsec/brain-and-hands",
+  "title": "prograsec/brain-and-hands",
+  "author": "prograsec",
+  "publishedAt": "2026-11-03T07:26:13.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Claude Code plugin: Opus as the brain, Sonnet and Haiku as the hands. Model-pinned subagents and a delegation skill that cut token cost and context bloat.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "agent-orchestration",
+      "ai-agents",
+      "anthropic",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-code-subagents",
+      "claude-haiku",
+      "claude-opus",
+      "claude-sonnet",
+      "computer-use",
+      "cost-optimization",
+      "multi-agent",
+      "subagents",
+      "token-optimization"
+    ],
+    "language": "Shell",
+    "license": "MIT",
+    "pushed_at": "2026-11-03T07:36:24Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-03T08:00:02.625Z",
+  "statut": "nouveau"
+}

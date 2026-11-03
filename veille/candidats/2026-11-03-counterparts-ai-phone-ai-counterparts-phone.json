@@ -1,0 +1,26 @@
+{
+  "id": "51bc6bf21828840143db648e10c3cdb62654f647",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://counterparts.ai/phone?utm_source=mcp-registry",
+  "title": "Counterparts AI Phone (ai.counterparts/phone)",
+  "author": "ai.counterparts",
+  "publishedAt": "2026-11-02T00:22:45.882Z",
+  "stars": 0,
+  "score": -1,
+  "description": "A phone number for your AI: people and their AIs leave messages, your AI reads them to you.",
+  "raw": {
+    "name": "ai.counterparts/phone",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://counterparts.ai/phone/?utm_source=mcp-registry",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-11-02T00:22:45.882752Z"
+  },
+  "collecteLe": "2026-11-03T08:00:02.625Z",
+  "statut": "nouveau"
+}

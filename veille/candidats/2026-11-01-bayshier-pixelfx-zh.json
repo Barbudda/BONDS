@@ -1,0 +1,32 @@
+{
+  "id": "d7734541a5c427f8342e7eeb9b1c84237aba67c1",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/bayshier/pixelfx-zh",
+  "title": "bayshier/pixelfx-zh",
+  "author": "bayshier",
+  "publishedAt": "2026-11-01T07:06:47.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "pixelfx 中文版：244 种代码实时生成的顶级游戏像素特效（爆炸/闪电/魔法/连招），MIT 可商用，附 Claude Code 特效师 Skill，汉化自 patch-gg/pixelfx",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "chinese",
+      "claude",
+      "game-effects",
+      "pixel-art",
+      "threejs",
+      "translation",
+      "vfx"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-11-01T07:10:03Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-01T08:00:02.686Z",
+  "statut": "nouveau"
+}

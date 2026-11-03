@@ -1,0 +1,28 @@
+{
+  "id": "ae83dd808f7578d68f0c23146cf5ee8b0e9e3c5a",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/simonsbookclub/readingrate-plugin",
+  "title": "simonsbookclub/readingrate-plugin",
+  "author": "simonsbookclub",
+  "publishedAt": "2026-10-31T14:36:24.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "ReadingRate for Claude: the book catalog and reading tracker, with six reading skills",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "books",
+      "claude-plugin",
+      "mcp",
+      "reading"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-10-31T14:36:29Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-01T08:00:02.686Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "6c49d2c7d3e0021989a61a47442d04e9ac946566",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/kongyo2/human-facing-output",
+  "title": "kongyo2/human-facing-output",
+  "author": "kongyo2",
+  "publishedAt": "2026-11-02T07:01:41.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "人間が読む文章から RL 由来の書き癖を削る Agent Skill（Claude Code プラグイン）",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "claude-code-plugin",
+      "llm",
+      "writing"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-11-02T07:08:10Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-02T08:11:55.749Z",
+  "statut": "nouveau"
+}

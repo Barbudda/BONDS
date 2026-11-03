@@ -1,0 +1,26 @@
+{
+  "id": "aa889b95ae2f6b9e8d8af6ef7760640035094664",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/founder-sweep/contentsweep-supplier-feed-examples",
+  "title": "ContentSweep Supplier Feeds (ai.contentsweep/supplier-feeds)",
+  "author": "ai.contentsweep",
+  "publishedAt": "2026-11-02T01:30:58.359Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Map and validate recurring flat supplier catalogs with approved profiles and drift checks.",
+  "raw": {
+    "name": "ai.contentsweep/supplier-feeds",
+    "version": "1.1.1",
+    "repository": "https://github.com/founder-sweep/contentsweep-supplier-feed-examples",
+    "websiteUrl": "https://mcp.contentsweep.ai/imports",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-11-02T01:30:58.359863Z"
+  },
+  "collecteLe": "2026-11-03T08:00:02.625Z",
+  "statut": "nouveau"
+}

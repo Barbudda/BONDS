@@ -1,0 +1,19 @@
+{
+  "id": "d374e5dcfaabd93943b01830f5edac52bc02c51a",
+  "source": "github-trending",
+  "kind": "inconnu",
+  "url": "https://github.com/beenuar/AiSOC",
+  "title": "beenuar/AiSOC",
+  "author": "beenuar",
+  "publishedAt": null,
+  "stars": 6456,
+  "score": 9,
+  "description": "Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE ATT&CK investigation, and a replayable decision ledger for every agent step. Self-hostable, runs with no API keys, MIT licensed. Ships an MCP server for Claude, Cursor and Continue.",
+  "raw": {
+    "period": "daily",
+    "starsPeriod": 446,
+    "language": "Python"
+  },
+  "collecteLe": "2026-11-02T08:11:55.749Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "8b378db52cd87b3f0268a555d5e7eeefa7bc0dda",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/sepehr071/mobile-ir-mcp",
+  "title": "sepehr071/mobile-ir-mcp",
+  "author": "sepehr071",
+  "publishedAt": "2026-11-01T06:59:57.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Unofficial read-only MCP server for Mobile.ir (mobile.ir), Iran's phone database: specs, shop prices, price history, used phones, SIM numbers. No API key. For Claude, Cursor, Copilot.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "claude",
+      "hamrah-aval",
+      "iran",
+      "irancell",
+      "mcp",
+      "mcp-server",
+      "mobile-ir",
+      "mobile-phone",
+      "model-context-protocol",
+      "persian",
+      "phone-prices",
+      "sim-card",
+      "specifications",
+      "used-phones"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-01T07:07:29Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-01T08:00:02.686Z",
+  "statut": "nouveau"
+}

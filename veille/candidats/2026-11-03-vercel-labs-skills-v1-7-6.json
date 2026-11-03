@@ -1,0 +1,20 @@
+{
+  "id": "b9117103b75ece3b5a8156d82d82b21f450221d8",
+  "source": "atom-feeds",
+  "kind": "skill",
+  "url": "https://github.com/vercel-labs/skills/releases/tag/v1.7.6",
+  "title": "vercel-labs/skills — v1.7.6",
+  "author": "github-actions[bot]",
+  "publishedAt": "2026-11-03T00:14:36.000Z",
+  "stars": 0,
+  "score": 8,
+  "description": "Changelog fix(installer): confine symlinks nested inside linked directories (#2652) Install pinned public pack skills from their original repo (#2651) Contributors @quuu",
+  "raw": {
+    "repo": "vercel-labs/skills",
+    "feed": "releases",
+    "feedUrl": "https://github.com/vercel-labs/skills/releases.atom",
+    "entryId": "tag:github.com,2008:Repository/1134543109/v1.7.6"
+  },
+  "collecteLe": "2026-11-03T08:00:02.625Z",
+  "statut": "nouveau"
+}

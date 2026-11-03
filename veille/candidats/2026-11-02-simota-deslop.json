@@ -1,0 +1,35 @@
+{
+  "id": "0e0e8ec832dad61d5c2d484a9d7b033a0ad53cb2",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/simota/deslop",
+  "title": "simota/deslop",
+  "author": "simota",
+  "publishedAt": "2026-11-02T04:22:03.000Z",
+  "stars": 1,
+  "score": 4,
+  "description": "Agent skill that rewrites Japanese and English documents until nothing reads as machine-generated, without adding facts. Ships a stdlib-only detector.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-writing",
+      "claude-code",
+      "codex",
+      "documentation",
+      "editing",
+      "japanese",
+      "llm",
+      "markdown",
+      "python",
+      "writing"
+    ],
+    "language": "Python",
+    "license": null,
+    "pushed_at": "2026-11-02T04:29:50Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-02T08:11:55.749Z",
+  "statut": "nouveau"
+}

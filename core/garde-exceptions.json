@@ -1,0 +1,5 @@
+{
+  "$comment": "Constats du garde-barrière examinés à la main et jugés sains. Une exception vise un asset, un fichier et un motif précis : elle n'affaiblit jamais le motif pour tout le monde. Toute entrée porte sa raison et sa date. Préférer toujours affiner le motif dans scripts/lib/garde.mjs quand la fausse piste est générale ; une exception ne sert qu'au cas vraiment particulier. Voir docs/ADMISSION.md.",
+  "$historique": "Le 2026-11-03, une première exception couvrait la fixture d'injection de core/skills/zero-slop. Elle a été retirée le jour même : le motif a été affiné pour reconnaître les textes qui citent l'attaque afin de s'en défendre, ce qui règle ce cas et tous ses semblables.",
+  "exceptions": []
+}

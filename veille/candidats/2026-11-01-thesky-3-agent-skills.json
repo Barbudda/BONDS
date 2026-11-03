@@ -1,0 +1,30 @@
+{
+  "id": "3cc64bf478c4b36b07e2123d93265ee19f35501e",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/TheSKY-3/agent-skills",
+  "title": "TheSKY-3/agent-skills",
+  "author": "TheSKY-3",
+  "publishedAt": "2026-11-01T05:36:48.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Battle-tested skills for AI coding agents. First skill: handoff — a session-to-session context handoff discipline that works on any agent runtime.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "claude-code",
+      "claude-skills",
+      "context-management",
+      "handoff"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-11-01T05:37:23Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-01T08:00:02.686Z",
+  "statut": "nouveau"
+}

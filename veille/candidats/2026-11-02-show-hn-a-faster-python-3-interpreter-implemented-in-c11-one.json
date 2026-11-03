@@ -1,0 +1,21 @@
+{
+  "id": "0ae353c12ad270a967ecf6c8dfdfb0379fcc9a39",
+  "source": "hn",
+  "kind": "inconnu",
+  "url": "https://news.ycombinator.com/item?id=50330796",
+  "title": "Show HN: A faster Python 3 interpreter implemented in C11, one week",
+  "author": "soasme",
+  "publishedAt": "2026-11-01T23:00:12.000Z",
+  "stars": 2,
+  "score": -2,
+  "description": "Small Python (spy) is a small, embeddable Python engine written in C11. Pretty much like quickjs for javascript, it's for Python. The entire Python core language features is full implemented with almost all builtins. No Lib&#x2F; is included except sys&#x2F;gc that changes the interpreter behaviors.",
+  "raw": {
+    "objectID": "50330796",
+    "hnUrl": "https://news.ycombinator.com/item?id=50330796",
+    "points": 2,
+    "num_comments": 1,
+    "query": "claude code"
+  },
+  "collecteLe": "2026-11-02T08:11:55.749Z",
+  "statut": "nouveau"
+}

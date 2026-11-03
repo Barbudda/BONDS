@@ -1,0 +1,34 @@
+{
+  "id": "1d8f7e43183f10b646a3fdf1f8512d2105fc2b4b",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/BHLO/dev_loop",
+  "title": "BHLO/dev_loop",
+  "author": "BHLO",
+  "publishedAt": "2026-11-03T05:06:01.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "给 AI 编程助手装一条研发闭环：技术方案与影响面 → 变更审计 → 文档同步 → 健康检查 → 缺陷定位。每个阶段都要人工确认才往下走。",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "ai-agent",
+      "claude-skills",
+      "code-quality",
+      "code-review",
+      "developer-tools",
+      "devops",
+      "impact-analysis",
+      "prompt-engineering",
+      "static-analysis",
+      "workflow-automation"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-03T07:37:01Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-03T08:00:02.625Z",
+  "statut": "nouveau"
+}

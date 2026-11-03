@@ -1,0 +1,36 @@
+{
+  "id": "f48b17a4a531bea31c5aadf239f7469c4b79dce7",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/alphaparkinc/genpark-personal-agent-acoustic-efferent-olivocochlear-reflex-moc-skill",
+  "title": "alphaparkinc/genpark-personal-agent-acoustic-efferent-olivocochlear-reflex-moc-skill",
+  "author": "alphaparkinc",
+  "publishedAt": "2026-11-03T05:08:34.000Z",
+  "stars": 7,
+  "score": 5,
+  "description": "Deterministic personal agent skill for calculating Medial Olivocochlear (MOC) efferent acoustic reflex OAE suppression delta (dB) and hair cell protection.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agent",
+      "genpark",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "openclaw",
+      "personal-agent",
+      "production-ready",
+      "productivity",
+      "python",
+      "wellness",
+      "zero-dependency"
+    ],
+    "language": "Python",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-11-03T05:09:04Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-03T08:00:02.625Z",
+  "statut": "nouveau"
+}

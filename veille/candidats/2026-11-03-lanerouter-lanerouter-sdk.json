@@ -1,0 +1,30 @@
+{
+  "id": "7cc8e6b6afd0add9bd4ccbd22545a3d79c7cf0f3",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/lanerouter/lanerouter-sdk",
+  "title": "lanerouter/lanerouter-sdk",
+  "author": "lanerouter",
+  "publishedAt": "2026-11-03T07:07:09.000Z",
+  "stars": 1,
+  "score": 3,
+  "description": "Official LaneRouter libraries for Node.js and Python, and the MCP Registry entry. Live road conditions for the agent web.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "agents",
+      "ai-agents",
+      "llm-tools",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-03T07:07:13Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-03T08:00:02.625Z",
+  "statut": "nouveau"
+}

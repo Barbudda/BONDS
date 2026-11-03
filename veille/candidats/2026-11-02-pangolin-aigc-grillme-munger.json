@@ -1,0 +1,29 @@
+{
+  "id": "46d41825d1bec2f7741618ddc7db57f84224039e",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/pangolin-aigc/grillme-munger",
+  "title": "pangolin-aigc/grillme-munger",
+  "author": "pangolin-aigc",
+  "publishedAt": "2026-11-02T03:32:37.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "芒格式盘问 · 三轮九个盲区，只问不答",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "claude-code",
+      "claude-skills",
+      "critical-thinking",
+      "decision-making",
+      "munger"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-11-02T03:43:49Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-02T08:11:55.749Z",
+  "statut": "nouveau"
+}

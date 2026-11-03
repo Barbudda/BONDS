@@ -1,0 +1,43 @@
+{
+  "id": "210f4bb3b77aaa63dd25f04f38769adb7f03d617",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/chr1sred/mcp-googleads-open",
+  "title": "chr1sred/mcp-googleads-open",
+  "author": "chr1sred",
+  "publishedAt": "2026-10-30T20:48:59.000Z",
+  "stars": 1,
+  "score": 5,
+  "description": "Self-hosted Google Ads MCP server for Claude & AI agents. Deploys the official googleads/google-ads-mcp on your VPS with CapRover/Docker: HTTPS, Google OAuth, encrypted tokens, zero Google Cloud cost. Prebuilt image on GHCR. Docs in EN and PT-BR.",
+  "raw": {
+    "topic": "claude-code-skills",
+    "topics": [
+      "caprover",
+      "claude",
+      "claude-ai",
+      "claude-code-skills",
+      "mcp",
+      "mcp-apps",
+      "mcp-client",
+      "mcp-gateway",
+      "mcp-protocol",
+      "mcp-security",
+      "mcp-server",
+      "mcp-servers",
+      "mcp-tools",
+      "mcpe",
+      "paid",
+      "paid-api",
+      "paid-media",
+      "paidsearch",
+      "self-hosting"
+    ],
+    "language": "Shell",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-10-31T00:27:23Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-01T08:00:02.686Z",
+  "statut": "nouveau"
+}

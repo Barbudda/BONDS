@@ -1,0 +1,28 @@
+{
+  "id": "3b176462492ab5ff39c2053691f47e02723c82a7",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/ShepardVasNormandy/claude-skills",
+  "title": "ShepardVasNormandy/claude-skills",
+  "author": "ShepardVasNormandy",
+  "publishedAt": "2026-11-03T01:15:51.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Generic Claude Code workflow skills: git workflow, agent discipline, review and design, team routines",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "ai-agents",
+      "claude-code",
+      "claude-plugins",
+      "claude-skills"
+    ],
+    "language": "Shell",
+    "license": "MIT",
+    "pushed_at": "2026-11-03T01:15:57Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-03T08:00:02.625Z",
+  "statut": "nouveau"
+}

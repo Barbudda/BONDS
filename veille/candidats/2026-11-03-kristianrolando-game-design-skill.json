@@ -1,0 +1,29 @@
+{
+  "id": "e8881103afb463b0e26bdae46655b994b427377c",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/kristianrolando/game-design-skill",
+  "title": "kristianrolando/game-design-skill",
+  "author": "kristianrolando",
+  "publishedAt": "2026-11-03T01:32:16.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Router skill for analyzing and developing game designs: focused design lenses, prioritized reports and minimal fixes. Claude Code plugin and portable agent skill.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "claude-code",
+      "codex",
+      "game-design"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-03T06:36:56Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-03T08:00:02.625Z",
+  "statut": "nouveau"
+}

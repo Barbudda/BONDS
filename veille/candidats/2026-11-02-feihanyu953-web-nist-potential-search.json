@@ -1,0 +1,31 @@
+{
+  "id": "73462b9f84cb506b9e36048eb222fac34b3a8b82",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/feihanyu953-web/nist-potential-search",
+  "title": "feihanyu953-web/nist-potential-search",
+  "author": "feihanyu953-web",
+  "publishedAt": "2026-11-02T05:08:37.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Agent skill + CLI: search NIST Interatomic Potentials Repository for LAMMPS potentials by model file or element list; OpenKIM cross-search; sha256-verified downloads. Zero-dependency Python.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "interatomic-potentials",
+      "lammps",
+      "materials-science",
+      "molecular-dynamics",
+      "nist",
+      "openkim"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-02T05:08:45Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-02T08:11:55.749Z",
+  "statut": "nouveau"
+}

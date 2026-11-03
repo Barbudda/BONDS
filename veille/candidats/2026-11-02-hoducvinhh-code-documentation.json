@@ -1,0 +1,35 @@
+{
+  "id": "91eca4c125355fc9aec697f53bac31fea28f28ae",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/hoducvinhh/code-documentation",
+  "title": "hoducvinhh/code-documentation",
+  "author": "hoducvinhh",
+  "publishedAt": "2026-11-02T04:22:17.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "An open-source, vendor-neutral agent skill conforming to agentskills.io. Equips AI coding assistants with workflows to inspect codebases, generate technical documentation, validate markdown links, and prevent documentation drift.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "agentskills",
+      "ai-agents",
+      "antigravity",
+      "claude-code",
+      "code-documentation",
+      "cursor",
+      "documentation-generator",
+      "drift-detection",
+      "markdown-validator",
+      "python"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-02T04:28:52Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-02T08:11:55.749Z",
+  "statut": "nouveau"
+}

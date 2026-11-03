@@ -1,0 +1,28 @@
+{
+  "id": "de326507c3b53637682324c0469fcd30a397be30",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/smjae96/cross-project-root-cause",
+  "title": "smjae96/cross-project-root-cause",
+  "author": "smjae96",
+  "publishedAt": "2026-11-01T07:26:18.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "여러 프로젝트가 얽힌 버그에서 증상이 보이는 쪽을 원인으로 단정하지 않고 데이터로 원인을 확정하게 하는 Claude 스킬",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "claude",
+      "claude-code",
+      "claude-skills"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-11-01T07:56:47Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-01T08:00:02.686Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "d5ce75573caeb322f84c19e684b7b1cc8c047301",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/founder-sweep/data-quality-gate-examples",
+  "title": "Data Quality Gate (ai.contentsweep/data-quality-gate)",
+  "author": "ai.contentsweep",
+  "publishedAt": "2026-11-02T01:30:59.670Z",
+  "stars": 0,
+  "score": -4,
+  "description": "Check entire lead, order and inventory CSV/JSONL against approved contracts before writes.",
+  "raw": {
+    "name": "ai.contentsweep/data-quality-gate",
+    "version": "1.0.1",
+    "repository": "https://github.com/founder-sweep/data-quality-gate-examples",
+    "websiteUrl": "https://mcp.contentsweep.ai/quality?source=mcp-registry&channel=mcp&asset=data-quality-gate&campaign=quality-lead-preflight-60d",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-11-02T01:30:59.670801Z"
+  },
+  "collecteLe": "2026-11-03T08:00:02.625Z",
+  "statut": "nouveau"
+}

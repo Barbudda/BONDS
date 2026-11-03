@@ -1,0 +1,36 @@
+{
+  "id": "f688f41094f51fdf3c62265f8c3c29f9ab691a7b",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/faxforagents/claude-code-plugin",
+  "title": "faxforagents/claude-code-plugin",
+  "author": "faxforagents",
+  "publishedAt": "2026-10-31T01:45:58.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Claude Code plugin for Fax for Agents: the hosted MCP server plus the fax-for-agents skill. Fax for Agents is a fax API, a hosted MCP server and SDKs built so AI agents can send and receive faxes. It is made by JSB Holdings LLC.",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "agent-skills",
+      "agent-tools",
+      "ai-agents",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-marketplace",
+      "claude-plugin",
+      "fax",
+      "fax-api",
+      "llm-tools",
+      "mcp",
+      "mcp-server"
+    ],
+    "language": "Shell",
+    "license": "MIT",
+    "pushed_at": "2026-10-31T02:26:04Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-01T08:00:02.686Z",
+  "statut": "nouveau"
+}

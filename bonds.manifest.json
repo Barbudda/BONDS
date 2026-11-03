@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "genere_le": "2026-10-31T18:21:51.013Z",
-  "bondsCommit": "0bbeaa308a1aef439770b337be19a0eff144c8e6",
+  "genere_le": "2026-11-03T09:09:53.812Z",
+  "bondsCommit": "50a375959677ce0657b29ac07ed0da0b7701ab8e",
   "compte": {
-    "core": 136,
+    "core": 138,
     "annexe": 792
   },
   "assets": [
@@ -1344,6 +1344,39 @@
       "args": [
         "mcp",
         "serve"
+      ],
+      "secret": []
+    },
+    {
+      "id": "mcp:mcp-security-guard",
+      "type": "mcp",
+      "tier": "core",
+      "name": "mcp-security-guard",
+      "path": "core/mcp/servers.json",
+      "description": "Audit de sécurité des serveurs MCP et du contexte agent : instructions cachées dans les descriptions d'outils, texte Unicode invisible, collisions de noms, et détection des changements après coup par empreinte SHA-256.",
+      "hash": "ded8483a357ec18329d806426adc73569586d24d",
+      "tools": [],
+      "source": "npm:mcp-security-guard@0.9.1",
+      "sourceType": "npm",
+      "licence": null,
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "node",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "vitrine-premium",
+        "saas-webapp",
+        "app-premium"
+      ],
+      "resume_fr": "Audit de sécurité des serveurs MCP et du contexte agent : instructions cachées dans les descriptions d'outils, texte Unicode invisible, collisions de noms, et détection des changements après coup par empreinte SHA-256.",
+      "importe_le": null,
+      "derniere_verif": null,
+      "note": "Audite les serveurs MCP installés et le contexte agent lui-même : skills, commandes, sous-agents, CLAUDE.md et hooks. Détecte le tool poisoning (instructions cachées dans une description d'outil, « don't tell the user », lecture de ~/.ssh ou .env, exfiltration par URL ou image Markdown), le texte invisible (caractères de largeur nulle, bidi, homoglyphes), le tool shadowing, et les rug pulls par empreinte SHA-256 par outil. Inspecté le 2026-11-03 : dépôt propre, LICENSE MIT présente, 96 commits, aucun script postinstall, deux dépendances JavaScript pures (@modelcontextprotocol/sdk, zod), rien de natif. Version épinglée à 0.9.1 exprès : un serveur de sécurité non épinglé est précisément le rug pull qu'il prétend détecter. ZÉRO étoile sur GitHub au 2026-11-03, donc personne ne l'a éprouvé : statut non-testé tant qu'il n'a pas tourné sur un vrai projet ici. Le README propose une offre payante facultative ; les contrôles de base sont gratuits et locaux.",
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-security-guard@0.9.1"
       ],
       "secret": []
     },
@@ -3428,6 +3461,41 @@
       "importe_le": "2026-09-09",
       "derniere_verif": "2026-09-09",
       "note": "déjà utilisé par Esthetique Nautique"
+    },
+    {
+      "id": "skill:security-audit",
+      "type": "skill",
+      "tier": "core",
+      "name": "security-audit",
+      "path": "core/skills/security-audit",
+      "description": "Security guidance and vulnerability review for codebases, APIs, services, CLI tools, libraries, and daemons. Use for security questions, focused reviews, vulnerability research, security audits, or pen tests. Run the complete workflow only for explicit codebase audit or pen-test requests, full/comprehensive/end-to-end reviews, or requested report artifacts.",
+      "hash": "dd147f9fdeebd04ffa755a5727e2f0a575d1ca13",
+      "tools": [],
+      "source": "https://github.com/cloudflare/security-audit-skill",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [
+        "win32",
+        "darwin",
+        "linux"
+      ],
+      "tags": [
+        "securite",
+        "audit",
+        "vulnerabilites",
+        "revue-de-code"
+      ],
+      "categories": [
+        "saas-webapp",
+        "app-premium"
+      ],
+      "resume_fr": "Audit de sécurité d'un dépôt en plusieurs phases (reconnaissance, chasse par classe d'attaque, validation des candidats, rapport structuré, vérification indépendante), avec treize fiches de classes d'attaque : authentification et protocoles web, injection côté client, cloud et déploiement, sûreté mémoire, prompts et sorties de modèles, isolation multi-locataires, chaîne d'approvisionnement.",
+      "importe_le": "2026-11-03",
+      "derniere_verif": null,
+      "note": "Dépôt officiel Cloudflare, 57,7 k étoiles au 2026-11-03. Deux réserves à lever avant de le passer « vérifié » : le workflow complet demande une sandbox imposée par le système pour exécuter le code de la cible (sans elle, les constats restent en « needs_validation »), et le README ne documente pas Windows. Les validateurs sont des .cjs sans dépendance, donc ils tournent avec le Node de la machine. Audite le code d'une application, pas les skills installés : pour cela, voir mcp:skillguard et mcp:mcp-security-guard."
     },
     {
       "id": "skill:semrush-mcp",

@@ -1,0 +1,23 @@
+{
+  "source": "https://github.com/cloudflare/security-audit-skill",
+  "sourceType": "github",
+  "licence": "MIT",
+  "langue": "en",
+  "statut": "non-testé",
+  "runtime": "markdown",
+  "plateformes": ["win32", "darwin", "linux"],
+  "tags": [
+    "securite",
+    "audit",
+    "vulnerabilites",
+    "revue-de-code"
+  ],
+  "categories": [
+    "saas-webapp",
+    "app-premium"
+  ],
+  "resume_fr": "Audit de sécurité d'un dépôt en plusieurs phases (reconnaissance, chasse par classe d'attaque, validation des candidats, rapport structuré, vérification indépendante), avec treize fiches de classes d'attaque : authentification et protocoles web, injection côté client, cloud et déploiement, sûreté mémoire, prompts et sorties de modèles, isolation multi-locataires, chaîne d'approvisionnement.",
+  "importe_le": "2026-11-03",
+  "derniere_verif": null,
+  "note": "Dépôt officiel Cloudflare, 57,7 k étoiles au 2026-11-03. Deux réserves à lever avant de le passer « vérifié » : le workflow complet demande une sandbox imposée par le système pour exécuter le code de la cible (sans elle, les constats restent en « needs_validation »), et le README ne documente pas Windows. Les validateurs sont des .cjs sans dépendance, donc ils tournent avec le Node de la machine. Audite le code d'une application, pas les skills installés : pour cela, voir mcp:skillguard et mcp:mcp-security-guard."
+}

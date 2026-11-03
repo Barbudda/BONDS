@@ -1,0 +1,32 @@
+{
+  "id": "cbdf3a76a60b51e031a36ca65c961e6d8f13d03f",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/ScienJus/japan-restaurant-skills",
+  "title": "ScienJus/japan-restaurant-skills",
+  "author": "ScienJus",
+  "publishedAt": "2026-10-31T09:27:39.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Agent skills and Python CLI for Japanese restaurant search, reviews and reservation availability. Tabelog first.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "cli",
+      "japan",
+      "python",
+      "restaurant-reservations",
+      "restaurant-search",
+      "restaurants",
+      "tabelog"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-01T05:25:28Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-01T08:00:02.686Z",
+  "statut": "nouveau"
+}

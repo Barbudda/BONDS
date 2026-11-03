@@ -1,0 +1,29 @@
+{
+  "id": "9934c2a8a2ca542be4d8adadead82cde8a5c0fde",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/khuonghung/claude-agent-fleet",
+  "title": "khuonghung/claude-agent-fleet",
+  "author": "khuonghung",
+  "publishedAt": "2026-11-01T03:56:55.000Z",
+  "stars": 1,
+  "score": 5,
+  "description": "A Claude Code plugin to plan, launch and watch a fleet of coding agents: goal, org chart, per-agent model and effort, time budget, and a live dashboard.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-fleet",
+      "agent-skills",
+      "claude-code",
+      "multi-agent",
+      "plugin"
+    ],
+    "language": "TypeScript",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-11-01T05:32:03Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-01T08:00:02.686Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "8f33322388720c499613c1f303646e25244be94d",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/koko1256/scout",
+  "title": "koko1256/scout",
+  "author": "koko1256",
+  "publishedAt": "2026-11-02T02:26:37.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "fork→work→distill→return: a prompt-level context-management protocol — scout subagents inherit a distilled context log, work in isolation, and return only structured reports. No training required.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "claude-code",
+      "claude-skills",
+      "context-engineering",
+      "context-management",
+      "devin",
+      "llm-agents",
+      "subagent"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-11-02T02:38:07Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-02T08:11:55.749Z",
+  "statut": "nouveau"
+}

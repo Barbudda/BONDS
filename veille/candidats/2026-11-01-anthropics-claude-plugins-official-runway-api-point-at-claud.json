@@ -1,0 +1,20 @@
+{
+  "id": "3819e8e6676edd32ac69db451a12e75a9b6d0695",
+  "source": "atom-feeds",
+  "kind": "plugin",
+  "url": "https://github.com/anthropics/claude-plugins-official/commit/8653e9ff6817e26b6df67ea4542e23ab52d59d25",
+  "title": "anthropics/claude-plugins-official — runway-api: point at claude/ and update to Runway Dev 4.0.0 (#6951)",
+  "author": "jordanecker-ant",
+  "publishedAt": "2026-10-30T18:48:15.000Z",
+  "stars": 0,
+  "score": 8,
+  "description": "runway-api: point at claude/ and update to Runway Dev 4.0.0 (#6951) Runway moved the plugin into the claude/ folder of runwayml/skills, so the entry now uses a git-subdir source pinned to fe79eab0. The display name and description now match the 4.0.0 manifest.",
+  "raw": {
+    "repo": "anthropics/claude-plugins-official",
+    "feed": "commits",
+    "feedUrl": "https://github.com/anthropics/claude-plugins-official/commits.atom",
+    "entryId": "tag:github.com,2008:Grit::Commit/8653e9ff6817e26b6df67ea4542e23ab52d59d25"
+  },
+  "collecteLe": "2026-11-01T08:00:02.686Z",
+  "statut": "nouveau"
+}

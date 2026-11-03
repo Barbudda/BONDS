@@ -1,0 +1,40 @@
+{
+  "id": "7e1738819891d1c448630b973cc65a2a0af8345c",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Stophyuk/solutionzip-skills",
+  "title": "Stophyuk/solutionzip-skills",
+  "author": "Stophyuk",
+  "publishedAt": "2026-10-30T02:36:37.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "문제해결집이 쓰는 클로드 스킬 10개 — 카드뉴스 · 숏폼 · 앱 점검 · AI 티 점검 · 전 페이지 캡처 · 카피 검사 · 전후 비교 · 1인 개발 틀 · 카톡 알림 · 서버 한 대",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "card-news",
+      "claude-code",
+      "claude-code-hooks",
+      "claude-skills",
+      "copywriting",
+      "ffmpeg",
+      "instagram",
+      "korean",
+      "llm-evaluation",
+      "playwright",
+      "screenshots",
+      "security",
+      "self-hosting",
+      "shorts",
+      "supabase"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-11-01T01:09:09Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-01T08:00:02.686Z",
+  "statut": "nouveau"
+}

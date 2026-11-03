@@ -1,0 +1,28 @@
+{
+  "id": "e576f4253fdc5d99a6ed48aa24f5fab976916888",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/SuperTuned/openpush-skills",
+  "title": "SuperTuned/openpush-skills",
+  "author": "SuperTuned",
+  "publishedAt": "2026-11-02T06:44:24.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "OpenPush agent skills: scan your app locally and turn it into OpenPush push, journey and in-app drafts",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "openpush",
+      "push-notifications"
+    ],
+    "language": "Python",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-11-02T06:44:30Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-02T08:11:55.749Z",
+  "statut": "nouveau"
+}

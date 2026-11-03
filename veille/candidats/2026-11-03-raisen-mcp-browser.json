@@ -1,0 +1,40 @@
+{
+  "id": "d0b346ce82800a223799dcf381ebcd3f281ebc6a",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/raisen/mcp-browser",
+  "title": "raisen/mcp-browser",
+  "author": "raisen",
+  "publishedAt": "2026-11-03T03:22:45.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Local web dashboard & native menu bar app to browse, search, test, and safely configure Model Context Protocol (MCP) servers across Claude, Cursor, VS Code, Windsurf & more.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-tools",
+      "claude",
+      "claude-code",
+      "cursor",
+      "developer-tools",
+      "devtools",
+      "llm",
+      "macos-app",
+      "mcp",
+      "mcp-client",
+      "mcp-server",
+      "model-context-protocol",
+      "python",
+      "vscode",
+      "windsurf",
+      "zed"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-03T07:11:53Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-03T08:00:02.625Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "b85699d9fc550c211d4097c5f4e295c1e132dc7b",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/smjae96/work-summary",
+  "title": "smjae96/work-summary",
+  "author": "smjae96",
+  "publishedAt": "2026-11-01T07:27:59.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "완료한 개발 작업을 what / how / why 형식으로 비개발자도 읽을 수 있게 정리해 주는 Claude 스킬",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "claude",
+      "claude-code",
+      "claude-skills"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-11-01T07:57:35Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-01T08:00:02.686Z",
+  "statut": "nouveau"
+}

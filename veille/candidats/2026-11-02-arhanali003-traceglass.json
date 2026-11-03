@@ -1,0 +1,32 @@
+{
+  "id": "8862b866192c39180457d31c23b9c104f1fcc5a5",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/arhanali003/traceglass",
+  "title": "arhanali003/traceglass",
+  "author": "arhanali003",
+  "publishedAt": "2026-11-02T07:28:51.000Z",
+  "stars": 1,
+  "score": 4,
+  "description": "Evidence-first reverse-engineering skills for Codex, Claude Code, and Antigravity. Trace features, compare releases, and explain software behavior.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "antigravity",
+      "binary-analysis",
+      "claude-code",
+      "codex",
+      "developer-tools",
+      "electron",
+      "reverse-engineering"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-02T08:09:57Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-02T08:11:55.749Z",
+  "statut": "nouveau"
+}

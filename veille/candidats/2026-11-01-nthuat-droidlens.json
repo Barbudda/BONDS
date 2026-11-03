@@ -1,0 +1,41 @@
+{
+  "id": "d6e1244ccbdc34d230dd8b9df57b12ed0ca2bef4",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/nthuat/droidlens",
+  "title": "nthuat/droidlens",
+  "author": "nthuat",
+  "publishedAt": "2026-11-01T07:18:04.000Z",
+  "stars": 1,
+  "score": 3,
+  "description": "JADX-quality Android decompiler for AI agents: per-class extraction via patched rust_ASC + long-lived JADX, with MCP server",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "android",
+      "android-security",
+      "apk",
+      "claude-code",
+      "decompiler",
+      "dex",
+      "jadx",
+      "llm",
+      "malware-analysis",
+      "mcp",
+      "mcp-server",
+      "mobile-security",
+      "model-context-protocol",
+      "reverse-engineering",
+      "rust",
+      "security-tools"
+    ],
+    "language": "Rust",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-11-01T07:26:27Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-01T08:00:02.686Z",
+  "statut": "nouveau"
+}

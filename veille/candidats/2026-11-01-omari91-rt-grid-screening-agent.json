@@ -1,0 +1,36 @@
+{
+  "id": "a97b352e8e7eed1e26999372258a1c757aada427",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/omari91/rt-grid-screening-agent",
+  "title": "omari91/rt-grid-screening-agent",
+  "author": "omari91",
+  "publishedAt": "2026-11-01T05:34:06.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Physics-grounded LV/MV/HV grid connection screening agent & MCP server: OpenDSS AC power flow, N-1 SCR, AS/NZS 4777.2 droop, and SHA-256 audit receipts.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "agentic-ai",
+      "australian-energy-market",
+      "fastapi",
+      "grid-connection",
+      "hosting-capacity",
+      "interconnection-queue",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "opendss",
+      "power-systems",
+      "python"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-01T06:22:01Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-01T08:00:02.686Z",
+  "statut": "nouveau"
+}

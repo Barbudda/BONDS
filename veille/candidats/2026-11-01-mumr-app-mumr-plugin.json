@@ -1,0 +1,32 @@
+{
+  "id": "47517633df33d9d14a9dd9a75e9661533ebf1549",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/mumr-app/mumr-plugin",
+  "title": "mumr-app/mumr-plugin",
+  "author": "mumr-app",
+  "publishedAt": "2026-10-30T14:07:56.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Start and search Mumr meeting recordings from Claude Code and Codex. Local-only macOS meeting recorder plugin.",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "claude-plugin",
+      "codex",
+      "macos",
+      "mcp",
+      "meeting-recorder",
+      "transcription"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-10-30T14:12:29Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-01T08:00:02.686Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "2ba258c163d948103d00d55d76b798cc9e42fc85",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/alphaparkinc/genpark-personal-agent-cutaneous-galvanic-skin-conductance-tonic-phasic-skill",
+  "title": "alphaparkinc/genpark-personal-agent-cutaneous-galvanic-skin-conductance-tonic-phasic-skill",
+  "author": "alphaparkinc",
+  "publishedAt": "2026-11-03T05:10:05.000Z",
+  "stars": 7,
+  "score": 5,
+  "description": "Deterministic personal agent skill for calculating Cutaneous Galvanic Skin Conductance (EDA/GSR) tonic SCL, phasic SCR peaks, and sympathetic arousal.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agent",
+      "genpark",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "openclaw",
+      "personal-agent",
+      "production-ready",
+      "productivity",
+      "python",
+      "wellness",
+      "zero-dependency"
+    ],
+    "language": "Python",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-11-03T05:10:36Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-03T08:00:02.625Z",
+  "statut": "nouveau"
+}

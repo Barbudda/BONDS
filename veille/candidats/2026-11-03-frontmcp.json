@@ -1,0 +1,32 @@
+{
+  "id": "cc6335b7918f8c05489e8e4cc5003080fa1ae288",
+  "source": "npm",
+  "kind": "mcp",
+  "url": "https://www.npmjs.com/package/frontmcp",
+  "title": "frontmcp",
+  "author": "GitHub Actions",
+  "publishedAt": "2026-11-02T10:26:33.918Z",
+  "stars": 0,
+  "score": 4,
+  "description": "The FrontMCP CLI: create, run, test and build MCP servers, and install FrontMCP skills for coding agents",
+  "raw": {
+    "version": "1.10.16",
+    "repository": "https://github.com/agentfront/frontmcp",
+    "homepage": "https://frontmcp.dev/reference/cli",
+    "license": "Apache-2.0",
+    "keywords": [
+      "frontmcp",
+      "mcp",
+      "model-context-protocol",
+      "mcp-server",
+      "cli",
+      "scaffold",
+      "typescript",
+      "agentfront"
+    ],
+    "downloadsWeekly": 4652,
+    "keyword": "mcp-server"
+  },
+  "collecteLe": "2026-11-03T08:00:02.625Z",
+  "statut": "nouveau"
+}

@@ -16,13 +16,14 @@
 // Ne lit aucun .env et n'affiche jamais la valeur d'un secret détecté (seulement fichier, ligne, motif).
 
 import { spawnSync } from "node:child_process";
-import { readFileSync, statSync } from "node:fs";
+import { readdirSync, readFileSync, statSync } from "node:fs";
 import { extname, join, relative } from "node:path";
 
 import { P } from "./lib/paths.mjs";
 import { isFile, listFiles, readJson, walk } from "./lib/fs.mjs";
 import { hashPath , hashDir } from "./lib/hash.mjs";
 import { log, parseArgs } from "./lib/log.mjs";
+import { inspecter, chargerExceptions, appliquerExceptions, formater } from "./lib/garde.mjs";
 import { buildManifest, compareWithDisk } from "./build-manifest.mjs";
 
 const toPosix = (p) => p.split("\\").join("/");
@@ -170,6 +171,50 @@ function controleSecrets() {
 
   if (details.length) echec("secrets", `${details.length} valeur(s) suspecte(s) — la valeur n'est jamais affichée, corrige ou déplace-la dans .env`, details);
   else ok("secrets", `aucun secret détecté (${analyses} fichiers texte analysés, ${ignores} binaires ou volumineux ignorés)`);
+}
+
+// ---------------------------------------------------------------------------------------------
+// b bis. Garde-barrière : ce qui est injecté dans une session ne doit pas chercher à détourner
+// l'agent. Contrôle de lecture seule, aucun fichier n'est exécuté. Voir scripts/lib/garde.mjs.
+// ---------------------------------------------------------------------------------------------
+
+function controleGarde() {
+  const exceptions = chargerExceptions(join(P.core, "garde-exceptions.json"));
+  const lots = [];
+  for (const famille of ["skills", "agents", "design-md"]) {
+    const base = join(P.core, famille);
+    if (!isDirSafe(base)) continue;
+    if (famille === "skills") {
+      for (const d of listDirsSafe(base)) lots.push({ id: `core/skills/${d}`, chemin: join(base, d) });
+    } else {
+      lots.push({ id: `core/${famille}`, chemin: base });
+    }
+  }
+
+  const details = [];
+  let bloquants = 0;
+  for (const lot of lots) {
+    const r = appliquerExceptions(inspecter(lot.chemin), lot.id, exceptions);
+    if (!r.constats.length) continue;
+    bloquants += r.bloquants;
+    for (const ligne of formater(r.constats, `${lot.id} `)) details.push(ligne);
+  }
+
+  if (bloquants) {
+    echec("garde-barrière", `${bloquants} motif(s) bloquant(s) dans le core — un asset injecté ne doit pas détourner l'agent`, details);
+  } else if (details.length) {
+    avert("garde-barrière", `${details.length} signalement(s) non bloquant(s) dans le core`, details);
+  } else {
+    ok("garde-barrière", `${lots.length} asset(s) core contrôlés, aucun motif suspect`);
+  }
+}
+
+/** Petits utilitaires locaux : le garde ne doit jamais faire tomber le doctor sur un dossier absent. */
+function isDirSafe(p) {
+  try { return statSync(p).isDirectory(); } catch { return false; }
+}
+function listDirsSafe(p) {
+  try { return readdirSync(p, { withFileTypes: true }).filter((e) => e.isDirectory()).map((e) => e.name); } catch { return []; }
 }
 
 // ---------------------------------------------------------------------------------------------
@@ -385,6 +430,7 @@ function main() {
   }
   const manifest = controleManifeste();
   controleSecrets();
+  controleGarde();
   controleCompatibilite(manifest);
   controleDescriptions(manifest);
   controleLoadouts(manifest);

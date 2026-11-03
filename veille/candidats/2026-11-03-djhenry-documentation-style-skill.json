@@ -1,0 +1,30 @@
+{
+  "id": "d53bf0a0e2200dd0cd5cfacd17767b8dc2ef81ea",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/djhenry/documentation-style-skill",
+  "title": "djhenry/documentation-style-skill",
+  "author": "djhenry",
+  "publishedAt": "2026-11-03T01:10:58.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Claude Code skill: documentation style rules for Rust crates",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "claude-code",
+      "claude-skills",
+      "documentation",
+      "llm",
+      "rust",
+      "style-guide"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-11-03T01:15:08Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-03T08:00:02.625Z",
+  "statut": "nouveau"
+}

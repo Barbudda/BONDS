@@ -1,0 +1,33 @@
+{
+  "id": "f96986a29a58d6b654effc1b6691e6169cee4f69",
+  "source": "npm",
+  "kind": "skill",
+  "url": "https://www.npmjs.com/package/@rokoai/arch-diagram",
+  "title": "@rokoai/arch-diagram",
+  "author": "bassnova42",
+  "publishedAt": "2026-10-30T14:37:49.980Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Claude Code & Codex skill: turn any repo or article into an animated architecture diagram (HTML / PNG / MP4 / GIF / Mermaid) with a live trace log",
+  "raw": {
+    "version": "1.2.3",
+    "repository": "https://github.com/bassnova42/arch-diagram-skill",
+    "homepage": "https://github.com/bassnova42/arch-diagram-skill#readme",
+    "license": "MIT",
+    "keywords": [
+      "agent-skill",
+      "architecture",
+      "claude-code",
+      "claude-skill",
+      "codex",
+      "diagram",
+      "mermaid",
+      "openai-codex",
+      "visualization"
+    ],
+    "downloadsWeekly": 724,
+    "keyword": "claude-skill"
+  },
+  "collecteLe": "2026-11-01T08:00:02.686Z",
+  "statut": "nouveau"
+}

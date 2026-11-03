@@ -1,0 +1,26 @@
+{
+  "id": "8217672cf01488bd2dde49c7890fff9e9c27ae7b",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/ahel-technologies/ahel",
+  "title": "Ahel (ai.ahel/ahel)",
+  "author": "ai.ahel",
+  "publishedAt": "2026-11-02T12:35:56.972Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Data and tools for your AI agent: company, people, SEO, social and EU register data. Pay per call.",
+  "raw": {
+    "name": "ai.ahel/ahel",
+    "version": "1.0.1",
+    "repository": "https://github.com/ahel-technologies/ahel",
+    "websiteUrl": "https://ahel.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-11-02T12:35:56.972375Z"
+  },
+  "collecteLe": "2026-11-03T08:00:02.625Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "82db8abd936c5486173ec1b4698f7ad6984695a6",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/tubeagentkit/getyoutubetranscript-claude-plugin",
+  "title": "tubeagentkit/getyoutubetranscript-claude-plugin",
+  "author": "tubeagentkit",
+  "publishedAt": "2026-10-30T08:09:41.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "GetYouTubeTranscript plugin for Claude Code and Claude: YouTube transcripts, search, channels and playlists via MCP",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-plugin",
+      "mcp",
+      "transcript",
+      "youtube",
+      "youtube-transcript"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-10-30T08:09:46Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-01T08:00:02.686Z",
+  "statut": "nouveau"
+}

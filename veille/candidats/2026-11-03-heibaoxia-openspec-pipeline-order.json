@@ -1,0 +1,31 @@
+{
+  "id": "74a3db6010de94fd65e16a8b534466260ff4f886",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/heibaoxia/openspec-pipeline-order",
+  "title": "heibaoxia/openspec-pipeline-order",
+  "author": "heibaoxia",
+  "publishedAt": "2026-11-03T06:44:25.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent skill：把一批 OpenSpec change 排成有顺序的图，并给每一格写它自己的验收口径。An agent skill for turning a batch of OpenSpec changes into an ordered pipeline graph.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "coding-agents",
+      "deepseek-harness",
+      "openspec",
+      "pipeline",
+      "sdd"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-11-03T06:44:33Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-03T08:00:02.625Z",
+  "statut": "nouveau"
+}

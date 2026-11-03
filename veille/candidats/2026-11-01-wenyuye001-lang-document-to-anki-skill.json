@@ -1,0 +1,28 @@
+{
+  "id": "07f261087ea7eb7b7f47488e7de145113b417972",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/wenyuye001-lang/document-to-anki-skill",
+  "title": "wenyuye001-lang/document-to-anki-skill",
+  "author": "wenyuye001-lang",
+  "publishedAt": "2026-11-01T03:25:30.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "把 PDF、Word、扫描讲义和题库，整理成可溯源、分层记忆、能导入 Anki 的卡片的 AI Skill",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "anki",
+      "claude-skills",
+      "flashcards",
+      "ocr"
+    ],
+    "language": "Python",
+    "license": null,
+    "pushed_at": "2026-11-01T03:29:58Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-01T08:00:02.686Z",
+  "statut": "nouveau"
+}

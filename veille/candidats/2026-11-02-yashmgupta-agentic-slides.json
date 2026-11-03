@@ -1,0 +1,33 @@
+{
+  "id": "fd80af7a15496fb45efe3b53026cce60d203fc18",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/yashmgupta/agentic-slides",
+  "title": "yashmgupta/agentic-slides",
+  "author": "yashmgupta",
+  "publishedAt": "2026-11-02T03:48:01.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Local-first toolkit that turns a JSON slide spec into an editable PowerPoint (.pptx) and a standalone HTML deck. It includes copy-paste prompts for ChatGPT, Claude and Gemini, plus an agent skill. No API keys needed.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "chatgpt",
+      "claude",
+      "claude-skills",
+      "gemini",
+      "powerpoint",
+      "powerpoint-free",
+      "presentation",
+      "presentation-slides",
+      "presentation-tools"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-11-02T05:02:02Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-02T08:11:55.749Z",
+  "statut": "nouveau"
+}

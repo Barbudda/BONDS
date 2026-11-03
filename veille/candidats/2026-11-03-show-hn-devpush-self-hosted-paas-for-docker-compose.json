@@ -1,0 +1,21 @@
+{
+  "id": "801af4732b0e753b962c70b413aeb9697912e0f6",
+  "source": "hn",
+  "kind": "inconnu",
+  "url": "https://devpu.sh/",
+  "title": "Show HN: Devpush – Self-Hosted PaaS for Docker Compose",
+  "author": "hunvreus",
+  "publishedAt": "2026-11-02T15:31:23.000Z",
+  "stars": 1,
+  "score": 3,
+  "description": "I wanted Vercel-style deploys on my own VPS. That's devpush. I released the first version last year as a Vercel clone for Python apps [1]. It worked, but I couldn't keep up with feature requests, because every new stack needed its own Docker image. I also wanted it to manage multiple servers and be",
+  "raw": {
+    "objectID": "50338205",
+    "hnUrl": "https://news.ycombinator.com/item?id=50338205",
+    "points": 1,
+    "num_comments": 0,
+    "query": "mcp server"
+  },
+  "collecteLe": "2026-11-03T08:00:02.625Z",
+  "statut": "nouveau"
+}

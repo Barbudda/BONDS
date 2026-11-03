@@ -1,0 +1,36 @@
+{
+  "id": "b1d15a15568737f62f87b2af772a951dcd928ebd",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/alphaparkinc/genpark-personal-agent-cutaneous-microdialysis-perfusion-recovery-skill",
+  "title": "alphaparkinc/genpark-personal-agent-cutaneous-microdialysis-perfusion-recovery-skill",
+  "author": "alphaparkinc",
+  "publishedAt": "2026-11-03T04:07:00.000Z",
+  "stars": 7,
+  "score": 5,
+  "description": "Deterministic personal agent skill for calculating Cutaneous Microdialysis zero-net-flux (ZNF) in vivo extraction fraction and interstitial concentration.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agent",
+      "genpark",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "openclaw",
+      "personal-agent",
+      "production-ready",
+      "productivity",
+      "python",
+      "wellness",
+      "zero-dependency"
+    ],
+    "language": "Python",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-11-03T04:07:30Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-03T08:00:02.625Z",
+  "statut": "nouveau"
+}

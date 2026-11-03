@@ -1,0 +1,26 @@
+{
+  "id": "b32e68b279bc5ed64a2cff03ff5e8f534c4b8816",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/Agent-Operating-System/emailwarmup-mcp",
+  "title": "ai.bobwork/emailwarmup",
+  "author": "ai.bobwork",
+  "publishedAt": "2026-11-02T13:29:36.928Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Warm up mailboxes, check the ready-for-outbound gate, run cold email and get checkout links.",
+  "raw": {
+    "name": "ai.bobwork/emailwarmup",
+    "version": "1.0.0",
+    "repository": "https://github.com/Agent-Operating-System/emailwarmup-mcp",
+    "websiteUrl": "https://emailwarmup.bobwork.ai/",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-11-02T13:29:36.928492Z"
+  },
+  "collecteLe": "2026-11-03T08:00:02.625Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "142f6f32ad1bf977a8635253e8983fb9827ed50c",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/alphaparkinc/genpark-personal-agent-cardiac-ventricular-effective-arterial-elastance-ea-skill",
+  "title": "alphaparkinc/genpark-personal-agent-cardiac-ventricular-effective-arterial-elastance-ea-skill",
+  "author": "alphaparkinc",
+  "publishedAt": "2026-11-03T05:02:05.000Z",
+  "stars": 7,
+  "score": 5,
+  "description": "Deterministic personal agent skill for calculating Effective Arterial Elastance (Ea), End-Systolic Elastance (Ees), and Ventriculo-Arterial Coupling.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agent",
+      "genpark",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "openclaw",
+      "personal-agent",
+      "production-ready",
+      "productivity",
+      "python",
+      "wellness",
+      "zero-dependency"
+    ],
+    "language": "Python",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-11-03T05:02:35Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-03T08:00:02.625Z",
+  "statut": "nouveau"
+}

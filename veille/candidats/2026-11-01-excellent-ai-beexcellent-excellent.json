@@ -1,0 +1,26 @@
+{
+  "id": "bccb3c0c5cb51d5be20968b20ed6e8bbfe98b01f",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://beexcellent.ai/mcp",
+  "title": "Excellent (ai.beexcellent/excellent)",
+  "author": "ai.beexcellent",
+  "publishedAt": "2026-10-31T10:20:30.889Z",
+  "stars": 0,
+  "score": -4,
+  "description": "Run your restaurant group's events, leads, invoices and marketing drafts from your AI assistant.",
+  "raw": {
+    "name": "ai.beexcellent/excellent",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://beexcellent.ai/mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-31T10:20:30.889757Z"
+  },
+  "collecteLe": "2026-11-01T08:00:02.686Z",
+  "statut": "nouveau"
+}

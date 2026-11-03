@@ -1,0 +1,30 @@
+{
+  "id": "ec6f7074d8f780278c6d8da68b9192cd61a132e4",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/fangdididi/mechanism-sheet",
+  "title": "fangdididi/mechanism-sheet",
+  "author": "fangdididi",
+  "publishedAt": "2026-11-01T00:22:49.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Agent skill: reduce a machine to one driver + standard elements with graded real dimensions, solve and check the full cycle, then hand renderers a pose table, key poses and checked numbers. 中英双语.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "claude-skills",
+      "explainer",
+      "kinematics",
+      "linkage",
+      "mechanism"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-01T00:22:54Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-01T08:00:02.686Z",
+  "statut": "nouveau"
+}

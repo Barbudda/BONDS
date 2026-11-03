@@ -1,0 +1,30 @@
+{
+  "id": "c6b4f7c092188413480be74581dbe53b497af1ce",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/abuzarhamza/show-me-k",
+  "title": "abuzarhamza/show-me-k",
+  "author": "abuzarhamza",
+  "publishedAt": "2026-11-03T06:23:49.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Skills that help humans understand what agents changed. /show-me-mr explains a PR/MR with STE text, diagrams, Markdown, HTML, and video.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "code-review",
+      "merge-request",
+      "pull-request",
+      "skills"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-11-03T06:34:19Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-03T08:00:02.625Z",
+  "statut": "nouveau"
+}

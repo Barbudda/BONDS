@@ -1,6 +1,6 @@
 {
   "atom-feeds": {
-    "lastRun": "2026-10-29T11:20:18.808Z"
+    "lastRun": "2026-11-03T08:00:02.625Z"
   },
   "awesome-diff": {
     "lists": {
@@ -313,7 +313,7 @@
         ]
       },
       "VoltAgent/awesome-agent-skills": {
-        "hash": "ea233b7d966ebe5e3c4debb319a5800fa77b6ecf",
+        "hash": "60bce1fa46aa8da88961a48779b5d74a0196bc50",
         "links": [
           "VoltAgent/voltagent",
           "user-attachments/assets",
@@ -647,11 +647,26 @@
           "verdikta/verdikta-applications",
           "jgsystemsconsulting/jgs-se-knowledge-packs",
           "KalarisLabs/research-agent-skills",
-          "danoszz/penthera"
+          "danoszz/penthera",
+          "zilliztech/milvus-skill",
+          "heygen-com/hyperframes",
+          "firecrawl/cli",
+          "appeeky/aso-skills",
+          "arcmira/mcp",
+          "JimmySadek/video-fetcher-to-markdown",
+          "bablobanov/hermes-agent-telegram-checklist",
+          "MetcalfSolutions/Satori",
+          "salemalem/npmscan-mcp-plugin",
+          "krisyangdev/motionboard",
+          "GAURAV-1313/codecall",
+          "9929y/mesh-gradient-generation",
+          "mobbin/skills",
+          "awrshift/agent-memory-kit",
+          "tinqiao-oss/engramory"
         ]
       },
       "punkpeye/awesome-mcp-servers": {
-        "hash": "374d47d8a881a80f93e015b007e69a4de7928960",
+        "hash": "13c6f14e87a9627894fec9e770f852bebc07216b",
         "links": [
           "punkpeye/awesome-mcp-clients",
           "punkpeye/awesome-remote-mcp-servers",
@@ -5536,20 +5551,21 @@
           "vitofico/galley",
           "imnoo-team/drawing-anonymizer-mcp",
           "manueltarouca/qbt-kit",
-          "tekspry/DotnetFastMCP"
+          "tekspry/DotnetFastMCP",
+          "jackjin1997/markindex"
         ]
       }
     },
-    "lastRun": "2026-10-29T11:20:18.808Z"
+    "lastRun": "2026-11-03T08:00:02.625Z"
   },
   "github-search": {
-    "lastRun": "2026-10-29T11:20:18.808Z"
+    "lastRun": "2026-11-03T08:00:02.625Z"
   },
   "github-trending": {
-    "lastRun": "2026-10-29T11:20:18.808Z"
+    "lastRun": "2026-11-03T08:00:02.625Z"
   },
   "hn": {
-    "lastRun": "2026-10-29T11:20:18.808Z"
+    "lastRun": "2026-11-03T08:00:02.625Z"
   },
   "marketplaces": {
     "plugins": {
@@ -8156,17 +8172,17 @@
         "zyte-web-data"
       ]
     },
-    "lastRun": "2026-10-29T11:20:18.808Z"
+    "lastRun": "2026-11-03T08:00:02.625Z"
   },
   "mcp-registry": {
-    "cursor": "2026-09-07T00:14:34.354258Z",
-    "lastRun": "2026-10-29T11:20:18.808Z"
+    "cursor": "2026-09-07T01:57:10.52287Z",
+    "lastRun": "2026-11-03T08:00:02.625Z"
   },
   "npm": {
-    "lastRun": "2026-10-29T11:20:18.808Z"
+    "lastRun": "2026-11-03T08:00:02.625Z"
   },
   "rss": {
-    "lastRun": "2026-10-29T11:20:18.808Z"
+    "lastRun": "2026-11-03T08:00:02.625Z"
   },
   "best-skills": {
     "vus": [
@@ -8355,8 +8371,44 @@
       "skills.sh:emilkowalski/apple-design",
       "skills.sh:emilkowalski/review-animations",
       "skills.sh:mattpocock/chief-of-staff",
-      "skills.sh:emilkowalski/animate"
+      "skills.sh:emilkowalski/animate",
+      "skills.sh:uizze/image-to-ui",
+      "skills.sh:skills-shell/web-search",
+      "skills.sh:skills-shell/python-executor",
+      "skills.sh:skills-shell/infsh-cli",
+      "skills.sh:skills-shell/agent-tools",
+      "skills.sh:skills-shell/remotion-render",
+      "skills.sh:emilkowalski/improve-animations",
+      "skills.sh:emilkowalski/find-animation-opportunities",
+      "skills.sh:microsoft/azure-diagnostics",
+      "skills.sh:microsoft/azure-validate",
+      "skills.sh:microsoft/microsoft-foundry",
+      "skills.sh:microsoft/azure-kubernetes",
+      "skills.sh:microsoft/azure-prepare",
+      "skills.sh:microsoft/azure-ai",
+      "skills.sh:microsoft/azure-deploy",
+      "skills.sh:microsoft/azure-enterprise-infra-planner",
+      "skills.sh:microsoft/azure-storage",
+      "skills.sh:microsoft/azure-upgrade",
+      "skills.sh:microsoft/azure-compliance",
+      "skills.sh:microsoft/appinsights-instrumentation",
+      "skills.sh:microsoft/azure-quotas",
+      "skills.sh:microsoft/azure-resource-visualizer",
+      "skills.sh:microsoft/azure-resource-lookup",
+      "skills.sh:microsoft/azure-kusto",
+      "skills.sh:microsoft/azure-app-onboard-prereq",
+      "skills.sh:microsoft/entra-app-registration",
+      "skills.sh:microsoft/airunway-aks-setup",
+      "skills.sh:microsoft/azure-reliability",
+      "skills.sh:microsoft/azure-app-onboard",
+      "skills.sh:microsoft/azure-compute",
+      "skills.sh:microsoft/azure-cloud-migrate",
+      "skills.sh:microsoft/azure-messaging",
+      "skills.sh:microsoft/azure-aigateway",
+      "skills.sh:microsoft/python-appservice-deploy",
+      "skills.sh:microsoft/entra-agent-id",
+      "skills.sh:microsoft/discover-azure-skills"
     ],
-    "lastRun": "2026-10-29T11:20:18.808Z"
+    "lastRun": "2026-11-03T08:00:02.625Z"
   }
 }

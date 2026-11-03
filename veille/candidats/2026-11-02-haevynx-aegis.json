@@ -1,0 +1,32 @@
+{
+  "id": "96a11c591271fa9797909ea43ad6382e07e9a554",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/haevynx/aegis",
+  "title": "haevynx/aegis",
+  "author": "haevynx",
+  "publishedAt": "2026-11-02T04:04:33.000Z",
+  "stars": 1,
+  "score": 1,
+  "description": "Agent Skills + CLI that learn an insurance backend and its business features from a reference app, then integrate them into any stack and any state manager (Learn → Ask → Do).",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "api-integration",
+      "claude-code",
+      "cli",
+      "codex",
+      "flutter",
+      "insurance",
+      "react-native"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-11-02T08:10:47Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-02T08:11:55.749Z",
+  "statut": "nouveau"
+}

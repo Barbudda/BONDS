@@ -1,0 +1,34 @@
+{
+  "id": "f674753ad7880d19733fd8d94e2bf545ceb82ca5",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/AgentsMesh/YoloShell",
+  "title": "AgentsMesh/YoloShell",
+  "author": "AgentsMesh",
+  "publishedAt": "2026-11-03T07:01:14.000Z",
+  "stars": 0,
+  "score": 1,
+  "description": "Persistent terminals and a TUI workspace for coding agents",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "ai-agents",
+      "bazel",
+      "claude-code",
+      "codex",
+      "developer-tools",
+      "pty",
+      "rust",
+      "terminal",
+      "tui",
+      "web-terminal"
+    ],
+    "language": "Rust",
+    "license": "MIT",
+    "pushed_at": "2026-11-03T07:57:45Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-03T08:00:02.625Z",
+  "statut": "nouveau"
+}

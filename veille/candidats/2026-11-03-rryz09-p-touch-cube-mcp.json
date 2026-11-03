@@ -1,0 +1,32 @@
+{
+  "id": "a5652b097af86c6333d0fd1eabdccc3b8e2e9bae",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/RRYZ09/p-touch-cube-mcp",
+  "title": "RRYZ09/p-touch-cube-mcp",
+  "author": "RRYZ09",
+  "publishedAt": "2026-11-03T05:18:14.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Brother P-touch CUBE (PT-P300BT) に Bluetooth で直接ラベルを印刷する MCP サーバー(日本語の文字に対応、画像は実験中、Linux)",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "bluetooth",
+      "brother",
+      "claude",
+      "label-printer",
+      "mcp",
+      "mcp-server",
+      "p-touch",
+      "python"
+    ],
+    "language": "Python",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-11-03T06:41:01Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-03T08:00:02.625Z",
+  "statut": "nouveau"
+}

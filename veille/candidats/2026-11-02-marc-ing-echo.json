@@ -1,0 +1,31 @@
+{
+  "id": "7295e41c89296359477d4145445f8a7de2c033f6",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/marc-ing/Echo",
+  "title": "marc-ing/Echo",
+  "author": "marc-ing",
+  "publishedAt": "2026-11-02T04:14:40.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Echo：可观测、可扩展的个人 AI Agent 工作台，支持流式对话、工具调用、Skills、权限确认、运行追踪与定时任务。基于 Vue 3 和 FastAPI。",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agent",
+      "fastapi",
+      "llm",
+      "observability",
+      "tool-calling",
+      "vue3"
+    ],
+    "language": "Vue",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-11-02T04:15:06Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-02T08:11:55.749Z",
+  "statut": "nouveau"
+}

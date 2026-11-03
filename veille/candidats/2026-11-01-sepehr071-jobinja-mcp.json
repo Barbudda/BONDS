@@ -1,0 +1,37 @@
+{
+  "id": "fedea3e5403bec7c7afb95a591657822d8e467e4",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/sepehr071/jobinja-mcp",
+  "title": "sepehr071/jobinja-mcp",
+  "author": "sepehr071",
+  "publishedAt": "2026-11-01T07:36:27.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Unofficial read-only MCP server for Jobinja (jobinja.ir), the Iranian job portal: job search, ad details, companies, top-50 scores. No API key. For Claude, Cursor, Copilot.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "careers",
+      "claude",
+      "companies",
+      "iran",
+      "job-search",
+      "jobinja",
+      "jobinja-ir",
+      "jobs",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "persian",
+      "recruitment"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-01T07:36:46Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-01T08:00:02.686Z",
+  "statut": "nouveau"
+}

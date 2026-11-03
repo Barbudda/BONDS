@@ -1,0 +1,35 @@
+{
+  "id": "a764e2c032622c106ee244630547909209b4e72d",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/TangRj-Git/codex-image-generation",
+  "title": "TangRj-Git/codex-image-generation",
+  "author": "TangRj-Git",
+  "publishedAt": "2026-10-31T18:35:53.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "基于 FastMCP 的 Codex 图片生成与编辑工具，复用已有中转站的 URL、API Key 和模型配置，支持 PNG、JPEG、WebP，并将图片保存到当前项目或指定目录。",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "codex",
+      "fastmcp",
+      "image-editing",
+      "image-generation",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "openai-api",
+      "python",
+      "responses-api",
+      "uv"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-01T07:03:01Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-01T08:00:02.686Z",
+  "statut": "nouveau"
+}

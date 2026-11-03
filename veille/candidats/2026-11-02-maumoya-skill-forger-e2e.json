@@ -1,0 +1,39 @@
+{
+  "id": "d118a403bfef44950526dbb4d87f8a81a1f85aef",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/maumoya/skill-forger-e2e",
+  "title": "maumoya/skill-forger-e2e",
+  "author": "maumoya",
+  "publishedAt": "2026-11-02T02:42:36.000Z",
+  "stars": 1,
+  "score": 5,
+  "description": "Make an agent skill end to end: decide, define, author, test with evals, package as a Claude Code plugin, secure, launch and measure. Eight gated phases, a scaffold script and a keyless linter.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-skill",
+      "developer-tools",
+      "evals",
+      "linter",
+      "open-source",
+      "openssf-scorecard",
+      "scaffold",
+      "skill-authoring",
+      "skill-creator",
+      "skills",
+      "slsa"
+    ],
+    "language": "Shell",
+    "license": "MIT",
+    "pushed_at": "2026-11-02T05:48:32Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-02T08:11:55.749Z",
+  "statut": "nouveau"
+}

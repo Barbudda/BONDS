@@ -1,0 +1,38 @@
+{
+  "id": "480d4fa9926003af7b683c707bceb813e30d6b01",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/sepehr071/zoomit-mcp",
+  "title": "sepehr071/zoomit-mcp",
+  "author": "sepehr071",
+  "publishedAt": "2026-11-01T06:59:37.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Unofficial read-only MCP server for Zoomit (zoomit.ir/product, Zoobin): phone, laptop and GPU specs, shop prices in Toman, price history, comparisons. No API key. For Claude, Cursor, Copilot.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "claude",
+      "gpu",
+      "iran",
+      "laptop",
+      "mcp",
+      "mcp-server",
+      "mobile",
+      "model-context-protocol",
+      "persian",
+      "price-comparison",
+      "specs",
+      "toman",
+      "zoobin",
+      "zoomit"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-01T07:07:27Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-01T08:00:02.686Z",
+  "statut": "nouveau"
+}

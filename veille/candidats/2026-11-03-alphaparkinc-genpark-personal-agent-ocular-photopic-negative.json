@@ -1,0 +1,36 @@
+{
+  "id": "bbeab138262f3c78d8940a6981c0cbd767dc86b8",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/alphaparkinc/genpark-personal-agent-ocular-photopic-negative-response-phnr-glaucoma-skill",
+  "title": "alphaparkinc/genpark-personal-agent-ocular-photopic-negative-response-phnr-glaucoma-skill",
+  "author": "alphaparkinc",
+  "publishedAt": "2026-11-03T05:13:04.000Z",
+  "stars": 7,
+  "score": 5,
+  "description": "Deterministic personal agent skill for calculating ERG Photopic Negative Response (PhNR) amplitude, PhNR/b-wave ratio, and retinal ganglion cell health.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agent",
+      "genpark",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "openclaw",
+      "personal-agent",
+      "production-ready",
+      "productivity",
+      "python",
+      "wellness",
+      "zero-dependency"
+    ],
+    "language": "Python",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-11-03T05:13:31Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-03T08:00:02.625Z",
+  "statut": "nouveau"
+}

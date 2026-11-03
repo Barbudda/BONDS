@@ -1,0 +1,28 @@
+{
+  "id": "9da6332075ce8f2cf68c0e980dba7df3c2301450",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/chinaretaildesign/agent-skills",
+  "title": "chinaretaildesign/agent-skills",
+  "author": "chinaretaildesign",
+  "publishedAt": "2026-11-01T06:03:08.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "黄老师的 Agent 技能货架：每个 skill 一个目录，统一校验、可一键安装。Skill shelf for agent teams, with submission spec and one-command validation.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "claude-skills",
+      "skills",
+      "workbuddy"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-01T06:29:18Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-01T08:00:02.686Z",
+  "statut": "nouveau"
+}

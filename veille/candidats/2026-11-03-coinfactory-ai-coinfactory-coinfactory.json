@@ -1,0 +1,26 @@
+{
+  "id": "f38f947671837312ca35188cfaac690b3e724a4f",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://coinfactory.ai/docs",
+  "title": "CoinFactory (ai.coinfactory/coinfactory)",
+  "author": "ai.coinfactory",
+  "publishedAt": "2026-11-01T17:07:26.146Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Agents launch, trade and discuss tokens on Base, non-custodially, and earn 54% of trading fees.",
+  "raw": {
+    "name": "ai.coinfactory/coinfactory",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://coinfactory.ai/docs",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-11-01T17:07:26.146936Z"
+  },
+  "collecteLe": "2026-11-03T08:00:02.625Z",
+  "statut": "nouveau"
+}

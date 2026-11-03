@@ -1,0 +1,34 @@
+{
+  "id": "6f1ae71f6a954a1078370f7e813ee6d662e3ec0b",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/nirholas/three-ws-3d-skills",
+  "title": "nirholas/three-ws-3d-skills",
+  "author": "nirholas",
+  "publishedAt": "2026-11-03T03:23:12.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Text and images to 3D: generate textured GLB models, rigged animation-ready avatars, auto-rig an existing model, search 3D assets, and embed a live avatar on any site. Free lanes, no account, no key.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "3d",
+      "agent-skills",
+      "avatar",
+      "claude-code-plugin",
+      "claude-skills",
+      "glb",
+      "mcp",
+      "rigging",
+      "text-to-3d",
+      "threejs"
+    ],
+    "language": null,
+    "license": "Apache-2.0",
+    "pushed_at": "2026-11-03T03:23:18Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-03T08:00:02.625Z",
+  "statut": "nouveau"
+}

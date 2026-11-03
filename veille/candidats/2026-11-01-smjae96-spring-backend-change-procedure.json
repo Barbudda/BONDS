@@ -1,0 +1,28 @@
+{
+  "id": "5f5c576934e732849699eafd9af444e11b52a2b3",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/smjae96/spring-backend-change-procedure",
+  "title": "smjae96/spring-backend-change-procedure",
+  "author": "smjae96",
+  "publishedAt": "2026-11-01T07:30:57.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Spring Boot 백엔드 코드를 바꿀 때 따르는 표준 작업 절차 Claude 스킬",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "claude",
+      "claude-code",
+      "claude-skills"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-11-01T07:59:10Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-01T08:00:02.686Z",
+  "statut": "nouveau"
+}

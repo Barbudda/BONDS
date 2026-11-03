@@ -1,0 +1,39 @@
+{
+  "id": "5204f6cbb1d0147e94c0df2288abd124b7de3c29",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/kimi94279-glitch/openstem-mcp",
+  "title": "kimi94279-glitch/openstem-mcp",
+  "author": "kimi94279-glitch",
+  "publishedAt": "2026-11-03T03:44:14.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "이공계 공부용 MCP 서버: 학술 그림·풀이 검산·강의 자료 읽기·시험지/치트시트/슬라이드 만들기·학교 LMS 연결 (Claude, ChatGPT)",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "canvas-lms",
+      "chatgpt",
+      "claude",
+      "education",
+      "hwp",
+      "korean",
+      "latex",
+      "lms",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "moodle",
+      "stem",
+      "sympy",
+      "tikz"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-03T05:51:25Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-03T08:00:02.625Z",
+  "statut": "nouveau"
+}

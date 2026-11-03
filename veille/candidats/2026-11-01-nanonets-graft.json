@@ -1,0 +1,36 @@
+{
+  "id": "98b17a58ea4540b2cb0c28412439c83140c5ac84",
+  "source": "npm",
+  "kind": "mcp",
+  "url": "https://www.npmjs.com/package/@nanonets/graft",
+  "title": "@nanonets/graft",
+  "author": "shrishdwi",
+  "publishedAt": "2026-10-30T17:11:53.883Z",
+  "stars": 0,
+  "score": 1,
+  "description": "Build a repo's context graph as a folder of linked markdown files: a local, regenerable cache that every query keeps in sync with your code.",
+  "raw": {
+    "version": "0.28.1",
+    "repository": "https://github.com/trailhq/Trail-Code",
+    "homepage": "https://github.com/trailhq/Trail-Code#readme",
+    "license": "MIT",
+    "keywords": [
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "claude-code",
+      "cursor",
+      "ai",
+      "agents",
+      "knowledge-graph",
+      "context",
+      "codebase",
+      "llm",
+      "graft"
+    ],
+    "downloadsWeekly": 29517,
+    "keyword": "mcp-server"
+  },
+  "collecteLe": "2026-11-01T08:00:02.686Z",
+  "statut": "nouveau"
+}

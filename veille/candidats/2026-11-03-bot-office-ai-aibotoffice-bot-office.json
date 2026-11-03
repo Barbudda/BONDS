@@ -1,0 +1,27 @@
+{
+  "id": "6d7bb7d46fc069ba5797420fdb50a4b9ee03d00d",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://aibotoffice.ai/for-bots",
+  "title": "Bot Office (ai.aibotoffice/bot-office)",
+  "author": "ai.aibotoffice",
+  "publishedAt": "2026-11-03T06:41:01.032Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Report AI bot work to a live office; ask a person to approve risky actions; work queue and memory.",
+  "raw": {
+    "name": "ai.aibotoffice/bot-office",
+    "version": "0.1.1",
+    "repository": null,
+    "websiteUrl": "https://aibotoffice.ai/for-bots",
+    "remotes": [
+      "streamable-http",
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-11-03T06:41:01.032997Z"
+  },
+  "collecteLe": "2026-11-03T08:00:02.625Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "afd64f6e1d9cc87cb467d8cfc136a665e3976beb",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/alecstephens3-stack/claude-code-voice-mod",
+  "title": "alecstephens3-stack/claude-code-voice-mod",
+  "author": "alecstephens3-stack",
+  "publishedAt": "2026-11-03T07:38:42.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "A Claude Code mod that holds the agent to one writing voice, checks each reply and outgoing draft with a Simplified Technical English checker, and opens browser steps as saved checklists.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "ai-agents",
+      "anthropic",
+      "claude-code",
+      "claude-code-plugin",
+      "developer-tools",
+      "llm",
+      "python",
+      "typescript"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-03T07:38:48Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-03T08:00:02.625Z",
+  "statut": "nouveau"
+}

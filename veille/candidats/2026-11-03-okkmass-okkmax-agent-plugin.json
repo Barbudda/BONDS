@@ -1,0 +1,32 @@
+{
+  "id": "a792305c977e8210c9a70fd6867cc7aac2572899",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Okkmass/okkmax-agent-plugin",
+  "title": "Okkmass/okkmax-agent-plugin",
+  "author": "Okkmass",
+  "publishedAt": "2026-11-03T07:07:34.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Read-only MCP server configuration and Agent Skills for querying OkkMax AI API relay measurements.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-api",
+      "api-relay",
+      "chatgpt",
+      "claude-code",
+      "codex",
+      "mcp",
+      "model-context-protocol"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-11-03T07:10:13Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-03T08:00:02.625Z",
+  "statut": "nouveau"
+}

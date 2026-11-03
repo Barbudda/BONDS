@@ -1,0 +1,30 @@
+{
+  "id": "2108335c79d15b2483eda7d8299e26efddfa0656",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/ljh718/agent-run-casebook",
+  "title": "ljh718/agent-run-casebook",
+  "author": "ljh718",
+  "publishedAt": "2026-11-03T02:13:34.000Z",
+  "stars": 2,
+  "score": 4,
+  "description": "Turn Agent runs into verifiable, shareable offline casebooks.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "dsh",
+      "evidence",
+      "python",
+      "redaction",
+      "workbuddy"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-03T05:18:23Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-03T08:00:02.625Z",
+  "statut": "nouveau"
+}

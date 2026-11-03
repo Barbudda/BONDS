@@ -1,0 +1,26 @@
+{
+  "id": "c70a844e22d8e93144c76ec3ef42195196db4e16",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/a1lane/a1lane-mcp",
+  "title": "A1 Lane (ai.a1lane/a1lane)",
+  "author": "ai.a1lane",
+  "publishedAt": "2026-11-03T05:54:59.392Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Schedule and publish to X, Bluesky, Mastodon, Discord, Telegram; marked live only after read-back.",
+  "raw": {
+    "name": "ai.a1lane/a1lane",
+    "version": "1.6.0",
+    "repository": "https://github.com/a1lane/a1lane-mcp",
+    "websiteUrl": "https://a1lane.ai/docs/mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-11-03T05:54:59.392687Z"
+  },
+  "collecteLe": "2026-11-03T08:00:02.625Z",
+  "statut": "nouveau"
+}

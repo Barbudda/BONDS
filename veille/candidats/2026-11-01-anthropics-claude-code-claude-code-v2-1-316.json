@@ -1,0 +1,20 @@
+{
+  "id": "1ac62f843edf24f0b022c5f3ee22ac06f5879149",
+  "source": "atom-feeds",
+  "kind": "cli",
+  "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.316",
+  "title": "anthropics/claude-code — Claude Code v2.1.316",
+  "author": null,
+  "publishedAt": "2026-10-31T01:01:10.000Z",
+  "stars": 0,
+  "score": 7,
+  "description": "• Added CLAUDE_CODE_DISABLE_ULTRATHINK, which turns the ultrathink keyword off • Added pooled group budgets to the Claude apps gateway: one monthly budget that a group's members share, on top of each member's own limit, set with pooled_budget on the spend limits admin API • Added CLAUDE_CODE_DISABLE",
+  "raw": {
+    "repo": "anthropics/claude-code",
+    "feed": "changelog",
+    "feedUrl": "https://raw.githubusercontent.com/anthropics/claude-code/main/feed.xml",
+    "entryId": "https://github.com/anthropics/claude-code/releases/tag/v2.1.316"
+  },
+  "collecteLe": "2026-11-01T08:00:02.686Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "c381ab52e8267610dd5362f1925e2703591bdb2a",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/geodelab/aws-data-agent-bench",
+  "title": "geodelab/aws-data-agent-bench",
+  "author": "geodelab",
+  "publishedAt": "2026-11-02T07:41:13.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Open benchmark for AI coding agents doing real data work on AWS: Amazon Redshift tasks, with and without agent skills.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "amazon-redshift",
+      "aws",
+      "benchmark",
+      "claude-code",
+      "data-engineering",
+      "kiro",
+      "mcp"
+    ],
+    "language": "Python",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-11-02T07:41:21Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-02T08:11:55.749Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "99e9f5dfd21345720d62fbe46b2b876c55d006c1",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/theluckystrike/cpi-inflation-calculator-mcp",
+  "title": "theluckystrike/cpi-inflation-calculator-mcp",
+  "author": "theluckystrike",
+  "publishedAt": "2026-11-03T07:39:58.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "MCP server: CPI inflation calculator, official BLS data 1913 to latest month, raise vs inflation, Social Security COLA",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-tools",
+      "bls",
+      "claude",
+      "consumer-price-index",
+      "cpi",
+      "cpi-inflation-calculator",
+      "inflation",
+      "inflation-calculator",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "purchasing-power",
+      "real-wages",
+      "social-security-cola"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-11-03T07:49:22Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-03T08:00:02.625Z",
+  "statut": "nouveau"
+}

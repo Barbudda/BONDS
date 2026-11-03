@@ -1,0 +1,29 @@
+{
+  "id": "f5c6172260de40e669a90f60f60836c47b33ee1a",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/zht20070604/math-work-skill",
+  "title": "zht20070604/math-work-skill",
+  "author": "zht20070604",
+  "publishedAt": "2026-11-01T06:06:53.000Z",
+  "stars": 1,
+  "score": 4,
+  "description": "面向湖北地区数学建模比赛的 Claude Code 技能：多轮实战迭代，完整适配竞赛论文格式与评阅要求，现已开源",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "ai-agents",
+      "claude-code",
+      "claude-skills",
+      "cumcm",
+      "math-modeling"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-01T06:16:30Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-01T08:00:02.686Z",
+  "statut": "nouveau"
+}

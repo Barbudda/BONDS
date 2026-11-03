@@ -1,0 +1,31 @@
+{
+  "id": "3231030f2d3c9c86d4bec448b6b2ec60180de021",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Wither033/live2d-production",
+  "title": "Wither033/live2d-production",
+  "author": "Wither033",
+  "publishedAt": "2026-11-02T04:15:16.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "A Codex skill for turning character art into a face-tracked Live2D avatar with Photoshop, Cubism and VTube Studio.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "codex-skill",
+      "face-tracking",
+      "live2d",
+      "live2d-cubism",
+      "photoshop",
+      "vtube-studio"
+    ],
+    "language": "Python",
+    "license": null,
+    "pushed_at": "2026-11-02T05:00:04Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-02T08:11:55.749Z",
+  "statut": "nouveau"
+}

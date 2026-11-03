@@ -1,0 +1,39 @@
+{
+  "id": "144ad5de8faffe9d12b129b898efe8ceeedda785",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/theluckystrike/irs-mileage-rate-per-diem-mcp",
+  "title": "theluckystrike/irs-mileage-rate-per-diem-mcp",
+  "author": "theluckystrike",
+  "publishedAt": "2026-11-03T07:47:48.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "MCP server: IRS mileage rate 2026 (76 cents from July), GSA per diem rates by ZIP FY2026-27, IRS high-low per diem",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-tools",
+      "claude",
+      "gsa-per-diem",
+      "high-low-method",
+      "irs",
+      "irs-mileage-rate",
+      "mcp",
+      "mcp-server",
+      "mileage-rate",
+      "mileage-reimbursement",
+      "model-context-protocol",
+      "per-diem",
+      "per-diem-rates",
+      "standard-mileage-rate",
+      "travel-expenses"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-11-03T07:47:57Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-03T08:00:02.625Z",
+  "statut": "nouveau"
+}

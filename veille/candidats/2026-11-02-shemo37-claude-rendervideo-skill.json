@@ -1,0 +1,29 @@
+{
+  "id": "96183251fcc544a4aa23572e5816c8e44ae790a6",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Shemo37/claude-rendervideo-skill",
+  "title": "Shemo37/claude-rendervideo-skill",
+  "author": "Shemo37",
+  "publishedAt": "2026-11-02T02:50:55.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Turn a slide deck (or, with no deck, a manual, walkthrough or chat) into a narrated explainer video or a click-by-click software walkthrough",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "animation",
+      "claude-skills",
+      "motion",
+      "motion-graphics",
+      "video-generation"
+    ],
+    "language": "JavaScript",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-11-02T03:59:40Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-02T08:11:55.749Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "6eb71405c3422b9f68d421c01456bc6ed7c9f1bb",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/lCaptNemol/recall-deck-builder",
+  "title": "lCaptNemol/recall-deck-builder",
+  "author": "lCaptNemol",
+  "publishedAt": "2026-10-31T12:24:51.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Claude plugin that turns lectures, slides and notes into reviewed .recall flashcard decks for the Recall app",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "claude-plugin",
+      "claude-skills",
+      "education",
+      "flashcards"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-31T12:47:53Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-01T08:00:02.686Z",
+  "statut": "nouveau"
+}

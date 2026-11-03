@@ -1,0 +1,33 @@
+{
+  "id": "61448a337c3d8a9dc02b9a63205f79357d709197",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/taktekhq/lebanese-legislation",
+  "title": "taktekhq/lebanese-legislation",
+  "author": "taktekhq",
+  "publishedAt": "2026-10-30T08:33:38.000Z",
+  "stars": 1,
+  "score": 2,
+  "description": "Lebanese legislation: website, PostgreSQL, API, MCP and public data tools.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "arabic",
+      "law",
+      "lebanon",
+      "legal-data",
+      "legaltech",
+      "mcp",
+      "mcp-server",
+      "open-data",
+      "postgresql"
+    ],
+    "language": "Go",
+    "license": "MIT",
+    "pushed_at": "2026-11-01T06:09:49Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-01T08:00:02.686Z",
+  "statut": "nouveau"
+}

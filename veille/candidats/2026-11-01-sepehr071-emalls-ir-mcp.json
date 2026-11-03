@@ -1,0 +1,36 @@
+{
+  "id": "19d6ce1f4f3b9eb0685ba33b672011f8ba241589",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/sepehr071/emalls-ir-mcp",
+  "title": "sepehr071/emalls-ir-mcp",
+  "author": "sepehr071",
+  "publishedAt": "2026-11-01T07:01:18.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Unofficial read-only MCP server for Emalls (emalls.ir), the Iranian price comparison site: products, shop offers, price history. No API key. For Claude, Cursor, Copilot.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "claude",
+      "ecommerce",
+      "emalls",
+      "emalls-ir",
+      "iran",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "persian",
+      "price-comparison",
+      "price-history",
+      "shopping"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-01T07:13:04Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-01T08:00:02.686Z",
+  "statut": "nouveau"
+}

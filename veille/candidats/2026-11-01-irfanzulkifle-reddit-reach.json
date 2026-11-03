@@ -1,0 +1,41 @@
+{
+  "id": "0ad8ef5633b78492163a44058a39133bcb7c6d46",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/irfanzulkifle/reddit-reach",
+  "title": "irfanzulkifle/reddit-reach",
+  "author": "irfanzulkifle",
+  "publishedAt": "2026-11-01T07:00:36.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Give an AI agent eyes on Reddit from a host Reddit blocks. Public posts and comments via Arctic Shift: no account, no API key, no proxy. JSON output, a CLI and a ready-made agent skill.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agent-tools",
+      "ai-agents",
+      "arctic-shift",
+      "cli",
+      "datacenter-ip",
+      "hermes-agent",
+      "json-api",
+      "llm",
+      "llm-tools",
+      "no-auth",
+      "python",
+      "reddit",
+      "reddit-archive",
+      "reddit-scraper",
+      "tool-use",
+      "web-scraping"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-01T07:12:55Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-01T08:00:02.686Z",
+  "statut": "nouveau"
+}

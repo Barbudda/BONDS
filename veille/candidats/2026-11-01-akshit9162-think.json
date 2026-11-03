@@ -1,0 +1,34 @@
+{
+  "id": "7f2c3b106cd1c3fd68af3b5d1dba3b66219d27ec",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/akshit9162/think",
+  "title": "akshit9162/think",
+  "author": "akshit9162",
+  "publishedAt": "2026-10-31T18:46:07.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Mental models that end in a decision, not a lecture. Claude Code skill: picks the 3-5 of ~50 models that fit your situation and returns one call, one next step and a kill criterion.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-skills",
+      "decision-making",
+      "first-principles",
+      "mental-models",
+      "premortem",
+      "productivity",
+      "thinking-tools"
+    ],
+    "language": null,
+    "license": "NOASSERTION",
+    "pushed_at": "2026-10-31T23:23:57Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-01T08:00:02.686Z",
+  "statut": "nouveau"
+}

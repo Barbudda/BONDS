@@ -1,0 +1,31 @@
+{
+  "id": "04eed0e394093e1b3638bd8203b3e1896125b5d1",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/APIStock/api-stock-openclaw",
+  "title": "APIStock/api-stock-openclaw",
+  "author": "APIStock",
+  "publishedAt": "2026-11-03T07:24:03.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "OpenClaw skill for AI image, video and music generation through one API key — API Stock",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "ai-image",
+      "ai-music",
+      "ai-video",
+      "openclaw",
+      "openclaw-skill"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-03T07:24:21Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-03T08:00:02.625Z",
+  "statut": "nouveau"
+}

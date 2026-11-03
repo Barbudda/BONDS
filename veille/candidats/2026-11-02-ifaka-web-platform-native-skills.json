@@ -1,0 +1,30 @@
+{
+  "id": "dc3d39df41e25555a1ed20b688ff5ed6868e7931",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/IFAKA/web-platform-native-skills",
+  "title": "IFAKA/web-platform-native-skills",
+  "author": "IFAKA",
+  "publishedAt": "2026-11-02T07:53:20.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Three standards-first agent skills for HTML, CSS and JavaScript: check the platform before writing custom UI code.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "claude-skills",
+      "css",
+      "html",
+      "javascript",
+      "web-standards"
+    ],
+    "language": null,
+    "license": null,
+    "pushed_at": "2026-11-02T07:53:26Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-02T08:11:55.749Z",
+  "statut": "nouveau"
+}

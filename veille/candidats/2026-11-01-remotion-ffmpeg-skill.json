@@ -1,0 +1,37 @@
+{
+  "id": "fbbfa40513b46609fed9f6261804513c2cd58eaa",
+  "source": "npm",
+  "kind": "skill",
+  "url": "https://www.npmjs.com/package/remotion-ffmpeg-skill",
+  "title": "remotion-ffmpeg-skill",
+  "author": "kajisho5",
+  "publishedAt": "2026-10-31T18:40:32.279Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent Skill: ffmpeg-skill measures the footage, Remotion draws the motion graphics from those measurements, ffmpeg-skill checks and delivers the result. Timeline-driven captions, silence jump cuts and audio-peak motion with probe-first / verify-last rende",
+  "raw": {
+    "version": "0.12.1",
+    "repository": "https://github.com/kajisho5/remotion-ffmpeg-skill",
+    "homepage": "https://github.com/kajisho5/remotion-ffmpeg-skill#readme",
+    "license": "MIT",
+    "keywords": [
+      "remotion",
+      "ffmpeg",
+      "ffmpeg-skill",
+      "video",
+      "motion-graphics",
+      "captions",
+      "agent-skill",
+      "agent-skills",
+      "claude-code",
+      "claude-skill",
+      "cursor",
+      "codex",
+      "ai-agents"
+    ],
+    "downloadsWeekly": 2178,
+    "keyword": "claude-skill"
+  },
+  "collecteLe": "2026-11-01T08:00:02.686Z",
+  "statut": "nouveau"
+}

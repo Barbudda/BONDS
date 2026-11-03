@@ -1,0 +1,38 @@
+{
+  "id": "4fc27ee0292158a69a4957b061d5ef38132ca891",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Esmail-sarhadi/esp32-agent-skills",
+  "title": "Esmail-sarhadi/esp32-agent-skills",
+  "author": "Esmail-sarhadi",
+  "publishedAt": "2026-10-31T10:21:26.000Z",
+  "stars": 1,
+  "score": 5,
+  "description": "Eleven agent skills and four checkers that stop AI coding agents from writing ESP32 firmware that compiles and then kills the board.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "claude-code",
+      "developer-tools",
+      "embedded",
+      "esp32",
+      "firmware",
+      "freertos",
+      "gpio",
+      "i2c",
+      "iot",
+      "modbus",
+      "ota",
+      "platformio"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-01T06:06:33Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-01T08:00:02.686Z",
+  "statut": "nouveau"
+}

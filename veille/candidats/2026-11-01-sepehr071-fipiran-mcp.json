@@ -1,0 +1,38 @@
+{
+  "id": "8661e2f8d555e6bf76adcb6924eb9a5edc48ae92",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/sepehr071/fipiran-mcp",
+  "title": "sepehr071/fipiran-mcp",
+  "author": "sepehr071",
+  "publishedAt": "2026-11-01T07:43:36.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Unofficial read-only MCP server for Fipiran (fipiran.ir): Iranian mutual funds and ETFs, NAV, returns, size, managers. No API key. For Claude, Cursor, Copilot.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "claude",
+      "etf",
+      "fipiran",
+      "fund-returns",
+      "investment",
+      "iran",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "mutual-funds",
+      "nav",
+      "persian",
+      "tehran-stock-exchange",
+      "tse"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-01T07:43:42Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-01T08:00:02.686Z",
+  "statut": "nouveau"
+}

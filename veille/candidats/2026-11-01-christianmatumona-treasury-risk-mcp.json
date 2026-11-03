@@ -1,0 +1,35 @@
+{
+  "id": "0a638bca18d8c5f7c477a9a22b2016464f560aad",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/christianmatumona/treasury-risk-mcp",
+  "title": "christianmatumona/treasury-risk-mcp",
+  "author": "christianmatumona",
+  "publishedAt": "2026-11-01T07:32:10.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "MCP server: deterministic treasury risk, FX exposure, liquidity & payment decisions for AI CFO agents - pay per call in USDC (x402)",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "cfo",
+      "fintech",
+      "fx",
+      "liquidity",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "treasury",
+      "usdc",
+      "x402"
+    ],
+    "language": "JavaScript",
+    "license": "ISC",
+    "pushed_at": "2026-11-01T07:33:22Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-01T08:00:02.686Z",
+  "statut": "nouveau"
+}

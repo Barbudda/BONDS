@@ -1,0 +1,29 @@
+{
+  "id": "f0542e3ff8d418b25e61ecb311a565109fe524b1",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/Nabhyaraj-Sonagara/fine-print-reader",
+  "title": "Nabhyaraj-Sonagara/fine-print-reader",
+  "author": "Nabhyaraj-Sonagara",
+  "publishedAt": "2026-10-31T07:08:26.000Z",
+  "stars": 0,
+  "score": 0,
+  "description": "Claude plugin: turn photos of a legal document into a clean PDF, a plain-language summary, and risky-clause flags.",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "claude-code",
+      "claude-plugin",
+      "document-scanner",
+      "legal",
+      "pdf"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-31T07:08:39Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-01T08:00:02.686Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "a91b334863333b1c77df05a19fb2a455487a70fc",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/921-Jared/feature-test",
+  "title": "921-Jared/feature-test",
+  "author": "921-Jared",
+  "publishedAt": "2026-11-03T07:31:17.000Z",
+  "stars": 1,
+  "score": 1,
+  "description": "AI 接口级测试 skill:开发者写完功能,AI 完成接口测试并出报告——用例设计/执行/证据分级报告/机器可重放回归,面向 Spring Cloud 微服务,零依赖 Node runner",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "ai-testing",
+      "api-testing",
+      "claude-code",
+      "nodejs",
+      "ruoyi",
+      "skill",
+      "spring-cloud",
+      "test-automation"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-11-03T07:32:22Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-03T08:00:02.625Z",
+  "statut": "nouveau"
+}

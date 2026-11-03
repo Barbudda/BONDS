@@ -1,0 +1,30 @@
+{
+  "id": "9a897474d77dae89cced471296fe7371ba914c63",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/66DSurg/resolve-issue",
+  "title": "66DSurg/resolve-issue",
+  "author": "66DSurg",
+  "publishedAt": "2026-10-31T13:36:51.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "A Claude Code skill: take one issue from report to a verified branch. Rank-never-confirm diagnosis, spec, plan, parallel build, adversarial per-task verification, full gates. Distilled from ~400 lessons building a production app.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "ai-agents",
+      "claude-code",
+      "claude-skills",
+      "code-review",
+      "debugging",
+      "developer-tools"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-11-01T04:20:32Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-01T08:00:02.686Z",
+  "statut": "nouveau"
+}

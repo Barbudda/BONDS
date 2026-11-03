@@ -1,0 +1,29 @@
+{
+  "id": "920f00ebadbfb07e72d78d30c566864eec79b3a2",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/yandmed/skill-scout",
+  "title": "yandmed/skill-scout",
+  "author": "yandmed",
+  "publishedAt": "2026-11-03T00:20:02.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Finds, vets and installs the best Agent Skills for your project, inside Claude Code.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-skills",
+      "security"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-11-03T01:24:10Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-03T08:00:02.625Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "d342546ece3c9ad553aa9b4400581dcd0bfe3637",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/jisequilla/j3r3-okf-builder",
+  "title": "jisequilla/j3r3-okf-builder",
+  "author": "jisequilla",
+  "publishedAt": "2026-10-30T18:23:03.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Opinionated OKF (Open Knowledge Format) knowledge/1.0 profile + okf-builder plugin, one skills source projected to Claude Code, Copilot, Gemini CLI, Cowork and M365 Copilot",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "claude-plugin",
+      "gemini-cli",
+      "github-copilot",
+      "knowledge-management",
+      "okf",
+      "open-knowledge-format"
+    ],
+    "language": "Python",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-10-31T21:54:05Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-01T08:00:02.686Z",
+  "statut": "nouveau"
+}

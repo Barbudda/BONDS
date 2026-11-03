@@ -1,0 +1,42 @@
+{
+  "id": "be4da30452747f75911f84aafd4f1bbcc4be1240",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/risingjerry/lifetrace",
+  "title": "risingjerry/lifetrace",
+  "author": "risingjerry",
+  "publishedAt": "2026-11-02T00:54:11.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Local macOS activity recorder for you and your AI agents (Claude Code, Codex, MCP): time per app/window/URL, focus, idle/away, searchable on-screen text. JSON CLI. No screenshots.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "accessibility",
+      "activity-tracker",
+      "agent-skills",
+      "ai-agents",
+      "claude-code",
+      "cli",
+      "codex",
+      "focus",
+      "local-first",
+      "macos",
+      "mcp",
+      "mcp-server",
+      "privacy",
+      "productivity",
+      "quantified-self",
+      "screen-time",
+      "swift",
+      "time-tracking"
+    ],
+    "language": "Swift",
+    "license": "MIT",
+    "pushed_at": "2026-11-02T07:00:04Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-02T08:11:55.749Z",
+  "statut": "nouveau"
+}

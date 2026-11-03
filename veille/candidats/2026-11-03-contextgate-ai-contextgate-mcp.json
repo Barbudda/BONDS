@@ -1,0 +1,26 @@
+{
+  "id": "6603b96c44597097800c24dc5d9aa1d324aff3c1",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://www.contextgate.ai/",
+  "title": "ContextGate (ai.contextgate/mcp)",
+  "author": "ai.contextgate",
+  "publishedAt": "2026-11-03T07:38:11.402Z",
+  "stars": 0,
+  "score": 3,
+  "description": "MCP gateway: one connection for your AI apps, with tool policies, PII redaction and audit logs.",
+  "raw": {
+    "name": "ai.contextgate/mcp",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://www.contextgate.ai/",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-11-03T07:38:11.40298Z"
+  },
+  "collecteLe": "2026-11-03T08:00:02.625Z",
+  "statut": "nouveau"
+}

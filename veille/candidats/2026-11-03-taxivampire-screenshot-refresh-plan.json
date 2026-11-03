@@ -1,0 +1,32 @@
+{
+  "id": "68ab0eedadb255809c769532b9c340c95d17a254",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/taxivampire/screenshot-refresh-plan",
+  "title": "taxivampire/screenshot-refresh-plan",
+  "author": "taxivampire",
+  "publishedAt": "2026-11-03T06:40:32.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "A Codex skill to audit App Store and Google Play screenshots against current app captures, with an evidence-based refresh list by language, device, and image position.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "android",
+      "app-store",
+      "codex-skill",
+      "google-play",
+      "ios",
+      "localization",
+      "screenshots"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-03T06:44:23Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-03T08:00:02.625Z",
+  "statut": "nouveau"
+}

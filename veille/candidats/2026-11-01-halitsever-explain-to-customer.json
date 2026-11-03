@@ -1,0 +1,38 @@
+{
+  "id": "7d6aa9f879d2e4b2066b450a436748352bd6d823",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/halitsever/explain-to-customer",
+  "title": "halitsever/explain-to-customer",
+  "author": "halitsever",
+  "publishedAt": "2026-10-31T23:02:55.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent skill for Claude Code that turns a code change into a short client-ready video, slides and Mermaid diagrams, in the visual style you pick.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "anthropic",
+      "changelog",
+      "claude",
+      "claude-code",
+      "claude-skills",
+      "client-communication",
+      "developer-tools",
+      "explainer-video",
+      "hyperframes",
+      "mermaid",
+      "playwright",
+      "release-notes",
+      "video-generation"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-11-01T01:32:20Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-01T08:00:02.686Z",
+  "statut": "nouveau"
+}

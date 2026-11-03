@@ -1,0 +1,26 @@
+{
+  "id": "41fff382f8019037b2b31ee857624da5b7b42332",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://campaignmagic.ai/mcp",
+  "title": "Campaign Magic (ai.campaignmagic/campaign-magic)",
+  "author": "ai.campaignmagic",
+  "publishedAt": "2026-11-02T18:24:23.206Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Build and run AI image and video campaign flows on your Campaign Magic team's canvas.",
+  "raw": {
+    "name": "ai.campaignmagic/campaign-magic",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://campaignmagic.ai/mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-11-02T18:24:23.206247Z"
+  },
+  "collecteLe": "2026-11-03T08:00:02.625Z",
+  "statut": "nouveau"
+}

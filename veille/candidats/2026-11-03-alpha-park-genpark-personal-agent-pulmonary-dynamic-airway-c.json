@@ -1,0 +1,36 @@
+{
+  "id": "696ce9bcb8e55686c126e4f33419ece5be19e9c5",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/Alpha-Park/genpark-personal-agent-pulmonary-dynamic-airway-closing-pressure-pel-skill",
+  "title": "Alpha-Park/genpark-personal-agent-pulmonary-dynamic-airway-closing-pressure-pel-skill",
+  "author": "Alpha-Park",
+  "publishedAt": "2026-11-03T04:06:20.000Z",
+  "stars": 7,
+  "score": 5,
+  "description": "Deterministic personal agent skill for calculating Dynamic Airway Closing Pressure (P_cl), static recoil P_st(L), and transmural gradient.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agent",
+      "genpark",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "openclaw",
+      "personal-agent",
+      "production-ready",
+      "productivity",
+      "python",
+      "wellness",
+      "zero-dependency"
+    ],
+    "language": "Python",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-11-03T04:06:48Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-03T08:00:02.625Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "cb32a9bf8ec8ed43fb313432b24354a7864e1d55",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/zrack/security-audit-skill",
+  "title": "zrack/security-audit-skill",
+  "author": "zrack",
+  "publishedAt": "2026-11-03T05:19:44.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Evidence-backed security review skill for Claude Code and OpenAI Codex. Portable instructions, clear findings, and honest coverage limits.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-security",
+      "claude-code",
+      "codex",
+      "developer-tools",
+      "security-audit",
+      "security-review"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-03T07:38:49Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-03T08:00:02.625Z",
+  "statut": "nouveau"
+}

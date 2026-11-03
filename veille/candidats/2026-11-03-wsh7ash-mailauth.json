@@ -1,0 +1,30 @@
+{
+  "id": "347a41748531ef7c8f9e4957677e4ebd4b2c9881",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Wsh7Ash/mailauth",
+  "title": "Wsh7Ash/mailauth",
+  "author": "Wsh7Ash",
+  "publishedAt": "2026-11-03T06:05:51.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "One production-grade SPF/DKIM/DMARC assessment skill, plus a contract checker that proves the skill file is structurally complete.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "dkim",
+      "dmarc",
+      "email-security",
+      "python",
+      "spf"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-03T06:26:51Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-03T08:00:02.625Z",
+  "statut": "nouveau"
+}

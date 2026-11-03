@@ -1,0 +1,29 @@
+{
+  "id": "7c73d1828b57d3a788e1aca78f90189854a2aea5",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/morikaglobal/claude_code_csvqualitychecker_en",
+  "title": "morikaglobal/claude_code_csvqualitychecker_en",
+  "author": "morikaglobal",
+  "publishedAt": "2026-11-03T06:53:16.000Z",
+  "stars": 1,
+  "score": 4,
+  "description": "claude_csv_quality_checker_2 / Claude Skill + Subagent to check the quality of the data in CSV plus data clearning and validation",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "claude-ai",
+      "claude-skills",
+      "claude-subagents",
+      "data-cleaning",
+      "data-validation"
+    ],
+    "language": "Python",
+    "license": null,
+    "pushed_at": "2026-11-03T07:32:27Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-03T08:00:02.625Z",
+  "statut": "nouveau"
+}

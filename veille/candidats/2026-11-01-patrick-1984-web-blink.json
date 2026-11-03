@@ -1,0 +1,32 @@
+{
+  "id": "465537270570c7711ff151c29863f566be56d1b6",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/patrick-1984/web-blink",
+  "title": "patrick-1984/web-blink",
+  "author": "patrick-1984",
+  "publishedAt": "2026-10-30T10:05:11.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "It takes just a blink to control the web. Web Blink learns how web services and web apps work, then hands them to you as reviewed, ready-to-run actions, so you can automate your work from Claude Code or the command line (web-blink, or just blink).",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "ai-agents",
+      "automation",
+      "claude-code",
+      "claude-plugin",
+      "cli",
+      "mcp",
+      "web-automation",
+      "workflow-automation"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-30T22:29:07Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-01T08:00:02.686Z",
+  "statut": "nouveau"
+}

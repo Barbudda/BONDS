@@ -1,0 +1,38 @@
+{
+  "id": "cc356e6e9278415607b803effea49a8c5112da74",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/RaeesRizwan09/PDF-IT",
+  "title": "RaeesRizwan09/PDF-IT",
+  "author": "RaeesRizwan09",
+  "publishedAt": "2026-11-01T05:26:25.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "html2pdf MCP — a hosted remote MCP server: HTML/URL → PDF rendering, a full PDF manipulation toolkit (merge, split, compress with levels, encrypt, watermark, page numbers, metadata, text extraction) and Office→PDF conversion, running on Azure Container Apps with Blob-Storage pre-signed delivery.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "claude",
+      "claude-code-plugin",
+      "gemini",
+      "mcp",
+      "mcp-client",
+      "mcp-server",
+      "officesuite-pro-pdf-pdf-merging",
+      "opencode",
+      "opencode-plugin",
+      "pdf-generation",
+      "pdf-processing",
+      "pdf-tools",
+      "ppt",
+      "pptx"
+    ],
+    "language": "Python",
+    "license": null,
+    "pushed_at": "2026-11-01T06:16:23Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-01T08:00:02.686Z",
+  "statut": "nouveau"
+}

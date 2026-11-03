@@ -1,0 +1,32 @@
+{
+  "id": "39bd2806ab96dc4981b6cd60d701156b64ecfffb",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/molveau/skills",
+  "title": "molveau/skills",
+  "author": "molveau",
+  "publishedAt": "2026-11-02T01:42:05.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent skills for Claude Code and other coding agents: anti-slop UI, UI, UX, motion, French typography, Québec Law 25, SaaS and showcase-site playbooks.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "accessibility",
+      "agent-skills",
+      "claude-code",
+      "claude-skills",
+      "french",
+      "motion",
+      "quebec",
+      "ui-design"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-11-02T03:55:45Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-02T08:11:55.749Z",
+  "statut": "nouveau"
+}

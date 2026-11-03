@@ -1,0 +1,30 @@
+{
+  "id": "ef3424bf220a508c09c177353706a1b0ed2a3bab",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/cbeeswax/code-review-skill",
+  "title": "cbeeswax/code-review-skill",
+  "author": "cbeeswax",
+  "publishedAt": "2026-11-01T06:00:32.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Evidence-driven code review skills for GitHub Copilot, Claude Code, and Agent Skills.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "code-review",
+      "github-copilot",
+      "privacy",
+      "security"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-01T06:10:06Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-01T08:00:02.686Z",
+  "statut": "nouveau"
+}

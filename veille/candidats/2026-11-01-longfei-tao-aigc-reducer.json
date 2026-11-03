@@ -1,0 +1,32 @@
+{
+  "id": "017032f3871c7a36f232f162eebd8416fc2f6d7c",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Longfei-Tao/aigc-reducer",
+  "title": "Longfei-Tao/aigc-reducer",
+  "author": "Longfei-Tao",
+  "publishedAt": "2026-10-30T07:57:21.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "论文降 AIGC 率：split/batch/write/check 四件套，只换文字、样式原样保留，附硬指标自检。Agent Skills 技能 + 独立命令行。",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "academic-writing",
+      "agent-skills",
+      "aigc",
+      "chinese",
+      "claude-skills",
+      "docx",
+      "python-docx",
+      "word"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-31T23:58:25Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-01T08:00:02.686Z",
+  "statut": "nouveau"
+}

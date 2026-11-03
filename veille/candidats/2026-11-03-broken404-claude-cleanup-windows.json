@@ -1,0 +1,30 @@
+{
+  "id": "89fd41becaa0f0bb72c41e7d5c664799bc3383a3",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Broken404/claude-cleanup-windows",
+  "title": "Broken404/claude-cleanup-windows",
+  "author": "Broken404",
+  "publishedAt": "2026-11-03T07:18:02.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Windows-native Claude maintenance skill: verified backups, reversible quarantine, privacy-preserving cleanup. MIT adaptation.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "backup",
+      "claude-code",
+      "claude-desktop",
+      "python",
+      "windows"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-03T07:21:21Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-03T08:00:02.625Z",
+  "statut": "nouveau"
+}

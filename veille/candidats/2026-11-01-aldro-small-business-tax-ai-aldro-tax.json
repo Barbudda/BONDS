@@ -1,0 +1,26 @@
+{
+  "id": "d2b7f924860e40f89fcf4af3cabf99b9815956d7",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://aldro.ai/agents",
+  "title": "Aldro: small-business tax (ai.aldro/tax)",
+  "author": "ai.aldro",
+  "publishedAt": "2026-10-31T07:36:18.493Z",
+  "stars": 0,
+  "score": -1,
+  "description": "US and Canada business tax deadlines, annual reports, sales tax permits and quotes, with sources.",
+  "raw": {
+    "name": "ai.aldro/tax",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://aldro.ai/agents",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-31T07:36:18.493983Z"
+  },
+  "collecteLe": "2026-11-01T08:00:02.686Z",
+  "statut": "nouveau"
+}

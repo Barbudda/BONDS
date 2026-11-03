@@ -1,0 +1,39 @@
+{
+  "id": "8afa51ff39f89fe891ef238b440ec9924dcc988f",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/contentworker/contentworker",
+  "title": "contentworker/contentworker",
+  "author": "contentworker",
+  "publishedAt": "2026-10-31T22:13:23.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "API-first, AI-agent-native headless CMS, edge-native on Cloudflare: Workers, D1, Durable Objects, Workflows, Queues, R2, Vectorize and Workers AI. Hexagonal TypeScript core, MCP server, transactional outbox.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "api-first",
+      "cloudflare",
+      "cloudflare-workers",
+      "cms",
+      "d1",
+      "durable-objects",
+      "edge-computing",
+      "headless-cms",
+      "hexagonal-architecture",
+      "mcp",
+      "mcp-server",
+      "typescript",
+      "vectorize",
+      "workers-ai"
+    ],
+    "language": "TypeScript",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-11-01T06:39:38Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-01T08:00:02.686Z",
+  "statut": "nouveau"
+}

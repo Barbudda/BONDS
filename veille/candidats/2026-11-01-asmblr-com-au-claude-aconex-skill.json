@@ -1,0 +1,29 @@
+{
+  "id": "115ba0e0ed2920834ab30e3e002eca66d04aecaa",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/ASMBLR-COM-AU/claude-aconex-skill",
+  "title": "ASMBLR-COM-AU/claude-aconex-skill",
+  "author": "ASMBLR-COM-AU",
+  "publishedAt": "2026-11-01T01:06:03.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "A Claude skill for Oracle Aconex: search the register and inside drawings, search and read mail, download files, and draft mail that you approve and send.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "aconex",
+      "claude",
+      "claude-skills",
+      "construction",
+      "oracle-aconex"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-01T01:06:10Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-01T08:00:02.686Z",
+  "statut": "nouveau"
+}

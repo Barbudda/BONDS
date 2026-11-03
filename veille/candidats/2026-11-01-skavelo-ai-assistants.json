@@ -1,0 +1,29 @@
+{
+  "id": "f17273a1fe6da5c6aba85b65d653ac630e271f6a",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Skavelo/ai-assistants",
+  "title": "Skavelo/ai-assistants",
+  "author": "Skavelo",
+  "publishedAt": "2026-10-30T00:30:18.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Skavelo's MCP server, skills and Claude Code plugin for AI assistants",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "claude-skills",
+      "mcp",
+      "mcp-server"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-10-31T23:55:53Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-01T08:00:02.686Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "11c09206cbe02c377573622aa8b64af505a9d478",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/MetamoL/japanese-novel-skill",
+  "title": "MetamoL/japanese-novel-skill",
+  "author": "MetamoL",
+  "publishedAt": "2026-11-02T06:32:37.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "AIに日本語の小説を書かせるエージェントスキル（Claude Code・Codex）。AI小説の「AIっぽさ」（主題の言明・決まった体の合図・全員同じ声の台詞・気取った比喩）を避けて書き、点検する / Japanese novel writing skill",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-writing",
+      "claude-code",
+      "claude-code-skill",
+      "claude-skills",
+      "codex",
+      "codex-skills",
+      "creative-writing",
+      "fiction",
+      "japanese",
+      "novel",
+      "shosetsu",
+      "web-novel"
+    ],
+    "language": "Python",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-11-02T08:02:00Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-02T08:11:55.749Z",
+  "statut": "nouveau"
+}

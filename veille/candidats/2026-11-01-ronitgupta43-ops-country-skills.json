@@ -1,0 +1,35 @@
+{
+  "id": "898ea6728343a24cddac92f10c73e6b16a45ea85",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/ronitgupta43-ops/country-skills",
+  "title": "ronitgupta43-ops/country-skills",
+  "author": "ronitgupta43-ops",
+  "publishedAt": "2026-11-01T06:37:58.000Z",
+  "stars": 1,
+  "score": 4,
+  "description": "AI skills for money and jobs, country by country: taxes, investing, resumes and interviews. Canada 🇨🇦 and India 🇮🇳 so far. Works with Claude, Codex, Gemini, Cursor and Copilot.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "canada",
+      "claude-code",
+      "claude-skills",
+      "income-tax",
+      "india",
+      "job-search",
+      "naukri",
+      "personal-finance",
+      "resume",
+      "tfsa"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-01T07:50:24Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-01T08:00:02.686Z",
+  "statut": "nouveau"
+}

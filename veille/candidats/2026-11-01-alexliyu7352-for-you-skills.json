@@ -1,0 +1,37 @@
+{
+  "id": "46ea17c8804d55b024d5ada6ad42d3c071350291",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/alexliyu7352/for-you-skills",
+  "title": "alexliyu7352/for-you-skills",
+  "author": "alexliyu7352",
+  "publishedAt": "2026-10-31T23:19:15.000Z",
+  "stars": 1,
+  "score": 5,
+  "description": "X.com / Twitter algorithm skills built from real source-code analysis. 7 skills, 578 knowledge entries, 396 source links. Review drafts, choose Post vs Article, fact-check growth claims and diagnose reach. For Claude Code, Codex, Gemini CLI, Cursor, GitHub Copilot and OpenCode.",
+  "raw": {
+    "topic": "claude-code-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "claude-code-skills",
+      "codex",
+      "codex-skill",
+      "content-strategy",
+      "fact-checking",
+      "recommendation-algorithm",
+      "social-media",
+      "twitter",
+      "twitter-algorithm",
+      "twitter-sentiment-analysis",
+      "x-com"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-01T05:14:04Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-01T08:00:02.686Z",
+  "statut": "nouveau"
+}

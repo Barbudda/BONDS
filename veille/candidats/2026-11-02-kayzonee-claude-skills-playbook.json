@@ -1,0 +1,29 @@
+{
+  "id": "f658871d65906d8f84f0eefdce3c818ca5239410",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Kayzonee/claude-skills-playbook",
+  "title": "Kayzonee/claude-skills-playbook",
+  "author": "Kayzonee",
+  "publishedAt": "2026-11-02T06:56:32.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "A process for starting Claude Code projects with a skills library: scope first, search GitHub per step, honest who-does-what (Claude / skill / mix / human), self-graded checkpoints.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "claude-code",
+      "claude-skills",
+      "workflow"
+    ],
+    "language": "Shell",
+    "license": "MIT",
+    "pushed_at": "2026-11-02T06:56:39Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-02T08:11:55.749Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "8491ebd6e665e9d8f3194801dee395f83cd83117",
+  "source": "atom-feeds",
+  "kind": "cli",
+  "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.317",
+  "title": "anthropics/claude-code — Claude Code v2.1.317",
+  "author": null,
+  "publishedAt": "2026-11-03T01:25:28.000Z",
+  "stars": 0,
+  "score": 8,
+  "description": "• Added a warning to /schedule when a new cloud scheduled task gets connectors you did not ask for, with how to remove them • Added a check that asks before a web or shell tool call sends your account email address to the network • Added onFailure: \"block\" for Agent SDK hook callbacks, so a callback",
+  "raw": {
+    "repo": "anthropics/claude-code",
+    "feed": "changelog",
+    "feedUrl": "https://raw.githubusercontent.com/anthropics/claude-code/main/feed.xml",
+    "entryId": "https://github.com/anthropics/claude-code/releases/tag/v2.1.317"
+  },
+  "collecteLe": "2026-11-03T08:00:02.625Z",
+  "statut": "nouveau"
+}

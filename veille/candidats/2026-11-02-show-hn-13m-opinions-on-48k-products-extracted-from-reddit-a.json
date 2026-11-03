@@ -1,0 +1,21 @@
+{
+  "id": "c5a32393e7e5dbfb9546113ea8f005da0821ace0",
+  "source": "hn",
+  "kind": "inconnu",
+  "url": "https://www.trustmebro.reviews/r/hackernews",
+  "title": "Show HN: 13M opinions on 48k products extracted from Reddit and HN",
+  "author": "davidzweig",
+  "publishedAt": "2026-11-02T04:53:05.000Z",
+  "stars": 3,
+  "score": 1,
+  "description": "I made this a couple of months ago. Extractions were done with Gemma 4 26B MoE running on pairs of NVLinked 3090 cards with vLLM, in my basement. Seasoned with a Claude vibe-coded frontend. The travel opinions on a map are pretty neat: https:&#x2F;&#x2F;www.trustmebro.reviews&#x2F;c&#x2F;travel?view",
+  "raw": {
+    "objectID": "50333280",
+    "hnUrl": "https://news.ycombinator.com/item?id=50333280",
+    "points": 3,
+    "num_comments": 0,
+    "query": "claude code"
+  },
+  "collecteLe": "2026-11-02T08:11:55.749Z",
+  "statut": "nouveau"
+}

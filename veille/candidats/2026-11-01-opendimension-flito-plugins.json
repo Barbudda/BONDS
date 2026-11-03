@@ -1,0 +1,29 @@
+{
+  "id": "f8ba1bcf0b9b4b9fc035b8415b82b1d566030e73",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/opendimension/flito-plugins",
+  "title": "opendimension/flito-plugins",
+  "author": "opendimension",
+  "publishedAt": "2026-11-01T07:51:27.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "The Flito plugin for Claude and ChatGPT: the Flito connection and skills in one install.",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "chatgpt",
+      "claude-plugin",
+      "codex",
+      "crm",
+      "mcp"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-11-01T07:53:34Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-01T08:00:02.686Z",
+  "statut": "nouveau"
+}

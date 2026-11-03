@@ -1,0 +1,31 @@
+{
+  "id": "745a49e45cfe5cf4d9d19af26115d8f9b1ddd10a",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/JefersonMarcioEspindola/skill-prd-consultive",
+  "title": "JefersonMarcioEspindola/skill-prd-consultive",
+  "author": "JefersonMarcioEspindola",
+  "publishedAt": "2026-10-30T17:00:24.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Skill do Claude que cria PRDs consultivos: uma banca de personas (investidora, dev, cliente, moderador, especialista) questiona a ideia no chat antes de gerar o PRD.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-skills",
+      "mvp",
+      "prd",
+      "product-management"
+    ],
+    "language": "HTML",
+    "license": "MIT",
+    "pushed_at": "2026-10-31T23:36:45Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-01T08:00:02.686Z",
+  "statut": "nouveau"
+}

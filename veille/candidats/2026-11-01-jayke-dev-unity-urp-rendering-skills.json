@@ -1,0 +1,33 @@
+{
+  "id": "dc32710ea02e2c93f4577c2fb9ce1553422ca29b",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Jayke-dev/unity-urp-rendering-skills",
+  "title": "Jayke-dev/unity-urp-rendering-skills",
+  "author": "Jayke-dev",
+  "publishedAt": "2026-11-01T07:36:15.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Evidence-aware LLM skills for Unity URP rendering: terrain preservation, GPU draw geometry, pixel regressions and VR scene lifecycle.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "debugging",
+      "llm",
+      "meta-quest",
+      "rendering",
+      "terrain",
+      "unity",
+      "urp",
+      "virtual-reality"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-01T07:37:00Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-01T08:00:02.686Z",
+  "statut": "nouveau"
+}

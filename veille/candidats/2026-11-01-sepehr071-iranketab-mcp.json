@@ -1,0 +1,38 @@
+{
+  "id": "e161ce0eef0d9f2c236bfdf6795ffa53b99672b8",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/sepehr071/iranketab-mcp",
+  "title": "sepehr071/iranketab-mcp",
+  "author": "sepehr071",
+  "publishedAt": "2026-11-01T07:34:05.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Unofficial read-only MCP server for Iranketab (iranketab.ir), the Persian book store: books, translations compared, ratings, reviews, prices. No API key. For Claude, Cursor, Copilot.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "book-reviews",
+      "books",
+      "bookstore",
+      "claude",
+      "iran",
+      "iran-ketab",
+      "iranketab",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "persian",
+      "persian-books",
+      "ratings",
+      "translations"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-01T07:34:53Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-01T08:00:02.686Z",
+  "statut": "nouveau"
+}

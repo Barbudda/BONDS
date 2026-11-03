@@ -1,0 +1,36 @@
+{
+  "id": "0ea1f1d8f66f31272afaccc3508c8d9e481b0dc0",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/sepehr071/karnameh-mcp",
+  "title": "sepehr071/karnameh-mcp",
+  "author": "sepehr071",
+  "publishedAt": "2026-11-01T07:00:43.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Unofficial read-only MCP server for Karnameh (karnameh.com): used-car ads, car details, new-car market prices and price history. No API key. For Claude, Cursor, Copilot.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "car-price-list",
+      "car-prices",
+      "cars",
+      "claude",
+      "iran",
+      "karnameh",
+      "karnameh-com",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "persian",
+      "used-cars"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-01T07:09:13Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-01T08:00:02.686Z",
+  "statut": "nouveau"
+}

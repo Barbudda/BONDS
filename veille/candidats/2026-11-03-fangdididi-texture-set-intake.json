@@ -1,0 +1,30 @@
+{
+  "id": "77c8d39fc72227978e06582dc105ad54961c26dc",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/fangdididi/texture-set-intake",
+  "title": "fangdididi/texture-set-intake",
+  "author": "fangdididi",
+  "publishedAt": "2026-11-03T03:20:42.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Agent skill: check a PBR texture set before it enters an engine (OpenGL/DirectX normals measured against height, seams, value ranges, roughness vs smoothness) and convert it for glTF, Unreal, Unity URP/HDRP, Godot or Blender",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "claude-skills",
+      "game-development",
+      "gltf",
+      "pbr",
+      "textures"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-03T03:20:48Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-03T08:00:02.625Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "a93a9d4eef8f0a827cc510ff68aaaf1979f4a693",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/hs85-newbie/korea-finance-factcheck",
+  "title": "hs85-newbie/korea-finance-factcheck",
+  "author": "hs85-newbie",
+  "publishedAt": "2026-11-03T07:50:49.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "MCP server that checks numbers in Korean finance writing against DART, Bank of Korea ECOS and US Treasury data",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "claude",
+      "dart",
+      "fact-checking",
+      "finance",
+      "korea",
+      "mcp",
+      "mcp-server"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-03T07:50:53Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-03T08:00:02.625Z",
+  "statut": "nouveau"
+}

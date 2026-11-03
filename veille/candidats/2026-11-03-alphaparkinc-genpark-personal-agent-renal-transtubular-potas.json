@@ -1,0 +1,36 @@
+{
+  "id": "5558bc1c34a1f95677e9a4bc18f8067cacdad585",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/alphaparkinc/genpark-personal-agent-renal-transtubular-potassium-gradient-ttkg-skill",
+  "title": "alphaparkinc/genpark-personal-agent-renal-transtubular-potassium-gradient-ttkg-skill",
+  "author": "alphaparkinc",
+  "publishedAt": "2026-11-03T05:11:34.000Z",
+  "stars": 7,
+  "score": 5,
+  "description": "Deterministic personal agent skill for calculating Transtubular Potassium Gradient (TTKG), collecting duct secretion, and aldosterone action.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agent",
+      "genpark",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "openclaw",
+      "personal-agent",
+      "production-ready",
+      "productivity",
+      "python",
+      "wellness",
+      "zero-dependency"
+    ],
+    "language": "Python",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-11-03T05:12:09Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-03T08:00:02.625Z",
+  "statut": "nouveau"
+}

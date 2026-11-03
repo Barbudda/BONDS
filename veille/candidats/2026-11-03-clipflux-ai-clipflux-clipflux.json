@@ -1,0 +1,26 @@
+{
+  "id": "0a57e3f58442fcd14e710191c92c4ae8c7e5d927",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://clipflux.ai/mcp",
+  "title": "ClipFlux (ai.clipflux/clipflux)",
+  "author": "ai.clipflux",
+  "publishedAt": "2026-11-02T19:34:03.759Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Make faceless YouTube videos and Shorts from chat: script, scenes, voice, captions, YouTube posting.",
+  "raw": {
+    "name": "ai.clipflux/clipflux",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://clipflux.ai/mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-11-02T19:34:03.759847Z"
+  },
+  "collecteLe": "2026-11-03T08:00:02.625Z",
+  "statut": "nouveau"
+}

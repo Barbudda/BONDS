@@ -1,0 +1,26 @@
+{
+  "id": "c5bae5302eac167c4c56ace7549cae1be3297e2b",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://thirdhemisphere.agency/ai-authority-index/data",
+  "title": "Third Hemisphere AI Authority Index (agency.thirdhemisphere/ai-authority-index)",
+  "author": "agency.thirdhemisphere",
+  "publishedAt": "2026-10-31T04:11:36.857Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Read-only CRISP scores and AI visibility data from Third Hemisphere's AI Authority Index.",
+  "raw": {
+    "name": "agency.thirdhemisphere/ai-authority-index",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://thirdhemisphere.agency/ai-authority-index/data",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-31T04:11:36.857336Z"
+  },
+  "collecteLe": "2026-11-01T08:00:02.686Z",
+  "statut": "nouveau"
+}

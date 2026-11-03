@@ -1,0 +1,34 @@
+{
+  "id": "9352e340eca90a4b76f8938f3358ced9ba080f84",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/M1nu0x0/claude-safe-zsh",
+  "title": "M1nu0x0/claude-safe-zsh",
+  "author": "M1nu0x0",
+  "publishedAt": "2026-10-31T21:10:48.000Z",
+  "stars": 1,
+  "score": 3,
+  "description": "Makes the Bash tool's zsh read Claude's bash-style commands like bash: unmatched globs, word splitting, = words. Workaround for anthropics/claude-code#103027. KR/EN/JP README",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "bash",
+      "claude",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-plugin",
+      "hooks",
+      "macos",
+      "plugin-marketplace",
+      "shell",
+      "zsh"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-11-01T07:54:09Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-01T08:00:02.686Z",
+  "statut": "nouveau"
+}

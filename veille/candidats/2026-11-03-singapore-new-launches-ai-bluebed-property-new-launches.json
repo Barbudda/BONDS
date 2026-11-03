@@ -1,0 +1,26 @@
+{
+  "id": "fd53a4de30853fde1032b3dba2e9d5e9e5bcebbc",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/danielkoh/property-bluebed-mcp",
+  "title": "Singapore new launches (ai.bluebed.property/new-launches)",
+  "author": "ai.bluebed.property",
+  "publishedAt": "2026-11-03T03:49:27.220Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Reviewed Singapore new-launch floor plans, area details and buyer rules. Trial.",
+  "raw": {
+    "name": "ai.bluebed.property/new-launches",
+    "version": "0.2.0",
+    "repository": "https://github.com/danielkoh/property-bluebed-mcp",
+    "websiteUrl": "https://property.bluebed.ai/connect",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-11-03T03:49:27.220365Z"
+  },
+  "collecteLe": "2026-11-03T08:00:02.625Z",
+  "statut": "nouveau"
+}

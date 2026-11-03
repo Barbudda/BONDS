@@ -1,0 +1,35 @@
+{
+  "id": "59e4d3d1e5fdd60f83e515b92df1a6af39bfb0ea",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/sepehr071/hamrah-mechanic-mcp",
+  "title": "sepehr071/hamrah-mechanic-mcp",
+  "author": "sepehr071",
+  "publishedAt": "2026-11-01T07:00:54.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Unofficial read-only MCP server for Hamrah Mechanic (hamrah-mechanic.com): daily car prices, used cars for sale, inspection fees. No API key. For Claude, Cursor, Copilot.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "automotive",
+      "car-inspection",
+      "car-prices",
+      "claude",
+      "hamrah-mechanic",
+      "iran",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "persian",
+      "used-cars"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-01T07:10:40Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-01T08:00:02.686Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "a31a85ad35acad7b730d10bcd02fd9b6cdc3101d",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/quanvu309/qstack",
+  "title": "quanvu309/qstack",
+  "author": "quanvu309",
+  "publishedAt": "2026-11-02T03:21:44.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent skills for writing and designing in Vietnamese (Bộ skill cho AI agent viết và thiết kế cho người Việt)",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "codex",
+      "vietnamese"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-02T04:55:48Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-02T08:11:55.749Z",
+  "statut": "nouveau"
+}

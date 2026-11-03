@@ -1,0 +1,36 @@
+{
+  "id": "b916d23220134c45e8440f9d0970973d707ff5dc",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/Alpha-Park/genpark-personal-agent-somatosensory-paired-pulse-depression-ppd-skill",
+  "title": "Alpha-Park/genpark-personal-agent-somatosensory-paired-pulse-depression-ppd-skill",
+  "author": "Alpha-Park",
+  "publishedAt": "2026-11-03T04:12:30.000Z",
+  "stars": 7,
+  "score": 5,
+  "description": "Deterministic personal agent skill for calculating Somatosensory Paired-Pulse Depression (PPD) ratio (A2/A1) and intracortical GABAergic inhibition.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agent",
+      "genpark",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "openclaw",
+      "personal-agent",
+      "production-ready",
+      "productivity",
+      "python",
+      "wellness",
+      "zero-dependency"
+    ],
+    "language": "Python",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-11-03T04:12:57Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-03T08:00:02.625Z",
+  "statut": "nouveau"
+}

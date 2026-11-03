@@ -1,0 +1,28 @@
+{
+  "id": "7bc4f933d150f67ab9d8657354093295e18af8e9",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/yuki-keio/real-person",
+  "title": "yuki-keio/real-person",
+  "author": "yuki-keio",
+  "publishedAt": "2026-10-30T16:40:47.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "日本語の文章のAIっぽい表現を直すClaudeのスキル",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "claude-skills",
+      "humanizer",
+      "japanese",
+      "writing"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-11-01T04:51:36Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-01T08:00:02.686Z",
+  "statut": "nouveau"
+}

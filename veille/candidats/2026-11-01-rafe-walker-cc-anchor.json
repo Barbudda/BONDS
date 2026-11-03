@@ -1,0 +1,35 @@
+{
+  "id": "6f12014720058822d7b5f5eb945176e708de10f9",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/rafe-walker/cc-anchor",
+  "title": "rafe-walker/cc-anchor",
+  "author": "rafe-walker",
+  "publishedAt": "2026-10-31T23:27:23.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Claude Code plugin: an anchor card (goal, invariants, recent tool calls) that survives context compaction, plus lifecycle hooks, claim guards and a drift statusline. Cursor port included.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-memory",
+      "agent-skills",
+      "ai-agents",
+      "claude-code",
+      "claude-code-hooks",
+      "claude-code-plugin",
+      "claude-skills",
+      "context-compaction",
+      "cursor",
+      "developer-tools",
+      "statusline"
+    ],
+    "language": "JavaScript",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-11-01T03:36:15Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-01T08:00:02.686Z",
+  "statut": "nouveau"
+}

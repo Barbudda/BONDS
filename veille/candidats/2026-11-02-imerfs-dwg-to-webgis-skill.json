@@ -1,0 +1,32 @@
+{
+  "id": "792831b414703b5597c8a63d0224ad97b1dee801",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/imerfs/dwg-to-webgis-skill",
+  "title": "imerfs/dwg-to-webgis-skill",
+  "author": "imerfs",
+  "publishedAt": "2026-11-02T06:13:04.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent skill: turn AutoCAD DWG/DXF drawings into a web GIS map (GDAL, ezdxf, MapLibre)",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "autocad",
+      "claude-code",
+      "dwg",
+      "dxf",
+      "gdal",
+      "gis",
+      "maplibre"
+    ],
+    "language": "Python",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-11-02T06:13:13Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-02T08:11:55.749Z",
+  "statut": "nouveau"
+}

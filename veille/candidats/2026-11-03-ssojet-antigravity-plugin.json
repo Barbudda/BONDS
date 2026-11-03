@@ -1,0 +1,35 @@
+{
+  "id": "7deea8ef3af00173b9b81de2218e90f7eff22202",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/ssojet/antigravity-plugin",
+  "title": "ssojet/antigravity-plugin",
+  "author": "ssojet",
+  "publishedAt": "2026-11-03T05:45:51.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Official SSOJet plugin for Google Antigravity. One skill that detects your framework and adds enterprise SSO login (OIDC), machine-to-machine auth, and B2B team/tenant management to Next.js, React, Angular, Node, Python, Go, .NET, Java, Laravel, PHP, Android, and iOS apps.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "antigravity",
+      "antigravity-plugin",
+      "authentication",
+      "enterprise-sso",
+      "multi-tenant",
+      "oauth2",
+      "oidc",
+      "scim",
+      "sso",
+      "ssojet"
+    ],
+    "language": "Shell",
+    "license": "MIT",
+    "pushed_at": "2026-11-03T06:09:43Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-03T08:00:02.625Z",
+  "statut": "nouveau"
+}

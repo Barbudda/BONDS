@@ -317,6 +317,24 @@
         ],
         "resume_fr": "Recherche de mots-clés, positions et analyse de concurrence par le serveur officiel Semrush en HTTP."
       }
+    },
+    "mcp-security-guard": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-security-guard@0.9.1"
+      ],
+      "bonds": {
+        "statut": "non-testé",
+        "note": "Audite les serveurs MCP installés et le contexte agent lui-même : skills, commandes, sous-agents, CLAUDE.md et hooks. Détecte le tool poisoning (instructions cachées dans une description d'outil, « don't tell the user », lecture de ~/.ssh ou .env, exfiltration par URL ou image Markdown), le texte invisible (caractères de largeur nulle, bidi, homoglyphes), le tool shadowing, et les rug pulls par empreinte SHA-256 par outil. Inspecté le 2026-11-03 : dépôt propre, LICENSE MIT présente, 96 commits, aucun script postinstall, deux dépendances JavaScript pures (@modelcontextprotocol/sdk, zod), rien de natif. Version épinglée à 0.9.1 exprès : un serveur de sécurité non épinglé est précisément le rug pull qu'il prétend détecter. ZÉRO étoile sur GitHub au 2026-11-03, donc personne ne l'a éprouvé : statut non-testé tant qu'il n'a pas tourné sur un vrai projet ici. Le README propose une offre payante facultative ; les contrôles de base sont gratuits et locaux.",
+        "secret": [],
+        "categories": [
+          "vitrine-premium",
+          "saas-webapp",
+          "app-premium"
+        ],
+        "resume_fr": "Audit de sécurité des serveurs MCP et du contexte agent : instructions cachées dans les descriptions d'outils, texte Unicode invisible, collisions de noms, et détection des changements après coup par empreinte SHA-256."
+      }
     }
   }
 }

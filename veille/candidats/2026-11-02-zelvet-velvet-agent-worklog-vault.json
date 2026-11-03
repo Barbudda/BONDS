@@ -1,0 +1,32 @@
+{
+  "id": "1b0e1dfb52a600ad08a17d339868be629b9d7513",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/zelvet-velvet/agent-worklog-vault",
+  "title": "zelvet-velvet/agent-worklog-vault",
+  "author": "zelvet-velvet",
+  "publishedAt": "2026-11-02T03:46:49.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Obsidian vault template for a project work log kept with an LLM coding agent (AGENTS.md, agent skills, status / journal / weekly report tools)",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "llm",
+      "mermaid",
+      "obsidian",
+      "obsidian-vault",
+      "template",
+      "worklog"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-02T06:35:05Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-02T08:11:55.749Z",
+  "statut": "nouveau"
+}

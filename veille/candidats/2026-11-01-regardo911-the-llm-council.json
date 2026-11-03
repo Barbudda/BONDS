@@ -1,0 +1,31 @@
+{
+  "id": "618ec70cf59b0f4855664cac67aba235246d537a",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/regardo911/the-llm-council",
+  "title": "regardo911/the-llm-council",
+  "author": "regardo911",
+  "publishedAt": "2026-10-30T04:19:32.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Four council skills for Claude Code (/council, /board, /review-council, /verify), filed by chapter. Companion code to the book The LLM Council. Educational, from youcanbuildthings.com.",
+  "raw": {
+    "topic": "claude-code-skills",
+    "topics": [
+      "ai-code-review",
+      "claude-code",
+      "claude-code-skills",
+      "decision-making",
+      "llm-council",
+      "multi-model",
+      "openrouter"
+    ],
+    "language": "Shell",
+    "license": "MIT",
+    "pushed_at": "2026-10-30T04:19:38Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-01T08:00:02.686Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "518d2f2fdf9dec48ecadcb63f0449a3f6c4ffd7b",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/wwlswj/music-format-converter",
+  "title": "wwlswj/music-format-converter",
+  "author": "wwlswj",
+  "publishedAt": "2026-11-01T07:20:15.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Windows batch music and NCM converter with PySide6, LRC matching, and cross-agent Skills",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "audio-conversion",
+      "lrc",
+      "music-converter",
+      "ncm",
+      "netease-cloud-music",
+      "pyside6",
+      "python"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-01T07:25:17Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-01T08:00:02.686Z",
+  "statut": "nouveau"
+}

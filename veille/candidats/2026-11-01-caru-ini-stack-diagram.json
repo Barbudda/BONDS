@@ -1,0 +1,32 @@
+{
+  "id": "d4458417ce4c164ebe56d4a7c15daed8eecb154e",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/caru-ini/stack-diagram",
+  "title": "caru-ini/stack-diagram",
+  "author": "caru-ini",
+  "publishedAt": "2026-11-01T05:35:12.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Agent skill: describe your stack in a sentence, get an architecture diagram with official logos",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "architecture-diagram",
+      "claude-code",
+      "claude-skills",
+      "codex",
+      "diagram",
+      "system-architecture",
+      "tech-stack"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-01T06:09:55Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-01T08:00:02.686Z",
+  "statut": "nouveau"
+}

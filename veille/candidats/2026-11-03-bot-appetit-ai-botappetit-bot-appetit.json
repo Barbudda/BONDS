@@ -1,0 +1,26 @@
+{
+  "id": "f0bee438d658beaa47c5fc596a95ebdbf218e197",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://botappetit.ai/mcp",
+  "title": "Bot Appétit (ai.botappetit/bot-appetit)",
+  "author": "ai.botappetit",
+  "publishedAt": "2026-11-02T18:04:16.178Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Can a machine consume this page? AEO, SEO and performance scans. Page scans need no account.",
+  "raw": {
+    "name": "ai.botappetit/bot-appetit",
+    "version": "1.0.1",
+    "repository": null,
+    "websiteUrl": "https://botappetit.ai/mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-11-02T18:04:16.178961Z"
+  },
+  "collecteLe": "2026-11-03T08:00:02.625Z",
+  "statut": "nouveau"
+}

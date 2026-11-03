@@ -1,0 +1,38 @@
+{
+  "id": "a96ccb6cab8914c0721bad1dea7531e66999a5e7",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/sepehr071/jobvision-mcp",
+  "title": "sepehr071/jobvision-mcp",
+  "author": "sepehr071",
+  "publishedAt": "2026-11-01T07:35:16.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Unofficial read-only MCP server for Jobvision (jobvision.ir), the Iranian job portal: job search, ads, companies, advertised pay. No API key. For Claude, Cursor, Copilot.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "careers",
+      "claude",
+      "iran",
+      "job-search",
+      "jobs",
+      "jobvision",
+      "jobvision-ir",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "persian",
+      "recruitment",
+      "salary",
+      "tehran"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-01T07:36:00Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-01T08:00:02.686Z",
+  "statut": "nouveau"
+}

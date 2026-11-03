@@ -1,0 +1,28 @@
+{
+  "id": "5628ac989eeecd9b0b5d4e429ac922e12c147350",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/smjae96/dev-retrospective",
+  "title": "smjae96/dev-retrospective",
+  "author": "smjae96",
+  "publishedAt": "2026-11-01T07:27:08.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "개발 이슈·장애를 Problem / How to Solve? / Lesson 회고록으로 정리해 주는 Claude 스킬",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "claude",
+      "claude-code",
+      "claude-skills"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-11-01T07:57:15Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-01T08:00:02.686Z",
+  "statut": "nouveau"
+}

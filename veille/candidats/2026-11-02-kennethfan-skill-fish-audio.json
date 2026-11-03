@@ -1,0 +1,36 @@
+{
+  "id": "b8890d7928a3b061b9706d0a98165fe51958eb79",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/kennethfan/skill-fish-audio",
+  "title": "kennethfan/skill-fish-audio",
+  "author": "kennethfan",
+  "publishedAt": "2026-11-02T06:07:14.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "fish.audio 语音合成 skill：单角色 TTS、多角色对话、字幕对齐、零样本克隆（中英文 README）",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent",
+      "agent-skills",
+      "fish-audio",
+      "python",
+      "skill",
+      "skills",
+      "srt",
+      "subtitles",
+      "text-to-speech",
+      "tts",
+      "voice-cloning",
+      "voice-synthesis"
+    ],
+    "language": "Python",
+    "license": null,
+    "pushed_at": "2026-11-02T06:07:21Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-02T08:11:55.749Z",
+  "statut": "nouveau"
+}

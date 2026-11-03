@@ -1,0 +1,39 @@
+{
+  "id": "0fbcbbe46653302594d0b7031d37126e71cfe34c",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/GillMacedo/godebugdiff",
+  "title": "GillMacedo/godebugdiff",
+  "author": "GillMacedo",
+  "publishedAt": "2026-11-02T00:17:46.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Before you raise the go line in go.mod, see which GODEBUG behavior defaults change (ServeMux routing, TLS, x509, GOMAXPROCS and more), which binaries import each affected package, and the godebug lines that keep old behavior. A Claude Code skill and Go CLI that asks your installed toolchain, offline.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "backwards-compatibility",
+      "ci",
+      "claude-code",
+      "claude-skills",
+      "cli",
+      "code-review",
+      "dependency-upgrade",
+      "developer-tools",
+      "go",
+      "go-mod",
+      "go-upgrade",
+      "go-version",
+      "godebug",
+      "golang",
+      "migration"
+    ],
+    "language": "Go",
+    "license": "MIT",
+    "pushed_at": "2026-11-02T00:19:29Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-02T08:11:55.749Z",
+  "statut": "nouveau"
+}

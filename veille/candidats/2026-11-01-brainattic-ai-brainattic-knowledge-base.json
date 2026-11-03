@@ -1,0 +1,26 @@
+{
+  "id": "7ad3c54919e9d4e948cb7a72cabe06374c0305ee",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/rutash/brainattic-mcp",
+  "title": "brainattic (ai.brainattic/knowledge-base)",
+  "author": "ai.brainattic",
+  "publishedAt": "2026-10-30T07:49:24.583Z",
+  "stars": 0,
+  "score": 2,
+  "description": "The knowledge base your AI reads and writes, under your rules — over MCP, EU-hosted.",
+  "raw": {
+    "name": "ai.brainattic/knowledge-base",
+    "version": "4.4.1",
+    "repository": "https://github.com/rutash/brainattic-mcp",
+    "websiteUrl": null,
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-30T07:49:24.583524Z"
+  },
+  "collecteLe": "2026-11-01T08:00:02.686Z",
+  "statut": "nouveau"
+}

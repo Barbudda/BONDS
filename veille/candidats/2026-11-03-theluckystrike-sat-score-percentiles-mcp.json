@@ -1,0 +1,37 @@
+{
+  "id": "1a905a350cd378594223f037b35b0a25c9276d44",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/theluckystrike/sat-score-percentiles-mcp",
+  "title": "theluckystrike/sat-score-percentiles-mcp",
+  "author": "theluckystrike",
+  "publishedAt": "2026-11-03T07:58:16.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "MCP server: SAT score percentiles and class of 2026 SAT averages, participation and benchmarks by state",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-tools",
+      "claude",
+      "college-admissions",
+      "college-board",
+      "digital-sat",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "sat",
+      "sat-percentile",
+      "sat-score",
+      "sat-scores-by-state",
+      "test-scores"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-11-03T07:58:23Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-03T08:00:02.625Z",
+  "statut": "nouveau"
+}

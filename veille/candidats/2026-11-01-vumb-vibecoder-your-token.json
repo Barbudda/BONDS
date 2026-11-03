@@ -1,0 +1,31 @@
+{
+  "id": "7629ff77ed49673a5c8a3419e80cbd5bc4cecd38",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Vumb-VibeCoder/Your-token",
+  "title": "Vumb-VibeCoder/Your-token",
+  "author": "Vumb-VibeCoder",
+  "publishedAt": "2026-11-01T05:28:07.000Z",
+  "stars": 1,
+  "score": 3,
+  "description": "Claude can't see its own usage limit. This skill keeps a tally and writes a HANDOFF.md before you hit it.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "anthropic",
+      "claude",
+      "claude-code",
+      "claude-skills",
+      "python",
+      "token-usage"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-01T05:34:44Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-01T08:00:02.686Z",
+  "statut": "nouveau"
+}

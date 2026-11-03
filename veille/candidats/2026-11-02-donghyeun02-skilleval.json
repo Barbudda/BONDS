@@ -1,0 +1,30 @@
+{
+  "id": "154e7c9808ba36d3c9c827aefcce3cea560b70b4",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/donghyeun02/skilleval",
+  "title": "donghyeun02/skilleval",
+  "author": "donghyeun02",
+  "publishedAt": "2026-11-02T07:15:11.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Grade agent skill outputs with deterministic assertions and fail CI when a skill regresses",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "cli",
+      "eval",
+      "llm",
+      "typescript"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-11-02T07:16:37Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-02T08:11:55.749Z",
+  "statut": "nouveau"
+}

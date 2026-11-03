@@ -1,0 +1,42 @@
+{
+  "id": "b8aa6744a6bac35318983b093e85fd2b62544fd5",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/wavalidator/whatsapp-checker-mcp-server",
+  "title": "wavalidator/whatsapp-checker-mcp-server",
+  "author": "wavalidator",
+  "publishedAt": "2026-11-03T06:36:38.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "WhatsApp Checker MCP Server — let Claude, ChatGPT, Cursor and VS Code check if phone numbers have WhatsApp. Hosted Streamable HTTP, no install.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "ai-tools",
+      "chatgpt",
+      "claude",
+      "claude-code",
+      "claude-desktop",
+      "cursor",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "phone-verification",
+      "remote-mcp",
+      "streamable-http",
+      "wavalidator",
+      "whatsapp",
+      "whatsapp-api",
+      "whatsapp-checker",
+      "whatsapp-number-checker"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-11-03T06:39:20Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-03T08:00:02.625Z",
+  "statut": "nouveau"
+}

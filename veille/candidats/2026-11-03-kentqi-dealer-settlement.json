@@ -1,0 +1,35 @@
+{
+  "id": "7dd4bb54a33a4354076bd4be1ad48d7ea239f096",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/KentQi/dealer-settlement",
+  "title": "KentQi/dealer-settlement",
+  "author": "KentQi",
+  "publishedAt": "2026-11-03T02:44:12.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "铺货代销对账 Agent Skill / Agent Plugin（Agent Plugins 1.0.0）：合同建档 → 月度 8 表对账（含贴花）→ L1–L5 确定性校验 + L6 LLM 语义复核 → 结构漂移自动识别与映射确认。本地运行、缺失即阻断。",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-plugins",
+      "agent-skills",
+      "chinese",
+      "claude-code-plugin",
+      "consignment",
+      "dealer-settlement",
+      "excel",
+      "finance",
+      "openpyxl",
+      "python",
+      "reconciliation"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-03T04:44:40Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-03T08:00:02.625Z",
+  "statut": "nouveau"
+}

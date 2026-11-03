@@ -1,0 +1,32 @@
+{
+  "id": "92a5cddaa0e1f68133d51290d424b77535774d35",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/jx-grxf/mailidx",
+  "title": "jx-grxf/mailidx",
+  "author": "jx-grxf",
+  "publishedAt": "2026-11-03T07:33:48.000Z",
+  "stars": 1,
+  "score": 2,
+  "description": "Apple Mail MCP server for macOS: reads Mail's own index directly, full-text search in milliseconds",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "apple-mail",
+      "claude",
+      "email",
+      "macos",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "rust"
+    ],
+    "language": "Rust",
+    "license": "MIT",
+    "pushed_at": "2026-11-03T07:36:05Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-03T08:00:02.625Z",
+  "statut": "nouveau"
+}

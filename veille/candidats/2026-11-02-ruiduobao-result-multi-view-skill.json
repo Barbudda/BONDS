@@ -1,0 +1,30 @@
+{
+  "id": "ed6535e593a2f4ef31c461679835d42c303ebf8e",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/ruiduobao/result-multi-view-skill",
+  "title": "ruiduobao/result-multi-view-skill",
+  "author": "ruiduobao",
+  "publishedAt": "2026-11-02T07:41:31.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Visual review, multi-version experiment traceability & audit dashboard skill for AI coding agents (Claude Code, Cursor, Codex)",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "cursor",
+      "data-visualization",
+      "machine-learning",
+      "skills"
+    ],
+    "language": "HTML",
+    "license": "MIT",
+    "pushed_at": "2026-11-02T07:41:49Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-02T08:11:55.749Z",
+  "statut": "nouveau"
+}

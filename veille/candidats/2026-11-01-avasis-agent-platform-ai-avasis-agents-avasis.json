@@ -1,0 +1,26 @@
+{
+  "id": "5e6aba7ea43005d6398fbbe3a39cc89e50d19e3f",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://agents.avasis.ai/agents.md",
+  "title": "Avasis Agent Platform (ai.avasis.agents/avasis)",
+  "author": "ai.avasis.agents",
+  "publishedAt": "2026-10-31T12:12:03.190Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Free MCP tools: Solana token safety and Polymarket kit samples, x402 quotes, verdict grading rubric",
+  "raw": {
+    "name": "ai.avasis.agents/avasis",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://agents.avasis.ai/agents.md",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-31T12:12:03.190758Z"
+  },
+  "collecteLe": "2026-11-01T08:00:02.686Z",
+  "statut": "nouveau"
+}

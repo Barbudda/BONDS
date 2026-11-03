@@ -1,0 +1,37 @@
+{
+  "id": "bb8f887071266a6619d33e1e428a3b78ffe61941",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/sepehr071/irantalent-mcp",
+  "title": "sepehr071/irantalent-mcp",
+  "author": "sepehr071",
+  "publishedAt": "2026-11-01T07:38:51.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Unofficial read-only MCP server for IranTalent (irantalent.com), the job portal: job search, ads, companies and employee reviews. No API key. For Claude, Cursor, Copilot.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "careers",
+      "claude",
+      "company-reviews",
+      "iran",
+      "iran-talent",
+      "irantalent",
+      "job-search",
+      "jobs",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "persian",
+      "recruitment"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-01T07:39:25Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-01T08:00:02.686Z",
+  "statut": "nouveau"
+}

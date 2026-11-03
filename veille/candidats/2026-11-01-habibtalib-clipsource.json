@@ -1,0 +1,35 @@
+{
+  "id": "b97e55615f6e4acae62a40cd1873bb00ecd25721",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/habibtalib/clipsource",
+  "title": "habibtalib/clipsource",
+  "author": "habibtalib",
+  "publishedAt": "2026-11-01T04:46:15.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "macOS clipboard manager that records where every copy came from — menu bar app, CLI and MCP server",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "claude-code",
+      "clipboard",
+      "clipboard-manager",
+      "developer-tools",
+      "macos",
+      "mcp",
+      "mcp-server",
+      "menubar-app",
+      "swift",
+      "swiftui",
+      "widgetkit"
+    ],
+    "language": "Swift",
+    "license": "MIT",
+    "pushed_at": "2026-11-01T05:31:09Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-01T08:00:02.686Z",
+  "statut": "nouveau"
+}

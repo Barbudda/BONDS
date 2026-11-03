@@ -1,0 +1,33 @@
+{
+  "id": "abb061635202cd93d17f78af910ff27bb51abc4f",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/ghcardhq/githubcard-mcp",
+  "title": "ghcardhq/githubcard-mcp",
+  "author": "ghcardhq",
+  "publishedAt": "2026-10-31T08:26:28.000Z",
+  "stars": 15,
+  "score": 6,
+  "description": "GitHubCard MCP server: create GitHub profile and repo cards from Claude, Cursor, VS Code and other AI agents.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agent",
+      "claude",
+      "gemini-cli-extension",
+      "github",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "readme"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-11-01T06:02:25Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-01T08:00:02.686Z",
+  "statut": "nouveau"
+}

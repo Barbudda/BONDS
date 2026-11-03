@@ -1,0 +1,26 @@
+{
+  "id": "585fb5601bd05a64d0b2c094760819b7f9edc61c",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://aisma.ai/developers",
+  "title": "Aisma (ai.aisma/aisma)",
+  "author": "ai.aisma",
+  "publishedAt": "2026-10-30T01:14:14.952Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Edit videos you already shot with plain words and reference photos. Framing and audio stay.",
+  "raw": {
+    "name": "ai.aisma/aisma",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://aisma.ai/developers",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-10-30T01:14:14.952832Z"
+  },
+  "collecteLe": "2026-11-01T08:00:02.686Z",
+  "statut": "nouveau"
+}

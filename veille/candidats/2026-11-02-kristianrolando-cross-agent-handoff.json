@@ -1,0 +1,29 @@
+{
+  "id": "5ce31e0a57da7a330769bd593329444f1c185dcc",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/kristianrolando/cross-agent-handoff",
+  "title": "kristianrolando/cross-agent-handoff",
+  "author": "kristianrolando",
+  "publishedAt": "2026-11-02T06:35:18.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Persistent project handoff across Claude Code, Codex, and other AI agents.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "claude-code",
+      "codex",
+      "handoff"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-02T06:36:37Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-02T08:11:55.749Z",
+  "statut": "nouveau"
+}

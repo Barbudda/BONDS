@@ -1,0 +1,30 @@
+{
+  "id": "1c1764470e92328e4b72f76a623eadecef4fb167",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/fangdididi/follow-the-call",
+  "title": "fangdididi/follow-the-call",
+  "author": "fangdididi",
+  "publishedAt": "2026-11-03T06:35:40.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Answer 'what happens when X?' with an anchored code trail: file:line stops with exact quotes, verified hops, teach-back questions, and a checker that catches rot. EN + 中文.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "claude-skills",
+      "code-walkthrough",
+      "codebase-onboarding",
+      "codex",
+      "developer-tools"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-03T06:35:45Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-03T08:00:02.625Z",
+  "statut": "nouveau"
+}

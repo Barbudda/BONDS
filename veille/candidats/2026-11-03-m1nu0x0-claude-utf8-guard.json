@@ -1,0 +1,37 @@
+{
+  "id": "15a89e7593b7cad9927ab6fcff258402716b7c96",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/M1nu0x0/claude-utf8-guard",
+  "title": "M1nu0x0/claude-utf8-guard",
+  "author": "M1nu0x0",
+  "publishedAt": "2026-11-03T03:41:10.000Z",
+  "stars": 1,
+  "score": 4,
+  "description": "Keeps Korean, Japanese and Chinese in Claude Code tool calls as UTF-8 instead of \\uXXXX escapes that turn into wrong characters. Workaround for anthropics/claude-code#83033. KR/EN/JP README",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "chinese",
+      "cjk",
+      "claude",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-plugin",
+      "hangul",
+      "hooks",
+      "japanese",
+      "korean",
+      "plugin-marketplace",
+      "unicode",
+      "utf-8"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-11-03T06:48:22Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-03T08:00:02.625Z",
+  "statut": "nouveau"
+}

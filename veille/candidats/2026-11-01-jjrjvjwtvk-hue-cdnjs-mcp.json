@@ -1,0 +1,33 @@
+{
+  "id": "fd80f6bbd3b82954297c63f5812e5c983371880e",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/jjrjvjwtvk-hue/cdnjs-mcp",
+  "title": "jjrjvjwtvk-hue/cdnjs-mcp",
+  "author": "jjrjvjwtvk-hue",
+  "publishedAt": "2026-11-01T07:03:01.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Remote MCP server for cdnjs. Live, read-only access to ~4,600 libraries (versions, filenames, SRI hashes) on Cloudflare Workers.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "cdn",
+      "cdnjs",
+      "claude",
+      "cloudflare-workers",
+      "javascript",
+      "llm-tools",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-11-01T07:42:24Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-01T08:00:02.686Z",
+  "statut": "nouveau"
+}

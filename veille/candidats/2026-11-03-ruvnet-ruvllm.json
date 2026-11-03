@@ -1,0 +1,38 @@
+{
+  "id": "75c01d747c9820af5c096ce43a1e55f539842b78",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/ruvnet/ruvllm",
+  "title": "ruvnet/ruvllm",
+  "author": "ruvnet",
+  "publishedAt": "2026-11-03T07:53:20.000Z",
+  "stars": 0,
+  "score": 1,
+  "description": "Governed neural weight editing and coding model adaptation. Native Rust patches, exact rollback, LoRA, Claude Code routing, and reproducible benchmarks.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "agentic-ai",
+      "ai-governance",
+      "benchmarks",
+      "claude-code",
+      "llm",
+      "lora",
+      "mlx",
+      "model-editing",
+      "model-routing",
+      "qwen",
+      "reproducible-research",
+      "rust",
+      "rvf",
+      "safetensors"
+    ],
+    "language": "Python",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-11-03T07:58:35Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-03T08:00:02.625Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "540fba7c0e1254786e0df13a69035bf72bfea3fe",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/arm-pz/ai-team-blueprint",
+  "title": "arm-pz/ai-team-blueprint",
+  "author": "arm-pz",
+  "publishedAt": "2026-11-02T05:38:09.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent skill that plans your first AI team: asks 5 questions, picks one use case, then writes 3-5 agent roles with paste-ready prompts, handoffs, a lean tool stack, QA plan and 7-day launch plan. Human approval gates built in. For Claude Code and Claude.ai.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "agent-team",
+      "ai-agents",
+      "ai-automation",
+      "claude-code",
+      "claude-skills",
+      "multi-agent",
+      "prompt-engineering",
+      "solopreneur"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-11-02T05:44:10Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-02T08:11:55.749Z",
+  "statut": "nouveau"
+}

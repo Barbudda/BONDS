@@ -1,0 +1,36 @@
+{
+  "id": "394b4bfce4a10bac5b6fca5291c22c84e77ecdb8",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/wagmarsouza/long-project-agent-harness",
+  "title": "wagmarsouza/long-project-agent-harness",
+  "author": "wagmarsouza",
+  "publishedAt": "2026-11-03T04:32:45.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "VeriMission: evidence-first harnesses and skills for long-running AI agent projects, binary analysis, and reproducible Renode benches.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "binary-analysis",
+      "codex",
+      "firmware-analysis",
+      "long-running-agents",
+      "opencode",
+      "project-harness",
+      "renode",
+      "reverse-engineering",
+      "skills-sh",
+      "verimission"
+    ],
+    "language": "Python",
+    "license": null,
+    "pushed_at": "2026-11-03T04:51:45Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-03T08:00:02.625Z",
+  "statut": "nouveau"
+}

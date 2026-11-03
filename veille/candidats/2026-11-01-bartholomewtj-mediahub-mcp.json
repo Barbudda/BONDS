@@ -1,0 +1,34 @@
+{
+  "id": "0d32cb06942358e65bf35babdfa321c4a5f98fea",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/bartholomewtj/mediahub-mcp",
+  "title": "bartholomewtj/mediahub-mcp",
+  "author": "bartholomewtj",
+  "publishedAt": "2026-11-01T04:13:44.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "One MCP server for your home media stack (Plex, Sonarr, Radarr, Prowlarr, qBittorrent, Bazarr) — agent-installed and agent-run",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "bazarr",
+      "docker-compose",
+      "mcp",
+      "mcp-server",
+      "plex",
+      "prowlarr",
+      "qbittorrent",
+      "radarr",
+      "sonarr"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-01T05:19:24Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-01T08:00:02.686Z",
+  "statut": "nouveau"
+}

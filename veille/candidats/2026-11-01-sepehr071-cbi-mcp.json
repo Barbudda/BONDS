@@ -1,0 +1,38 @@
+{
+  "id": "3856be5014d515585290860d8c9bcd97730fbbc5",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/sepehr071/cbi-mcp",
+  "title": "sepehr071/cbi-mcp",
+  "author": "sepehr071",
+  "publishedAt": "2026-11-01T07:42:25.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Unofficial read-only MCP server for the Central Bank of Iran (cbi.ir): official exchange rates, inflation, policy rates, news. No API key. For Claude, Cursor, Copilot.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "cbi",
+      "cbi-ir",
+      "central-bank-of-iran",
+      "claude",
+      "exchange-rate",
+      "inflation",
+      "interest-rate",
+      "iran",
+      "liquidity",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "persian",
+      "rial"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-01T07:42:31Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-01T08:00:02.686Z",
+  "statut": "nouveau"
+}

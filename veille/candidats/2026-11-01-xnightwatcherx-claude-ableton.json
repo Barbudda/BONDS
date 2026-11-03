@@ -1,0 +1,27 @@
+{
+  "id": "753a807713ed9bf865e0c70a17aa8ce922c3e989",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/xnightwatcherx/claude-ableton",
+  "title": "xnightwatcherx/claude-ableton",
+  "author": "xnightwatcherx",
+  "publishedAt": "2026-10-31T00:29:45.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Claude Desktop extension that lets Claude control Ableton Live: transport, tracks, clips, MIDI notes, devices and the browser.",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "ableton",
+      "claude",
+      "claude-plugin"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-10-31T00:34:02Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-01T08:00:02.686Z",
+  "statut": "nouveau"
+}

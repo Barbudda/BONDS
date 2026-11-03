@@ -1,0 +1,40 @@
+{
+  "id": "57ab9671a35de181722e692b3999c6dc1b74f3e3",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Nero-Engine/site-check-skills",
+  "title": "Nero-Engine/site-check-skills",
+  "author": "Nero-Engine",
+  "publishedAt": "2026-11-03T07:16:12.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent Skills and Claude Code plugin: AI crawler access (GPTBot, OAI-SearchBot, ClaudeBot), domain and SSL expiry (RDAP), Core Web Vitals checks",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-crawlers",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-code-skills",
+      "claude-skills",
+      "core-web-vitals",
+      "domain-expiry",
+      "gptbot",
+      "llms-txt",
+      "pagespeed",
+      "rdap",
+      "robots-txt",
+      "seo",
+      "skills",
+      "ssl-certificate"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-11-03T07:16:26Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-03T08:00:02.625Z",
+  "statut": "nouveau"
+}

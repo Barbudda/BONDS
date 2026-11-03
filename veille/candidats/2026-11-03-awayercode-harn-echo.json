@@ -1,0 +1,27 @@
+{
+  "id": "4ffb706d9b631a1c5d3dc593c0c3cb71870923d4",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/AwayerCode/Harn-Echo",
+  "title": "AwayerCode/Harn-Echo",
+  "author": "AwayerCode",
+  "publishedAt": "2026-11-03T05:01:12.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Feedback loop for agents: turn feedback into issues with acceptance contracts, as a Skill plus CLI.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "acceptance-testing",
+      "agent-skills",
+      "harn"
+    ],
+    "language": null,
+    "license": null,
+    "pushed_at": "2026-11-03T05:01:19Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-03T08:00:02.625Z",
+  "statut": "nouveau"
+}

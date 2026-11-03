@@ -1,0 +1,37 @@
+{
+  "id": "5055d5322b0431387da4a82d38a4925e60156ab8",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/sepehr071/ime-mcp",
+  "title": "sepehr071/ime-mcp",
+  "author": "sepehr071",
+  "publishedAt": "2026-11-01T07:44:47.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Unofficial read-only MCP server for the Iran Mercantile Exchange (ime.co.ir): physical market trades, supply offers, prices, market totals. No API key. For Claude, Cursor, Copilot.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "bourse-kala",
+      "claude",
+      "commodities",
+      "commodity-exchange",
+      "ime",
+      "iran",
+      "iran-mercantile-exchange",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "persian",
+      "petrochemical",
+      "steel"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-01T07:44:53Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-01T08:00:02.686Z",
+  "statut": "nouveau"
+}

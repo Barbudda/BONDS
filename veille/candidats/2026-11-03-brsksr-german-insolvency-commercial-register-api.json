@@ -1,0 +1,35 @@
+{
+  "id": "fb3ace21806ed297701a1f7f21375b161bc3fb75",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/brsksr/german-insolvency-commercial-register-api",
+  "title": "brsksr/german-insolvency-commercial-register-api",
+  "author": "brsksr",
+  "publishedAt": "2026-11-03T04:36:21.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "German Corporate Insolvency API + Handelsregister API: insolvenzbekanntmachungen.de notices with administrator, claims deadline and XJustiz SI register data (share capital, managing directors) as JSON. n8n workflow, MCP configs, examples for the Apify Actor.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "apify-actor",
+      "b2b-leads",
+      "commercial-register",
+      "germany",
+      "handelsregister",
+      "insolvency",
+      "insolvenzbekanntmachungen",
+      "kyc",
+      "mcp-server",
+      "n8n-workflow",
+      "xjustiz"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-11-03T05:02:40Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-03T08:00:02.625Z",
+  "statut": "nouveau"
+}

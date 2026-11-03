@@ -1,0 +1,36 @@
+{
+  "id": "b3f924f7740b8205c38c201a801a0eea491de201",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Dandi41/ntnroute",
+  "title": "Dandi41/ntnroute",
+  "author": "Dandi41",
+  "publishedAt": "2026-11-02T01:26:06.000Z",
+  "stars": 1,
+  "score": 4,
+  "description": "Pure-bash network device engine + AI-agent skills: manage Cisco, MikroTik, Huawei, Juniper & more over plain OpenSSH — inventory, config changes with snapshot → verify → rollback, and data-driven vendor profiles (brands.json). No Python, no Netmiko.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "bash",
+      "cisco",
+      "cli",
+      "config-management",
+      "fortinet",
+      "huawei",
+      "juniper",
+      "mikrotik",
+      "network-automation",
+      "rollback",
+      "routeros"
+    ],
+    "language": "Shell",
+    "license": "MIT",
+    "pushed_at": "2026-11-02T06:58:22Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-02T08:11:55.749Z",
+  "statut": "nouveau"
+}

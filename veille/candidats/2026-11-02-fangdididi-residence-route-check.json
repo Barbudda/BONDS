@@ -1,0 +1,31 @@
+{
+  "id": "f4a003bfa40426cb42d49d69961674a14f1fd80a",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/fangdididi/residence-route-check",
+  "title": "fangdididi/residence-route-check",
+  "author": "fangdididi",
+  "publishedAt": "2026-11-02T03:13:27.000Z",
+  "stars": 0,
+  "score": 1,
+  "description": "Agent skill: check legal residence routes abroad (nomad, skilled work, study, self-employed, passive income) against your passports, income, documents and goal, with dated official sources, a document countdown and tax-day warnings. 中英双语。",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "claude-skills",
+      "codex-skills",
+      "digital-nomad",
+      "immigration",
+      "relocation",
+      "visa"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-02T03:13:33Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-02T08:11:55.749Z",
+  "statut": "nouveau"
+}

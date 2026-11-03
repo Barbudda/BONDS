@@ -1,0 +1,31 @@
+{
+  "id": "5b9609764610aa1a86eb26ee431555f57d7c2213",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/LJUN0308/agent-hub",
+  "title": "LJUN0308/agent-hub",
+  "author": "LJUN0308",
+  "publishedAt": "2026-11-01T05:54:06.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "让 Claude Code / Codex 等主导智能体通过 MCP 调度 DeepSeek、GLM 等模型和命令行智能体的轻量中枢 | A lightweight MCP hub for multi-agent delegation",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "claude-code",
+      "codex",
+      "deepseek",
+      "mcp",
+      "mcp-server",
+      "multi-agent"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-01T06:05:22Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-01T08:00:02.686Z",
+  "statut": "nouveau"
+}

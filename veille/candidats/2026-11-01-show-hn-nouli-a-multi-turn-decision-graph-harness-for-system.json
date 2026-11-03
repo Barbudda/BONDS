@@ -1,0 +1,21 @@
+{
+  "id": "e7ba546d68a7cf3f65d8644bc8595bd8314d6724",
+  "source": "hn",
+  "kind": "inconnu",
+  "url": "https://github.com/standing-desks/nouli",
+  "title": "Show HN: Nouli – A multi-turn decision graph harness for System One models",
+  "author": "SurfingAlpaca",
+  "publishedAt": "2026-10-29T13:12:44.000Z",
+  "stars": 4,
+  "score": 1,
+  "description": "I've been fine tuning my own decision models lately and I've been interested in how there are no real multi-turn harnesses out there for decision models. I decided to build my own. The standard claude code style interface doesn't quite make sense with a decision model since it isn't a conversation s",
+  "raw": {
+    "objectID": "50288442",
+    "hnUrl": "https://news.ycombinator.com/item?id=50288442",
+    "points": 4,
+    "num_comments": 0,
+    "query": "claude code"
+  },
+  "collecteLe": "2026-11-01T08:00:02.686Z",
+  "statut": "nouveau"
+}

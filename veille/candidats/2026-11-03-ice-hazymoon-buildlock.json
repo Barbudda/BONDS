@@ -1,0 +1,34 @@
+{
+  "id": "1ea306dbb9caea7e56b0c0c47737269aa8b7426e",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/Ice-Hazymoon/buildlock",
+  "title": "Ice-Hazymoon/buildlock",
+  "author": "Ice-Hazymoon",
+  "publishedAt": "2026-11-03T06:08:29.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "A machine-wide queue for heavy commands (builds, type-checks, test suites), so many terminals and AI coding agents can share one machine. One bash script; teaches Claude Code, Codex, Gemini, Cursor and others to use it.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "ai-agents",
+      "bash",
+      "build-tools",
+      "claude-code",
+      "cli",
+      "codex",
+      "developer-tools",
+      "linux",
+      "queue",
+      "scheduler"
+    ],
+    "language": "Shell",
+    "license": "MIT",
+    "pushed_at": "2026-11-03T07:42:50Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-03T08:00:02.625Z",
+  "statut": "nouveau"
+}

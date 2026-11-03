@@ -1,0 +1,34 @@
+{
+  "id": "2a0cf64c118ad9ae9e70a7201d6b5bb03c42a42c",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/ToseaAI/editable-pptx-skill",
+  "title": "ToseaAI/editable-pptx-skill",
+  "author": "ToseaAI",
+  "publishedAt": "2026-11-02T08:11:31.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent skill for Claude Code and Codex: turn PDFs, slide screenshots, NotebookLM exports and AI-generated slide images into editable PowerPoint (PPTX)",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "claude-skills",
+      "codex",
+      "editable-pptx",
+      "image-to-pptx",
+      "notebooklm",
+      "pdf-to-pptx",
+      "powerpoint",
+      "pptx"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-02T08:11:37Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-02T08:11:55.749Z",
+  "statut": "nouveau"
+}

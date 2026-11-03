@@ -1,0 +1,20 @@
+{
+  "id": "eb54dff2921e929dab9bc5fe4b79cd804dc81f84",
+  "source": "atom-feeds",
+  "kind": "cli",
+  "url": "https://github.com/microsoft/playwright-cli/releases/tag/v0.1.23",
+  "title": "microsoft/playwright-cli — v0.1.23",
+  "author": "pavelfeldman",
+  "publishedAt": "2026-10-31T15:21:49.000Z",
+  "stars": 0,
+  "score": 8,
+  "description": "✨ Highlights 👥 Use different signed-in users in one session — playwright-cli tab-new https://example.com --isolated-context=user-b opens a tab with separate cookies and storage. Tabs with the same context name share their login state; different names stay isolated. (microsoft/playwright#43087) 🎬 S",
+  "raw": {
+    "repo": "microsoft/playwright-cli",
+    "feed": "releases",
+    "feedUrl": "https://github.com/microsoft/playwright-cli/releases.atom",
+    "entryId": "tag:github.com,2008:Repository/273562379/v0.1.23"
+  },
+  "collecteLe": "2026-11-01T08:00:02.686Z",
+  "statut": "nouveau"
+}

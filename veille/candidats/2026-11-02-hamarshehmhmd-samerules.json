@@ -1,0 +1,36 @@
+{
+  "id": "1b917164f774b2cbc63640afee22e3f9ab5d8c5e",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/hamarshehmhmd/samerules",
+  "title": "hamarshehmhmd/samerules",
+  "author": "hamarshehmhmd",
+  "publishedAt": "2026-11-02T07:32:54.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "One .agents/ folder for rules, skills and MCP servers. Syncs CLAUDE.md, AGENTS.md, Cursor, Codex, Gemini CLI, OpenCode, Copilot and Windsurf configs, and fails CI when they drift.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "agents-md",
+      "ai-agents",
+      "claude-code",
+      "cli",
+      "codex",
+      "copilot",
+      "cursor",
+      "developer-tools",
+      "gemini-cli",
+      "mcp",
+      "opencode"
+    ],
+    "language": "Python",
+    "license": "AGPL-3.0",
+    "pushed_at": "2026-11-02T07:39:02Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-02T08:11:55.749Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "08b588fbc9a4adc4a43144287369eba0454b0cbb",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/ghcardhq/skills",
+  "title": "ghcardhq/skills",
+  "author": "ghcardhq",
+  "publishedAt": "2026-10-31T08:27:02.000Z",
+  "stars": 3,
+  "score": 5,
+  "description": "GitHubCard plugin and skill for Claude Code: make GitHub profile and repo cards and add them to READMEs.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agent",
+      "claude-skills",
+      "github",
+      "mcp-server",
+      "skills"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-11-01T06:02:31Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-01T08:00:02.686Z",
+  "statut": "nouveau"
+}

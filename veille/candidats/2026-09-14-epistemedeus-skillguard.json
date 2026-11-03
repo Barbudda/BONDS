@@ -14,5 +14,7 @@
     "context": "epistemedeus/skillguard 📇 🏠 Static security scanner for Claude Code skills, plugins, and MCP servers — vet a dependency for malware (secret/env exfiltration, install time hooks, prompt injection, co"
   },
   "collecteLe": "2026-09-14T07:15:58.117Z",
-  "statut": "nouveau"
+  "statut": "rejeté",
+  "decideLe": "2026-11-03",
+  "raison": "Windows Defender met son index.js en quarantaine au clonage (Trojan:Script/ObfusScript.A!ml, sévérité 5), le fichier devient illisible donc invérifiable. Zéro étoile, six commits, pas de fichier LICENSE. Sa liste de détection est reprise dans le garde-barrière maison de BONDS (scripts/lib/garde.mjs)."
 }

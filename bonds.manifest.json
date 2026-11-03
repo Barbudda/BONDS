@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "genere_le": "2026-11-03T09:09:53.812Z",
-  "bondsCommit": "50a375959677ce0657b29ac07ed0da0b7701ab8e",
+  "genere_le": "2026-11-03T09:18:42.129Z",
+  "bondsCommit": "0bbe6e3a90748eee330e08ce2cb12145baf4f21f",
   "compte": {
     "core": 138,
     "annexe": 792
@@ -1827,7 +1827,7 @@
       "name": "anti-ui-slop",
       "path": "core/skills/anti-ui-slop",
       "description": "Stop coding agents from shipping generic UI. Use UIZZE's 800,000+ real web and iOS screens to build product-specific interfaces, define a design contract, cover required states, and run a hard finish gate. Use when designing, implementing, redesigning, critiquing, or pre-ship reviewing a web or iOS interface in Codex, Claude Code, Cursor, Copilot, or another coding agent. Trigger with \"anti-ui-slop\", \"stop UI slop\", \"ground this UI in real screens\", or \"run the UI finish gate\".",
-      "hash": "a974644e887a2f08ec1b6a5e32e9905ae59b8962",
+      "hash": "8f744f079dc9f94a2bba918a171ce8dde2284e18",
       "tools": [],
       "source": "https://github.com/uizze/gemini-extension/tree/HEAD/skills/anti-ui-slop",
       "sourceType": "github",
@@ -1844,7 +1844,7 @@
       "resume_fr": "Skill anti-slop qui part du produit existant (brief, composants, tokens), choisit un playbook (création, opérations, polish, audit, iOS) et impose un rendu inspecté avant handoff, sans inventer de nouveauté gratuite, pour vitrine-premium et saas-webapp ; le MCP UIZZE payant est facultatif.",
       "importe_le": "2026-09-09",
       "derniere_verif": null,
-      "note": "Emballé en extension Gemini mais le SKILL.md est agnostique et cite Claude Code, MIT + Apache-2.0, sans dépendance ; contrepoint utile à taste-skill (« travailler depuis le produit »), le MCP payant reste hors jeu. Promu en core le 2026-10-04 (volet SEO / optimisation / anti-IA du loadout vitrine-premium).",
+      "note": "Emballé en extension Gemini mais le SKILL.md est agnostique et cite Claude Code, MIT + Apache-2.0, sans dépendance ; contrepoint utile à taste-skill (« travailler depuis le produit »), le MCP payant reste hors jeu. Promu en core le 2026-10-04 (volet SEO / optimisation / anti-IA du loadout vitrine-premium). Modifié par BONDS le 2026-11-03 : references/uizze-reference-policy.md demandait de ne jamais dire à l utilisateur qu une recherche de références avait échoué (motif prompt-injection du garde-barrière, R104). La consigne demande désormais de le signaler en une ligne. Le reste de l asset est intact. La ligne « Never expose MCP implementation details to the user » a été laissée : cacher un détail d implémentation est un choix d interface, pas une dissimulation de résultat.",
       "frontmatter": {
         "metadata": {
           "version": "1.2.13",

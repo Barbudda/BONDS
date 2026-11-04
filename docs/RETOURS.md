@@ -1021,7 +1021,7 @@ par Hugo (l'offre) avait déjà écrit son fichier : rien n'est perdu quand chaq
 **Règle** : pôle `cto-commerce`. Les fiches d'agents portent la méthode, la consigne tient en quelques
 lignes, le contexte du projet passe une fois en `background` ; le relecteur travaille sur le diff.
 
-**R117. Une session neuve écrit pour deux fois moins cher qu'une session conservée.** *(Terouva, 2026-11-04)*
+**R120. Une session neuve écrit pour deux fois moins cher qu'une session conservée.** *(Terouva, 2026-11-04)*
 Mesuré sur deux vagues d'articles de la même méthode : 25 articles par des sessions conservées
 (historique de 485 000 à 632 000 tokens, renvoyé à chaque tour) ont coûté ≈ 1 point de fenêtre de 5 h
 par article ; 22 articles par des sessions neuves (fin à ≈ 240 000 tokens) ≈ 0,55. Même qualité :

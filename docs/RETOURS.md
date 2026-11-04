@@ -961,3 +961,15 @@ Et l'app impose une borne que rien n'annonçait : 10 messages inter-sessions par
 **Règle** : en vague parallèle, chaque consigne nomme ses fichiers ; un fichier partagé a un seul
 propriétaire, les autres déposent dans un fichier d'attente qu'il fusionne ; pas de build pendant
 les éditions ; au-delà de 10 sessions, deux temps.
+
+**R114. Un blog en volume tient à deux choses : un fichier par article, et une page qui apporte.** *(Terouva, 2026-11-04)*
+Hugo a fixé au pôle SEO l'objectif d'un blog fourni. Deux obstacles sont apparus avant la première
+ligne. Mécanique : la rubrique tenait ses articles dans une liste unique (`lib/blog.ts`), que chaque
+rédacteur aurait dû modifier ; six sessions en parallèle s'y seraient écrasées. Éditorial : Google
+sanctionne le contenu produit à la chaîne pour se classer (« scaled content abuse »), quel qu'en
+soit l'auteur ; ce qui déclenche la sanction, c'est la page qui n'apporte rien, pas le nombre.
+**Règle** : un article = ses propres fichiers (corps et fiche à son nom), la liste générée depuis le
+dossier avant le build, un test qui refuse une liste en retard. Et trois conditions par article,
+écrites dans le brief du projet : une requête réelle et distincte, un apport propre et sourcé face
+aux trois premiers résultats, une relecture par un autre que l'auteur, avec publication par lots
+mesurés.

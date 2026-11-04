@@ -78,6 +78,7 @@ séquences (l'un après l'autre), jamais les deux en parallèle sur le même fic
 | Avant un push qui touche routes, métadonnées, robots, sitemap | `seo-gardien-technique` |
 | Lancer le blog | `blog-redacteur-en-chef` (ligne, calendrier) ∥ `blog-veille-juridique` → `seo-gardien-technique` (rubrique, gabarit d'article, flux, schéma) |
 | Un article de blog | brief `blog-redacteur-en-chef` → `seo-redacteur` (∥ `seo-visuels`) → `blog-relecteur` → `geo-citabilite` → `seo-maillage` → commit → `blog-diffusion` |
+| Blog en volume (des dizaines d'articles) | d'abord **un article = ses propres fichiers** (corps et fiche à son nom, index généré depuis le dossier, test qui refuse un index en retard), sinon tous les rédacteurs touchent la même liste ; puis 4 à 6 sessions rédigent en parallèle sur des requêtes distinctes réparties par le chef, `blog-redacteur-en-chef` vérifie la couverture et prépare le lot suivant, `blog-relecteur` relit au fil de l'eau et tient seul `FAITS.md` ; publication par lots de 5 à 10 avec mesure de l'indexation entre deux lots (R114) |
 | Actualité (règle ou chiffre officiel qui change) | `blog-veille-juridique` → `seo-redacteur` (article daté) ∥ `seo-fraicheur` (guides touchés) → `blog-relecteur` |
 | Étude de données | `blog-donnees` (∥ `seo-visuels` pour les graphiques) → `blog-relecteur` → `seo-autorite` (à qui la proposer) |
 | Revue mensuelle | `seo-analyste` → `seo-fraicheur` → `blog-redacteur-en-chef` (calendrier du mois suivant) |

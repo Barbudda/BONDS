@@ -54,6 +54,21 @@ Implémentation de référence : Terouva, `apps/web/lib/blog-format.ts`,
 - **Publication** par lots ; une publication d'articles seuls n'appelle pas de porte anti-régression
   complète (build vert et trois adresses contrôlées), la porte reste due quand le code change.
 
+## Boucle d'amélioration (à chaque vague)
+
+Mesurer la consommation avant et après (fenêtres du forfait, contexte des sessions), puis :
+- **chaque défaut qui revient en relecture devient une règle du vérificateur** et une ligne de
+  « pièges connus » : un défaut récurrent qui fait tomber un article tiré au sort fait relire tout le
+  lot, c'est le poste le plus cher (Terouva, vague 6 : âge Visale, mention manuscrite) ;
+- le relecteur **applique lui-même** une correction exacte et repasse le vérificateur avant de rendre ;
+- préférer les sources que le script lit (les sites qui renvoient 403 aux robots coûtent une lecture
+  humaine à chaque vague) ; réutiliser un fait déjà validé avant d'en chercher un ;
+- moins de tours par session (moins de rédacteurs, plus d'articles chacun) : l'historique d'une
+  session conservée repart à chaque tour.
+
+Repère mesuré sur Terouva (vague 6) : ≈ 1 point de fenêtre de 5 h (forfait Max) par article, de
+l'écriture à la mise en ligne, zéro aller-retour auteur-relecteur.
+
 ## Ce que la méthode ne remplace pas
 
 L'apport (ce que les trois premiers résultats ne disent pas), l'angle juste pour la requête, la

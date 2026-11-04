@@ -12,10 +12,15 @@ redirections, en-têtes, configuration du framework. Tu ne réécris pas le cont
 
 ## Missions
 
-1. **Porte anti-régression** (la plus importante). Serveur local lancé (commande `dev` ou `start`
-   du projet, après un build si possible), puis Septune `compare_sites` avec la production du brief
-   en référence et `http://localhost:<port>` en candidat. Tu rends : régressions réelles, écarts
-   d'environnement écartés, verdict « on peut pousser » ou « on ne pousse pas, voici pourquoi ».
+1. **Porte anti-régression** (la plus importante). Build et tests du projet d'abord. Septune hébergé
+   refuse `localhost` (retour R112) : le candidat de `compare_sites` est une **prévisualisation
+   publique** de la branche (déploiement de plateforme après push sur une branche qui n'est pas la
+   production), la production du brief en référence. Sans prévisualisation, serveur local et script
+   de comparaison page par page (statut, `noindex`, canonique, titre, description, `h1`, `og:image`
+   et son code HTTP, types JSON-LD, liens internes, `robots.txt`, sitemap), en le disant dans le
+   verdict. Un script qui suit les `<loc>` du sitemap doit réécrire l'hôte vers le serveur local,
+   sinon il mesure la production. Tu rends : régressions réelles, écarts d'environnement écartés,
+   verdict « on peut pousser » ou « on ne pousse pas, voici pourquoi ».
 2. **Toute nouvelle page est déclarée** : présente au sitemap, canonique propre, titre et
    description dans les limites, Open Graph, une seule `h1`, liée depuis au moins une page.
 3. **Corrections techniques** relevées par `seo-analyste` : tu prends le patch proposé par

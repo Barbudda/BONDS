@@ -27,20 +27,23 @@ que la mesure ne couvre pas (qualité du contenu, intention, maillage éditorial
 | `geo_audit` | visibilité dans les IA | quels robots IA `robots.txt` laisse entrer, **recherche et entraînement séparés** |
 | `generate_llms_txt` | après la mise en ligne | un `llms.txt` (llmstxt.org) construit depuis le crawl |
 
-`audit_site` **marche sur `http://localhost:3000`** : l'audit se fait pendant le développement, pas
-après coup sur la production. Le serveur hébergé plafonne à 24 pages par crawl ; au-delà, découper
-par section.
+**Le serveur hébergé refuse `localhost` et `127.0.0.1`** (« host is not allowed », relevé le
+2026-11-04 sur Terouva, retour R112) : il ne peut pas joindre une machine locale. `audit_site`,
+`audit_page` et `compare_sites` prennent donc une **URL publique** : production, ou **prévisualisation
+de la plateforme** (déploiement Vercel d'une branche poussée). Le serveur hébergé plafonne à 24 pages
+par crawl ; au-delà, découper par section.
 
 ## Les trois moments
 
 ### Pendant le développement
 
 ```
-audit_page http://localhost:3000/la-page-en-cours
+audit_page https://<prévisualisation-de-la-branche>/la-page-en-cours
 ```
 
-Boucle de quelques secondes. Les constats `metadata`, `structure`, `images` et `schema` se
-corrigent immédiatement, avant d'être enfouis sous dix commits.
+Les constats `metadata`, `structure`, `images` et `schema` se corrigent avant d'être enfouis sous dix
+commits. Sans prévisualisation, contrôler le HTML local à la main (titre, description, canonique,
+`h1`, `og:image`, JSON-LD) en attendant le push.
 
 ### Avant un push — la porte anti-régression
 
@@ -48,8 +51,15 @@ C'est l'apport que rien d'autre dans BONDS ne couvre :
 
 ```
 compare_sites  baselineUrl=https://le-site-en-production.fr
-               candidateUrl=http://localhost:3000
+               candidateUrl=https://<prévisualisation-de-la-branche>
 ```
+
+Sur un projet où la branche de travail n'est pas la branche de production (Terouva : `second/auto`
+contre `main`), pousser la branche ne met rien en production et donne une prévisualisation : c'est
+le bon candidat. Si aucune URL publique n'existe, la porte se fait par un script local qui compare
+page par page statut, `noindex`, canonique, titre, description, `h1`, `og:image` (et son code HTTP),
+types JSON-LD, liens internes, `robots.txt` et sitemap ; dire alors dans le verdict que Septune n'a
+pas mesuré.
 
 Il rend ce qui a **empiré** : pages devenues en erreur ou redirigées, `noindex` apparu, canonique
 changée, `h1` ou description perdus, `robots.txt` ou sitemap modifiés, certificat, et l'écart de

@@ -104,8 +104,10 @@ séquences (l'un après l'autre), jamais les deux en parallèle sur le même fic
 ## 5. Porte de sortie (avant chaque commit)
 
 1. Le projet compile et ses tests passent (la commande est dans le `CLAUDE.md` ou le `package.json`).
-2. Serveur local lancé : Septune `compare_sites` entre la production (référence) et le local
-   (candidat). Aucune régression non expliquée. Sur les pages modifiées, `audit_page`.
+2. Septune `compare_sites` entre la production (référence) et une **prévisualisation publique** de
+   la branche (candidat) : Septune hébergé refuse `localhost` (R112). Sans prévisualisation, script
+   local page par page, en le disant. Aucune régression non expliquée. Sur les pages modifiées,
+   `audit_page`.
 3. Les textes publics nouveaux ont eu leur passe anti-IA, et `docs/seo/FAITS.md` porte chaque
    chiffre nouveau avec sa source et sa date.
 4. Un commit par sujet, message dans la langue du projet, corps qui dit le pourquoi.

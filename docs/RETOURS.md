@@ -937,3 +937,16 @@ agents), ses sous-agents sont des agents, et le tout s'installe comme **pôle** 
 `equip --pole=<id>`), en plus du loadout et sans plafond. Les sous-agents partagent un `CONTRAT.md`
 (lecture du brief, périmètre de fichiers, rien d'inventé, aucune action externe, compte rendu au
 format fixe) plutôt que de recopier ces règles neuf fois.
+
+**R112. Un outil hébergé ne voit pas `localhost` : la porte se passe sur une prévisualisation.** *(Terouva, 2026-11-04)*
+Le skill `septune-audit` promettait `audit_site` et `compare_sites` sur `http://localhost:3000`.
+À la porte de fin de vague du pôle SEO, le serveur hébergé de Septune a refusé `localhost` et
+`127.0.0.1` (« host is not allowed ») : un service en ligne ne joint pas la machine d'Hugo, et aucun
+CLI local n'est publié. La session a tenu la porte avec un script maison, et a trouvé au passage un
+second piège : `check-donnees-structurees.mjs` suit les `<loc>` du sitemap, qu'un build fait avec
+l'URL de production remplit avec le domaine réel, donc il mesure la production en croyant mesurer
+le local.
+**Règle** : le candidat d'une comparaison hébergée est une URL publique, la prévisualisation de la
+plateforme pour la branche poussée ; pousser une branche de travail qui n'est pas la production ne
+met rien en ligne. Sans prévisualisation, un script local compare page par page et le verdict dit
+que Septune n'a pas mesuré. Tout script qui suit le sitemap réécrit l'hôte vers le serveur testé.

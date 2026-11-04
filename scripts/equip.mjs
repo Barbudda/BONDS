@@ -325,15 +325,59 @@ function extraireBloc(text) {
   return i >= 0 && j > i ? text.slice(i, j + BLOC_FIN.length) : null;
 }
 
-/** CLAUDE.md absent → template entier (balisé) ; présent → remplace le bloc balisé, sinon l'ajoute en fin. */
-export function fusionnerClaudeMd(existant, rendu) {
-  const bloc = extraireBloc(rendu) ?? `${BLOC_DEBUT}\n${rendu.trim()}\n${BLOC_FIN}`;
-  if (existant == null) return (extraireBloc(rendu) ? rendu.trim() : bloc) + "\n";
-  const i = existant.indexOf(BLOC_DEBUT);
-  const j = existant.indexOf(BLOC_FIN);
-  if (i >= 0 && j > i) return existant.slice(0, i) + bloc + existant.slice(j + BLOC_FIN.length);
+/**
+ * CLAUDE.md absent → template entier (balisé) ; présent → remplace le bloc balisé, sinon l'ajoute en fin.
+ * `debut` / `fin` permettent un bloc par pôle (`<!-- bonds:pole:<id>:start -->`) à côté du bloc du
+ * loadout : les deux se régénèrent sans se marcher dessus.
+ */
+export function fusionnerClaudeMd(existant, rendu, debut = BLOC_DEBUT, fin = BLOC_FIN) {
+  const extraire = (t) => {
+    const i = t.indexOf(debut);
+    const j = t.indexOf(fin);
+    return i >= 0 && j > i ? t.slice(i, j + fin.length) : null;
+  };
+  const bloc = extraire(rendu) ?? `${debut}\n${rendu.trim()}\n${fin}`;
+  if (existant == null) return (extraire(rendu) ? rendu.trim() : bloc) + "\n";
+  const i = existant.indexOf(debut);
+  const j = existant.indexOf(fin);
+  if (i >= 0 && j > i) return existant.slice(0, i) + bloc + existant.slice(j + fin.length);
   return existant.replace(/\s*$/, "\n\n") + bloc + "\n";
 }
+
+// ── 5 bis) Pôles ────────────────────────────────────────────────────────────
+//
+// Un pôle (core/poles/<id>.json) équipe une équipe métier complète : un chef en skill, qui tourne
+// dans la session principale parce qu'un sous-agent ne peut pas en lancer d'autres, et ses
+// sous-agents. Il s'installe EN PLUS du loadout : pas d'héritage, pas de plafond d'agents (le
+// plafond de 5 protège un loadout généraliste, alors qu'un pôle n'a de sens que complet), un bloc
+// CLAUDE.md à lui, et une entrée `poles` dans bonds-lock.json pour que --update le suive.
+
+export function loadPoles(dir = P.corePoles) {
+  if (!existsSync(dir)) return {};
+  const out = {};
+  for (const f of listFiles(dir, ".json")) {
+    let p;
+    try { p = readJson(join(dir, f)); } catch (e) { throw new Error(`Pôle illisible : ${join(dir, f)} (${e.message})`); }
+    const id = p.id ?? f.replace(/\.json$/i, "");
+    out[id] = { ...p, id };
+  }
+  return out;
+}
+
+/** Même forme qu'un loadout résolu, pour réutiliser planifier() et installer() tels quels. */
+export function resolvePole(id, poles) {
+  const p = poles[id];
+  if (!p) throw new Error(`Pôle « ${id} » introuvable dans core/poles/. Disponibles : ${Object.keys(poles).join(", ") || "(aucun)"}.`);
+  const uniq = (arr) => [...new Set((arr ?? []).filter(Boolean))];
+  return {
+    id, nom: p.nom ?? id, description_fr: p.description_fr ?? "", chaine: [id],
+    skills: uniq(p.skills), agents: uniq(p.agents), agentsEcartes: [], mcp: uniq(p.mcp),
+    design_md: false, template: p.template ?? `POLE.${id}.md`, notes_fr: p.notes_fr ?? [],
+    chef: p.chef ?? null, dossiers_projet: p.dossiers_projet ?? [],
+  };
+}
+
+const marqueursPole = (id) => [`<!-- bonds:pole:${id}:start -->`, `<!-- bonds:pole:${id}:end -->`];
 
 // ── 6) Placeholders MCP ─────────────────────────────────────────────────────
 
@@ -417,8 +461,10 @@ function commitBonds() {
 }
 
 /** Écrit/actualise bonds-lock.json (fusion avec l'existant : dérogations et dates conservées). */
-function ecrireLock(proj, loadoutId, assets, ancien, { dryRun }) {
+function ecrireLock(proj, loadoutId, assets, ancien, { dryRun, pole = null }) {
   const now = new Date().toISOString();
+  const poles = { ...(ancien?.poles ?? {}) };
+  if (pole) poles[pole] = { installeLe: poles[pole]?.installeLe ?? now, misAJourLe: now };
   const lock = {
     version: 1,
     bondsHome: P.root,
@@ -426,6 +472,7 @@ function ecrireLock(proj, loadoutId, assets, ancien, { dryRun }) {
     loadout: loadoutId,
     equipeLe: ancien?.equipeLe ?? now,
     misAJourLe: now,
+    ...(Object.keys(poles).length ? { poles } : {}),
     assets: { ...(ancien?.assets ?? {}) },
     derogations: ancien?.derogations ?? [],
   };
@@ -507,8 +554,11 @@ Options :
   --dry-run        Affiche la proposition et ce qui serait écrit, sans rien écrire
   --yes            Ne demande pas de confirmation (à utiliser après un --dry-run validé)
   --force          Écrase les copies existantes (jamais de suppression)
+  --pole=<id>      Installe un pôle métier de core/poles/ (chef en skill + sous-agents) EN PLUS du
+                   loadout déjà en place : sans plafond d'agents, bloc CLAUDE.md à part, suivi par
+                   --update. Disponibles : ${Object.keys(loadPoles()).join(", ") || "(aucun)"}
   --update         Compare bonds-lock.json au manifeste : assets modifiés / retirés / nouveaux ;
-                   avec --force applique les changements
+                   avec --force applique les changements (loadout et pôles installés)
   --help           Cette aide
 
 Garde-fous : la cible doit contenir ${PROJECT_MARKERS.join(", ")} ; écritures confinées à
@@ -528,6 +578,16 @@ async function modeUpdate(proj, args) {
   const { parId } = lireManifeste();
   const catalogue = lireCatalogue();
   const plan = planifier(loadout, parId, catalogue);
+  // Les pôles installés font partie de ce que le projet veut : sans eux, leurs assets passeraient
+  // pour « hors loadout » et ne seraient jamais mis à jour.
+  const polesDispo = loadPoles();
+  for (const idPole of Object.keys(ancien.poles ?? {})) {
+    if (!polesDispo[idPole]) { log.warn(`Pôle « ${idPole} » (du lock) introuvable dans core/poles/ : ignoré.`); continue; }
+    const pp = planifier(resolvePole(idPole, polesDispo), parId, catalogue);
+    plan.erreurs.push(...pp.erreurs);
+    const deja = new Set(plan.assets.map((a) => a.id));
+    plan.assets.push(...pp.assets.filter((a) => !deja.has(a.id)));
+  }
   for (const e of plan.erreurs) log.warn(e);
 
   const voulus = new Map(plan.assets.map((a) => [a.id, a]));
@@ -566,6 +626,60 @@ async function modeUpdate(proj, args) {
   return 0;
 }
 
+async function modePole(proj, idPole, args) {
+  const dryRun = !!args["dry-run"];
+  const pole = resolvePole(idPole, loadPoles());
+  const { parId } = lireManifeste();
+  const plan = planifier(pole, parId, lireCatalogue());
+  if (plan.erreurs.length) throw new Error(`Le pôle « ${idPole} » n'est pas installable :\n  - ${plan.erreurs.join("\n  - ")}`);
+
+  log.h(`Pôle ${pole.nom} → ${posix(proj)}`);
+  console.log(`  ${pole.description_fr}`);
+  const par = (t) => plan.assets.filter((a) => a.type === t);
+  for (const [titre, t] of [["Skills", "skill"], ["Agents (sans plafond)", "agent"], ["Serveurs MCP", "mcp"]]) {
+    console.log(`  ${titre} (${par(t).length}) : ${par(t).map((a) => a.name).join(", ") || "(aucun)"}`);
+  }
+  if (pole.chef) console.log(`  Point d'entrée : /${pole.chef}`);
+  for (const n of [...plan.notes, ...pole.notes_fr]) log.warn(n);
+
+  if (dryRun) log.info("Mode dry-run : rien ne sera écrit.");
+  else if (!args.yes) {
+    const rep = (await demander("\nInstaller ce pôle dans le projet ? (o/N) ")).toLowerCase();
+    if (!["o", "oui", "y", "yes"].includes(rep)) { log.info("Annulé : rien n'a été écrit (relancez avec --yes après validation)."); return 0; }
+  }
+
+  const res = installer(proj, plan.assets, { force: !!args.force, dryRun });
+  const extras = [];
+  const tplFile = join(P.coreTemplates, pole.template);
+  if (!isFile(tplFile)) extras.push(`Template introuvable : core/templates/${pole.template} — CLAUDE.md non touché.`);
+  else {
+    const rendu = rendreTemplate(readText(tplFile), {
+      PROJECT_NAME: basename(proj), LOADOUT: idPole, DATE: new Date().toISOString().slice(0, 10),
+      SKILLS_LIST: rendreListe(par("skill")), AGENTS_LIST: rendreListe(par("agent")), MCP_LIST: rendreListe(par("mcp")),
+    });
+    const [debut, fin] = marqueursPole(idPole);
+    const claudeMd = dansProjet(proj, join(proj, "CLAUDE.md"));
+    const existant = isFile(claudeMd) ? readText(claudeMd) : null;
+    const nouveau = fusionnerClaudeMd(existant, rendu, debut, fin);
+    if (existant === nouveau) extras.push(`CLAUDE.md : bloc du pôle ${idPole} inchangé.`);
+    else {
+      if (!dryRun) writeText(claudeMd, nouveau);
+      extras.push(`${dryRun ? "[dry-run] " : ""}CLAUDE.md : bloc ${debut} ${existant?.includes(debut) ? "remplacé" : "ajouté"}.`);
+    }
+  }
+  const lockFile = join(proj, "bonds-lock.json");
+  const ancien = isFile(lockFile) ? readJson(lockFile) : null;
+  ecrireLock(proj, ancien?.loadout ?? null, plan.assets, ancien, { dryRun, pole: idPole });
+  extras.push(`${dryRun ? "[dry-run] " : ""}bonds-lock.json : pôle ${idPole} enregistré (${plan.assets.length} assets).`);
+  const manquants = pole.dossiers_projet.filter((f) => !existsSync(join(proj, f)));
+  if (manquants.length) extras.push(`À créer dans le projet (le chef /${pole.chef ?? idPole} s'en charge) : ${manquants.join(", ")}.`);
+  if (res.ajoutes.some((e) => e.id.startsWith("mcp:"))) extras.push("Les serveurs MCP sont chargés au prochain démarrage de session Claude Code.");
+  afficherResultat(res, extras);
+  if (dryRun) log.ok("Dry-run terminé : aucune écriture.");
+  else log.ok(`Pôle ${idPole} installé : ${posix(proj)}`);
+  return 0;
+}
+
 async function main() {
   const args = parseArgs();
   if (args.help) { aide(); return 0; }
@@ -575,6 +689,7 @@ async function main() {
   verifierCible(proj);
 
   if (args.update) return modeUpdate(proj, args);
+  if (args.pole) return modePole(proj, String(args.pole), args);
 
   const profile = analyze(proj);
   const loadouts = loadLoadouts();

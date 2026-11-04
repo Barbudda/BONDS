@@ -16,7 +16,7 @@
 // Ne lit aucun .env et n'affiche jamais la valeur d'un secret détecté (seulement fichier, ligne, motif).
 
 import { spawnSync } from "node:child_process";
-import { readdirSync, readFileSync, statSync } from "node:fs";
+import { existsSync, readdirSync, readFileSync, statSync } from "node:fs";
 import { extname, join, relative } from "node:path";
 
 import { P } from "./lib/paths.mjs";
@@ -294,6 +294,21 @@ function controleLoadouts(manifest) {
     }
   }
   for (const attendu of LOADOUTS_ATTENDUS) if (!ids.has(attendu)) remarques.push(`loadout attendu absent : ${attendu}.json`);
+
+  // Pôles (core/poles) : mêmes références à vérifier, sans héritage.
+  const pFichiers = existsSync(P.corePoles) ? listFiles(P.corePoles, ".json") : [];
+  for (const f of pFichiers) {
+    const id = f.replace(/\.json$/i, "");
+    let po;
+    try { po = readJson(join(P.corePoles, f)); } catch (e) { pb.push(`pôle ${f} : JSON illisible (${e.message})`); continue; }
+    if (po.id && po.id !== id) pb.push(`pôle ${f} : id « ${po.id} » différent du nom de fichier`);
+    for (const s of liste(po.skills)) if (!skills.has(s)) pb.push(`pôle ${id} : skill core introuvable « ${s} »`);
+    for (const a of liste(po.agents)) if (!agents.has(a)) pb.push(`pôle ${id} : agent core introuvable « ${a} »`);
+    for (const m of liste(po.mcp)) if (!mcp.has(m)) pb.push(`pôle ${id} : serveur MCP introuvable « ${m} »`);
+    if (po.chef && !liste(po.skills).includes(String(po.chef))) pb.push(`pôle ${id} : le chef « ${po.chef} » n'est pas dans ses skills`);
+    if (po.template && !templates.has(String(po.template))) pb.push(`pôle ${id} : template introuvable core/templates/${po.template}`);
+  }
+  if (pFichiers.length) info("poles", `${pFichiers.length} pôle(s) : ${pFichiers.map((f) => f.replace(/\.json$/i, "")).join(", ")}`);
 
   if (pb.length) echec("loadouts", `${pb.length} référence(s) cassée(s) dans core/loadouts`, [...pb, ...remarques]);
   else if (remarques.length) avert("loadouts", `${fichiers.length} loadout(s) cohérent(s), ${remarques.length} remarque(s)`, remarques);

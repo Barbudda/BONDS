@@ -926,3 +926,14 @@ ses constats passe la porte, donne confiance, et oriente des décisions de desig
 **Règle** : à l'admission, chercher ce que l'outil fait quand sa dépendance manque. Refuser
 net celui qui simule au lieu d'échouer. C'est le même principe que la règle d'honnêteté R50 sur les
 faux témoignages, appliquée à l'outillage.
+
+**R111. Un sous-agent ne lance pas de sous-agents : une équipe se pilote depuis la session.** *(Terouva, 2026-11-04)*
+Hugo voulait trois agents principaux (SEO & GEO, CTO & Commerce, Design) qui dirigent chacun leurs
+sous-agents. Dans Claude Code, un sous-agent n'a pas l'outil Agent : un « chef » écrit comme agent
+ne pourrait que rendre un plan, sans rien déléguer. Et `equip` plafonnait les agents à cinq par
+projet, ce qui ampute toute équipe métier complète.
+**Règle** : un chef d'équipe est un **skill** (il tourne dans la session principale et lance ses
+agents), ses sous-agents sont des agents, et le tout s'installe comme **pôle** (`core/poles/<id>.json`,
+`equip --pole=<id>`), en plus du loadout et sans plafond. Les sous-agents partagent un `CONTRAT.md`
+(lecture du brief, périmètre de fichiers, rien d'inventé, aucune action externe, compte rendu au
+format fixe) plutôt que de recopier ces règles neuf fois.

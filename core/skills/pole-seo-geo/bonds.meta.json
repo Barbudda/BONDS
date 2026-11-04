@@ -1,0 +1,24 @@
+{
+  "source": "local:BONDS (créé pour Terouva)",
+  "sourceType": "local",
+  "licence": null,
+  "langue": "fr",
+  "statut": "non-testé",
+  "runtime": "markdown",
+  "plateformes": [],
+  "tags": [
+    "seo",
+    "geo",
+    "orchestration",
+    "pole"
+  ],
+  "categories": [
+    "vitrine-premium",
+    "saas-webapp",
+    "landing-conversion"
+  ],
+  "resume_fr": "Chef du pôle SEO & GEO : mesure, choisit le chantier le plus rentable, le confie aux neuf sous-agents seo-* et geo-* en petits lots, vérifie (Septune compare_sites), commite et tient le journal.",
+  "importe_le": "2026-11-04",
+  "derniere_verif": null,
+  "note": "Tourne dans la session principale car un sous-agent ne peut pas en lancer d’autres. CONTRAT.md est le contrat commun lu par chaque sous-agent."
+}

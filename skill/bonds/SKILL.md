@@ -26,6 +26,7 @@ chemin et `<cwd>` le dossier du projet courant. Lance toujours les scripts avec 
 | Commande | Rôle |
 |---|---|
 | `/bonds equip [loadout]` | Analyse la stack, propose un loadout, installe après validation |
+| `/bonds pole <id>` | Installe un pôle métier (chef + sous-agents) en plus du loadout |
 | `/bonds update` | Compare `bonds-lock.json` au manifeste, propose puis applique le diff |
 | `/bonds audit` | Checklist bloquante pas-IA : script déterministe + vérifications en session |
 | `/bonds veille` | Trie les candidats de la veille par lots de 10 |
@@ -58,6 +59,25 @@ Sans argument, demande à Hugo laquelle il veut.
 
 Si le script échoue (manifeste absent, loadout introuvable, cible sans marqueur de projet), affiche son
 message tel quel et propose la correction (`npm run manifest` dans BONDS, autre dossier, etc.).
+
+## pole
+
+Un **pôle** équipe une équipe métier complète en plus du loadout : un chef en skill (qui tourne dans
+la session principale, parce qu'un sous-agent ne peut pas lancer d'autres sous-agents) et tous ses
+sous-agents, sans le plafond de 5. Définitions dans `core/poles/<id>.json`. Disponible : `seo-geo`
+(chef `/pole-seo-geo`, neuf agents `seo-*` / `geo-*`).
+
+1. `node "<BONDS>/scripts/equip.mjs" "<cwd>" --pole=<id> --dry-run`, montre la proposition.
+2. Sur validation : `… --pole=<id> --yes`. Le pôle a son propre bloc `<!-- bonds:pole:<id>:start -->`
+   dans `CLAUDE.md` et une entrée `poles` dans `bonds-lock.json` ; `--update` le suit ensuite.
+3. Si le projet ne versionne pas les copies BONDS (liste dans son `.gitignore`), y ajouter les
+   nouvelles copies du pôle.
+4. Dis à Hugo le point d'entrée (`/<chef>`) et les fichiers projet que le chef créera au premier
+   lancement (pour `seo-geo` : `docs/seo/BRIEF.md`, `REGISTRE.md`, `FAITS.md`, `JOURNAL.md`).
+
+Pour créer un nouveau pôle (design, cto-commerce…) : un skill chef dans `core/skills/pole-<id>/` avec
+son `CONTRAT.md`, les agents dans `core/agents/`, un `core/poles/<id>.json`, un gabarit
+`core/templates/POLE.<id>.md`, puis `npm run manifest` et `npm run doctor`. Modèle : `pole-seo-geo`.
 
 ## update
 

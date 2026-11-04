@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "genere_le": "2026-11-03T15:32:27.056Z",
-  "bondsCommit": "88a2e8b80a8a96bb5e87876199645c176abaec8b",
+  "genere_le": "2026-11-04T12:06:31.434Z",
+  "bondsCommit": "66b3ff5073935ed3960dfc8541cdb8f9176f1dfb",
   "compte": {
-    "core": 274,
+    "core": 284,
     "annexe": 811
   },
   "assets": [
@@ -222,6 +222,37 @@
       "note": "déjà utilisé par Esthetique Nautique"
     },
     {
+      "id": "agent:geo-citabilite",
+      "type": "agent",
+      "tier": "core",
+      "name": "geo-citabilite",
+      "path": "core/agents/geo-citabilite.md",
+      "description": "Spécialiste GEO du pôle SEO & GEO : rend un site citable par ChatGPT, Perplexity, Gemini et les AI Overviews (intertitres en questions, réponses autonomes de 40 à 60 mots, faits sourcés et datés, schéma FAQPage/Article/HowTo, llms.txt, robots des IA, entité cohérente avec sameAs, phrase de positionnement citable). À utiliser pour « être cité par les IA », un geo_audit à remonter, ou la réécriture en questions-réponses de pages existantes.",
+      "hash": "3df4cd6a049682f63077e26a5cda6abd9f556c3b",
+      "tools": [],
+      "source": "local:BONDS (créé pour Terouva)",
+      "sourceType": "local",
+      "licence": null,
+      "langue": "fr",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [
+        "seo",
+        "geo",
+        "pole-seo-geo"
+      ],
+      "categories": [
+        "vitrine-premium",
+        "saas-webapp",
+        "landing-conversion"
+      ],
+      "resume_fr": "Rend un site citable par les assistants IA : intertitres en questions, réponses autonomes de 40 à 60 mots, faits datés, schéma JSON-LD, llms.txt, entité cohérente et sameAs.",
+      "importe_le": "2026-11-04",
+      "derniere_verif": null,
+      "note": "Sous-agent du pôle SEO & GEO, lancé par le skill pole-seo-geo. Lit CONTRAT.md du skill et docs/seo/BRIEF.md du projet avant d’agir."
+    },
+    {
       "id": "agent:interaction-designer",
       "type": "agent",
       "tier": "core",
@@ -375,6 +406,254 @@
       "importe_le": "2026-09-09",
       "derniere_verif": "2026-09-09",
       "note": "worker Second (import TypeScript natif) ; utilisé dans 3 projets voisins"
+    },
+    {
+      "id": "agent:seo-analyste",
+      "type": "agent",
+      "tier": "core",
+      "name": "seo-analyste",
+      "path": "core/agents/seo-analyste.md",
+      "description": "Analyste du pôle SEO & GEO : mesure l'état réel d'un site (audit Septune technique et GEO, Search Console, GA4, trafic venu des assistants IA, test de visibilité dans les réponses des LLM) et tient la section Mesures du journal. À utiliser pour une base avant un chantier, une mesure après livraison, « où en est-on », une baisse de trafic, ou « est-ce que ChatGPT nous cite ».",
+      "hash": "61b2fd65b893d92e6619853cc792e688cc99a909",
+      "tools": [],
+      "source": "local:BONDS (créé pour Terouva)",
+      "sourceType": "local",
+      "licence": null,
+      "langue": "fr",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [
+        "seo",
+        "geo",
+        "pole-seo-geo"
+      ],
+      "categories": [
+        "vitrine-premium",
+        "saas-webapp",
+        "landing-conversion"
+      ],
+      "resume_fr": "Mesure l’état réel d’un site (Septune technique et GEO, Search Console, GA4, trafic IA, test de visibilité dans les LLM) et tient la section Mesures du journal SEO.",
+      "importe_le": "2026-11-04",
+      "derniere_verif": null,
+      "note": "Sous-agent du pôle SEO & GEO, lancé par le skill pole-seo-geo. Lit CONTRAT.md du skill et docs/seo/BRIEF.md du projet avant d’agir."
+    },
+    {
+      "id": "agent:seo-autorite",
+      "type": "agent",
+      "tier": "core",
+      "name": "seo-autorite",
+      "path": "core/agents/seo-autorite.md",
+      "description": "Stratège de l'autorité du pôle SEO & GEO : trouve où le produit mérite d'être mentionné et lié (communautés, forums, annuaires, comparatifs, presse et blogs du domaine, plateformes de lancement, partenaires), tient le plan de liens entrants et les profils d'entité (sameAs), et prépare des brouillons de messages personnalisés. Ne poste et n'envoie jamais rien. À utiliser pour « backlinks », « mentions », « où parler du produit », Product Hunt, ou un lancement.",
+      "hash": "5d6ded6133d45aa73400594c24b6dd525de8cd6e",
+      "tools": [],
+      "source": "local:BONDS (créé pour Terouva)",
+      "sourceType": "local",
+      "licence": null,
+      "langue": "fr",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [
+        "seo",
+        "geo",
+        "pole-seo-geo"
+      ],
+      "categories": [
+        "vitrine-premium",
+        "saas-webapp",
+        "landing-conversion"
+      ],
+      "resume_fr": "Cartographie où le produit mérite d’être mentionné et lié, tient le plan de liens entrants et les profils d’entité, prépare des brouillons. Ne poste ni n’envoie rien.",
+      "importe_le": "2026-11-04",
+      "derniere_verif": null,
+      "note": "Sous-agent du pôle SEO & GEO, lancé par le skill pole-seo-geo. Lit CONTRAT.md du skill et docs/seo/BRIEF.md du projet avant d’agir."
+    },
+    {
+      "id": "agent:seo-fiches-stores",
+      "type": "agent",
+      "tier": "core",
+      "name": "seo-fiches-stores",
+      "path": "core/agents/seo-fiches-stores.md",
+      "description": "Spécialiste des fiches de stores du pôle SEO & GEO (ASO) : rédige la fiche Chrome Web Store, Microsoft Edge Add-ons, Firefox Add-ons ou d'un autre store (nom, description courte, description longue, catégorie, justification de chaque permission, champs de confidentialité, plan des captures et de la vignette), optimisée pour les mots que les gens tapent dans le store. Ne publie jamais. À utiliser pour préparer ou améliorer une fiche de store, ou la page de téléchargement qui y mène.",
+      "hash": "b0da0462b547fa2242d7bfb2687c246a25b68ebe",
+      "tools": [],
+      "source": "local:BONDS (créé pour Terouva)",
+      "sourceType": "local",
+      "licence": null,
+      "langue": "fr",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [
+        "seo",
+        "geo",
+        "pole-seo-geo"
+      ],
+      "categories": [
+        "vitrine-premium",
+        "saas-webapp",
+        "landing-conversion"
+      ],
+      "resume_fr": "Prépare les fiches de stores (Chrome Web Store, Edge, Firefox) : nom, descriptions, permissions justifiées, confidentialité, plan des captures. Ne publie jamais.",
+      "importe_le": "2026-11-04",
+      "derniere_verif": null,
+      "note": "Sous-agent du pôle SEO & GEO, lancé par le skill pole-seo-geo. Lit CONTRAT.md du skill et docs/seo/BRIEF.md du projet avant d’agir."
+    },
+    {
+      "id": "agent:seo-gardien-technique",
+      "type": "agent",
+      "tier": "core",
+      "name": "seo-gardien-technique",
+      "path": "core/agents/seo-gardien-technique.md",
+      "description": "Gardien technique du pôle SEO & GEO : métadonnées, canoniques, sitemap, robots, redirections, rendu serveur, données structurées valides, Core Web Vitals, IndexNow, et la porte anti-régression (Septune compare_sites entre production et local) avant tout push qui touche routes, métadonnées, robots ou sitemap. À utiliser pour un audit technique, une correction technique, une nouvelle route à déclarer, ou avant un push sensible.",
+      "hash": "b93d97d29921c7417a3c73a627f77e4f006aeb37",
+      "tools": [],
+      "source": "local:BONDS (créé pour Terouva)",
+      "sourceType": "local",
+      "licence": null,
+      "langue": "fr",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [
+        "seo",
+        "geo",
+        "pole-seo-geo"
+      ],
+      "categories": [
+        "vitrine-premium",
+        "saas-webapp",
+        "landing-conversion"
+      ],
+      "resume_fr": "Métadonnées, canoniques, sitemap, robots, rendu, Core Web Vitals, IndexNow, et la porte anti-régression Septune compare_sites avant un push sensible.",
+      "importe_le": "2026-11-04",
+      "derniere_verif": null,
+      "note": "Sous-agent du pôle SEO & GEO, lancé par le skill pole-seo-geo. Lit CONTRAT.md du skill et docs/seo/BRIEF.md du projet avant d’agir."
+    },
+    {
+      "id": "agent:seo-maillage",
+      "type": "agent",
+      "tier": "core",
+      "name": "seo-maillage",
+      "path": "core/agents/seo-maillage.md",
+      "description": "Architecte du maillage interne du pôle SEO & GEO : pose les liens entre pages proches (paires manquantes relevées par Septune), relie chaque contenu à l'outil ou à l'action qui fait ce qu'il décrit, tient les hubs et le fil d'Ariane, et trace le chemin page d'entrée organique → outil → inscription ou installation. À utiliser après une vague de contenu, quand internal-linking baisse, ou pour améliorer la conversion du trafic organique.",
+      "hash": "1bc43a6246dc1b358041c67a4d22f85908cde04d",
+      "tools": [],
+      "source": "local:BONDS (créé pour Terouva)",
+      "sourceType": "local",
+      "licence": null,
+      "langue": "fr",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [
+        "seo",
+        "geo",
+        "pole-seo-geo"
+      ],
+      "categories": [
+        "vitrine-premium",
+        "saas-webapp",
+        "landing-conversion"
+      ],
+      "resume_fr": "Pose le maillage interne (paires manquantes, contenu vers outil, hubs, fil d’Ariane) et trace le chemin page d’entrée organique vers inscription ou installation.",
+      "importe_le": "2026-11-04",
+      "derniere_verif": null,
+      "note": "Sous-agent du pôle SEO & GEO, lancé par le skill pole-seo-geo. Lit CONTRAT.md du skill et docs/seo/BRIEF.md du projet avant d’agir."
+    },
+    {
+      "id": "agent:seo-outils",
+      "type": "agent",
+      "tier": "core",
+      "name": "seo-outils",
+      "path": "core/agents/seo-outils.md",
+      "description": "Concepteur des outils gratuits du pôle SEO & GEO : transforme une intention « calculer », « générer », « vérifier » du registre en un petit outil web utile (calculateur, générateur, checklist), rendu serveur pour l'indexation, calcul côté client, schéma WebApplication, relié au guide qui l'explique et à l'action du produit. À utiliser quand le registre signale une intention outil, ou pour « un aimant à trafic et à liens ».",
+      "hash": "8b60795e8ad71e4ee1155c71792b475cba10c029",
+      "tools": [],
+      "source": "local:BONDS (créé pour Terouva)",
+      "sourceType": "local",
+      "licence": null,
+      "langue": "fr",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [
+        "seo",
+        "geo",
+        "pole-seo-geo"
+      ],
+      "categories": [
+        "vitrine-premium",
+        "saas-webapp",
+        "landing-conversion"
+      ],
+      "resume_fr": "Transforme une intention « calculer » ou « générer » du registre en outil web gratuit, rendu serveur, calcul côté client testé, relié au guide et au produit.",
+      "importe_le": "2026-11-04",
+      "derniere_verif": null,
+      "note": "Sous-agent du pôle SEO & GEO, lancé par le skill pole-seo-geo. Lit CONTRAT.md du skill et docs/seo/BRIEF.md du projet avant d’agir."
+    },
+    {
+      "id": "agent:seo-redacteur",
+      "type": "agent",
+      "tier": "core",
+      "name": "seo-redacteur",
+      "path": "core/agents/seo-redacteur.md",
+      "description": "Rédacteur du pôle SEO & GEO : écrit ou réécrit une page de contenu (guide, page produit, page de téléchargement) à partir d'une ligne du registre, avec des faits sourcés et datés, une structure question-réponse, des liens vers l'outil qui fait le travail, et une voix humaine sans tics d'IA. À utiliser pour une nouvelle page, la réécriture d'un guide, ou une vague de contenu (une page par agent).",
+      "hash": "45027eb5110549ac226747de18ba151da18d0ffa",
+      "tools": [],
+      "source": "local:BONDS (créé pour Terouva)",
+      "sourceType": "local",
+      "licence": null,
+      "langue": "fr",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [
+        "seo",
+        "geo",
+        "pole-seo-geo"
+      ],
+      "categories": [
+        "vitrine-premium",
+        "saas-webapp",
+        "landing-conversion"
+      ],
+      "resume_fr": "Écrit ou réécrit une page de contenu à partir du registre : structure question-réponse, faits sourcés et datés, liens vers l’outil, voix humaine sans tics d’IA.",
+      "importe_le": "2026-11-04",
+      "derniere_verif": null,
+      "note": "Sous-agent du pôle SEO & GEO, lancé par le skill pole-seo-geo. Lit CONTRAT.md du skill et docs/seo/BRIEF.md du projet avant d’agir."
+    },
+    {
+      "id": "agent:seo-registre",
+      "type": "agent",
+      "tier": "core",
+      "name": "seo-registre",
+      "path": "core/agents/seo-registre.md",
+      "description": "Stratège des requêtes du pôle SEO & GEO : construit et tient le registre unique des requêtes et des pages (questions réellement tapées, intention, lien avec le produit, page cible, priorité), lit les SERP et l'écart avec les concurrents, sans abonnement obligatoire. À utiliser avant toute vague de contenu ou nouvel outil, pour « quels sujets écrire », « qu'est-ce que les concurrents captent », ou pour éviter la cannibalisation.",
+      "hash": "c5871bbd44f5f0270c04ead5a0ab597ef04d1033",
+      "tools": [],
+      "source": "local:BONDS (créé pour Terouva)",
+      "sourceType": "local",
+      "licence": null,
+      "langue": "fr",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [
+        "seo",
+        "geo",
+        "pole-seo-geo"
+      ],
+      "categories": [
+        "vitrine-premium",
+        "saas-webapp",
+        "landing-conversion"
+      ],
+      "resume_fr": "Construit et tient le registre unique des requêtes et des pages : questions réellement tapées, intention, lien produit, page cible, écart concurrentiel et priorité.",
+      "importe_le": "2026-11-04",
+      "derniere_verif": null,
+      "note": "Sous-agent du pôle SEO & GEO, lancé par le skill pole-seo-geo. Lit CONTRAT.md du skill et docs/seo/BRIEF.md du projet avant d’agir."
     },
     {
       "id": "agent:shader-artist",
@@ -5267,6 +5546,38 @@
           "compatibility": "核心为宿主中立的文本流程，不依赖其他 Skill 或指定模型。可选风格对比页生成器需要 Python 3.10+ 标准库，产物仅需现代浏览器；本机地址候选需要对应的本地开发服务器在运行。实际视觉验收需要看图能力；交互验收需要可操作环境；独立评审需要隔离上下文且能看图的执行者。"
         }
       }
+    },
+    {
+      "id": "skill:pole-seo-geo",
+      "type": "skill",
+      "tier": "core",
+      "name": "pole-seo-geo",
+      "path": "core/skills/pole-seo-geo",
+      "description": "Chef du pôle SEO & GEO : prend une demande de visibilité (Google, assistants IA, stores), mesure l'état, choisit le chantier le plus rentable, le découpe et le confie aux neuf sous-agents seo-* et geo-* en petits lots, puis intègre, vérifie (porte anti-régression Septune), commite et tient le journal. À utiliser pour /pole-seo-geo, « chantier SEO », « visibilité », « GEO », « référencement », « être cité par ChatGPT », « fiche Chrome Web Store », « backlinks », ou toute tâche qui touche plusieurs volets du référencement d'un projet.",
+      "hash": "cbd8ee9f37eb7cecaaa5983c78319840cbbdadea",
+      "tools": [],
+      "source": "local:BONDS (créé pour Terouva)",
+      "sourceType": "local",
+      "licence": null,
+      "langue": "fr",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [
+        "seo",
+        "geo",
+        "orchestration",
+        "pole"
+      ],
+      "categories": [
+        "vitrine-premium",
+        "saas-webapp",
+        "landing-conversion"
+      ],
+      "resume_fr": "Chef du pôle SEO & GEO : mesure, choisit le chantier le plus rentable, le confie aux neuf sous-agents seo-* et geo-* en petits lots, vérifie (Septune compare_sites), commite et tient le journal.",
+      "importe_le": "2026-11-04",
+      "derniere_verif": null,
+      "note": "Tourne dans la session principale car un sous-agent ne peut pas en lancer d’autres. CONTRAT.md est le contrat commun lu par chaque sous-agent."
     },
     {
       "id": "skill:portfolio-de-recrutement",

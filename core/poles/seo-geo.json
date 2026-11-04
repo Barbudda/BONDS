@@ -1,0 +1,55 @@
+{
+  "$comment": "Un pôle s’installe en plus du loadout (equip --pole=<id>) : pas d’héritage, pas de plafond d’agents, bloc CLAUDE.md à part. Il équipe une équipe métier complète (un chef en skill + ses sous-agents).",
+  "id": "seo-geo",
+  "nom": "Pôle SEO & GEO",
+  "description_fr": "Visibilité dans Google, dans les réponses des assistants IA et dans les stores : un chef d’orchestre (/pole-seo-geo) et neuf sous-agents spécialisés, avec mesure avant/après et porte anti-régression.",
+  "chef": "pole-seo-geo",
+  "skills": [
+    "pole-seo-geo",
+    "septune-audit",
+    "seo-technique",
+    "seo-aeo-best-practices",
+    "ai-seo",
+    "seo-audit-canaux",
+    "seo-vagues-sourcees",
+    "recherche-mots-cles",
+    "ecart-concurrentiel",
+    "metriques-seo",
+    "semrush-mcp",
+    "verif-site-en-ligne",
+    "seo-landing",
+    "cro",
+    "copywriting",
+    "zero-slop",
+    "launch"
+  ],
+  "agents": [
+    "seo-analyste",
+    "seo-registre",
+    "seo-redacteur",
+    "geo-citabilite",
+    "seo-gardien-technique",
+    "seo-maillage",
+    "seo-outils",
+    "seo-fiches-stores",
+    "seo-autorite"
+  ],
+  "mcp": [
+    "septune",
+    "playwright",
+    "chrome-devtools",
+    "semrush"
+  ],
+  "template": "POLE.seo-geo.md",
+  "dossiers_projet": [
+    "docs/seo/BRIEF.md",
+    "docs/seo/REGISTRE.md",
+    "docs/seo/FAITS.md",
+    "docs/seo/JOURNAL.md"
+  ],
+  "notes_fr": [
+    "Le pôle suppose un docs/seo/BRIEF.md dans le projet : /pole-seo-geo le construit avec Hugo s’il manque.",
+    "Le MCP semrush exige une authentification OAuth en session (/mcp) ; sans lui, seo-registre se rabat sur les sources gratuites.",
+    "Search Console et GA4 passent par le connecteur BabyLoveGrowth (Google connecté) quand il est disponible ; sinon seo-analyste écrit « non mesuré »."
+  ]
+}

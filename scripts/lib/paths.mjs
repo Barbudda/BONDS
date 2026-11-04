@@ -25,6 +25,8 @@ export const P = {
   coreDesignMd: join(BONDS_HOME, "core", "design-md"),
   coreTemplates: join(BONDS_HOME, "core", "templates"),
   coreLoadouts: join(BONDS_HOME, "core", "loadouts"),
+  /** Pôles métier (chef + sous-agents) installés en plus du loadout : equip --pole=<id>. */
+  corePoles: join(BONDS_HOME, "core", "poles"),
 
   annexe: join(BONDS_HOME, "annexe"),
   annexeSkills: join(BONDS_HOME, "annexe", "skills"),

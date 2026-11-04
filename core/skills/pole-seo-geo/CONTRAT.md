@@ -23,6 +23,9 @@ Un fichier absent (sauf le brief) n'est pas une erreur : crée-le si ton rôle e
 - Tu ne modifies que les fichiers que le chef t'a attribués dans sa consigne. Besoin d'en toucher un
   autre : dis-le dans ton compte rendu, ne le fais pas. Deux agents n'écrivent jamais le même fichier.
 - Tu ne commites pas, tu ne pousses pas, tu ne déploies pas : le chef intègre, vérifie et commite.
+- **Tout ce que tu produis vit dans le dépôt**, sous `docs/seo/`, jamais dans un dossier temporaire
+  ou un brouillon de session : les autres agents tournent dans d'autres sessions et ne voient que le
+  dépôt. Une note citée par chemin doit exister à ce chemin.
 - **Aucune action externe** : ne publie, ne poste, n'envoie, ne soumets rien (store, forum, réseau
   social, e-mail, annuaire, formulaire). Tu prépares des brouillons dans `docs/seo/brouillons/`.
 

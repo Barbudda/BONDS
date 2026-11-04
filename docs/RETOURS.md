@@ -950,3 +950,14 @@ le local.
 plateforme pour la branche poussée ; pousser une branche de travail qui n'est pas la production ne
 met rien en ligne. Sans prévisualisation, un script local compare page par page et le verdict dit
 que Septune n'a pas mesuré. Tout script qui suit le sitemap réécrit l'hôte vers le serveur testé.
+
+**R113. Des sessions séparées tournent en parallèle ; ce qui les limite, c'est le fichier partagé.** *(Terouva, 2026-11-04)*
+Le pôle SEO a d'abord avancé par vagues de trois agents, par prudence : BONDS dit que les rafales
+d'appels parallèles se télescopent sur la machine d'Hugo. Hugo a demandé de tout lancer d'un coup.
+La contrainte de BONDS vaut pour les appels d'outils dans une même session, pas pour douze sessions
+distinctes, qui ont chacune leur processus. Le vrai risque est ailleurs : deux sessions qui écrivent
+le même fichier (`FAITS.md`, `catalogue.ts`), ou une qui fait un build pendant qu'une autre édite.
+Et l'app impose une borne que rien n'annonçait : 10 messages inter-sessions par message d'Hugo.
+**Règle** : en vague parallèle, chaque consigne nomme ses fichiers ; un fichier partagé a un seul
+propriétaire, les autres déposent dans un fichier d'attente qu'il fusionne ; pas de build pendant
+les éditions ; au-delà de 10 sessions, deux temps.

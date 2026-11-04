@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "genere_le": "2026-11-04T13:33:36.199Z",
-  "bondsCommit": "245411f5853e49d00af8faad41e82bab34f82a09",
+  "genere_le": "2026-11-04T14:00:01.007Z",
+  "bondsCommit": "5d88a1c4445f8b5a2471634e1903b2ecf3ded300",
   "compte": {
     "core": 292,
     "annexe": 811
@@ -5810,7 +5810,7 @@
       "name": "pole-seo-geo",
       "path": "core/skills/pole-seo-geo",
       "description": "Chef du pôle SEO & GEO : prend une demande de visibilité (Google, assistants IA, stores), mesure l'état, choisit le chantier le plus rentable, le découpe et le confie à ses dix-sept sous-agents (seo-*, geo-*, blog-*) en petits lots, puis intègre, vérifie (porte anti-régression Septune), commite et tient le journal. À utiliser pour /pole-seo-geo, « chantier SEO », « visibilité », « GEO », « référencement », « être cité par ChatGPT », « fiche Chrome Web Store », « backlinks », « blog », « calendrier éditorial », « article », ou toute tâche qui touche plusieurs volets du référencement d'un projet.",
-      "hash": "80509bcd82f493569b4f046388d805afc43034b5",
+      "hash": "64836e5ce4b3edf327e0f21fe3b75305f5a84d23",
       "tools": [],
       "source": "local:BONDS (créé pour Terouva)",
       "sourceType": "local",

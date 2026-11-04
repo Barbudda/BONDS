@@ -85,12 +85,23 @@ séquences (l'un après l'autre), jamais les deux en parallèle sur le même fic
 
 ## 4. Lancer les agents
 
-- **Trois agents en parallèle au plus**, et seulement s'ils n'écrivent pas les mêmes fichiers. Les
-  longues rafales se télescopent sur la machine d'Hugo.
-- **Hugo suit l'avancement dans la session** : lance chaque agent avec l'outil Agent, son
-  `subagent_type` (le nom de l'agent), en arrière-plan, et une `description` courte qui commence par
-  le nom de l'agent (« seo-analyste : mesure de départ »). Un agent ajouté à BONDS après le démarrage
-  de la session n'a pas encore son type : lance-le en `general-purpose` avec « Tu es <agent> : lis
+- **Hugo veut ses agents en sessions liées**, visibles et cliquables sous la session du chef (Claude
+  Desktop) : une session par agent ou par paire d'agents proches (8 à 12), créées au premier
+  lancement du pôle, qui s'imprègnent de leur fiche, du contrat et de BONDS puis attendent. Le chef
+  les pilote par message (`SendMessage` vers l'identifiant de la session). Les sous-agents de l'outil
+  Agent ne servent qu'à défaut de sessions.
+- **Toutes les sessions peuvent travailler en même temps** (décision d'Hugo, Terouva, 2026-11-04),
+  à une condition : des **couloirs de fichiers disjoints**, écrits dans chaque consigne. Un fichier
+  partagé par nature (`FAITS.md`) a un seul propriétaire par vague ; les autres déposent leurs lignes
+  dans `docs/seo/faits-a-integrer/<agent>.md`, que le propriétaire fusionne. Pas de build ni de
+  serveur pendant que d'autres éditent le code. La limite « trois en parallèle » ne vaut plus que
+  pour les sous-agents de l'outil Agent dans une même session (les rafales d'outils se télescopent).
+- **L'app plafonne à 10 messages inter-sessions par message d'Hugo** : au-delà, l'envoi est refusé
+  jusqu'à sa prochaine réponse. Une vague de plus de 10 sessions part en deux temps ; envoyer d'abord
+  les 10 consignes qui débloquent le plus, et le dire à Hugo.
+- Sous-agents de l'outil Agent (à défaut de sessions) : `subagent_type` au nom de l'agent, en
+  arrière-plan, `description` qui commence par le nom de l'agent. Un agent ajouté à BONDS après le
+  démarrage de la session n'a pas encore son type : `general-purpose` avec « Tu es <agent> : lis
   `.claude/agents/<agent>.md` et suis-le » en tête de consigne.
 - Pendant qu'ils tournent, annonce en une ligne qui fait quoi ; à chaque retour, deux lignes : ce
   qui est livré, ce qui part ensuite.

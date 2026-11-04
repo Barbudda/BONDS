@@ -2,7 +2,7 @@
   "$comment": "Un pôle s’installe en plus du loadout (equip --pole=<id>) : pas d’héritage, pas de plafond d’agents, bloc CLAUDE.md à part. Il équipe une équipe métier complète (un chef en skill + ses sous-agents).",
   "id": "seo-geo",
   "nom": "Pôle SEO & GEO",
-  "description_fr": "Visibilité dans Google, dans les réponses des assistants IA et dans les stores : un chef d’orchestre (/pole-seo-geo) et neuf sous-agents spécialisés, avec mesure avant/après et porte anti-régression.",
+  "description_fr": "Visibilité dans Google, dans les réponses des assistants IA et dans les stores, blog compris : un chef d’orchestre (/pole-seo-geo) et dix-sept sous-agents (mesure, requêtes, rédaction, GEO, technique, maillage, outils, stores, autorité, fraîcheur, pages par ville, visuels, ligne éditoriale, veille, données, relecture, diffusion).",
   "chef": "pole-seo-geo",
   "skills": [
     "pole-seo-geo",
@@ -32,7 +32,15 @@
     "seo-maillage",
     "seo-outils",
     "seo-fiches-stores",
-    "seo-autorite"
+    "seo-autorite",
+    "seo-fraicheur",
+    "seo-pages-villes",
+    "seo-visuels",
+    "blog-redacteur-en-chef",
+    "blog-veille-juridique",
+    "blog-donnees",
+    "blog-relecteur",
+    "blog-diffusion"
   ],
   "mcp": [
     "septune",
@@ -45,7 +53,10 @@
     "docs/seo/BRIEF.md",
     "docs/seo/REGISTRE.md",
     "docs/seo/FAITS.md",
-    "docs/seo/JOURNAL.md"
+    "docs/seo/JOURNAL.md",
+    "docs/seo/blog/LIGNE-EDITORIALE.md",
+    "docs/seo/blog/CALENDRIER.md",
+    "docs/seo/blog/VEILLE.md"
   ],
   "notes_fr": [
     "Le pôle suppose un docs/seo/BRIEF.md dans le projet : /pole-seo-geo le construit avec Hugo s’il manque.",

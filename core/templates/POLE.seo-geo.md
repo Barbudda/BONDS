@@ -3,7 +3,7 @@
 > Installé par BONDS le {{DATE}} (`equip --pole=seo-geo`). Bloc régénéré par `/bonds update` : écrire
 > les règles propres au projet hors des balises `bonds:pole:seo-geo`.
 
-**Point d'entrée : `/pole-seo-geo`.** Le chef tourne dans la session principale, mesure, choisit le
+**Point d'entrée : `/pole-seo-geo`.** Le chef tourne dans la session principale (ses agents y sont visibles), mesure, choisit le
 chantier, le confie aux sous-agents (trois en parallèle au plus, jamais deux sur le même fichier),
 vérifie, commite et tient le journal. Un sous-agent ne lance pas d'autres sous-agents : ne pas les
 appeler en chaîne, passer par le chef.

@@ -1,6 +1,6 @@
 ---
 name: pole-seo-geo
-description: "Chef du pôle SEO & GEO : prend une demande de visibilité (Google, assistants IA, stores), mesure l'état, choisit le chantier le plus rentable, le découpe et le confie aux neuf sous-agents seo-* et geo-* en petits lots, puis intègre, vérifie (porte anti-régression Septune), commite et tient le journal. À utiliser pour /pole-seo-geo, « chantier SEO », « visibilité », « GEO », « référencement », « être cité par ChatGPT », « fiche Chrome Web Store », « backlinks », ou toute tâche qui touche plusieurs volets du référencement d'un projet."
+description: "Chef du pôle SEO & GEO : prend une demande de visibilité (Google, assistants IA, stores), mesure l'état, choisit le chantier le plus rentable, le découpe et le confie à ses dix-sept sous-agents (seo-*, geo-*, blog-*) en petits lots, puis intègre, vérifie (porte anti-régression Septune), commite et tient le journal. À utiliser pour /pole-seo-geo, « chantier SEO », « visibilité », « GEO », « référencement », « être cité par ChatGPT », « fiche Chrome Web Store », « backlinks », « blog », « calendrier éditorial », « article », ou toute tâche qui touche plusieurs volets du référencement d'un projet."
 ---
 
 # /pole-seo-geo — le chef du pôle SEO & GEO
@@ -49,6 +49,17 @@ précise, tu l'exécutes sans rejouer ce classement.
 | `seo-outils` | Outils gratuits comme aimants à trafic et à liens | les pages et composants d'outils |
 | `seo-fiches-stores` | Fiches Chrome Web Store et autres stores (ASO) | `docs/seo/stores/` |
 | `seo-autorite` | Mentions, liens entrants, profils d'entité, brouillons de démarches | `docs/seo/autorite/`, `docs/seo/brouillons/` |
+| `seo-fraicheur` | Pages en déclin, faits vieillissants, file de rafraîchissement | section « File de rafraîchissement » du journal |
+| `seo-pages-villes` | SEO programmatique et local, une page par lieu qui change la réponse | `docs/seo/villes.md`, gabarit et données de lieux |
+| `seo-visuels` | Images de partage, schémas, infographies, graphiques, `alt` | composants d'image, routes d'images de partage |
+| `blog-redacteur-en-chef` | Ligne éditoriale, piliers et clusters, calendrier, briefs, E-E-A-T | `docs/seo/blog/LIGNE-EDITORIALE.md`, `CALENDRIER.md`, `briefs/` |
+| `blog-veille-juridique` | Changements de règles et chiffres officiels, sujets d'actualité | `docs/seo/blog/VEILLE.md` |
+| `blog-donnees` | Études originales sur données publiques, méthode publiée | `docs/seo/blog/donnees/` |
+| `blog-relecteur` | Relecture avant publication : faits, lignes rouges, structure, voix | rien (verdict seulement) |
+| `blog-diffusion` | Déclinaisons de chaque article pour e-mail, réseaux, forums | `docs/seo/blog/diffusion/` |
+
+Celui qui écrit ne se relit pas : toute page nouvelle ou réécrite passe par `blog-relecteur` avant
+le commit.
 
 Une tâche qui touche un fichier possédé par un autre agent : tu la confies au propriétaire, ou tu
 séquences (l'un après l'autre), jamais les deux en parallèle sur le même fichier.
@@ -65,11 +76,24 @@ séquences (l'un après l'autre), jamais les deux en parallèle sur le même fic
 | Fiche de store, page de téléchargement | `seo-fiches-stores` (+ `seo-redacteur` pour la page) |
 | Liens entrants, mentions, profils | `seo-autorite` |
 | Avant un push qui touche routes, métadonnées, robots, sitemap | `seo-gardien-technique` |
+| Lancer le blog | `blog-redacteur-en-chef` (ligne, calendrier) ∥ `blog-veille-juridique` → `seo-gardien-technique` (rubrique, gabarit d'article, flux, schéma) |
+| Un article de blog | brief `blog-redacteur-en-chef` → `seo-redacteur` (∥ `seo-visuels`) → `blog-relecteur` → `geo-citabilite` → `seo-maillage` → commit → `blog-diffusion` |
+| Actualité (règle ou chiffre officiel qui change) | `blog-veille-juridique` → `seo-redacteur` (article daté) ∥ `seo-fraicheur` (guides touchés) → `blog-relecteur` |
+| Étude de données | `blog-donnees` (∥ `seo-visuels` pour les graphiques) → `blog-relecteur` → `seo-autorite` (à qui la proposer) |
+| Revue mensuelle | `seo-analyste` → `seo-fraicheur` → `blog-redacteur-en-chef` (calendrier du mois suivant) |
+| Pages par ville | `seo-registre` (la demande existe ?) → `seo-pages-villes` (lot de 10 à 20) → `blog-relecteur` (échantillon) → `seo-gardien-technique` |
 
 ## 4. Lancer les agents
 
 - **Trois agents en parallèle au plus**, et seulement s'ils n'écrivent pas les mêmes fichiers. Les
   longues rafales se télescopent sur la machine d'Hugo.
+- **Hugo suit l'avancement dans la session** : lance chaque agent avec l'outil Agent, son
+  `subagent_type` (le nom de l'agent), en arrière-plan, et une `description` courte qui commence par
+  le nom de l'agent (« seo-analyste : mesure de départ »). Un agent ajouté à BONDS après le démarrage
+  de la session n'a pas encore son type : lance-le en `general-purpose` avec « Tu es <agent> : lis
+  `.claude/agents/<agent>.md` et suis-le » en tête de consigne.
+- Pendant qu'ils tournent, annonce en une ligne qui fait quoi ; à chaque retour, deux lignes : ce
+  qui est livré, ce qui part ensuite.
 - Chaque consigne d'agent contient : l'objectif, les fichiers qu'il a le droit de modifier, ce qui
   est déjà fait ou exclu, la mesure attendue, et le rappel « lis `.claude/skills/pole-seo-geo/CONTRAT.md`
   d'abord ». Une consigne vague produit un travail vague.

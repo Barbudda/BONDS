@@ -1,6 +1,6 @@
 # Contrat commun des agents du pôle SEO & GEO
 
-Tout agent `seo-*` ou `geo-*` lit ce fichier avant d'agir. Il vaut pour tous les projets ; ce qui est
+Tout agent `seo-*`, `geo-*` ou `blog-*` lit ce fichier avant d'agir. Il vaut pour tous les projets ; ce qui est
 propre à un projet vit dans `docs/seo/` du projet. En cas de conflit, le `CLAUDE.md` du projet et ses
 lignes rouges priment sur ce contrat, et ce contrat prime sur la fiche de l'agent.
 

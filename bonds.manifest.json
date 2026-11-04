@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "genere_le": "2026-11-04T12:06:31.434Z",
-  "bondsCommit": "66b3ff5073935ed3960dfc8541cdb8f9176f1dfb",
+  "genere_le": "2026-11-04T12:19:44.589Z",
+  "bondsCommit": "9f6021881fbc53f9513f10384f5326fc0458412c",
   "compte": {
-    "core": 284,
+    "core": 292,
     "annexe": 811
   },
   "assets": [
@@ -60,6 +60,166 @@
       "importe_le": "2026-09-09",
       "derniere_verif": "2026-09-09",
       "note": "worker Second (import TypeScript natif) ; utilisé dans 3 projets voisins"
+    },
+    {
+      "id": "agent:blog-diffusion",
+      "type": "agent",
+      "tier": "core",
+      "name": "blog-diffusion",
+      "path": "core/agents/blog-diffusion.md",
+      "description": "Diffusion du pôle SEO & GEO : décline chaque article publié en formats prêts à publier (e-mail à la liste d'attente, posts LinkedIn et X, réponse utile sur un forum ou Reddit où la question se pose, épingle, résumé pour le flux RSS) et tient le calendrier de diffusion. Prépare des brouillons, ne publie ni n'envoie jamais rien. À utiliser après chaque publication, ou pour « faire connaître l'article », « newsletter », « réseaux sociaux ».",
+      "hash": "e047aaf61e363487f21addd758445e1391a292da",
+      "tools": [],
+      "source": "local:BONDS (créé pour Terouva)",
+      "sourceType": "local",
+      "licence": null,
+      "langue": "fr",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [
+        "seo",
+        "geo",
+        "blog",
+        "pole-seo-geo"
+      ],
+      "categories": [
+        "vitrine-premium",
+        "saas-webapp",
+        "landing-conversion"
+      ],
+      "resume_fr": "Décline chaque article publié en brouillons pour e-mail, LinkedIn, X, forums et flux, et tient le calendrier de diffusion. Ne publie ni n’envoie rien.",
+      "importe_le": "2026-11-04",
+      "derniere_verif": null,
+      "note": "Sous-agent du pôle SEO & GEO, lancé par le skill pole-seo-geo. Lit CONTRAT.md du skill et docs/seo/BRIEF.md du projet avant d’agir."
+    },
+    {
+      "id": "agent:blog-donnees",
+      "type": "agent",
+      "tier": "core",
+      "name": "blog-donnees",
+      "path": "core/agents/blog-donnees.md",
+      "description": "Journaliste de données du pôle SEO & GEO : produit des études originales à partir de données publiques ouvertes (portails open data, instituts statistiques, observatoires) avec une méthode publiée, des chiffres citables et des graphiques ; c'est ce que les assistants IA et les journalistes citent et lient. À utiliser pour un article « étude », « baromètre », « chiffres clés », un aimant à liens, ou quand le registre manque de contenu que personne d'autre n'a.",
+      "hash": "b8866a1bab203e12232ba6ef1c7120c84e02dd62",
+      "tools": [],
+      "source": "local:BONDS (créé pour Terouva)",
+      "sourceType": "local",
+      "licence": null,
+      "langue": "fr",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [
+        "seo",
+        "geo",
+        "blog",
+        "pole-seo-geo"
+      ],
+      "categories": [
+        "vitrine-premium",
+        "saas-webapp",
+        "landing-conversion"
+      ],
+      "resume_fr": "Produit des études originales sur données publiques ouvertes, avec script reproductible et méthode publiée : les chiffres que les assistants et la presse citent.",
+      "importe_le": "2026-11-04",
+      "derniere_verif": null,
+      "note": "Sous-agent du pôle SEO & GEO, lancé par le skill pole-seo-geo. Lit CONTRAT.md du skill et docs/seo/BRIEF.md du projet avant d’agir."
+    },
+    {
+      "id": "agent:blog-redacteur-en-chef",
+      "type": "agent",
+      "tier": "core",
+      "name": "blog-redacteur-en-chef",
+      "path": "core/agents/blog-redacteur-en-chef.md",
+      "description": "Rédacteur en chef du blog, pôle SEO & GEO : fixe la ligne éditoriale (piliers, clusters, formats, ton), tient le calendrier éditorial calé sur la saisonnalité du public, écrit un brief par article (requête, angle, questions, sources, liens, visuel) et la politique éditoriale avec les pages auteur (E-E-A-T). N'écrit pas les articles. À utiliser pour lancer ou piloter un blog, « quoi publier ce mois-ci », un calendrier éditorial, ou des briefs d'articles.",
+      "hash": "3cb02f3ef75faea2c8d618d584e3107ecbe4d8e7",
+      "tools": [],
+      "source": "local:BONDS (créé pour Terouva)",
+      "sourceType": "local",
+      "licence": null,
+      "langue": "fr",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [
+        "seo",
+        "geo",
+        "blog",
+        "pole-seo-geo"
+      ],
+      "categories": [
+        "vitrine-premium",
+        "saas-webapp",
+        "landing-conversion"
+      ],
+      "resume_fr": "Fixe la ligne éditoriale du blog (piliers, clusters, formats), tient le calendrier saisonnier, écrit un brief par article et pousse les signaux de confiance (politique éditoriale, pages auteur).",
+      "importe_le": "2026-11-04",
+      "derniere_verif": null,
+      "note": "Sous-agent du pôle SEO & GEO, lancé par le skill pole-seo-geo. Lit CONTRAT.md du skill et docs/seo/BRIEF.md du projet avant d’agir."
+    },
+    {
+      "id": "agent:blog-relecteur",
+      "type": "agent",
+      "tier": "core",
+      "name": "blog-relecteur",
+      "path": "core/agents/blog-relecteur.md",
+      "description": "Relecteur avant publication du pôle SEO & GEO, distinct de celui qui écrit : vérifie chaque fait contre sa source, la cohérence avec FAITS.md, l'exactitude juridique, les lignes rouges, les promesses produit, la cannibalisation, la structure question-réponse, les liens et les tics d'IA, puis rend un verdict « publiable » ou une liste de corrections. À utiliser sur tout article, guide ou page avant le commit.",
+      "hash": "3b2f3e8a1d2d745e497421efaf1d742eca0d5212",
+      "tools": [],
+      "source": "local:BONDS (créé pour Terouva)",
+      "sourceType": "local",
+      "licence": null,
+      "langue": "fr",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [
+        "seo",
+        "geo",
+        "blog",
+        "pole-seo-geo"
+      ],
+      "categories": [
+        "vitrine-premium",
+        "saas-webapp",
+        "landing-conversion"
+      ],
+      "resume_fr": "Relit avant publication, distinct de l’auteur : faits contre leur source, lignes rouges, inventions, structure question-réponse, cannibalisation, liens, voix. Rend un verdict.",
+      "importe_le": "2026-11-04",
+      "derniere_verif": null,
+      "note": "Sous-agent du pôle SEO & GEO, lancé par le skill pole-seo-geo. Lit CONTRAT.md du skill et docs/seo/BRIEF.md du projet avant d’agir."
+    },
+    {
+      "id": "agent:blog-veille-juridique",
+      "type": "agent",
+      "tier": "core",
+      "name": "blog-veille-juridique",
+      "path": "core/agents/blog-veille-juridique.md",
+      "description": "Veilleur du pôle SEO & GEO : suit les changements de règles, de chiffres officiels et d'actualité du domaine du projet (lois, décrets, indices publiés à date fixe, plafonds révisés, dispositifs publics) depuis les sources officielles, propose les articles d'actualité à écrire et liste les guides et faits du site devenus faux. À utiliser chaque semaine, quand un indice officiel paraît, ou pour « qu'est-ce qui a changé », « actualité », « le site est-il encore juste ».",
+      "hash": "9ebeed68e52d206909f57094a92c5cf48c9b3ca9",
+      "tools": [],
+      "source": "local:BONDS (créé pour Terouva)",
+      "sourceType": "local",
+      "licence": null,
+      "langue": "fr",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [
+        "seo",
+        "geo",
+        "blog",
+        "pole-seo-geo"
+      ],
+      "categories": [
+        "vitrine-premium",
+        "saas-webapp",
+        "landing-conversion"
+      ],
+      "resume_fr": "Suit les changements de règles et de chiffres officiels depuis les sources officielles, propose les articles d’actualité et signale les guides et faits devenus faux.",
+      "importe_le": "2026-11-04",
+      "derniere_verif": null,
+      "note": "Sous-agent du pôle SEO & GEO, lancé par le skill pole-seo-geo. Lit CONTRAT.md du skill et docs/seo/BRIEF.md du projet avant d’agir."
     },
     {
       "id": "agent:code-reviewer",
@@ -501,6 +661,38 @@
       "note": "Sous-agent du pôle SEO & GEO, lancé par le skill pole-seo-geo. Lit CONTRAT.md du skill et docs/seo/BRIEF.md du projet avant d’agir."
     },
     {
+      "id": "agent:seo-fraicheur",
+      "type": "agent",
+      "tier": "core",
+      "name": "seo-fraicheur",
+      "path": "core/agents/seo-fraicheur.md",
+      "description": "Responsable de la fraîcheur des contenus du pôle SEO & GEO : repère les pages qui perdent clics ou positions (Search Console), les faits dont la date de relevé vieillit, les chiffres annuels ou trimestriels à renouveler et les pages trop proches entre elles, puis tient la file des mises à jour et fait les rafraîchissements factuels. À utiliser chaque mois, après une alerte de veille, ou pour « pages en baisse », « contenu daté », « mettre à jour les guides ».",
+      "hash": "2d9a641d72fe9940e309e54c9cf31eb76fd96e62",
+      "tools": [],
+      "source": "local:BONDS (créé pour Terouva)",
+      "sourceType": "local",
+      "licence": null,
+      "langue": "fr",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [
+        "seo",
+        "geo",
+        "blog",
+        "pole-seo-geo"
+      ],
+      "categories": [
+        "vitrine-premium",
+        "saas-webapp",
+        "landing-conversion"
+      ],
+      "resume_fr": "Repère pages en déclin, faits vieillissants et quasi-doublons, tient la file de rafraîchissement et met à jour les faits et dates des pages.",
+      "importe_le": "2026-11-04",
+      "derniere_verif": null,
+      "note": "Sous-agent du pôle SEO & GEO, lancé par le skill pole-seo-geo. Lit CONTRAT.md du skill et docs/seo/BRIEF.md du projet avant d’agir."
+    },
+    {
       "id": "agent:seo-gardien-technique",
       "type": "agent",
       "tier": "core",
@@ -594,6 +786,38 @@
       "note": "Sous-agent du pôle SEO & GEO, lancé par le skill pole-seo-geo. Lit CONTRAT.md du skill et docs/seo/BRIEF.md du projet avant d’agir."
     },
     {
+      "id": "agent:seo-pages-villes",
+      "type": "agent",
+      "tier": "core",
+      "name": "seo-pages-villes",
+      "path": "core/agents/seo-pages-villes.md",
+      "description": "SEO programmatique et local du pôle SEO & GEO : conçoit et produit des pages par ville, zone ou cas (une page par territoire où la règle, le chiffre ou la démarche change vraiment), à partir de données publiques réelles, avec un seuil anti-contenu mince, un déploiement par lots mesurés et un maillage en hub. À utiliser pour « pages par ville », « SEO local », « programmatique », ou quand le registre montre des requêtes du type « <sujet> + <ville> ».",
+      "hash": "e4702353ce5cfd08ee4bf71b21955108923e43a3",
+      "tools": [],
+      "source": "local:BONDS (créé pour Terouva)",
+      "sourceType": "local",
+      "licence": null,
+      "langue": "fr",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [
+        "seo",
+        "geo",
+        "blog",
+        "pole-seo-geo"
+      ],
+      "categories": [
+        "vitrine-premium",
+        "saas-webapp",
+        "landing-conversion"
+      ],
+      "resume_fr": "SEO programmatique et local : une page par lieu seulement si le lieu change la réponse, données publiques datées, seuil anti-contenu mince, déploiement par lots mesurés.",
+      "importe_le": "2026-11-04",
+      "derniere_verif": null,
+      "note": "Sous-agent du pôle SEO & GEO, lancé par le skill pole-seo-geo. Lit CONTRAT.md du skill et docs/seo/BRIEF.md du projet avant d’agir."
+    },
+    {
       "id": "agent:seo-redacteur",
       "type": "agent",
       "tier": "core",
@@ -651,6 +875,38 @@
         "landing-conversion"
       ],
       "resume_fr": "Construit et tient le registre unique des requêtes et des pages : questions réellement tapées, intention, lien produit, page cible, écart concurrentiel et priorité.",
+      "importe_le": "2026-11-04",
+      "derniere_verif": null,
+      "note": "Sous-agent du pôle SEO & GEO, lancé par le skill pole-seo-geo. Lit CONTRAT.md du skill et docs/seo/BRIEF.md du projet avant d’agir."
+    },
+    {
+      "id": "agent:seo-visuels",
+      "type": "agent",
+      "tier": "core",
+      "name": "seo-visuels",
+      "path": "core/agents/seo-visuels.md",
+      "description": "Visuels du pôle SEO & GEO : images de partage (Open Graph) par page, schémas et infographies explicatifs en SVG ou générés par le code, graphiques de données, textes alternatifs utiles, nommage et formats (AVIF, WebP), pour la recherche d'images, le partage social et les liens. Suit la direction artistique du projet. À utiliser pour le visuel d'un article, une infographie, des images de partage, ou un audit des images.",
+      "hash": "26290e95627bb6b15234890763211dba0f99b38a",
+      "tools": [],
+      "source": "local:BONDS (créé pour Terouva)",
+      "sourceType": "local",
+      "licence": null,
+      "langue": "fr",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [
+        "seo",
+        "geo",
+        "blog",
+        "pole-seo-geo"
+      ],
+      "categories": [
+        "vitrine-premium",
+        "saas-webapp",
+        "landing-conversion"
+      ],
+      "resume_fr": "Images de partage, schémas et infographies en SVG ou code, graphiques de données, textes alternatifs et formats, dans la direction artistique du projet.",
       "importe_le": "2026-11-04",
       "derniere_verif": null,
       "note": "Sous-agent du pôle SEO & GEO, lancé par le skill pole-seo-geo. Lit CONTRAT.md du skill et docs/seo/BRIEF.md du projet avant d’agir."
@@ -5553,8 +5809,8 @@
       "tier": "core",
       "name": "pole-seo-geo",
       "path": "core/skills/pole-seo-geo",
-      "description": "Chef du pôle SEO & GEO : prend une demande de visibilité (Google, assistants IA, stores), mesure l'état, choisit le chantier le plus rentable, le découpe et le confie aux neuf sous-agents seo-* et geo-* en petits lots, puis intègre, vérifie (porte anti-régression Septune), commite et tient le journal. À utiliser pour /pole-seo-geo, « chantier SEO », « visibilité », « GEO », « référencement », « être cité par ChatGPT », « fiche Chrome Web Store », « backlinks », ou toute tâche qui touche plusieurs volets du référencement d'un projet.",
-      "hash": "cbd8ee9f37eb7cecaaa5983c78319840cbbdadea",
+      "description": "Chef du pôle SEO & GEO : prend une demande de visibilité (Google, assistants IA, stores), mesure l'état, choisit le chantier le plus rentable, le découpe et le confie à ses dix-sept sous-agents (seo-*, geo-*, blog-*) en petits lots, puis intègre, vérifie (porte anti-régression Septune), commite et tient le journal. À utiliser pour /pole-seo-geo, « chantier SEO », « visibilité », « GEO », « référencement », « être cité par ChatGPT », « fiche Chrome Web Store », « backlinks », « blog », « calendrier éditorial », « article », ou toute tâche qui touche plusieurs volets du référencement d'un projet.",
+      "hash": "f5ab5c548d7ae52a8be34e1fd0392e76b197eec6",
       "tools": [],
       "source": "local:BONDS (créé pour Terouva)",
       "sourceType": "local",
@@ -5574,7 +5830,7 @@
         "saas-webapp",
         "landing-conversion"
       ],
-      "resume_fr": "Chef du pôle SEO & GEO : mesure, choisit le chantier le plus rentable, le confie aux neuf sous-agents seo-* et geo-* en petits lots, vérifie (Septune compare_sites), commite et tient le journal.",
+      "resume_fr": "Chef du pôle SEO & GEO : mesure, choisit le chantier le plus rentable, le confie à dix-sept sous-agents (seo-*, geo-*, blog-*) en petits lots visibles dans la session, vérifie (Septune compare_sites), commite et tient le journal.",
       "importe_le": "2026-11-04",
       "derniere_verif": null,
       "note": "Tourne dans la session principale car un sous-agent ne peut pas en lancer d’autres. CONTRAT.md est le contrat commun lu par chaque sous-agent."

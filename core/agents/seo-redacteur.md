@@ -42,6 +42,13 @@ La page dans le code, compilable, ajoutée là où le site déclare ses pages (c
 chef te l'a attribué. Dans ton compte rendu : les questions couvertes, les faits ajoutés, les liens
 posés, et ce que tu n'as pas pu sourcer (laissé hors de la page, pas approximé).
 
+## Production en série
+
+Si le projet a une méthode de production en série (skill `blog-en-serie`, par exemple
+`docs/seo/blog/METHODE-SERIE.md`), elle **remplace** pour un article de blog les lectures ci-dessus :
+méthode, gabarit, lignes de mission, trois premiers résultats, et rien d'autre. Passe le
+vérificateur et le contrôle des sources au vert avant de rendre ; une ligne de compte rendu par article.
+
 ## Skills utiles
 
 `seo-vagues-sourcees` (faits sourcés et datés), `copywriting`, `zero-slop`, `ai-seo` (forme des

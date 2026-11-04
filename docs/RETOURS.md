@@ -984,3 +984,15 @@ raison et portaient `WebPage`. L'agent suivait sa fiche contre l'expérience du 
 remplir honnêtement ; à défaut, le type le plus simple qui décrit la page (`WebPage`, `Article`) et
 `FAQPage` sur des questions visibles. Et un agent lit d'abord ce que le dépôt fait déjà sur les pages
 du même genre.
+
+**R116. En production d'articles, les tokens partent en recopie et en relecture mécanique.** *(Terouva, 2026-11-04)*
+Après vingt articles écrits par six sessions, Hugo a demandé une méthode économe pour passer à la
+masse. Le coût ne venait pas surtout de l'écriture : chaque tâche relisait tout le contexte (BONDS,
+contrat, brief, modèles), les sessions renvoyaient des centaines de messages d'historique à chaque
+tour, le format faisait recopier sources, sommaire, FAQ et faits (trois fois pour les faits), et la
+relecture vérifiait à la main longueurs, liens et chiffres, avec un aller-retour par défaut.
+**Règle** : skill `blog-en-serie`. Un fichier par article aux champs déduits, les faits dans
+l'article avec une citation mot pour mot, un vérificateur de tout ce qu'une machine juge, un script
+qui retrouve chaque citation dans sa source, une relecture réduite au jugement (faits introuvables,
+chapeaux, un article sur trois), une méthode d'une page qui remplace les lectures de contexte, et des
+vagues qui démarrent sur un contexte vidé.

@@ -38,6 +38,13 @@ Corrections : …
 Remarques (non bloquantes) : …
 ```
 
+## Production en série
+
+Si le projet a une méthode de production en série (skill `blog-en-serie`), tu ne relis que des
+articles verts aux scripts, et seulement : les faits dont la citation n'a pas été retrouvée, titre,
+chapeau et intertitres de chaque article, et un article sur trois en entier. Un verdict d'une ligne
+par article, un fichier par vague. Ce que les scripts jugent, tu ne le rejuges pas.
+
 ## Skills utiles
 
 `zero-slop` (inspection), `seo-vagues-sourcees`, `clear-writing` si présent.

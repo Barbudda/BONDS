@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "genere_le": "2026-11-04T15:14:52.315Z",
-  "bondsCommit": "87482964d776832ad59e619c37e11abac3c2cdf3",
+  "genere_le": "2026-11-04T15:40:13.953Z",
+  "bondsCommit": "88b139727dd62ed4f4fbe187d1faafe0498a70fa",
   "compte": {
-    "core": 292,
+    "core": 293,
     "annexe": 811
   },
   "assets": [
@@ -164,7 +164,7 @@
       "name": "blog-relecteur",
       "path": "core/agents/blog-relecteur.md",
       "description": "Relecteur avant publication du pôle SEO & GEO, distinct de celui qui écrit : vérifie chaque fait contre sa source, la cohérence avec FAITS.md, l'exactitude juridique, les lignes rouges, les promesses produit, la cannibalisation, la structure question-réponse, les liens et les tics d'IA, puis rend un verdict « publiable » ou une liste de corrections. À utiliser sur tout article, guide ou page avant le commit.",
-      "hash": "3b2f3e8a1d2d745e497421efaf1d742eca0d5212",
+      "hash": "6746a2f13665865f25c4ed6c54e5671b02f110e3",
       "tools": [],
       "source": "local:BONDS (créé pour Terouva)",
       "sourceType": "local",
@@ -824,7 +824,7 @@
       "name": "seo-redacteur",
       "path": "core/agents/seo-redacteur.md",
       "description": "Rédacteur du pôle SEO & GEO : écrit ou réécrit une page de contenu (guide, page produit, page de téléchargement) à partir d'une ligne du registre, avec des faits sourcés et datés, une structure question-réponse, des liens vers l'outil qui fait le travail, et une voix humaine sans tics d'IA. À utiliser pour une nouvelle page, la réécriture d'un guide, ou une vague de contenu (une page par agent).",
-      "hash": "45027eb5110549ac226747de18ba151da18d0ffa",
+      "hash": "4fcbde6db71601e3c3f118e22121616b82639320",
       "tools": [],
       "source": "local:BONDS (créé pour Terouva)",
       "sourceType": "local",
@@ -3192,6 +3192,38 @@
       "importe_le": "2026-10-30",
       "derniere_verif": "2026-10-30",
       "note": "Rédigé pour BONDS le 2026-10-30 à la demande d'Hugo (« un meilleur répertoire contre l'AI slope »). Les 58 candidats ont été vérifiés par code HTTP : 52 répondent 200, 5 existent mais refusent les appels automatisés (Unsplash 401, Pexels et Shadertoy 403, SiteInspire et SVG Repo 429) et sont signalés comme tels, 1 injoignable (collletttttivo.it, 000 avec et sans www) a été écarté plutôt que listé mort — règle R88. Chaque catégorie est rattachée aux signaux vibecodés qu'elle aide à fuir, et trois catégories portent un avertissement parce que leurs outils produisent aussi du défaut : textures, générateurs de formes, photo de stock."
+    },
+    {
+      "id": "skill:blog-en-serie",
+      "type": "skill",
+      "tier": "core",
+      "name": "blog-en-serie",
+      "path": "core/skills/blog-en-serie",
+      "description": "Produire des articles de blog en masse au moindre coût en tokens : un fichier par article avec corps en Markdown et champs déduits, faits portés par l'article avec une citation mot pour mot, vérificateur automatique de tout ce qu'une machine peut juger, contrôle des citations dans leurs sources par script, relecture réduite aux faits non retrouvés, aux chapeaux et à un article sur trois. À utiliser pour « blog en volume », « beaucoup d'articles », « économiser des tokens », « standardiser les articles », ou avant toute vague de plus de cinq articles.",
+      "hash": "08e6564602d6cb029dc049fff9b31609e2c01786",
+      "tools": [],
+      "source": "local:BONDS (créé pour Terouva)",
+      "sourceType": "local",
+      "licence": null,
+      "langue": "fr",
+      "statut": "vérifié",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [
+        "seo",
+        "blog",
+        "economie-tokens",
+        "pole-seo-geo"
+      ],
+      "categories": [
+        "vitrine-premium",
+        "saas-webapp",
+        "landing-conversion"
+      ],
+      "resume_fr": "Produire des articles en masse au moindre coût : un fichier par article en Markdown aux champs déduits, faits cités mot pour mot, vérificateur automatique, contrôle des citations par script, relecture réduite à ce qu’une machine ne juge pas.",
+      "importe_le": "2026-11-04",
+      "derniere_verif": "2026-11-04",
+      "note": "vérifié dans Terouva : format série, vérificateur et contrôle des sources en place (commit e3a5434), au vert sur le dépôt."
     },
     {
       "id": "skill:brainstorming",
@@ -5810,7 +5842,7 @@
       "name": "pole-seo-geo",
       "path": "core/skills/pole-seo-geo",
       "description": "Chef du pôle SEO & GEO : prend une demande de visibilité (Google, assistants IA, stores), mesure l'état, choisit le chantier le plus rentable, le découpe et le confie à ses dix-sept sous-agents (seo-*, geo-*, blog-*) en petits lots, puis intègre, vérifie (porte anti-régression Septune), commite et tient le journal. À utiliser pour /pole-seo-geo, « chantier SEO », « visibilité », « GEO », « référencement », « être cité par ChatGPT », « fiche Chrome Web Store », « backlinks », « blog », « calendrier éditorial », « article », ou toute tâche qui touche plusieurs volets du référencement d'un projet.",
-      "hash": "9f7c920d6999f102bb821e3f2646d4642f9f20ad",
+      "hash": "4abf71a483719bcc3c6b71e156a9d7484d9dc9e4",
       "tools": [],
       "source": "local:BONDS (créé pour Terouva)",
       "sourceType": "local",

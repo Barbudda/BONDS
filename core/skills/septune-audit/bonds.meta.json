@@ -22,7 +22,7 @@
     "saas-webapp",
     "landing-conversion"
   ],
-  "resume_fr": "Auditer le SEO technique par la mesure avec le MCP Septune (sans clé ni IA) : 62 règles en 8 catégories, audit d'un site ou d'une page y compris sur un serveur de dev local, comparaison production / préproduction pour attraper une régression avant le push, patchs par framework, audit des robots IA et génération de llms.txt.",
+  "resume_fr": "Auditer le SEO technique par la mesure avec le MCP Septune (sans clé ni IA) : 69 règles (au 2026-11-04), audit d'un site ou d'une page y compris sur un serveur de dev local, comparaison production / préproduction pour attraper une régression avant le push, patchs par framework, audit des robots IA et génération de llms.txt.",
   "importe_le": "2026-10-27",
   "derniere_verif": "2026-10-27",
   "note": "Rédigé d'après le MCP hébergé de Septune (l'outil d'Hugo, dépôt Desktop/RankForge), relevé le 2026-10-27 : tools/list sans authentification, catalogue list_rules (62 règles) et un audit_page réel sur septune.dev pour vérifier que le serveur mesure vraiment. L'apport que rien d'autre ne couvrait dans BONDS est compare_sites, la porte anti-régression avant un push, qui écarte les écarts d'environnement. Le CLI npx septune n'est pas publié au 2026-10-27 (npm 404) : documenté comme tel pour ne pas le promettre."

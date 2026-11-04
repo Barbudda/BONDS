@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "genere_le": "2026-11-04T12:29:03.102Z",
-  "bondsCommit": "2b51aaf9a521cb5c5aaf7eb4d8d95a349c1d54ac",
+  "genere_le": "2026-11-04T12:32:53.886Z",
+  "bondsCommit": "b4bad8bcd767658561525fb99f05e5b39c943e98",
   "compte": {
     "core": 292,
     "annexe": 811
@@ -574,7 +574,7 @@
       "name": "seo-analyste",
       "path": "core/agents/seo-analyste.md",
       "description": "Analyste du pôle SEO & GEO : mesure l'état réel d'un site (audit Septune technique et GEO, Search Console, GA4, trafic venu des assistants IA, test de visibilité dans les réponses des LLM) et tient la section Mesures du journal. À utiliser pour une base avant un chantier, une mesure après livraison, « où en est-on », une baisse de trafic, ou « est-ce que ChatGPT nous cite ».",
-      "hash": "61b2fd65b893d92e6619853cc792e688cc99a909",
+      "hash": "fe78b5e8adeda5c32195aa2d390a3d22caa3b91f",
       "tools": [],
       "source": "local:BONDS (créé pour Terouva)",
       "sourceType": "local",
@@ -2201,7 +2201,7 @@
       "tier": "core",
       "name": "septune",
       "path": "core/mcp/servers.json",
-      "description": "Audit SEO technique déterministe sans clé ni IA : 62 règles mesurées, comparaison production / préproduction pour attraper une régression avant le push, audit des robots IA et génération de llms.txt.",
+      "description": "Audit SEO technique déterministe sans clé ni IA : 69 règles (au 2026-11-04) mesurées, comparaison production / préproduction pour attraper une régression avant le push, audit des robots IA et génération de llms.txt.",
       "hash": "c89b91f61fdc45af86f4576419b0bda0dacef5dc",
       "tools": [],
       "source": null,
@@ -2217,10 +2217,10 @@
         "saas-webapp",
         "landing-conversion"
       ],
-      "resume_fr": "Audit SEO technique déterministe sans clé ni IA : 62 règles mesurées, comparaison production / préproduction pour attraper une régression avant le push, audit des robots IA et génération de llms.txt.",
+      "resume_fr": "Audit SEO technique déterministe sans clé ni IA : 69 règles (au 2026-11-04) mesurées, comparaison production / préproduction pour attraper une régression avant le push, audit des robots IA et génération de llms.txt.",
       "importe_le": null,
       "derniere_verif": null,
-      "note": "Outil d'Hugo (dépôt Desktop/RankForge, app hébergée septune.dev). Vérifié le 2026-10-27 : initialize et tools/list répondent **sans aucune authentification**, et un audit_page réel sur septune.dev rend des scores mesurés. 8 outils : audit_site (crawl déterministe, marche sur un serveur de dev local, 24 pages max côté hébergé), audit_page, compare_sites (régressions SEO entre production et préproduction, les écarts d'environnement sont écartés), get_fix_template (patch en diff unifié par framework), list_rules (62 règles), seo_docs, geo_audit (quels robots IA robots.txt laisse entrer, recherche contre entraînement), generate_llms_txt. Aucune IA, aucune clé, aucune télémétrie. Le CLI `npx septune` n'est PAS encore publié sur npm (404 le 2026-10-27) et le dépôt Barbudda/septune est privé ou absent : ne pas promettre la voie npx tant que ce n'est pas publié.",
+      "note": "Outil d'Hugo (dépôt Desktop/RankForge, app hébergée septune.dev). Vérifié le 2026-10-27 : initialize et tools/list répondent **sans aucune authentification**, et un audit_page réel sur septune.dev rend des scores mesurés. 8 outils : audit_site (crawl déterministe, marche sur un serveur de dev local, 24 pages max côté hébergé), audit_page, compare_sites (régressions SEO entre production et préproduction, les écarts d'environnement sont écartés), get_fix_template (patch en diff unifié par framework), list_rules (69 règles (au 2026-11-04)), seo_docs, geo_audit (quels robots IA robots.txt laisse entrer, recherche contre entraînement), generate_llms_txt. Aucune IA, aucune clé, aucune télémétrie. Le CLI `npx septune` n'est PAS encore publié sur npm (404 le 2026-10-27) et le dépôt Barbudda/septune est privé ou absent : ne pas promettre la voie npx tant que ce n'est pas publié.",
       "command": "",
       "args": [],
       "secret": []
@@ -6776,8 +6776,8 @@
       "tier": "core",
       "name": "septune-audit",
       "path": "core/skills/septune-audit",
-      "description": "Auditer le SEO technique par la mesure plutôt qu'à la main, avec le MCP Septune (outil d'Hugo, sans clé ni IA) - 62 règles mesurées en 8 catégories, audit d'un site ou d'une page, comparaison production / préproduction pour attraper une régression avant le push, patchs en diff unifié par framework, audit des robots IA et génération de llms.txt. À utiliser avant toute mise en ligne, avant un push qui touche aux routes, métadonnées, robots ou sitemap, et quand on demande un audit SEO technique, un llms.txt ou « est-ce que les IA peuvent lire mon site ».",
-      "hash": "4256d08d449281672df64e1968c1a6952e64862f",
+      "description": "Auditer le SEO technique par la mesure plutôt qu'à la main, avec le MCP Septune (outil d'Hugo, sans clé ni IA) - 69 règles mesurées (au 2026-11-04) en 8 catégories, audit d'un site ou d'une page, comparaison production / préproduction pour attraper une régression avant le push, patchs en diff unifié par framework, audit des robots IA et génération de llms.txt. À utiliser avant toute mise en ligne, avant un push qui touche aux routes, métadonnées, robots ou sitemap, et quand on demande un audit SEO technique, un llms.txt ou « est-ce que les IA peuvent lire mon site ».",
+      "hash": "c231db617f6d4054c0f2f31b771dfef6c6871d52",
       "tools": [],
       "source": "local:RankForge",
       "sourceType": "local",
@@ -6802,7 +6802,7 @@
         "saas-webapp",
         "landing-conversion"
       ],
-      "resume_fr": "Auditer le SEO technique par la mesure avec le MCP Septune (sans clé ni IA) : 62 règles en 8 catégories, audit d'un site ou d'une page y compris sur un serveur de dev local, comparaison production / préproduction pour attraper une régression avant le push, patchs par framework, audit des robots IA et génération de llms.txt.",
+      "resume_fr": "Auditer le SEO technique par la mesure avec le MCP Septune (sans clé ni IA) : 69 règles (au 2026-11-04), audit d'un site ou d'une page y compris sur un serveur de dev local, comparaison production / préproduction pour attraper une régression avant le push, patchs par framework, audit des robots IA et génération de llms.txt.",
       "importe_le": "2026-10-27",
       "derniere_verif": "2026-10-27",
       "note": "Rédigé d'après le MCP hébergé de Septune (l'outil d'Hugo, dépôt Desktop/RankForge), relevé le 2026-10-27 : tools/list sans authentification, catalogue list_rules (62 règles) et un audit_page réel sur septune.dev pour vérifier que le serveur mesure vraiment. L'apport que rien d'autre ne couvrait dans BONDS est compare_sites, la porte anti-régression avant un push, qui écarte les écarts d'environnement. Le CLI npx septune n'est pas publié au 2026-10-27 (npm 404) : documenté comme tel pour ne pas le promettre."

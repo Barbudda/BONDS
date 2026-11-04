@@ -1,6 +1,6 @@
 ---
 name: septune-audit
-description: Auditer le SEO technique par la mesure plutôt qu'à la main, avec le MCP Septune (outil d'Hugo, sans clé ni IA) - 62 règles mesurées en 8 catégories, audit d'un site ou d'une page, comparaison production / préproduction pour attraper une régression avant le push, patchs en diff unifié par framework, audit des robots IA et génération de llms.txt. À utiliser avant toute mise en ligne, avant un push qui touche aux routes, métadonnées, robots ou sitemap, et quand on demande un audit SEO technique, un llms.txt ou « est-ce que les IA peuvent lire mon site ».
+description: Auditer le SEO technique par la mesure plutôt qu'à la main, avec le MCP Septune (outil d'Hugo, sans clé ni IA) - 69 règles mesurées (au 2026-11-04) en 8 catégories, audit d'un site ou d'une page, comparaison production / préproduction pour attraper une régression avant le push, patchs en diff unifié par framework, audit des robots IA et génération de llms.txt. À utiliser avant toute mise en ligne, avant un push qui touche aux routes, métadonnées, robots ou sitemap, et quand on demande un audit SEO technique, un llms.txt ou « est-ce que les IA peuvent lire mon site ».
 ---
 
 # Audit SEO technique mesuré — MCP Septune
@@ -22,7 +22,7 @@ que la mesure ne couvre pas (qualité du contenu, intention, maillage éditorial
 | `audit_page` | retouche d'une page | une seule URL, sans crawl — la boucle rapide pendant l'édition |
 | `compare_sites` | **avant un push** | les régressions entre une référence et un candidat |
 | `get_fix_template` | après un constat mécanique | patch en diff unifié, titre et description de PR, étapes de validation, selon le framework |
-| `list_rules` | pour parler le même langage | le catalogue des 62 règles et leurs `ruleId` |
+| `list_rules` | pour parler le même langage | le catalogue à jour des règles et leurs `ruleId` |
 | `seo_docs` | un constat obscur | la base de connaissances : ce que la classe de problème veut dire et pourquoi elle compte |
 | `geo_audit` | visibilité dans les IA | quels robots IA `robots.txt` laisse entrer, **recherche et entraînement séparés** |
 | `generate_llms_txt` | après la mise en ligne | un `llms.txt` (llmstxt.org) construit depuis le crawl |
@@ -73,7 +73,7 @@ pour ceux qui demandent du jugement — réécrire un titre, choisir une ancre. 
 voulu** : l'outil mesure, la session juge. C'est la doctrine de BONDS et celle de Septune
 (`docs/adr/0001` de RankForge).
 
-## Les 62 règles, par catégorie
+## Les règles, par catégorie (relevé du 2026-10-27, 62 règles ; `list_rules` fait foi)
 
 Connaître les `ruleId` permet de citer un constat sans le paraphraser, et de demander le bon patch.
 
@@ -113,7 +113,7 @@ un site. Critiques : `indexing-noindex`, `indexing-robots-unavailable`,
 `framework-robots-no-sitemap`. Frameworks reconnus : `nextjs`, `nuxt`, `astro`, `sveltekit`,
 `remix`, `vite-react`, `mdx`, `static`.
 
-`list_rules` rend le catalogue à jour : il grandit (55 règles avant le 2026-10-27, 62 après). Le
+`list_rules` rend le catalogue à jour : il grandit (55 règles avant le 2026-10-27, 62 le 2026-10-27, 69 le 2026-11-04). Le
 relire plutôt que se fier à cette page si un `ruleId` manque.
 
 ## Croisements dans BONDS

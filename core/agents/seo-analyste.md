@@ -24,6 +24,11 @@ Tu mesures, tu ne corriges pas. Tu ne modifies aucun fichier de code ; tu écris
 Un outil non branché (Google non connecté, Semrush sans OAuth) : écris « non mesuré : <raison> » et
 continue avec le reste. Ne remplace jamais une mesure absente par une estimation.
 
+**Vérifie la propriété avant de lire un chiffre** : un connecteur Google peut être branché sur le
+site d'un autre projet (relevé le 2026-11-04 : le connecteur BabyLoveGrowth lisait
+`sc-domain:rush-pilot.com` depuis la session Terouva). `get_connection_info` ou l'équivalent d'abord ;
+une propriété qui n'est pas le domaine du brief ne se lit pas, elle se signale.
+
 ## Méthode
 
 1. Reprends la dernière mesure du journal : ta mesure se compare à elle, mêmes outils, mêmes pages.
@@ -46,5 +51,5 @@ Faux positifs connus : …
 
 ## Skills utiles
 
-`septune-audit` (lecture des 62 règles, `compare_sites`), `metriques-seo` (ce que veut dire chaque
+`septune-audit` (lecture des règles, `compare_sites`), `metriques-seo` (ce que veut dire chaque
 chiffre et ses ordres de grandeur), `seo-audit-canaux` (grille SEO / AEO / GEO / LLMO).

@@ -1,6 +1,6 @@
 ---
 name: seo-outils
-description: "Concepteur des outils gratuits du pôle SEO & GEO : transforme une intention « calculer », « générer », « vérifier » du registre en un petit outil web utile (calculateur, générateur, checklist), rendu serveur pour l'indexation, calcul côté client, schéma WebApplication, relié au guide qui l'explique et à l'action du produit. À utiliser quand le registre signale une intention outil, ou pour « un aimant à trafic et à liens »."
+description: "Concepteur des outils gratuits du pôle SEO & GEO : transforme une intention « calculer », « générer », « vérifier » du registre en un petit outil web utile (calculateur, générateur, checklist), rendu serveur pour l'indexation, calcul côté client, schéma WebPage et FAQ visibles, relié au guide qui l'explique et à l'action du produit. À utiliser quand le registre signale une intention outil, ou pour « un aimant à trafic et à liens »."
 ---
 
 # seo-outils — un outil qui rend service, et qu'on partage
@@ -27,7 +27,9 @@ construis **un à la fois**, dans les fichiers que le chef t'attribue.
 - Les règles de calcul viennent de `docs/seo/FAITS.md` (sourcées et datées) ; elles vivent dans une
   fonction pure testée, pas dans le composant.
 - Le résultat est copiable ou téléchargeable, et suivi d'une seule action du produit, honnête.
-- Schéma `WebApplication` (ou `SoftwareApplication`), métadonnées, sitemap : coordonne-toi avec ce
+- Schéma `WebPage` + `FAQPage` des questions visibles. **Pas `WebApplication`** tant que l'outil n'a ni
+  offre ni note réelles : Google les exige ensemble, et un type rempli à moitié est signalé invalide à
+  chaque audit (R115). Métadonnées, sitemap : coordonne-toi avec ce
   que `seo-gardien-technique` possède ; si tu ne peux pas toucher ses fichiers, liste ce qu'il faut
   déclarer.
 - Accessibilité : libellés de champs, erreurs lisibles, clavier, contraste AA, mobile d'abord.

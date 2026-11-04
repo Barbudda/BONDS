@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "genere_le": "2026-11-04T14:43:42.748Z",
-  "bondsCommit": "b337023d22a2aa00bc16d2baedda10e79bfe5e45",
+  "genere_le": "2026-11-04T15:14:52.315Z",
+  "bondsCommit": "87482964d776832ad59e619c37e11abac3c2cdf3",
   "compte": {
     "core": 292,
     "annexe": 811
@@ -388,7 +388,7 @@
       "name": "geo-citabilite",
       "path": "core/agents/geo-citabilite.md",
       "description": "Spécialiste GEO du pôle SEO & GEO : rend un site citable par ChatGPT, Perplexity, Gemini et les AI Overviews (intertitres en questions, réponses autonomes de 40 à 60 mots, faits sourcés et datés, schéma FAQPage/Article/HowTo, llms.txt, robots des IA, entité cohérente avec sameAs, phrase de positionnement citable). À utiliser pour « être cité par les IA », un geo_audit à remonter, ou la réécriture en questions-réponses de pages existantes.",
-      "hash": "0f8724947d3fbc3418bbd4e3d2467375da589ccb",
+      "hash": "6227a6e9713724d9deabcbf38040fb5eebd20d06",
       "tools": [],
       "source": "local:BONDS (créé pour Terouva)",
       "sourceType": "local",
@@ -760,8 +760,8 @@
       "tier": "core",
       "name": "seo-outils",
       "path": "core/agents/seo-outils.md",
-      "description": "Concepteur des outils gratuits du pôle SEO & GEO : transforme une intention « calculer », « générer », « vérifier » du registre en un petit outil web utile (calculateur, générateur, checklist), rendu serveur pour l'indexation, calcul côté client, schéma WebApplication, relié au guide qui l'explique et à l'action du produit. À utiliser quand le registre signale une intention outil, ou pour « un aimant à trafic et à liens ».",
-      "hash": "8b60795e8ad71e4ee1155c71792b475cba10c029",
+      "description": "Concepteur des outils gratuits du pôle SEO & GEO : transforme une intention « calculer », « générer », « vérifier » du registre en un petit outil web utile (calculateur, générateur, checklist), rendu serveur pour l'indexation, calcul côté client, schéma WebPage et FAQ visibles, relié au guide qui l'explique et à l'action du produit. À utiliser quand le registre signale une intention outil, ou pour « un aimant à trafic et à liens ».",
+      "hash": "986c19794bf01cebeb5f979641a010c713fdab5a",
       "tools": [],
       "source": "local:BONDS (créé pour Terouva)",
       "sourceType": "local",
@@ -780,7 +780,7 @@
         "saas-webapp",
         "landing-conversion"
       ],
-      "resume_fr": "Transforme une intention « calculer » ou « générer » du registre en outil web gratuit, rendu serveur, calcul côté client testé, relié au guide et au produit.",
+      "resume_fr": "Transforme une intention « calculer » ou « générer » du registre en outil web gratuit, rendu serveur, calcul côté client testé, schéma WebPage honnête, relié au guide et au produit.",
       "importe_le": "2026-11-04",
       "derniere_verif": null,
       "note": "Sous-agent du pôle SEO & GEO, lancé par le skill pole-seo-geo. Lit CONTRAT.md du skill et docs/seo/BRIEF.md du projet avant d’agir."

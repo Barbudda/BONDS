@@ -973,3 +973,14 @@ dossier avant le build, un test qui refuse une liste en retard. Et trois conditi
 écrites dans le brief du projet : une requête réelle et distincte, un apport propre et sourcé face
 aux trois premiers résultats, une relecture par un autre que l'auteur, avec publication par lots
 mesurés.
+
+**R115. Une consigne de schéma dans un agent devient un défaut sur chaque page qu'il produit.** *(Terouva, 2026-11-04)*
+La fiche de `seo-outils` demandait un schéma `WebApplication` pour chaque outil gratuit. Google
+exige pour ce type une offre **et** une note ou des avis. Un outil gratuit et neuf n'a pas de note,
+et on n'en invente pas : le troisième outil de Terouva est sorti avec un `WebApplication` incomplet,
+signalé invalide par la porte, alors que les deux outils précédents l'avaient déjà écarté pour cette
+raison et portaient `WebPage`. L'agent suivait sa fiche contre l'expérience du dépôt.
+**Règle** : une fiche d'agent ne prescrit un type de données structurées que si le projet peut le
+remplir honnêtement ; à défaut, le type le plus simple qui décrit la page (`WebPage`, `Article`) et
+`FAQPage` sur des questions visibles. Et un agent lit d'abord ce que le dépôt fait déjà sur les pages
+du même genre.

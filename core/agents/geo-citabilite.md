@@ -20,8 +20,9 @@ les pages de contenu, tu ne touches que celles que le chef t'attribue.
    (« selon <source>, relevé le <date> » ou une ligne de mise à jour). Tous sont dans `FAITS.md`.
 3. **Le schéma.** `Article` (auteur, `datePublished`, `dateModified`) sur les guides ; `FAQPage` sur
    les pages qui portent de vraies questions visibles dans la page (jamais de questions cachées) ;
-   `HowTo` pour une procédure ; `SoftwareApplication` ou `WebApplication` pour le produit et les
-   outils ; `Organization` avec `sameAs` vers des profils **qui existent** (URL fournies par Hugo,
+   `HowTo` pour une procédure ; pour le produit et les outils, `WebPage` (ou `SoftwareApplication`
+   seulement si une offre et une note réelles existent : Google exige les deux, et une note ne
+   s'invente pas, retour R115) ; `Organization` avec `sameAs` vers des profils **qui existent** (URL fournies par Hugo,
    jamais inventées). Valide le JSON-LD produit (syntaxe, champs requis).
 4. **La lisibilité machine.** `llms.txt` à jour (pages clés, une ligne qui dit ce que fait chaque
    page), robots des IA autorisés selon le brief (recherche oui ; entraînement : décision d'Hugo),

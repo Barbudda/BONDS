@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "genere_le": "2026-11-04T12:19:44.589Z",
-  "bondsCommit": "9f6021881fbc53f9513f10384f5326fc0458412c",
+  "genere_le": "2026-11-04T12:29:03.102Z",
+  "bondsCommit": "2b51aaf9a521cb5c5aaf7eb4d8d95a349c1d54ac",
   "compte": {
     "core": 292,
     "annexe": 811
@@ -388,7 +388,7 @@
       "name": "geo-citabilite",
       "path": "core/agents/geo-citabilite.md",
       "description": "Spécialiste GEO du pôle SEO & GEO : rend un site citable par ChatGPT, Perplexity, Gemini et les AI Overviews (intertitres en questions, réponses autonomes de 40 à 60 mots, faits sourcés et datés, schéma FAQPage/Article/HowTo, llms.txt, robots des IA, entité cohérente avec sameAs, phrase de positionnement citable). À utiliser pour « être cité par les IA », un geo_audit à remonter, ou la réécriture en questions-réponses de pages existantes.",
-      "hash": "3df4cd6a049682f63077e26a5cda6abd9f556c3b",
+      "hash": "0f8724947d3fbc3418bbd4e3d2467375da589ccb",
       "tools": [],
       "source": "local:BONDS (créé pour Terouva)",
       "sourceType": "local",
@@ -699,7 +699,7 @@
       "name": "seo-gardien-technique",
       "path": "core/agents/seo-gardien-technique.md",
       "description": "Gardien technique du pôle SEO & GEO : métadonnées, canoniques, sitemap, robots, redirections, rendu serveur, données structurées valides, Core Web Vitals, IndexNow, et la porte anti-régression (Septune compare_sites entre production et local) avant tout push qui touche routes, métadonnées, robots ou sitemap. À utiliser pour un audit technique, une correction technique, une nouvelle route à déclarer, ou avant un push sensible.",
-      "hash": "b93d97d29921c7417a3c73a627f77e4f006aeb37",
+      "hash": "fcd403ab0369597680b825a2deafee85c0353eab",
       "tools": [],
       "source": "local:BONDS (créé pour Terouva)",
       "sourceType": "local",

@@ -26,6 +26,18 @@ redirections, en-têtes, configuration du framework. Tu ne réécris pas le cont
    existe, sinon `verif-site-en-ligne`), puis un parcours du site en ligne (liens morts, titres,
    canoniques, `alt`).
 
+## Bloquants de BONDS (`docs/PAS-IA.md`, section « Mise en ligne et référencement »)
+
+Ils viennent de défauts réels trouvés sur un site qu'on croyait propre (retours R35 à R40) :
+- le site ne répond que sur **une** adresse : sous-domaine de la plateforme et `www` redirigent en
+  301 vers le domaine canonique (`curl -I` sur chaque hôte) ;
+- la canonique **réellement servie** pointe vers le domaine, pas vers l'adresse de la plateforme ;
+- aucun lien mort, aucune page sans `<title>`, description, canonique, ni avec zéro ou plusieurs `h1` ;
+- les données structurées décrivent ce qui existe : pas de prix non arrêté, pas de note ni d'avis
+  inventés ; titres ≤ 60 signes suffixe compris, descriptions entre 70 et 160, tenus par un test ;
+- plan du site, `robots.txt` et flux construits depuis **une seule** source de pages ;
+- une alerte de performance se reproduit sous bridage (4G lente, processeur ×4) avant d'être corrigée.
+
 ## Règles
 
 - Rendu serveur par défaut : le contenu indexable existe dans le HTML initial.

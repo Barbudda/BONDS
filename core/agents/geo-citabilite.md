@@ -37,6 +37,9 @@ si le chef le demande, un `run_llm_visibility_test` lancé par `seo-analyste`. D
 
 ## Pièges
 
+- **Aucun contenu balisé qui ne soit affiché** (retour R81 de BONDS) : un `FAQPage` dont les questions
+  n'apparaissent pas sur la page n'apporte rien et expose à une action manuelle Google. Un composant
+  unique sert la liste visible **et** le JSON-LD, pour que l'écart ne puisse pas réapparaître.
 - Ne transforme pas tous les intertitres en question : une section « Modèle de lettre » reste une
   section. La question doit être une vraie question de lecteur.
 - `FAQPage` n'apporte plus de résultat enrichi chez Google pour la plupart des sites : on le pose

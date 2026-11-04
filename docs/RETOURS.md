@@ -1020,3 +1020,12 @@ grille et le diff, pas les fichiers, et ne rend que les échecs. Une étude arr�
 par Hugo (l'offre) avait déjà écrit son fichier : rien n'est perdu quand chaque agent écrit au fil.
 **Règle** : pôle `cto-commerce`. Les fiches d'agents portent la méthode, la consigne tient en quelques
 lignes, le contexte du projet passe une fois en `background` ; le relecteur travaille sur le diff.
+
+**R117. Une session neuve écrit pour deux fois moins cher qu'une session conservée.** *(Terouva, 2026-11-04)*
+Mesuré sur deux vagues d'articles de la même méthode : 25 articles par des sessions conservées
+(historique de 485 000 à 632 000 tokens, renvoyé à chaque tour) ont coûté ≈ 1 point de fenêtre de 5 h
+par article ; 22 articles par des sessions neuves (fin à ≈ 240 000 tokens) ≈ 0,55. Même qualité :
+la relecture a tout rendu publiable, sans intervention du chef.
+**Règle** : pour un travail répétitif, une session neuve par vague et par rôle, avec une consigne de
+trois lignes qui renvoie au fichier de méthode du projet ; vider une session avant de la réutiliser ;
+quand le chef dépasse les trois quarts de son contexte, un fichier de relais et une session neuve.

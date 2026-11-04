@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "genere_le": "2026-11-04T18:17:37.616Z",
-  "bondsCommit": "40f02867d545c5fd208e32a61ef0a6e760a2b9f9",
+  "genere_le": "2026-11-04T18:22:51.626Z",
+  "bondsCommit": "115814db6ae7f7577614bffae39bc1310515a9ce",
   "compte": {
     "core": 299,
     "annexe": 811
@@ -3324,7 +3324,7 @@
       "name": "blog-en-serie",
       "path": "core/skills/blog-en-serie",
       "description": "Produire des articles de blog en masse au moindre coût en tokens : un fichier par article avec corps en Markdown et champs déduits, faits portés par l'article avec une citation mot pour mot, vérificateur automatique de tout ce qu'une machine peut juger, contrôle des citations dans leurs sources par script, relecture réduite aux faits non retrouvés, aux chapeaux et à un article sur trois. À utiliser pour « blog en volume », « beaucoup d'articles », « économiser des tokens », « standardiser les articles », ou avant toute vague de plus de cinq articles.",
-      "hash": "a3100535c3ee6c32957fdae6e4a3b8557e1c6137",
+      "hash": "f286e0fd8b922378dd2485285135a335f1f39e06",
       "tools": [],
       "source": "local:BONDS (créé pour Terouva)",
       "sourceType": "local",

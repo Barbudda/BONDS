@@ -66,8 +66,15 @@ Mesurer la consommation avant et après (fenêtres du forfait, contexte des sess
 - moins de tours par session (moins de rédacteurs, plus d'articles chacun) : l'historique d'une
   session conservée repart à chaque tour.
 
-Repère mesuré sur Terouva (vague 6) : ≈ 1 point de fenêtre de 5 h (forfait Max) par article, de
-l'écriture à la mise en ligne, zéro aller-retour auteur-relecteur.
+- **sessions neuves** pour écrire, relire et planifier, avec une consigne de trois lignes qui renvoie
+  à la méthode ; vider le contexte d'une session avant de la réutiliser ; relayer le chef par une
+  session neuve et un fichier de relais quand son propre contexte dépasse les trois quarts ;
+- une règle proposée par la relecture ne s'adopte qu'après avoir tourné sur **tout le corpus**
+  publié (faux positifs d'abord).
+
+Repères mesurés sur Terouva (forfait Max, fenêtre de 5 h) : vague 6, sessions conservées, ≈ 1 point
+par article de bout en bout ; vague 7, sessions neuves, ≈ 0,55. Une session neuve finit autour de
+240 000 tokens de contexte, une session conservée au-delà de 530 000.
 
 ## Ce que la méthode ne remplace pas
 

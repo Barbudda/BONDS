@@ -50,9 +50,11 @@ Ces chiffres sont souvent anciens ou publiés par des vendeurs d'outils : des in
 - Chaque chose dite une fois. Compter les redites : un gain répété cinq fois prend la place des
   objections, qui n'étaient dites nulle part.
 - Une fonction s'écrit en gain (« Vous écrivez d'abord aux bonnes »), suivie d'une phrase de preuve.
-- La réassurance colle au bouton (« gratuit pour commencer · rien ne part sans vous »).
-- Une seconde porte qui marche aujourd'hui (un outil gratuit) pour qui veut essayer avant de donner
-  son e-mail.
+- **Aucune paraphrase.** Pas de ligne de réassurance, de légende, de mention en capitales, de badge
+  ni de phrase qui redit ce qu'un titre, un bouton, une illustration ou la FAQ disent déjà. Avant
+  d'ajouter une ligne, chercher où la page le dit ; si c'est dit, on n'ajoute rien. Hugo, sur
+  Terouva : « tu adores rajouter du texte quand il n'y en a pas besoin ». Le défaut d'un rédacteur IA
+  n'est pas d'oublier la réassurance, c'est d'en mettre partout.
 - Les objections dans les mots du client : « Mon compte risque-t-il quelque chose ? », « Ça marche
   dans ma ville ? », « Que se passe-t-il après mon inscription ? ».
 - L'état du produit dit une fois, près du bouton, jamais comme premier mot de la page (« Bientôt »).
@@ -63,7 +65,7 @@ Ces chiffres sont souvent anciens ou publiés par des vendeurs d'outils : des in
 ## 3. Ordre de page d'un produit en liste d'attente
 
 1. Haut de page : titre de gain (moins de 8 mots), une phrase « ce que c'est + ce que vous gagnez »,
-   bouton principal, seconde porte, ligne de réassurance avec l'état du produit.
+   bouton principal. Rien d'autre : l'état du produit et la réassurance ont leur place plus bas.
 2. Le moment vécu : la journée du client avec le produit, en 3 ou 4 temps, chaque temps dit ce qu'il
    vit, pas ce que fait l'outil.
 3. Le problème chiffré et sourcé, puis l'avant / après.
@@ -120,7 +122,7 @@ Lire de haut en bas une fois ; un « non » se corrige, le reste ne se relit pas
 7. L'alternative actuelle du client est-elle nommée au moins une fois ?
 8. L'objection principale est-elle levée avant le premier défilement ?
 9. Chaque bouton dit-il ce qu'on obtient en cliquant ?
-10. Une ligne de réassurance est-elle sous chaque champ ou bouton d'action ?
+10. Chaque ligne dit-elle une chose que la page ne dit nulle part ailleurs (aucune paraphrase) ?
 11. Toute preuve est-elle réelle, datée ou vérifiable (aucun avis, logo ou chiffre inventé) ?
 12. Le prix, ou la façon dont il sera fixé, est-il dit sans cliquer ailleurs ?
 13. L'usage des données personnelles est-il dit en une phrase près du formulaire ?

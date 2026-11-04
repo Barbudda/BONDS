@@ -1029,3 +1029,16 @@ la relecture a tout rendu publiable, sans intervention du chef.
 **Règle** : pour un travail répétitif, une session neuve par vague et par rôle, avec une consigne de
 trois lignes qui renvoie au fichier de méthode du projet ; vider une session avant de la réutiliser ;
 quand le chef dépasse les trois quarts de son contexte, un fichier de relais et une session neuve.
+
+**R119. Le rédacteur IA ne pèche pas par oubli, il pèche par ajout.** *(Terouva, 2026-11-04)*
+Après la réécriture de l'accueil, Hugo a envoyé une capture du cadre posé sous le bouton principal
+(« Écrire mon message, gratuitement » et « Ouverture par vagues · gratuit pour commencer · rien ne
+part sans vous ») : « tu adores rajouter du texte quand il n'y en a pas besoin, c'est de la
+paraphrase inutile ». La méthode suivie demandait une réassurance sous chaque bouton et une seconde
+porte : appliquée par une IA, elle a produit des lignes qui redisaient la phrase du haut, la section
+outils, la FAQ et l'inscription. Le même passage a trouvé onze autres redites sur la page : mentions
+qui répètent leur titre, badge « Outil gratuit » sous un titre « gratuitement », légende sous une
+illustration qui dit la même chose, phrase sous le titre d'inscription, première question de FAQ.
+**Règle** : skill `ecrire-pour-le-client`, point 10 de la grille remplacé. Avant d'ajouter une ligne,
+chercher où la page le dit déjà ; si c'est dit, on n'ajoute rien. Une checklist qui dit « mets une
+réassurance ici » se lit comme « une seule, et seulement si rien d'autre ne la dit ».

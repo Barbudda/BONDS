@@ -1,0 +1,38 @@
+{
+  "$comment": "Un pôle s’installe en plus du loadout (equip --pole=<id>) : pas d’héritage, pas de plafond d’agents, bloc CLAUDE.md à part.",
+  "id": "cto-commerce",
+  "nom": "Pôle CTO & Commerce",
+  "description_fr": "La façon dont le site parle au client (proposition de valeur, textes, parcours d’inscription, objections, offre) et les décisions techniques qui la portent : un chef (/pole-cto-commerce) qui écrit lui-même, et quatre sous-agents d’étude et de relecture.",
+  "chef": "pole-cto-commerce",
+  "skills": [
+    "pole-cto-commerce",
+    "ecrire-pour-le-client",
+    "copywriting",
+    "cro",
+    "ux-writing",
+    "zero-slop",
+    "launch"
+  ],
+  "agents": [
+    "commerce-audit-textes",
+    "commerce-references",
+    "commerce-veille",
+    "commerce-relecteur"
+  ],
+  "mcp": [
+    "playwright"
+  ],
+  "template": "POLE.cto-commerce.md",
+  "dossiers_projet": [
+    "docs/commerce/MESSAGE.md",
+    "docs/commerce/AUDIT-TEXTES.md",
+    "docs/commerce/REFERENCES.md",
+    "docs/commerce/METHODE.md",
+    "docs/commerce/CE-QUI-MARCHE.md"
+  ],
+  "notes_fr": [
+    "Le pôle suppose un docs/commerce/MESSAGE.md dans le projet : /pole-cto-commerce le construit à partir des quatre études s’il manque.",
+    "Le chef écrit les textes lui-même : il porte la synthèse, un rédacteur de plus devrait tout relire.",
+    "L’offre payante et la licence sont hors champ tant qu’Hugo ne les relance pas (Terouva, 2026-11-04)."
+  ]
+}

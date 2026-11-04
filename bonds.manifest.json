@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "genere_le": "2026-11-04T17:44:08.290Z",
-  "bondsCommit": "77438639160c731a79a4c78a19cd747cb57864da",
+  "genere_le": "2026-11-04T17:54:20.483Z",
+  "bondsCommit": "b449b1ef2c72dc49c79addc1c592bb8bb69a8b0d",
   "compte": {
-    "core": 293,
+    "core": 299,
     "annexe": 811
   },
   "assets": [
@@ -252,6 +252,130 @@
       "importe_le": "2026-09-09",
       "derniere_verif": null,
       "note": "repris de Second/.claude/agents/everything-claude-code/code-reviewer.md"
+    },
+    {
+      "id": "agent:commerce-audit-textes",
+      "type": "agent",
+      "tier": "core",
+      "name": "commerce-audit-textes",
+      "path": "core/agents/commerce-audit-textes.md",
+      "description": "Auditeur des textes du pôle CTO & Commerce : relit les textes d'un site tels qu'ils sont (accueil, inscription, FAQ, description du site, llms.txt, pages légales) avec les yeux d'un client pressé, section par section, et écrit un audit plafonné : verdict gain / mécanisme / flou / redite, objections sans réponse, contradictions entre endroits, jargon, et les dix changements les plus rentables. Lecture seule, un seul fichier écrit. À utiliser avant une refonte éditoriale ou pour « le texte ne dit rien ».",
+      "hash": "c0c4635a4d74f5b0f85c99f42811d298d1b2d7ac",
+      "tools": [],
+      "source": "local:BONDS (créé pour Terouva)",
+      "sourceType": "local",
+      "licence": null,
+      "langue": "fr",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [
+        "commerce",
+        "copywriting",
+        "pole-cto-commerce"
+      ],
+      "categories": [
+        "vitrine-premium",
+        "saas-webapp",
+        "landing-conversion"
+      ],
+      "resume_fr": "Audite les textes d'un site comme un client pressé : verdict par section, objections sans réponse, contradictions entre page, FAQ, description et llms.txt, dix changements classés.",
+      "importe_le": "2026-11-04",
+      "derniere_verif": null,
+      "note": "Sous-agent du pôle CTO & Commerce, lancé par le skill pole-cto-commerce. Écrit au plus un fichier plafonné dans docs/commerce/ et rend un compte rendu court."
+    },
+    {
+      "id": "agent:commerce-references",
+      "type": "agent",
+      "tier": "core",
+      "name": "commerce-references",
+      "path": "core/agents/commerce-references.md",
+      "description": "Décortiqueur de références du pôle CTO & Commerce : lit les sites que le client cite comme modèles (accueil, prix, une page de fonction ; quatre pages au plus par site) et en tire le squelette, les formules de titre, la façon de transformer une fonction en gain, la preuve, le prix, les objections, la microcopie, quinze motifs transférables et ce qu'il ne faut pas reprendre. Un seul fichier écrit. À utiliser quand Hugo donne des sites de référence pour le texte ou la présentation.",
+      "hash": "0697b741bc7ae5a426060fe4d082e2886c935c58",
+      "tools": [],
+      "source": "local:BONDS (créé pour Terouva)",
+      "sourceType": "local",
+      "licence": null,
+      "langue": "fr",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [
+        "commerce",
+        "copywriting",
+        "pole-cto-commerce"
+      ],
+      "categories": [
+        "vitrine-premium",
+        "saas-webapp",
+        "landing-conversion"
+      ],
+      "resume_fr": "Décortique les sites de référence du client : squelette, formules, preuve, prix, objections, microcopie, quinze motifs transférables et ce qu'il ne faut pas reprendre.",
+      "importe_le": "2026-11-04",
+      "derniere_verif": null,
+      "note": "Sous-agent du pôle CTO & Commerce, lancé par le skill pole-cto-commerce. Écrit au plus un fichier plafonné dans docs/commerce/ et rend un compte rendu court."
+    },
+    {
+      "id": "agent:commerce-relecteur",
+      "type": "agent",
+      "tier": "core",
+      "name": "commerce-relecteur",
+      "path": "core/agents/commerce-relecteur.md",
+      "description": "Relecteur des textes du pôle CTO & Commerce, distinct de celui qui écrit : lit MESSAGE.md, la grille de 15 points du skill ecrire-pour-le-client et le diff des textes, en une seule passe, vérifie la vérité des affirmations sur le produit, les chiffres contre leur source et les redites, et ne rend que les points en échec avec la réécriture proposée, puis un verdict. Lecture seule. À utiliser avant tout commit qui change des textes publics.",
+      "hash": "fdd303e96a042df95431d8a5f926a9434848ee32",
+      "tools": [],
+      "source": "local:BONDS (créé pour Terouva)",
+      "sourceType": "local",
+      "licence": null,
+      "langue": "fr",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [
+        "commerce",
+        "copywriting",
+        "pole-cto-commerce"
+      ],
+      "categories": [
+        "vitrine-premium",
+        "saas-webapp",
+        "landing-conversion"
+      ],
+      "resume_fr": "Relit les textes en une passe avec la grille de 15 points et le diff, distinct de l'auteur : seulement les échecs, réécriture proposée, verdict.",
+      "importe_le": "2026-11-04",
+      "derniere_verif": null,
+      "note": "Sous-agent du pôle CTO & Commerce, lancé par le skill pole-cto-commerce. Écrit au plus un fichier plafonné dans docs/commerce/ et rend un compte rendu court."
+    },
+    {
+      "id": "agent:commerce-veille",
+      "type": "agent",
+      "tier": "core",
+      "name": "commerce-veille",
+      "path": "core/agents/commerce-veille.md",
+      "description": "Veilleur du pôle CTO & Commerce : cherche sur le web ce qui marche pour présenter un produit et faire agir un client, en deux modes. « principes » : positionnement, proposition de valeur, ordre de page, objections, preuve honnête, prix, microcopie, avec gabarits et grille de relecture (METHODE.md). « preuves » : résultats mesurés publiés (tests A/B, études de cas, lancements en liste d'attente), sites grand public du pays du projet, et mots réels du client (CE-QUI-MARCHE.md). Un seul fichier par mode. À utiliser avant une refonte éditoriale ou quand la méthode du projet date.",
+      "hash": "a828b3136615496bf38f9adf956ba81983e4c80e",
+      "tools": [],
+      "source": "local:BONDS (créé pour Terouva)",
+      "sourceType": "local",
+      "licence": null,
+      "langue": "fr",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [
+        "commerce",
+        "copywriting",
+        "pole-cto-commerce"
+      ],
+      "categories": [
+        "vitrine-premium",
+        "saas-webapp",
+        "landing-conversion"
+      ],
+      "resume_fr": "Veille sourcée sur ce qui marche pour présenter un produit : principes et gabarits (METHODE.md) ou résultats mesurés et mots du client (CE-QUI-MARCHE.md).",
+      "importe_le": "2026-11-04",
+      "derniere_verif": null,
+      "note": "Sous-agent du pôle CTO & Commerce, lancé par le skill pole-cto-commerce. Écrit au plus un fichier plafonné dans docs/commerce/ et rend un compte rendu court."
     },
     {
       "id": "agent:creative-director",
@@ -3794,6 +3918,38 @@
       "note": "repris de ~/.second/skills/ecc-security-review"
     },
     {
+      "id": "skill:ecrire-pour-le-client",
+      "type": "skill",
+      "tier": "core",
+      "name": "ecrire-pour-le-client",
+      "path": "core/skills/ecrire-pour-le-client",
+      "description": "Écrire ou réécrire les textes d'un site (accueil, page produit, inscription, FAQ, description du site, llms.txt) pour qu'un client comprenne ce qu'il gagne et se projette, sans lui expliquer comment l'outil est fait. Méthode condensée de quatre études (Terouva, novembre 2026) : la promesse, l'ordre de page d'un produit en liste d'attente, les résultats mesurés qui la justifient, les références FanClaw et Rushlot, la grille de relecture de 15 points en une seule lecture. À utiliser pour « proposition de valeur », « le texte ne dit rien », « réécrire l'accueil », « comment parler au client », « marketing du site », « copywriting », ou avant toute refonte éditoriale.",
+      "hash": "fa20b1ae1850aeaff95a0913a8d21ed80d270a3d",
+      "tools": [],
+      "source": "local:BONDS (créé pour Terouva)",
+      "sourceType": "local",
+      "licence": null,
+      "langue": "fr",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [
+        "copywriting",
+        "proposition-de-valeur",
+        "conversion",
+        "liste-d-attente"
+      ],
+      "categories": [
+        "vitrine-premium",
+        "saas-webapp",
+        "landing-conversion"
+      ],
+      "resume_fr": "Écrire les textes d'un site pour que le client voie ce qu'il gagne : un MESSAGE.md d'une page, règles justifiées par des résultats mesurés, ordre de page en liste d'attente, références Rushlot et FanClaw, grille de 15 points en une lecture.",
+      "importe_le": "2026-11-04",
+      "derniere_verif": null,
+      "note": "Condensé de quatre études du pôle CTO & Commerce sur Terouva (2026-11-04). Les chiffres cités sont souvent anciens ou publiés par des vendeurs d'outils : des indices, pas des lois."
+    },
+    {
       "id": "skill:emil-animate",
       "type": "skill",
       "tier": "core",
@@ -5834,6 +5990,38 @@
           "compatibility": "核心为宿主中立的文本流程，不依赖其他 Skill 或指定模型。可选风格对比页生成器需要 Python 3.10+ 标准库，产物仅需现代浏览器；本机地址候选需要对应的本地开发服务器在运行。实际视觉验收需要看图能力；交互验收需要可操作环境；独立评审需要隔离上下文且能看图的执行者。"
         }
       }
+    },
+    {
+      "id": "skill:pole-cto-commerce",
+      "type": "skill",
+      "tier": "core",
+      "name": "pole-cto-commerce",
+      "path": "core/skills/pole-cto-commerce",
+      "description": "Chef du pôle CTO & Commerce : la façon dont le site parle au client (proposition de valeur, textes, parcours d'inscription, objections, offre) et les décisions techniques qui la portent. Lance quatre agents d'étude et de relecture (commerce-audit-textes, commerce-references, commerce-veille, commerce-relecteur), condense leurs fichiers en un MESSAGE.md, réécrit lui-même les textes, fait relire, vérifie à l'écran, commite et nourrit BONDS. À utiliser pour /pole-cto-commerce, « le texte ne dit rien », « proposition de valeur », « comment parler au client », « réécrire l'accueil », « marketing du site », « pôle commerce ».",
+      "hash": "77af1f60be38be4d48ba537700e0d581a9b12b48",
+      "tools": [],
+      "source": "local:BONDS (créé pour Terouva)",
+      "sourceType": "local",
+      "licence": null,
+      "langue": "fr",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [
+        "commerce",
+        "copywriting",
+        "orchestration",
+        "pole"
+      ],
+      "categories": [
+        "vitrine-premium",
+        "saas-webapp",
+        "landing-conversion"
+      ],
+      "resume_fr": "Chef du pôle CTO & Commerce : lance quatre agents d'étude et de relecture, condense leurs fichiers en un MESSAGE.md, réécrit lui-même les textes du site, fait relire, vérifie à l'écran, commite et nourrit BONDS.",
+      "importe_le": "2026-11-04",
+      "derniere_verif": null,
+      "note": "Tourne dans la session principale car un sous-agent ne peut pas en lancer d'autres. La méthode d'écriture est le skill ecrire-pour-le-client."
     },
     {
       "id": "skill:pole-seo-geo",

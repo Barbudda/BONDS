@@ -996,3 +996,27 @@ l'article avec une citation mot pour mot, un vérificateur de tout ce qu'une mac
 qui retrouve chaque citation dans sa source, une relecture réduite au jugement (faits introuvables,
 chapeaux, un article sur trois), une méthode d'une page qui remplace les lectures de contexte, et des
 vagues qui démarrent sur un contexte vidé.
+
+**R117. Le texte le plus risqué d'un site n'est pas sur la page : il est dans sa description.** *(Terouva, 2026-11-04)*
+Hugo trouvait l'accueil « nul dans le contenu ». L'audit du pôle CTO & Commerce a lu la page, mais
+aussi la description du site (`metadata`, Open Graph, JSON-LD), `llms.txt`, les CGU et l'onboarding.
+Le pire texte n'était pas sur l'accueil : la description affichée par Google disait « Terouva
+surveille Leboncoin pour vous », un robot, contraire à la ligne rouge du projet et à sa propre FAQ.
+Le prix (12 € par mois) et la forme du produit (« téléchargeable, Mac, Windows ») traînaient aussi
+dans trois pages légales après avoir changé. Autre constat chiffré : le même gain était dit cinq
+fois, les objections du client zéro fois.
+**Règle** : skill `ecrire-pour-le-client`. Un `MESSAGE.md` d'une page porte la seule description vraie
+du produit, reprise à l'identique partout ; l'audit lit tous les endroits qui décrivent le produit ;
+on se positionne une étape après le concurrent (lui fait *recevoir* l'annonce en premier, Terouva fait
+*répondre* en premier) ; l'urgence se cite avec sa source, elle ne se fabrique pas.
+
+**R118. Un pôle d'écriture coûte peu si le chef garde la synthèse et écrit lui-même.** *(Terouva, 2026-11-04)*
+Hugo a demandé un pôle CTO & Commerce économe, après un pôle SEO où chaque tâche relisait tout.
+Quatre études en sessions liées (Opus, effort moyen), contexte frais : chacune lit seulement les
+fichiers nommés, écrit **un** fichier plafonné (118 à 160 lignes), rend six lignes. Le chef lit les
+quatre fichiers une fois, écrit un `MESSAGE.md` de 80 lignes qui les remplace, réécrit les textes
+lui-même (un rédacteur de plus aurait dû tout relire), et un relecteur distinct lit `MESSAGE.md`, la
+grille et le diff, pas les fichiers, et ne rend que les échecs. Une étude arrêtée en cours de route
+par Hugo (l'offre) avait déjà écrit son fichier : rien n'est perdu quand chaque agent écrit au fil.
+**Règle** : pôle `cto-commerce`. Les fiches d'agents portent la méthode, la consigne tient en quelques
+lignes, le contexte du projet passe une fois en `background` ; le relecteur travaille sur le diff.

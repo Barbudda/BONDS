@@ -1,0 +1,24 @@
+{
+  "source": "local:BONDS (créé pour Terouva)",
+  "sourceType": "local",
+  "licence": null,
+  "langue": "fr",
+  "statut": "non-testé",
+  "runtime": "markdown",
+  "plateformes": [],
+  "categories": [
+    "vitrine-premium",
+    "saas-webapp",
+    "landing-conversion"
+  ],
+  "importe_le": "2026-11-04",
+  "derniere_verif": null,
+  "tags": [
+    "commerce",
+    "copywriting",
+    "orchestration",
+    "pole"
+  ],
+  "resume_fr": "Chef du pôle CTO & Commerce : lance quatre agents d'étude et de relecture, condense leurs fichiers en un MESSAGE.md, réécrit lui-même les textes du site, fait relire, vérifie à l'écran, commite et nourrit BONDS.",
+  "note": "Tourne dans la session principale car un sous-agent ne peut pas en lancer d'autres. La méthode d'écriture est le skill ecrire-pour-le-client."
+}

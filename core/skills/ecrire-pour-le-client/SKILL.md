@@ -24,7 +24,13 @@ le chef après les études et lu par chaque rédacteur **à la place** des étud
 4. **Les mots du client** (relevés dans des enquêtes, forums, avis) et **les mots de l'atelier à bannir**.
 5. **L'offre tant qu'elle n'est pas fixée** : une phrase honnête (« la base sera gratuite, le prix des
    options sera annoncé avant tout paiement ») plutôt qu'un prix ancien qui traîne.
-6. **Ce qui reste au fondateur** : son histoire en deux phrases, une date d'ouverture. Ça ne s'invente pas.
+6. **L'ouverture**, dite sans date si le fondateur n'en veut pas. Formule qui marche : « ouvre par
+   vagues » ; l'inscription réserve une place, l'e-mail part quand le tour arrive. Jamais « bientôt »,
+   jamais « lancement » sans date. Une histoire du fondateur se propose, ne s'impose pas : Hugo l'a
+   refusée pour Terouva, et la page tient sans.
+7. **Le fil de lecture** : la liste des titres de la page dans l'ordre, chacun avec son rôle (le gain,
+   comment ça se passe, pourquoi maintenant, ce qu'on y gagne, la preuve, l'essai, les objections,
+   l'action). Celui qui ne lit que les titres doit avoir toute l'histoire.
 
 ## 2. Les règles, et ce qui les justifie
 
@@ -65,7 +71,16 @@ Ces chiffres sont souvent anciens ou publiés par des vendeurs d'outils : des in
 5. Le produit montré : de vraies sorties (messages, résultats) sur des données d'exemple crédibles.
 6. Ce qu'on peut faire gratuitement dès aujourd'hui, présenté comme un avant-goût du produit.
 7. Objections et FAQ, dans l'ordre où le client se les pose.
-8. Inscription : l'avantage, ce qui se passe après, la réassurance, une ligne humaine du fondateur.
+8. Inscription : l'avantage (une place dans la prochaine vague), ce qui se passe après, la
+   réassurance ; une ligne humaine du fondateur seulement s'il la veut.
+
+**Phrase de haut de page** : découpée en division du travail, le client puis le produit puis le
+client (« Vous recevez l'alerte. Terouva vous dit si elle vaut le coup et écrit votre message. Vous
+n'avez plus qu'à l'envoyer. »). Trois phrases courtes se lisent d'un regard ; une phrase de quarante
+mots ne se lit pas. **Mentions en capitales** au-dessus des titres : elles annoncent la section
+(« En pratique »), elles ne font pas de formule (« Votre soirée, rendue »). **États d'une fonction**
+dans les mots du client (« Gratuit aujourd'hui », « À l'ouverture », « Bientôt »), jamais un mot qui
+renvoie à une chose qu'il n'a pas vue (« En démo »).
 
 Page de prix freemium : ce que le gratuit garde pour toujours écrit noir sur blanc, deux ou trois
 offres nommées par situation (« Vous cherchez ce mois-ci »), le prix traduit en gain, jamais d'offre

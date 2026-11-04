@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "genere_le": "2026-11-04T17:54:20.483Z",
-  "bondsCommit": "b449b1ef2c72dc49c79addc1c592bb8bb69a8b0d",
+  "genere_le": "2026-11-04T18:17:37.616Z",
+  "bondsCommit": "40f02867d545c5fd208e32a61ef0a6e760a2b9f9",
   "compte": {
     "core": 299,
     "annexe": 811
@@ -3924,7 +3924,7 @@
       "name": "ecrire-pour-le-client",
       "path": "core/skills/ecrire-pour-le-client",
       "description": "Écrire ou réécrire les textes d'un site (accueil, page produit, inscription, FAQ, description du site, llms.txt) pour qu'un client comprenne ce qu'il gagne et se projette, sans lui expliquer comment l'outil est fait. Méthode condensée de quatre études (Terouva, novembre 2026) : la promesse, l'ordre de page d'un produit en liste d'attente, les résultats mesurés qui la justifient, les références FanClaw et Rushlot, la grille de relecture de 15 points en une seule lecture. À utiliser pour « proposition de valeur », « le texte ne dit rien », « réécrire l'accueil », « comment parler au client », « marketing du site », « copywriting », ou avant toute refonte éditoriale.",
-      "hash": "fa20b1ae1850aeaff95a0913a8d21ed80d270a3d",
+      "hash": "bca42935e09b4768765b0d0e39dadb1f7938c6ab",
       "tools": [],
       "source": "local:BONDS (créé pour Terouva)",
       "sourceType": "local",

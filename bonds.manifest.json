@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "genere_le": "2026-11-05T08:36:37.215Z",
-  "bondsCommit": "c213795bb736f33570efdc35a671f843e61dec7e",
+  "genere_le": "2026-11-05T10:42:07.478Z",
+  "bondsCommit": "5cbee212b5de1e216fa2f96678a968ae25d77fd2",
   "compte": {
     "core": 300,
     "annexe": 811
@@ -6030,7 +6030,7 @@
       "name": "pole-design",
       "path": "core/skills/pole-design",
       "description": "Cheffe du pôle Design : fait passer un site entier au niveau de son meilleur écran, pour qu'un visiteur comprenne vite, suive un chemin sans cul-de-sac et en prenne plein les yeux. Regarde le site une fois, écrit un brief commun avec un tableau de zones aux fichiers disjoints, lance une session par zone dans le même dossier, intègre, fait passer une session finale mouvement et QA, consolide DESIGN.md, pousse et nourrit BONDS. À utiliser pour /pole-design, « le design peut être amélioré », « refonte écran par écran », « le parcours n'est pas clair », « le site doit impressionner », « pôle design ».",
-      "hash": "e0c01baf1cd26bb9ea74529c6a68b102373b5a04",
+      "hash": "cf29b9aa8da84e18fd232eb7f6a63f412db840d7",
       "tools": [],
       "source": "local:BONDS (créé pour Terouva)",
       "sourceType": "local",

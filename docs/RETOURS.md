@@ -961,6 +961,12 @@ Et l'app impose une borne que rien n'annonçait : 10 messages inter-sessions par
 **Règle** : en vague parallèle, chaque consigne nomme ses fichiers ; un fichier partagé a un seul
 propriétaire, les autres déposent dans un fichier d'attente qu'il fusionne ; pas de build pendant
 les éditions ; au-delà de 10 sessions, deux temps.
+**Revu sur Terouva le 2026-11-05 (pôle Design)** : six sessions de zone, une feuille CSS chacune,
+seize commits sans un conflit, sauf sur le seul fichier resté partagé (`globals.css`, où chacune
+retouchait ses règles existantes) : le commit par chemin de la cheffe y a emporté les lignes en cours
+d'une autre session. Un commit par chemin protège un fichier, pas les lignes d'un autre. **Règle
+ajoutée** : le fichier partagé se commite seul et en dernier, après un `git diff` qui ne montre que
+ses propres lignes ; sinon on attend.
 
 **R114. Un blog en volume tient à deux choses : un fichier par article, et une page qui apporte.** *(Terouva, 2026-11-04)*
 Hugo a fixé au pôle SEO l'objectif d'un blog fourni. Deux obstacles sont apparus avant la première
@@ -1052,3 +1058,48 @@ ligne, économie de tokens), chacune renvoyant aux fichiers du dépôt qui font 
 **Règle** : en fin de chantier, le chef de pôle met à jour l'index et l'état du projet dans Obsidian
 et la note de son sujet ; il résume et renvoie, il ne recopie pas. Une note périmée se marque
 « historique » en tête plutôt que de rester présentée comme l'état actuel.
+
+**R122. Six sessions sur un serveur et un navigateur partagés : les vrais goulots.** *(Terouva, 2026-11-05)*
+Le pôle Design a fait tourner six sessions dans le même dossier, sur un seul serveur de développement
+et le même MCP Playwright. Trois goulots, aucun prévu : le MCP Playwright n'a qu'un navigateur, les
+sessions se le sont pris (« Browser is already in use ») et l'une a fini par lancer son propre Chromium
+par script `playwright-core` ; le serveur, sollicité par six compilations, a mis de 53 à 200 s par
+page ; et quand la cheffe l'a arrêté (`preview_stop`), le processus Next a survécu, a gardé le port et
+le verrou de `.next`, et le mode auto refuse de tuer un processus. En prime, OneDrive avait évincé
+des fichiers de `node_modules` (attribut « O », `next/link.js` illisible en `UNKNOWN: read`) : erreur
+500 sur toutes les pages.
+**Règle** : chaque session de zone capture avec son propre navigateur (script `playwright-core` ou
+Playwright `--isolated`), jamais le MCP partagé. Prévoir `distDir: process.env.NEXT_DIST_DIR ||
+".next"` dans `next.config` : un serveur de secours part sur un dossier neuf et un autre port sans
+attendre le verrou. Sous OneDrive, épingler `node_modules` sur l'appareil (« Toujours conserver »)
+avant de lancer une équipe. Voir aussi R19.
+
+**R123. Une capture pleine page se prend en mouvement réduit, et pas sur téléphone.** *(Terouva, 2026-11-05)*
+Pour juger l'accueil d'un coup d'œil, la cheffe du pôle Design prend une capture pleine page en
+jpeg, lue une fois : à 1440 px, 7 300 px de haut tiennent dans une image réduite lisible, pour le coût
+d'une seule image. Deux pièges : les sections qui apparaissent au défilement sortent vides (la section
+d'inscription semblait disparue, elle était seulement pas encore révélée), et à 375 px la page fait
+11 800 px, réduite à 78 px de large : illisible.
+**Règle** : émuler `prefers-reduced-motion: reduce` avant la capture pleine page (si le site respecte
+le réglage, tout est visible) ; pleine page pour l'ordinateur seulement, captures d'écran ciblées
+sur téléphone.
+
+**R124. Six gestes de zone qui valent ailleurs.** *(Terouva, 2026-11-05)*
+Relevés par les sessions du pôle Design, chacun après un défaut vu à l'écran :
+- **Navigation** : une barre compacte qui revient au défilement porte la navigation, pas seulement
+  l'action ; sur téléphone elle va en bas, sous le pouce, et se range quand le formulaire qu'elle vise
+  est à l'écran. L'appel à l'action vise le formulaire de la page courante plutôt que l'accueil.
+- **Visuels** : une capture d'outil réduite en carte ne montre rien et laisse un trou tant qu'elle
+  charge ; dessiner en SVG l'objet que l'outil produit se lit à 300 px, et une graine tirée du chemin
+  donne un visuel par page sans fichier image.
+- **Avant / après dans le temps** : une seule échelle partagée, l'écart devenu une surface, plutôt
+  que deux cartes côte à côte qu'il faut comparer.
+- **Champ de formulaire réutilisé** : le teinter à partir de l'encre du contexte
+  (`color-mix(in oklch, var(--color-ink) 5%, transparent)`), jamais d'un jeton de surface : il tombe
+  juste sur nuit, papier et cadre sombre sans variante.
+- **Lecture longue** : mesurer la ligne en signes réels (un `Range` par caractère, regroupé par
+  ordonnée) ; 44 rem donnaient 90 signes en grotesque large, 34 rem à 18 px en donnent 68.
+- **Grille mobile** : une grille sans colonnes explicites calcule sa colonne sur le `min-content` ;
+  un texte `truncate` dedans fait déborder la page. Toujours `grid-cols-1` au départ.
+**Règle** : ces six points entrent dans le skill `pole-design` (§ « Gestes qui valent ailleurs »)
+et se rappellent dans le brief de toute nouvelle équipe de zone.

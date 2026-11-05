@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "genere_le": "2026-11-04T18:49:12.561Z",
-  "bondsCommit": "265f54117a31617462bd4a693ace3831da94b105",
+  "genere_le": "2026-11-05T08:15:40.080Z",
+  "bondsCommit": "e140791a6876fa60a8733bf7bbc91bb4d07b97df",
   "compte": {
-    "core": 299,
+    "core": 300,
     "annexe": 811
   },
   "assets": [
@@ -6022,6 +6022,37 @@
       "importe_le": "2026-11-04",
       "derniere_verif": null,
       "note": "Tourne dans la session principale car un sous-agent ne peut pas en lancer d'autres. La méthode d'écriture est le skill ecrire-pour-le-client."
+    },
+    {
+      "id": "skill:pole-design",
+      "type": "skill",
+      "tier": "core",
+      "name": "pole-design",
+      "path": "core/skills/pole-design",
+      "description": "Cheffe du pôle Design : fait passer un site entier au niveau de son meilleur écran, pour qu'un visiteur comprenne vite, suive un chemin sans cul-de-sac et en prenne plein les yeux. Regarde le site une fois, écrit un brief commun avec un tableau de zones aux fichiers disjoints, lance une session par zone dans le même dossier, intègre, fait passer une session finale mouvement et QA, consolide DESIGN.md, pousse et nourrit BONDS. À utiliser pour /pole-design, « le design peut être amélioré », « refonte écran par écran », « le parcours n'est pas clair », « le site doit impressionner », « pôle design ».",
+      "hash": "e0c01baf1cd26bb9ea74529c6a68b102373b5a04",
+      "tools": [],
+      "source": "local:BONDS (créé pour Terouva)",
+      "sourceType": "local",
+      "licence": null,
+      "langue": "fr",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [
+        "design",
+        "orchestration",
+        "pole"
+      ],
+      "categories": [
+        "vitrine-premium",
+        "saas-webapp",
+        "landing-conversion"
+      ],
+      "resume_fr": "Cheffe du pôle Design : regarde le site une fois, écrit un brief commun à zones disjointes, lance une session par zone dans le même dossier, intègre, fait passer une session finale mouvement et QA, consolide DESIGN.md et nourrit BONDS.",
+      "importe_le": "2026-11-05",
+      "derniere_verif": null,
+      "note": "Tourne dans la session principale car un sous-agent ne peut pas en lancer d'autres. Les sessions de zone travaillent dans le même dossier, une feuille CSS chacune."
     },
     {
       "id": "skill:pole-seo-geo",

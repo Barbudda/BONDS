@@ -1,0 +1,23 @@
+{
+  "source": "local:BONDS (créé pour Terouva)",
+  "sourceType": "local",
+  "licence": null,
+  "langue": "fr",
+  "statut": "non-testé",
+  "runtime": "markdown",
+  "plateformes": [],
+  "categories": [
+    "vitrine-premium",
+    "saas-webapp",
+    "landing-conversion"
+  ],
+  "importe_le": "2026-11-05",
+  "derniere_verif": null,
+  "tags": [
+    "design",
+    "orchestration",
+    "pole"
+  ],
+  "resume_fr": "Cheffe du pôle Design : regarde le site une fois, écrit un brief commun à zones disjointes, lance une session par zone dans le même dossier, intègre, fait passer une session finale mouvement et QA, consolide DESIGN.md et nourrit BONDS.",
+  "note": "Tourne dans la session principale car un sous-agent ne peut pas en lancer d'autres. Les sessions de zone travaillent dans le même dossier, une feuille CSS chacune."
+}

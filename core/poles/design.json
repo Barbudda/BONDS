@@ -1,0 +1,47 @@
+{
+  "$comment": "Un pôle s’installe en plus du loadout (equip --pole=<id>) : pas d’héritage, pas de plafond d’agents, bloc CLAUDE.md à part.",
+  "id": "design",
+  "nom": "Pôle Design",
+  "description_fr": "Le rendu et le parcours de tout le site au niveau de son meilleur écran : une cheffe (/pole-design) qui découpe le site en zones aux fichiers disjoints, lance une session par zone dans le même dossier, intègre, puis fait passer une session finale mouvement, performance et QA.",
+  "chef": "pole-design",
+  "skills": [
+    "pole-design",
+    "impeccable",
+    "taste-skill",
+    "signaux-vibecodes",
+    "frontend-design",
+    "banques-references",
+    "copie-de-reference",
+    "rideau-de-lumiere",
+    "emil-animate",
+    "emil-review-animations",
+    "motion-audit",
+    "modern-web-guidance",
+    "ui-slop-audit",
+    "playwright-cli",
+    "verification-before-completion"
+  ],
+  "agents": [
+    "creative-director",
+    "design-craft-expert",
+    "interaction-designer",
+    "motion-designer",
+    "visual-qa"
+  ],
+  "mcp": [
+    "playwright",
+    "chrome-devtools"
+  ],
+  "template": "POLE.design.md",
+  "dossiers_projet": [
+    "DESIGN.md",
+    "docs/design/BRIEF.md",
+    "docs/design/PARCOURS.md",
+    "docs/design/journal/"
+  ],
+  "notes_fr": [
+    "Le pôle suppose un DESIGN.md dans le projet : sans lui, la direction se pose d’abord (creative-direction, taste-skill).",
+    "Les sessions de zone sont les ouvrières ; les agents servent une session qui a besoin d’un second regard (visual-qa en fin de zone, creative-director pour trancher).",
+    "Les textes restent au pôle CTO & Commerce, le contenu au pôle SEO & GEO."
+  ]
+}

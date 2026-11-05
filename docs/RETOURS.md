@@ -1042,3 +1042,13 @@ illustration qui dit la même chose, phrase sous le titre d'inscription, premiè
 **Règle** : skill `ecrire-pour-le-client`, point 10 de la grille remplacé. Avant d'ajouter une ligne,
 chercher où la page le dit déjà ; si c'est dit, on n'ajoute rien. Une checklist qui dit « mets une
 réassurance ici » se lit comme « une seule, et seulement si rien d'autre ne la dit ».
+
+**R121. La reprise la moins chère passe par une note, pas par le dépôt.** *(Terouva, 2026-11-05)*
+Hugo a demandé de verser « tout ce qu'on a de Terouva » dans son coffre Obsidian, pour garder une
+trace et économiser des tokens à la reprise. Le dossier Terouva du coffre existait, mais datait de
+juin : il décrivait une app desktop gelée depuis cinq mois, et une session qui l'aurait lu serait
+partie de travers. Il a été remis à jour en sept notes courtes (index, état, pôles, message, mise en
+ligne, économie de tokens), chacune renvoyant aux fichiers du dépôt qui font foi.
+**Règle** : en fin de chantier, le chef de pôle met à jour l'index et l'état du projet dans Obsidian
+et la note de son sujet ; il résume et renvoie, il ne recopie pas. Une note périmée se marque
+« historique » en tête plutôt que de rester présentée comme l'état actuel.

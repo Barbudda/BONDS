@@ -61,6 +61,10 @@ avant toute réécriture.
 ailleurs va dans `docs/RETOURS.md` (R<n>, datée) et corrige `ecrire-pour-le-client`, un agent ou ce
 skill ; `npm run manifest` et `npm run doctor`.
 
+Enfin, mets à jour les notes du projet dans le coffre Obsidian d'Hugo (dossier du projet : index,
+état, et la note du sujet), en résumant et en renvoyant aux fichiers du dépôt au lieu de les
+recopier : c'est par là que la session suivante reprend sans relire le dépôt (R121).
+
 ## Hors champ pour l'instant
 
 L'offre payante et la licence (paliers, prix, vente de clés) : étude faite le 2026-11-04

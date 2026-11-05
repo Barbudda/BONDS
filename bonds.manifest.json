@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "genere_le": "2026-11-05T08:15:40.080Z",
-  "bondsCommit": "e140791a6876fa60a8733bf7bbc91bb4d07b97df",
+  "genere_le": "2026-11-05T08:36:37.215Z",
+  "bondsCommit": "c213795bb736f33570efdc35a671f843e61dec7e",
   "compte": {
     "core": 300,
     "annexe": 811
@@ -5998,7 +5998,7 @@
       "name": "pole-cto-commerce",
       "path": "core/skills/pole-cto-commerce",
       "description": "Chef du pôle CTO & Commerce : la façon dont le site parle au client (proposition de valeur, textes, parcours d'inscription, objections, offre) et les décisions techniques qui la portent. Lance quatre agents d'étude et de relecture (commerce-audit-textes, commerce-references, commerce-veille, commerce-relecteur), condense leurs fichiers en un MESSAGE.md, réécrit lui-même les textes, fait relire, vérifie à l'écran, commite et nourrit BONDS. À utiliser pour /pole-cto-commerce, « le texte ne dit rien », « proposition de valeur », « comment parler au client », « réécrire l'accueil », « marketing du site », « pôle commerce ».",
-      "hash": "77af1f60be38be4d48ba537700e0d581a9b12b48",
+      "hash": "e49dc7ecfa851a968c4c7f8ca2701fb09ad9ddf0",
       "tools": [],
       "source": "local:BONDS (créé pour Terouva)",
       "sourceType": "local",

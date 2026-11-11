@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "genere_le": "2026-11-11T17:21:44.306Z",
-  "bondsCommit": "000fbb7d9a60ec9ac0c9349faf386a7fe09d55f6",
+  "genere_le": "2026-11-11T17:22:31.781Z",
+  "bondsCommit": "53b6a22d9478f8f5af0510da917b3606b2f4a064",
   "compte": {
     "core": 303,
     "annexe": 811
@@ -415,9 +415,13 @@
       "tier": "core",
       "name": "critique-utilisateurs",
       "path": "core/agents/critique-utilisateurs.md",
-      "description": "",
-      "hash": "7b17aa08b5ff124b026292d2c1319b720b44d9a1",
-      "tools": [],
+      "description": "Panel de visiteurs exigeants qui critiquent un site vitrine sans politesse (« c'est moche », « je trouve pas où cliquer »). À utiliser après chaque « make it » visuel, avant de polir (parcours réels, premières impressions, boutons importants, effet « waouh » ou pas). Lit des captures, ne code pas.",
+      "hash": "33c4be460d84a913252c498453cb05056b6e3d66",
+      "tools": [
+        "Read",
+        "Glob",
+        "Bash"
+      ],
       "source": "bonds:core/agents/critique-utilisateurs.md",
       "sourceType": "bonds",
       "licence": null,
@@ -437,7 +441,10 @@
       "resume_fr": "Panel de trois visiteurs exigeants qui critiquent sans politesse premières impressions, parcours et boutons importants, et rendent un top 7 des corrections.",
       "importe_le": "2026-11-11",
       "derniere_verif": null,
-      "note": "né sur Guéthary Surfboards, demande d'Hugo : retour d'expérience utilisateur brutal entre make it et upgrade it"
+      "note": "né sur Guéthary Surfboards, demande d'Hugo : retour d'expérience utilisateur brutal entre make it et upgrade it",
+      "frontmatter": {
+        "model": "sonnet"
+      }
     },
     {
       "id": "agent:database-expert",

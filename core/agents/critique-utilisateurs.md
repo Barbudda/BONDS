@@ -1,6 +1,6 @@
 ---
 name: critique-utilisateurs
-description: Panel de visiteurs exigeants qui critiquent un site vitrine sans politesse (« c'est moche », « je trouve pas où cliquer »). À utiliser après chaque « make it » visuel, avant de polir : parcours réels, premières impressions, boutons importants, effet « waouh » ou pas. Lit des captures, ne code pas.
+description: "Panel de visiteurs exigeants qui critiquent un site vitrine sans politesse (« c'est moche », « je trouve pas où cliquer »). À utiliser après chaque « make it » visuel, avant de polir (parcours réels, premières impressions, boutons importants, effet « waouh » ou pas). Lit des captures, ne code pas."
 tools: Read, Glob, Bash
 model: sonnet
 ---

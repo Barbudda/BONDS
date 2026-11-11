@@ -35,3 +35,7 @@ direction refusée par Hugo (rack détouré) avait déjà été vérifiée et po
 6. **Un correctif, un endroit** : un bug dans un fichier partagé se corrige une fois par le chef, les
    couloirs sont prévenus en une ligne.
 7. **Briefs** : renvoyer aux fichiers, ne jamais recopier leur contenu ; « fini quand » en 3 points max.
+8. **Chef qui corrige lui-même** (leçon de Chomper, 2026-11-11) : une mesure par page touchée, pas trois ;
+   pas de mesure « avant » sur les pages non touchées ; un doute d'environnement (panneau navigateur
+   masqué, port pris) se note en une ligne et ne s'enquête pas. Preuve = build + un contrôle ciblé, en fin
+   de lot.

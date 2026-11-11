@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "genere_le": "2026-11-11T15:30:40.612Z",
-  "bondsCommit": "8e0949078f5bb79ecc923aa387e8d2466b7ff8f4",
+  "genere_le": "2026-11-11T17:13:34.824Z",
+  "bondsCommit": "6f8610502336c0b8009dac6a5581170f6dd2344f",
   "compte": {
     "core": 302,
     "annexe": 811
@@ -3924,7 +3924,7 @@
       "name": "ecrire-pour-le-client",
       "path": "core/skills/ecrire-pour-le-client",
       "description": "Écrire ou réécrire les textes d'un site (accueil, page produit, inscription, FAQ, description du site, llms.txt) pour qu'un client comprenne ce qu'il gagne et se projette, sans lui expliquer comment l'outil est fait. Méthode condensée de quatre études (Terouva, novembre 2026) : la promesse, l'ordre de page d'un produit en liste d'attente, les résultats mesurés qui la justifient, les références FanClaw et Rushlot, la grille de relecture de 15 points en une seule lecture. À utiliser pour « proposition de valeur », « le texte ne dit rien », « réécrire l'accueil », « comment parler au client », « marketing du site », « copywriting », ou avant toute refonte éditoriale.",
-      "hash": "4f00d72773547621e1fe476da4df752d5694e6b7",
+      "hash": "e10c52d76dd451a18e3b76f0a20afdbf5fbbb76f",
       "tools": [],
       "source": "local:BONDS (créé pour Terouva)",
       "sourceType": "local",
@@ -7393,7 +7393,7 @@
       "name": "token-economy",
       "path": "core/skills/token-economy",
       "description": "Économie de tokens du projet. À utiliser pour travailler efficacement (plan mode, /compact, sous-agents, sortie plafonnée) et pour générer/rafraîchir .claude/CODEMAP.md. Invoquer quand le contexte se remplit ou que l'archi change.",
-      "hash": "7221054f593bd0bbeb7547c91db2026e15a6396e",
+      "hash": "caf06beb461b7824ab863220b46d10692fb55e74",
       "tools": [],
       "source": "local:Poliguide/.claude/skills/token-economy",
       "sourceType": "local",

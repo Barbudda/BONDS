@@ -88,6 +88,14 @@ Page de prix freemium : ce que le gratuit garde pour toujours écrit noir sur bl
 offres nommées par situation (« Vous cherchez ce mois-ci »), le prix traduit en gain, jamais d'offre
 leurre ni de prix barré qui n'a jamais existé (pratique commerciale trompeuse en France).
 
+**La rangée des plateformes** (FanClaw « Grow everywhere », Rushlot) : juste sous le titre, une tuile
+par site ou application que le client connaît déjà, et un clic montre ce que l'outil y change en
+deux lignes. C'est ce qui fait « tilt » : le client reconnaît son site avant de lire une phrase.
+Chaque tuile porte son état (« À l'ouverture », « Prochaines vagues ») tant que l'outil ne couvre
+pas tous les sites : annoncer une couverture qui n'existe pas est une pratique commerciale
+trompeuse. Les écrans d'exemple reconstituent le site (couleurs, carte d'annonce) avec des données
+fictives, jamais une vraie capture où figurent les annonces et les photos de vraies personnes.
+
 ## 4. Références qui parlent bien au client (relevé du 2026-11-04)
 
 - **Rushlot** (rushlot.com) : titre verbe + résultat en 5 mots, division du travail (« Vous filmez.

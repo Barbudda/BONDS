@@ -1125,3 +1125,15 @@ et tous les `<div onClick>` relevés venaient aussi de là.
 **Règle** : exclure par **préfixe** autant que par nom (`.next-`, `.nuxt-`, `.output-`, `dist-`,
 `build-`). Et quand un contournement crée un dossier, vérifier que les outils maison le
 reconnaissent : c'est notre propre conseil qui a fabriqué le bruit.
+
+**R122. Le client reconnaît son site avant de lire une phrase ; une boucle `curl` fait tomber le rideau anti-robots.** *(Terouva, 2026-11-11)*
+Hugo trouvait que le visiteur ne comprenait pas en trente secondes : aucun écran du site
+d'annonces qu'il utilise tous les jours. Sur le modèle de fanclaw.ai et rushlot.com, l'accueil a
+reçu un titre qui dit le gain (« Gagner la course au logement ») et, juste dessous, une rangée de
+tuiles des huit sites de location, badge d'état sur chacune puisque seul Leboncoin est couvert à
+l'ouverture. Au passage, la vérification de la prévisualisation par une boucle `curl` toutes les
+dix secondes a déclenché le « Vercel Security Checkpoint » (403, `X-Vercel-Mitigated: challenge`) :
+ce n'était pas une panne. Le navigateur intégré passe le contrôle, Septune aussi.
+**Règle** : skill `ecrire-pour-le-client`, « rangée des plateformes ». Vérifier une mise en ligne par
+un `curl` toutes les 30 s au plus, après une attente initiale d'une minute ; un 403 avec
+`X-Vercel-Mitigated` se lit dans le navigateur, il ne se réessaie pas en rafale.

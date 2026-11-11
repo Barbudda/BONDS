@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "genere_le": "2026-11-11T11:40:45.414Z",
-  "bondsCommit": "983ee38f634c70ac10b1b30e719622d5a72b3039",
+  "genere_le": "2026-11-11T15:30:40.612Z",
+  "bondsCommit": "8e0949078f5bb79ecc923aa387e8d2466b7ff8f4",
   "compte": {
     "core": 302,
     "annexe": 811
@@ -7393,7 +7393,7 @@
       "name": "token-economy",
       "path": "core/skills/token-economy",
       "description": "Économie de tokens du projet. À utiliser pour travailler efficacement (plan mode, /compact, sous-agents, sortie plafonnée) et pour générer/rafraîchir .claude/CODEMAP.md. Invoquer quand le contexte se remplit ou que l'archi change.",
-      "hash": "36f6e93278f205018f39f06b35d39c85347f41d2",
+      "hash": "7221054f593bd0bbeb7547c91db2026e15a6396e",
       "tools": [],
       "source": "local:Poliguide/.claude/skills/token-economy",
       "sourceType": "local",

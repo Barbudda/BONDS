@@ -1126,7 +1126,7 @@ et tous les `<div onClick>` relevés venaient aussi de là.
 `build-`). Et quand un contournement crée un dossier, vérifier que les outils maison le
 reconnaissent : c'est notre propre conseil qui a fabriqué le bruit.
 
-**R122. Le client reconnaît son site avant de lire une phrase ; une boucle `curl` fait tomber le rideau anti-robots.** *(Terouva, 2026-11-11)*
+**R127. Le client reconnaît son site avant de lire une phrase ; une boucle `curl` fait tomber le rideau anti-robots.** *(Terouva, 2026-11-11)*
 Hugo trouvait que le visiteur ne comprenait pas en trente secondes : aucun écran du site
 d'annonces qu'il utilise tous les jours. Sur le modèle de fanclaw.ai et rushlot.com, l'accueil a
 reçu un titre qui dit le gain (« Gagner la course au logement ») et, juste dessous, une rangée de

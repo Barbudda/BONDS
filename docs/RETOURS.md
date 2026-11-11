@@ -1103,3 +1103,25 @@ Relevés par les sessions du pôle Design, chacun après un défaut vu à l'écr
   un texte `truncate` dedans fait déborder la page. Toujours `grid-cols-1` au départ.
 **Règle** : ces six points entrent dans le skill `pole-design` (§ « Gestes qui valent ailleurs »)
 et se rappellent dans le brief de toute nouvelle équipe de zone.
+
+**R125. Une source citée de mémoire finit par ne plus être la source.** *(BONDS, 2026-11-11)*
+La table des signaux se présentait comme « les 30 du reel aj.on.ai, plus des ajouts ». Relue image
+par image à partir de la vidéo elle-même, elle s'en écartait d'un tiers dans les deux sens : une
+douzaine de nos signaux n'y figurent pas (fond blanc pur, ombres portées, liseré coloré, puces à
+coche, coins arrondis, grille de points, néon, pastels), et une douzaine des siens manquaient ici,
+dont des défauts très concrets comme les coordonnées d'exemple laissées en production ou le clic
+posé sur une `div`. Personne n'avait menti : la liste avait dérivé, et l'attribution était restée.
+**Règle** : quand une source est citée dans un asset, la relire en entier avant de s'en réclamer,
+et dire ce qu'on en a pris **et** ce qu'on y a ajouté. La table dit désormais qu'elle est maison,
+née d'un reel et nourrie par les projets. Six signaux manquants sont entrés sous les numéros 40 à 45.
+
+**R126. Les sorties de construction aux noms variables échappent aux listes d'exclusion.** *(BONDS, 2026-11-11)*
+L'audit ignore `.next`, `dist`, `build` et consorts par nom exact. Il ne voyait donc pas
+`.next-dev-1` ni `.next-corrompu-221527`, ce dernier étant créé par le contournement de R19 que
+BONDS recommande lui-même. Conséquence : les fichiers compilés étaient audités comme du code
+source. Un `polyfills.js` contient la suite « 0123456789 », lue comme un numéro de téléphone
+factice, et des `linear-gradient` à 176 teintes. Sur un seul projet, vingt-six faux signalements,
+et tous les `<div onClick>` relevés venaient aussi de là.
+**Règle** : exclure par **préfixe** autant que par nom (`.next-`, `.nuxt-`, `.output-`, `dist-`,
+`build-`). Et quand un contournement crée un dossier, vérifier que les outils maison le
+reconnaissent : c'est notre propre conseil qui a fabriqué le bruit.

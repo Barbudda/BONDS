@@ -1,0 +1,36 @@
+{
+  "id": "d7e08bdb3b6fe4ffa26c32e4bf3742e6b9b88f11",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/sennett-lau/paul-grice-cooperative-principle-skills",
+  "title": "sennett-lau/paul-grice-cooperative-principle-skills",
+  "author": "sennett-lau",
+  "publishedAt": "2026-11-08T02:31:26.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent Skill that makes coding agents (Claude Code, Codex, Cursor) reply by H. P. Grice's Cooperative Principle and its four maxims: answer first, say only what's true, stay on point, be clear. Includes an A/B evaluation harness with persona and agentic test cases.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "agents-md",
+      "ai-agents",
+      "claude-code",
+      "claude-skills",
+      "codex",
+      "cooperative-principle",
+      "gricean-maxims",
+      "llm",
+      "llm-evaluation",
+      "pragmatics",
+      "prompt-engineering"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-08T03:51:56Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-08T08:00:02.555Z",
+  "statut": "nouveau"
+}

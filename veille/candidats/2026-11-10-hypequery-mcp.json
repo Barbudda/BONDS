@@ -1,0 +1,38 @@
+{
+  "id": "f321e1520a15cf029f9d93855f8312a757648401",
+  "source": "npm",
+  "kind": "mcp",
+  "url": "https://www.npmjs.com/package/@hypequery/mcp",
+  "title": "@hypequery/mcp",
+  "author": "lureilly2",
+  "publishedAt": "2026-11-09T21:05:53.294Z",
+  "stars": 0,
+  "score": 4,
+  "description": "ClickHouse MCP server for Claude Code, Cursor, Codex and AI agents: governed datasets and metrics as tools, never raw SQL.",
+  "raw": {
+    "version": "0.12.0",
+    "repository": "https://github.com/hypequery/hypequery",
+    "homepage": "https://hypequery.com",
+    "license": "Apache-2.0",
+    "keywords": [
+      "mcp",
+      "mcp-server",
+      "clickhouse-mcp-server",
+      "clickhouse-mcp",
+      "model-context-protocol",
+      "clickhouse",
+      "semantic-layer",
+      "analytics",
+      "query-builder",
+      "orm",
+      "ai-agents",
+      "claude",
+      "cursor",
+      "typescript"
+    ],
+    "downloadsWeekly": 10589,
+    "keyword": "mcp-server"
+  },
+  "collecteLe": "2026-11-10T08:01:39.745Z",
+  "statut": "nouveau"
+}

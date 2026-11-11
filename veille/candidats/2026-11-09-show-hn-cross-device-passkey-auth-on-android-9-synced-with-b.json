@@ -1,0 +1,21 @@
+{
+  "id": "d781386412c2930c190f0f4a745e1fafebbca361",
+  "source": "hn",
+  "kind": "inconnu",
+  "url": "https://rsnel.github.io/passkeychain",
+  "title": "Show HN: Cross-device passkey auth on Android 9, synced with Bitwarden",
+  "author": "riksnel",
+  "publishedAt": "2026-11-08T14:16:27.000Z",
+  "stars": 2,
+  "score": -2,
+  "description": "I saw a colleague log in to a website on my laptop by scanning a FIDO QR code. I wanted to do the same, but couldn't find a way to use the passkeys stored in Bitwarden on my phone to log in. So I asked Claude to build me an app. Claude found the task too daunting and only wanted to create a skeleton",
+  "raw": {
+    "objectID": "50413568",
+    "hnUrl": "https://news.ycombinator.com/item?id=50413568",
+    "points": 2,
+    "num_comments": 1,
+    "query": "claude code"
+  },
+  "collecteLe": "2026-11-09T08:00:02.847Z",
+  "statut": "nouveau"
+}

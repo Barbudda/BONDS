@@ -1,0 +1,30 @@
+{
+  "id": "a226c92cb684bc9bbc5a1257738bd9dde6274b17",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/Danrod16/tariffsapi-mcp",
+  "title": "Danrod16/tariffsapi-mcp",
+  "author": "Danrod16",
+  "publishedAt": "2026-11-05T02:35:25.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Config and docs for the hosted Tariffs API MCP server (US HTS duty rates for AI agents)",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "gemini-cli-extension",
+      "hts",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "tariffs"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-11-05T03:22:40Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-05T08:00:02.668Z",
+  "statut": "nouveau"
+}

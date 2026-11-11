@@ -1,0 +1,36 @@
+{
+  "id": "98a69f02a26ef0257bec4d239b575fa422cea1f0",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/Nodrail/agent-plugins",
+  "title": "Nodrail/agent-plugins",
+  "author": "Nodrail",
+  "publishedAt": "2026-11-10T07:18:13.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Nodrail for Claude Code and Codex: every shell command, file change and MCP call is checked against your team's rules before it runs.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "agent-governance",
+      "ai-agents",
+      "ai-safety",
+      "approvals",
+      "claude-code",
+      "claude-code-plugin",
+      "codex",
+      "guardrails",
+      "hooks",
+      "human-in-the-loop",
+      "openai-codex",
+      "plugin-marketplace"
+    ],
+    "language": "JavaScript",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-11-10T07:44:38Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-10T08:01:39.745Z",
+  "statut": "nouveau"
+}

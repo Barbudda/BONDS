@@ -1,0 +1,26 @@
+{
+  "id": "8f515b5c78880030fc86648bb643ab63aca4bcef",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/ankraio/cursor-plugin",
+  "title": "Ankra Docs (ai.ankra/docs)",
+  "author": "ai.ankra",
+  "publishedAt": "2026-11-06T10:52:28.634Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Search the Ankra documentation: clusters, stacks, GitOps, CI/CD and the CLI. No account needed.",
+  "raw": {
+    "name": "ai.ankra/docs",
+    "version": "1.0.0",
+    "repository": "https://github.com/ankraio/cursor-plugin",
+    "websiteUrl": "https://docs.ankra.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-11-06T10:52:28.634425Z"
+  },
+  "collecteLe": "2026-11-07T11:52:18.297Z",
+  "statut": "nouveau"
+}

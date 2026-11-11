@@ -1,0 +1,30 @@
+{
+  "id": "8f1407b1dad9d5281c68dfb971333d81f0efa114",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/CostSeg-Solutions/clickdrag-agent-tools",
+  "title": "CostSeg-Solutions/clickdrag-agent-tools",
+  "author": "CostSeg-Solutions",
+  "publishedAt": "2026-11-09T00:34:05.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "ClickDrag Finance cost segregation tools for assistants and agents (MCP server, Agent Plugin, Claude skill)",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "agent-plugins",
+      "claude-plugin",
+      "cost-segregation",
+      "depreciation",
+      "mcp",
+      "mcp-server"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-11-09T00:34:10Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-09T08:00:02.847Z",
+  "statut": "nouveau"
+}

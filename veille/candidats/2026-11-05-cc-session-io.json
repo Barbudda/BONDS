@@ -1,0 +1,28 @@
+{
+  "id": "f956d60a42fc7599543622d1029d4dae6edfbed5",
+  "source": "npm",
+  "kind": "skill",
+  "url": "https://www.npmjs.com/package/cc-session-io",
+  "title": "cc-session-io",
+  "author": "elidickinson",
+  "publishedAt": "2026-11-04T18:33:13.489Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Read, write, and create Claude Code session files (unofficial)",
+  "raw": {
+    "version": "0.4.1",
+    "repository": "https://github.com/elidickinson/cc-session-io",
+    "homepage": "https://github.com/elidickinson/cc-session-io#readme",
+    "license": "MIT",
+    "keywords": [
+      "claude",
+      "claude-code",
+      "session",
+      "resume"
+    ],
+    "downloadsWeekly": 29860,
+    "keyword": "claude-code"
+  },
+  "collecteLe": "2026-11-05T08:00:02.668Z",
+  "statut": "nouveau"
+}

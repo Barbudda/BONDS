@@ -1,0 +1,31 @@
+{
+  "id": "9cbe88b4391c52e914418eec152e38fd2916ca26",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/evaboot-labs/prospecting-skills",
+  "title": "evaboot-labs/prospecting-skills",
+  "author": "evaboot-labs",
+  "publishedAt": "2026-11-04T00:38:23.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Six open-source Claude skills for B2B prospecting from Evaboot, Anthropic and Prosyo, pinned and chained on real Sales Navigator leads. Claude Code, Codex, Cursor or n8n.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "claude-skills",
+      "lead-generation",
+      "n8n",
+      "sales-navigator",
+      "sales-prospecting"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-04T00:58:35Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-04T08:00:02.039Z",
+  "statut": "nouveau"
+}

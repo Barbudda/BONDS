@@ -1,0 +1,30 @@
+{
+  "id": "dfe3808b90e832cddc842c1fd7a449159b55071a",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/gkmr/vc-diligence-harness",
+  "title": "gkmr/vc-diligence-harness",
+  "author": "gkmr",
+  "publishedAt": "2026-11-05T01:16:24.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Data-room diligence as a Claude skill plus small checkers: evidence layer per document, contradictions first, four gates, staged recommendation. Synthetic example deal.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "claude-skills",
+      "due-diligence",
+      "evals",
+      "llm-agents",
+      "python",
+      "venture-capital"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-05T02:17:59Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-05T08:00:02.668Z",
+  "statut": "nouveau"
+}

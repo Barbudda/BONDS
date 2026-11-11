@@ -1,0 +1,20 @@
+{
+  "id": "6385d8e47a02bbd38f782d6ec0851a0d823c33c6",
+  "source": "atom-feeds",
+  "kind": "cli",
+  "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.318",
+  "title": "anthropics/claude-code — Claude Code v2.1.318",
+  "author": null,
+  "publishedAt": "2026-11-04T00:00:44.000Z",
+  "stars": 0,
+  "score": 8,
+  "description": "• Added a record of your answer when Claude Code asks to turn on the mods it writes in a session • Added assume_role on mantle upstreams of the Claude apps gateway, for a role in another AWS account and for per-developer AWS cost attribution • Added an effort option to a mod's $.model.fork, so a qui",
+  "raw": {
+    "repo": "anthropics/claude-code",
+    "feed": "changelog",
+    "feedUrl": "https://raw.githubusercontent.com/anthropics/claude-code/main/feed.xml",
+    "entryId": "https://github.com/anthropics/claude-code/releases/tag/v2.1.318"
+  },
+  "collecteLe": "2026-11-04T08:00:02.039Z",
+  "statut": "nouveau"
+}

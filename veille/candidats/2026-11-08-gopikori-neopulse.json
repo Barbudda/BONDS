@@ -1,0 +1,30 @@
+{
+  "id": "578b0b6fc88cb6a4d61bc33f904903f0a8f6efbf",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/gopikori/neopulse",
+  "title": "gopikori/neopulse",
+  "author": "gopikori",
+  "publishedAt": "2026-11-08T02:03:25.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Open-source USB status light for AI coding agents (Claude Code, Codex) on the Adafruit Neo Trinkey. SidePulse-compatible LED program language.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "circuitpython",
+      "claude-code",
+      "codex",
+      "neopixel",
+      "status-light",
+      "trinkey"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-08T07:09:25Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-08T08:00:02.555Z",
+  "statut": "nouveau"
+}

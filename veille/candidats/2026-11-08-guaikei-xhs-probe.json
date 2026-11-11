@@ -1,0 +1,43 @@
+{
+  "id": "ff287fb20489e79524a292790779c5ae12a70d5e",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/guaikei/xhs-probe",
+  "title": "guaikei/xhs-probe",
+  "author": "guaikei",
+  "publishedAt": "2026-11-08T01:19:56.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "小红薯账号体检：健康度诊断 / 内容短板 / 发布节奏 / 改进清单，公开数据只读，输出结构化 JSON (XHS account probe: health audit, content gap analysis, posting cadence, action checklist)",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-skills",
+      "audit",
+      "claude-code-skills",
+      "claude-skills",
+      "codex-skills",
+      "cursor-skills",
+      "diagnosis",
+      "openclaw-skill",
+      "openclaw-skills",
+      "probe",
+      "qoder-skill",
+      "rednote",
+      "trae-skill",
+      "trae-work-skill",
+      "workbuddy-skill",
+      "workbuddy-skills",
+      "xhs",
+      "xiaohongshu"
+    ],
+    "language": "JavaScript",
+    "license": null,
+    "pushed_at": "2026-11-08T01:20:40Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-08T08:00:02.555Z",
+  "statut": "nouveau"
+}

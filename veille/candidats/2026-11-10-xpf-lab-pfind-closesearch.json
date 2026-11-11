@@ -1,0 +1,29 @@
+{
+  "id": "9ce6f6af9a196ea88d16dcffd5c51a8aa7ba348a",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/xpf-lab/pfind-closesearch",
+  "title": "xpf-lab/pfind-closesearch",
+  "author": "xpf-lab",
+  "publishedAt": "2026-11-10T06:23:24.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Reproducible pFind 3 close search as an installable Agent Skill",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "abpp",
+      "agent-skills",
+      "mass-spectrometry",
+      "pfind",
+      "proteomics"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-10T06:41:40Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-10T08:01:39.745Z",
+  "statut": "nouveau"
+}

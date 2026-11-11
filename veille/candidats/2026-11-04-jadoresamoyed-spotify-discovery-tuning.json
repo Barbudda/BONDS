@@ -1,0 +1,29 @@
+{
+  "id": "fb7bc051bcee64056be0c2c1914ecd1df084f4f4",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/JadoreSamoyed/spotify-discovery-tuning",
+  "title": "JadoreSamoyed/spotify-discovery-tuning",
+  "author": "JadoreSamoyed",
+  "publishedAt": "2026-11-04T06:45:56.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "An Agent Skill that finds fresh Spotify tracks by familiar artists and adapts from listening feedback.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "codex",
+      "music-discovery",
+      "personalization",
+      "spotify"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-11-04T07:46:10Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-04T08:00:02.039Z",
+  "statut": "nouveau"
+}

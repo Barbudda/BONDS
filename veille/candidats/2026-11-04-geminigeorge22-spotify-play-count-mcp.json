@@ -1,0 +1,32 @@
+{
+  "id": "8365ef5f1f3f82d3bd576320e10b29860163fc92",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/GeminiGeorge22/spotify-play-count-mcp",
+  "title": "GeminiGeorge22/spotify-play-count-mcp",
+  "author": "GeminiGeorge22",
+  "publishedAt": "2026-11-04T00:02:03.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Spotify Play Count MCP: play counts, monthly listeners and followers for any track, album, artist or playlist - hosted MCP via Apify, plus Node and Python stdio servers",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "apify",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "monthly-listeners",
+      "music",
+      "play-count",
+      "spotify"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-04T00:09:05Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-04T08:00:02.039Z",
+  "statut": "nouveau"
+}

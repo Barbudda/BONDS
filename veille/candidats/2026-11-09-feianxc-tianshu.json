@@ -1,0 +1,42 @@
+{
+  "id": "4142a40ab9f35a99fae8e58b196abb0e972135c2",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/Feianxc/tianshu",
+  "title": "Feianxc/tianshu",
+  "author": "Feianxc",
+  "publishedAt": "2026-11-09T06:24:36.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Self-hosted control plane for your servers, devices, services, projects and repos — live star map, telemetry, findings and a read-only MCP server for AI agents. Go + React. 天枢·个人总控台",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "android",
+      "cloudflare-tunnel",
+      "dashboard",
+      "devops",
+      "golang",
+      "homelab",
+      "infrastructure-monitoring",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "monitoring",
+      "oauth2",
+      "observability",
+      "personal-dashboard",
+      "react",
+      "self-hosted",
+      "sqlite"
+    ],
+    "language": "Go",
+    "license": "MIT",
+    "pushed_at": "2026-11-09T06:57:23Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-09T08:00:02.847Z",
+  "statut": "nouveau"
+}

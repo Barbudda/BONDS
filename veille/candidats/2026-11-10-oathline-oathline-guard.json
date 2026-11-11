@@ -1,0 +1,33 @@
+{
+  "id": "889d2bdea7a3a73e54223ef8b26aacf940ff06d9",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/oathline/oathline-guard",
+  "title": "oathline/oathline-guard",
+  "author": "oathline",
+  "publishedAt": "2026-11-10T00:02:54.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "An MCP guard where an AI agent's yes means exactly what the person saw. Reads pass; every other tool call waits for a coded yes.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "agent-security",
+      "ai-agents",
+      "audit-log",
+      "guardrails",
+      "human-in-the-loop",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "python"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-10T00:03:02Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-10T08:01:39.745Z",
+  "statut": "nouveau"
+}

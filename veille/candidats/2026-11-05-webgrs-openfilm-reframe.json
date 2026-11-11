@@ -1,0 +1,32 @@
+{
+  "id": "e3c685881ee4a9adfc00e320daa254364e366b26",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/WEBGRS/openfilm-reframe",
+  "title": "WEBGRS/openfilm-reframe",
+  "author": "WEBGRS",
+  "publishedAt": "2026-11-05T06:11:38.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "An OpenFilm skill: landscape footage re-framed for vertical, square or 4:5, each shot on its subject.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "openfilm",
+      "openfilm-skill",
+      "reframe",
+      "vertical-video",
+      "video",
+      "video-editing"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-11-05T06:11:45Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-05T08:00:02.668Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "48497e8d654a1d53982bf37823df6f1862ec6099",
+  "source": "atom-feeds",
+  "kind": "plugin",
+  "url": "https://github.com/anthropics/claude-plugins-official/commit/6ba0afbdce92bdafd4b3c7323ba57328455257f4",
+  "title": "anthropics/claude-plugins-official — Merge main into mhegazy/sg-interp-reparse-telemetry",
+  "author": "mhegazy",
+  "publishedAt": "2026-11-05T22:30:42.000Z",
+  "stars": 0,
+  "score": 6,
+  "description": "Merge main into mhegazy/sg-interp-reparse-telemetry Both sides add a metric after the launcher probe timings on the SessionStart row; keep launcher_direct, then interp_reparse as the last key.",
+  "raw": {
+    "repo": "anthropics/claude-plugins-official",
+    "feed": "commits",
+    "feedUrl": "https://github.com/anthropics/claude-plugins-official/commits.atom",
+    "entryId": "tag:github.com,2008:Grit::Commit/6ba0afbdce92bdafd4b3c7323ba57328455257f4"
+  },
+  "collecteLe": "2026-11-07T11:52:18.297Z",
+  "statut": "nouveau"
+}

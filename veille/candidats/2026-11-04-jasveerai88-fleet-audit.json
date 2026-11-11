@@ -1,0 +1,32 @@
+{
+  "id": "58a66cba6e692b92bb0cb65ab67498b6f9462ef2",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/jasveerai88/fleet-audit",
+  "title": "jasveerai88/fleet-audit",
+  "author": "jasveerai88",
+  "publishedAt": "2026-11-04T07:26:02.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Static checker for AI agent fleets — finds description collisions that misroute work, duplicate agent names, and reviewers quietly carrying edit tools, before your runtime does. Local only, pure Python.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "ai-agents",
+      "auditing",
+      "claude-code",
+      "cli",
+      "developer-tools",
+      "python",
+      "static-analysis",
+      "subagents"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-04T07:31:02Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-04T08:00:02.039Z",
+  "statut": "nouveau"
+}

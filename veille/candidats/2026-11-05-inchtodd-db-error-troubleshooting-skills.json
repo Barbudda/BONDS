@@ -1,0 +1,32 @@
+{
+  "id": "5eacf9295dea350829bb728b6df44edc36618c16",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/inchTodd/db-error-troubleshooting-skills",
+  "title": "inchTodd/db-error-troubleshooting-skills",
+  "author": "inchTodd",
+  "publishedAt": "2026-11-05T03:11:11.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "中文 PostgreSQL / MySQL 常见报错排障 agent skills（Claude、Cursor），只读排查优先，链回 surinch.com 报错页 | Chinese troubleshooting skills for common PostgreSQL and MySQL errors",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "ai-agent-skills",
+      "claude-skills",
+      "cursor",
+      "database",
+      "error-codes",
+      "mysql",
+      "postgresql",
+      "troubleshooting"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-11-05T03:11:18Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-05T08:00:02.668Z",
+  "statut": "nouveau"
+}

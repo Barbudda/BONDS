@@ -1,0 +1,29 @@
+{
+  "id": "7f2a235e3a6de47b9f69c6ea509e238f211916f1",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/kulogix/claude-session-rehome",
+  "title": "kulogix/claude-session-rehome",
+  "author": "kulogix",
+  "publishedAt": "2026-11-08T07:46:43.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Move Claude Code and Claude Desktop sessions without losing anything: between accounts, Desktop windows, the terminal and Desktop, and other machines or operating systems. Two Claude Code skills with reference scripts.",
+  "raw": {
+    "topic": "claude-code-skills",
+    "topics": [
+      "claude-code",
+      "claude-code-plugin",
+      "claude-code-skills",
+      "claude-desktop",
+      "session-migration"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-08T07:59:10Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-08T08:00:02.555Z",
+  "statut": "nouveau"
+}

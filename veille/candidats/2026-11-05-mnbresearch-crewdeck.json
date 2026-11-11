@@ -1,0 +1,30 @@
+{
+  "id": "ebbbc8bb4f7c1bdd378145f9b8b95a94fab06cbb",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/mnbresearch/crewdeck",
+  "title": "mnbresearch/crewdeck",
+  "author": "mnbresearch",
+  "publishedAt": "2026-11-05T07:32:00.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Mission control for AI agents: org chart, task board with locks and dependencies, budgets with hard stops, approvals, routines and audit trail. Runs Claude Code, Codex or any CLI. Zero dependencies.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "ai-agents",
+      "claude-code",
+      "codex",
+      "kanban",
+      "multi-agent",
+      "orchestration"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-11-05T07:35:16Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-05T08:00:02.668Z",
+  "statut": "nouveau"
+}

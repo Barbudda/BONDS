@@ -1,0 +1,29 @@
+{
+  "id": "93cfa430013dfd176af57f56ed0e3973d4c91ceb",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/orange9angel/dula-craft",
+  "title": "orange9angel/dula-craft",
+  "author": "orange9angel",
+  "publishedAt": "2026-11-04T07:24:17.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Let an AI agent guide you through making a flat-color animated short. One-command install for Claude Code, Codex and Kimi Code.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "animation",
+      "claude-code",
+      "codex",
+      "kimi"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-04T07:57:45Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-04T08:00:02.039Z",
+  "statut": "nouveau"
+}

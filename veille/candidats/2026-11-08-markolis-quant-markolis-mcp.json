@@ -1,0 +1,32 @@
+{
+  "id": "7b39bcb589f1dc0d372afaaf3f7903c57bb89143",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/markolis-quant/markolis-mcp",
+  "title": "markolis-quant/markolis-mcp",
+  "author": "markolis-quant",
+  "publishedAt": "2026-11-08T06:34:57.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Official Model Context Protocol (MCP) server for Markolis institutional quantitative market intelligence and multi-asset auction profile telemetry.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "auction-market-theory",
+      "claude",
+      "cursor",
+      "market-intelligence",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "quantitative-finance"
+    ],
+    "language": "Python",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-11-08T06:37:25Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-08T08:00:02.555Z",
+  "statut": "nouveau"
+}

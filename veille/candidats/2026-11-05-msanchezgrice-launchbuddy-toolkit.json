@@ -1,0 +1,29 @@
+{
+  "id": "c107e76752587d7b430a70cf362997bffdca2e8d",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/msanchezgrice/launchbuddy-toolkit",
+  "title": "msanchezgrice/launchbuddy-toolkit",
+  "author": "msanchezgrice",
+  "publishedAt": "2026-11-05T00:34:09.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Public agent onboarding, launch audit skills and resources for LaunchBuddy",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "codex",
+      "launch-readiness",
+      "mcp"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-11-05T06:51:45Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-05T08:00:02.668Z",
+  "statut": "nouveau"
+}

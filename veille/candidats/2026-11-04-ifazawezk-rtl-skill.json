@@ -1,0 +1,32 @@
+{
+  "id": "d69ef912447134f0470a130727c86949d587f975",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Ifazawezk/rtl-skill",
+  "title": "Ifazawezk/rtl-skill",
+  "author": "Ifazawezk",
+  "publishedAt": "2026-11-04T04:30:31.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Teach coding agents to build correct right-to-left interfaces, then check the result in a real browser. For Arabic, Persian, Hebrew and Urdu. Works with Claude Code, Cursor and Codex.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "accessibility",
+      "agent-skills",
+      "arabic",
+      "claude-code",
+      "cursor",
+      "i18n",
+      "playwright",
+      "rtl"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-11-04T05:52:36Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-04T08:00:02.039Z",
+  "statut": "nouveau"
+}

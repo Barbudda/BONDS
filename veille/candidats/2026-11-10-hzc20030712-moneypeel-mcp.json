@@ -1,0 +1,39 @@
+{
+  "id": "a3b2c873f07fba1dcf0842128ef1210e1a21ac6c",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/HZC20030712/moneypeel-mcp",
+  "title": "HZC20030712/moneypeel-mcp",
+  "author": "HZC20030712",
+  "publishedAt": "2026-11-10T07:04:19.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Remote MCP server for small-business revenue research: 700+ products with revenue bands, growth, pricing and acquisition channels. Integration kit — SKILL.md, per-client setup, install links, troubleshooting. OAuth 2.1, no API key.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "business-intelligence",
+      "chatgpt",
+      "claude",
+      "claude-code",
+      "codex",
+      "cursor",
+      "developer-tools",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "oauth",
+      "remote-mcp",
+      "skills"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-11-10T07:30:57Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-10T08:01:39.745Z",
+  "statut": "nouveau"
+}

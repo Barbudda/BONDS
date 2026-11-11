@@ -1,0 +1,34 @@
+{
+  "id": "03445d66baa78a65dc70143ac0ad8887d61928ce",
+  "source": "npm",
+  "kind": "skill",
+  "url": "https://www.npmjs.com/package/react-isokit",
+  "title": "react-isokit",
+  "author": "GitHub Actions",
+  "publishedAt": "2026-11-07T13:24:46.306Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Interactive isometric line figures for React: rounded boxes, faces you can draw on, keys you can press, and optional synthesized sound. Plus a Claude Code skill that draws them.",
+  "raw": {
+    "version": "0.6.0",
+    "repository": "https://github.com/aadilghani1/isokit",
+    "homepage": "https://github.com/aadilghani1/isokit#readme",
+    "license": "MIT",
+    "keywords": [
+      "isometric",
+      "svg",
+      "react",
+      "illustration",
+      "interactive",
+      "figure",
+      "sound",
+      "web-audio",
+      "claude-code",
+      "skill"
+    ],
+    "downloadsWeekly": 83044,
+    "keyword": "claude-code"
+  },
+  "collecteLe": "2026-11-08T08:00:02.555Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "66c37624ea78f031615e18f08dc21c9f8a693002",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/idoo/billigast-mcp",
+  "title": "idoo/billigast-mcp",
+  "author": "idoo",
+  "publishedAt": "2026-11-08T07:14:03.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "MCP server that finds a product cheaper across Prisjakt and PriceRunner: every Swedish store's price in one list, with price history. Read-only.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "chatgpt-apps",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "price-comparison",
+      "pricerunner",
+      "prisjakt",
+      "sweden"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-11-08T07:15:13Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-08T08:00:02.555Z",
+  "statut": "nouveau"
+}

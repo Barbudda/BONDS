@@ -33,13 +33,21 @@ export const SIGNAUX = {
   37: "photo de stock de professionnels souriants", 38: "navigation cachée sur grand écran",
   // 39 : relevé par Hugo sur Terouva le 2026-10-31, « typique d'une IA ».
   39: "surtitre « Lieu · Année » au-dessus d'un titre",
+  // 40 a 45 : relus sur le reel source lui-meme le 2026-11-11, en comparant image par image.
+  // Un tiers de notre table ne venait pas de ce reel, et un tiers du reel manquait chez nous.
+  40: "informations de contact factices",
+  41: "formulaire qui demande trop",
+  42: "clic posé sur un élément que le clavier n'atteint pas",
+  43: "espacements arbitraires et incohérents",
+  44: "shadcn/ui laissé par défaut",
+  45: "mode sombre à faible contraste",
 };
 /**
  * Signaux sans détecteur déterministe : ils restent à la revue visuelle et au skill
  * `signaux-vibecodes`. Déclarés ici pour que la table reste alignée sur docs/PAS-IA.md, et pour que
  * `npm run test-audit` ne les exige pas sur les fixtures.
  */
-export const MANUELS = new Set([31, 32, 36, 37, 38]);
+export const MANUELS = new Set([31, 32, 36, 37, 38, 44, 45]);
 
 const MAX_PAR_SIGNAL = 10;
 const EXT_PROSE = new Set([".md", ".mdx", ".txt", ".html", ".htm"]);
@@ -327,6 +335,67 @@ export function verifierSignaux(r, proj, fichiers, lireTexte) {
   // demander » (Terouva, 14 mots), qui est un bon titre, et ratait « Designed with your body's
   // natural biological processes in mind. » (9 mots), qui est le mauvais exemple du reel d'origine.
   // Ce n'est pas la longueur qui trahit, c'est le flou : la lecture reste humaine.
+
+  // 40 : des coordonnees d'exemple laissees en production. C'est le defaut le plus couteux de la
+  // liste : il fait perdre un client reel. Les motifs sont ceux des generateurs de gabarits.
+  // Le numéro français d'exemple ne compte QUE s'il porte ses séparateurs. La suite nue
+  // « 0123456789 » apparaît dans les tables de caractères des polyfills, et le détecteur criait
+  // vingt-six fois sur un projet sain (R95, relevé le 2026-11-11).
+  const CONTACT_FACTICE = /\b(?:123\s+Main\s+(?:St|Street)|1234\s+Elm|(?:\+1[-\s]?)?\(?555\)?[-.\s]?\d{3}[-.\s]?\d{4}|0[-.\s]1[-.\s]?23[-.\s]?45[-.\s]?67[-.\s]?89|01[-.\s]23[-.\s]45[-.\s]67[-.\s]89|(?:contact|hello|info|email|name)@(?:example|acme|yourcompany|company|domain|test)\.(?:com|fr|org)|votre@email\.|John\s+Doe|Jane\s+Doe|Acme\s+(?:Inc|Corp|SARL))\b/i;
+  for (const [f, text] of textes) {
+    const ext = extname(f);
+    if (!EXT_COMPOSANT.has(ext) && !EXT_PROSE.has(ext) && !EXT_CODE.has(ext)) continue;
+    // Une fixture ou un jeu de données de démonstration a le droit d'en contenir. Le test porte
+    // sur le chemin RELATIF au projet audité : sur le chemin absolu, le dossier de fixtures de
+    // BONDS lui-même excluait toute la fixture et le détecteur ne se déclenchait jamais.
+    if (/(?:^|\/)(?:tests?|fixtures?|__tests__|mocks?|stories|demo|exemples?)\//i.test(rel(f))) continue;
+    const m = CONTACT_FACTICE.exec(text);
+    if (m) signaler(40, f, text.slice(0, m.index).split("\n").length, `« ${m[0]} » : coordonnée d'exemple laissée en place`);
+  }
+
+  // 41 : un formulaire de page vitrine qui demande plus de six champs fait fuir. Le seuil vient
+  // du reel ; il se discute, mais il attrape le formulaire de contact a douze champs.
+  for (const [f, text] of textes) {
+    if (!EXT_COMPOSANT.has(extname(f))) continue;
+    for (const bloc of text.matchAll(/<form\b[\s\S]{0,6000}?<\/form>/gi)) {
+      const champs = (bloc[0].match(/<(?:input|select|textarea)\b/gi) ?? [])
+        .length - (bloc[0].match(/type=["'](?:hidden|submit|button)["']/gi) ?? []).length;
+      if (champs > 6) {
+        signaler(41, f, text.slice(0, bloc.index).split("\n").length, `formulaire à ${champs} champs : chaque champ en plus coûte des envois`);
+        break;
+      }
+    }
+  }
+
+  // 42 : un gestionnaire de clic sur une div ou un span. La souris marche, le clavier non, et
+  // aucun lecteur d'ecran ne l'annonce. Un bouton ou un lien fait le meme travail correctement.
+  for (const [f, text] of textes) {
+    if (!EXT_COMPOSANT.has(extname(f))) continue;
+    for (const m of text.matchAll(/<(div|span|li)\b([^>]{0,300}?)onClick=/gi)) {
+      if (/role=|tabIndex|onKeyDown|onKeyUp|onKeyPress/i.test(m[2])) continue;
+      signaler(42, f, text.slice(0, m.index).split("\n").length, `<${m[1]}> avec onClick sans role ni tabIndex : inatteignable au clavier`);
+      break;
+    }
+  }
+
+  // 43 : des valeurs d'espacement arbitraires et toutes differentes. Une echelle existe ; quand
+  // on la contourne dix fois avec des pixels au jugé, le rythme de la page se voit partir.
+  const arbitraires = new Map();
+  for (const [f, text] of textes) {
+    if (!EXT_COMPOSANT.has(extname(f))) continue;
+    for (const m of text.matchAll(/\b[mp][trblxy]?-\[(\d{1,3})px\]/g)) {
+      const v = m[1];
+      if (!arbitraires.has(v)) arbitraires.set(v, f);
+    }
+  }
+  if (arbitraires.size >= 8) {
+    const [, premier] = [...arbitraires][0];
+    signaler(43, premier, null, `${arbitraires.size} valeurs d'espacement arbitraires différentes : l'échelle n'est plus tenue`);
+  }
+
+  // 44 et 45 n'ont pas de detecteur. « shadcn laisse par defaut » se juge a l'oeil sur une
+  // capture, et le contraste d'un mode sombre se mesure sur le rendu, pas sur la source : les
+  // jetons passent par des variables CSS que le detecteur ne resout pas (R95).
 
   // Légal (26, 27) : bloquant seulement si le site collecte des données.
   if (aMarkup) {

@@ -1,0 +1,32 @@
+{
+  "id": "ab13ea534606e2b024cf508d2245e3ef2ea78528",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/IElagin/agent-1c-kit",
+  "title": "IElagin/agent-1c-kit",
+  "author": "IElagin",
+  "publishedAt": "2026-11-09T01:34:52.000Z",
+  "stars": 0,
+  "score": 1,
+  "description": "Правила и скрипты для ИИ-агента в 1С: агент настраивает машину, проверяет код и доводит внешнюю обработку до зелёного теста YAxUnit",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "1c",
+      "1c-enterprise",
+      "agents-md",
+      "ai-agents",
+      "bsl-language-server",
+      "claude-code",
+      "codex",
+      "yaxunit"
+    ],
+    "language": "PowerShell",
+    "license": "MIT",
+    "pushed_at": "2026-11-09T07:41:27Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-09T08:00:02.847Z",
+  "statut": "nouveau"
+}

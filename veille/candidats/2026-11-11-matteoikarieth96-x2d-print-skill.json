@@ -1,0 +1,28 @@
+{
+  "id": "71f459bdd4e539e56fb71aad2616b722a5bfaa79",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Matteoikarieth96/x2d-print-skill",
+  "title": "Matteoikarieth96/x2d-print-skill",
+  "author": "Matteoikarieth96",
+  "publishedAt": "2026-11-11T09:14:24.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Claude Code skill: STL parts to a ready-to-print Bambu Studio project for the Bambu Lab X2D, colours and nozzles set, checked by a local slice, with a beginner guide",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "3d-printing",
+      "agent-skills",
+      "claude-code",
+      "claude-skills"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-11T09:16:44Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-11T09:19:37.542Z",
+  "statut": "nouveau"
+}

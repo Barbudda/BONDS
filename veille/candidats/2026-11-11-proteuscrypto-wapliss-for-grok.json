@@ -1,0 +1,37 @@
+{
+  "id": "8c488954ba7c88dd788722677b3069ec948d137b",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/proteuscrypto/wapliss-for-grok",
+  "title": "proteuscrypto/wapliss-for-grok",
+  "author": "proteuscrypto",
+  "publishedAt": "2026-11-11T01:06:22.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Official Wapliss plugin for Grok (xAI): use your own WhatsApp from Grok Build, grok.com connectors and the xAI API via the Wapliss MCP server. Read chats and groups, send messages, files and polls. By netdigitaltech.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-assistant",
+      "grok",
+      "grok-build",
+      "grok-plugin",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "netdigitaltech",
+      "oauth2",
+      "wapliss",
+      "whatsapp",
+      "whatsapp-api",
+      "xai"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-11T01:40:12Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-11T09:19:37.542Z",
+  "statut": "nouveau"
+}

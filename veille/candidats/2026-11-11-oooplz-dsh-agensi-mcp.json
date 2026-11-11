@@ -1,0 +1,31 @@
+{
+  "id": "093a02e2d2081c537e95c3712523973f5296ad09",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/oooplz/dsh-agensi-mcp",
+  "title": "oooplz/dsh-agensi-mcp",
+  "author": "oooplz",
+  "publishedAt": "2026-11-11T06:47:16.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agensi (skill marketplace) as native mcp__agensi__* tools in DeepSeek Harness: a direct Streamable HTTP MCP connection whose credential comes from an OAuth 2.1 sign-in, never a pasted token.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agensi",
+      "agent-skills",
+      "deepseek-harness",
+      "dsh",
+      "dsh-plugin",
+      "mcp",
+      "oauth"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-11-11T07:22:25Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-11T09:19:37.542Z",
+  "statut": "nouveau"
+}

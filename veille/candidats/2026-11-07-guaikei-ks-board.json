@@ -1,0 +1,42 @@
+{
+  "id": "1db216421d7c8f29587768a11f89f0c06a3b593a",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/guaikei/ks-board",
+  "title": "guaikei/ks-board",
+  "author": "guaikei",
+  "publishedAt": "2026-11-07T00:27:48.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "快手作品榜单：爆款排行 / 高赞清单 / 热门博主 / 数据对比，公开数据只读，输出结构化 JSON (Kuaishou video board: viral ranking, top-liked list, hot creators, data comparison)",
+  "raw": {
+    "topic": "claude-code-skills",
+    "topics": [
+      "agent-skills",
+      "ai-skills",
+      "board",
+      "claude-code-skills",
+      "claude-skills",
+      "codex-skills",
+      "cursor-skills",
+      "kuaishou",
+      "kwai",
+      "leaderboard",
+      "openclaw-skill",
+      "openclaw-skills",
+      "qoder-skill",
+      "ranking",
+      "trae-skill",
+      "trae-work-skill",
+      "workbuddy-skill",
+      "workbuddy-skills"
+    ],
+    "language": "JavaScript",
+    "license": null,
+    "pushed_at": "2026-11-07T00:28:20Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-07T11:52:18.297Z",
+  "statut": "nouveau"
+}

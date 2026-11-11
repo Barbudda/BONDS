@@ -1,0 +1,32 @@
+{
+  "id": "d97e86de0fa55123e957497a8434bc8d24579dc6",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/iamharvey/skill-strata",
+  "title": "iamharvey/skill-strata",
+  "author": "iamharvey",
+  "publishedAt": "2026-11-11T05:14:57.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "同一个客服场景，五层语义化编程：SKILL.md · POML · BAML/DSPy · Parlant · Rasa CALM",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "baml",
+      "customer-service",
+      "dspy",
+      "llm",
+      "parlant",
+      "poml",
+      "rasa"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-11T09:14:52Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-11T09:19:37.542Z",
+  "statut": "nouveau"
+}

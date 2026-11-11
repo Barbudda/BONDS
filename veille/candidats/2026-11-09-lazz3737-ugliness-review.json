@@ -1,0 +1,32 @@
+{
+  "id": "b88338f450d01fb943efd525aa7a821b919889ac",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/lazz3737/ugliness-review",
+  "title": "lazz3737/ugliness-review",
+  "author": "lazz3737",
+  "publishedAt": "2026-11-09T04:12:21.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "An agent skill that finds what fails, never decides what is beautiful. 审丑评审：美归人判，丑归 AI 判。",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-slop",
+      "claude-code",
+      "design-critique",
+      "design-review",
+      "quality-gate",
+      "ugliness-review",
+      "visual-review"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-09T07:50:46Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-09T08:00:02.847Z",
+  "statut": "nouveau"
+}

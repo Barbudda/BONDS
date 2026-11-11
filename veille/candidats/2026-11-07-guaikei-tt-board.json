@@ -1,0 +1,42 @@
+{
+  "id": "f9fa632af7f9e0ec8f3c10616613601addc51070",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/guaikei/tt-board",
+  "title": "guaikei/tt-board",
+  "author": "guaikei",
+  "publishedAt": "2026-11-07T00:27:56.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "TikTok作品榜单：爆款排行 / 高赞清单 / 热门博主，公开数据只读，输出结构化 JSON (TikTok video board: viral ranking, top-liked list, hot creators)",
+  "raw": {
+    "topic": "claude-code-skills",
+    "topics": [
+      "agent-skills",
+      "ai-skills",
+      "board",
+      "claude-code-skills",
+      "claude-skills",
+      "codex-skills",
+      "cursor-skills",
+      "leaderboard",
+      "openclaw-skill",
+      "openclaw-skills",
+      "qoder-skill",
+      "ranking",
+      "tiktok",
+      "trae-skill",
+      "trae-work-skill",
+      "video",
+      "workbuddy-skill",
+      "workbuddy-skills"
+    ],
+    "language": "JavaScript",
+    "license": null,
+    "pushed_at": "2026-11-07T00:28:24Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-07T11:52:18.297Z",
+  "statut": "nouveau"
+}

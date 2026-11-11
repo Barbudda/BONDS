@@ -1,0 +1,32 @@
+{
+  "id": "e79a681e35a6cf1e8af7edcddbcf8234d36a3397",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/jeff-fichtner/mail-mcp-server",
+  "title": "jeff-fichtner/mail-mcp-server",
+  "author": "jeff-fichtner",
+  "publishedAt": "2026-11-09T00:08:52.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Zero-dependency MCP server for Gmail. Every change to mail is a dry-run plan you approve first.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "claude",
+      "claude-code",
+      "gmail",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "typescript"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-11-09T06:56:16Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-09T08:00:02.847Z",
+  "statut": "nouveau"
+}

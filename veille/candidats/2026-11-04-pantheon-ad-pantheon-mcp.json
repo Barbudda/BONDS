@@ -1,0 +1,26 @@
+{
+  "id": "e5eb3223c4a5e8d7769cf28e215d8bb135fdedd4",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://pantheon.ad/",
+  "title": "Pantheon (ad.pantheon/mcp)",
+  "author": "ad.pantheon",
+  "publishedAt": "2026-11-03T12:12:01.650Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Meta ads library, competitor ads, brand voice, avatars and offer briefs from your Pantheon account.",
+  "raw": {
+    "name": "ad.pantheon/mcp",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://pantheon.ad",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-11-03T12:12:01.650543Z"
+  },
+  "collecteLe": "2026-11-04T08:00:02.039Z",
+  "statut": "nouveau"
+}

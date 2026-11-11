@@ -1,0 +1,32 @@
+{
+  "id": "bb4af581f8c49e73e87c4d21223f4f1170962df8",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/jasveerai88/done-claim-auditor",
+  "title": "jasveerai88/done-claim-auditor",
+  "author": "jasveerai88",
+  "publishedAt": "2026-11-04T06:05:20.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Audit an AI agent session transcript: does the agent's own tool-call record back up its \"done\" claims? Flags unevidenced and contradicted claims with line numbers. Local only, pure Python.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "ai-agents",
+      "auditing",
+      "claude-code",
+      "cli",
+      "developer-tools",
+      "python",
+      "transcripts",
+      "verification"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-04T07:02:38Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-04T08:00:02.039Z",
+  "statut": "nouveau"
+}

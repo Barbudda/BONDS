@@ -1,0 +1,35 @@
+{
+  "id": "49712f3e8244dc4ec4b7e915f7eae58da7fcb018",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/wangliang01/resume-forge-skill",
+  "title": "wangliang01/resume-forge-skill",
+  "author": "wangliang01",
+  "publishedAt": "2026-11-05T06:14:29.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "中文简历 agent skill：审计 → 重写 → A4 模板 → 导出 PDF → 验版。安装：npx skills add wangliang01/resume-forge-skill",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "a4",
+      "agent",
+      "agent-skills",
+      "chinese",
+      "claude-code",
+      "codex",
+      "css",
+      "html",
+      "pdf",
+      "resume",
+      "resume-template"
+    ],
+    "language": "HTML",
+    "license": "MIT",
+    "pushed_at": "2026-11-05T07:33:23Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-05T08:00:02.668Z",
+  "statut": "nouveau"
+}

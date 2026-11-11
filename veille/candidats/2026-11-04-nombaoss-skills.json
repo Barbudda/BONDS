@@ -1,0 +1,33 @@
+{
+  "id": "63d3f0b67257b5f7e7a58489a782c721ecc4ae9f",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/NombaOSS/skills",
+  "title": "NombaOSS/skills",
+  "author": "NombaOSS",
+  "publishedAt": "2026-11-04T00:56:04.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent skills for integrating the Nomba payments API safely: checkout, payouts, webhooks",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "claude-code-plugin",
+      "codex",
+      "cursor",
+      "nigeria",
+      "nomba",
+      "payments",
+      "skills-md"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-11-04T07:16:09Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-04T08:00:02.039Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "ac5deeae3379c25381d1c90893dd240887d91c82",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/altovate-GmbH/humor-de",
+  "title": "altovate-GmbH/humor-de",
+  "author": "altovate-GmbH",
+  "publishedAt": "2026-11-04T06:46:32.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Deutscher Humor, Ironie & Sarkasmus als Claude-Skill – Deadpan, Late-Night, IT-Galgenhumor, schwarz, Flachwitze. Steuerbar per /ernst /trocken /schmidt /it /schwarz /flach.",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "claude-code",
+      "claude-plugin",
+      "claude-skill",
+      "deutsch",
+      "german",
+      "humor"
+    ],
+    "language": "Shell",
+    "license": "MIT",
+    "pushed_at": "2026-11-04T06:46:41Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-04T08:00:02.039Z",
+  "statut": "nouveau"
+}

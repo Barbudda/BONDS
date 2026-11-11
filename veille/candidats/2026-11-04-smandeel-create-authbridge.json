@@ -1,0 +1,30 @@
+{
+  "id": "f6f7bfa00cac3cf3408fad633f2bca819df8e5d9",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/smandeel-create/authbridge",
+  "title": "smandeel-create/authbridge",
+  "author": "smandeel-create",
+  "publishedAt": "2026-11-04T07:56:00.000Z",
+  "stars": 0,
+  "score": 1,
+  "description": "Let Claude log in to websites for you without ever seeing your passwords: per-login Face ID approval on your iPhone, split-key storage, Chrome extension + MCP.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "claude",
+      "claude-code",
+      "ios",
+      "mcp",
+      "passwords",
+      "secure-enclave"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-11-04T07:56:07Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-04T08:00:02.039Z",
+  "statut": "nouveau"
+}

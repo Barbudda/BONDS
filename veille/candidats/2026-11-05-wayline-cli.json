@@ -1,0 +1,31 @@
+{
+  "id": "9cf49306ec8187211e1496b2f099ef40b41b9938",
+  "source": "npm",
+  "kind": "skill",
+  "url": "https://www.npmjs.com/package/wayline-cli",
+  "title": "wayline-cli",
+  "author": "81vm3",
+  "publishedAt": "2026-11-04T14:57:05.122Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Wayline Agent CLI and skills for Hub Users",
+  "raw": {
+    "version": "0.1.4",
+    "repository": "https://github.com/singlebase-us/wayline-skill",
+    "homepage": "https://github.com/singlebase-us/wayline-skill#readme",
+    "license": "MIT",
+    "keywords": [
+      "wayline",
+      "agent-cli",
+      "task-graph",
+      "delivery-request",
+      "estimation",
+      "approval",
+      "claude-skill"
+    ],
+    "downloadsWeekly": 439,
+    "keyword": "claude-skill"
+  },
+  "collecteLe": "2026-11-05T08:00:02.668Z",
+  "statut": "nouveau"
+}

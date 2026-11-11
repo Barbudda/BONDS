@@ -1,0 +1,32 @@
+{
+  "id": "ad97d3082929a40d569cb8a78a82628a6b4af7a0",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/External-Software/recount-mcp",
+  "title": "External-Software/recount-mcp",
+  "author": "External-Software",
+  "publishedAt": "2026-11-11T03:23:20.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "MCP server for Recount AI Notetaker: your meetings, transcripts, notes and tasks in Claude, Cursor, Codex and other AI apps, all on your own computer.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "claude",
+      "local-first",
+      "mcp",
+      "mcp-server",
+      "meeting-notes",
+      "model-context-protocol",
+      "notetaker",
+      "transcription"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-11-11T03:27:04Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-11T09:19:37.542Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "0012513a0ceb5fd61c10674f67f6071261990110",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/ChuLiYu/google-tasks-mcp",
+  "title": "ChuLiYu/google-tasks-mcp",
+  "author": "ChuLiYu",
+  "publishedAt": "2026-11-05T07:35:31.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Let Claude manage your Google Tasks. Self-hosted MCP server with guided setup, safe writes, and no project-operated backend.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "claude",
+      "claude-desktop",
+      "google-tasks",
+      "mcp",
+      "mcp-server",
+      "self-hosted",
+      "typescript"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-11-05T07:37:37Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-05T08:00:02.668Z",
+  "statut": "nouveau"
+}

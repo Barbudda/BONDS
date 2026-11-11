@@ -1,0 +1,42 @@
+{
+  "id": "6cc1582b237e24e94dd466a61b2855d7d372d420",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/guaikei/ks-faq",
+  "title": "guaikei/ks-faq",
+  "author": "guaikei",
+  "publishedAt": "2026-11-10T03:13:38.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "快手评论问答库：视频提问 / FAQ整理 / 客服话术 / 知识库沉淀，公开评论数据只读，把评论区加工成可复用的 FAQ 问答对 (Kuaishou comment FAQ: frequent questions, FAQ pairs, support scripts, knowledge base)",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-skills",
+      "claude-code-skills",
+      "claude-skills",
+      "codex-skills",
+      "comments",
+      "cursor-skills",
+      "faq",
+      "kuaishou",
+      "kwai",
+      "openclaw-skill",
+      "openclaw-skills",
+      "qa",
+      "qoder-skill",
+      "trae-skill",
+      "trae-work-skill",
+      "workbuddy-skill",
+      "workbuddy-skills"
+    ],
+    "language": "JavaScript",
+    "license": null,
+    "pushed_at": "2026-11-10T03:14:17Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-10T08:01:39.745Z",
+  "statut": "nouveau"
+}

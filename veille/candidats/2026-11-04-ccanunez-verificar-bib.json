@@ -1,0 +1,30 @@
+{
+  "id": "1f3b0647b0fc2e1c0a6e4dcfe7ec63fd40ed2fe9",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/ccanunez/verificar-bib",
+  "title": "ccanunez/verificar-bib",
+  "author": "ccanunez",
+  "publishedAt": "2026-11-04T02:04:15.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Claude Code skill: verify a bibliography, flag fake citations and get read/download links (OpenAlex, Crossref, arXiv)",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "bibliography",
+      "bibtex",
+      "citations",
+      "claude-code",
+      "claude-skills",
+      "scientific-papers"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-04T04:19:11Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-04T08:00:02.039Z",
+  "statut": "nouveau"
+}

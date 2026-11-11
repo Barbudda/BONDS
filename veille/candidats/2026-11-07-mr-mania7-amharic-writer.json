@@ -1,0 +1,32 @@
+{
+  "id": "0ed1c2638fe777abf2a97f14b2a5003be5bd9abf",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Mr-MaNia7/amharic-writer",
+  "title": "Mr-MaNia7/amharic-writer",
+  "author": "Mr-MaNia7",
+  "publishedAt": "2026-11-07T05:37:38.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Agent skill for natural, suitably polite Amharic (አማርኛ): writing, translation, app strings, proofreading and Ethiopian-calendar dates.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "amharic",
+      "claude-code",
+      "claude-skills",
+      "ethiopia",
+      "ethiopian-calendar",
+      "localization",
+      "translation"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-07T05:38:48Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-07T11:52:18.297Z",
+  "statut": "nouveau"
+}

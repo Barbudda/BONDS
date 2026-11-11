@@ -1,0 +1,33 @@
+{
+  "id": "6844423d9aaae8d420886dda23d8f9ee8b658be7",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/faxforagents/google-connected-app",
+  "title": "faxforagents/google-connected-app",
+  "author": "faxforagents",
+  "publishedAt": "2026-11-04T03:17:03.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Google Connected Apps package for Fax for Agents: the listing, review cases and domain check for the Gemini app. Fax for Agents is a fax API, a hosted MCP server and SDKs built so AI agents can send and receive faxes. It is made by JSB Holdings LLC.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "agent-tools",
+      "ai-agents",
+      "connected-apps",
+      "fax",
+      "fax-api",
+      "gemini",
+      "google-gemini",
+      "mcp",
+      "mcp-server"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-04T03:17:07Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-04T08:00:02.039Z",
+  "statut": "nouveau"
+}

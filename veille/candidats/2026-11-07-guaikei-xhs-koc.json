@@ -1,0 +1,43 @@
+{
+  "id": "d9ad871261dfb19dade4d413776984339a6d43e4",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/guaikei/xhs-koc",
+  "title": "guaikei/xhs-koc",
+  "author": "guaikei",
+  "publishedAt": "2026-11-06T08:19:08.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "小红薯达人筛选：博主查找 / 粉丝画像 / 笔记数据 / 互动率，公开数据只读，输出结构化 JSON (XHS KOC finder: creator lookup, audience profile, note data, engagement rate)",
+  "raw": {
+    "topic": "claude-code-skills",
+    "topics": [
+      "agent-skills",
+      "ai-skills",
+      "claude-code-skills",
+      "claude-skills",
+      "codex-skills",
+      "cursor-skills",
+      "influencer",
+      "koc",
+      "kol",
+      "openclaw-skill",
+      "openclaw-skills",
+      "qoder-skill",
+      "rednote",
+      "trae-skill",
+      "trae-work-skill",
+      "workbuddy-skill",
+      "workbuddy-skills",
+      "xhs",
+      "xiaohongshu"
+    ],
+    "language": "JavaScript",
+    "license": null,
+    "pushed_at": "2026-11-06T08:19:45Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-07T11:52:18.297Z",
+  "statut": "nouveau"
+}

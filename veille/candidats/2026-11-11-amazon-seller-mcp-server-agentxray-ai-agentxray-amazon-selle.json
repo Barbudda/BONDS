@@ -1,0 +1,26 @@
+{
+  "id": "08a860855a0b4745080a21168ccdf62f63a7b7ed",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://agentxray.ai/amazon-mcp",
+  "title": "Amazon Seller MCP Server — AgentXray (ai.agentxray/amazon-seller-mcp)",
+  "author": "ai.agentxray",
+  "publishedAt": "2026-11-11T08:23:39.011Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Amazon Seller Central and Ads inside Claude, ChatGPT or Grok. Fees from your own settlements.",
+  "raw": {
+    "name": "ai.agentxray/amazon-seller-mcp",
+    "version": "1.0.1",
+    "repository": null,
+    "websiteUrl": "https://agentxray.ai/amazon-mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-11-11T08:23:39.011223Z"
+  },
+  "collecteLe": "2026-11-11T09:19:37.542Z",
+  "statut": "nouveau"
+}

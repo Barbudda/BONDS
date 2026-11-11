@@ -1,0 +1,42 @@
+{
+  "id": "2f5f4f9216ac11903b8fc06fecdbbe8d83ef2d67",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/guaikei/tt-harvest",
+  "title": "guaikei/tt-harvest",
+  "author": "guaikei",
+  "publishedAt": "2026-11-09T01:41:26.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "TikTok数据采集：评论抓取 / 主页作品 / 搜视频 / 批量导出，公开数据只读，输出原始结构化 JSON (TikTok data harvest: comments, profile posts, search, export)",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-skills",
+      "claude-code-skills",
+      "claude-skills",
+      "codex-skills",
+      "cursor-skills",
+      "data-collection",
+      "harvest",
+      "openclaw-skill",
+      "openclaw-skills",
+      "qoder-skill",
+      "scraper",
+      "tiktok",
+      "trae-skill",
+      "trae-work-skill",
+      "video",
+      "workbuddy-skill",
+      "workbuddy-skills"
+    ],
+    "language": "JavaScript",
+    "license": null,
+    "pushed_at": "2026-11-09T01:42:03Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-09T08:00:02.847Z",
+  "statut": "nouveau"
+}

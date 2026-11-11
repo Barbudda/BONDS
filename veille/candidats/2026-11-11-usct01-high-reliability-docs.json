@@ -1,0 +1,30 @@
+{
+  "id": "539f38a9cd207a56bfb78c8ea95fd3bbafccb7a3",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/usct01/high-reliability-docs",
+  "title": "usct01/high-reliability-docs",
+  "author": "usct01",
+  "publishedAt": "2026-11-11T03:49:04.000Z",
+  "stars": 1,
+  "score": 4,
+  "description": "Modular Agent Skills for zero-ambiguity SOPs, BLUF memos, incident plans, and verifiable specs",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skill",
+      "agent-skills",
+      "claude-code",
+      "claude-code-skill",
+      "claude-skill",
+      "claude-skills"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-11T03:49:47Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-11T09:19:37.542Z",
+  "statut": "nouveau"
+}

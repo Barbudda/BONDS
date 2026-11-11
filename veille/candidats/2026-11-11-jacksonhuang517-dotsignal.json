@@ -1,0 +1,33 @@
+{
+  "id": "57e54b57b6797a47ccd1969873ef7bf134f086fa",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/JacksonHuang517/dotsignal",
+  "title": "JacksonHuang517/dotsignal",
+  "author": "JacksonHuang517",
+  "publishedAt": "2026-11-11T07:06:48.000Z",
+  "stars": 0,
+  "score": 1,
+  "description": "DotSignal for ChatGPT — Cloud events from Feishu messages, tasks, calendars and NetEase email headers, so ChatGPT Dot can remind you to reply, decide and follow up.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "automation",
+      "chatgpt",
+      "feishu",
+      "imap",
+      "mcp",
+      "mcp-server",
+      "netease",
+      "oauth2",
+      "self-hosted"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-11T07:30:18Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-11T09:19:37.542Z",
+  "statut": "nouveau"
+}

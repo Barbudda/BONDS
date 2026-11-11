@@ -1,0 +1,21 @@
+{
+  "id": "d4938088ff850b5d5ec78a1e3e8342ad670f4d7b",
+  "source": "hn",
+  "kind": "inconnu",
+  "url": "https://github.com/Rucadi/FELF",
+  "title": "Show HN: FELF – AppImage-like single binaries without FUSE, root, or a runtime",
+  "author": "Rucadi",
+  "publishedAt": "2026-11-08T17:26:45.000Z",
+  "stars": 4,
+  "score": -2,
+  "description": "Hello HN! I've always had a bad time redistributing programs that use shared libraries, AppImage in my opinion does too much, and a container is an overkill - not always integrates smoothly. I've moved to nix since long ago, but redistributing between nix and other distros or vice versa it's still a",
+  "raw": {
+    "objectID": "50415219",
+    "hnUrl": "https://news.ycombinator.com/item?id=50415219",
+    "points": 4,
+    "num_comments": 2,
+    "query": "claude skill"
+  },
+  "collecteLe": "2026-11-09T08:00:02.847Z",
+  "statut": "nouveau"
+}

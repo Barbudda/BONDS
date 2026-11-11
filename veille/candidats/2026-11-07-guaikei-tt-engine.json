@@ -1,0 +1,42 @@
+{
+  "id": "ca631902d8cc2aa822511ce2db39ebafb221ebb3",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/guaikei/tt-engine",
+  "title": "guaikei/tt-engine",
+  "author": "guaikei",
+  "publishedAt": "2026-11-06T03:08:13.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "TikTok视频分析：选题拆解 / 竞品对标 / 评论洞察，公开视频数据只读，输出结构化 JSON (TikTok video analytics: topic mining, competitor benchmarking, comment insights)",
+  "raw": {
+    "topic": "claude-code-skills",
+    "topics": [
+      "agent-skills",
+      "ai-skills",
+      "analytics",
+      "claude-code-skills",
+      "claude-skills",
+      "codex-skills",
+      "comments",
+      "cursor-skills",
+      "openclaw-skill",
+      "openclaw-skills",
+      "qoder-skill",
+      "search",
+      "tiktok",
+      "trae-skill",
+      "trae-work-skill",
+      "video",
+      "workbuddy-skill",
+      "workbuddy-skills"
+    ],
+    "language": "JavaScript",
+    "license": null,
+    "pushed_at": "2026-11-06T03:08:39Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-07T11:52:18.297Z",
+  "statut": "nouveau"
+}

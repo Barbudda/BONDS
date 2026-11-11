@@ -1,0 +1,42 @@
+{
+  "id": "ab7abaf4e34e18f9b6f3018b20b53206cdbb25bd",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/guaikei/tt-brief",
+  "title": "guaikei/tt-brief",
+  "author": "guaikei",
+  "publishedAt": "2026-11-07T08:24:04.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "TikTok数据日报：每日汇总 / 作品表现 / 互动趋势 / 周报成稿，公开数据只读，输出结构化 JSON (TikTok daily brief: daily digest, post performance, engagement trend, weekly report)",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-skills",
+      "brief",
+      "claude-code-skills",
+      "claude-skills",
+      "codex-skills",
+      "cursor-skills",
+      "daily-report",
+      "openclaw-skill",
+      "openclaw-skills",
+      "qoder-skill",
+      "tiktok",
+      "trae-skill",
+      "trae-work-skill",
+      "video",
+      "weekly-report",
+      "workbuddy-skill",
+      "workbuddy-skills"
+    ],
+    "language": "JavaScript",
+    "license": null,
+    "pushed_at": "2026-11-07T08:25:19Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-07T11:52:18.297Z",
+  "statut": "nouveau"
+}

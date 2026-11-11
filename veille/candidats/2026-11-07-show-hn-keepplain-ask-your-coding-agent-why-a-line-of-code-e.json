@@ -1,0 +1,21 @@
+{
+  "id": "323976a2bde9178472dabfc9c1eaa12c41f60420",
+  "source": "hn",
+  "kind": "inconnu",
+  "url": "https://keepplain.com/",
+  "title": "Show HN: KeepPlain – ask your coding agent why a line of code exists",
+  "author": "kagen",
+  "publishedAt": "2026-11-06T13:22:34.000Z",
+  "stars": 2,
+  "score": 3,
+  "description": "My code is written by agents now. Git blame shows me the commit and my own name, but the reason for the code is in a session I closed weeks ago. KeepPlain saves your agent sessions. It uses git blame to find the session that corresponds to a file, line, or commit. Then it shows the original request",
+  "raw": {
+    "objectID": "50391995",
+    "hnUrl": "https://news.ycombinator.com/item?id=50391995",
+    "points": 2,
+    "num_comments": 2,
+    "query": "claude code"
+  },
+  "collecteLe": "2026-11-07T11:52:18.297Z",
+  "statut": "nouveau"
+}

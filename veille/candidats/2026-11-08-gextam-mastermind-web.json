@@ -1,0 +1,33 @@
+{
+  "id": "9e58b7c4b0b0ceb12a6cdbfe8e31f7493f418a3b",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/gextam/mastermind-web",
+  "title": "gextam/mastermind-web",
+  "author": "gextam",
+  "publishedAt": "2026-11-08T06:09:40.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Mastermind in the browser plus a game server with REST API and MCP server so Claude can play remotely",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "claude",
+      "game",
+      "html5-canvas",
+      "mastermind",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "nodejs",
+      "rest-api"
+    ],
+    "language": "JavaScript",
+    "license": null,
+    "pushed_at": "2026-11-08T06:10:12Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-08T08:00:02.555Z",
+  "statut": "nouveau"
+}

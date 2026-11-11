@@ -1,0 +1,27 @@
+{
+  "id": "019672d2d88954d4cf82e0c28aacb70d8827d3ed",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Ablation-Lab/claude-lore",
+  "title": "Ablation-Lab/claude-lore",
+  "author": "Ablation-Lab",
+  "publishedAt": "2026-11-05T00:32:02.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Makes Claude answer questions about Claude, Claude Code and the Claude apps from Anthropic's official docs and release notes, with citations, instead of from memory. Unofficial community project.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "claude-skills"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-11-05T04:31:14Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-05T08:00:02.668Z",
+  "statut": "nouveau"
+}

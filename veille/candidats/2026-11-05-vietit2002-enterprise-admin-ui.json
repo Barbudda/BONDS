@@ -1,0 +1,33 @@
+{
+  "id": "39aabd338c1338f4cfb1bcd91bd6641e65c60624",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/vietIT2002/enterprise-admin-ui",
+  "title": "vietIT2002/enterprise-admin-ui",
+  "author": "vietIT2002",
+  "publishedAt": "2026-11-05T02:51:59.000Z",
+  "stars": 3,
+  "score": 2,
+  "description": "Agent Skill that makes AI coding agents (Claude Code, Codex, Cursor, Copilot) build enterprise-grade management screens: ERP, CRM, HRM and admin tables, forms, filters, bulk actions, permissions and audit.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "admin-dashboard",
+      "agent-skills",
+      "claude-code",
+      "codex",
+      "crm",
+      "cursor",
+      "erp",
+      "shadcn-ui",
+      "tailwindcss"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-11-05T07:35:34Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-05T08:00:02.668Z",
+  "statut": "nouveau"
+}

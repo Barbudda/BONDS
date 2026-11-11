@@ -1,0 +1,43 @@
+{
+  "id": "3e3d648fae31f775f1d1bbb859ccd0116d889ac4",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/guaikei/dy-matrix",
+  "title": "guaikei/dy-matrix",
+  "author": "guaikei",
+  "publishedAt": "2026-11-07T10:37:15.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "抖音账号矩阵：多账号巡检 / 批量数据 / 横向对比 / 统一看板，公开数据只读，输出结构化 JSON (Douyin account matrix: multi-account audit, batch data, cross-account comparison, unified dashboard)",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-skills",
+      "analytics",
+      "batch",
+      "claude-code-skills",
+      "claude-skills",
+      "codex-skills",
+      "cursor-skills",
+      "douyin",
+      "matrix",
+      "multi-account",
+      "openclaw-skill",
+      "openclaw-skills",
+      "qoder-skill",
+      "trae-skill",
+      "trae-work-skill",
+      "video",
+      "workbuddy-skill",
+      "workbuddy-skills"
+    ],
+    "language": "JavaScript",
+    "license": null,
+    "pushed_at": "2026-11-07T10:38:01Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-07T11:52:18.297Z",
+  "statut": "nouveau"
+}

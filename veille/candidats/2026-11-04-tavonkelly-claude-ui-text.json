@@ -1,0 +1,30 @@
+{
+  "id": "f52699c457ef65a7b36d85436134be623f81df5c",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/tavonkelly/claude-ui-text",
+  "title": "tavonkelly/claude-ui-text",
+  "author": "tavonkelly",
+  "publishedAt": "2026-11-04T06:18:15.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "UI text standard and checker that stops coding agents from writing prose on screens. For Claude Code, Codex and opencode.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "codex",
+      "microcopy",
+      "opencode",
+      "ux-writing"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-04T06:19:00Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-04T08:00:02.039Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "2b581a2d87440bb0e6ddc7376d973aba7b613561",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/NickAwrist/agentsync",
+  "title": "NickAwrist/agentsync",
+  "author": "NickAwrist",
+  "publishedAt": "2026-11-10T05:08:42.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Keep your AI agent instructions and skills in sync across machines",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "codex",
+      "dotfiles",
+      "gemini-cli",
+      "golang",
+      "sync"
+    ],
+    "language": "Go",
+    "license": "0BSD",
+    "pushed_at": "2026-11-10T06:53:41Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-10T08:01:39.745Z",
+  "statut": "nouveau"
+}

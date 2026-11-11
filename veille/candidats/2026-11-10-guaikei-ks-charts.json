@@ -1,0 +1,42 @@
+{
+  "id": "13e990c23fb9bd24d1125aee72edce65acdd286b",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/guaikei/ks-charts",
+  "title": "guaikei/ks-charts",
+  "author": "guaikei",
+  "publishedAt": "2026-11-10T05:59:19.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "快手可视化报表：视频图表 / 互动趋势图 / 评论分布图 / 图表化交付，公开数据只读，把抓取结果整理成可对接 Excel 与 BI 的图表化报表 (Kuaishou data charts: trend charts, comment distribution, visual reports)",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-skills",
+      "charts",
+      "claude-code-skills",
+      "claude-skills",
+      "codex-skills",
+      "cursor-skills",
+      "kuaishou",
+      "kwai",
+      "openclaw-skill",
+      "openclaw-skills",
+      "qoder-skill",
+      "reports",
+      "trae-skill",
+      "trae-work-skill",
+      "visualization",
+      "workbuddy-skill",
+      "workbuddy-skills"
+    ],
+    "language": "JavaScript",
+    "license": null,
+    "pushed_at": "2026-11-10T05:59:58Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-10T08:01:39.745Z",
+  "statut": "nouveau"
+}

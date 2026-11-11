@@ -1,0 +1,30 @@
+{
+  "id": "361e01f4c7a204fb010575b31849ab066258b3cb",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/asrafilll/ui-stress-test",
+  "title": "asrafilll/ui-stress-test",
+  "author": "asrafilll",
+  "publishedAt": "2026-11-09T07:44:35.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent skill: top-down UI/UX stress test with flow changes, Fix and Improve findings, Nielsen and WCAG 2.2 AA",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "accessibility",
+      "agent-skills",
+      "claude-code",
+      "claude-code-plugin",
+      "ux-audit",
+      "wcag"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-11-09T07:44:43Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-09T08:00:02.847Z",
+  "statut": "nouveau"
+}

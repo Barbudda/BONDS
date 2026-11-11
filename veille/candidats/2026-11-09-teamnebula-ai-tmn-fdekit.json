@@ -1,0 +1,30 @@
+{
+  "id": "8e9d6357dd01718817102a04123cc292b4e84596",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/teamnebula-ai/tmn-fdekit",
+  "title": "teamnebula-ai/tmn-fdekit",
+  "author": "teamnebula-ai",
+  "publishedAt": "2026-11-09T05:22:11.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Team Nebula's forward-deployed engineering kit: staff-level skills, guard hooks and zero-token tracing for coding agents",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "claude-code",
+      "claude-code-plugin",
+      "code-review",
+      "developer-tools"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-09T05:22:16Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-09T08:00:02.847Z",
+  "statut": "nouveau"
+}

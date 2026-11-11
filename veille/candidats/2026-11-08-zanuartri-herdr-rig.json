@@ -1,0 +1,31 @@
+{
+  "id": "2efea6ce0b67cc25d0637cffdb6b096784004b3a",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/zanuartri/herdr-rig",
+  "title": "zanuartri/herdr-rig",
+  "author": "zanuartri",
+  "publishedAt": "2026-11-08T02:49:34.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "One manager agent drives worker and reviewer coding agents (Claude Code, Codex, opencode, pi, omp, Command Code) in herdr.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "ai-agents",
+      "claude-code",
+      "codex",
+      "coding-agents",
+      "herdr",
+      "opencode",
+      "orchestration"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-11-08T07:16:51Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-08T08:00:02.555Z",
+  "statut": "nouveau"
+}

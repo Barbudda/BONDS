@@ -1,0 +1,37 @@
+{
+  "id": "a6256fd98f7caf0f4a8190ff75fcad2cb40cd805",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/FamousMonsterr/zai-web-search-mcp",
+  "title": "FamousMonsterr/zai-web-search-mcp",
+  "author": "FamousMonsterr",
+  "publishedAt": "2026-11-09T05:06:59.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Z.ai (GLM Coding Plan) plugin for DeepSeek Harness (dsh): web_search via the web_search_prime MCP server, mcp__zai__web_search_prime tool, and a live quota chip. International api.z.ai endpoint — for users outside mainland China.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "cordis",
+      "deepseek",
+      "deepseek-harness",
+      "electron",
+      "glm",
+      "glm-coding-plan",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "plugin",
+      "quota-monitor",
+      "web-search",
+      "zai"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-11-09T06:47:14Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-09T08:00:02.847Z",
+  "statut": "nouveau"
+}

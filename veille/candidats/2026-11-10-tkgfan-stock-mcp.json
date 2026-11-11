@@ -1,0 +1,33 @@
+{
+  "id": "142847dbe48764fbeceb75f1983c6ce8d100498c",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/tkgfan/stock-mcp",
+  "title": "tkgfan/stock-mcp",
+  "author": "tkgfan",
+  "publishedAt": "2026-11-10T03:48:37.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "股票MCP / Stock MCP：A股、港股、美股及指数数据，历史覆盖1990年至今，含A股60分钟K线。支持股票查询、SQL选股、财务分析、Python量化回测、研究报告与邮件发送。Remote MCP server for stock market data, financial analysis and backtesting.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "a-shares",
+      "backtesting-engine",
+      "financial-data-analysis",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol-servers",
+      "python",
+      "stock-market",
+      "stock-mcp"
+    ],
+    "language": null,
+    "license": null,
+    "pushed_at": "2026-11-10T04:07:17Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-10T08:01:39.745Z",
+  "statut": "nouveau"
+}

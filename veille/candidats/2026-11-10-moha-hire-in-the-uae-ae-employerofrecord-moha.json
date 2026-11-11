@@ -1,0 +1,26 @@
+{
+  "id": "fedb3ee2c3849b49800903b8c33818093b93c66c",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://registry.modelcontextprotocol.io/v0/servers/ae.employerofrecord%2Fmoha",
+  "title": "Moha: hire in the UAE (ae.employerofrecord/moha)",
+  "author": "ae.employerofrecord",
+  "publishedAt": "2026-11-10T01:38:50.217Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Hire in the UAE without a local company: guide, quotes and accounts via an Employer of Record.",
+  "raw": {
+    "name": "ae.employerofrecord/moha",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": null,
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-11-10T01:38:50.217032Z"
+  },
+  "collecteLe": "2026-11-10T08:01:39.745Z",
+  "statut": "nouveau"
+}

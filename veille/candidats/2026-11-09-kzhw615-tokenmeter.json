@@ -1,0 +1,32 @@
+{
+  "id": "c01d570c68c4c09f131edcfaf6be7603c5244127",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/kzhw615/TokenMeter",
+  "title": "kzhw615/TokenMeter",
+  "author": "kzhw615",
+  "publishedAt": "2026-11-09T05:24:54.000Z",
+  "stars": 1,
+  "score": 1,
+  "description": "macOS 菜单栏 token 用量与费用统计器：聚合 Claude Code / Codex / DSH / WorkBuddy / OpenCode / Hermes / ZCode 等 harness 的本地日志，按工具/模型/每日展示，官方 API 定价估算费用。纯本地运行。",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "claude-code",
+      "codex",
+      "deepseek",
+      "llm-cost",
+      "macos",
+      "menu-bar",
+      "swiftui",
+      "token-usage"
+    ],
+    "language": "Swift",
+    "license": "MIT",
+    "pushed_at": "2026-11-09T07:48:29Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-09T08:00:02.847Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "910f88f14eeb6db33c5fa90c5c8f15e6cee5cdb0",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/guaikei/dy-daily",
+  "title": "guaikei/dy-daily",
+  "author": "guaikei",
+  "publishedAt": "2026-11-10T07:52:14.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "抖音每日热点搜索：高赞排序 / 时间筛选 / 行业热点 / 每日速览，公开数据只读，用关键词搜索的最多点赞排序配合近1日与近7日筛选取任意行业当日热点 (Douyin daily hot search: top-liked sort, 1/7-day filter, any vertical)",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-skills",
+      "claude-code-skills",
+      "claude-skills",
+      "codex-skills",
+      "cursor-skills",
+      "daily",
+      "douyin",
+      "hot",
+      "openclaw-skill",
+      "openclaw-skills",
+      "qoder-skill",
+      "search",
+      "trae-skill",
+      "trae-work-skill",
+      "trending",
+      "video",
+      "workbuddy-skill",
+      "workbuddy-skills"
+    ],
+    "language": "JavaScript",
+    "license": null,
+    "pushed_at": "2026-11-10T07:53:22Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-10T08:01:39.745Z",
+  "statut": "nouveau"
+}

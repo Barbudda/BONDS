@@ -1,0 +1,31 @@
+{
+  "id": "f6410b1c7e16a1a677c29f612f5a07c98c0cbd6e",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/benbird316/maybe-im-smart",
+  "title": "benbird316/maybe-im-smart",
+  "author": "benbird316",
+  "publishedAt": "2026-11-04T06:12:16.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "A skill that can't promise to make your agent smarter, but can at least stop it from being dumb in the same spot twice. It plugs exactly three leaks: answering the wrong question, getting the verdict wrong, and finishing only to find that the idea you started from was wrong at the root.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "claude-code",
+      "claude-skills",
+      "llm",
+      "problem-solving",
+      "prompt-engineering"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-04T06:24:36Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-04T08:00:02.039Z",
+  "statut": "nouveau"
+}

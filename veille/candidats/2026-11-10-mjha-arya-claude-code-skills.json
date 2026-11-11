@@ -1,0 +1,30 @@
+{
+  "id": "53b9d535a5edfa5fcda1f4d7486dd79328e2bb76",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/mjha-arya/claude-code-skills",
+  "title": "mjha-arya/claude-code-skills",
+  "author": "mjha-arya",
+  "publishedAt": "2026-11-10T01:38:35.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Claude Code skills + subagents: /dyuaq (understand before building), /tight (80-word answers), /forge-agent (brief→build→prove), and a capability-delta security reviewer.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "ai-agents",
+      "ai-security",
+      "claude-code",
+      "claude-skills",
+      "prompt-engineering",
+      "subagents"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-11-10T01:38:41Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-10T08:01:39.745Z",
+  "statut": "nouveau"
+}

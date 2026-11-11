@@ -1,0 +1,30 @@
+{
+  "id": "d5d8522fc0af404535e2a10c9593f26c8abf30df",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/RDjarbeng/remove-ai-look-skill",
+  "title": "RDjarbeng/remove-ai-look-skill",
+  "author": "RDjarbeng",
+  "publishedAt": "2026-11-10T07:46:51.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "A Claude skill that stops frontends from looking AI-generated, removes rounded flex and tailwind default palettes. Made by RDjarbeng for rdjarbeng.com",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "agentic-ai",
+      "agentic-workflow",
+      "claude-code",
+      "frontend",
+      "frontend-web"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-10T07:57:44Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-10T08:01:39.745Z",
+  "statut": "nouveau"
+}

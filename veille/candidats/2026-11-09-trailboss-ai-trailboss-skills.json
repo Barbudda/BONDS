@@ -1,0 +1,28 @@
+{
+  "id": "58800f54c3418b54f2c2d7b0b9afca5d6f2b8cd2",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/trailboss-ai/trailboss-skills",
+  "title": "trailboss-ai/trailboss-skills",
+  "author": "trailboss-ai",
+  "publishedAt": "2026-11-09T04:08:06.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Skills that teach coding agents to drive Trailboss, as a Claude Code plugin",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "coding-agents",
+      "trailboss"
+    ],
+    "language": null,
+    "license": "NOASSERTION",
+    "pushed_at": "2026-11-09T04:08:10Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-09T08:00:02.847Z",
+  "statut": "nouveau"
+}

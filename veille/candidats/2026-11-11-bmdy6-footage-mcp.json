@@ -1,0 +1,33 @@
+{
+  "id": "118a220093b939d692a7d95127e407eccfe54de2",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/bmdy6/footage-mcp",
+  "title": "bmdy6/footage-mcp",
+  "author": "bmdy6",
+  "publishedAt": "2026-11-11T09:17:36.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "给 AI 做视频的免费素材库：一次搜 Pexels/Pixabay/Wikimedia/Internet Archive/NASA，先看帧再下载，带授权与署名 | Free footage MCP for AI video agents",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-video",
+      "b-roll",
+      "claude-code",
+      "ffmpeg",
+      "mcp",
+      "mcp-server",
+      "public-domain",
+      "remotion",
+      "stock-footage"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-11T09:17:43Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-11T09:19:37.542Z",
+  "statut": "nouveau"
+}

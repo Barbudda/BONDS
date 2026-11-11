@@ -1,0 +1,42 @@
+{
+  "id": "aace56587de4ba829479a804e2e0693c0ca7dcbc",
+  "source": "npm",
+  "kind": "skill",
+  "url": "https://www.npmjs.com/package/renderdiff",
+  "title": "renderdiff",
+  "author": "GitHub Actions",
+  "publishedAt": "2026-11-04T13:02:43.676Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Visual-parity checker for website migrations: screenshot-diffs your change against a local build of the base (or production) across viewport widths, and names the DOM element and CSS property behind each change. Built for coding agents (Claude Code, Codex",
+  "raw": {
+    "version": "0.16.0",
+    "repository": "https://github.com/tmashara/renderdiff",
+    "homepage": "https://github.com/tmashara/renderdiff#readme",
+    "license": "MIT",
+    "keywords": [
+      "visual-regression",
+      "visual-diff",
+      "visual-testing",
+      "screenshot-diff",
+      "screenshot-comparison",
+      "pixel-diff",
+      "migration",
+      "refactor",
+      "css-refactor",
+      "framework-migration",
+      "parity",
+      "playwright",
+      "pixelmatch",
+      "coding-agent",
+      "ai-agent",
+      "claude-code",
+      "agent-skill",
+      "llm"
+    ],
+    "downloadsWeekly": 2125,
+    "keyword": "agent-skill"
+  },
+  "collecteLe": "2026-11-05T08:00:02.668Z",
+  "statut": "nouveau"
+}

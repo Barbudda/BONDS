@@ -1,0 +1,33 @@
+{
+  "id": "2f86b980cd00b71760cd84856ba23a6d992be672",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/faxforagents/microsoft-mcp",
+  "title": "faxforagents/microsoft-mcp",
+  "author": "faxforagents",
+  "publishedAt": "2026-11-04T03:17:10.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Microsoft 365 Copilot and Copilot Studio package for the Fax for Agents MCP server: manifest, tool definitions, icons and review cases. Fax for Agents is a fax API, a hosted MCP server and SDKs built so AI agents can send and receive faxes. It is made by JSB Holdings LLC.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "agent-tools",
+      "ai-agents",
+      "copilot",
+      "copilot-studio",
+      "fax",
+      "fax-api",
+      "mcp",
+      "mcp-server",
+      "microsoft-365"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-04T03:17:14Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-04T08:00:02.039Z",
+  "statut": "nouveau"
+}

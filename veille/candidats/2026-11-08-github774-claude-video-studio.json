@@ -1,0 +1,30 @@
+{
+  "id": "33e1781bc428bcab31bc7bb48b1809ea3deba38c",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/github774/claude-video-studio",
+  "title": "github774/claude-video-studio",
+  "author": "github774",
+  "publishedAt": "2026-11-08T07:55:54.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "One front door for video in Claude Code: routes to the best video skills (brag, onetake, collage B-roll, HyperFrames, Remotion), edits footage via a zero-dependency ffmpeg MCP, and QA-checks every deliverable.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "claude-code",
+      "claude-code-plugin",
+      "claude-skills",
+      "ffmpeg",
+      "mcp",
+      "video-editing"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-08T07:56:12Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-08T08:00:02.555Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "7b4318b229eda547064b05d2e72093dfa9c2b354",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/WEBGRS/openfilm-borrow-style",
+  "title": "WEBGRS/openfilm-borrow-style",
+  "author": "WEBGRS",
+  "publishedAt": "2026-11-05T06:11:29.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "An OpenFilm skill: your own film in the packaging of a reference you like, none of its content.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "editing-style",
+      "openfilm",
+      "openfilm-skill",
+      "video",
+      "video-editing"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-11-05T06:11:35Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-05T08:00:02.668Z",
+  "statut": "nouveau"
+}

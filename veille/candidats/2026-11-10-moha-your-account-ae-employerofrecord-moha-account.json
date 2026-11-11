@@ -1,0 +1,26 @@
+{
+  "id": "765d6d73cbce3df855469bcf19306828b65a05cf",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://registry.modelcontextprotocol.io/v0/servers/ae.employerofrecord%2Fmoha-account",
+  "title": "Moha: your account (ae.employerofrecord/moha-account)",
+  "author": "ae.employerofrecord",
+  "publishedAt": "2026-11-10T01:38:50.424Z",
+  "stars": 0,
+  "score": -4,
+  "description": "Act in your Moha workspace (OAuth): team, hires, approvals, time off, expenses, payroll.",
+  "raw": {
+    "name": "ae.employerofrecord/moha-account",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": null,
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-11-10T01:38:50.424244Z"
+  },
+  "collecteLe": "2026-11-10T08:01:39.745Z",
+  "statut": "nouveau"
+}

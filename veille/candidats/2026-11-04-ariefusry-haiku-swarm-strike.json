@@ -1,0 +1,29 @@
+{
+  "id": "ead4d2d49e767ad61ebb5ab4701ccacc691a19de",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/ariefusry/haiku-swarm-strike",
+  "title": "ariefusry/haiku-swarm-strike",
+  "author": "ariefusry",
+  "publishedAt": "2026-11-04T07:28:06.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Claude Code skill: up to 10 Haiku subagents explore read-only, then Opus verifies, decides, and makes the changes.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "claude-skills",
+      "multi-agent",
+      "subagents"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-11-04T07:28:14Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-04T08:00:02.039Z",
+  "statut": "nouveau"
+}

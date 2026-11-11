@@ -1,0 +1,40 @@
+{
+  "id": "a543d2208f9a8fb6ef1365b29cbcd7f088150e22",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/Red-noblue/ccslite",
+  "title": "Red-noblue/ccslite",
+  "author": "Red-noblue",
+  "publishedAt": "2026-11-09T07:39:40.000Z",
+  "stars": 0,
+  "score": 1,
+  "description": "Local AI API gateway for Codex / Claude Code: multi-provider routing, automatic failover, SSE streaming, token usage dashboard, and graceful upgrades. 本地 AI API 网关：供应商自动切换、用量统计、平滑升级。",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "ai-gateway",
+      "anthropic",
+      "api-gateway",
+      "cc-switch",
+      "claude-code",
+      "codex",
+      "failover",
+      "llm-proxy",
+      "multi-provider",
+      "nodejs",
+      "openai-api",
+      "openai-compatible",
+      "react",
+      "self-hosted",
+      "sse",
+      "token-usage"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-11-09T07:53:32Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-09T08:00:02.847Z",
+  "statut": "nouveau"
+}

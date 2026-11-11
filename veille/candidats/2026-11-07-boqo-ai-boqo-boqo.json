@@ -1,0 +1,26 @@
+{
+  "id": "473c660d8f958d59dfae9282dcaf662b2fc14a53",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://boqo.ai/",
+  "title": "boqo (ai.boqo/boqo)",
+  "author": "ai.boqo",
+  "publishedAt": "2026-11-05T17:53:41.603Z",
+  "stars": 0,
+  "score": 2,
+  "description": "AI agent for social media: finds videos, cuts captioned clips, posts to TikTok, Instagram, YouTube.",
+  "raw": {
+    "name": "ai.boqo/boqo",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://boqo.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-11-05T17:53:41.60386Z"
+  },
+  "collecteLe": "2026-11-07T11:52:18.297Z",
+  "statut": "nouveau"
+}

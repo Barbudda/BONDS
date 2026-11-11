@@ -1,0 +1,20 @@
+{
+  "id": "eb31f935ecdf7b1f1154a8fbfb40d110b32374ea",
+  "source": "atom-feeds",
+  "kind": "plugin",
+  "url": "https://github.com/anthropics/claude-plugins-official/commit/ff920a4094a341f282d5dee00daef2c3b8339c72",
+  "title": "anthropics/claude-plugins-official — Add Xcode plugin (xcode) (#6338)",
+  "author": "chaoshuai-ant",
+  "publishedAt": "2026-11-06T00:55:54.000Z",
+  "stars": 0,
+  "score": 8,
+  "description": "Add Xcode plugin (xcode) (#6338) Adds Apple `xcode` plugin to the official marketplace. This plugin exposes Xcode capabilities via MCP to enable native development for Apple platforms. `claude plugin validate .` passes. Tested with a local marketplace. Co-authored-by: Jonathan Penn <jonathanpenn@",
+  "raw": {
+    "repo": "anthropics/claude-plugins-official",
+    "feed": "commits",
+    "feedUrl": "https://github.com/anthropics/claude-plugins-official/commits.atom",
+    "entryId": "tag:github.com,2008:Grit::Commit/ff920a4094a341f282d5dee00daef2c3b8339c72"
+  },
+  "collecteLe": "2026-11-07T11:52:18.297Z",
+  "statut": "nouveau"
+}

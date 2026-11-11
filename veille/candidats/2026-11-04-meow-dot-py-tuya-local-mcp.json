@@ -1,0 +1,34 @@
+{
+  "id": "47608de241d3c61233548122b99f2c4c0baa773e",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/meow-dot-py/tuya-local-mcp",
+  "title": "meow-dot-py/tuya-local-mcp",
+  "author": "meow-dot-py",
+  "publishedAt": "2026-11-04T04:00:10.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Zero-cloud LAN controller for Tuya / Smart Life bulbs — MCP server + plugin for Claude Code and a TrueColor CLI.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "claude-code",
+      "claude-code-plugin",
+      "home-automation",
+      "lights",
+      "mcp",
+      "mcp-server",
+      "smart-home",
+      "smart-life",
+      "tinytuya",
+      "tuya"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-04T05:37:08Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-04T08:00:02.039Z",
+  "statut": "nouveau"
+}

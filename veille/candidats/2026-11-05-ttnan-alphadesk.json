@@ -1,0 +1,42 @@
+{
+  "id": "d4ebfaff165c94b2a7e5d99e626aa0ff721caef1",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/TTNAN/AlphaDesk",
+  "title": "TTNAN/AlphaDesk",
+  "author": "TTNAN",
+  "publishedAt": "2026-11-05T05:37:40.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "美股投研 Agent 原型：通过 MCP 提供行情、SEC 财报检索（RAG 带引用）、财务数据、组合风险和模拟下单工具，下单必须人工确认；内置 Agent 评测（任务成功率、工具调用准确率、成本与延迟）。",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "agent-evaluation",
+      "ai-agent",
+      "ai-product",
+      "bm25",
+      "financial-analysis",
+      "fintech",
+      "function-calling",
+      "human-in-the-loop",
+      "llm",
+      "llm-evaluation",
+      "mcp",
+      "mcp-server",
+      "observability",
+      "openai-compatible",
+      "python",
+      "rag",
+      "sec-edgar",
+      "stock-market"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-05T07:40:00Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-05T08:00:02.668Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "f5ea53b921cd7d22376e96650be7b4de40907c39",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/zhl110/skill-lifecycle-z",
+  "title": "zhl110/skill-lifecycle-z",
+  "author": "zhl110",
+  "publishedAt": "2026-11-10T07:54:55.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Skill 全生命周期治理：创建 → 改进 → 21 条红牌审查 → 发布（TOCTOU 指纹核对 + 装后复验）。零依赖 Python 脚本。",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "code-review",
+      "python",
+      "skill-management",
+      "static-analysis"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-10T07:56:25Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-10T08:01:39.745Z",
+  "statut": "nouveau"
+}

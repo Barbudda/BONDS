@@ -1,0 +1,27 @@
+{
+  "id": "ee707c9dcf8ac097e9438b2e7cd98c1b8b753024",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/m0ch1m0ch1/gws-skills",
+  "title": "m0ch1m0ch1/gws-skills",
+  "author": "m0ch1m0ch1",
+  "publishedAt": "2026-11-07T04:56:27.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "A collection of Claude Code skills for Google Workspace",
+  "raw": {
+    "topic": "claude-code-skills",
+    "topics": [
+      "claude-code",
+      "claude-code-skills",
+      "google-workspace"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-07T10:32:55Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-07T11:52:18.297Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "50cc644068d661a4e7e191f14797e49d39a153a6",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Avinashp7509/archi-made-easy",
+  "title": "Avinashp7509/archi-made-easy",
+  "author": "Avinashp7509",
+  "publishedAt": "2026-11-11T07:43:23.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "AI-native architecture workbench: generate interactive system diagrams from natural language, review risks, simulate failures, model capacity and cost, and export architecture artifacts.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "architecture-as-code",
+      "architecture-diagrams",
+      "aws",
+      "azure",
+      "chaos-engineering",
+      "claude-code",
+      "cloud-architecture",
+      "enterprise-architecture",
+      "gcp",
+      "platform-engineering",
+      "software-architecture",
+      "solution-architecture",
+      "system-design"
+    ],
+    "language": "JavaScript",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-11-11T09:03:18Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-11T09:19:37.542Z",
+  "statut": "nouveau"
+}

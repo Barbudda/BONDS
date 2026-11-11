@@ -1,0 +1,32 @@
+{
+  "id": "93d0b1ab048276e8b29669b796171651dc3e1e92",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/shamalawy/omada-mcp",
+  "title": "shamalawy/omada-mcp",
+  "author": "shamalawy",
+  "publishedAt": "2026-11-05T03:20:51.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "MCP server for the TP-Link Omada Open API: every operation (2,450+) as tools for AI assistants",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "homelab",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "networking",
+      "omada",
+      "openapi",
+      "tp-link"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-11-05T03:35:55Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-05T08:00:02.668Z",
+  "statut": "nouveau"
+}

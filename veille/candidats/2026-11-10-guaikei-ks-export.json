@@ -1,0 +1,42 @@
+{
+  "id": "0751a75b692fe5c0a25f740d5ebd89bda98bf88f",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/guaikei/ks-export",
+  "title": "guaikei/ks-export",
+  "author": "guaikei",
+  "publishedAt": "2026-11-10T01:08:02.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "快手结构化导出：视频导出CSV / 评论导出表格 / 批量导出Excel / 报表交付，公开数据只读，输出可导入 Excel 与 BI 的结构化表格 (Kuaishou data export: CSV export, comment tables, Excel batches, report delivery)",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-skills",
+      "claude-code-skills",
+      "claude-skills",
+      "codex-skills",
+      "csv",
+      "cursor-skills",
+      "excel",
+      "export",
+      "kuaishou",
+      "kwai",
+      "openclaw-skill",
+      "openclaw-skills",
+      "qoder-skill",
+      "trae-skill",
+      "trae-work-skill",
+      "workbuddy-skill",
+      "workbuddy-skills"
+    ],
+    "language": "JavaScript",
+    "license": null,
+    "pushed_at": "2026-11-10T01:08:42Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-10T08:01:39.745Z",
+  "statut": "nouveau"
+}

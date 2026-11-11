@@ -1,0 +1,27 @@
+{
+  "id": "00434f8aed581854bcbfb49e66e20a7283e8924a",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/rauulsanchis/planifica-con-fable",
+  "title": "rauulsanchis/planifica-con-fable",
+  "author": "rauulsanchis",
+  "publishedAt": "2026-11-11T08:16:19.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Skill de Claude Code: Fable 5.2 hace el plan de tu proyecto y lo reparte en agentes con Opus o Sonnet.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "claude-code",
+      "claude-skills",
+      "subagents"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-11-11T08:16:29Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-11T09:19:37.542Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "761c0ab5da25e2e7600bf481d43d52c20e3b6326",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/guaikei/tt-koc",
+  "title": "guaikei/tt-koc",
+  "author": "guaikei",
+  "publishedAt": "2026-11-06T08:19:27.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "TikTok达人筛选：博主查找 / 粉丝画像 / 作品数据，公开数据只读，输出结构化 JSON (TikTok KOC finder: creator lookup, audience profile, video data)",
+  "raw": {
+    "topic": "claude-code-skills",
+    "topics": [
+      "agent-skills",
+      "ai-skills",
+      "claude-code-skills",
+      "claude-skills",
+      "codex-skills",
+      "creator",
+      "cursor-skills",
+      "influencer",
+      "koc",
+      "kol",
+      "openclaw-skill",
+      "openclaw-skills",
+      "qoder-skill",
+      "tiktok",
+      "trae-skill",
+      "trae-work-skill",
+      "workbuddy-skill",
+      "workbuddy-skills"
+    ],
+    "language": "JavaScript",
+    "license": null,
+    "pushed_at": "2026-11-06T08:19:52Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-07T11:52:18.297Z",
+  "statut": "nouveau"
+}

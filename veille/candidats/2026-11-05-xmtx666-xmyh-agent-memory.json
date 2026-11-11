@@ -1,0 +1,30 @@
+{
+  "id": "65d890f2f09aa8c4da6648f2b9e11e6891770570",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/xmtx666-xmyh/agent-memory",
+  "title": "xmtx666-xmyh/agent-memory",
+  "author": "xmtx666-xmyh",
+  "publishedAt": "2026-11-05T07:53:48.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "把本机多个 AI agent 的会话汇成一份可检索的库（话题归并/演变时间线/前提校验/环境事实注入）",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "ai-agents",
+      "claude-code",
+      "codex",
+      "developer-tools",
+      "session-memory",
+      "sqlite-fts5"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-05T07:55:52Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-05T08:00:02.668Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "b4668890053f779a77b49bdf1ac45d549db62244",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/BigRedT/legible",
+  "title": "BigRedT/legible",
+  "author": "BigRedT",
+  "publishedAt": "2026-11-07T05:53:45.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "A skill for Claude Code and Codex that makes shell commands readable and adds a clear summary after every tool call.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "claude-code",
+      "claude-skills",
+      "codex",
+      "developer-tools",
+      "openai-codex"
+    ],
+    "language": "HTML",
+    "license": "MIT",
+    "pushed_at": "2026-11-07T07:39:21Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-07T11:52:18.297Z",
+  "statut": "nouveau"
+}

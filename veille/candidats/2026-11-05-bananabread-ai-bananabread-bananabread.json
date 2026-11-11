@@ -1,0 +1,26 @@
+{
+  "id": "f77a1037ecbace8443cf4918f8352c2440d606f2",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://bb-product-api-docs.web.app/mcp.html",
+  "title": "bananabread (ai.bananabread/bananabread)",
+  "author": "ai.bananabread",
+  "publishedAt": "2026-11-04T18:33:28.503Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Consumer sentiment for food and consumer products: what shoppers love, wish for and complain about",
+  "raw": {
+    "name": "ai.bananabread/bananabread",
+    "version": "0.1.1",
+    "repository": null,
+    "websiteUrl": "https://bb-product-api-docs.web.app/mcp.html",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-11-04T18:33:28.503172Z"
+  },
+  "collecteLe": "2026-11-05T08:00:02.668Z",
+  "statut": "nouveau"
+}

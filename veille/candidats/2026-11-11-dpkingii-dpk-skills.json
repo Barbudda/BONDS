@@ -1,0 +1,27 @@
+{
+  "id": "9e1104b95846fc2d205d254d8729a3b84dcef1af",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/dpkingii/dpk-skills",
+  "title": "dpkingii/dpk-skills",
+  "author": "dpkingii",
+  "publishedAt": "2026-11-11T03:51:43.000Z",
+  "stars": 1,
+  "score": 5,
+  "description": "Claude Code skills I use for planning features, explaining code and tracking job applications",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "claude-code",
+      "claude-code-plugin",
+      "claude-skills"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-11T04:05:13Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-11T09:19:37.542Z",
+  "statut": "nouveau"
+}

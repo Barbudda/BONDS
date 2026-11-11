@@ -1,0 +1,43 @@
+{
+  "id": "9424b809864bf27d6a855c0a944c964ca911ba86",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/guaikei/xhs-watch",
+  "title": "guaikei/xhs-watch",
+  "author": "guaikei",
+  "publishedAt": "2026-11-07T05:13:22.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "小红薯舆情监控：评论情绪 / 负面预警 / 品牌提及 / 口碑风向，公开数据只读，输出结构化 JSON (XHS sentiment watch: comment mood, negative alert, brand mention, reputation trend)",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-skills",
+      "claude-code-skills",
+      "claude-skills",
+      "codex-skills",
+      "cursor-skills",
+      "openclaw-skill",
+      "openclaw-skills",
+      "qoder-skill",
+      "rednote",
+      "reputation",
+      "sentiment",
+      "trae-skill",
+      "trae-work-skill",
+      "watch",
+      "workbuddy-skill",
+      "workbuddy-skills",
+      "xhs",
+      "xiaohongshu"
+    ],
+    "language": "JavaScript",
+    "license": null,
+    "pushed_at": "2026-11-07T05:14:04Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-07T11:52:18.297Z",
+  "statut": "nouveau"
+}

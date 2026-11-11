@@ -1,0 +1,31 @@
+{
+  "id": "ee24265a41c9fcef41ec628659dba9cbc7452e98",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/lumpen-mya/claude-handoff",
+  "title": "lumpen-mya/claude-handoff",
+  "author": "lumpen-mya",
+  "publishedAt": "2026-11-09T06:28:07.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Short-context workflow skill for Claude Code: structured handoffs at task boundaries (experimental)",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "ai-coding",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-skills",
+      "context-engineering",
+      "llm-agents",
+      "token-optimization"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-09T07:46:20Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-09T08:00:02.847Z",
+  "statut": "nouveau"
+}

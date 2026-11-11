@@ -1,0 +1,42 @@
+{
+  "id": "2b4990fe47e618a91b861a7cebcbfbd546d05f0b",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/guaikei/tt-probe",
+  "title": "guaikei/tt-probe",
+  "author": "guaikei",
+  "publishedAt": "2026-11-08T01:20:16.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "TikTok账号体检：健康度诊断 / 内容短板 / 发布节奏 / 改进清单，公开数据只读，输出结构化 JSON (TikTok account probe: health audit, content gap analysis, posting cadence, action checklist)",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-skills",
+      "audit",
+      "claude-code-skills",
+      "claude-skills",
+      "codex-skills",
+      "cursor-skills",
+      "diagnosis",
+      "openclaw-skill",
+      "openclaw-skills",
+      "probe",
+      "qoder-skill",
+      "tiktok",
+      "trae-skill",
+      "trae-work-skill",
+      "video",
+      "workbuddy-skill",
+      "workbuddy-skills"
+    ],
+    "language": "JavaScript",
+    "license": null,
+    "pushed_at": "2026-11-08T01:20:50Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-08T08:00:02.555Z",
+  "statut": "nouveau"
+}

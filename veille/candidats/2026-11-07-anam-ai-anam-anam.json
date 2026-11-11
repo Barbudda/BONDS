@@ -1,0 +1,26 @@
+{
+  "id": "47064576cdc866ed281cbab32739c4986b2e931a",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://anam.ai/docs/resources/mcp",
+  "title": "Anam (ai.anam/anam)",
+  "author": "ai.anam",
+  "publishedAt": "2026-11-06T12:33:36.373Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Build real-time AI avatar personas and videos; manage voices, knowledge, sessions and meetings.",
+  "raw": {
+    "name": "ai.anam/anam",
+    "version": "1.0.1",
+    "repository": null,
+    "websiteUrl": "https://anam.ai/docs/resources/mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-11-06T12:33:36.373974Z"
+  },
+  "collecteLe": "2026-11-07T11:52:18.297Z",
+  "statut": "nouveau"
+}

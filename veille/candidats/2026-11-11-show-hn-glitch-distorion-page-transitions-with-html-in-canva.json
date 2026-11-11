@@ -1,0 +1,21 @@
+{
+  "id": "9cf56656aa868d6afeeddd33a40552abbfac3d13",
+  "source": "hn",
+  "kind": "inconnu",
+  "url": "https://amagi.dev/vfx-js-transitions",
+  "title": "Show HN: Glitch/Distorion page transitions with HTML-in-Canvas",
+  "author": "amagitakayosi",
+  "publishedAt": "2026-11-10T16:24:33.000Z",
+  "stars": 2,
+  "score": 1,
+  "description": "Hey HN! I released VFX-JS Transitions, a WebGL page transition library built on HTML-in-Canvas API. You can add GPU-powered page transitions to your website with just a few lines. It takes care of capturing the pages, holding the old one on screen, managing render passes and all sorts of other chore",
+  "raw": {
+    "objectID": "50442562",
+    "hnUrl": "https://news.ycombinator.com/item?id=50442562",
+    "points": 2,
+    "num_comments": 0,
+    "query": "claude skill"
+  },
+  "collecteLe": "2026-11-11T09:19:37.542Z",
+  "statut": "nouveau"
+}

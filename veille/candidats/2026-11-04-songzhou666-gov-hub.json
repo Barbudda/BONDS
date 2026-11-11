@@ -1,0 +1,33 @@
+{
+  "id": "49d201600225c1b03253d03191d1d060d9a966d9",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/songzhou666/gov-hub",
+  "title": "songzhou666/gov-hub",
+  "author": "songzhou666",
+  "publishedAt": "2026-11-04T03:06:07.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "项目地图 Project Map for agent workspaces: AI reaches authoritative files directly instead of brute-force folder scanning. 96.7%~99.3% nav-cost cut, up to 5.8x faster Q&A. DSH plugin + standalone skill.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "cli",
+      "deepseek-harness",
+      "dsh",
+      "dsh-plugin",
+      "lookup",
+      "project-map",
+      "python",
+      "skill"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-04T07:51:25Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-04T08:00:02.039Z",
+  "statut": "nouveau"
+}

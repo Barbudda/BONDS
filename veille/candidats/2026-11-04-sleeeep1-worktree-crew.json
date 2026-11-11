@@ -1,0 +1,30 @@
+{
+  "id": "373719f90072366f6b4cbaf5c5b19f1ecc119d0a",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/sleeeep1/worktree-crew",
+  "title": "sleeeep1/worktree-crew",
+  "author": "sleeeep1",
+  "publishedAt": "2026-11-04T07:20:06.000Z",
+  "stars": 0,
+  "score": 1,
+  "description": "一个 Claude Code 主控 + N 个无头 worker 并行开发：git worktree 隔离 + 文件契约 + 分 lane 合并验收",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "ai-agents",
+      "claude-code",
+      "cli-tools",
+      "git-worktree",
+      "multi-agent",
+      "parallel-development"
+    ],
+    "language": "Shell",
+    "license": "MIT",
+    "pushed_at": "2026-11-04T07:46:10Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-04T08:00:02.039Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "d9076976796f50531db87eb2139a0be98dba2796",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/joaopaulobarrosx/integrated-test-skill",
+  "title": "joaopaulobarrosx/integrated-test-skill",
+  "author": "joaopaulobarrosx",
+  "publishedAt": "2026-11-10T02:57:28.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Claude Code skill for end-to-end, multi-role integrated testing: test every role at once, measure response times, fix and re-test",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "ai-agents",
+      "claude-code",
+      "claude-skill",
+      "claude-skills",
+      "e2e-testing",
+      "integration-testing",
+      "playwright"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-11-10T03:18:57Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-10T08:01:39.745Z",
+  "statut": "nouveau"
+}

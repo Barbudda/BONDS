@@ -1,0 +1,30 @@
+{
+  "id": "3e12e5e3feca64265a8b5ac4b4b8bd3a073776f6",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/tarioch/llm-finetune-skills",
+  "title": "tarioch/llm-finetune-skills",
+  "author": "tarioch",
+  "publishedAt": "2026-11-06T20:13:10.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Claude Code skills for fine-tuning LLMs locally: Unsloth LoRA training and Ollama packaging",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "claude-code",
+      "claude-skills",
+      "fine-tuning",
+      "lora",
+      "ollama",
+      "unsloth"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-07T08:27:44Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-07T11:52:18.297Z",
+  "statut": "nouveau"
+}

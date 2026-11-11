@@ -1,0 +1,26 @@
+{
+  "id": "cb9b2f4b19a8dbfa8feb99fbd5c0576181ebd1dc",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://cronjob.agentasy.ai/",
+  "title": "agent-cronjob (ai.agentasy/cronjob)",
+  "author": "ai.agentasy",
+  "publishedAt": "2026-11-03T23:22:00.316Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Scheduled, HMAC-signed, retried webhook triggers for AI agents. No account: self-register via tools.",
+  "raw": {
+    "name": "ai.agentasy/cronjob",
+    "version": "0.0.1",
+    "repository": null,
+    "websiteUrl": "https://cronjob.agentasy.ai/",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-11-03T23:22:00.316059Z"
+  },
+  "collecteLe": "2026-11-04T08:00:02.039Z",
+  "statut": "nouveau"
+}

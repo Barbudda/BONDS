@@ -1,0 +1,34 @@
+{
+  "id": "8c8c232a6fff718d3d353a41167f0620de8a32b2",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/datashaman/agent-context",
+  "title": "datashaman/agent-context",
+  "author": "datashaman",
+  "publishedAt": "2026-11-04T06:02:02.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Local MCP context server for AI agents: persistent memory, sourced knowledge graphs, full-text search, and rule-based inference with SQLite and clingo.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "agent-memory",
+      "ai-agents",
+      "clingo",
+      "context-engineering",
+      "knowledge-graph",
+      "logic-programming",
+      "mcp",
+      "mcp-server",
+      "python",
+      "sqlite"
+    ],
+    "language": "Python",
+    "license": null,
+    "pushed_at": "2026-11-04T07:15:00Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-04T08:00:02.039Z",
+  "statut": "nouveau"
+}

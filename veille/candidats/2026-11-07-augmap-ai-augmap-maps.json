@@ -1,0 +1,26 @@
+{
+  "id": "f42fcd66647ce0bc785e3e6ee570db3e8e5a65b1",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://augmap.ai/",
+  "title": "Augmap (ai.augmap/maps)",
+  "author": "ai.augmap",
+  "publishedAt": "2026-11-05T21:06:18.407Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Make maps of places across the continental US with your AI assistant.",
+  "raw": {
+    "name": "ai.augmap/maps",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://augmap.ai/",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-11-05T21:06:18.40747Z"
+  },
+  "collecteLe": "2026-11-07T11:52:18.297Z",
+  "statut": "nouveau"
+}

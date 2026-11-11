@@ -1,0 +1,38 @@
+{
+  "id": "0675f4177fe15bfb9627e2d3d3d6d5c0b113ff81",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/ryuzrx/atlas-harness",
+  "title": "ryuzrx/atlas-harness",
+  "author": "ryuzrx",
+  "publishedAt": "2026-11-05T02:30:49.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Local-first AI workspace for macOS: chat with any model and hand real work to teams of sandboxed agents. Ollama, MLX, llama.cpp, 25 cloud APIs, Claude Code, Codex.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "agpl",
+      "ai",
+      "ai-agents",
+      "claude-code",
+      "codex",
+      "desktop-app",
+      "llama-cpp",
+      "llm",
+      "local-llm",
+      "macos",
+      "mlx",
+      "multi-agent",
+      "ollama",
+      "openai-compatible"
+    ],
+    "language": "TypeScript",
+    "license": "AGPL-3.0",
+    "pushed_at": "2026-11-05T07:54:09Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-05T08:00:02.668Z",
+  "statut": "nouveau"
+}

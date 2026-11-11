@@ -1,0 +1,33 @@
+{
+  "id": "15a84f29d7913d56fe07151e34212e8e57de57cc",
+  "source": "npm",
+  "kind": "skill",
+  "url": "https://www.npmjs.com/package/frameyard",
+  "title": "frameyard",
+  "author": "GitHub Actions",
+  "publishedAt": "2026-11-09T21:29:41.227Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Local-first, deterministic video composition framework for HTML, CSS, and JavaScript.",
+  "raw": {
+    "version": "0.12.1",
+    "repository": "https://github.com/vladiantio/frameyard",
+    "homepage": "https://github.com/vladiantio/frameyard#readme",
+    "license": "MIT",
+    "keywords": [
+      "video",
+      "video-rendering",
+      "html",
+      "css",
+      "javascript",
+      "deterministic",
+      "ffmpeg",
+      "playwright",
+      "agent-skill"
+    ],
+    "downloadsWeekly": 1189,
+    "keyword": "agent-skill"
+  },
+  "collecteLe": "2026-11-10T08:01:39.745Z",
+  "statut": "nouveau"
+}

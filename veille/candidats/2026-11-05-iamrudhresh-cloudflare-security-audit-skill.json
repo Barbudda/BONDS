@@ -1,0 +1,31 @@
+{
+  "id": "b16f8670255d1b875851d9d17366e1e877785096",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/iamrudhresh/cloudflare-security-audit-skill",
+  "title": "iamrudhresh/cloudflare-security-audit-skill",
+  "author": "iamrudhresh",
+  "publishedAt": "2026-11-05T07:28:56.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Community-maintained fork of Cloudflare's security-audit skill for coding agents — backlog triaged, Windows support fixed, CI on three platforms. Not affiliated with Cloudflare.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-security",
+      "claude-code",
+      "security",
+      "security-audit",
+      "static-analysis",
+      "vulnerability-scanner"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-11-05T07:58:32Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-05T08:00:02.668Z",
+  "statut": "nouveau"
+}

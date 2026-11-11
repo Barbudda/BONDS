@@ -1,0 +1,34 @@
+{
+  "id": "acb6623b9ee7e13a577f0062b636f1918a7e01eb",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/Aknight1818/mcp-compliance-toolkit",
+  "title": "Aknight1818/mcp-compliance-toolkit",
+  "author": "Aknight1818",
+  "publishedAt": "2026-11-10T04:15:19.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Deterministic B2B PII Redaction, IBAN/VAT Validation & Compliance Stamp MCP Server",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "cloudflare-workers",
+      "compliance",
+      "eu-ai-act",
+      "iban-validator",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "pii-redaction",
+      "vat-validation"
+    ],
+    "language": "JavaScript",
+    "license": null,
+    "pushed_at": "2026-11-10T04:15:24Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-10T08:01:39.745Z",
+  "statut": "nouveau"
+}

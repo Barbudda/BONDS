@@ -1,0 +1,31 @@
+{
+  "id": "ee63a67361e2fb1e97a233e2fff55c7e81763e36",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/xzzyy2000418-zyy/skill-zh",
+  "title": "xzzyy2000418-zyy/skill-zh",
+  "author": "xzzyy2000418-zyy",
+  "publishedAt": "2026-11-08T05:49:12.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "为 DeepSeek Harness 技能生成中文名与中文目录，支持中文口语调用；安装后扫描本机 skill，自动补充中文标签与索引，可逐字节回滚。",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "chinese",
+      "deepseek-harness",
+      "dsh",
+      "i18n",
+      "localization",
+      "skill"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-08T06:29:02Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-08T08:00:02.555Z",
+  "statut": "nouveau"
+}

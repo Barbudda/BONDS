@@ -1,0 +1,32 @@
+{
+  "id": "bb55b7c10c6f7bc02cedcd278abc2fb785b938be",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/juw12/hexbane",
+  "title": "juw12/hexbane",
+  "author": "juw12",
+  "publishedAt": "2026-11-10T02:42:38.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Breaks the hex before your AI agent falls for it: scans agent skills, MCP servers and tools for hidden, disguised and poisoned instructions, and guards tool calls and chat at run time. Browser, CLI, GitHub Action.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-security",
+      "github-action",
+      "llm-security",
+      "mcp",
+      "prompt-injection",
+      "sarif",
+      "unicode-security"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-10T06:50:08Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-10T08:01:39.745Z",
+  "statut": "nouveau"
+}

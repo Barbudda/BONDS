@@ -1,0 +1,40 @@
+{
+  "id": "c9bd77be5b63137b7fd3959a4a8136e3d935c269",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/saurabhyadavz/publish-mcp-server-claude-chatgpt",
+  "title": "saurabhyadavz/publish-mcp-server-claude-chatgpt",
+  "author": "saurabhyadavz",
+  "publishedAt": "2026-11-06T20:32:33.000Z",
+  "stars": 1,
+  "score": 5,
+  "description": "Agent skills (Claude Code + Codex) that take one MCP server into the ChatGPT plugin directory and Claude's connector directory, end to end.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "apps-sdk",
+      "chatgpt-apps",
+      "chatgpt-plugin",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-skills",
+      "codex",
+      "codex-plugin",
+      "mcp",
+      "mcp-apps",
+      "mcp-server",
+      "modelcontextprotocol",
+      "oauth",
+      "skill-md",
+      "skills"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-07T08:43:50Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-07T11:52:18.297Z",
+  "statut": "nouveau"
+}

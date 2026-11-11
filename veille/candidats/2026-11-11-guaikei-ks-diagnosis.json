@@ -1,0 +1,42 @@
+{
+  "id": "751d519ce25b0f7e89022614ad531f84c43770bb",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/guaikei/ks-diagnosis",
+  "title": "guaikei/ks-diagnosis",
+  "author": "guaikei",
+  "publishedAt": "2026-11-11T02:33:21.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "快手账号诊断数据：博主作品 / 作品表现 / 评论反馈 / 对标账号，公开数据只读，为账号诊断提供结构化 JSON (Kuaishou account diagnosis data: author posts, post metrics, comments, benchmark accounts)",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "account",
+      "agent-skills",
+      "ai-skills",
+      "analytics",
+      "claude-code-skills",
+      "claude-skills",
+      "codex-skills",
+      "cursor-skills",
+      "diagnosis",
+      "kuaishou",
+      "kwai",
+      "openclaw-skill",
+      "openclaw-skills",
+      "qoder-skill",
+      "trae-skill",
+      "trae-work-skill",
+      "workbuddy-skill",
+      "workbuddy-skills"
+    ],
+    "language": "JavaScript",
+    "license": null,
+    "pushed_at": "2026-11-11T02:52:38Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-11T09:19:37.542Z",
+  "statut": "nouveau"
+}

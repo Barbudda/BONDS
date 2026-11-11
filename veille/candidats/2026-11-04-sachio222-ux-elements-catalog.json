@@ -1,0 +1,30 @@
+{
+  "id": "3740d85416bdf1944b7727aa94226ffc37b20d46",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/sachio222/ux-elements-catalog",
+  "title": "sachio222/ux-elements-catalog",
+  "author": "sachio222",
+  "publishedAt": "2026-11-04T03:20:45.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent skill: plan or audit every page and screen of a website or mobile app, list every element and component it needs, then hand that to your design tool.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "design-systems",
+      "sitemap",
+      "ui-kit",
+      "ux"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-04T04:09:20Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-04T08:00:02.039Z",
+  "statut": "nouveau"
+}

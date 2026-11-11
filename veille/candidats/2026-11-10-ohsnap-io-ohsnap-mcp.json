@@ -1,0 +1,30 @@
+{
+  "id": "9576970d51a2053bfaf8754662b41b76cf0932f4",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/ohsnap-io/ohsnap-mcp",
+  "title": "ohsnap-io/ohsnap-mcp",
+  "author": "ohsnap-io",
+  "publishedAt": "2026-11-10T02:46:56.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "OhSnap MCP server: website uptime monitoring for AI agents. Check if a site is down, add monitors, read outage history and send test alerts.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "monitoring",
+      "observability",
+      "uptime-monitoring"
+    ],
+    "language": null,
+    "license": null,
+    "pushed_at": "2026-11-10T02:54:32Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-10T08:01:39.745Z",
+  "statut": "nouveau"
+}

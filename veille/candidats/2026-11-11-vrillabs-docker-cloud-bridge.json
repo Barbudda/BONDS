@@ -1,0 +1,34 @@
+{
+  "id": "04f5a62ffc5871c1021e3b41079b40247f4efacb",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/VrilLabs/docker-cloud-bridge",
+  "title": "VrilLabs/docker-cloud-bridge",
+  "author": "VrilLabs",
+  "publishedAt": "2026-11-11T06:12:11.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Vercel-hosted MCP tool to allow Docker Agentic Cloud access anywhere.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "ci-cd",
+      "docker",
+      "docker-sandboxes",
+      "express",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "nodejs",
+      "railway"
+    ],
+    "language": "JavaScript",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-11-11T07:29:37Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-11T09:19:37.542Z",
+  "statut": "nouveau"
+}

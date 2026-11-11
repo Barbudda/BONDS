@@ -1,0 +1,20 @@
+{
+  "id": "5ce8e335d8dd3710d4bc03cd8601ad3b3806364c",
+  "source": "atom-feeds",
+  "kind": "skill",
+  "url": "https://github.com/vercel-labs/skills/releases/tag/v1.8.1",
+  "title": "vercel-labs/skills — v1.8.1",
+  "author": "github-actions[bot]",
+  "publishedAt": "2026-11-10T23:59:25.000Z",
+  "stars": 0,
+  "score": 7,
+  "description": "Changelog fix: restore the CLI subpath export (#2734) chore(deps): update all dependencies (#2732) fix(find): fall back to partial matches for multi-term queries (#2731) Contributors @antfubot,@quuu @rexxars",
+  "raw": {
+    "repo": "vercel-labs/skills",
+    "feed": "releases",
+    "feedUrl": "https://github.com/vercel-labs/skills/releases.atom",
+    "entryId": "tag:github.com,2008:Repository/1134543109/v1.8.1"
+  },
+  "collecteLe": "2026-11-11T09:19:37.542Z",
+  "statut": "nouveau"
+}

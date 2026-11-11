@@ -1,0 +1,37 @@
+{
+  "id": "ccf13bc12a7faf79616dd881874395e1d4efdbe2",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/yanghhu/miragea-voiceover-skills",
+  "title": "yanghhu/miragea-voiceover-skills",
+  "author": "yanghhu",
+  "publishedAt": "2026-11-08T02:52:42.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "AI voiceover & subtitle Agent Skills (SKILL.md) for Claude Code, Codex, OpenClaw — talking-head, movie recap, e-commerce, digital human, ads, audiobook. Powered by Miragea.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-dubbing",
+      "ai-voiceover",
+      "claude-skills",
+      "codex-skills",
+      "openclaw",
+      "skill-md",
+      "srt",
+      "subtitle-generator",
+      "subtitles",
+      "text-to-speech",
+      "tts",
+      "voice-cloning"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-08T03:29:20Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-08T08:00:02.555Z",
+  "statut": "nouveau"
+}

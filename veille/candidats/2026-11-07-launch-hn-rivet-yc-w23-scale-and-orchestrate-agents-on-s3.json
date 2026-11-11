@@ -1,0 +1,21 @@
+{
+  "id": "f0e2e8b6917e5dbe67f46780a2a874620bdcdf3e",
+  "source": "hn",
+  "kind": "inconnu",
+  "url": "https://github.com/rivet-dev/rivet",
+  "title": "Launch HN: Rivet (YC W23) – Scale and Orchestrate Agents on S3",
+  "author": "NathanFlurry",
+  "publishedAt": "2026-11-05T17:17:42.000Z",
+  "stars": 118,
+  "score": 3,
+  "description": "Hey HN, this is Nathan and Nicholas from Rivet ( https:&#x2F;&#x2F;rivet.dev ) – a fast, high-density, and scalable orchestrator for agentic workloads using the actor model. Rather than running a heavyweight sandbox per agent, each agent gets a lightweight actor backed by S3. Actors provide a long-l",
+  "raw": {
+    "objectID": "50381687",
+    "hnUrl": "https://news.ycombinator.com/item?id=50381687",
+    "points": 118,
+    "num_comments": 59,
+    "query": "mcp server"
+  },
+  "collecteLe": "2026-11-07T11:52:18.297Z",
+  "statut": "nouveau"
+}

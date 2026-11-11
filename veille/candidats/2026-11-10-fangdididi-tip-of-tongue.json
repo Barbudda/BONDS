@@ -1,0 +1,30 @@
+{
+  "id": "e87e5c609954c9d0c9ccdbbd42099804cd61a19e",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/fangdididi/tip-of-tongue",
+  "title": "fangdididi/tip-of-tongue",
+  "author": "fangdididi",
+  "publishedAt": "2026-11-10T03:22:08.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Agent skill that turns 'I can picture it but don't know what it's called' into a named, measured ask: look-alike questions, knobs, receiver dialects, house lexicon + lint (EN/ZH)",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "claude-skills",
+      "creative-direction",
+      "motion-design",
+      "prompt-engineering",
+      "vocabulary"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-10T03:22:13Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-10T08:01:39.745Z",
+  "statut": "nouveau"
+}

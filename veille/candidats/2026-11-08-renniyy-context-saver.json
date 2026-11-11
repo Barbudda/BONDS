@@ -1,0 +1,40 @@
+{
+  "id": "e46c53dbfdd78128e0fc7528cf999473628a876e",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/renniyy/context-saver",
+  "title": "renniyy/context-saver",
+  "author": "renniyy",
+  "publishedAt": "2026-11-08T05:38:43.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Context-Saver — the token-saving MCP gateway. One connection, every tool, ~90% less context. Lazy-loads downstream MCP server schemas only when a turn needs them.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "aggregator",
+      "ai-agent",
+      "claude",
+      "context-window",
+      "cursor",
+      "lazy-loading",
+      "llm",
+      "mcp",
+      "mcp-gateway",
+      "mcp-server",
+      "model-context-protocol",
+      "multiplexer",
+      "oauth",
+      "sse",
+      "streamable-http",
+      "token-saving"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-11-08T07:13:04Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-08T08:00:02.555Z",
+  "statut": "nouveau"
+}

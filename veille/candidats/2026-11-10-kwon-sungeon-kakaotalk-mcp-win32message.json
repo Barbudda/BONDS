@@ -1,0 +1,30 @@
+{
+  "id": "dc7c87269d2b4133d86cb13320e1ca72a70de744",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/Kwon-Sungeon/kakaotalk-mcp-win32message",
+  "title": "Kwon-Sungeon/kakaotalk-mcp-win32message",
+  "author": "Kwon-Sungeon",
+  "publishedAt": "2026-11-10T06:00:54.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "AI 에이전트가 Windows PC 카카오톡을 읽고, 찾고, 답장하게 해 주는 MCP 서버 (공식 앱만 사용)",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "automation",
+      "claude",
+      "kakaotalk",
+      "mcp",
+      "mcp-server",
+      "windows"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-10T07:28:53Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-10T08:01:39.745Z",
+  "statut": "nouveau"
+}

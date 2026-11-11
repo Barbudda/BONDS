@@ -1,0 +1,42 @@
+{
+  "id": "a76722ac7b490d90fe03ea0f5d88459d77f188d3",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/guaikei/ks-teardown",
+  "title": "guaikei/ks-teardown",
+  "author": "guaikei",
+  "publishedAt": "2026-11-07T06:55:48.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "快手爆款拆解：结构拆解 / 钩子分析 / 评论反馈 / 复刻清单，公开数据只读，输出结构化 JSON (Kuaishou viral teardown: structure breakdown, hook analysis, comment feedback, replication checklist)",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-skills",
+      "breakdown",
+      "claude-code-skills",
+      "claude-skills",
+      "codex-skills",
+      "cursor-skills",
+      "kuaishou",
+      "kwai",
+      "openclaw-skill",
+      "openclaw-skills",
+      "qoder-skill",
+      "teardown",
+      "trae-skill",
+      "trae-work-skill",
+      "viral",
+      "workbuddy-skill",
+      "workbuddy-skills"
+    ],
+    "language": "JavaScript",
+    "license": null,
+    "pushed_at": "2026-11-07T06:56:18Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-07T11:52:18.297Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "f08fc533a141d59ab27d944a98b956cf0bb6cc98",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/SynrgStudio/seek",
+  "title": "SynrgStudio/seek",
+  "author": "SynrgStudio",
+  "publishedAt": "2026-11-08T05:01:14.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Fast file search for AI agents on Windows: an MCP server. Every drive in milliseconds, text in folders faster than ripgrep and fff, short answers.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "claude-code",
+      "cpp",
+      "file-search",
+      "grep",
+      "mcp",
+      "mcp-server",
+      "windows"
+    ],
+    "language": "C++",
+    "license": "GPL-3.0",
+    "pushed_at": "2026-11-08T06:56:30Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-08T08:00:02.555Z",
+  "statut": "nouveau"
+}

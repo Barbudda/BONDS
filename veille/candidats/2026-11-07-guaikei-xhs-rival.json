@@ -1,0 +1,43 @@
+{
+  "id": "1491b71b725a5a9bc1ae00d9c1b3ea5ecf7b7633",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/guaikei/xhs-rival",
+  "title": "guaikei/xhs-rival",
+  "author": "guaikei",
+  "publishedAt": "2026-11-06T07:41:43.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "小红薯竞品监控：对标账号 / 笔记数据 / 评论口碑 / 爆款动向，公开数据只读，输出结构化 JSON (XHS rival monitor: benchmark accounts, note data, comment reputation, viral moves)",
+  "raw": {
+    "topic": "claude-code-skills",
+    "topics": [
+      "agent-skills",
+      "ai-skills",
+      "claude-code-skills",
+      "claude-skills",
+      "codex-skills",
+      "competitor",
+      "cursor-skills",
+      "monitor",
+      "openclaw-skill",
+      "openclaw-skills",
+      "qoder-skill",
+      "rednote",
+      "rival",
+      "trae-skill",
+      "trae-work-skill",
+      "workbuddy-skill",
+      "workbuddy-skills",
+      "xhs",
+      "xiaohongshu"
+    ],
+    "language": "JavaScript",
+    "license": null,
+    "pushed_at": "2026-11-06T07:42:24Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-07T11:52:18.297Z",
+  "statut": "nouveau"
+}

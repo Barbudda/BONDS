@@ -1,0 +1,30 @@
+{
+  "id": "b9a3734c8017207beb083f3957e9d0aefb291438",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/bgildea/wordpress-mcp-server",
+  "title": "bgildea/wordpress-mcp-server",
+  "author": "bgildea",
+  "publishedAt": "2026-11-04T03:34:22.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "MCP server that lets Claude and other AI agents read a WordPress site and draft posts through the REST API",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "claude",
+      "mcp",
+      "mcp-server",
+      "typescript",
+      "wordpress"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-11-04T04:04:53Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-04T08:00:02.039Z",
+  "statut": "nouveau"
+}

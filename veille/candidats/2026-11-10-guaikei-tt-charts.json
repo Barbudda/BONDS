@@ -1,0 +1,42 @@
+{
+  "id": "121b8f33099edac951a09b64248d858757e9f954",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/guaikei/tt-charts",
+  "title": "guaikei/tt-charts",
+  "author": "guaikei",
+  "publishedAt": "2026-11-10T05:59:27.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "TikTok可视化报表：视频图表 / 互动趋势图 / 评论分布图 / 图表化交付，公开数据只读，把抓取结果整理成可对接 Excel 与 BI 的多语言图表化报表 (TikTok data charts: trend charts, comment distribution, visual reports)",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-skills",
+      "charts",
+      "claude-code-skills",
+      "claude-skills",
+      "codex-skills",
+      "cursor-skills",
+      "openclaw-skill",
+      "openclaw-skills",
+      "qoder-skill",
+      "reports",
+      "tiktok",
+      "trae-skill",
+      "trae-work-skill",
+      "video",
+      "visualization",
+      "workbuddy-skill",
+      "workbuddy-skills"
+    ],
+    "language": "JavaScript",
+    "license": null,
+    "pushed_at": "2026-11-10T06:00:04Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-10T08:01:39.745Z",
+  "statut": "nouveau"
+}

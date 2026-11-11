@@ -1,0 +1,29 @@
+{
+  "id": "122fba003920a74a2da218daf28dc4576f7bc8b8",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/silkyland/scaffold-my-plan",
+  "title": "silkyland/scaffold-my-plan",
+  "author": "silkyland",
+  "publishedAt": "2026-11-10T04:23:39.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Turns a plan's first milestone into a running slice with a placement contract, enforced boundaries, and a no-context probe",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "architecture",
+      "claude-code",
+      "scaffolding"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-11-10T06:38:49Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-10T08:01:39.745Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "533d7586c855e32df912f4db08889e333fe2d73d",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Zeotyn/groma",
+  "title": "Zeotyn/groma",
+  "author": "Zeotyn",
+  "publishedAt": "2026-11-04T07:48:27.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Lays out a project before you build: methodology setup, skill catalog, docs/ with ADRs, read-only brownfield survey and one AGENTS.md for Claude Code, Copilot, Gemini CLI, Cursor and Codex.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "adr",
+      "agent-skills",
+      "brownfield",
+      "claude-code",
+      "documentation",
+      "github-copilot",
+      "openspec"
+    ],
+    "language": "Shell",
+    "license": "MIT",
+    "pushed_at": "2026-11-04T08:00:40Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-04T08:00:02.039Z",
+  "statut": "nouveau"
+}

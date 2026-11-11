@@ -1,0 +1,29 @@
+{
+  "id": "0bf9394c6785f6b354ea453e0dc1e560ac68f02d",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Dhruvgera/test-and-regress",
+  "title": "Dhruvgera/test-and-regress",
+  "author": "Dhruvgera",
+  "publishedAt": "2026-11-08T05:51:05.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Set up test tools, write meaningful behavioral tests, and verify regression protection. A portable Agent Skill.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "codex",
+      "regression-testing",
+      "test-automation"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-08T05:51:28Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-08T08:00:02.555Z",
+  "statut": "nouveau"
+}

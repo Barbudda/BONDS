@@ -1,0 +1,40 @@
+{
+  "id": "8640ce62d451e09ebfdb13b57bf1de0f8b8d6460",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/anki1kr/thirty",
+  "title": "anki1kr/thirty",
+  "author": "anki1kr",
+  "publishedAt": "2026-11-11T05:20:30.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Thirty: 30 agent skills, not 300. One tested skill per stage, from idea to launch. Works in Claude Code, Codex, Cursor, Gemini CLI, opencode.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-memory",
+      "agent-skills",
+      "ai-agents",
+      "claude-code",
+      "claude-skills",
+      "codex",
+      "cursor",
+      "design-review",
+      "dpdp",
+      "gemini-cli",
+      "hackathon",
+      "opencode",
+      "seo",
+      "skills",
+      "startup",
+      "students"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-11T05:20:37Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-11T09:19:37.542Z",
+  "statut": "nouveau"
+}

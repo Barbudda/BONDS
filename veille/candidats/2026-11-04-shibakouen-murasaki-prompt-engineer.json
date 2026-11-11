@@ -1,0 +1,35 @@
+{
+  "id": "621fc14f4fab9eafde1b79430ebac4fc7e36d10f",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/shibakouen/murasaki-prompt-engineer",
+  "title": "shibakouen/murasaki-prompt-engineer",
+  "author": "shibakouen",
+  "publishedAt": "2026-11-04T07:44:21.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Murasaki Prompt Engineer: turn a loose request into a senior engineer's brief for Claude Code. Spawns cheap sub-agents to gather real project context, writes an executor-ready brief, then builds and verifies it.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "ai-agent",
+      "anthropic",
+      "claude",
+      "claude-code",
+      "developer-tools",
+      "llm",
+      "murasaki",
+      "open-source",
+      "productivity",
+      "prompt-engineering",
+      "subagents"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-11-04T07:50:21Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-04T08:00:02.039Z",
+  "statut": "nouveau"
+}

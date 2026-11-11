@@ -1,0 +1,34 @@
+{
+  "id": "e829113c85b140c1049382ef220f426c89494d66",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/zerochance1907/forgejury",
+  "title": "zerochance1907/forgejury",
+  "author": "zerochance1907",
+  "publishedAt": "2026-11-04T07:02:49.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "A lie detector for AI coding agents: re-checks what a build claims against what's actually on disk, and triangulates parallel agent builds. Zero dependencies.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "ai-agents",
+      "ci",
+      "claude-code",
+      "coding-agents",
+      "developer-tools",
+      "evaluation",
+      "llm",
+      "multi-agent",
+      "python",
+      "verification"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-04T07:02:56Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-04T08:00:02.039Z",
+  "statut": "nouveau"
+}

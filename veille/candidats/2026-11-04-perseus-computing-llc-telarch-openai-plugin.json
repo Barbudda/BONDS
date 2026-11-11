@@ -1,0 +1,36 @@
+{
+  "id": "7b9cf51278a803c41f34896c578db90795697964",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/Perseus-Computing-LLC/telarch-openai-plugin",
+  "title": "Perseus-Computing-LLC/telarch-openai-plugin",
+  "author": "Perseus-Computing-LLC",
+  "publishedAt": "2026-11-04T01:43:00.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Telarch for ChatGPT and Codex: a hosted MCP app at telarch.ai/mcp and a local stdio plugin for Harpe context budgets, Kibisis memory and Argus audit records.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "agent-memory",
+      "ai-agents",
+      "audit-log",
+      "chatgpt",
+      "chatgpt-apps",
+      "codex",
+      "codex-plugin",
+      "context-engineering",
+      "mcp",
+      "mcp-apps",
+      "mcp-server",
+      "python"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-11-04T07:15:04Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-04T08:00:02.039Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "0a6aeca4ba91bf804009814c81837414900ecae4",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/capaxelabs/beefi-ai-mcp",
+  "title": "Beefi (ai.beefi/mcp)",
+  "author": "ai.beefi",
+  "publishedAt": "2026-11-09T18:29:48.510Z",
+  "stars": 0,
+  "score": 2,
+  "description": "US public company data from SEC EDGAR: financials, insider trades, 13F holdings, filings and macro.",
+  "raw": {
+    "name": "ai.beefi/mcp",
+    "version": "0.2.1",
+    "repository": "https://github.com/capaxelabs/beefi-ai-mcp",
+    "websiteUrl": "https://www.beefi.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-11-09T18:29:48.510711Z"
+  },
+  "collecteLe": "2026-11-10T08:01:39.745Z",
+  "statut": "nouveau"
+}

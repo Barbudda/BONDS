@@ -65,6 +65,14 @@ const IGNORER_DIRS = new Set([
   ".claude-flow", ".swarm", ".hive-mind", ".ruflo", ".agents", ".cursor", ".github", "src-tauri",
 ]);
 /**
+ * Sorties de construction aux noms variables : `.next-dev-1` d'un serveur de développement, et
+ * surtout `.next-corrompu-<heure>` que laisse le contournement de R19 sous OneDrive. Elles
+ * échappaient à la liste ci-dessus, qui ne compare que des noms exacts, et leurs fichiers
+ * compilés déclenchaient des signaux par paquets : un `polyfills.js` contient « 0123456789 »,
+ * qui se lisait comme un numéro de téléphone factice, et des dégradés à 176 teintes.
+ */
+const IGNORER_PREFIXES = [".next-", ".nuxt-", ".output-", "dist-", "build-"];
+/**
  * Matière d'entrée, pas contenu livré : brief d'un client, prompt de départ, textes bruts, photos
  * avant tri. Ces documents citent souvent des messages réels, emojis et tirets compris ; les auditer
  * polluerait le verdict. Chemins relatifs à la racine du projet, séparateurs POSIX.
@@ -112,6 +120,7 @@ function collecter(proj) {
     try { entries = readdirSync(dir, { withFileTypes: true }); } catch { return; }
     for (const e of entries) {
       if (IGNORER_DIRS.has(e.name)) continue;
+      if (IGNORER_PREFIXES.some((p) => e.name.startsWith(p))) continue;
       const p = join(dir, e.name);
       const rel = posix(p.startsWith(proj) ? p.slice(proj.length + 1) : p);
       if (IGNORER_CHEMINS.some((c) => rel === c || rel.startsWith(c + "/"))) continue;

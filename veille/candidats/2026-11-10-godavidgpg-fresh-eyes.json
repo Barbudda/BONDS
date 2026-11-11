@@ -1,0 +1,33 @@
+{
+  "id": "ad681f8e3866e17637905a645cedcb8fab2eaca5",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/godavidgpg/fresh-eyes",
+  "title": "godavidgpg/fresh-eyes",
+  "author": "godavidgpg",
+  "publishedAt": "2026-11-10T04:47:14.000Z",
+  "stars": 1,
+  "score": 5,
+  "description": "Agent skill that QAs UI/UX the way a first-time human sees it: screenshot-first blind reading, then verify with Playwright. Grounded in HCI research + unslop design lens.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "accessibility",
+      "agent-skills",
+      "claude-code",
+      "claude-skill",
+      "design-review",
+      "playwright",
+      "qa",
+      "usability",
+      "ux"
+    ],
+    "language": "JavaScript",
+    "license": "CC-BY-4.0",
+    "pushed_at": "2026-11-10T04:47:21Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-10T08:01:39.745Z",
+  "statut": "nouveau"
+}

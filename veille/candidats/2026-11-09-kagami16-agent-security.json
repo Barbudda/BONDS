@@ -1,0 +1,32 @@
+{
+  "id": "248d46b53890b95792be83269708cf503574fdfb",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/KaGaMi16/agent-security",
+  "title": "KaGaMi16/agent-security",
+  "author": "KaGaMi16",
+  "publishedAt": "2026-11-09T06:12:43.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Host-agnostic security self-check skill for AI coding agents: repo preflight, host configuration audit, incident response, and pinned skill-pack integrity checks.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "ai-security",
+      "claude-code",
+      "codex",
+      "defensive-security",
+      "prompt-injection",
+      "supply-chain-security"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-09T07:08:20Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-09T08:00:02.847Z",
+  "statut": "nouveau"
+}

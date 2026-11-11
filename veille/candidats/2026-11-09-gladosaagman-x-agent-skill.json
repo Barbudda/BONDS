@@ -1,0 +1,34 @@
+{
+  "id": "4d0746b9170d6bfdc765914205ad262eb3ec49c1",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/gladosAagman/x-agent-skill",
+  "title": "gladosAagman/x-agent-skill",
+  "author": "gladosAagman",
+  "publishedAt": "2026-11-09T06:42:00.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Fifteen Claude skills and two agents that run an X (Twitter) account: hook scoring, X's weighted character count, threads, a virality engine, voice profiling, a reply ledger and a one-command pre-flight. Nothing posts without you.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude",
+      "claude-code",
+      "claude-plugin",
+      "content-creation",
+      "humanizer",
+      "python",
+      "social-media",
+      "twitter",
+      "x"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-09T06:49:30Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-09T08:00:02.847Z",
+  "statut": "nouveau"
+}

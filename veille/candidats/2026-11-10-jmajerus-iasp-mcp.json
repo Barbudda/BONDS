@@ -1,0 +1,29 @@
+{
+  "id": "c3d3cb2fa2e1777bac01aa714e5d6d6564fe42c0",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/jmajerus/iasp-mcp",
+  "title": "jmajerus/iasp-mcp",
+  "author": "jmajerus",
+  "publishedAt": "2026-11-10T02:29:15.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Informative Authoring Semantics Profile (IASP) MCP server: compositional authoring intent vocabulary, Markdown validation, and Pandoc/Ghost rendering",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "authoring",
+      "authoring-pipeline",
+      "authoring-tool",
+      "mcp-server",
+      "mcp-tools"
+    ],
+    "language": "TypeScript",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-11-10T05:29:12Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-10T08:01:39.745Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "b72995c94b6e8e5013d5162384233b92ebe8de7f",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/knk1313/quick-research",
+  "title": "knk1313/quick-research",
+  "author": "knk1313",
+  "publishedAt": "2026-11-04T07:07:05.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "軽い知識の質問に、形と深さをそろえた答えを返し、数字・年・固有名詞を出典と照合するClaude Codeのスキル",
+  "raw": {
+    "topic": "claude-code-skills",
+    "topics": [
+      "claude-code",
+      "claude-code-plugin",
+      "claude-code-skills",
+      "fact-checking",
+      "research"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-04T07:22:31Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-04T08:00:02.039Z",
+  "statut": "nouveau"
+}

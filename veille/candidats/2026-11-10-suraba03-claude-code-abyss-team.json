@@ -1,0 +1,34 @@
+{
+  "id": "63d401164ceda602d667c2acad6247f393cda6c6",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/Suraba03/claude-code-abyss-team",
+  "title": "Suraba03/claude-code-abyss-team",
+  "author": "Suraba03",
+  "publishedAt": "2026-11-10T07:11:08.000Z",
+  "stars": 0,
+  "score": 0,
+  "description": "Claude Code multi-agent team template: a lead + two parallel lanes in git worktrees, fresh-context reviewers, read-only trainee models (Codex/DeepSeek/GLM), evidence-based done, model:effort routing that learns. Made in Abyss themed.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "agentic-coding",
+      "ai-agents",
+      "claude",
+      "claude-code",
+      "codex",
+      "git-worktree",
+      "made-in-abyss",
+      "multi-agent",
+      "superpowers",
+      "template"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-10T07:41:13Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-10T08:01:39.745Z",
+  "statut": "nouveau"
+}

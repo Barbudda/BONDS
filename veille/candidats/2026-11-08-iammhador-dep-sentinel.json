@@ -1,0 +1,34 @@
+{
+  "id": "2d002f2c2b176cb790751077a2295264b21c5dc5",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/iammhador/dep-sentinel",
+  "title": "iammhador/dep-sentinel",
+  "author": "iammhador",
+  "publishedAt": "2026-11-08T06:28:19.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Multi-scanner dependency security for any project: find, fix and block vulnerable packages before you push. A Claude Code skill.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "claude-code",
+      "claude-skill",
+      "dependency-audit",
+      "devsecops",
+      "osv",
+      "pre-push-hook",
+      "secret-scanning",
+      "security",
+      "supply-chain-security",
+      "vulnerability-scanner"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-08T07:02:31Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-08T08:00:02.555Z",
+  "statut": "nouveau"
+}

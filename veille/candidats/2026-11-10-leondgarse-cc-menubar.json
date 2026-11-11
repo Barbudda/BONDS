@@ -1,0 +1,31 @@
+{
+  "id": "0bf9ac7f9fb274254d2f8a3b7250bc5dfbbc0427",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/leondgarse/cc-menubar",
+  "title": "leondgarse/cc-menubar",
+  "author": "leondgarse",
+  "publishedAt": "2026-11-10T04:50:10.000Z",
+  "stars": 0,
+  "score": 1,
+  "description": "macOS menu bar monitor for Claude Code sessions on your Mac and SSH servers: waiting / working / idle, 5-hour and weekly usage, click to jump to the tmux pane.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "claude-code",
+      "macos",
+      "menubar",
+      "monitoring",
+      "ssh",
+      "swift",
+      "tmux"
+    ],
+    "language": "Swift",
+    "license": "MIT",
+    "pushed_at": "2026-11-10T07:47:14Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-10T08:01:39.745Z",
+  "statut": "nouveau"
+}

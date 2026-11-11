@@ -1,0 +1,23 @@
+{
+  "id": "9959edc416b76a18eb81c05ba92b80121f329777",
+  "source": "marketplaces",
+  "kind": "plugin",
+  "url": "https://github.com/anthropics/claude-plugins-official/tree/main/plugins/champion-kit",
+  "title": "champion-kit (claude-plugins-official)",
+  "author": "Anthropic",
+  "publishedAt": null,
+  "stars": 0,
+  "score": 7,
+  "description": "Help Claude Code champions run hackathons and office hours, find patterns worth sharing, help teammates climb the steps of AI adoption, and write a shareable AI maturity report.",
+  "raw": {
+    "marketplace": "anthropics/claude-plugins-official",
+    "name": "champion-kit",
+    "category": "productivity",
+    "version": null,
+    "homepage": "https://github.com/anthropics/claude-plugins-official/tree/main/plugins/champion-kit",
+    "keywords": [],
+    "source": "./plugins/champion-kit"
+  },
+  "collecteLe": "2026-11-07T11:52:18.297Z",
+  "statut": "nouveau"
+}

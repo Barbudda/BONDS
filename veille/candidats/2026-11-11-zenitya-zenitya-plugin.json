@@ -1,0 +1,29 @@
+{
+  "id": "78041f224d10e2d466a5de25e706d2d2bdc35459",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Zenitya/zenitya-plugin",
+  "title": "Zenitya/zenitya-plugin",
+  "author": "Zenitya",
+  "publishedAt": "2026-11-11T07:13:56.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Zenitya plugin: your team's custom tools and skills in every agent, through one MCP connection.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-plugins",
+      "agent-skills",
+      "claude-code-plugin",
+      "codex-plugin",
+      "mcp"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-11-11T07:21:22Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-11T09:19:37.542Z",
+  "statut": "nouveau"
+}

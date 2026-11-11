@@ -1,0 +1,34 @@
+{
+  "id": "b231601ceeba92818bd74581493206ac185be042",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/aymardkouakou/claude-gh-skills",
+  "title": "aymardkouakou/claude-gh-skills",
+  "author": "aymardkouakou",
+  "publishedAt": "2026-11-05T02:09:43.000Z",
+  "stars": 1,
+  "score": 5,
+  "description": "Claude Code skills for traceable, GitHub-driven development: issues in Projects and epics, change traceability (ISO 27001/9001/12207, ITIL, SOC 2), security and payment checks.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "anthropic",
+      "claude-code",
+      "claude-skills",
+      "devsecops",
+      "github-cli",
+      "github-projects",
+      "iso-27001",
+      "mobile-money",
+      "traceability"
+    ],
+    "language": "Python",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-11-05T04:37:06Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-05T08:00:02.668Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "ccb34b5516cf7d1080b3fd585cf18b00ff92e1bf",
+  "source": "npm",
+  "kind": "skill",
+  "url": "https://www.npmjs.com/package/@missing-elements/h5p-verify",
+  "title": "@missing-elements/h5p-verify",
+  "author": "alekswebnet",
+  "publishedAt": "2026-11-10T02:08:22.119Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Plays an .h5p package in a headless browser through h5p-offline-player and reports whether it works: start-up, errors, missing libraries, a screenshot. The last check before a generated package is handed to anyone.",
+  "raw": {
+    "version": "1.5.0",
+    "repository": "https://github.com/missing-elements/h5p-offline-player",
+    "homepage": "https://github.com/missing-elements/h5p-offline-player/tree/main/packages/verify#readme",
+    "license": "MIT",
+    "keywords": [
+      "h5p",
+      "verify",
+      "test",
+      "playwright",
+      "headless",
+      "elearning",
+      "cli",
+      "agent-skill"
+    ],
+    "downloadsWeekly": 407,
+    "keyword": "agent-skill"
+  },
+  "collecteLe": "2026-11-10T08:01:39.745Z",
+  "statut": "nouveau"
+}

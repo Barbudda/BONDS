@@ -1,0 +1,30 @@
+{
+  "id": "2e4acbe8a14298718086d9c3ed1e87546a105791",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/mark-hallam/mstack",
+  "title": "mark-hallam/mstack",
+  "author": "mark-hallam",
+  "publishedAt": "2026-11-04T07:37:37.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Skills for people and their AI agents, agent agnostic. First skill: rounds of independent AI design review until every user journey scores 10 out of 10.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "codex",
+      "evaluation",
+      "mcp",
+      "ux"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-04T07:52:27Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-04T08:00:02.039Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "b74c7539204bf6c7564db8b75dfcc8ff137fee9e",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/xdfwxg/agent-skill-pack",
+  "title": "xdfwxg/agent-skill-pack",
+  "author": "xdfwxg",
+  "publishedAt": "2026-11-05T07:19:49.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Production-tested, zero-dependency skills for AI agents",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "bash",
+      "bounty",
+      "changelog",
+      "claude",
+      "excel",
+      "github-issues",
+      "python",
+      "workbuddy",
+      "zero-dependency"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-05T07:20:07Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-05T08:00:02.668Z",
+  "statut": "nouveau"
+}

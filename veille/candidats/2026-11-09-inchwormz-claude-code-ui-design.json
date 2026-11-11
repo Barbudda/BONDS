@@ -1,0 +1,31 @@
+{
+  "id": "679deeeadbcac0af405a61dbda20c152c82c1460",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/inchwormz/claude-code-ui-design",
+  "title": "inchwormz/claude-code-ui-design",
+  "author": "inchwormz",
+  "publishedAt": "2026-11-09T08:00:12.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "DESIGN.md template, ban list, prompts and a review skill that stop Claude Code and Codex making generic-looking websites.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-coding",
+      "claude-code",
+      "codex",
+      "design-md",
+      "frontend-design",
+      "ui-design"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-11-09T08:00:18Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-09T08:00:02.847Z",
+  "statut": "nouveau"
+}

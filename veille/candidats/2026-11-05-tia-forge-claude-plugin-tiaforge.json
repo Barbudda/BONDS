@@ -1,0 +1,36 @@
+{
+  "id": "d400a954aac04eecb9a9b486ceb4028bb9e01a4d",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/tia-forge/claude-plugin-tiaforge",
+  "title": "tia-forge/claude-plugin-tiaforge",
+  "author": "tia-forge",
+  "publishedAt": "2026-11-05T01:39:06.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Claude Code plugin for Siemens TIA Portal automation (TIA Forge): 5 skills, 4 slash commands, TiaLink MCP gateway. 博途工程自动化。",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "automation",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-plugin",
+      "industrial-automation",
+      "lad",
+      "mcp",
+      "openness",
+      "plc",
+      "scl",
+      "siemens",
+      "tia-portal"
+    ],
+    "language": "Shell",
+    "license": "CC-BY-4.0",
+    "pushed_at": "2026-11-05T01:43:38Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-05T08:00:02.668Z",
+  "statut": "nouveau"
+}

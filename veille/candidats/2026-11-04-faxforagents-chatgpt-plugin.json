@@ -1,0 +1,35 @@
+{
+  "id": "2e1b61a8316809cb2c5e400336ac6d73b8cc9aee",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/faxforagents/chatgpt-plugin",
+  "title": "faxforagents/chatgpt-plugin",
+  "author": "faxforagents",
+  "publishedAt": "2026-11-04T01:43:35.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "ChatGPT plugin package for Fax for Agents: the hosted MCP server with OAuth and a setup skill. Fax for Agents is a fax API, a hosted MCP server and SDKs built so AI agents can send and receive faxes. It is made by JSB Holdings LLC.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "agent-tools",
+      "ai-agents",
+      "chatgpt",
+      "chatgpt-apps",
+      "chatgpt-plugin",
+      "fax",
+      "fax-api",
+      "llm-tools",
+      "mcp",
+      "mcp-server",
+      "openai"
+    ],
+    "language": "Shell",
+    "license": "MIT",
+    "pushed_at": "2026-11-04T05:00:03Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-04T08:00:02.039Z",
+  "statut": "nouveau"
+}

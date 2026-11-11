@@ -1,0 +1,34 @@
+{
+  "id": "83105365656d8b8a314326db5520dfce3856cfee",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/eclecticv/stack-maximizer",
+  "title": "eclecticv/stack-maximizer",
+  "author": "eclecticv",
+  "publishedAt": "2026-11-08T03:18:26.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Agent skill: find every GTM tool you pay for, kill the duplicates, fill the gaps. Local-only audit with deterministic keep/kill scoring and a 30/60/90 roadmap.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "andorlabs",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-skills",
+      "go-to-market",
+      "martech",
+      "revops",
+      "saas-management",
+      "skills"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-08T03:18:33Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-08T08:00:02.555Z",
+  "statut": "nouveau"
+}

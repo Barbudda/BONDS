@@ -1,0 +1,26 @@
+{
+  "id": "f69409713b794409d31c76bb4ca1a7b5b6ba2b82",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://www.aimochi.ai/blog_detail/20261107",
+  "title": "AIMochi (ai.aimochi/notes)",
+  "author": "ai.aimochi",
+  "publishedAt": "2026-11-08T04:17:55.774Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Read-only access to your AIMochi meeting notes: list, search and read transcripts and summaries.",
+  "raw": {
+    "name": "ai.aimochi/notes",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://www.aimochi.ai/blog_detail/20261107/",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-11-08T04:17:55.774243Z"
+  },
+  "collecteLe": "2026-11-08T08:00:02.555Z",
+  "statut": "nouveau"
+}

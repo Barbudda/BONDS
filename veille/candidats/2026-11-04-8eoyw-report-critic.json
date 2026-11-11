@@ -1,0 +1,30 @@
+{
+  "id": "55ce4df8fb88bf8df8fe3f7f8131e141cfcb6b5c",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/8eoyw/report-critic",
+  "title": "8eoyw/report-critic",
+  "author": "8eoyw",
+  "publishedAt": "2026-11-04T03:03:13.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Adversarial course-report reviewer for Claude Code: grades your report against the teacher's rubric with a dedicated subagent, then verifies every finding",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "claude-code-skills",
+      "claude-skills",
+      "report-review",
+      "rubric"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-11-04T03:03:20Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-04T08:00:02.039Z",
+  "statut": "nouveau"
+}

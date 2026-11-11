@@ -1,0 +1,20 @@
+{
+  "id": "22b7ffc419cf40111b040636cbcaf5317af8bded",
+  "source": "atom-feeds",
+  "kind": "plugin",
+  "url": "https://github.com/anthropics/claude-plugins-official/commit/f3700b581c4f4df3b69cba3e276b23042f1bf200",
+  "title": "anthropics/claude-plugins-official — security-guidance: set an environment variable for the launcher's int…",
+  "author": "mhegazy",
+  "publishedAt": "2026-11-09T18:55:10.000Z",
+  "stars": 0,
+  "score": 6,
+  "description": "security-guidance: set an environment variable for the launcher's interpreter probes sg-python.sh asks a candidate interpreter for its version and, for a packaged Windows alias, for its real path, with `python -c`. Both calls import only os and sys, so they now run with PYTHONSAFEPATH=1, which tell",
+  "raw": {
+    "repo": "anthropics/claude-plugins-official",
+    "feed": "commits",
+    "feedUrl": "https://github.com/anthropics/claude-plugins-official/commits.atom",
+    "entryId": "tag:github.com,2008:Grit::Commit/f3700b581c4f4df3b69cba3e276b23042f1bf200"
+  },
+  "collecteLe": "2026-11-10T08:01:39.745Z",
+  "statut": "nouveau"
+}

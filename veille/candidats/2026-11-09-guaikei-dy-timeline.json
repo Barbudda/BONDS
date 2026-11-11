@@ -1,0 +1,43 @@
+{
+  "id": "c28719c4528bc8b252141081644d1ae04c99faf0",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/guaikei/dy-timeline",
+  "title": "guaikei/dy-timeline",
+  "author": "guaikei",
+  "publishedAt": "2026-11-09T05:54:35.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "抖音成长时间线：发文节奏 / 历史作品 / 活动前后 / 话题升温，公开数据只读，按发布时间排布并回溯 (Douyin posting timeline: publishing rhythm, post history, before/after, topic rise)",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-skills",
+      "analytics",
+      "claude-code-skills",
+      "claude-skills",
+      "codex-skills",
+      "content-history",
+      "cursor-skills",
+      "douyin",
+      "openclaw-skill",
+      "openclaw-skills",
+      "posting-rhythm",
+      "qoder-skill",
+      "timeline",
+      "trae-skill",
+      "trae-work-skill",
+      "video",
+      "workbuddy-skill",
+      "workbuddy-skills"
+    ],
+    "language": "JavaScript",
+    "license": null,
+    "pushed_at": "2026-11-09T05:55:22Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-09T08:00:02.847Z",
+  "statut": "nouveau"
+}

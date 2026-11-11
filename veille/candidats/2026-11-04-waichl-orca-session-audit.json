@@ -1,0 +1,28 @@
+{
+  "id": "39bf41013a25347979992c5425630d718e222fa4",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/WaichL/orca-session-audit",
+  "title": "WaichL/orca-session-audit",
+  "author": "WaichL",
+  "publishedAt": "2026-11-04T04:01:03.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Audit live Orca workspace sessions: one-line summary, close call, and files touched.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "dsh",
+      "orca",
+      "session-management"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-04T04:10:30Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-04T08:00:02.039Z",
+  "statut": "nouveau"
+}

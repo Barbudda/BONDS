@@ -1,0 +1,34 @@
+{
+  "id": "650743d56d42f71b6b4e0d4280e2ac5e4a80e90b",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/hamarshehmhmd/egresswall",
+  "title": "hamarshehmhmd/egresswall",
+  "author": "hamarshehmhmd",
+  "publishedAt": "2026-11-08T07:28:51.000Z",
+  "stars": 0,
+  "score": 1,
+  "description": "Local egress boundary for AI dev tools: see and stop what agents and API clients silently send out.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "agpl",
+      "ai-agents",
+      "claude-code",
+      "developer-tools",
+      "dlp",
+      "egress",
+      "privacy",
+      "proxy",
+      "security",
+      "telemetry"
+    ],
+    "language": "Python",
+    "license": "AGPL-3.0",
+    "pushed_at": "2026-11-08T07:34:33Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-08T08:00:02.555Z",
+  "statut": "nouveau"
+}

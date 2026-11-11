@@ -1,0 +1,36 @@
+{
+  "id": "2d07147ee4652ad2342dd24303fa29d9dac4369d",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/georgesmomo/idea-to-motion",
+  "title": "georgesmomo/idea-to-motion",
+  "author": "georgesmomo",
+  "publishedAt": "2026-11-09T05:31:42.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Turn any idea into a motion-design video: one line in, an MP4 with music, sound effects and voice-over out. Agent skill for Claude Code, Codex, Cursor. 14 styles, local, no API key.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-video",
+      "claude-code",
+      "claude-skills",
+      "explainer-video",
+      "gsap",
+      "hyperframes",
+      "kinetic-typography",
+      "motion-design",
+      "motion-graphics",
+      "text-to-video",
+      "video-generation"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-11-09T05:31:52Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-09T08:00:02.847Z",
+  "statut": "nouveau"
+}

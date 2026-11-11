@@ -1,0 +1,29 @@
+{
+  "id": "3139ee50139773a69008aa4be49bda7312d18815",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/aitrainingdatabroker/blog-mcp-server",
+  "title": "aitrainingdatabroker/blog-mcp-server",
+  "author": "aitrainingdatabroker",
+  "publishedAt": "2026-11-09T03:34:45.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Public read-only MCP server for the AI Training Data Broker blog: company data licensing for AI labs.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-training-data",
+      "cli",
+      "data-licensing",
+      "mcp"
+    ],
+    "language": "JavaScript",
+    "license": null,
+    "pushed_at": "2026-11-09T04:22:08Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-09T08:00:02.847Z",
+  "statut": "nouveau"
+}

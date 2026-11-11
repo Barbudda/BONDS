@@ -1,0 +1,39 @@
+{
+  "id": "a6045cc753ee43b9fc019f540e94d85a17ae8510",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/fluentci-io/skills",
+  "title": "fluentci-io/skills",
+  "author": "fluentci-io",
+  "publishedAt": "2026-11-10T05:55:17.000Z",
+  "stars": 1,
+  "score": 5,
+  "description": "Agent skills for CI/CD pipelines, pipeline as code, GitHub Actions, WebAssembly modules, build caching, and CI services with FluentCI.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "automation",
+      "build-caching",
+      "ci-cd",
+      "continuous-delivery",
+      "continuous-integration",
+      "devops",
+      "fluentci",
+      "github-actions",
+      "gitlab-ci",
+      "pipeline-as-code",
+      "skills-sh",
+      "wasm",
+      "webassembly"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-11-10T06:21:32Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-10T08:01:39.745Z",
+  "statut": "nouveau"
+}

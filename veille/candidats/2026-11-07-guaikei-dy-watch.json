@@ -1,0 +1,43 @@
+{
+  "id": "9e6d5ede9f56f4fd1307c8e42a7e23b31d16e5b3",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/guaikei/dy-watch",
+  "title": "guaikei/dy-watch",
+  "author": "guaikei",
+  "publishedAt": "2026-11-07T05:13:14.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "抖音舆情监控：评论情绪 / 负面预警 / 品牌提及 / 口碑风向，公开数据只读，输出结构化 JSON (Douyin sentiment watch: comment mood, negative alert, brand mention, reputation trend)",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-skills",
+      "claude-code-skills",
+      "claude-skills",
+      "codex-skills",
+      "cursor-skills",
+      "douyin",
+      "monitor",
+      "openclaw-skill",
+      "openclaw-skills",
+      "qoder-skill",
+      "reputation",
+      "sentiment",
+      "trae-skill",
+      "trae-work-skill",
+      "video",
+      "watch",
+      "workbuddy-skill",
+      "workbuddy-skills"
+    ],
+    "language": "JavaScript",
+    "license": null,
+    "pushed_at": "2026-11-07T05:14:01Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-07T11:52:18.297Z",
+  "statut": "nouveau"
+}

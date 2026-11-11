@@ -1,0 +1,29 @@
+{
+  "id": "9206e17aa58933d12264e0c65865deaf8248d584",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/meaning-infinite/comsol-model-check",
+  "title": "meaning-infinite/comsol-model-check",
+  "author": "meaning-infinite",
+  "publishedAt": "2026-11-10T05:20:42.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "上机前体检 COMSOL 模型：材料单位与截断、端口口径、衍射级、网格、PARDISO（波动光学 ewfd 为主）",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "comsol",
+      "simulation",
+      "wave-optics"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-10T05:20:53Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-10T08:01:39.745Z",
+  "statut": "nouveau"
+}

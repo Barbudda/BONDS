@@ -1,0 +1,30 @@
+{
+  "id": "b96226020c96ca55c073c45af07f4d18f5a5afde",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/dyunwei/fiftyapi",
+  "title": "dyunwei/fiftyapi",
+  "author": "dyunwei",
+  "publishedAt": "2026-11-04T01:29:37.000Z",
+  "stars": 0,
+  "score": 1,
+  "description": "Lightweight AI gateway for small teams: share Claude Code, Codex and Antigravity accounts with per-user USD quotas. Single Go binary + SQLite.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "ai-gateway",
+      "claude-code",
+      "codex",
+      "codex-app",
+      "codex-cli",
+      "golang"
+    ],
+    "language": "Go",
+    "license": "LGPL-3.0",
+    "pushed_at": "2026-11-04T07:54:47Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-04T08:00:02.039Z",
+  "statut": "nouveau"
+}

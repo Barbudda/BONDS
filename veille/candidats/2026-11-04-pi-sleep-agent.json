@@ -1,0 +1,31 @@
+{
+  "id": "381d263709552851e26d82ce95f13126cd4aa08c",
+  "source": "npm",
+  "kind": "skill",
+  "url": "https://www.npmjs.com/package/pi-sleep-agent",
+  "title": "pi-sleep-agent",
+  "author": "aydinnyunus",
+  "publishedAt": "2026-11-03T21:04:54.827Z",
+  "stars": 0,
+  "score": 4,
+  "description": "A reviewable sleep and dream cycle for Pi agent memory.",
+  "raw": {
+    "version": "0.8.20",
+    "repository": "https://github.com/aydinnyunus/sleep",
+    "homepage": "https://github.com/aydinnyunus/sleep#readme",
+    "license": "MIT",
+    "keywords": [
+      "pi-package",
+      "pi",
+      "pi-extension",
+      "agent-skill",
+      "memory",
+      "sleep",
+      "replay"
+    ],
+    "downloadsWeekly": 2359,
+    "keyword": "agent-skill"
+  },
+  "collecteLe": "2026-11-04T08:00:02.039Z",
+  "statut": "nouveau"
+}

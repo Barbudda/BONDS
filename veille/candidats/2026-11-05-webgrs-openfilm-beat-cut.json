@@ -1,0 +1,32 @@
+{
+  "id": "b9b5bc4773b5975173876544e906efd697d71e5d",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/WEBGRS/openfilm-beat-cut",
+  "title": "WEBGRS/openfilm-beat-cut",
+  "author": "WEBGRS",
+  "publishedAt": "2026-11-05T06:11:21.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "An OpenFilm skill: a film cut to its music, every change on a beat.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "beat-tracking",
+      "claude-code",
+      "music",
+      "openfilm",
+      "openfilm-skill",
+      "video",
+      "video-editing"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-11-05T06:11:26Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-05T08:00:02.668Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "8a743c762d0602adb38eaeda4b923bcdc26b4a27",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/Busaschie/CRM_KI_Agenten_Showcase",
+  "title": "Busaschie/CRM_KI_Agenten_Showcase",
+  "author": "Busaschie",
+  "publishedAt": "2026-11-10T07:43:41.000Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Ein Django-CRM für die Personalvermittlung. Bedient wird per Sprache oder Text über Claude; Claude greift über einen MCP-Server auf das CRM",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "agents",
+      "claude",
+      "claude-code",
+      "django",
+      "mcp-server",
+      "python",
+      "webhook"
+    ],
+    "language": null,
+    "license": "NOASSERTION",
+    "pushed_at": "2026-11-10T07:58:27Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-10T08:01:39.745Z",
+  "statut": "nouveau"
+}

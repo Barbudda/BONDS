@@ -1,0 +1,37 @@
+{
+  "id": "9e1fc3534d3d9e6b35a61b3cfb6db0550c9efcd7",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/maumoya/crawlhound",
+  "title": "maumoya/crawlhound",
+  "author": "maumoya",
+  "publishedAt": "2026-11-10T04:48:46.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Read-only web spider for Claude Code: say what data you want, get JSON lines plus a map of every page, SPA state, form and API. robots.txt, 1 req/s, writes blocked.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-skill",
+      "crawlhound",
+      "data-extraction",
+      "playwright",
+      "read-only",
+      "robots-txt",
+      "spa",
+      "spider",
+      "web-crawler",
+      "web-scraping"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-10T07:38:52Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-10T08:01:39.745Z",
+  "statut": "nouveau"
+}

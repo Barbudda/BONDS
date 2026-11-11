@@ -1,0 +1,29 @@
+{
+  "id": "7d25dacf19edad3d263bb1c2859aee96111b23db",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/trongtrd/data-story-slide-deck",
+  "title": "trongtrd/data-story-slide-deck",
+  "author": "trongtrd",
+  "publishedAt": "2026-11-08T05:49:03.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Stage-gated agent skills that turn reports and data into clear, editable PowerPoint decks with checked data traceability.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code-plugin",
+      "data-storytelling",
+      "powerpoint",
+      "presentations"
+    ],
+    "language": "Python",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-11-08T07:37:04Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-08T08:00:02.555Z",
+  "statut": "nouveau"
+}

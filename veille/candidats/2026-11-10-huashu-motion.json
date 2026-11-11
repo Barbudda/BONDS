@@ -1,0 +1,32 @@
+{
+  "id": "690246bf3eded3c57ff0fea52d552c7f1d5bfc1f",
+  "source": "npm",
+  "kind": "skill",
+  "url": "https://www.npmjs.com/package/huashu-motion",
+  "title": "huashu-motion",
+  "author": "GitHub Actions",
+  "publishedAt": "2026-11-10T00:19:30.091Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Make motion graphics with your own coding agent — point at the frame to change it. Open, local, with sound.",
+  "raw": {
+    "version": "0.4.0",
+    "repository": "https://github.com/alchaincyf/huashu-motion",
+    "homepage": "https://github.com/alchaincyf/huashu-motion#readme",
+    "license": "MIT",
+    "keywords": [
+      "motion-graphics",
+      "animation",
+      "agent-skill",
+      "claude-code",
+      "codex",
+      "video",
+      "gsap",
+      "launch-video"
+    ],
+    "downloadsWeekly": 1101,
+    "keyword": "agent-skill"
+  },
+  "collecteLe": "2026-11-10T08:01:39.745Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,41 @@
+{
+  "id": "640081be87bc6f5f31639178731366b8be70cec3",
+  "source": "npm",
+  "kind": "skill",
+  "url": "https://www.npmjs.com/package/glimmervoid",
+  "title": "glimmervoid",
+  "author": "GitHub Actions",
+  "publishedAt": "2026-11-04T22:34:57.504Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Mission control that ships. Not a terminal multiplexer: Claude Code, Codex, Kimi Code and Grok each work in their own git worktree. Only the one that needs you asks for your attention.",
+  "raw": {
+    "version": "0.52.1",
+    "repository": "https://github.com/johncwaters/glimmervoid",
+    "homepage": "https://glimmervoid.dev",
+    "license": "MIT",
+    "keywords": [
+      "claude",
+      "claude-code",
+      "codex",
+      "kimi-code",
+      "coding-agents",
+      "ai-agents",
+      "agent-orchestrator",
+      "agent-manager",
+      "parallel-agents",
+      "git-worktree",
+      "terminal",
+      "dashboard",
+      "session-manager",
+      "xterm",
+      "windows",
+      "linux",
+      "macos"
+    ],
+    "downloadsWeekly": 118369,
+    "keyword": "claude-code"
+  },
+  "collecteLe": "2026-11-05T08:00:02.668Z",
+  "statut": "nouveau"
+}

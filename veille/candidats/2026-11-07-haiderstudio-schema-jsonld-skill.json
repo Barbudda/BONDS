@@ -1,0 +1,32 @@
+{
+  "id": "a55ef24e818d9f33fa5e88500c4e0c401c7f3b0a",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/haiderstudio/schema-jsonld-skill",
+  "title": "haiderstudio/schema-jsonld-skill",
+  "author": "haiderstudio",
+  "publishedAt": "2026-11-06T10:49:17.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Write one JSON-LD block from real page content, never invent a field.",
+  "raw": {
+    "topic": "claude-code-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "claude-code",
+      "claude-code-skills",
+      "json-ld",
+      "mit",
+      "open-source",
+      "schema"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-06T10:52:06Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-07T11:52:18.297Z",
+  "statut": "nouveau"
+}

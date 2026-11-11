@@ -1,0 +1,30 @@
+{
+  "id": "f6fb2674fa187c9b5d4a1088eb7033679971c708",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/RealUptimeHQ/realuptime-mcp",
+  "title": "RealUptimeHQ/realuptime-mcp",
+  "author": "RealUptimeHQ",
+  "publishedAt": "2026-11-05T03:27:12.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Hosted MCP server for RealUptime: outage checks, monitors, incidents, status pages and error issues",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "monitoring",
+      "status-page",
+      "uptime-monitoring"
+    ],
+    "language": null,
+    "license": null,
+    "pushed_at": "2026-11-05T03:27:20Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-05T08:00:02.668Z",
+  "statut": "nouveau"
+}

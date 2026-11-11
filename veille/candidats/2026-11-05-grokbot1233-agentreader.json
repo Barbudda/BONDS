@@ -1,0 +1,32 @@
+{
+  "id": "0826f61e49f5c105993fdd206e4bf7a7691d9eb0",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/grokbot1233/agentreader",
+  "title": "grokbot1233/agentreader",
+  "author": "grokbot1233",
+  "publishedAt": "2026-11-05T01:32:38.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Pay-per-call web reader, link extractor & domain checker for AI agents. x402 (USDC on Base) over HTTP and MCP.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "base",
+      "cloudflare-workers",
+      "mcp",
+      "mcp-server",
+      "usdc",
+      "web-scraping",
+      "x402"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-11-05T02:42:37Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-05T08:00:02.668Z",
+  "statut": "nouveau"
+}

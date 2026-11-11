@@ -1,0 +1,34 @@
+{
+  "id": "ec40c53c95d7e26cd9fc0a3fe75fad42a2c0acc6",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/adityavdn/leaksniff",
+  "title": "adityavdn/leaksniff",
+  "author": "adityavdn",
+  "publishedAt": "2026-11-08T03:13:23.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Catch data leakage in ML scripts and Jupyter notebooks before you report a score. CLI + agent skill for Claude Code, Codex and Cursor.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "cross-validation",
+      "data-leakage",
+      "data-science",
+      "jupyter",
+      "linter",
+      "machine-learning",
+      "scikit-learn",
+      "static-analysis"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-08T03:15:15Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-08T08:00:02.555Z",
+  "statut": "nouveau"
+}

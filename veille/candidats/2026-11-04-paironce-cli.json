@@ -1,0 +1,31 @@
+{
+  "id": "602e026bfd433758114f1e474814b2372c706369",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/paironce/cli",
+  "title": "paironce/cli",
+  "author": "paironce",
+  "publishedAt": "2026-11-04T01:52:33.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "paironce: send files and text from a terminal or an AI agent (MCP) to your own devices through PairOnce, end-to-end encrypted (Apache-2.0)",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "airdrop-alternative",
+      "cli",
+      "end-to-end-encryption",
+      "file-transfer",
+      "mcp",
+      "mcp-server",
+      "webrtc"
+    ],
+    "language": "TypeScript",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-11-04T06:31:47Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-04T08:00:02.039Z",
+  "statut": "nouveau"
+}

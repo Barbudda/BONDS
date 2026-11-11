@@ -1,0 +1,33 @@
+{
+  "id": "248ee698a047edf4b235cc41cbd16c3ea1685b0d",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/MasterBenC/koubo-animation-pipeline",
+  "title": "MasterBenC/koubo-animation-pipeline",
+  "author": "MasterBenC",
+  "publishedAt": "2026-11-09T03:23:29.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "口播视频配动画的完整生产线 skill：圆头像画中画 + 全幅动画场景 + 五道自动验收。Talking-head to 9:16 explainer pipeline for DeepSeek Harness.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "chinese",
+      "deepseek-harness",
+      "ffmpeg",
+      "pillow",
+      "short-video",
+      "skill",
+      "talking-head",
+      "video"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-09T05:19:50Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-09T08:00:02.847Z",
+  "statut": "nouveau"
+}

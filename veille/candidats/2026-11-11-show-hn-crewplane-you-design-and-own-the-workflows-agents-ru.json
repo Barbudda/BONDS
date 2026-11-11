@@ -1,0 +1,21 @@
+{
+  "id": "18ddf279631741de0ecd6a6eef23e9b04e733ad0",
+  "source": "hn",
+  "kind": "inconnu",
+  "url": "https://github.com/crewplaneai/crewplane",
+  "title": "Show HN: Crewplane, you design and own the workflows, agents run them",
+  "author": "zmcddn",
+  "publishedAt": "2026-11-10T16:34:46.000Z",
+  "stars": 1,
+  "score": 3,
+  "description": "I built Crewplane because I wanted more control and flexibility over how my coding agents work together, and a way to trace what happened. Workflow is defined in Markdown, and Crewplane runs the nodes defined in the workflow using native coding CLIs such as Codex and Claude Code. So the control is b",
+  "raw": {
+    "objectID": "50442692",
+    "hnUrl": "https://news.ycombinator.com/item?id=50442692",
+    "points": 1,
+    "num_comments": 0,
+    "query": "claude code"
+  },
+  "collecteLe": "2026-11-11T09:19:37.542Z",
+  "statut": "nouveau"
+}

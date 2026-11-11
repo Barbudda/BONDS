@@ -1,0 +1,20 @@
+{
+  "id": "71ff43833f8ec36b905b29d1b03578d41f0e7e84",
+  "source": "atom-feeds",
+  "kind": "plugin",
+  "url": "https://github.com/anthropics/claude-plugins-official/commit/cb66958137ed012ea742103e560738107ff53002",
+  "title": "anthropics/claude-plugins-official — security-guidance: tests read the session state file by name",
+  "author": "mhegazy",
+  "publishedAt": "2026-11-09T20:07:54.000Z",
+  "stars": 0,
+  "score": 6,
+  "description": "security-guidance: tests read the session state file by name The test helper opened the first JSON file in the state directory, which can be the review model cache depending on directory order. Select the session state file by its prefix and require exactly one. Co-authored-by: mhegazy <mhegazy@an",
+  "raw": {
+    "repo": "anthropics/claude-plugins-official",
+    "feed": "commits",
+    "feedUrl": "https://github.com/anthropics/claude-plugins-official/commits.atom",
+    "entryId": "tag:github.com,2008:Grit::Commit/cb66958137ed012ea742103e560738107ff53002"
+  },
+  "collecteLe": "2026-11-10T08:01:39.745Z",
+  "statut": "nouveau"
+}

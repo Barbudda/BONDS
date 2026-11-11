@@ -1,0 +1,20 @@
+{
+  "id": "0eebda7829f70ca6137d101b10fcda308d0efde0",
+  "source": "atom-feeds",
+  "kind": "plugin",
+  "url": "https://github.com/anthropics/claude-plugins-official/commit/cb421c81df4274fd28fd1ead817bc6ffea723fed",
+  "title": "anthropics/claude-plugins-official — Add plugin.json to the 14 plugins that have none (#7013)",
+  "author": "jakemmarsh",
+  "publishedAt": "2026-11-06T06:29:08.000Z",
+  "stars": 0,
+  "score": 8,
+  "description": "Add plugin.json to the 14 plugins that have none (#7013) The twelve language-server plugins, receipts and session-report had no .claude-plugin/plugin.json, so their folders didn't load or validate on their own. Each manifest only carries fields copied unchanged from the plugin's marketplace entry;",
+  "raw": {
+    "repo": "anthropics/claude-plugins-official",
+    "feed": "commits",
+    "feedUrl": "https://github.com/anthropics/claude-plugins-official/commits.atom",
+    "entryId": "tag:github.com,2008:Grit::Commit/cb421c81df4274fd28fd1ead817bc6ffea723fed"
+  },
+  "collecteLe": "2026-11-07T11:52:18.297Z",
+  "statut": "nouveau"
+}

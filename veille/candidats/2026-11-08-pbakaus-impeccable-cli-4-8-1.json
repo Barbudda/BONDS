@@ -1,0 +1,20 @@
+{
+  "id": "6320c6f2f64100c29799810df40c883694e1eb2f",
+  "source": "atom-feeds",
+  "kind": "skill",
+  "url": "https://github.com/pbakaus/impeccable/releases/tag/cli-v4.8.1",
+  "title": "pbakaus/impeccable — CLI 4.8.1",
+  "author": "pbakaus",
+  "publishedAt": "2026-11-08T02:53:09.000Z",
+  "stars": 0,
+  "score": 6,
+  "description": "ES module sources. detect <dir> now scans .mjs and .cjs files, which it already checked when you named them one at a time. Steadier scans. A page that floods the browser with console or network events no longer grows the process without bound, and a percent escape before a non-ASCII character no lon",
+  "raw": {
+    "repo": "pbakaus/impeccable",
+    "feed": "releases",
+    "feedUrl": "https://github.com/pbakaus/impeccable/releases.atom",
+    "entryId": "tag:github.com,2008:Repository/1097346685/cli-v4.8.1"
+  },
+  "collecteLe": "2026-11-08T08:00:02.555Z",
+  "statut": "nouveau"
+}

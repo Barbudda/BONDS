@@ -1,0 +1,43 @@
+{
+  "id": "f8f3a811a1f868294dbc34e944f61cb16cc20089",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/guaikei/dy-probe",
+  "title": "guaikei/dy-probe",
+  "author": "guaikei",
+  "publishedAt": "2026-11-08T01:19:49.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "抖音账号体检：健康度诊断 / 内容短板 / 发布节奏 / 改进清单，公开数据只读，输出结构化 JSON (Douyin account probe: health audit, content gap analysis, posting cadence, action checklist)",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-skills",
+      "analytics",
+      "audit",
+      "claude-code-skills",
+      "claude-skills",
+      "codex-skills",
+      "cursor-skills",
+      "diagnosis",
+      "douyin",
+      "openclaw-skill",
+      "openclaw-skills",
+      "probe",
+      "qoder-skill",
+      "trae-skill",
+      "trae-work-skill",
+      "video",
+      "workbuddy-skill",
+      "workbuddy-skills"
+    ],
+    "language": "JavaScript",
+    "license": null,
+    "pushed_at": "2026-11-08T01:20:35Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-08T08:00:02.555Z",
+  "statut": "nouveau"
+}

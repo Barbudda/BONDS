@@ -1,0 +1,38 @@
+{
+  "id": "7168443b5a5766a9053ed2027c56e153b530f9d4",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/ckaico/cuento",
+  "title": "ckaico/cuento",
+  "author": "ckaico",
+  "publishedAt": "2026-11-10T00:25:17.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "A nonlinear video editor that lives inside Claude Code. It opens beside the chat like a living artifact: cut by hand, direct by comment, every graphic its own alpha layer. MCP server + skill.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "agent-skills",
+      "ai-video-editing",
+      "alpha-channel",
+      "claude",
+      "claude-code",
+      "ffmpeg",
+      "mcp",
+      "mcp-server",
+      "motion-graphics",
+      "nle",
+      "nonlinear-editor",
+      "python",
+      "video-editing",
+      "video-editor"
+    ],
+    "language": "Python",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-11-10T03:14:59Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-10T08:01:39.745Z",
+  "statut": "nouveau"
+}

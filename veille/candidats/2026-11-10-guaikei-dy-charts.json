@@ -1,0 +1,43 @@
+{
+  "id": "5444d0e23f69721c71485384d070b1cac7a64678",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/guaikei/dy-charts",
+  "title": "guaikei/dy-charts",
+  "author": "guaikei",
+  "publishedAt": "2026-11-10T05:59:04.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "抖音可视化报表：数据图表 / 互动趋势图 / 评论分布图 / 图表化交付，公开数据只读，把抓取结果整理成可对接 Excel 与 BI 的图表化报表 (Douyin data charts: trend charts, comment distribution, visual reports, BI-ready datasets)",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-skills",
+      "charts",
+      "claude-code-skills",
+      "claude-skills",
+      "codex-skills",
+      "cursor-skills",
+      "dashboard",
+      "data-visualization",
+      "douyin",
+      "openclaw-skill",
+      "openclaw-skills",
+      "qoder-skill",
+      "reports",
+      "trae-skill",
+      "trae-work-skill",
+      "video",
+      "workbuddy-skill",
+      "workbuddy-skills"
+    ],
+    "language": "JavaScript",
+    "license": null,
+    "pushed_at": "2026-11-10T05:59:48Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-10T08:01:39.745Z",
+  "statut": "nouveau"
+}

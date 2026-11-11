@@ -1,0 +1,43 @@
+{
+  "id": "a0f7ebf7014fdfe7803f9a6153bd981ca43c4d0c",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/cigalpay/cigalpay-mcp",
+  "title": "cigalpay/cigalpay-mcp",
+  "author": "cigalpay",
+  "publishedAt": "2026-11-11T02:20:09.000Z",
+  "stars": 0,
+  "score": 0,
+  "description": "MCP server for CigalPay: let Claude, Cursor and other AI assistants create crypto payment links (Bitcoin, USDT…), check payments and refunds.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "bitcoin",
+      "cigalpay",
+      "claude",
+      "claude-code",
+      "codex",
+      "crypto-payments",
+      "cryptocurrency",
+      "cursor",
+      "mcp",
+      "mcp-client",
+      "mcp-server",
+      "model-context-protocol",
+      "nodejs",
+      "npm",
+      "payment-gateway",
+      "payment-links",
+      "stablecoins",
+      "usdt-checkout"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-11-11T03:37:37Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-11T09:19:37.542Z",
+  "statut": "nouveau"
+}

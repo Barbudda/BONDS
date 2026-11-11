@@ -1,0 +1,34 @@
+{
+  "id": "d304d3ff0bb171fd37fe907af10e0de3d692e29e",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/gladosAagman/youtube-agent-skill",
+  "title": "gladosAagman/youtube-agent-skill",
+  "author": "gladosAagman",
+  "publishedAt": "2026-11-09T06:42:09.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Fifteen Claude skills and two agents that run a YouTube channel: scored hooks, title and thumbnail linting, a channel audit that names the one fix, A/B test significance, sponsorship rate cards, retention reading and a pre-publish check.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "ab-testing",
+      "agent-skills",
+      "claude",
+      "claude-code",
+      "claude-plugin",
+      "content-creation",
+      "creator-tools",
+      "python",
+      "youtube",
+      "youtube-analytics"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-09T06:49:34Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-09T08:00:02.847Z",
+  "statut": "nouveau"
+}

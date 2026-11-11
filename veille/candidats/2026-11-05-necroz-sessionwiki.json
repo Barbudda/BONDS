@@ -1,0 +1,43 @@
+{
+  "id": "b3d034a4005d1a3c45abd66520c5e3630ece23f1",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/necroz/sessionwiki",
+  "title": "necroz/sessionwiki",
+  "author": "necroz",
+  "publishedAt": "2026-11-05T06:31:15.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "🧠 Turn your AI coding sessions into a searchable, interlinked wiki. Claude Code, Codex CLI, Cursor, Gemini CLI, ZCode, OpenCode & Obsidian → a Karpathy-style LLM Wiki with LLM synthesis, a session graph, a static site and an MCP server. Local-first. Based on llmwiki by Pratiyush.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "claude-code",
+      "codex-cli",
+      "cursor",
+      "developer-tools",
+      "gemini-cli",
+      "karpathy",
+      "knowledge-base",
+      "llm",
+      "llm-wiki",
+      "mcp",
+      "mcp-server",
+      "obsidian",
+      "opencode",
+      "python",
+      "second-brain",
+      "session-history",
+      "static-site-generator",
+      "zcode"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-05T07:54:53Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-05T08:00:02.668Z",
+  "statut": "nouveau"
+}

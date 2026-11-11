@@ -1,0 +1,42 @@
+{
+  "id": "4aad2c573f718bfc9a27f3bac074ad19043bcb7b",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/guaikei/tt-daily",
+  "title": "guaikei/tt-daily",
+  "author": "guaikei",
+  "publishedAt": "2026-11-10T07:52:38.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "TikTok每日热点搜索：高赞排序 / 时间筛选 / 行业热点 / 每日速览，公开数据只读，用关键词搜视频的最多点赞排序配合近1日与近7日筛选取任意行业热点视频 (TikTok daily hot search: top-liked sort, time filter)",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-skills",
+      "claude-code-skills",
+      "claude-skills",
+      "codex-skills",
+      "cursor-skills",
+      "daily",
+      "hot",
+      "openclaw-skill",
+      "openclaw-skills",
+      "qoder-skill",
+      "search",
+      "tiktok",
+      "trae-skill",
+      "trae-work-skill",
+      "video",
+      "workbuddy-skill",
+      "workbuddy-skills"
+    ],
+    "language": "JavaScript",
+    "license": null,
+    "pushed_at": "2026-11-10T07:53:42Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-10T08:01:39.745Z",
+  "statut": "nouveau"
+}

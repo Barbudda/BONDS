@@ -1,0 +1,39 @@
+{
+  "id": "f5f2a9b7ca364aa5dfd1582099974458055236aa",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/svergio/chat-export-dashboard",
+  "title": "svergio/chat-export-dashboard",
+  "author": "svergio",
+  "publishedAt": "2026-11-11T00:01:56.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Operator dashboard for Chat Export server — browsers, queues, cache, logs, MCP tokens; React UI at /dashboard for the eight-provider local stack.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "chat-export",
+      "chatgpt",
+      "chatgpt-export",
+      "chrome-extension",
+      "claude-export",
+      "cursor-mcp",
+      "github-copilot",
+      "grok",
+      "llm-tools",
+      "manifest-v3",
+      "markdown",
+      "mcp",
+      "mcp-server",
+      "obsidian",
+      "pdf-export"
+    ],
+    "language": "TypeScript",
+    "license": null,
+    "pushed_at": "2026-11-11T08:52:57Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-11T09:19:37.542Z",
+  "statut": "nouveau"
+}

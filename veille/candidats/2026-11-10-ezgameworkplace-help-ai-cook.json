@@ -1,0 +1,35 @@
+{
+  "id": "70c7aa68616ec6df929dee04e5d38d194d9e8764",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/ezgameworkplace/help-ai-cook",
+  "title": "ezgameworkplace/help-ai-cook",
+  "author": "ezgameworkplace",
+  "publishedAt": "2026-11-10T02:45:11.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent Skill that makes your AI ask for the tools, context, and access it's missing before it starts a task. Works with Claude Code, Codex, Cursor, Gemini CLI.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "claude-code",
+      "claude-code-skills",
+      "claude-skills",
+      "codex",
+      "cursor",
+      "gemini-cli",
+      "human-ai-collaboration",
+      "prompt-engineering",
+      "skill-md"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-11-10T03:26:29Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-10T08:01:39.745Z",
+  "statut": "nouveau"
+}

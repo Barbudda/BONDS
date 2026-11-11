@@ -1,0 +1,42 @@
+{
+  "id": "812abca2f2566211148da5f933fbe266f345e9cf",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/guaikei/ks-brief",
+  "title": "guaikei/ks-brief",
+  "author": "guaikei",
+  "publishedAt": "2026-11-07T08:23:56.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "快手数据日报：每日汇总 / 作品表现 / 涨粉追踪 / 周报成稿，公开数据只读，输出结构化 JSON (Kuaishou daily brief: daily digest, post performance, follower tracking, weekly report)",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-skills",
+      "brief",
+      "claude-code-skills",
+      "claude-skills",
+      "codex-skills",
+      "cursor-skills",
+      "daily-report",
+      "kuaishou",
+      "kwai",
+      "openclaw-skill",
+      "openclaw-skills",
+      "qoder-skill",
+      "trae-skill",
+      "trae-work-skill",
+      "weekly-report",
+      "workbuddy-skill",
+      "workbuddy-skills"
+    ],
+    "language": "JavaScript",
+    "license": null,
+    "pushed_at": "2026-11-07T08:25:14Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-07T11:52:18.297Z",
+  "statut": "nouveau"
+}

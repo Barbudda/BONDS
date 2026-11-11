@@ -1,0 +1,33 @@
+{
+  "id": "314b39ab471d0b73b4bb0e7a33496cb8f3b5d65a",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/Hadeva-Dev/lflabs-memory-engine",
+  "title": "Hadeva-Dev/lflabs-memory-engine",
+  "author": "Hadeva-Dev",
+  "publishedAt": "2026-11-10T06:09:43.000Z",
+  "stars": 0,
+  "score": 1,
+  "description": "The memory engine inside Dawnmere: one local long-term memory for Claude Code, Codex and Cursor. Source-available (FSL-1.1-MIT).",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "ai-agents",
+      "claude-code",
+      "codex",
+      "cursor",
+      "local-first",
+      "macos",
+      "mcp",
+      "memory",
+      "sqlite"
+    ],
+    "language": "Python",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-11-10T07:18:22Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-10T08:01:39.745Z",
+  "statut": "nouveau"
+}

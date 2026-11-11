@@ -1,0 +1,39 @@
+{
+  "id": "b10c40bbbfb83982b867c105013c18e5d2286227",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/osmanyousaaf/Docksy",
+  "title": "osmanyousaaf/Docksy",
+  "author": "osmanyousaaf",
+  "publishedAt": "2026-11-05T06:43:25.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Free, open-source self-hosted PaaS. Deploy any app to your own server with one command. Monitoring, alerts and uptime on by default. Built for Claude Code (MCP + plugin). A simpler Coolify.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "claude-code",
+      "coolify-alternative",
+      "deployment",
+      "devops",
+      "docker",
+      "heroku-alternative",
+      "hono",
+      "mcp",
+      "monitoring",
+      "open-source",
+      "paas",
+      "react",
+      "self-hosted",
+      "typescript",
+      "vps"
+    ],
+    "language": "TypeScript",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-11-05T07:08:27Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-05T08:00:02.668Z",
+  "statut": "nouveau"
+}

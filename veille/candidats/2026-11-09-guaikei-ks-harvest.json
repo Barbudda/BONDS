@@ -1,0 +1,42 @@
+{
+  "id": "838fb5f748a05c93defd6f3d4aadeacb1ac0f5e7",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/guaikei/ks-harvest",
+  "title": "guaikei/ks-harvest",
+  "author": "guaikei",
+  "publishedAt": "2026-11-09T01:41:19.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "快手数据采集：评论抓取 / 主页作品 / 搜视频 / 互动数，公开数据只读，输出原始结构化 JSON (Kuaishou data harvest: comments, profile posts, search, engagement)",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-skills",
+      "claude-code-skills",
+      "claude-skills",
+      "codex-skills",
+      "cursor-skills",
+      "data-collection",
+      "harvest",
+      "kuaishou",
+      "kwai",
+      "openclaw-skill",
+      "openclaw-skills",
+      "qoder-skill",
+      "scraper",
+      "trae-skill",
+      "trae-work-skill",
+      "workbuddy-skill",
+      "workbuddy-skills"
+    ],
+    "language": "JavaScript",
+    "license": null,
+    "pushed_at": "2026-11-09T01:41:57Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-09T08:00:02.847Z",
+  "statut": "nouveau"
+}

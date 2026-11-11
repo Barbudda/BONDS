@@ -1,0 +1,31 @@
+{
+  "id": "1e7da8ad444bf24af4987eefb8549721ba0dcc61",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/strawberry-labs/berrybox-skills",
+  "title": "strawberry-labs/berrybox-skills",
+  "author": "strawberry-labs",
+  "publishedAt": "2026-11-09T00:25:17.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent skills that make GitHub Actions faster and cheaper: measure your CI, apply the BerryBox Playbooks, prove the saving.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ci",
+      "ci-cd",
+      "claude-code",
+      "codex",
+      "developer-tools",
+      "github-actions"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-09T05:39:20Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-09T08:00:02.847Z",
+  "statut": "nouveau"
+}

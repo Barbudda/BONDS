@@ -1,0 +1,29 @@
+{
+  "id": "2ad0edec0e0e6764829a04131a7eaed72d99eba7",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/brickfact-com/agent-skills",
+  "title": "brickfact-com/agent-skills",
+  "author": "brickfact-com",
+  "publishedAt": "2026-11-09T07:12:52.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Find LEGO sets, compare regional retailer offers and inspect recorded price history with Brickfact agent skills and MCP.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "hermes-agent",
+      "lego",
+      "mcp",
+      "price-comparison"
+    ],
+    "language": "Python",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-11-09T07:51:43Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-09T08:00:02.847Z",
+  "statut": "nouveau"
+}

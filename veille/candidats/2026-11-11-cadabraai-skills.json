@@ -1,0 +1,34 @@
+{
+  "id": "5c9072b90181114cf0e669fad464913692ea18f6",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/CadabraAI/skills",
+  "title": "CadabraAI/skills",
+  "author": "CadabraAI",
+  "publishedAt": "2026-11-11T06:42:42.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Claude skills for AI films: animated Shorts, cinematic ads and edits, directed from one sentence. Runs on Cadabra AI.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-animation",
+      "ai-video",
+      "animation",
+      "claude-code-plugin",
+      "claude-skills",
+      "filmmaking",
+      "mcp",
+      "seedance",
+      "text-to-video"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-11-11T07:13:47Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-11T09:19:37.542Z",
+  "statut": "nouveau"
+}

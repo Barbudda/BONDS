@@ -1,0 +1,43 @@
+{
+  "id": "0e11bfe2ccae622e5956b57887cd39300da00634",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/guaikei/xhs-diagnosis",
+  "title": "guaikei/xhs-diagnosis",
+  "author": "guaikei",
+  "publishedAt": "2026-11-11T02:33:12.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "小红薯账号诊断数据：博主作品 / 作品表现 / 评论反馈 / 对标账号，公开数据只读，为账号诊断提供结构化 JSON (XHS account diagnosis data: author posts, post metrics, comment feedback, benchmark accounts)",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "account",
+      "agent-skills",
+      "ai-skills",
+      "analytics",
+      "claude-code-skills",
+      "claude-skills",
+      "codex-skills",
+      "cursor-skills",
+      "diagnosis",
+      "openclaw-skill",
+      "openclaw-skills",
+      "qoder-skill",
+      "rednote",
+      "trae-skill",
+      "trae-work-skill",
+      "workbuddy-skill",
+      "workbuddy-skills",
+      "xhs",
+      "xiaohongshu"
+    ],
+    "language": "JavaScript",
+    "license": null,
+    "pushed_at": "2026-11-11T02:33:50Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-11T09:19:37.542Z",
+  "statut": "nouveau"
+}

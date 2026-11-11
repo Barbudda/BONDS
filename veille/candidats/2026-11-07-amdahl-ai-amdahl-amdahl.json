@@ -1,0 +1,26 @@
+{
+  "id": "8edf10e314ac9ae8335ac889149fcf2f3b0664d3",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://docs.amdahl.ai/",
+  "title": "Amdahl (ai.amdahl/amdahl)",
+  "author": "ai.amdahl",
+  "publishedAt": "2026-11-05T19:15:51.670Z",
+  "stars": 0,
+  "score": -4,
+  "description": "Outbound optimization: messages in the sender's voice, and answers from your calls and CRM deals.",
+  "raw": {
+    "name": "ai.amdahl/amdahl",
+    "version": "2.0.0",
+    "repository": null,
+    "websiteUrl": "https://docs.amdahl.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-11-05T19:15:51.670131Z"
+  },
+  "collecteLe": "2026-11-07T11:52:18.297Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "644cb864a1584064477208f24948a4176c261bfd",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/karamage/overfit",
+  "title": "karamage/overfit",
+  "author": "karamage",
+  "publishedAt": "2026-11-08T06:13:15.000Z",
+  "stars": 1,
+  "score": 3,
+  "description": "The tests pass. Would the code work for an input the tests never tried? Catches AI agents hard-coding test values, detecting the test runner and reading fixtures. Claude Code plugin + GitHub Action + CLI.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "ai-agents",
+      "ai-safety",
+      "claude-code",
+      "claude-code-plugin",
+      "coding-agent",
+      "github-actions",
+      "guardrails",
+      "linter",
+      "reward-hacking",
+      "special-casing",
+      "test-quality",
+      "testing"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-11-08T06:14:10Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-08T08:00:02.555Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "d641ff60f29bb4abe818bb672b8836f5043dc097",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/Helios-One-Oy/awardlanes-mcp",
+  "title": "Helios-One-Oy/awardlanes-mcp",
+  "author": "Helios-One-Oy",
+  "publishedAt": "2026-11-09T03:48:29.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Remote MCP connector for awardlanes: USDA food-award freight lanes (read-only, OAuth)",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "freight",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "usda"
+    ],
+    "language": null,
+    "license": null,
+    "pushed_at": "2026-11-09T05:30:20Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-09T08:00:02.847Z",
+  "statut": "nouveau"
+}

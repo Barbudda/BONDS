@@ -1,0 +1,20 @@
+{
+  "id": "13932435604d30aaf6e735dd4b3896f19c12e8c7",
+  "source": "atom-feeds",
+  "kind": "cli",
+  "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.321",
+  "title": "anthropics/claude-code — Claude Code v2.1.321",
+  "author": null,
+  "publishedAt": "2026-11-09T19:22:08.000Z",
+  "stars": 0,
+  "score": 7,
+  "description": "• Added Claude Fable 5.2 (claude-fable-5-2), now the default Fable model — 1M context, $8/$40 per Mtok with $0.20/Mtok cache reads • Added --settings <file> to claude remote-control, which applies a settings file to every session it starts; if the file changes, no new session starts until you restar",
+  "raw": {
+    "repo": "anthropics/claude-code",
+    "feed": "changelog",
+    "feedUrl": "https://raw.githubusercontent.com/anthropics/claude-code/main/feed.xml",
+    "entryId": "https://github.com/anthropics/claude-code/releases/tag/v2.1.321"
+  },
+  "collecteLe": "2026-11-10T08:01:39.745Z",
+  "statut": "nouveau"
+}

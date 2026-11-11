@@ -1,0 +1,29 @@
+{
+  "id": "f399eb7fc4fd4cc27013582b6ba1202a9430e67b",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/aikoreaclub/skills",
+  "title": "aikoreaclub/skills",
+  "author": "aikoreaclub",
+  "publishedAt": "2026-11-09T07:53:05.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "AI Korea Club Skills — 한국 사람에게 필요한 에이전트 스킬 (Agent Skills for Korean users). npx skills add aikoreaclub/skills",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai",
+      "claude-code",
+      "korean",
+      "skills"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-11-09T07:53:09Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-09T08:00:02.847Z",
+  "statut": "nouveau"
+}

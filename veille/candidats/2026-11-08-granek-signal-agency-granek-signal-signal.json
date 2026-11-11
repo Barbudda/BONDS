@@ -1,0 +1,26 @@
+{
+  "id": "d30a6de7897b45d30916917fd994328b143be7b9",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://signal.granek.agency/",
+  "title": "Granek Signal (agency.granek.signal/signal)",
+  "author": "agency.granek.signal",
+  "publishedAt": "2026-11-08T00:06:11.297Z",
+  "stars": 0,
+  "score": -1,
+  "description": "B2B sales intelligence: companies with a fresh buying trigger, dossiers, decision makers, sources.",
+  "raw": {
+    "name": "agency.granek.signal/signal",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://signal.granek.agency",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-11-08T00:06:11.297041Z"
+  },
+  "collecteLe": "2026-11-08T08:00:02.555Z",
+  "statut": "nouveau"
+}

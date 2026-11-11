@@ -70,6 +70,26 @@ export default function Home() {
         <input type="email" placeholder="you@example.com" />
         <button type="submit">Subscribe</button>
       </form>
+
+      {/* n°40 : des coordonnées d'exemple laissées en production. */}
+      <footer className="mt-[13px] mb-[27px] pt-[9px] pb-[31px] ml-[7px] mr-[19px] px-[23px] py-[41px]">
+        <address>
+          Acme Inc — 123 Main Street
+          <a href="tel:0123456789">01 23 45 67 89</a>
+          <a href="mailto:contact@example.com">contact@example.com</a>
+        </address>
+        {/* n°42 : la souris marche, le clavier non. */}
+        <div onClick={() => setData(null)}>Réinitialiser</div>
+      </footer>
+
+      {/* n°41 : huit champs pour un contact. */}
+      <form action="/api/contact">
+        <input name="prenom" /><input name="nom" /><input name="societe" />
+        <input name="poste" /><input name="email" /><input name="tel" />
+        <select name="budget"><option>—</option></select>
+        <textarea name="message" />
+        <button type="submit">Envoyer</button>
+      </form>
       <p>{data ? "loaded" : "…"}</p>
     </main>
   );

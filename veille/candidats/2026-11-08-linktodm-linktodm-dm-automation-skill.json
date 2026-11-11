@@ -1,0 +1,34 @@
+{
+  "id": "ff06d76de1d53386a532eb2ea7b05f75dc832ee4",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/LinktoDM/linktodm-dm-automation-skill",
+  "title": "LinktoDM/linktodm-dm-automation-skill",
+  "author": "LinktoDM",
+  "publishedAt": "2026-11-08T04:36:42.000Z",
+  "stars": 1,
+  "score": 5,
+  "description": "Claude & AI agent skill for LinktoDM: automate Instagram and Facebook DMs, comment-to-DM, story replies, flows, contacts and webhooks.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-skill",
+      "comment-to-dm",
+      "dm-automation",
+      "facebook-automation",
+      "instagram-automation",
+      "instagram-dm",
+      "linktodm",
+      "mcp",
+      "messenger-automation"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-08T05:08:36Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-08T08:00:02.555Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "b9c0b4abc8e568255b46db41e8f8d5f503df78cc",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/fangdididi/diff-viva",
+  "title": "fangdididi/diff-viva",
+  "author": "fangdididi",
+  "publishedAt": "2026-11-09T00:22:37.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Agent skill: oral exam on a code diff before you merge it. Risk-weighted anchors, one closed-book question at a time, strict quoted marks, OWNED / NOT_YET / INTENT_MISMATCH receipt. EN + 中文.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-coding",
+      "claude-skills",
+      "code-review",
+      "comprehension",
+      "socratic-method"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-09T00:22:42Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-09T08:00:02.847Z",
+  "statut": "nouveau"
+}

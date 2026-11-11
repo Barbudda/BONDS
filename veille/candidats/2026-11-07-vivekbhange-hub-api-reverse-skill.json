@@ -1,0 +1,34 @@
+{
+  "id": "74752f3fd985b960e863827c630ab1b7d1aee3bb",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/vivekbhange-hub/api-reverse-skill",
+  "title": "vivekbhange-hub/api-reverse-skill",
+  "author": "vivekbhange-hub",
+  "publishedAt": "2026-11-07T04:26:14.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Turn any undocumented API into an OpenAPI spec, typed TS/Python SDK, mock server and contract tests, from a HAR file. Secrets scrubbed first. 7 Claude Code skills + 3 agents.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "ai-agents",
+      "api-documentation",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-skills",
+      "har",
+      "mock-server",
+      "openapi",
+      "reverse-engineering",
+      "sdk-generator"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-07T04:26:20Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-07T11:52:18.297Z",
+  "statut": "nouveau"
+}

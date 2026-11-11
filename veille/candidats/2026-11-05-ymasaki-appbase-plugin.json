@@ -1,0 +1,29 @@
+{
+  "id": "097fc03155ba3bb7bc0efe76098d8b2fb2df94bf",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/ymasaki/appbase-plugin",
+  "title": "ymasaki/appbase-plugin",
+  "author": "ymasaki",
+  "publishedAt": "2026-11-05T06:48:41.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "AppBase plugin for Claude Code and Codex: build AppBase apps and publish them to an AppBase cloud",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "appbase",
+      "claude-code",
+      "claude-code-plugin",
+      "codex"
+    ],
+    "language": "JavaScript",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-11-05T06:49:33Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-05T08:00:02.668Z",
+  "statut": "nouveau"
+}

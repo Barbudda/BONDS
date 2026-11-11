@@ -1,0 +1,41 @@
+{
+  "id": "2a90543aae44b7e2db355dbd8d9cb73e96ef80ed",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/GillMacedo/rbacgap",
+  "title": "GillMacedo/rbacgap",
+  "author": "GillMacedo",
+  "publishedAt": "2026-11-07T11:39:24.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Find Kubernetes API calls in a Go operator that its +kubebuilder:rbac markers or Role YAML don't grant, before the pod logs forbidden. Type-checks controller-runtime and client-go calls, adds the list and watch a cached Get needs, and flags markers controller-gen ignores. Claude Code skill and standard-library Go CLI.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "ci",
+      "claude-code",
+      "claude-skills",
+      "client-go",
+      "code-review",
+      "controller-gen",
+      "controller-runtime",
+      "devops",
+      "go",
+      "golang",
+      "kubebuilder",
+      "kubernetes",
+      "kubernetes-operator",
+      "operator-sdk",
+      "rbac",
+      "security",
+      "static-analysis"
+    ],
+    "language": "Go",
+    "license": "MIT",
+    "pushed_at": "2026-11-07T11:42:53Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-07T11:52:18.297Z",
+  "statut": "nouveau"
+}

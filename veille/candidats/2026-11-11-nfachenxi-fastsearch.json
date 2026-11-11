@@ -1,0 +1,31 @@
+{
+  "id": "d54794f7fefc9d59e2ee28cde76b6436756f5539",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/nfachenxi/fastsearch",
+  "title": "nfachenxi/fastsearch",
+  "author": "nfachenxi",
+  "publishedAt": "2026-11-11T08:12:57.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Fast fd/ripgrep MCP server for AI agents on Windows, with version-pinned .NET decompile",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "claude-code",
+      "codex",
+      "fd",
+      "mcp",
+      "mcp-server",
+      "ripgrep",
+      "windows"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-11T09:00:35Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-11T09:19:37.542Z",
+  "statut": "nouveau"
+}

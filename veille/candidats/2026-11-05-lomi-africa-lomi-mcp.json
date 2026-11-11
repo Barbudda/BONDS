@@ -1,0 +1,27 @@
+{
+  "id": "37f81bcc34437d494b906f516b97457d6dd635b6",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://registry.modelcontextprotocol.io/v0/servers/africa.lomi%2Fmcp",
+  "title": "lomi. (africa.lomi/mcp)",
+  "author": "africa.lomi",
+  "publishedAt": "2026-11-04T11:43:02.854Z",
+  "stars": 0,
+  "score": 4,
+  "description": "lomi. payments. https://mcp.lomi.africa/mcp and guest https://mcp.lomi.africa/mcp/guest",
+  "raw": {
+    "name": "africa.lomi/mcp",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": null,
+    "remotes": [
+      "streamable-http",
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-11-04T11:43:02.854662Z"
+  },
+  "collecteLe": "2026-11-05T08:00:02.668Z",
+  "statut": "nouveau"
+}

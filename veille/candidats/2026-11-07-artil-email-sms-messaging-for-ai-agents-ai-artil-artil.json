@@ -1,0 +1,26 @@
+{
+  "id": "95fa5ff674a81789521a7b18c10008e5064b8fdf",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/artilai/mcp",
+  "title": "Artil — Email, SMS & Messaging for AI Agents (ai.artil/artil)",
+  "author": "ai.artil",
+  "publishedAt": "2026-11-06T14:43:10.117Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Give AI agents own email inbox, SMS numbers, and workspace accounts to receive and send messages.",
+  "raw": {
+    "name": "ai.artil/artil",
+    "version": "1.0.1",
+    "repository": "https://github.com/artilai/mcp",
+    "websiteUrl": "https://artil.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-11-06T14:43:10.11748Z"
+  },
+  "collecteLe": "2026-11-07T11:52:18.297Z",
+  "statut": "nouveau"
+}

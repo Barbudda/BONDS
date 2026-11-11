@@ -1,0 +1,31 @@
+{
+  "id": "2396f7ff06ed9d213776c47179d6e0e62f759692",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Yun-BaiBai/plain-to-meta",
+  "title": "Yun-BaiBai/plain-to-meta",
+  "author": "Yun-BaiBai",
+  "publishedAt": "2026-11-09T07:01:56.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "🔑 元知识与专业词提示词破译器 | Translate colloquial pain points into high-density domain jargon & Meta-Knowledge Keys (Progressive Disclosure, Ablation Study, Monte Carlo, Pyramid Principle) for AI Agents.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "cursor-rules",
+      "llm",
+      "meta-knowledge",
+      "prompt-engineering",
+      "vibe-coding"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-09T07:58:18Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-09T08:00:02.847Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,41 @@
+{
+  "id": "439f3f1b15bedcd3afc65d2977ca0fde7523adae",
+  "source": "npm",
+  "kind": "skill",
+  "url": "https://www.npmjs.com/package/@phantomcodes/cli",
+  "title": "@phantomcodes/cli",
+  "author": "GitHub Actions",
+  "publishedAt": "2026-11-09T13:49:04.860Z",
+  "stars": 0,
+  "score": 3,
+  "description": "AI inference for your coding agents. Route models, control spending, and fund your workspace.",
+  "raw": {
+    "version": "1.3.3",
+    "repository": "https://github.com/connortessaro/phantom",
+    "homepage": "https://phantom.codes/",
+    "license": "SEE LICENSE IN LICENSE",
+    "keywords": [
+      "phantom",
+      "api-key",
+      "agent",
+      "llm",
+      "inference",
+      "cli",
+      "mcp",
+      "pi-package",
+      "agent-skill",
+      "claude-code",
+      "codex",
+      "cursor",
+      "model-context-protocol",
+      "ai-agents",
+      "solana",
+      "wallet",
+      "subagents"
+    ],
+    "downloadsWeekly": 1628,
+    "keyword": "agent-skill"
+  },
+  "collecteLe": "2026-11-10T08:01:39.745Z",
+  "statut": "nouveau"
+}

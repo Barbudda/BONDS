@@ -1,0 +1,40 @@
+{
+  "id": "cfc9190f5e2cfecebc149a110ea3b8d7f26e05bf",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/rackrot/natter",
+  "title": "rackrot/natter",
+  "author": "rackrot",
+  "publishedAt": "2026-11-04T05:39:06.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Let your Claude Code sessions talk over NATS. Orchestrate repo-level agents with pub/sub, durable queues, and structured results.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "agent-orchestration",
+      "ai-agents",
+      "claude-code",
+      "claude-code-plugin",
+      "coding-agents",
+      "llm-agents",
+      "mcp",
+      "mcp-server",
+      "message-bus",
+      "model-context-protocol",
+      "multi-agent",
+      "nats",
+      "nats-jetstream",
+      "orchestration",
+      "orchestrator",
+      "pubsub"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-11-04T05:39:48Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-04T08:00:02.039Z",
+  "statut": "nouveau"
+}

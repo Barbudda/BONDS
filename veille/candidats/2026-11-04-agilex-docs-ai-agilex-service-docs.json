@@ -1,0 +1,26 @@
+{
+  "id": "47ff7feb42d43921f8ff2ad25fd9d7a08cc2cf7b",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/wgjsg/agilex-docs-mcp",
+  "title": "AGILEX Docs (ai.agilex.service/docs)",
+  "author": "ai.agilex.service",
+  "publishedAt": "2026-11-04T02:36:21.619Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Official AGILEX robotics product docs: manuals, CAN protocol, firmware, FAQ. Read-only.",
+  "raw": {
+    "name": "ai.agilex.service/docs",
+    "version": "1.1.0",
+    "repository": "https://github.com/wgjsg/agilex-docs-mcp",
+    "websiteUrl": "https://service.agilex.ai/agilex-docs/",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-11-04T02:36:21.619493Z"
+  },
+  "collecteLe": "2026-11-04T08:00:02.039Z",
+  "statut": "nouveau"
+}

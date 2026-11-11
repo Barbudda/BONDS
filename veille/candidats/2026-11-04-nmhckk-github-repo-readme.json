@@ -1,0 +1,30 @@
+{
+  "id": "494cda747e449aa61aaa4a3943cf6f6d48d2a3db",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Nmhckk/github-repo-readme",
+  "title": "Nmhckk/github-repo-readme",
+  "author": "Nmhckk",
+  "publishedAt": "2026-11-04T06:19:20.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "基于仓库事实生成和审查 GitHub 项目 README 的 Agent Skill，支持中文写作、徽章、截图、快速上手和断链检查。",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "codex",
+      "documentation",
+      "github",
+      "readme",
+      "technical-writing"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-04T07:02:49Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-04T08:00:02.039Z",
+  "statut": "nouveau"
+}

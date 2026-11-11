@@ -1,0 +1,34 @@
+{
+  "id": "00003bb8a803cc9b3d77c63a4e82bf4f6c87b037",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/ovo-pwp/acp-room",
+  "title": "ovo-pwp/acp-room",
+  "author": "ovo-pwp",
+  "publishedAt": "2026-11-05T03:48:27.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Many real ACP coding agents (Claude Code, Codex, Gemini, pi, omp, Hermes) in one chat room — turn order is decided by the conversation, not a schedule.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "acp",
+      "agent-client-protocol",
+      "ai-agents",
+      "chat-ui",
+      "claude-code",
+      "codex",
+      "fastapi",
+      "llm",
+      "multi-agent",
+      "python"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-05T07:07:40Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-05T08:00:02.668Z",
+  "statut": "nouveau"
+}

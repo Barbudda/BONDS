@@ -1,0 +1,31 @@
+{
+  "id": "10d6fff1380dbd58b356096761729c3c4217dec0",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/Lyric679/wechat-local-mcp",
+  "title": "Lyric679/wechat-local-mcp",
+  "author": "Lyric679",
+  "publishedAt": "2026-11-10T07:21:17.000Z",
+  "stars": 1,
+  "score": 3,
+  "description": "让 Claude Code 读取本机微信聊天记录：内存取密钥 -> SQLCipher 解密 -> MCP 工具。支持语音转写、图片解密、文件定位、转发集录。",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "claude-code",
+      "mcp",
+      "model-context-protocol",
+      "sqlcipher",
+      "wechat",
+      "wechat-mcp",
+      "windows"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-10T07:57:41Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-10T08:01:39.745Z",
+  "statut": "nouveau"
+}

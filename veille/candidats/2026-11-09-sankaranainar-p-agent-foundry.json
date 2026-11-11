@@ -1,0 +1,31 @@
+{
+  "id": "0c8d892d37836b885a6822a21cca1dbbd8de2835",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/sankaranainar-p/agent-foundry",
+  "title": "sankaranainar-p/agent-foundry",
+  "author": "sankaranainar-p",
+  "publishedAt": "2026-11-09T06:00:27.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Spec-driven software factory for AI agents: plan, build, review, test, and audit with rate limit fallback.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "claude-code",
+      "llm",
+      "multi-agent",
+      "software-factory",
+      "spec-driven-development"
+    ],
+    "language": "Python",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-11-09T07:00:57Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-09T08:00:02.847Z",
+  "statut": "nouveau"
+}

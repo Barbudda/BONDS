@@ -1,0 +1,42 @@
+{
+  "id": "1ffa6f1cf6291e8016d747495ca1953537d193d9",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/guaikei/tt-rival",
+  "title": "guaikei/tt-rival",
+  "author": "guaikei",
+  "publishedAt": "2026-11-06T07:42:01.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "TikTok竞品监控：对标账号 / 作品数据 / 评论口碑，公开数据只读，输出结构化 JSON (TikTok rival monitor: benchmark accounts, video data, comment reputation)",
+  "raw": {
+    "topic": "claude-code-skills",
+    "topics": [
+      "agent-skills",
+      "ai-skills",
+      "claude-code-skills",
+      "claude-skills",
+      "codex-skills",
+      "competitor",
+      "cursor-skills",
+      "monitor",
+      "openclaw-skill",
+      "openclaw-skills",
+      "qoder-skill",
+      "rival",
+      "tiktok",
+      "trae-skill",
+      "trae-work-skill",
+      "video",
+      "workbuddy-skill",
+      "workbuddy-skills"
+    ],
+    "language": "JavaScript",
+    "license": null,
+    "pushed_at": "2026-11-06T07:42:32Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-07T11:52:18.297Z",
+  "statut": "nouveau"
+}

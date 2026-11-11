@@ -1,0 +1,38 @@
+{
+  "id": "d684ad4bc1a9c55fb410d511f93fb97551796700",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/proteuscrypto/wapliss-for-copilot",
+  "title": "proteuscrypto/wapliss-for-copilot",
+  "author": "proteuscrypto",
+  "publishedAt": "2026-11-11T00:32:27.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Connect your WhatsApp to GitHub Copilot (VS Code, Copilot CLI, Copilot app) with the Wapliss MCP server: read, summarize and send WhatsApp messages with your confirmation. Created by netdigitaltech.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "agent-plugins",
+      "ai-assistant",
+      "copilot-cli",
+      "copilot-plugin",
+      "github-copilot",
+      "mcp",
+      "mcp-server",
+      "messaging",
+      "model-context-protocol",
+      "oauth2",
+      "vscode",
+      "wapliss",
+      "whatsapp",
+      "whatsapp-mcp"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-11T01:40:10Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-11T09:19:37.542Z",
+  "statut": "nouveau"
+}

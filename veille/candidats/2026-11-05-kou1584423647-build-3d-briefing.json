@@ -1,0 +1,34 @@
+{
+  "id": "ef2cb3bf96e3e974dfb68f6d04fd8fc999d9e3be",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/kou1584423647/build-3d-briefing",
+  "title": "kou1584423647/build-3d-briefing",
+  "author": "kou1584423647",
+  "publishedAt": "2026-11-05T06:25:02.000Z",
+  "stars": 1,
+  "score": 5,
+  "description": "从平面图/设备清单直出可交互、可漫游、可离线的单文件 3D 汇报 HTML · AI 智能体技能 | Interactive offline 3D spatial briefings from floor plans — single-file HTML, Three.js, WASD roaming, double-click doors. AI agent skill.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "3d-visualization",
+      "agent-skills",
+      "ai-agents",
+      "claude",
+      "datacenter",
+      "digital-twin",
+      "offline-first",
+      "single-file",
+      "threejs",
+      "webgl"
+    ],
+    "language": "JavaScript",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-11-05T06:50:17Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-05T08:00:02.668Z",
+  "statut": "nouveau"
+}

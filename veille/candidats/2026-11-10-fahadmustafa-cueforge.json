@@ -1,0 +1,32 @@
+{
+  "id": "7934c631db3d7933d1c800e789d4fc9efa36f082",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/FahadMustafa/cueforge",
+  "title": "FahadMustafa/cueforge",
+  "author": "FahadMustafa",
+  "publishedAt": "2026-11-10T07:31:38.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Convert, check and fix subtitle and caption files locally: SRT, WebVTT, TTML/IMSC, SCC, EBU-STL, iTT, MCC, EBU-TT-D. CLI and Claude plugin.",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "captions",
+      "claude-plugin",
+      "cli",
+      "scc",
+      "srt",
+      "subtitles",
+      "ttml",
+      "webvtt"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-11-10T07:31:45Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-10T08:01:39.745Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "dc748db1de7b515d614d91c2dff64a48bf911aa6",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/arhanali003/axiom-engineer",
+  "title": "arhanali003/axiom-engineer",
+  "author": "arhanali003",
+  "publishedAt": "2026-11-05T07:28:29.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Focused coding-agent skill with mathematical checks and explicit context budgets. Inspired by Ponytail.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "developer-tools",
+      "mathematical-reasoning",
+      "prompt-engineering"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-05T07:28:38Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-05T08:00:02.668Z",
+  "statut": "nouveau"
+}

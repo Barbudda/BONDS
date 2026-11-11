@@ -1,0 +1,30 @@
+{
+  "id": "f4388301fa0ce29ec34e351b9b0524668bd907e8",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/steadfeed-dev/steadfeed-site-audit-mcp",
+  "title": "steadfeed-dev/steadfeed-site-audit-mcp",
+  "author": "steadfeed-dev",
+  "publishedAt": "2026-11-11T00:31:06.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "MCP server with seven website-audit tools for AI agents: schema/AI-readiness, WCAG, tech stack, PageSpeed, AI-crawler access, page changes, pay-transparency monitor. Runs on your own Apify account.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "accessibility",
+      "apify",
+      "mcp",
+      "mcp-server",
+      "pay-transparency",
+      "seo"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-11-11T03:49:08Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-11T09:19:37.542Z",
+  "statut": "nouveau"
+}

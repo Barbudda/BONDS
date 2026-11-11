@@ -1,0 +1,32 @@
+{
+  "id": "abc3cc05ec19c82808df458493141fd0b2250aff",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/butterpurse-dot/claude-code-crashproof-handoff",
+  "title": "butterpurse-dot/claude-code-crashproof-handoff",
+  "author": "butterpurse-dot",
+  "publishedAt": "2026-11-10T05:04:11.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Claude Code session-wrap skill + SessionStart hook: read-first handoff chain across many projects, always-loaded rules, mid-session heartbeat, crash detection, reconciliation gate.",
+  "raw": {
+    "topic": "claude-code-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "claude-code",
+      "claude-code-hooks",
+      "claude-code-skills",
+      "context-management",
+      "developer-tools",
+      "session-handoff"
+    ],
+    "language": "Shell",
+    "license": "MIT",
+    "pushed_at": "2026-11-10T06:02:18Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-10T08:01:39.745Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "fd28050b516786a79cceb98f796a3a50739acaf0",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/CarlosSantana94/brand-video-studio",
+  "title": "CarlosSantana94/brand-video-studio",
+  "author": "CarlosSantana94",
+  "publishedAt": "2026-11-04T01:03:08.000Z",
+  "stars": 1,
+  "score": 5,
+  "description": "Claude Code skill that turns long videos into branded reels and edits raw footage, using HyperFrames and claude-eyes.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "claude-code",
+      "claude-skills",
+      "hyperframes",
+      "reels",
+      "video-editing"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-04T01:52:57Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-04T08:00:02.039Z",
+  "statut": "nouveau"
+}

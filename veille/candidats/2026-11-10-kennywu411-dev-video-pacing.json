@@ -1,0 +1,32 @@
+{
+  "id": "a9ff54231c5d2ae39ed68a821f637021c6f80ff2",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/kennywu411-dev/video-pacing",
+  "title": "kennywu411-dev/video-pacing",
+  "author": "kennywu411-dev",
+  "publishedAt": "2026-11-10T08:00:22.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "检查短视频节奏的 Agent skill：前 5 秒有没有钩子，哪里连续 3 秒以上没有新东西。只依赖 ffmpeg",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "claude-skills",
+      "douyin",
+      "ffmpeg",
+      "short-video",
+      "tiktok",
+      "video-editing"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-10T08:00:28Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-10T08:01:39.745Z",
+  "statut": "nouveau"
+}

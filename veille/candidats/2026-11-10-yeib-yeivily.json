@@ -1,0 +1,33 @@
+{
+  "id": "8630a30f7ad2486eead8061f60b4186d5901f093",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/yeib/yeivily",
+  "title": "yeib/yeivily",
+  "author": "yeib",
+  "publishedAt": "2026-11-10T05:10:35.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "A tiny, keyless, zero-Docker Tavily API mock server & MCP tool for local LLMs (Ollama, Goose, Aider). Backed by DuckDuckGo with TTL caching, single-flight dedupe, and clean page text extraction.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "duckduckgo",
+      "duckduckgo-search",
+      "goose",
+      "mcp",
+      "mcp-client",
+      "mcp-server",
+      "ollama",
+      "python",
+      "search-api"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-10T05:41:15Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-10T08:01:39.745Z",
+  "statut": "nouveau"
+}

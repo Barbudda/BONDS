@@ -1,0 +1,34 @@
+{
+  "id": "df4f90b69f73f76e44539e32be4ed818fb6949c1",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/aisenseapi/verifyum-agent-plugin",
+  "title": "aisenseapi/verifyum-agent-plugin",
+  "author": "aisenseapi",
+  "publishedAt": "2026-11-05T05:42:03.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Privacy-preserving file proofs on Solana. Files are hashed locally and only a commitment is anchored. No account, wallet or API key.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "agent-plugins",
+      "antigravity-plugin",
+      "claude-code-plugin",
+      "codex-plugin",
+      "gemini-cli-extension",
+      "mcp",
+      "mcp-server",
+      "provenance",
+      "solana",
+      "timestamp"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-11-05T07:00:48Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-05T08:00:02.668Z",
+  "statut": "nouveau"
+}

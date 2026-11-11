@@ -1,0 +1,31 @@
+{
+  "id": "d20b2f30c734db78941797bc2d13a086b67dfa81",
+  "source": "npm",
+  "kind": "mcp",
+  "url": "https://www.npmjs.com/package/@procedures/mcp-server",
+  "title": "@procedures/mcp-server",
+  "author": "GitHub Actions",
+  "publishedAt": "2026-11-05T04:33:26.791Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Model Context Protocol server transport: serve typed procedures as MCP tools to Claude and other MCP clients, with streaming progress, list_changed and an expose policy.",
+  "raw": {
+    "version": "0.48.0",
+    "repository": "https://github.com/mark1russell7/client",
+    "homepage": "https://mark1russell7.github.io/client/",
+    "license": "MIT",
+    "keywords": [
+      "mcp",
+      "model-context-protocol",
+      "claude",
+      "ai-tools",
+      "mcp-server",
+      "tools",
+      "procedures"
+    ],
+    "downloadsWeekly": 3890,
+    "keyword": "mcp-server"
+  },
+  "collecteLe": "2026-11-05T08:00:02.668Z",
+  "statut": "nouveau"
+}

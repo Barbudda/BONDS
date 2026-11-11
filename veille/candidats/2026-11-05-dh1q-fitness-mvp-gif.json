@@ -1,0 +1,33 @@
+{
+  "id": "f0049c7a6ea417654a7c8cca3abcc34ac53e27dc",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/DH1Q/fitness-mvp-gif",
+  "title": "DH1Q/fitness-mvp-gif",
+  "author": "DH1Q",
+  "publishedAt": "2026-11-05T05:50:25.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "用照片和训练记录生成游戏 MVP 结算 GIF / Portrait-based workout MVP GIFs with Apple Live Photo export.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "codex",
+      "codex-skill",
+      "fitness",
+      "gif",
+      "live-photo",
+      "python",
+      "swift",
+      "workout"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-05T05:50:44Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-05T08:00:02.668Z",
+  "statut": "nouveau"
+}

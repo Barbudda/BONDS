@@ -1,0 +1,26 @@
+{
+  "id": "2ce49ced1d9d94798f5e64d5d771bbf1659ecb05",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://avlira.ai/",
+  "title": "Avlira Back Office (ai.avlira/back-office)",
+  "author": "ai.avlira",
+  "publishedAt": "2026-11-09T19:57:31.988Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Real-estate brokerage back office: agent roster, commission plans, deals and monthly dues.",
+  "raw": {
+    "name": "ai.avlira/back-office",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://avlira.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-11-09T19:57:31.988075Z"
+  },
+  "collecteLe": "2026-11-10T08:01:39.745Z",
+  "statut": "nouveau"
+}

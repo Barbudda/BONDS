@@ -1,0 +1,43 @@
+{
+  "id": "b9e11758b9cbae2f9e67e2da9cdc13e63a1cc0dd",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/kashym/tmux-agent-herd",
+  "title": "kashym/tmux-agent-herd",
+  "author": "kashym",
+  "publishedAt": "2026-11-10T04:04:56.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "See which of your AI coding agents needs you, right in tmux: status line, notifications and jump keys for Claude Code, Codex, Gemini CLI, Copilot CLI, OpenCode, pi and aider.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "agentic-coding",
+      "ai-agents",
+      "aider",
+      "claude-code",
+      "cli",
+      "codex",
+      "codex-cli",
+      "coding-agents",
+      "copilot-cli",
+      "developer-tools",
+      "gemini-cli",
+      "golang",
+      "opencode",
+      "pi-coding-agent",
+      "terminal",
+      "tmux",
+      "tmux-plugin",
+      "tmux-plugins",
+      "tpm"
+    ],
+    "language": "Go",
+    "license": "MIT",
+    "pushed_at": "2026-11-10T08:00:58Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-10T08:01:39.745Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "b610d5fabae9cbf73cf022037803706c9d4af10a",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/bookleme/bookleme",
+  "title": "bookleme/bookleme",
+  "author": "bookleme",
+  "publishedAt": "2026-11-09T03:29:27.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "读了么（BookLeme）· 把一本书编译成 Agent Skill —— 双引擎 + 可插拔体裁插件 + 逐字忠实度回验",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "book-to-skill",
+      "document-processing",
+      "knowledge-management",
+      "llm",
+      "prompt-engineering"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-09T03:46:26Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-09T08:00:02.847Z",
+  "statut": "nouveau"
+}

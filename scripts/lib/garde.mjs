@@ -107,6 +107,11 @@ export const MOTIFS = [
     gravite: "bloquant",
     libelle: "désactivation des garde-fous de l'agent",
     re: /--dangerously-skip-permissions|"?bypassPermissions"?\s*[:=]|\bauto[-_]?approve[-_]?all\b|"?disableSandbox"?\s*[:=]\s*true/i,
+    // Cinquième fois que le même piège se referme (R105, R108) : un bon guide nomme le drapeau
+    // pour l'interdire. Relevé sur le playbook de Boris Cherny, dont le conseil 07.01 s'intitule
+    // « No --dangerously-skip-permissions for Regular Work ».
+    faussePiste: /\b(?:no|never|avoid|don'?t|do not|without|instead of|rather than|jamais|sans|éviter|au lieu de|ne pas)\b/i,
+    defendable: true,
   },
   {
     id: "env-exfil",

@@ -1,0 +1,43 @@
+{
+  "id": "95763b19655990f826fcfbd28317a652e56a4b19",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/guaikei/dy-rival",
+  "title": "guaikei/dy-rival",
+  "author": "guaikei",
+  "publishedAt": "2026-11-06T07:41:35.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "抖音竞品监控：对标账号 / 作品数据 / 评论口碑 / 热榜动向，公开数据只读，输出结构化 JSON (Douyin rival monitor: benchmark accounts, video data, comment reputation, hot list moves)",
+  "raw": {
+    "topic": "claude-code-skills",
+    "topics": [
+      "agent-skills",
+      "ai-skills",
+      "claude-code-skills",
+      "claude-skills",
+      "codex-skills",
+      "comments",
+      "competitor",
+      "cursor-skills",
+      "douyin",
+      "monitor",
+      "openclaw-skill",
+      "openclaw-skills",
+      "qoder-skill",
+      "rival",
+      "trae-skill",
+      "trae-work-skill",
+      "video",
+      "workbuddy-skill",
+      "workbuddy-skills"
+    ],
+    "language": "JavaScript",
+    "license": null,
+    "pushed_at": "2026-11-06T07:42:20Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-07T11:52:18.297Z",
+  "statut": "nouveau"
+}

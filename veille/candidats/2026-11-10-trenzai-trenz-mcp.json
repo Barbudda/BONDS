@@ -1,0 +1,36 @@
+{
+  "id": "47e0e4903f11c1f9e46979a9f13200b5ce2bc21e",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/trenzai/trenz-mcp",
+  "title": "trenzai/trenz-mcp",
+  "author": "trenzai",
+  "publishedAt": "2026-11-10T04:09:13.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Connect Trenz to Claude, ChatGPT, Cursor and Codex: TikTok Shop research, AI content and social accounts. Claude Code and Cursor plugins + Trenz skill.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code-plugin",
+      "cursor-plugin",
+      "ecommerce",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "product-research",
+      "remote-mcp",
+      "social-media",
+      "tiktok",
+      "tiktok-shop"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-11-10T06:29:18Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-10T08:01:39.745Z",
+  "statut": "nouveau"
+}

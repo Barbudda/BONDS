@@ -1,0 +1,31 @@
+{
+  "id": "9646c18bee014f0bca1c8191bfdd42c11aa73fcc",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/kirupa/pixelperfect",
+  "title": "kirupa/pixelperfect",
+  "author": "kirupa",
+  "publishedAt": "2026-11-05T01:45:45.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "An agent skill that teaches AI agents to hand-draw proper 16×16 and 24×24 pixel-art emoji: a 14-step method, review rubric, sprite tool and reference library.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "copilot",
+      "emoji",
+      "pixel-art",
+      "skill-md",
+      "sprites"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-05T06:25:34Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-05T08:00:02.668Z",
+  "statut": "nouveau"
+}

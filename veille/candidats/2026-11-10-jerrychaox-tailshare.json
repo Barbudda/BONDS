@@ -1,0 +1,29 @@
+{
+  "id": "4095859839eaaddb23fab94066476fee285653c9",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/JerryChaox/tailshare",
+  "title": "JerryChaox/tailshare",
+  "author": "JerryChaox",
+  "publishedAt": "2026-11-10T07:25:20.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent skill: share your dev environment with people and their agents over Tailcat or Tailscale. No public IP, no server.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "tailcat",
+      "tailscale",
+      "wireguard"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-11-10T07:35:46Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-10T08:01:39.745Z",
+  "statut": "nouveau"
+}

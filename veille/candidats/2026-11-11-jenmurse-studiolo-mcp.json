@@ -1,0 +1,28 @@
+{
+  "id": "9595a331281120ac4a93ae4234a2cc36c9a18bfa",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/jenmurse/studiolo-mcp",
+  "title": "jenmurse/studiolo-mcp",
+  "author": "jenmurse",
+  "publishedAt": "2026-11-11T00:26:06.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "MCP server for Studiolo, the Mac app for everything you save. Requires the Studiolo app.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "macos",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-11-11T00:26:12Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-11T09:19:37.542Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "0b035cde7d9c4bd463fd7897fbfeb5bf957955ab",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/theaigroup-ai/nowitknows",
+  "title": "theaigroup-ai/nowitknows",
+  "author": "theaigroup-ai",
+  "publishedAt": "2026-11-05T07:44:02.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "NowItKnows: your coding agent finally remembers how you work. Claude Code and Codex learn your skills, remember you, and search your past sessions.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "claude-code-plugin",
+      "codex",
+      "cursor",
+      "memory"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-05T07:44:08Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-05T08:00:02.668Z",
+  "statut": "nouveau"
+}

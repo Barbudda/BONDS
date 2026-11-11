@@ -1,0 +1,26 @@
+{
+  "id": "b4013eccad3683dec937fbfd872be7bd48aad4cb",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://tide.ad/docs/mcp",
+  "title": "tide (ad.tide/mcp)",
+  "author": "ad.tide",
+  "publishedAt": "2026-11-04T06:22:37.915Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Sui blockchain data in plain English: transactions, wallets, coins, balances, fund flows and SQL.",
+  "raw": {
+    "name": "ad.tide/mcp",
+    "version": "2.0.0",
+    "repository": null,
+    "websiteUrl": "https://tide.ad/docs/mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-11-04T06:22:37.915668Z"
+  },
+  "collecteLe": "2026-11-04T08:00:02.039Z",
+  "statut": "nouveau"
+}

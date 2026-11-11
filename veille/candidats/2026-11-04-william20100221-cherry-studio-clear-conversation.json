@@ -1,0 +1,30 @@
+{
+  "id": "7e3a0aa7b91716b42f714c6f1e6d9da902e72def",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/William20100221/cherry-studio-clear-conversation",
+  "title": "William20100221/cherry-studio-clear-conversation",
+  "author": "William20100221",
+  "publishedAt": "2026-11-04T06:56:09.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Cherry Studio: say \"clear everything above\" and old turns stop costing tokens. MCP server for chats, Agent Skill for agents.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "cherry-studio",
+      "context-management",
+      "llm",
+      "mcp",
+      "mcp-server"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-11-04T06:56:59Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-04T08:00:02.039Z",
+  "statut": "nouveau"
+}

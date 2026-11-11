@@ -1,0 +1,33 @@
+{
+  "id": "c8a5f23a02c37d31a7cf6c3e6a343633d19d77d4",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/xignzuan5/feishu-base-live-dashboard",
+  "title": "xignzuan5/feishu-base-live-dashboard",
+  "author": "xignzuan5",
+  "publishedAt": "2026-11-04T05:18:42.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "飞书多维表格 → 妙搭实时看板的 Agent Skill：流式同步、5 秒刷新、仪表盘迁移核对、会议需求提炼、8 风格 × 8 排版、行业模板（非官方）",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "bitable",
+      "claude-code",
+      "dashboard",
+      "echarts",
+      "feishu",
+      "lark",
+      "miaoda",
+      "realtime"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-04T07:10:59Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-04T08:00:02.039Z",
+  "statut": "nouveau"
+}

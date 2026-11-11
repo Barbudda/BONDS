@@ -1,0 +1,35 @@
+{
+  "id": "b7b49100f23361ba03aaf67093c56a503761fe93",
+  "source": "npm",
+  "kind": "mcp",
+  "url": "https://www.npmjs.com/package/@claude-flow/mcp",
+  "title": "@claude-flow/mcp",
+  "author": "ruvnet",
+  "publishedAt": "2026-11-09T08:35:57.258Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Standalone MCP (Model Context Protocol) server - stdio/http/websocket transports, connection pooling, tool registry",
+  "raw": {
+    "version": "3.1.7",
+    "repository": "https://github.com/ruvnet/ruflo",
+    "homepage": "https://ruv.io",
+    "license": null,
+    "keywords": [
+      "ruflo",
+      "claude-flow",
+      "mcp",
+      "model-context-protocol",
+      "mcp-server",
+      "claude",
+      "ai-agents",
+      "json-rpc",
+      "stdio",
+      "websocket",
+      "tool-registry"
+    ],
+    "downloadsWeekly": 6973,
+    "keyword": "mcp-server"
+  },
+  "collecteLe": "2026-11-10T08:01:39.745Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "a991c039a543838ded79adab125a1ff9de98314d",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/arm-pz/portable-harness",
+  "title": "arm-pz/portable-harness",
+  "author": "arm-pz",
+  "publishedAt": "2026-11-05T04:51:30.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent skill that sets up CLAUDE.md / AGENTS.md rules and CI guardrails so Claude Code, Codex and Cursor behave the same on your repo",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-rules",
+      "agent-skills",
+      "agents-md",
+      "ci-guardrails",
+      "claude-code",
+      "claude-md",
+      "codex",
+      "skill-md"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-05T06:45:19Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-05T08:00:02.668Z",
+  "statut": "nouveau"
+}

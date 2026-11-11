@@ -1,0 +1,26 @@
+{
+  "id": "14975b0952f76190916710e6d5d85b0f90dcc272",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://bidbetter.ai/value/models",
+  "title": "BidBetter collector-car values (ai.bidbetter/collector-car-values)",
+  "author": "ai.bidbetter",
+  "publishedAt": "2026-11-03T21:49:47.248Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Collector-car values from completed auction sales: median, 25th-75th band and sale count by model.",
+  "raw": {
+    "name": "ai.bidbetter/collector-car-values",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://bidbetter.ai/value/models",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-11-03T21:49:47.248725Z"
+  },
+  "collecteLe": "2026-11-04T08:00:02.039Z",
+  "statut": "nouveau"
+}

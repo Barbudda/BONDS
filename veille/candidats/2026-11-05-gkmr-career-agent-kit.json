@@ -1,0 +1,28 @@
+{
+  "id": "f7a01c71d71ad5089420680acc4e9348ef8d6715",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/gkmr/career-agent-kit",
+  "title": "gkmr/career-agent-kit",
+  "author": "gkmr",
+  "publishedAt": "2026-11-05T01:16:45.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Claude skills for a senior job search run like a product launch: JD crux decode, altitude test, claim ledger check, mock interview scorecards.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "claude-skills",
+      "evals",
+      "job-search",
+      "llm-agents"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-05T02:18:03Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-05T08:00:02.668Z",
+  "statut": "nouveau"
+}

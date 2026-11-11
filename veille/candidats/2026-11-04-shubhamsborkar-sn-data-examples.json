@@ -1,0 +1,34 @@
+{
+  "id": "4276b8cadd581ccdc93419cc5470e57886f18259",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/shubhamsborkar/sn-data-examples",
+  "title": "shubhamsborkar/sn-data-examples",
+  "author": "shubhamsborkar",
+  "publishedAt": "2026-11-04T04:44:17.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Examples for SN Data by Shikshan Nivesh: US company financials, insider trades, 13F holdings and short interest via REST API, Excel and MCP for Claude, ChatGPT and Gemini",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "13f",
+      "api",
+      "edgar",
+      "financial-data",
+      "fundamentals",
+      "insider-trading",
+      "mcp",
+      "mcp-server",
+      "sec",
+      "stock-market"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-04T04:44:31Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-04T08:00:02.039Z",
+  "statut": "nouveau"
+}

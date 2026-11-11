@@ -1,0 +1,43 @@
+{
+  "id": "0597796d4e761254f0ba76b536d0a4b16d4b02da",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/AiReformator/postun",
+  "title": "AiReformator/postun",
+  "author": "AiReformator",
+  "publishedAt": "2026-11-05T02:07:33.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Open-source, read-only Telegram MCP server: connect your own Telegram account to ChatGPT, Claude and Claude Code via OAuth. Choose accounts and read scopes per AI client, revoke anytime. Cloudflare Workers, encrypted sessions, no conversation logs. Free beta.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "ai-tools",
+      "chatgpt",
+      "claude",
+      "claude-code",
+      "cloudflare-workers",
+      "durable-objects",
+      "llm",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "mtproto",
+      "oauth",
+      "open-source",
+      "privacy",
+      "read-only",
+      "telegram",
+      "telegram-mcp",
+      "typescript"
+    ],
+    "language": "TypeScript",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-11-05T02:59:51Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-05T08:00:02.668Z",
+  "statut": "nouveau"
+}

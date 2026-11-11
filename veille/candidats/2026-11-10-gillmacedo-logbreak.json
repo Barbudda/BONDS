@@ -1,0 +1,42 @@
+{
+  "id": "8e8ecff89c6338972b12bf45ef2bc4ed8c9f2fc4",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/GillMacedo/logbreak",
+  "title": "GillMacedo/logbreak",
+  "author": "GillMacedo",
+  "publishedAt": "2026-11-10T00:45:23.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Find Go logging changes that silently break log-based alerts: reworded or removed log messages, renamed or removed keys, values that changed kind, and levels moved from error to warn. Compares slog, zap and logr calls at two revisions and marks the changes your alert rules or dashboards use. Claude Code skill and Go CLI.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "alerting",
+      "breaking-changes",
+      "claude-code",
+      "claude-skills",
+      "code-review",
+      "go",
+      "golang",
+      "grafana",
+      "log-based-alerts",
+      "logging",
+      "logr",
+      "loki",
+      "observability",
+      "slog",
+      "sre",
+      "static-analysis",
+      "structured-logging",
+      "zap"
+    ],
+    "language": "Go",
+    "license": "MIT",
+    "pushed_at": "2026-11-10T00:48:10Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-10T08:01:39.745Z",
+  "statut": "nouveau"
+}

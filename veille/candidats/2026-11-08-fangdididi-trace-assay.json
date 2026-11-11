@@ -1,0 +1,29 @@
+{
+  "id": "36f6c58edd9c73c2d83d25cf4c2be1134b9d24be",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/fangdididi/trace-assay",
+  "title": "fangdididi/trace-assay",
+  "author": "fangdididi",
+  "publishedAt": "2026-11-08T00:22:56.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Pre-train assay for agent session traces: imprint card, secret sweep, family split, preference pairs → FIRE/STRIP/HOLD",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "claude-skills",
+      "cursor-skills",
+      "dataset-curation",
+      "fine-tuning"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-08T00:23:01Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-08T08:00:02.555Z",
+  "statut": "nouveau"
+}

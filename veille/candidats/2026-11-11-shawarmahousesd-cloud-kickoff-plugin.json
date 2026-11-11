@@ -1,0 +1,27 @@
+{
+  "id": "49b31449e09c88ff223e83698911874dbe3d055e",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/shawarmahousesd-cloud/kickoff-plugin",
+  "title": "shawarmahousesd-cloud/kickoff-plugin",
+  "author": "shawarmahousesd-cloud",
+  "publishedAt": "2026-11-11T07:30:11.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Claude Code plugin that front-loads production builds: brief, ranked questions, a plan, DECISIONS.md and an assumptions list.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "claude-code",
+      "claude-code-plugin",
+      "claude-skills"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-11-11T07:30:17Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-11T09:19:37.542Z",
+  "statut": "nouveau"
+}

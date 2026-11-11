@@ -1,0 +1,29 @@
+{
+  "id": "8c929e0cd3577c78dc72ce16fbe87907da799c8f",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/decwap/video-edit",
+  "title": "decwap/video-edit",
+  "author": "decwap",
+  "publishedAt": "2026-11-05T03:26:07.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Claude Code skill: turn raw talking-head footage into a polished 9:16 reel, with a pop-out face panel, captions, B-roll and sound effects.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "claude-code",
+      "claude-skills",
+      "hyperframes",
+      "short-form-video",
+      "video-editing"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-05T03:29:29Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-05T08:00:02.668Z",
+  "statut": "nouveau"
+}

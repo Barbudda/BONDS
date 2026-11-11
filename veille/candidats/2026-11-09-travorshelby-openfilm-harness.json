@@ -1,0 +1,30 @@
+{
+  "id": "5b1babaa6d64b864ca50993c8a9bd9f404a2e214",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/TravorShelby/openfilm-harness",
+  "title": "TravorShelby/openfilm-harness",
+  "author": "TravorShelby",
+  "publishedAt": "2026-11-09T05:50:30.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Independent MCP bridge for editing OpenFilm video projects from Codex and other agent conversations.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "codex",
+      "mcp",
+      "openfilm",
+      "video-editing"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-11-09T05:54:00Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-09T08:00:02.847Z",
+  "statut": "nouveau"
+}

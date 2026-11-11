@@ -1,0 +1,43 @@
+{
+  "id": "bee29f3734ecbbdd0fb951794ada2545a1082433",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/guaikei/xhs-export",
+  "title": "guaikei/xhs-export",
+  "author": "guaikei",
+  "publishedAt": "2026-11-10T01:07:54.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "小红薯结构化导出：笔记导出CSV / 评论导出表格 / 批量导出Excel / 报表交付，公开数据只读，输出可导入 Excel 与 BI 的结构化表格 (XHS data export: CSV export, comment tables, Excel batches, report delivery)",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-skills",
+      "claude-code-skills",
+      "claude-skills",
+      "codex-skills",
+      "csv",
+      "cursor-skills",
+      "excel",
+      "export",
+      "openclaw-skill",
+      "openclaw-skills",
+      "qoder-skill",
+      "rednote",
+      "trae-skill",
+      "trae-work-skill",
+      "workbuddy-skill",
+      "workbuddy-skills",
+      "xhs",
+      "xiaohongshu"
+    ],
+    "language": "JavaScript",
+    "license": null,
+    "pushed_at": "2026-11-10T01:08:37Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-10T08:01:39.745Z",
+  "statut": "nouveau"
+}

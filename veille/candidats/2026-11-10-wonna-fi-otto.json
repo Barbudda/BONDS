@@ -1,0 +1,32 @@
+{
+  "id": "93a4adcbd0ddfd603bcbbc6f2a7941d96363b842",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/wonna-fi/otto",
+  "title": "wonna-fi/otto",
+  "author": "wonna-fi",
+  "publishedAt": "2026-11-10T07:58:02.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Narrated demo videos of implemented stories, recorded by your coding agent. Alpha.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "acceptance-criteria",
+      "agent-skills",
+      "chrome-devtools-protocol",
+      "coding-agents",
+      "demo-video",
+      "jira",
+      "screen-recording",
+      "text-to-speech"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-11-10T07:58:07Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-10T08:01:39.745Z",
+  "statut": "nouveau"
+}

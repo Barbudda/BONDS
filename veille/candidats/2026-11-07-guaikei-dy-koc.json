@@ -1,0 +1,43 @@
+{
+  "id": "69f97572843e00b73bacbf391296822ae3f56f49",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/guaikei/dy-koc",
+  "title": "guaikei/dy-koc",
+  "author": "guaikei",
+  "publishedAt": "2026-11-06T08:18:59.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "抖音达人筛选：博主查找 / 粉丝画像 / 作品数据 / 互动率，公开数据只读，输出结构化 JSON (Douyin KOC finder: creator lookup, audience profile, video data, engagement rate)",
+  "raw": {
+    "topic": "claude-code-skills",
+    "topics": [
+      "agent-skills",
+      "ai-skills",
+      "claude-code-skills",
+      "claude-skills",
+      "codex-skills",
+      "creator",
+      "cursor-skills",
+      "douyin",
+      "influencer",
+      "koc",
+      "kol",
+      "openclaw-skill",
+      "openclaw-skills",
+      "qoder-skill",
+      "trae-skill",
+      "trae-work-skill",
+      "video",
+      "workbuddy-skill",
+      "workbuddy-skills"
+    ],
+    "language": "JavaScript",
+    "license": null,
+    "pushed_at": "2026-11-06T08:19:41Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-07T11:52:18.297Z",
+  "statut": "nouveau"
+}

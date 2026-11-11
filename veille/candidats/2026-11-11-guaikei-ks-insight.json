@@ -1,0 +1,42 @@
+{
+  "id": "30b637f313e9028c6a5e979e36bf51860dc46503",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/guaikei/ks-insight",
+  "title": "guaikei/ks-insight",
+  "author": "guaikei",
+  "publishedAt": "2026-11-11T06:54:52.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "快手洞察数据：关键词搜索 / 作品表现 / 评论反馈 / 互动数据，公开数据只读，为数据洞察提供结构化 JSON (Kuaishou insight data: keyword search, post metrics, comments, engagement data)",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-skills",
+      "analytics",
+      "claude-code-skills",
+      "claude-skills",
+      "codex-skills",
+      "cursor-skills",
+      "insight",
+      "insights",
+      "kuaishou",
+      "kwai",
+      "openclaw-skill",
+      "openclaw-skills",
+      "qoder-skill",
+      "trae-skill",
+      "trae-work-skill",
+      "workbuddy-skill",
+      "workbuddy-skills"
+    ],
+    "language": "JavaScript",
+    "license": null,
+    "pushed_at": "2026-11-11T06:55:26Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-11T09:19:37.542Z",
+  "statut": "nouveau"
+}

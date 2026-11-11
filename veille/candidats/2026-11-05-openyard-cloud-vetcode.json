@@ -1,0 +1,32 @@
+{
+  "id": "cf273dff070c1614937633800617a6356ad728a2",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/openyard-cloud/vetcode",
+  "title": "openyard-cloud/vetcode",
+  "author": "openyard-cloud",
+  "publishedAt": "2026-11-05T02:56:16.000Z",
+  "stars": 1,
+  "score": 3,
+  "description": "Security check skill for Claude: malware, supply-chain attacks, leaked secrets, web and server vulnerabilities — confirmed by reading the code.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude",
+      "malware-detection",
+      "mcp",
+      "sast",
+      "secret-scanning",
+      "security",
+      "supply-chain-security"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-11-05T06:56:00Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-05T08:00:02.668Z",
+  "statut": "nouveau"
+}

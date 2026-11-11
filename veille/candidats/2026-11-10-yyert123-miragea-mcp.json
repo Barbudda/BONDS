@@ -1,0 +1,40 @@
+{
+  "id": "d79ddf812ff5c94313d43c52a9d8e434489f92af",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/yyert123/miragea-mcp",
+  "title": "yyert123/miragea-mcp",
+  "author": "yyert123",
+  "publishedAt": "2026-11-10T02:22:37.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "MCP server for AI voiceover, voice cloning and SRT/VTT captions: any-length text-to-speech with exact durations, captions from local files, per-scene narration for Remotion. Claude, Cursor, Codex.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "captions",
+      "claude",
+      "cursor",
+      "mcp",
+      "mcp-server",
+      "miragea",
+      "model-context-protocol",
+      "python",
+      "remotion",
+      "srt",
+      "subtitles",
+      "text-to-speech",
+      "tts",
+      "voice-cloning",
+      "voiceover"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-10T02:23:53Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-10T08:01:39.745Z",
+  "statut": "nouveau"
+}

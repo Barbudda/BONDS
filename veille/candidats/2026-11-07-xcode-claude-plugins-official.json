@@ -1,0 +1,27 @@
+{
+  "id": "58f68aea0d4fe49572a3dd12463bd53bfb048e91",
+  "source": "marketplaces",
+  "kind": "plugin",
+  "url": "https://developer.apple.com/xcode",
+  "title": "xcode (claude-plugins-official)",
+  "author": "Apple Inc.",
+  "publishedAt": null,
+  "stars": 0,
+  "score": 7,
+  "description": "Work with Xcode projects from Claude Code: build, run, and test schemes, render SwiftUI previews, drive simulators and devices, read build logs and diagnostics, and search Apple developer documentation.",
+  "raw": {
+    "marketplace": "anthropics/claude-plugins-official",
+    "name": "xcode",
+    "category": "development",
+    "version": null,
+    "homepage": "https://developer.apple.com/xcode/",
+    "keywords": [],
+    "source": {
+      "source": "command",
+      "command": "xcrun agent plugin path --plugin-format claude",
+      "mode": "link"
+    }
+  },
+  "collecteLe": "2026-11-07T11:52:18.297Z",
+  "statut": "nouveau"
+}

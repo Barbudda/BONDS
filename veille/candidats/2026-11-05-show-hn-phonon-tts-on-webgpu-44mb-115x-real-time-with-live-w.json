@@ -1,0 +1,21 @@
+{
+  "id": "f76f73fc3bc1552725b47d108ba08804493fbfda",
+  "source": "hn",
+  "kind": "inconnu",
+  "url": "https://github.com/blixt/phonon",
+  "title": "Show HN: Phonon TTS on WebGPU, 44MB, 115x real time, with live word timings",
+  "author": "blixt",
+  "publishedAt": "2026-11-04T18:01:31.000Z",
+  "stars": 2,
+  "score": 1,
+  "description": "I tried Gradium's Phonon 31M text-to-speech model and was blown away by its quality to size ratio. I needed timings for every word to be able to highlight them, so I wrote a second runtime for it with a different design: the whole generation loop stays on the GPU in WebGPU kernels written specifical",
+  "raw": {
+    "objectID": "50369215",
+    "hnUrl": "https://news.ycombinator.com/item?id=50369215",
+    "points": 2,
+    "num_comments": 0,
+    "query": "claude skill"
+  },
+  "collecteLe": "2026-11-05T08:00:02.668Z",
+  "statut": "nouveau"
+}

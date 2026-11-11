@@ -1,0 +1,32 @@
+{
+  "id": "c05cd416cfe0841d9e8c814601c2921388edea90",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/josenjc9/short-video-skill",
+  "title": "josenjc9/short-video-skill",
+  "author": "josenjc9",
+  "publishedAt": "2026-11-10T06:26:59.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent skill for editing short videos: a gated workflow, technique library, transitions, motion graphics, 3D examples and QA tools | 讓你的 AI agent 學會剪短影音",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "claude-code",
+      "ffmpeg",
+      "motion-graphics",
+      "short-video",
+      "threejs",
+      "video-editing"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-10T06:55:51Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-10T08:01:39.745Z",
+  "statut": "nouveau"
+}

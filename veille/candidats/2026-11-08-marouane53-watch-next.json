@@ -1,0 +1,31 @@
+{
+  "id": "a94027c201be2d1eadf41be3ae9efee3ee14e4e6",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/marouane53/watch-next",
+  "title": "marouane53/watch-next",
+  "author": "marouane53",
+  "publishedAt": "2026-11-08T03:08:34.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "A film and TV concierge skill for Claude Code and Codex. It builds a catalogue of 78,000 titles on your own laptop from public datasets and recommends from your watch history.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "codex",
+      "movies",
+      "recommender-system",
+      "sqlite",
+      "tv-shows"
+    ],
+    "language": "Python",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-11-08T05:03:19Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-08T08:00:02.555Z",
+  "statut": "nouveau"
+}

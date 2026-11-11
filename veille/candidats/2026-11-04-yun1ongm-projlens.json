@@ -1,0 +1,32 @@
+{
+  "id": "fb24f64d1ad234033b0cfd51415ca10a9650a3d8",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/yun1ongm/projlens",
+  "title": "yun1ongm/projlens",
+  "author": "yun1ongm",
+  "publishedAt": "2026-11-04T06:18:04.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "本地优先的项目透视 UI：把 Claude Code / Codex 工作记录透视成可缩放、可提问的语义图谱（功能组件树 / 骨架 / 组件级数据流），数据不出本机，BYOK",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "ai-agents",
+      "claude-code",
+      "codex",
+      "developer-tools",
+      "fastapi",
+      "local-first",
+      "react",
+      "sqlite"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-04T07:32:58Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-04T08:00:02.039Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "df1346203ff0560152f5ce46a4b1a800e6cef842",
+  "source": "atom-feeds",
+  "kind": "cli",
+  "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.319",
+  "title": "anthropics/claude-code — Claude Code v2.1.319",
+  "author": null,
+  "publishedAt": "2026-11-06T17:03:45.000Z",
+  "stars": 0,
+  "score": 7,
+  "description": "• Changed auto mode with telemetry or feature flags off, including behind LLM gateways: calls the server can't check are asked about or denied, with no fallback to the built-in classifier; set CLAUDE_CODE_AUTO_MODE_SERVER=0 to keep using it (Bedrock, Vertex and Foundry are unchanged) • Changed auto",
+  "raw": {
+    "repo": "anthropics/claude-code",
+    "feed": "changelog",
+    "feedUrl": "https://raw.githubusercontent.com/anthropics/claude-code/main/feed.xml",
+    "entryId": "https://github.com/anthropics/claude-code/releases/tag/v2.1.319"
+  },
+  "collecteLe": "2026-11-07T11:52:18.297Z",
+  "statut": "nouveau"
+}

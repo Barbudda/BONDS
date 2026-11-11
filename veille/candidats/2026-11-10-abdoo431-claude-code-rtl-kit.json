@@ -1,0 +1,35 @@
+{
+  "id": "04ef68cc601f5689bb7f2f66ac0b523046a1a942",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/abdoo431/claude-code-rtl-kit",
+  "title": "abdoo431/claude-code-rtl-kit",
+  "author": "abdoo431",
+  "publishedAt": "2026-11-10T06:23:11.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Right-to-left (RTL) support for Claude Code in VS Code, Cursor, Kiro and Trae: toggle button, correct Arabic, Persian and Hebrew layout, and translated menus. دعم الكتابة من اليمين لليسار في Claude Code.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "arabic",
+      "bidi",
+      "claude-code",
+      "cursor",
+      "farsi",
+      "hebrew",
+      "kiro",
+      "persian",
+      "rtl",
+      "trae",
+      "vscode"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-10T06:58:59Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-10T08:01:39.745Z",
+  "statut": "nouveau"
+}

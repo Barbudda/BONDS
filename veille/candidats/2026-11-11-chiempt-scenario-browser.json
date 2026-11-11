@@ -1,0 +1,39 @@
+{
+  "id": "3da293662941985f155ed7339434ef94292b1eb7",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/chiempt/scenario-browser",
+  "title": "chiempt/scenario-browser",
+  "author": "chiempt",
+  "publishedAt": "2026-11-11T04:57:21.000Z",
+  "stars": 1,
+  "score": 3,
+  "description": "Browser automation driven by JSON or Markdown scenarios: projects, JS steps, test reports, local portal, optional AI generate and selector heal.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai",
+      "automation",
+      "browser-automation",
+      "chromium",
+      "e2e",
+      "json",
+      "llm",
+      "markdown",
+      "mcp",
+      "mcp-server",
+      "playwright",
+      "scenario",
+      "self-healing",
+      "test-automation",
+      "testing"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-11-11T08:52:48Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-11T09:19:37.542Z",
+  "statut": "nouveau"
+}

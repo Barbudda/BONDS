@@ -1,0 +1,31 @@
+{
+  "id": "74089b01a46e65fde7dac089c241484830719d55",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/zane-labs/unraster-mcp",
+  "title": "zane-labs/unraster-mcp",
+  "author": "zane-labs",
+  "publishedAt": "2026-11-08T03:38:23.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Remote MCP server for Unraster: turn slide images, charts and screenshots into editable PowerPoint (PPTX) or SVG from Claude Code, Cursor or Codex.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "claude-code",
+      "image-to-pptx",
+      "mcp",
+      "mcp-server",
+      "powerpoint",
+      "pptx",
+      "svg"
+    ],
+    "language": "Shell",
+    "license": "MIT",
+    "pushed_at": "2026-11-08T05:06:01Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-08T08:00:02.555Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "18577810b269a4f38185e55b16adf22292f3ade7",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/DawitLemmaBalcha/agent-workflow",
+  "title": "DawitLemmaBalcha/agent-workflow",
+  "author": "DawitLemmaBalcha",
+  "publishedAt": "2026-11-05T07:05:41.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent engineering workflow: a master workflow skill plus the engineering loop, built on mattpocock/skills (vendored at runtime, never forked).",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "workflow"
+    ],
+    "language": "JavaScript",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-11-05T07:05:50Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-05T08:00:02.668Z",
+  "statut": "nouveau"
+}

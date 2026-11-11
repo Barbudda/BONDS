@@ -1,0 +1,29 @@
+{
+  "id": "0a0a27ba14f468dee3b4c046a7a663c8ca0e0cbe",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Dayora-ai/skills",
+  "title": "Dayora-ai/skills",
+  "author": "Dayora-ai",
+  "publishedAt": "2026-11-08T04:37:26.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent skills from Dayora, the AI journaling app: use your Dayora journal from Claude Code and other agents, and turn a ChatGPT export into a Markdown journal.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "chatgpt",
+      "claude-code",
+      "journaling",
+      "mcp"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-11-08T04:58:58Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-08T08:00:02.555Z",
+  "statut": "nouveau"
+}

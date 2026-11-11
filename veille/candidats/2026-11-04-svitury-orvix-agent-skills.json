@@ -1,0 +1,30 @@
+{
+  "id": "0cb4f1e12ab0e684083a1a2acf928709cfb0261d",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/svitury/orvix-agent-skills",
+  "title": "svitury/orvix-agent-skills",
+  "author": "svitury",
+  "publishedAt": "2026-11-04T05:35:29.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Free Agent Skills that answer from primary sources: SEC Form 4 insider trades, Etsy fees and profit, and job-board visa-sponsorship checks. Every answer has a source link and a date.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude",
+      "etsy",
+      "h1b",
+      "sec-edgar",
+      "skills"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-04T05:35:35Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-04T08:00:02.039Z",
+  "statut": "nouveau"
+}

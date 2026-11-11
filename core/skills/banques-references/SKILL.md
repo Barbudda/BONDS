@@ -158,6 +158,29 @@ Un jeu d'icônes par projet, jamais deux mélangés : c'est l'incohérence qui s
 
 Contre les signaux #22 (orbes floues), #23 (trame de points) et le fond blanc pur.
 
+### Dix matières contre l'écran plat
+
+Relevées le 2026-11-11 sur un reel envoyé par Hugo, « How to make your design feel less flat ».
+C'est une liste **positive** : les signaux disent ce qu'il faut fuir, celle-ci dit par quoi
+remplacer. Toutes se font en CSS ou avec une seule image, et aucune n'exige de bibliothèque.
+
+| Matière | Ce que c'est | Où ça marche | Le piège |
+|---|---|---|---|
+| **Dégradé thermique** | la palette d'une caméra infrarouge : bleu profond, magenta, orange, jaune | fond de hero, visualisation de données | c'est le n°1 déguisé si on l'étale partout ; une seule zone |
+| **Grille de plan** | lignes fines régulières et cotes, comme un plan d'ingénieur | fond technique, page produit, schéma | la trame de points du n°23 en est la version paresseuse : ici les lignes portent des repères, elles ne décorent pas |
+| **Rides d'eau** | réfraction et caustiques sur une surface liquide | image de fond, en-tête de section | coûteux en WebGL ; une image suffit presque toujours |
+| **Graphite moucheté** | gris minéral avec un grain visible et des éclats clairs | fond sombre, cartes, surfaces neutres | le grain doit se voir à 100 % et disparaître à 50 % ; au-delà, c'est du bruit |
+| **Verre cannelé** | verre strié qui déforme ce qu'il y a derrière | panneau devant une image, en-tête | ce n'est pas le verre liquide du n°8 : il déforme au lieu de flouter, et il a une direction |
+| **Lignes de niveau** | courbes topographiques emboîtées | fond de section, séparateur, motif de marque | vite décoratif ; les faire dériver d'une vraie donnée quand c'est possible |
+| **Dégradé grainé** | un dégradé doux plus un grain qui casse les bandes | fond de carte, hero sobre | **le remède au banding** d'un dégradé plat, et la version honnête du n°1 |
+| **Paysage monochrome** | une photo de paysage ramenée à une seule teinte | image de hero, fond de pied de page | la photo doit être spécifique au produit, sinon c'est le n°37 en version colorée |
+| **Texture d'herbe** | matière végétale dense, vue de près | produit naturel, environnement, alimentaire | hors sujet partout ailleurs ; une texture doit parler du métier |
+| **Ombre douce** | une ombre large, à une seule direction, très diffuse | poser un élément sur son fond | l'opposé du n°5 : une ombre qui pose, pas six ombres qui empilent |
+
+**La règle qui va avec** : une seule de ces matières par page, sur une seule zone. Deux matières
+se battent exactement comme deux accents (voir la règle des deux bases plus bas), et une matière
+étalée sur tout un fond redevient le décor générique qu'on cherchait à fuir.
+
 | Banque | Ce qu'on y trouve |
 |---|---|
 | [Transparent Textures](https://www.transparenttextures.com/) | grains et trames discrets en superposition — l'alternative honnête à l'orbe floue |

@@ -1,0 +1,32 @@
+{
+  "id": "5495b7ad37ffb78340ea2973586daa258c0390c2",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/stevenjj33/dsh-obsidian-skills",
+  "title": "stevenjj33/dsh-obsidian-skills",
+  "author": "stevenjj33",
+  "publishedAt": "2026-11-10T06:07:10.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent skills for Obsidian, packaged as a DeepSeek Harness plugin bundle. Vendored from https://github.com/kepano/obsidian-skills (MIT).",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "bases",
+      "deepseek-harness",
+      "dsh",
+      "dsh-plugin",
+      "json-canvas",
+      "markdown",
+      "obsidian"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-11-10T06:07:51Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-10T08:01:39.745Z",
+  "statut": "nouveau"
+}

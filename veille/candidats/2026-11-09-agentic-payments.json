@@ -1,0 +1,41 @@
+{
+  "id": "fedf17347605fd062bf10e9a2ebde31b31f6af5b",
+  "source": "npm",
+  "kind": "mcp",
+  "url": "https://www.npmjs.com/package/agentic-payments",
+  "title": "agentic-payments",
+  "author": "ruvnet",
+  "publishedAt": "2026-11-09T02:54:10.526Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Payment authorization for AI agents: Ed25519 spending mandates, multi-agent consensus, RFC 9421 signed payment requests, and an MCP server.",
+  "raw": {
+    "version": "0.1.17",
+    "repository": "https://github.com/agentic-catalog/agentic-payments",
+    "homepage": "https://ruv.io",
+    "license": "(MIT OR Apache-2.0)",
+    "keywords": [
+      "agentic-commerce",
+      "ai-agents",
+      "agent-payments",
+      "autonomous-agents",
+      "ap2",
+      "payment-mandate",
+      "spending-limits",
+      "ed25519",
+      "http-message-signatures",
+      "rfc9421",
+      "visa-tap",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "multi-agent",
+      "consensus",
+      "byzantine-fault-tolerance"
+    ],
+    "downloadsWeekly": 4467,
+    "keyword": "mcp-server"
+  },
+  "collecteLe": "2026-11-09T08:00:02.847Z",
+  "statut": "nouveau"
+}

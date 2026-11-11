@@ -1,0 +1,30 @@
+{
+  "id": "0e71c01b1bf43e1de3e9814c8120652f315a63ed",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/yg-codes/srepowers",
+  "title": "yg-codes/srepowers",
+  "author": "yg-codes",
+  "publishedAt": "2026-11-08T01:34:54.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "SRE agent-skills framework for Claude Code and Codex — verification-first workflows, operational safety gates, and testable skills as plugins",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "codex",
+      "llm-agents",
+      "skills",
+      "sre"
+    ],
+    "language": "Shell",
+    "license": "MIT",
+    "pushed_at": "2026-11-08T06:28:40Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-08T08:00:02.555Z",
+  "statut": "nouveau"
+}

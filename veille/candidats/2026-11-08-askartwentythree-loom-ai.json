@@ -1,0 +1,34 @@
+{
+  "id": "a15b7bd9619b74163d1c2e507f4f30a592918e70",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/AskArtwentythree/loom-ai",
+  "title": "AskArtwentythree/loom-ai",
+  "author": "AskArtwentythree",
+  "publishedAt": "2026-11-08T00:58:00.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "LoomAI: a control layer for your team's AI agents. Every Cursor and Claude Code request goes through one gateway on AWS that checks policy, blocks secrets and prompt attacks, and audits everything.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "agent-security",
+      "ai-agents",
+      "amazon-bedrock",
+      "aws",
+      "claude-code",
+      "cursor",
+      "hackathon",
+      "mcp",
+      "pgvector",
+      "rag"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-08T07:57:23Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-08T08:00:02.555Z",
+  "statut": "nouveau"
+}

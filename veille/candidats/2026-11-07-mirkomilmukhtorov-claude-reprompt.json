@@ -1,0 +1,29 @@
+{
+  "id": "21900c292a4dd4141662eb4124ce4c34925e5bd2",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/mirkomilmukhtorov/claude-reprompt",
+  "title": "mirkomilmukhtorov/claude-reprompt",
+  "author": "mirkomilmukhtorov",
+  "publishedAt": "2026-11-07T08:04:46.000Z",
+  "stars": 1,
+  "score": 4,
+  "description": "Rewrite, audit, and migrate prompts for Claude Sonnet and Opus. A Claude Code skill with sourced guidance and worked examples.",
+  "raw": {
+    "topic": "claude-code-skills",
+    "topics": [
+      "agent-skills",
+      "anthropic",
+      "claude-code",
+      "claude-code-skills",
+      "prompt-engineering"
+    ],
+    "language": "Python",
+    "license": null,
+    "pushed_at": "2026-11-07T09:39:19Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-07T11:52:18.297Z",
+  "statut": "nouveau"
+}

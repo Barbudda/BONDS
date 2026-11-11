@@ -1,0 +1,32 @@
+{
+  "id": "c25d34704e2eb3e637011166af477dec9830a4c7",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/notnotnoel/career-consultant-by-noel",
+  "title": "notnotnoel/career-consultant-by-noel",
+  "author": "notnotnoel",
+  "publishedAt": "2026-11-08T07:28:27.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "A state-aware job-search system for Claude: career twin, scored job scans, JD-tailored resumes with hiring-manager scoring, outreach drafts, application tracker, interview and offer prep.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "career",
+      "claude",
+      "claude-code-plugin",
+      "claude-skills",
+      "interview-preparation",
+      "job-search",
+      "job-tracker",
+      "resume"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-08T07:30:46Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-08T08:00:02.555Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "8c7747e167daadd3ff9f5bebfcb62e0c07597eb7",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/agenciaRSE/wp-plugin-zip",
+  "title": "agenciaRSE/wp-plugin-zip",
+  "author": "agenciaRSE",
+  "publishedAt": "2026-11-10T00:16:52.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Claude Code and Claude Desktop skill: build and check WordPress plugin and theme .zip files that install the first time. No more Plugin file does not exist.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "claude-code",
+      "claude-desktop",
+      "claude-skills",
+      "wordpress",
+      "wordpress-plugin"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-10T00:42:03Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-10T08:01:39.745Z",
+  "statut": "nouveau"
+}

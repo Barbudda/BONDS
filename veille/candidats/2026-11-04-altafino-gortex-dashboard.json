@@ -1,0 +1,30 @@
+{
+  "id": "3cab5834bafc40759fdc7402bc4eeb42704be9fb",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/altafino/gortex-dashboard",
+  "title": "altafino/gortex-dashboard",
+  "author": "altafino",
+  "publishedAt": "2026-11-04T06:22:50.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Local dashboard for the Gortex code-intelligence daemon — Claude Code plugin + skill (daemon health, graph size, token savings, repo add/remove).",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "agent-skill",
+      "claude-code",
+      "claude-plugin",
+      "dashboard",
+      "echarts",
+      "gortex"
+    ],
+    "language": "Python",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-11-04T06:23:02Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-04T08:00:02.039Z",
+  "statut": "nouveau"
+}

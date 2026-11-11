@@ -1,0 +1,32 @@
+{
+  "id": "dac6fb446ef5eeabe27da0997633c0f6fcdb7cc6",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/kennywu411-dev/sqlguard-mcp",
+  "title": "kennywu411-dev/sqlguard-mcp",
+  "author": "kennywu411-dev",
+  "publishedAt": "2026-11-10T07:18:37.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Read-only SQLite MCP server with layered SQL defenses for AI agents",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "agents",
+      "llm",
+      "mcp",
+      "mcp-server",
+      "security",
+      "sqlglot",
+      "sqlite",
+      "text-to-sql"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-10T07:18:44Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-10T08:01:39.745Z",
+  "statut": "nouveau"
+}

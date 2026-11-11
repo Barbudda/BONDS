@@ -1,0 +1,32 @@
+{
+  "id": "8583b4c3f7e88589755246668b3f84fde89447df",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/joelhagvall/shodan-cert-report",
+  "title": "joelhagvall/shodan-cert-report",
+  "author": "joelhagvall",
+  "publishedAt": "2026-11-04T06:47:18.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent skill for Claude Code and Codex: find exposed PLCs, HMIs and hacked databases on Shodan in your own browser, weed out honeypots, and draft reports to your national CERT. Passive only, no API key.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "cert",
+      "claude-code",
+      "codex",
+      "ics-security",
+      "ot-security",
+      "responsible-disclosure",
+      "shodan"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-04T07:00:12Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-04T08:00:02.039Z",
+  "statut": "nouveau"
+}

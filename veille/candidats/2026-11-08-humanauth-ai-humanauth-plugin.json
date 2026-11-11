@@ -1,0 +1,32 @@
+{
+  "id": "9fca8ea9be0b152853f68fb4c7f1faedb5ec75ab",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/humanauth-ai/humanauth-plugin",
+  "title": "humanauth-ai/humanauth-plugin",
+  "author": "humanauth-ai",
+  "publishedAt": "2026-11-08T06:03:58.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Claude Code plugin: approve what Claude does when you're not watching. Phone approval with signed, action-bound HumanAuth receipts.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "agent-security",
+      "ai-agents",
+      "claude-code",
+      "claude-code-plugin",
+      "hitl",
+      "human-approval",
+      "human-in-the-loop",
+      "mcp"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-11-08T06:30:48Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-08T08:00:02.555Z",
+  "statut": "nouveau"
+}

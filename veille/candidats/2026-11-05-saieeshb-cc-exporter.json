@@ -1,0 +1,34 @@
+{
+  "id": "8ad38125fc02b4db5512186af90bea6342304bc2",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/saieeshb/cc-exporter",
+  "title": "saieeshb/cc-exporter",
+  "author": "saieeshb",
+  "publishedAt": "2026-11-05T07:29:15.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Export any Claude Code chat in full detail (thinking, tool calls, diffs, subagents) to Markdown, HTML or JSON. Claude Code plugin, MCP connector and CLI.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "claude",
+      "claude-code",
+      "claude-code-plugin",
+      "cli",
+      "developer-tools",
+      "export",
+      "markdown",
+      "mcp",
+      "mcp-server",
+      "transcript"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-11-05T07:35:17Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-05T08:00:02.668Z",
+  "statut": "nouveau"
+}

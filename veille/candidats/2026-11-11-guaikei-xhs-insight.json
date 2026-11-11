@@ -1,0 +1,43 @@
+{
+  "id": "6627242b5973a1cf7456c2f6278843bba2a28502",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/guaikei/xhs-insight",
+  "title": "guaikei/xhs-insight",
+  "author": "guaikei",
+  "publishedAt": "2026-11-11T06:54:44.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "小红薯洞察数据：关键词搜索 / 笔记表现 / 评论反馈 / 互动数据，公开数据只读，为数据洞察提供结构化 JSON (XHS insight data: keyword search, note metrics, comment feedback, engagement data)",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-skills",
+      "analytics",
+      "claude-code-skills",
+      "claude-skills",
+      "codex-skills",
+      "cursor-skills",
+      "insight",
+      "insights",
+      "openclaw-skill",
+      "openclaw-skills",
+      "qoder-skill",
+      "rednote",
+      "trae-skill",
+      "trae-work-skill",
+      "workbuddy-skill",
+      "workbuddy-skills",
+      "xhs",
+      "xiaohongshu"
+    ],
+    "language": "JavaScript",
+    "license": null,
+    "pushed_at": "2026-11-11T06:55:20Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-11T09:19:37.542Z",
+  "statut": "nouveau"
+}

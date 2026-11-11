@@ -1,0 +1,39 @@
+{
+  "id": "97463efa7df697ce6e9ecd654c0b5b883fb3770c",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/tidybytetools/base64-lite",
+  "title": "tidybytetools/base64-lite",
+  "author": "tidybytetools",
+  "publishedAt": "2026-11-11T01:35:50.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Encode or decode Base64 for text and local files. URL-safe and data-URI options. Local CLI and MCP server.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "base64",
+      "base64-decode",
+      "base64-encode",
+      "cli",
+      "data-uri",
+      "decoder",
+      "developer-tools",
+      "encoder",
+      "encoding",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "python",
+      "url-safe",
+      "utilities"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-11T02:37:59Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-11T09:19:37.542Z",
+  "statut": "nouveau"
+}

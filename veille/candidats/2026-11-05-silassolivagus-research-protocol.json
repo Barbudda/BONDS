@@ -1,0 +1,36 @@
+{
+  "id": "4e718ad979895a7756e021858f34f20cc075f3b8",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/SilasSolivagus/research-protocol",
+  "title": "SilasSolivagus/research-protocol",
+  "author": "SilasSolivagus",
+  "publishedAt": "2026-11-05T01:45:37.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "A research skill for AI agents that produces auditable conclusions, not fluent essays — evidence cards, three-state claims, multiple-testing correction, proxy validity.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "claude-code",
+      "claude-skills",
+      "epistemics",
+      "evidence",
+      "fact-checking",
+      "knowledge-management",
+      "llm",
+      "prompt-engineering",
+      "research",
+      "research-methodology"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-11-05T01:52:10Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-05T08:00:02.668Z",
+  "statut": "nouveau"
+}

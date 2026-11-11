@@ -1,0 +1,42 @@
+{
+  "id": "eee96423ebe91a28ca1379649d12197f307c3458",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/shankar4jazz/karpathy-coding-guidelines",
+  "title": "shankar4jazz/karpathy-coding-guidelines",
+  "author": "shankar4jazz",
+  "publishedAt": "2026-11-10T05:41:16.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Karpathy coding guidelines for AI coding agents: CLAUDE.md, AGENTS.md, Claude Code skill, Cursor rule and Copilot instructions that stop LLMs from assuming, overbuilding, touching code they shouldn't, and claiming done without verification.",
+  "raw": {
+    "topic": "claude-code-skills",
+    "topics": [
+      "agents-md",
+      "ai-agents",
+      "ai-coding-agent",
+      "best-practices",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-code-skills",
+      "claude-md",
+      "coding-guidelines",
+      "cursor-rules",
+      "developer-tools",
+      "gemini-cli",
+      "github-copilot",
+      "karpathy",
+      "llm",
+      "openai-codex",
+      "prompt-engineering",
+      "vibe-coding"
+    ],
+    "language": "Python",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-11-10T05:50:07Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-10T08:01:39.745Z",
+  "statut": "nouveau"
+}

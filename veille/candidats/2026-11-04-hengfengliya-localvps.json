@@ -1,0 +1,34 @@
+{
+  "id": "0ef4fc2b2cc2e180f99a5b784ab9ed6f28954206",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/hengfengliya/localvps",
+  "title": "hengfengliya/localvps",
+  "author": "hengfengliya",
+  "publishedAt": "2026-11-04T07:21:54.000Z",
+  "stars": 1,
+  "score": 3,
+  "description": "Turn your computer into a server for AI agents — remote MCP with built-in Cloudflare tunnel, permissions and a dashboard. 把你的电脑变成一台给 AI 用的服务器",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "claude-code",
+      "cloudflare-tunnel",
+      "codex",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "remote-access",
+      "self-hosted",
+      "vps"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-11-04T07:56:38Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-04T08:00:02.039Z",
+  "statut": "nouveau"
+}

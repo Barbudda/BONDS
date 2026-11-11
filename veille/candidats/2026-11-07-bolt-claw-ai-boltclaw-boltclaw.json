@@ -1,0 +1,26 @@
+{
+  "id": "cb0aeeae7c44c4a3139ead4a0eb7ad1be1a001fc",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://boltclaw.ai/docs/mcp",
+  "title": "Bolt Claw (ai.boltclaw/boltclaw)",
+  "author": "ai.boltclaw",
+  "publishedAt": "2026-11-06T12:27:13.295Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Schedule posts, answer comments and DMs, auto-DM commenters, run link-in-bio pages and referrals.",
+  "raw": {
+    "name": "ai.boltclaw/boltclaw",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://boltclaw.ai/docs/mcp",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-11-06T12:27:13.295297Z"
+  },
+  "collecteLe": "2026-11-07T11:52:18.297Z",
+  "statut": "nouveau"
+}

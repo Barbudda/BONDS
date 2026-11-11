@@ -1,0 +1,31 @@
+{
+  "id": "d01b1f3464b672a98b1291ad8f70ba7a551ad67a",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/michelleecalderon/anti-slop-review",
+  "title": "michelleecalderon/anti-slop-review",
+  "author": "michelleecalderon",
+  "publishedAt": "2026-11-11T00:01:45.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Audit a UI for generic design, get redesign directions, implement one.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "claude-code-skill",
+      "claude-skills",
+      "design-review",
+      "frontend",
+      "ui-design"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-11-11T00:03:26Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-11T09:19:37.542Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "5e62ee81eb78ca27e01c4ca8caf4b9ab374c2e72",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/seongwon030/swipe-kit",
+  "title": "seongwon030/swipe-kit",
+  "author": "seongwon030",
+  "publishedAt": "2026-11-11T05:22:16.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Claude skill that turns a product description into an Instagram carousel: planned, written and rendered to 1080x1350 PNGs.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "carousel",
+      "claude",
+      "claude-code",
+      "claude-skills",
+      "instagram",
+      "instagram-carousel"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-11T06:53:44Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-11T09:19:37.542Z",
+  "statut": "nouveau"
+}

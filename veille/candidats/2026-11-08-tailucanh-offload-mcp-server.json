@@ -1,0 +1,33 @@
+{
+  "id": "7f684c722482b6783192fe9020423a4d414ec070",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/tailucanh/offload-mcp-server",
+  "title": "tailucanh/offload-mcp-server",
+  "author": "tailucanh",
+  "publishedAt": "2026-11-08T03:40:29.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Let your main coding agent delegate heavy reading to a second agent, and read back only the answer.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "antigravity",
+      "claude-code",
+      "developer-tools",
+      "gemini",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "token-optimization"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-11-08T06:44:21Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-08T08:00:02.555Z",
+  "statut": "nouveau"
+}

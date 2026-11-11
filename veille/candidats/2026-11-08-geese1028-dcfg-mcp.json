@@ -1,0 +1,32 @@
+{
+  "id": "d88be190803f68cd5840e40ac8e72c4075ae4f16",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/geese1028/dcfg-mcp",
+  "title": "geese1028/dcfg-mcp",
+  "author": "geese1028",
+  "publishedAt": "2026-11-08T01:39:34.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Data Center Field Guides MCP server: liquid-loop hydraulics, SOP/MOP/EOP classification, and ANSI/ISA-71.04 corrosion coupon classification (https://datacenterfieldguides.com)",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ashrae",
+      "commissioning",
+      "data-center",
+      "isa-71-04",
+      "liquid-cooling",
+      "mcp",
+      "mcp-server",
+      "sop-mop-eop"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-08T04:09:56Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-08T08:00:02.555Z",
+  "statut": "nouveau"
+}

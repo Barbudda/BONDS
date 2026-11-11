@@ -1,0 +1,29 @@
+{
+  "id": "f22c6f09768e7f855cd66157a6c77fd4772ad45a",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/WonJeong0913/paper-figure",
+  "title": "WonJeong0913/paper-figure",
+  "author": "WonJeong0913",
+  "publishedAt": "2026-11-10T03:28:47.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent skill that draws research-paper figures as editable diagrams, measured at print size. No image-generation model.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "academic-papers",
+      "agent-skills",
+      "claude-skills",
+      "diagrams",
+      "scientific-figures"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-10T04:47:25Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-10T08:01:39.745Z",
+  "statut": "nouveau"
+}

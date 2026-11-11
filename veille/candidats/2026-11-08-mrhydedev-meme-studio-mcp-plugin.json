@@ -1,0 +1,31 @@
+{
+  "id": "ed88c14b70ca8c07f634209509d827f5d6293fa6",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/MrHydeDev/meme-studio-mcp-plugin",
+  "title": "MrHydeDev/meme-studio-mcp-plugin",
+  "author": "MrHydeDev",
+  "publishedAt": "2026-11-08T00:17:45.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Agent Plugin for Meme Studio: lets AI agents (Hermes, Cursor, Codex, Copilot and others) find meme templates and make memes and animated GIFs through its MCP server. Configuration only: it connects to https://memes.mrhyde.dev/mcp.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "agent-plugins",
+      "gif",
+      "hermes-agent",
+      "mcp",
+      "mcp-server",
+      "meme-generator",
+      "memes"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-11-08T00:34:56Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-08T08:00:02.555Z",
+  "statut": "nouveau"
+}

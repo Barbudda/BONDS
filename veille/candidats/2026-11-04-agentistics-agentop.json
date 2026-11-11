@@ -1,0 +1,30 @@
+{
+  "id": "d9c4b2c478683c271d769fef485f9cc2ba47fdd5",
+  "source": "npm",
+  "kind": "skill",
+  "url": "https://www.npmjs.com/package/@agentistics/agentop",
+  "title": "@agentistics/agentop",
+  "author": "GitHub Actions",
+  "publishedAt": "2026-11-03T19:15:17.052Z",
+  "stars": 0,
+  "score": 2,
+  "description": "agentop CLI — npm install for the same native binary distributed via install.sh (Linux x86_64 only)",
+  "raw": {
+    "version": "2.197.3",
+    "repository": "https://github.com/agentistics/agentistics",
+    "homepage": "https://github.com/agentistics/agentistics",
+    "license": "FSL-1.1-ALv2",
+    "keywords": [
+      "cli",
+      "claude",
+      "claude-code",
+      "analytics",
+      "agentistics",
+      "agentop"
+    ],
+    "downloadsWeekly": 15131,
+    "keyword": "claude-code"
+  },
+  "collecteLe": "2026-11-04T08:00:02.039Z",
+  "statut": "nouveau"
+}

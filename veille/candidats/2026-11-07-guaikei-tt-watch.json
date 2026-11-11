@@ -1,0 +1,42 @@
+{
+  "id": "a5d7e61b005fc86b7b7adfba084b328fef0b1b9f",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/guaikei/tt-watch",
+  "title": "guaikei/tt-watch",
+  "author": "guaikei",
+  "publishedAt": "2026-11-07T05:13:41.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "TikTok舆情监控：评论情绪 / 负面预警 / 品牌提及，公开数据只读，输出结构化 JSON (TikTok sentiment watch: comment mood, negative alert, brand mention)",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-skills",
+      "claude-code-skills",
+      "claude-skills",
+      "codex-skills",
+      "cursor-skills",
+      "openclaw-skill",
+      "openclaw-skills",
+      "qoder-skill",
+      "reputation",
+      "sentiment",
+      "tiktok",
+      "trae-skill",
+      "trae-work-skill",
+      "video",
+      "watch",
+      "workbuddy-skill",
+      "workbuddy-skills"
+    ],
+    "language": "JavaScript",
+    "license": null,
+    "pushed_at": "2026-11-07T05:14:12Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-07T11:52:18.297Z",
+  "statut": "nouveau"
+}

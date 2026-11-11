@@ -1,0 +1,33 @@
+{
+  "id": "fc830aaa41aeb7d6a67058f7961aa7252bc6fef6",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/gamegene-app/game-genre-playbooks",
+  "title": "gamegene-app/game-genre-playbooks",
+  "author": "gamegene-app",
+  "publishedAt": "2026-11-06T01:22:27.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Genre-by-genre game design playbooks for AI agents, built from what developers said they decided and threw away, with sources. Starting with roguelites and deckbuilding roguelikes.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "claude-skills",
+      "deckbuilder",
+      "game-design",
+      "gamedev",
+      "indie-game",
+      "mcp",
+      "roguelike",
+      "roguelite"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-11-07T07:57:39Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-07T11:52:18.297Z",
+  "statut": "nouveau"
+}

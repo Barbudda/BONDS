@@ -1,0 +1,26 @@
+{
+  "id": "ad4db019e1e800b285cfe473eaafcdc9d61ed12a",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://artifactry.ai/docs/connectors",
+  "title": "Artifactry (ai.artifactry/artifactry)",
+  "author": "ai.artifactry",
+  "publishedAt": "2026-11-06T18:36:07.565Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Search, read and save your team's AI-generated work in Artifactry: code, documents and diagrams.",
+  "raw": {
+    "name": "ai.artifactry/artifactry",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://artifactry.ai/docs/connectors",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-11-06T18:36:07.565775Z"
+  },
+  "collecteLe": "2026-11-07T11:52:18.297Z",
+  "statut": "nouveau"
+}

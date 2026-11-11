@@ -1,0 +1,32 @@
+{
+  "id": "52b64755b3524301a23fd9951a07a528fdb47e46",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/pwna11/claude-code-to-codex-guide",
+  "title": "pwna11/claude-code-to-codex-guide",
+  "author": "pwna11",
+  "publishedAt": "2026-11-08T06:10:11.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "从 Claude Code 迁移到 OpenAI Codex + GPT-6 Astra 的 10 条实战避坑指南：解决修改范围失控、子 Agent 429 假完成、重试失效、Skills 与 AGENTS.md 跨模型水土不服等问题。",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "agents-md-template",
+      "ai-coding",
+      "chatgpt-plus",
+      "chatgpt-pro",
+      "claude-code",
+      "codex",
+      "openai-codex"
+    ],
+    "language": null,
+    "license": null,
+    "pushed_at": "2026-11-08T06:12:42Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-08T08:00:02.555Z",
+  "statut": "nouveau"
+}

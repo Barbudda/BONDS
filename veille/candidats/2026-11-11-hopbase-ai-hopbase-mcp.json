@@ -1,0 +1,30 @@
+{
+  "id": "c39ca4ef146281e46d0e4d24ec4cb4f2a13d3d44",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/HopBase-AI/hopbase-mcp",
+  "title": "HopBase-AI/hopbase-mcp",
+  "author": "HopBase-AI",
+  "publishedAt": "2026-11-11T02:24:24.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "HopBase MCP server: read-only, key-scoped tools for models, limits, docs search, balance and usage",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-gateway",
+      "claude-code",
+      "cursor",
+      "llm",
+      "mcp",
+      "mcp-server"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-11-11T06:17:46Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-11T09:19:37.542Z",
+  "statut": "nouveau"
+}

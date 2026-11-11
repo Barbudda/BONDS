@@ -1,0 +1,30 @@
+{
+  "id": "0d142522b65036336d1280b6a7973650ac6e84e9",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/shorlist/shorlist-plugin",
+  "title": "shorlist/shorlist-plugin",
+  "author": "shorlist",
+  "publishedAt": "2026-11-09T07:42:38.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "ShorList as a Claude skill: an open catalogue of 2,035 forms cryptography takes in code and configuration, each with a primary source, plus decoys. Data CC BY 4.0, code Apache-2.0.",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "benchmark",
+      "cbom",
+      "claude-plugin",
+      "claude-skill",
+      "cryptography",
+      "post-quantum"
+    ],
+    "language": null,
+    "license": "Apache-2.0",
+    "pushed_at": "2026-11-09T07:56:32Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-09T08:00:02.847Z",
+  "statut": "nouveau"
+}

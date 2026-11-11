@@ -1,0 +1,38 @@
+{
+  "id": "8232c8fb84e7663a61cad3c94825d6a1cc092d43",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Niltra/agent-skills-qa",
+  "title": "Niltra/agent-skills-qa",
+  "author": "Niltra",
+  "publishedAt": "2026-11-04T07:49:23.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent skills that prove web QA instead of promising it: layout breakage per language, real contrast over images, forms, and the EU accessibility statement.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "accessibility",
+      "agent-skills",
+      "ai-agents",
+      "claude-code",
+      "codex",
+      "eaa",
+      "frontend",
+      "i18n",
+      "l10n",
+      "opencode",
+      "playwright",
+      "qa",
+      "wcag",
+      "wcag22"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-11-04T07:49:39Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-04T08:00:02.039Z",
+  "statut": "nouveau"
+}

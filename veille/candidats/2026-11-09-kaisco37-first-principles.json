@@ -1,0 +1,28 @@
+{
+  "id": "4086dbb9625f2185c910ad2aa1f106e2e8195a01",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/kaisco37/first-principles",
+  "title": "kaisco37/first-principles",
+  "author": "kaisco37",
+  "publishedAt": "2026-11-09T06:26:36.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "第一原理まで遡って考える Claude 用スキル。要件と資産の不足をヒートマップで見せ、前提を疑う「なぜ」の木で原因を遡り、事実だけからやり方を組み直す",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "claude-code",
+      "claude-skills",
+      "first-principles",
+      "five-whys"
+    ],
+    "language": "HTML",
+    "license": "MIT",
+    "pushed_at": "2026-11-09T06:31:10Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-09T08:00:02.847Z",
+  "statut": "nouveau"
+}

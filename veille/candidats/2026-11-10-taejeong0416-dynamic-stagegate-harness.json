@@ -1,0 +1,34 @@
+{
+  "id": "a1197530692c723a7b3b011cbd3f40a621f3e048",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/taejeong0416/dynamic-stagegate-harness",
+  "title": "taejeong0416/dynamic-stagegate-harness",
+  "author": "taejeong0416",
+  "publishedAt": "2026-11-10T02:33:27.000Z",
+  "stars": 0,
+  "score": 1,
+  "description": "Claude Code 에이전트의 작업을 단계로 나누고 단계마다 넘어가는 조건을 검사하며, 진행 기록을 근거로 그 단계 구조를 고쳐 가는 하네스 플러그인",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "agent-harness",
+      "claude-code",
+      "claude-code-plugin",
+      "coding-agent",
+      "harness-engineering",
+      "hooks",
+      "llm-agents",
+      "stage-gate",
+      "state-machine",
+      "workflow"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-10T07:01:20Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-10T08:01:39.745Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "4f7148cc59e00152e7dfb1e7b51f75cbf0fdc5f8",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/DVRK-ORG/clawdsight",
+  "title": "DVRK-ORG/clawdsight",
+  "author": "DVRK-ORG",
+  "publishedAt": "2026-11-10T05:31:09.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Clawdsight: oversight your agent can run. The OpenRouter companion for Claude Code and other AI coding agents (local MCP server and plugin)",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "api-keys",
+      "claude-code",
+      "claude-code-plugin",
+      "mcp",
+      "mcp-server",
+      "openrouter"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-11-10T06:12:55Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-10T08:01:39.745Z",
+  "statut": "nouveau"
+}

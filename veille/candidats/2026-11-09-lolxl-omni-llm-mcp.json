@@ -1,0 +1,32 @@
+{
+  "id": "3ed088fc9461ffdad43274b006c2f0ecf1bdb3cf",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/lolxl/omni-llm-mcp",
+  "title": "lolxl/omni-llm-mcp",
+  "author": "lolxl",
+  "publishedAt": "2026-11-09T00:34:21.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Zero-dependency MCP server and CLI that puts Codex, Claude Code, Grok, Cursor, Antigravity, Pi, OpenAI and local LLMs behind one interface",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "claude-code",
+      "cli",
+      "codex",
+      "grok",
+      "llm",
+      "mcp",
+      "mcp-server",
+      "python"
+    ],
+    "language": "Python",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-11-09T00:56:28Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-09T08:00:02.847Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "89dbe23f5f6a468d9df2f290795a383dad6002a8",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/fangdididi/page-worthy",
+  "title": "fangdididi/page-worthy",
+  "author": "fangdididi",
+  "publishedAt": "2026-11-08T06:29:35.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Agent skill that audits paging alerts against their own firing history: one verdict per rule (ORPHAN/SILENT/FOLD/RETUNE/DEMOTE/KEEP) plus a pages-per-week load line. EN + 中文.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "alerting",
+      "claude-skills",
+      "observability",
+      "on-call",
+      "sre"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-08T06:29:39Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-08T08:00:02.555Z",
+  "statut": "nouveau"
+}

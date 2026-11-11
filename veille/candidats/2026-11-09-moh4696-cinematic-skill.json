@@ -1,0 +1,32 @@
+{
+  "id": "9d1df668fbe64cae6e7d9377c548c2690a357c55",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Moh4696/cinematic-skill",
+  "title": "Moh4696/cinematic-skill",
+  "author": "Moh4696",
+  "publishedAt": "2026-11-09T07:58:11.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent skill for narrated cinematic films built entirely from code: one continuous camera over photos, maps and cards, timed to the voice. Claude Code, Codex, Cursor, Gemini CLI.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "codex",
+      "documentary",
+      "explainer-video",
+      "motion-graphics",
+      "skia",
+      "video"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-09T07:58:20Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-09T08:00:02.847Z",
+  "statut": "nouveau"
+}

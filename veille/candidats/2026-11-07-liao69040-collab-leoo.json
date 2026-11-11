@@ -1,0 +1,40 @@
+{
+  "id": "6523b4bbae8ab1a6841d2c058bfd8ea23e8b6007",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/liao69040-collab/leoo",
+  "title": "liao69040-collab/leoo",
+  "author": "liao69040-collab",
+  "publishedAt": "2026-11-07T04:25:19.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "leoo · AI 口播自动剪辑 Skill：去气口/去重录/去空话、无标点字幕、左上角要点、首帧封面、BGM，一条原片一键出成片，可选自动发布抖音。Talking-head auto-editing skill for Claude Code & AI agents (faster-whisper + ffmpeg + headless Chrome).",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-video",
+      "auto-editing",
+      "chinese",
+      "claude-code",
+      "claude-skills",
+      "douyin",
+      "faster-whisper",
+      "ffmpeg",
+      "jump-cut",
+      "leoo",
+      "short-video",
+      "subtitles",
+      "talking-head",
+      "video-editing",
+      "whisper"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-07T05:22:33Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-07T11:52:18.297Z",
+  "statut": "nouveau"
+}

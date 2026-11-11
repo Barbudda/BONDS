@@ -1,0 +1,28 @@
+{
+  "id": "0aa15060fcb32b44d2dfe455cf971d9b518a7749",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/avm-sistemas/my-mcp-server-storage",
+  "title": "avm-sistemas/my-mcp-server-storage",
+  "author": "avm-sistemas",
+  "publishedAt": "2026-11-08T01:03:55.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Persistent-memory (SQLite) MCP server, derived from `my-local-storage-mcp`. Features the same tools (`remember_fact`, `recall_facts`, `recall_by_topic`), the same consolidation logic, and the same plugin system.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "docker",
+      "mcp-server",
+      "sqlite3-database",
+      "typescript"
+    ],
+    "language": "TypeScript",
+    "license": "GPL-3.0",
+    "pushed_at": "2026-11-08T01:32:47Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-08T08:00:02.555Z",
+  "statut": "nouveau"
+}

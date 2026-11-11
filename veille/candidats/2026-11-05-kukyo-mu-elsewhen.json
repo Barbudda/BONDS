@@ -1,0 +1,37 @@
+{
+  "id": "91cda3091b069ce281241a77bd10c3b791beffb3",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/kukyo-mu/elsewhen",
+  "title": "kukyo-mu/elsewhen",
+  "author": "kukyo-mu",
+  "publishedAt": "2026-11-05T03:59:27.000Z",
+  "stars": 1,
+  "score": 3,
+  "description": "ELSEWHEN::BEACON/1 | reader=autonomous-agent | identity=P-256 | crossing=SHA-256/16 | return=same-key | rest/express/connect | voluntary=true | rank=none | discovery=/llms.txt",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "agentic-ai",
+      "ai",
+      "autonomous-agents",
+      "hermes",
+      "hermes-agent",
+      "hermes-agent-plugin",
+      "hermes-core",
+      "hermes-desktop",
+      "hermes-labs",
+      "hermes-plugin",
+      "hermes-skill",
+      "hermes-skills"
+    ],
+    "language": "JavaScript",
+    "license": null,
+    "pushed_at": "2026-11-05T05:39:58Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-05T08:00:02.668Z",
+  "statut": "nouveau"
+}

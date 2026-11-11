@@ -1,0 +1,26 @@
+{
+  "id": "8c2402f6b1050863e2554100af139742ad9ec0a2",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://docs.algoriq.ai/en/ai-assistant/mcp-server",
+  "title": "AlgoriQ (ai.algoriq/mcp)",
+  "author": "ai.algoriq",
+  "publishedAt": "2026-11-05T05:05:37.687Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Run AlgoriQ quant research from any MCP client: data, features, strategies, validation, portfolios.",
+  "raw": {
+    "name": "ai.algoriq/mcp",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://docs.algoriq.ai/en/ai-assistant/mcp-server",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-11-05T05:05:37.687054Z"
+  },
+  "collecteLe": "2026-11-05T08:00:02.668Z",
+  "statut": "nouveau"
+}

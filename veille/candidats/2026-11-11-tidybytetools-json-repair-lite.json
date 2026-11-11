@@ -1,0 +1,39 @@
+{
+  "id": "a8201eb6082d6579c05775680264f8198ad43393",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/tidybytetools/json-repair-lite",
+  "title": "tidybytetools/json-repair-lite",
+  "author": "tidybytetools",
+  "publishedAt": "2026-11-11T01:35:58.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Repair broken or incomplete JSON, including output from language models. Local CLI and MCP server. No API key.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "broken-json",
+      "cli",
+      "data-cleaning",
+      "developer-tools",
+      "json",
+      "json-fixer",
+      "json-lines",
+      "json-repair",
+      "jsonl",
+      "llm",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "python",
+      "utilities"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-11T01:58:03Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-11T09:19:37.542Z",
+  "statut": "nouveau"
+}

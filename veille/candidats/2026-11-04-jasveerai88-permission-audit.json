@@ -1,0 +1,32 @@
+{
+  "id": "fd7547d36e5a0aa5bf610be7d9ac923b54c773c7",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/jasveerai88/permission-audit",
+  "title": "jasveerai88/permission-audit",
+  "author": "jasveerai88",
+  "publishedAt": "2026-11-04T07:51:03.000Z",
+  "stars": 0,
+  "score": 1,
+  "description": "Audit a Claude Code permission allowlist chain — wildcard grants, dangerous modes committed to shared settings, and rules that can never fire because a wider rule wins. Local only, pure Python.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "ai-agents",
+      "auditing",
+      "claude-code",
+      "cli",
+      "developer-tools",
+      "permissions",
+      "python",
+      "security"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-04T07:54:41Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-04T08:00:02.039Z",
+  "statut": "nouveau"
+}

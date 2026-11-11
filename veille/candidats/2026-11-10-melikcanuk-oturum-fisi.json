@@ -1,0 +1,29 @@
+{
+  "id": "7b49c1f92d10069b17681877455095b22c890991",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/melikcanuk/oturum-fisi",
+  "title": "melikcanuk/oturum-fisi",
+  "author": "melikcanuk",
+  "publishedAt": "2026-11-10T07:48:58.000Z",
+  "stars": 0,
+  "score": 1,
+  "description": "Session receipts for Claude Code: one searchable line per session, written by a SessionEnd hook. No model, no cloud.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "ai-memory",
+      "claude-code",
+      "claude-code-hooks",
+      "claude-code-plugin",
+      "token-saving"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-10T07:49:05Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-10T08:01:39.745Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "87b429196afcff7e94f52f1d77dc65352b9a3cca",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/rajvardhan19/brigade",
+  "title": "rajvardhan19/brigade",
+  "author": "rajvardhan19",
+  "publishedAt": "2026-11-10T01:43:52.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Claude Code skill: plan big jobs as fresh sessions with a model chosen by risk, and finish with a fresh-context review",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "claude",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-skills"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-10T03:03:09Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-10T08:01:39.745Z",
+  "statut": "nouveau"
+}

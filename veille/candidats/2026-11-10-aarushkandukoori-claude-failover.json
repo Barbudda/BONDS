@@ -1,0 +1,33 @@
+{
+  "id": "ef6c99a7e1561d2bf7e9f6e687ad3ec814ed681f",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/aarushkandukoori/claude-failover",
+  "title": "aarushkandukoori/claude-failover",
+  "author": "aarushkandukoori",
+  "publishedAt": "2026-11-10T06:11:14.000Z",
+  "stars": 0,
+  "score": 1,
+  "description": "Keep Claude Code working when an account hits its usage limit: automatic failover across your own accounts, with every chat and its full history carried over.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "anthropic",
+      "claude",
+      "claude-code",
+      "cli",
+      "developer-tools",
+      "failover",
+      "launchd",
+      "macos",
+      "python"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-10T07:04:19Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-10T08:01:39.745Z",
+  "statut": "nouveau"
+}

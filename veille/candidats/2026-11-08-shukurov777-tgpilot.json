@@ -1,0 +1,34 @@
+{
+  "id": "1ed8394dfe8cadce5816990b4fda205360a8ace4",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/Shukurov777/tgpilot",
+  "title": "Shukurov777/tgpilot",
+  "author": "Shukurov777",
+  "publishedAt": "2026-11-08T03:59:38.000Z",
+  "stars": 1,
+  "score": 3,
+  "description": "MCP server that lets AI agents (Claude, Cursor, ChatGPT) read and act in your Telegram account",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agent",
+      "automation",
+      "claude",
+      "cursor",
+      "llm",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "telegram",
+      "telethon"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-08T03:59:43Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-08T08:00:02.555Z",
+  "statut": "nouveau"
+}

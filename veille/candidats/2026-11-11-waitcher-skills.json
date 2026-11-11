@@ -1,0 +1,31 @@
+{
+  "id": "af4af1f72eb2d1ce61226bb5dda57ded811d07d3",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/waitcher/skills",
+  "title": "waitcher/skills",
+  "author": "waitcher",
+  "publishedAt": "2026-11-11T09:02:47.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent skill and example monitors for Waitcher: uptime, API, browser and visual checks deployed from your repository",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "codex",
+      "monitoring",
+      "synthetic-monitoring",
+      "uptime-monitoring",
+      "visual-regression"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-11-11T09:03:04Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-11T09:19:37.542Z",
+  "statut": "nouveau"
+}

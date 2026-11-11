@@ -1,0 +1,34 @@
+{
+  "id": "e6f6f90d522792d78d9b1bcd3065a71dc2c92046",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/pratikforge/cua_driver_acceleration",
+  "title": "pratikforge/cua_driver_acceleration",
+  "author": "pratikforge",
+  "publishedAt": "2026-11-09T07:38:42.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Deterministic, sub-200ms desktop automation skill and zero-clone NPX installer for AI agents. Direct accessibility-tree targeting, zero wrapper scripts, self-bootstrapping with cua-driver or Vercel agent-desktop.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "accessibility",
+      "agent-desktop",
+      "agent-skills",
+      "ai-agents",
+      "antigravity",
+      "claude-code",
+      "computer-use",
+      "cua",
+      "desktop-automation",
+      "llm-agents"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-11-09T07:56:09Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-09T08:00:02.847Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "c48a963ec9d37a94c715acb247140a3e3e6ad8b4",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/PrimeNexes/SubHub",
+  "title": "PrimeNexes/SubHub",
+  "author": "PrimeNexes",
+  "publishedAt": "2026-11-10T07:33:13.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Use your other AI subscriptions (Claude, Codex, Cursor, Antigravity, Ollama) as sub-agents from any AI agent. One plugin + Agent Skills.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "codex",
+      "plugin",
+      "subagents"
+    ],
+    "language": "Shell",
+    "license": "MIT",
+    "pushed_at": "2026-11-10T07:52:31Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-10T08:01:39.745Z",
+  "statut": "nouveau"
+}

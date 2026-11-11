@@ -1,0 +1,28 @@
+{
+  "id": "4b93790330013c424f2524ad0170b6fef8f9f239",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/BaSui01/snow-app-skills",
+  "title": "BaSui01/snow-app-skills",
+  "author": "BaSui01",
+  "publishedAt": "2026-11-10T05:58:32.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Composable agent skills for Snow App: grill a plan, execute it in gated batches, diagnose bugs, hand off cleanly.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "developer-tools",
+      "snow-app"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-11-10T06:59:46Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-10T08:01:39.745Z",
+  "statut": "nouveau"
+}

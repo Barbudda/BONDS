@@ -1,0 +1,24 @@
+{
+  "source": "https://github.com/SKZL-AI/boris-cherny-claude-code-playbook",
+  "sourceType": "github",
+  "licence": "MIT",
+  "langue": "en",
+  "statut": "non-testé",
+  "runtime": "markdown",
+  "plateformes": ["win32", "darwin", "linux"],
+  "tags": [
+    "claude-code",
+    "methode",
+    "outillage",
+    "productivite"
+  ],
+  "categories": [
+    "vitrine-premium",
+    "saas-webapp",
+    "app-premium"
+  ],
+  "resume_fr": "Recueil de 168 conseils d'usage de Claude Code tirés des fils de Boris Cherny, rangés en 17 thèmes (exécution en parallèle, mode plan, CLAUDE.md, commandes, sous-agents, hooks, permissions, MCP, modèle et effort, vérification, sessions longues, rédaction de consignes, mode sans interface, revue de code, coût), chacun daté et relié à sa source.",
+  "importe_le": "2026-11-11",
+  "derniere_verif": null,
+  "note": "Envoyé par Hugo le 2026-11-11. Le dépôt n'a AUCUN SKILL.md : le contenu a été importé en références et le SKILL.md est écrit par BONDS, en français, pour dire où chercher et ce qui ne vaut pas ici. Le site HTML généré (index.html) n'a volontairement pas été copié : c'est un rendu du même contenu, et le garde-barrière y relevait le drapeau --dangerously-skip-permissions sans la négation qui l'accompagne dans TIPS.md. Trois écarts avec cette machine sont signalés dans le SKILL.md : iTerm2 et macOS, les outils uv et bun exclus ici, et le raisonnement par jeton facturé sans objet sur abonnement."
+}

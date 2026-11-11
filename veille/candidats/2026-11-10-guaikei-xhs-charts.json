@@ -1,0 +1,43 @@
+{
+  "id": "121e473bc28f2ac0c0bdf1d6fb0d3acdde674f66",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/guaikei/xhs-charts",
+  "title": "guaikei/xhs-charts",
+  "author": "guaikei",
+  "publishedAt": "2026-11-10T05:59:11.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "小红薯可视化报表：笔记图表 / 互动趋势图 / 评论分布图 / 图表化交付，公开数据只读，把抓取结果整理成可对接 Excel 与 BI 的图表化报表 (XHS data charts: trend charts, comment distribution, visual reports)",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-skills",
+      "charts",
+      "claude-code-skills",
+      "claude-skills",
+      "codex-skills",
+      "cursor-skills",
+      "dashboard",
+      "data-visualization",
+      "openclaw-skill",
+      "openclaw-skills",
+      "qoder-skill",
+      "rednote",
+      "trae-skill",
+      "trae-work-skill",
+      "workbuddy-skill",
+      "workbuddy-skills",
+      "xhs",
+      "xiaohongshu"
+    ],
+    "language": "JavaScript",
+    "license": null,
+    "pushed_at": "2026-11-10T05:59:53Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-10T08:01:39.745Z",
+  "statut": "nouveau"
+}

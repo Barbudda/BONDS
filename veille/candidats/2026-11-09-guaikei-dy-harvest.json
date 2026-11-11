@@ -1,0 +1,43 @@
+{
+  "id": "6f4f3f54ff61ed7d3b21a1ff851a7ffbdc496e69",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/guaikei/dy-harvest",
+  "title": "guaikei/dy-harvest",
+  "author": "guaikei",
+  "publishedAt": "2026-11-09T01:41:04.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "抖音数据采集：评论抓取 / 主页作品 / 搜索词 / 热榜批量，公开数据只读，输出原始结构化 JSON (Douyin data harvest: comments, profile posts, search keywords, hot lists)",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-skills",
+      "claude-code-skills",
+      "claude-skills",
+      "codex-skills",
+      "comments",
+      "cursor-skills",
+      "data-collection",
+      "douyin",
+      "harvest",
+      "openclaw-skill",
+      "openclaw-skills",
+      "qoder-skill",
+      "scraper",
+      "trae-skill",
+      "trae-work-skill",
+      "video",
+      "workbuddy-skill",
+      "workbuddy-skills"
+    ],
+    "language": "JavaScript",
+    "license": null,
+    "pushed_at": "2026-11-09T01:41:46Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-09T08:00:02.847Z",
+  "statut": "nouveau"
+}

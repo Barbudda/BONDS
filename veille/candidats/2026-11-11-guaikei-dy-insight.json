@@ -1,0 +1,43 @@
+{
+  "id": "760e90e4822317c80e839fd56e43539429f67841",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/guaikei/dy-insight",
+  "title": "guaikei/dy-insight",
+  "author": "guaikei",
+  "publishedAt": "2026-11-11T06:54:35.000Z",
+  "stars": 0,
+  "score": -1,
+  "description": "抖音洞察数据：关键词搜索 / 作品表现 / 评论反馈 / 互动数据，公开数据只读，另支持用户与达人搜索、公域获客与竞品截流线索，为数据洞察提供结构化 JSON (Douyin insight data: keyword search, post metrics, comment feedback, engagement data, plus user/KOL search and lead sourcing)",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-skills",
+      "analytics",
+      "claude-code-skills",
+      "claude-skills",
+      "codex-skills",
+      "cursor-skills",
+      "douyin",
+      "insight",
+      "insights",
+      "openclaw-skill",
+      "openclaw-skills",
+      "qoder-skill",
+      "search",
+      "trae-skill",
+      "trae-work-skill",
+      "video",
+      "workbuddy-skill",
+      "workbuddy-skills"
+    ],
+    "language": "JavaScript",
+    "license": null,
+    "pushed_at": "2026-11-11T06:55:13Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-11T09:19:37.542Z",
+  "statut": "nouveau"
+}

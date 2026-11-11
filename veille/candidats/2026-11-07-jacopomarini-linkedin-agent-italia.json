@@ -1,0 +1,34 @@
+{
+  "id": "20864c6262a76cbe3353c9c82836ead363421fba",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/JacopoMarini/linkedin-agent-italia",
+  "title": "JacopoMarini/linkedin-agent-italia",
+  "author": "JacopoMarini",
+  "publishedAt": "2026-11-07T11:22:41.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "13 skill per Claude che gestiscono LinkedIn in italiano: post, commenti, profilo, piano editoriale e un umanizzatore che riconosce i cliché dell'IA in italiano. Basato su linkedin-agent-skill (MIT).",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "ai-detection",
+      "claude",
+      "claude-code",
+      "claude-skills",
+      "copywriting",
+      "humanizer",
+      "italian",
+      "italiano",
+      "linkedin",
+      "personal-branding"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-07T11:38:22Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-07T11:52:18.297Z",
+  "statut": "nouveau"
+}

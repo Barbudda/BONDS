@@ -1,0 +1,38 @@
+{
+  "id": "6cbc09dbdc40dd1b622877eaf007fb043c893042",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/sohelrana09/commerce-b2b-mcp",
+  "title": "sohelrana09/commerce-b2b-mcp",
+  "author": "sohelrana09",
+  "publishedAt": "2026-11-11T04:42:41.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "MCP server that lets AI agents act as a B2B buyer or sales-rep assistant on Adobe Commerce, caller-scoped and safe by default.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "adobe-commerce",
+      "ai-agents",
+      "b2b",
+      "b2b-ecommerce",
+      "claude",
+      "magento",
+      "magento2",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "negotiable-quotes",
+      "oauth",
+      "rfq",
+      "typescript"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-11-11T09:05:55Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-11T09:19:37.542Z",
+  "statut": "nouveau"
+}

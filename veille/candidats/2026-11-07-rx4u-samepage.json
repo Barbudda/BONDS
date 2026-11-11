@@ -1,0 +1,39 @@
+{
+  "id": "7e4f8b6e44b54850df389aeecd81f73d5e78c6a5",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/rx4u/samepage",
+  "title": "rx4u/samepage",
+  "author": "rx4u",
+  "publishedAt": "2026-11-06T04:25:46.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Your AI tools forget. samepage doesn't. One shared working context for Claude, Codex, Gemini CLI, Copilot, Cursor and Windsurf, in a private GitHub repo you own.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "ai-memory",
+      "anthropic",
+      "claude",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-skills",
+      "codex",
+      "context-engineering",
+      "cursor",
+      "developer-tools",
+      "gemini-cli",
+      "github-copilot",
+      "markdown",
+      "mcp",
+      "mcp-server"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-07T05:12:22Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-07T11:52:18.297Z",
+  "statut": "nouveau"
+}

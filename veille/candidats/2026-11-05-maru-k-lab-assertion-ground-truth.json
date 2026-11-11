@@ -1,0 +1,32 @@
+{
+  "id": "e049cbfb3fb26be00b80ccac6f6237634e28fcf3",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/maru-k-lab/assertion-ground-truth",
+  "title": "maru-k-lab/assertion-ground-truth",
+  "author": "maru-k-lab",
+  "publishedAt": "2026-11-05T06:58:13.000Z",
+  "stars": 0,
+  "score": 1,
+  "description": "Claude Code Stop hook that checks AI assertions (\"file not found\", \"done\") against actual state and transcripts, and sends the reply back when they contradict.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "ai-agents",
+      "claude-code",
+      "claude-code-hooks",
+      "guardrails",
+      "hallucination-detection",
+      "llm",
+      "stop-hook",
+      "verification"
+    ],
+    "language": "Shell",
+    "license": "MIT",
+    "pushed_at": "2026-11-05T07:54:24Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-05T08:00:02.668Z",
+  "statut": "nouveau"
+}

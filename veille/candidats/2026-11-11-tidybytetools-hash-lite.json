@@ -1,0 +1,39 @@
+{
+  "id": "d257f0cf08c8f6f3baf5483d71b21766632bfa62",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/tidybytetools/hash-lite",
+  "title": "tidybytetools/hash-lite",
+  "author": "tidybytetools",
+  "publishedAt": "2026-11-11T01:36:05.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Hash text or local files with SHA-256, SHA-1, MD5 and SHA-512. Hex and Base64. Local CLI and MCP server.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "checksum",
+      "cli",
+      "developer-tools",
+      "file-hash",
+      "hash",
+      "hashing",
+      "mcp",
+      "mcp-server",
+      "md5",
+      "model-context-protocol",
+      "python",
+      "sha1",
+      "sha256",
+      "sha512",
+      "utilities"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-11T01:58:04Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-11T09:19:37.542Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "ea89342150e94d440388948829024ed7ea093acf",
+  "source": "atom-feeds",
+  "kind": "cli",
+  "url": "https://github.com/microsoft/playwright-cli/releases/tag/v0.1.24",
+  "title": "microsoft/playwright-cli — v0.1.24",
+  "author": "yury-s",
+  "publishedAt": "2026-11-10T01:16:05.000Z",
+  "stars": 0,
+  "score": 8,
+  "description": "✨ Highlights 🪟 Let agents use your logged-in browser without taking over your screen (microsoft/playwright#42973) — PLAYWRIGHT_MCP_BACKGROUND=1 playwright-cli attach --extension=chrome keeps controlled tabs and the browser window in the background. You can also set \"background\": true in your CLI co",
+  "raw": {
+    "repo": "microsoft/playwright-cli",
+    "feed": "releases",
+    "feedUrl": "https://github.com/microsoft/playwright-cli/releases.atom",
+    "entryId": "tag:github.com,2008:Repository/273562379/v0.1.24"
+  },
+  "collecteLe": "2026-11-10T08:01:39.745Z",
+  "statut": "nouveau"
+}

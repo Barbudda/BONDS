@@ -1,0 +1,43 @@
+{
+  "id": "bb8683b333b3762e1227ae3fd2f06aadfa74b048",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/guaikei/dy-diagnosis",
+  "title": "guaikei/dy-diagnosis",
+  "author": "guaikei",
+  "publishedAt": "2026-11-11T02:33:04.000Z",
+  "stars": 0,
+  "score": -1,
+  "description": "抖音账号诊断数据：博主作品 / 作品表现 / 评论反馈 / 对标账号，公开数据只读，另支持用户与达人搜索、公域获客与竞品截流线索，为账号诊断提供结构化 JSON (Douyin account diagnosis data: author posts, post metrics, comments, benchmark accounts, plus user/KOL search and lead sourcing)",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "account",
+      "agent-skills",
+      "ai-skills",
+      "analytics",
+      "claude-code-skills",
+      "claude-skills",
+      "codex-skills",
+      "cursor-skills",
+      "diagnosis",
+      "douyin",
+      "openclaw-skill",
+      "openclaw-skills",
+      "qoder-skill",
+      "search",
+      "trae-skill",
+      "trae-work-skill",
+      "video",
+      "workbuddy-skill",
+      "workbuddy-skills"
+    ],
+    "language": "JavaScript",
+    "license": null,
+    "pushed_at": "2026-11-11T02:33:43Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-11T09:19:37.542Z",
+  "statut": "nouveau"
+}

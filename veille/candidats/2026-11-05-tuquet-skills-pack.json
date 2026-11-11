@@ -1,0 +1,31 @@
+{
+  "id": "10d3e52e34d2e63996424ef57f9e84ed8fc6cadf",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/tuquet/skills-pack",
+  "title": "tuquet/skills-pack",
+  "author": "tuquet",
+  "publishedAt": "2026-11-05T03:35:42.000Z",
+  "stars": 1,
+  "score": 5,
+  "description": "Curated library of production AI agent skills and automated runbooks adhering to the Ponytail standard",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai",
+      "antigravity",
+      "claude",
+      "cursor",
+      "mcp",
+      "skills"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-11-05T08:00:48Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-05T08:00:02.668Z",
+  "statut": "nouveau"
+}

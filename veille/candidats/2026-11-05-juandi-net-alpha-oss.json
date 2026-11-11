@@ -1,0 +1,36 @@
+{
+  "id": "fffaab946fd9266fb268f52ce14eda215f6211dd",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/juandi-net/alpha-oss",
+  "title": "juandi-net/alpha-oss",
+  "author": "juandi-net",
+  "publishedAt": "2026-11-05T03:04:57.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Your stream of alpha: pulls from X, GitHub, Hugging Face, Substack, and papers, keeps only real signal with one hard judge, and turns it into project suggestions, tested agent skills, and an MCP server for your AI agents.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "claude",
+      "github-stars",
+      "hugging-face",
+      "llm",
+      "mcp",
+      "mcp-server",
+      "python",
+      "sqlite",
+      "substack",
+      "x-bookmarks"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-05T03:26:37Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-05T08:00:02.668Z",
+  "statut": "nouveau"
+}

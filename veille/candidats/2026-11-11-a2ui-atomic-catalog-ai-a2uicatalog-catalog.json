@@ -1,0 +1,26 @@
+{
+  "id": "44349f8fa7a6c11ed67d2f460d5d27b95d6d0062",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/a2uicatalog/a2ui",
+  "title": "A2UI Atomic Catalog (ai.a2uicatalog/catalog)",
+  "author": "ai.a2uicatalog",
+  "publishedAt": "2026-11-10T20:58:08.350Z",
+  "stars": 0,
+  "score": 3,
+  "description": "500+ typed UI atoms an agent composes into real rendered interfaces. Free, no API key.",
+  "raw": {
+    "name": "ai.a2uicatalog/catalog",
+    "version": "1.0.0",
+    "repository": "https://github.com/a2uicatalog/a2ui",
+    "websiteUrl": "https://a2uicatalog.ai/",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-11-10T20:58:08.350187Z"
+  },
+  "collecteLe": "2026-11-11T09:19:37.542Z",
+  "statut": "nouveau"
+}

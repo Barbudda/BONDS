@@ -1,0 +1,37 @@
+{
+  "id": "b770f9125dbc0505c4299c5bbfd4ff37e6453379",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/erkle-ai/cli",
+  "title": "erkle-ai/cli",
+  "author": "erkle-ai",
+  "publishedAt": "2026-11-11T04:12:43.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "CLI to connect Claude Code, Cursor and Codex to Erkle, shared team memory for AI coding agents over MCP. npx @erkle/cli init",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "agent-memory",
+      "agents-md",
+      "ai-agents",
+      "claude-code",
+      "cli",
+      "codex",
+      "coding-agents",
+      "cursor",
+      "developer-tools",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "team-memory"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-11-11T05:13:31Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-11T09:19:37.542Z",
+  "statut": "nouveau"
+}

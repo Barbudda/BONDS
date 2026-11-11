@@ -1,0 +1,39 @@
+{
+  "id": "656155c28208790a76b122c9ec36734bbf6cf4dc",
+  "source": "npm",
+  "kind": "skill",
+  "url": "https://www.npmjs.com/package/context-mode",
+  "title": "context-mode",
+  "author": "GitHub Actions",
+  "publishedAt": "2026-11-06T15:45:43.823Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Context window saver for 10 coding agents. Local and free: sandboxed code execution, FTS5 search, session continuity.",
+  "raw": {
+    "version": "2.1.5",
+    "repository": "https://github.com/mksglu/context-mode",
+    "homepage": "https://github.com/mksglu/context-mode#readme",
+    "license": "Elastic-2.0",
+    "keywords": [
+      "claude-code",
+      "codex",
+      "gemini-cli",
+      "qwen-code",
+      "copilot-cli",
+      "vscode",
+      "opencode",
+      "pi",
+      "kiro",
+      "zcode",
+      "mcp",
+      "context-window",
+      "sandbox",
+      "fts5",
+      "pi-package"
+    ],
+    "downloadsWeekly": 59093,
+    "keyword": "claude-code"
+  },
+  "collecteLe": "2026-11-07T11:52:18.297Z",
+  "statut": "nouveau"
+}

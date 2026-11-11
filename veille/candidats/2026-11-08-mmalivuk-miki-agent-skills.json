@@ -1,0 +1,28 @@
+{
+  "id": "bdd5e95c2abc9934d7f0b80cc074d826a1a69126",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/mmalivuk/miki-agent-skills",
+  "title": "mmalivuk/miki-agent-skills",
+  "author": "mmalivuk",
+  "publishedAt": "2026-11-08T03:57:22.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Read-only agent skills for authorized Miki sales hiring and readiness assessment workflows.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "miki",
+      "python",
+      "sales-assessment"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-08T03:59:54Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-08T08:00:02.555Z",
+  "statut": "nouveau"
+}

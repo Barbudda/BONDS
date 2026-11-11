@@ -1,0 +1,30 @@
+{
+  "id": "f90603382a9d9dc6142b5c90e56e2a623bc5b266",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/StevenGuo42/tm-u220-skill",
+  "title": "StevenGuo42/tm-u220-skill",
+  "author": "StevenGuo42",
+  "publishedAt": "2026-11-04T01:27:47.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Claude skill for programming the Epson TM-U220 dot matrix receipt printer (ESC/POS): text, red, images, charts, NV logos",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "claude-skills",
+      "epson",
+      "escpos",
+      "receipt-printer"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-04T01:52:06Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-04T08:00:02.039Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "c2209d716736b243c29ce5c8ec85a2cd21e4c476",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/tylerjrbuell/Wardens",
+  "title": "tylerjrbuell/Wardens",
+  "author": "tylerjrbuell",
+  "publishedAt": "2026-11-05T00:42:03.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Extreme-ownership agent teams for Claude Code: bounded subagents with hook-enforced authority, MissionBrief → UpwardReport contracts, and an outcome ledger.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agentic-coding",
+      "agentic-tooling",
+      "claude",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-skills",
+      "code-ownership",
+      "developer-tools",
+      "gaurdrails",
+      "governance",
+      "subagents"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-11-05T03:59:11Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-05T08:00:02.668Z",
+  "statut": "nouveau"
+}

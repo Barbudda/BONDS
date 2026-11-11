@@ -1,0 +1,34 @@
+{
+  "id": "74d7984d45f1a44803706e53ef37cae0391540a8",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/ChemistryBus/seekport",
+  "title": "ChemistryBus/seekport",
+  "author": "ChemistryBus",
+  "publishedAt": "2026-11-04T06:00:19.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Bridge DeepSeek's official Search/Fetch API to Claude Code, Codex, Zcode, and any other agent harness. Zero dependencies; Agent Skill + MCP server.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "agent-skill",
+      "claude-code",
+      "codex",
+      "deepseek",
+      "mcp",
+      "python",
+      "web-fetch",
+      "web-search",
+      "zcode",
+      "zero-dependencies"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-04T07:15:43Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-04T08:00:02.039Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "808f96147189829ad96edf2502e9b349dfca131c",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/xuehb5/paper-story-reader",
+  "title": "xuehb5/paper-story-reader",
+  "author": "xuehb5",
+  "publishedAt": "2026-11-04T02:09:09.000Z",
+  "stars": 1,
+  "score": 4,
+  "description": "PaperStory｜论文故事线：读懂藏在术语与复杂图表背后的研究故事。为什么做、怎样做、结果说明什么，沿树状正文逐层展开。An Agent Skill for materials & chemistry: main paper + SI, figure walkthroughs, mind maps and an interactive canvas.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "chemistry",
+      "data-visualization",
+      "materials-science",
+      "mind-map",
+      "offline-first",
+      "paper-reading",
+      "python",
+      "scientific-literature"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-04T07:37:42Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-04T08:00:02.039Z",
+  "statut": "nouveau"
+}

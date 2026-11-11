@@ -1,0 +1,31 @@
+{
+  "id": "ef674cbf0a53f85a28cecc9beca3f72bf5d899f1",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/haxsd/reverse-skills",
+  "title": "haxsd/reverse-skills",
+  "author": "haxsd",
+  "publishedAt": "2026-11-05T07:32:28.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "逆向工程 agent 技能包（精简）：路由/授权/分诊 + Android/APK + JS + 二进制。Lean RE agent skills: routing, auth, triage, Android/APK, JS, native binary.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "android",
+      "apk",
+      "binary-analysis",
+      "javascript",
+      "reverse-engineering",
+      "triage"
+    ],
+    "language": "PowerShell",
+    "license": "MIT",
+    "pushed_at": "2026-11-05T07:58:19Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-05T08:00:02.668Z",
+  "statut": "nouveau"
+}

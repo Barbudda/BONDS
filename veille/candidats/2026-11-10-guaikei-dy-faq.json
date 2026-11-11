@@ -1,0 +1,43 @@
+{
+  "id": "a641c5f5908393a4a893ff848078c25f3c2af639",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/guaikei/dy-faq",
+  "title": "guaikei/dy-faq",
+  "author": "guaikei",
+  "publishedAt": "2026-11-10T03:13:22.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "抖音评论问答库：高频提问 / FAQ整理 / 客服话术 / 知识库沉淀，公开评论数据只读，把评论区加工成可复用的 FAQ 问答对 (Douyin comment FAQ: frequent questions, FAQ pairs, support scripts, knowledge base)",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-skills",
+      "claude-code-skills",
+      "claude-skills",
+      "codex-skills",
+      "comments",
+      "cursor-skills",
+      "douyin",
+      "faq",
+      "knowledge-base",
+      "openclaw-skill",
+      "openclaw-skills",
+      "qa",
+      "qoder-skill",
+      "trae-skill",
+      "trae-work-skill",
+      "video",
+      "workbuddy-skill",
+      "workbuddy-skills"
+    ],
+    "language": "JavaScript",
+    "license": null,
+    "pushed_at": "2026-11-10T03:14:07Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-10T08:01:39.745Z",
+  "statut": "nouveau"
+}

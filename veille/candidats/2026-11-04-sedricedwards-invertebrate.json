@@ -1,0 +1,30 @@
+{
+  "id": "cc1a802b2bc10d7d4f82e8f930b3614af783cb40",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/sedricedwards/invertebrate",
+  "title": "sedricedwards/invertebrate",
+  "author": "sedricedwards",
+  "publishedAt": "2026-11-04T05:57:02.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Claude Code skill: Greptile-style code review that traces every change through the whole repo. Triggers only on 'invertebrate'.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "ai-code-review",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-skills",
+      "code-review",
+      "pull-requests"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-04T06:04:50Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-04T08:00:02.039Z",
+  "statut": "nouveau"
+}

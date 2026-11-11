@@ -1,0 +1,21 @@
+{
+  "id": "026b56f06d759efd9d5b43614d6e80e49d770cf1",
+  "source": "hn",
+  "kind": "inconnu",
+  "url": "https://github.com/queen-mq/queen",
+  "title": "Show HN: QueenMQ – slow LLM calls blocked our Kafka partitions, so we built it",
+  "author": "aliceviola",
+  "publishedAt": "2026-11-10T14:52:36.000Z",
+  "stars": 3,
+  "score": -2,
+  "description": "Hi HN, I'm Alice. Over the last year, at Smartness, the company where I work, we built a new message broker, open source under Apache 2.0. During this year it has replaced Kafka almost completely for us. I would like to show it to you and try to explain what is different about it. First, long story",
+  "raw": {
+    "objectID": "50441216",
+    "hnUrl": "https://news.ycombinator.com/item?id=50441216",
+    "points": 3,
+    "num_comments": 0,
+    "query": "design skill"
+  },
+  "collecteLe": "2026-11-11T09:19:37.542Z",
+  "statut": "nouveau"
+}

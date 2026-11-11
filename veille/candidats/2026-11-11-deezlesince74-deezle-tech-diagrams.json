@@ -1,0 +1,29 @@
+{
+  "id": "dd9de99f711d4479d652679566a6b74c5775f804",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/DeezleSince74/deezle-tech-diagrams",
+  "title": "DeezleSince74/deezle-tech-diagrams",
+  "author": "DeezleSince74",
+  "publishedAt": "2026-11-11T08:48:03.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Draw cloud architecture, data models, flowcharts and state machines on a Claude Whiteboard. A skills-only Claude plugin.",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "claude-code",
+      "claude-plugin",
+      "diagrams",
+      "mermaid",
+      "whiteboard"
+    ],
+    "language": "Python",
+    "license": null,
+    "pushed_at": "2026-11-11T08:48:08Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-11T09:19:37.542Z",
+  "statut": "nouveau"
+}

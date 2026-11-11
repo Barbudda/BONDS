@@ -1,0 +1,31 @@
+{
+  "id": "6266aab7d82ab500f198b6d073bda06c56bf276e",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/99tests/mcp-server",
+  "title": "99tests/mcp-server",
+  "author": "99tests",
+  "publishedAt": "2026-11-11T01:58:17.000Z",
+  "stars": 1,
+  "score": 3,
+  "description": "Order human-run real-device app tests from your coding agent; verified bugs return as fix prompts.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "claude-code-plugin",
+      "gemini-cli-extension",
+      "mcp",
+      "mcp-server",
+      "qa",
+      "testing",
+      "testing-tools"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-11-11T06:04:24Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-11T09:19:37.542Z",
+  "statut": "nouveau"
+}

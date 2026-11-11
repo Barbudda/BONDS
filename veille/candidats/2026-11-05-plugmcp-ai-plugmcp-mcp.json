@@ -1,0 +1,37 @@
+{
+  "id": "239e3ce75ede22c95291f99373e3b75328e8058a",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/plugmcp-ai/plugmcp-mcp",
+  "title": "plugmcp-ai/plugmcp-mcp",
+  "author": "plugmcp-ai",
+  "publishedAt": "2026-11-05T02:17:29.000Z",
+  "stars": 1,
+  "score": 4,
+  "description": "One MCP server that finds the rest. Search 70,000+ MCP servers and agent skills, compare them, and get install configs for Cursor, Claude, VS Code, Codex, Grok Bot and more.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "claude",
+      "codex",
+      "cursor",
+      "developer-tools",
+      "grok",
+      "mcp",
+      "mcp-directory",
+      "mcp-registry",
+      "mcp-server",
+      "model-context-protocol",
+      "vscode"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-11-05T02:34:27Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-05T08:00:02.668Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "c8353e88a9374f63dc030457f0307af57e9117ac",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/WhoIsTyfur/roblox-i18n",
+  "title": "WhoIsTyfur/roblox-i18n",
+  "author": "WhoIsTyfur",
+  "publishedAt": "2026-11-09T07:06:05.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent skill that translates a Roblox game into one language, Roblox's 18 main languages, or all 50 it supports, with context-aware text checked by independent reviewer agents.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "i18n",
+      "localization",
+      "roblox",
+      "translation"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-09T07:17:49Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-09T08:00:02.847Z",
+  "statut": "nouveau"
+}

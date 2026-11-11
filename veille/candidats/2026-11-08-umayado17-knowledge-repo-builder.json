@@ -1,0 +1,32 @@
+{
+  "id": "a24696ff6d3e29cb504ad72bb8e0bc335a9370aa",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/umayado17/knowledge-repo-builder",
+  "title": "umayado17/knowledge-repo-builder",
+  "author": "umayado17",
+  "publishedAt": "2026-11-08T06:45:02.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "仕事のナレッジを GitHub リポジトリと Google ドライブの組で蓄積する形に組み上げる AI 用スキル。原則・判断基準・手順・決定記録は GitHub、成果物・名前の入るものはドライブへ振り分ける",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "claude-skills",
+      "documentation",
+      "github",
+      "google-drive",
+      "knowledge-base",
+      "knowledge-management"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-08T07:01:04Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-08T08:00:02.555Z",
+  "statut": "nouveau"
+}

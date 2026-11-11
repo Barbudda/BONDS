@@ -1,0 +1,29 @@
+{
+  "id": "b0ff58c969d6c8aa59271cef79c657161f8a7394",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/psabbagh/startup-skill",
+  "title": "psabbagh/startup-skill",
+  "author": "psabbagh",
+  "publishedAt": "2026-11-08T00:45:05.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Test your startup idea in Claude before you spend a dollar: a board of 8 advisors, 100 simulated buyers, the numbers, and a verdict. Free, MIT.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "ai-agents",
+      "business-plan",
+      "claude-code",
+      "claude-skills",
+      "startup"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-08T03:01:07Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-08T08:00:02.555Z",
+  "statut": "nouveau"
+}

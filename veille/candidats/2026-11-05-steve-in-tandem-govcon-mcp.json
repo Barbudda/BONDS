@@ -1,0 +1,33 @@
+{
+  "id": "2a4a3cb14d41c1808c5d14cb37122ef4ebd57785",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/steve-in-tandem/govcon-mcp",
+  "title": "steve-in-tandem/govcon-mcp",
+  "author": "steve-in-tandem",
+  "publishedAt": "2026-11-05T01:12:32.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Official Model Context Protocol (MCP) server for the Intandem Government Contracting Resource Center — 1,460+ FAR, DFARS, SBA Set-Aside, NAICS, PSC, NIGP & 50-State SLED Portal references.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "far",
+      "govcon",
+      "government-contracting",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "naics",
+      "sam-gov",
+      "sba"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-11-05T02:06:17Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-05T08:00:02.668Z",
+  "statut": "nouveau"
+}

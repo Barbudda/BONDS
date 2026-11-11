@@ -1,0 +1,38 @@
+{
+  "id": "29d487249be73b6ff12c8680432234d655c57b94",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/risingjerry/motion-skill",
+  "title": "risingjerry/motion-skill",
+  "author": "risingjerry",
+  "publishedAt": "2026-11-11T08:40:44.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Claude Skill that makes 4K motion graphics videos with code — product launch videos, app promos, logo animations, 3D product shots, explainer animations. Storyboard first, HTML/Blender frame rendering, frame checks, beat-synced music. No AI video generation.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "4k-video",
+      "agent-skills",
+      "blender",
+      "claude-code",
+      "claude-skills",
+      "explainer-video",
+      "ffmpeg",
+      "html-to-video",
+      "launch-video",
+      "logo-animation",
+      "motion-design",
+      "motion-graphics",
+      "product-video",
+      "video-generation"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-11T08:50:18Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-11T09:19:37.542Z",
+  "statut": "nouveau"
+}

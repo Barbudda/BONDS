@@ -1,0 +1,33 @@
+{
+  "id": "7b1deef96ac85bd631a9ba03dc80cbd22e0be71d",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/authrain-cloud-abdullahformuli/turnitin0_skill",
+  "title": "authrain-cloud-abdullahformuli/turnitin0_skill",
+  "author": "authrain-cloud-abdullahformuli",
+  "publishedAt": "2026-11-09T06:35:24.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Turnitin AI detection, similarity checking, and AI text humanization skill for Claude Code, Cursor, Codex, and AI agents",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-detection",
+      "claude-code",
+      "codex",
+      "cursor",
+      "humanizer",
+      "plagiarism",
+      "similarity",
+      "turnitin"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-09T06:35:29Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-09T08:00:02.847Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "1b2755d89317efacb1fe279178398893bd86b0c1",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/Thinlt/gemma-code-search",
+  "title": "Thinlt/gemma-code-search",
+  "author": "Thinlt",
+  "publishedAt": "2026-11-04T07:31:36.000Z",
+  "stars": 0,
+  "score": 1,
+  "description": "Semantic code search for coding agents — EmbeddingGemma-2 embeddings, tree-sitter AST chunking, shared model daemon, commit-based incremental index.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "ast",
+      "claude-code",
+      "code-search",
+      "cursor",
+      "developer-tools",
+      "embeddinggemma",
+      "embeddings",
+      "google-gemma",
+      "mcp",
+      "python",
+      "rag",
+      "semantic-search",
+      "tree-sitter"
+    ],
+    "language": "Python",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-11-04T08:00:51Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-04T08:00:02.039Z",
+  "statut": "nouveau"
+}

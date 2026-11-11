@@ -1,0 +1,43 @@
+{
+  "id": "641e553801e9e1f7bd545081b30c568cc601e6c4",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/guaikei/xhs-harvest",
+  "title": "guaikei/xhs-harvest",
+  "author": "guaikei",
+  "publishedAt": "2026-11-09T01:41:11.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "小红薯数据采集：笔记详情 / 评论舆情 / 主页作品 / 搜笔记批量，公开数据只读，输出原始结构化 JSON (XHS data harvest: notes, comments, profile posts, search)",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-skills",
+      "claude-code-skills",
+      "claude-skills",
+      "codex-skills",
+      "cursor-skills",
+      "data-collection",
+      "harvest",
+      "openclaw-skill",
+      "openclaw-skills",
+      "qoder-skill",
+      "rednote",
+      "scraper",
+      "trae-skill",
+      "trae-work-skill",
+      "workbuddy-skill",
+      "workbuddy-skills",
+      "xhs",
+      "xiaohongshu"
+    ],
+    "language": "JavaScript",
+    "license": null,
+    "pushed_at": "2026-11-09T01:41:51Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-09T08:00:02.847Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "5100a37ce6bf6b98f4a3f2848ce12d8e47b4bd53",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/dotlink-ops/ariadne-nexus-mcp",
+  "title": "dotlink-ops/ariadne-nexus-mcp",
+  "author": "dotlink-ops",
+  "publishedAt": "2026-11-11T06:38:23.000Z",
+  "stars": 1,
+  "score": 4,
+  "description": "Institutional fixed-income 9-digit CUSIP bond valuation, FINRA TRACE spreads, portfolio VaR, OFAC SDN safe-harbor & SEC XBRL forensic MCP server.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "cusip",
+      "finance",
+      "fixed-income",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "ofac",
+      "sec-edgar",
+      "xbrl"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-11-11T08:01:23Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-11T09:19:37.542Z",
+  "statut": "nouveau"
+}

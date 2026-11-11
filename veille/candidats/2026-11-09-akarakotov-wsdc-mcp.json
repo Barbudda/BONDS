@@ -1,0 +1,37 @@
+{
+  "id": "a30687499d49a5b5ee104670948dcedb59cd912e",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/akarakotov/wsdc-mcp",
+  "title": "akarakotov/wsdc-mcp",
+  "author": "akarakotov",
+  "publishedAt": "2026-11-09T07:22:40.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "MCP server for the West Coast Swing WSDC points registry: ask Claude, ChatGPT or Cursor about any dancer's WSDC points, divisions, level-ups, event results and rules.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-tools",
+      "chatgpt",
+      "claude",
+      "dance",
+      "jack-and-jill",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "python",
+      "swing-dance",
+      "wcs",
+      "west-coast-swing",
+      "wsdc"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-09T07:22:55Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-09T08:00:02.847Z",
+  "statut": "nouveau"
+}

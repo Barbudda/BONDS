@@ -1,0 +1,35 @@
+{
+  "id": "e58c993b47bccb3848b75dc2bcd5653bef973c56",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/eclecticv/skills",
+  "title": "eclecticv/skills",
+  "author": "eclecticv",
+  "publishedAt": "2026-11-08T06:02:19.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "And/or Labs agent skills for go-to-market: stack audit, positioning, SaaS site grading, brand briefs, build in public. Claude Code marketplace + skills.sh.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "andorlabs",
+      "branding",
+      "claude-code",
+      "claude-code-marketplace",
+      "claude-code-plugin",
+      "claude-skills",
+      "go-to-market",
+      "marketing",
+      "positioning",
+      "skills"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-08T06:02:24Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-08T08:00:02.555Z",
+  "statut": "nouveau"
+}

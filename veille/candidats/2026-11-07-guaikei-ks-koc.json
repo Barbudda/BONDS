@@ -1,0 +1,42 @@
+{
+  "id": "5230f6411acd4e91559e182ef2337b353f5b348b",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/guaikei/ks-koc",
+  "title": "guaikei/ks-koc",
+  "author": "guaikei",
+  "publishedAt": "2026-11-06T08:19:18.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "快手达人筛选：博主查找 / 粉丝画像 / 作品数据 / 互动率，公开数据只读，输出结构化 JSON (Kuaishou KOC finder: creator lookup, audience profile, video data, engagement rate)",
+  "raw": {
+    "topic": "claude-code-skills",
+    "topics": [
+      "agent-skills",
+      "ai-skills",
+      "claude-code-skills",
+      "claude-skills",
+      "codex-skills",
+      "creator",
+      "cursor-skills",
+      "koc",
+      "kol",
+      "kuaishou",
+      "kwai",
+      "openclaw-skill",
+      "openclaw-skills",
+      "qoder-skill",
+      "trae-skill",
+      "trae-work-skill",
+      "workbuddy-skill",
+      "workbuddy-skills"
+    ],
+    "language": "JavaScript",
+    "license": null,
+    "pushed_at": "2026-11-06T08:19:48Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-07T11:52:18.297Z",
+  "statut": "nouveau"
+}

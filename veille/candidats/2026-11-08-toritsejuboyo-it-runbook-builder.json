@@ -1,0 +1,35 @@
+{
+  "id": "338deaa0d6610ec09673634756b133a35f57c8ae",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/ToritsejuBoyo/it-runbook-builder",
+  "title": "ToritsejuBoyo/it-runbook-builder",
+  "author": "ToritsejuBoyo",
+  "publishedAt": "2026-11-08T06:39:23.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Automated IT Runbook and SOP generator. Converts terminal history, PowerShell sessions, and ticket notes into audit-ready runbooks with rollback plans.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "bash",
+      "devops",
+      "it-documentation",
+      "itsm",
+      "powershell",
+      "runbook",
+      "sop-generator",
+      "sre",
+      "standard-operating-procedure",
+      "sysadmin"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-08T06:39:32Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-08T08:00:02.555Z",
+  "statut": "nouveau"
+}

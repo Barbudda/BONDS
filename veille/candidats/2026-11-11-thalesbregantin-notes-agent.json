@@ -1,0 +1,31 @@
+{
+  "id": "e785833662f3f23e33dfa90db3993767e2e4c006",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/thalesbregantin/notes-agent",
+  "title": "thalesbregantin/notes-agent",
+  "author": "thalesbregantin",
+  "publishedAt": "2026-11-11T01:10:19.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Servidor MCP e agente LangGraph que transformam texto em notas do Obsidian, com guardrail contra prompt injection e checagem de fidelidade · Python · MCP · LangGraph",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "langgraph",
+      "llm",
+      "mcp-server",
+      "model-context-protocol",
+      "obsidian",
+      "prompt-injection",
+      "python"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-11T01:10:26Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-11T09:19:37.542Z",
+  "statut": "nouveau"
+}

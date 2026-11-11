@@ -1,6 +1,6 @@
 {
   "atom-feeds": {
-    "lastRun": "2026-11-03T08:00:02.625Z"
+    "lastRun": "2026-11-11T09:19:37.542Z"
   },
   "awesome-diff": {
     "lists": {
@@ -313,7 +313,7 @@
         ]
       },
       "VoltAgent/awesome-agent-skills": {
-        "hash": "60bce1fa46aa8da88961a48779b5d74a0196bc50",
+        "hash": "3f54dc44bf7ac5a9612259e7fb5b418add2d30eb",
         "links": [
           "VoltAgent/voltagent",
           "user-attachments/assets",
@@ -662,11 +662,25 @@
           "9929y/mesh-gradient-generation",
           "mobbin/skills",
           "awrshift/agent-memory-kit",
-          "tinqiao-oss/engramory"
+          "tinqiao-oss/engramory",
+          "Aboudjem/humanizer-skill",
+          "zhuyansen/new-term-radar",
+          "pachca/openapi",
+          "QingYunA/answer-me-with-html",
+          "Koloyaaa/foreign-academic-translator-skill",
+          "duyunzhoudyz/dyz-gongwen-skills",
+          "celo-org/celopedia-skills",
+          "ScrapingBee/scrapingbee-cli",
+          "0design/unslop-skill",
+          "swiftlysingh/excalidraw-cli",
+          "federicodeponte/opendraft",
+          "antvis/AVA",
+          "Kinprove/genealogy-research-recipes",
+          "ChatCut-Inc/agent-plugin"
         ]
       },
       "punkpeye/awesome-mcp-servers": {
-        "hash": "13c6f14e87a9627894fec9e770f852bebc07216b",
+        "hash": "891df7d046745912ddc87f4116ab2fde6e72dec7",
         "links": [
           "punkpeye/awesome-mcp-clients",
           "punkpeye/awesome-remote-mcp-servers",
@@ -5552,20 +5566,21 @@
           "imnoo-team/drawing-anonymizer-mcp",
           "manueltarouca/qbt-kit",
           "tekspry/DotnetFastMCP",
-          "jackjin1997/markindex"
+          "jackjin1997/markindex",
+          "Arkz-Deepak/neurocode"
         ]
       }
     },
-    "lastRun": "2026-11-03T08:00:02.625Z"
+    "lastRun": "2026-11-11T09:19:37.542Z"
   },
   "github-search": {
-    "lastRun": "2026-11-03T08:00:02.625Z"
+    "lastRun": "2026-11-11T09:19:37.542Z"
   },
   "github-trending": {
-    "lastRun": "2026-11-03T08:00:02.625Z"
+    "lastRun": "2026-11-11T09:19:37.542Z"
   },
   "hn": {
-    "lastRun": "2026-11-03T08:00:02.625Z"
+    "lastRun": "2026-11-11T09:19:37.542Z"
   },
   "marketplaces": {
     "plugins": {
@@ -5626,6 +5641,7 @@
         "carta-investors",
         "catalyst-by-zoho",
         "cds-mcp",
+        "champion-kit",
         "chrome-devtools-mcp",
         "chronograph-gp",
         "chronograph-lp",
@@ -5877,6 +5893,7 @@
         "wingspan",
         "wix",
         "workos",
+        "xcode",
         "youdotcom-agent-skills",
         "zapier",
         "zilliz",
@@ -8172,17 +8189,17 @@
         "zyte-web-data"
       ]
     },
-    "lastRun": "2026-11-03T08:00:02.625Z"
+    "lastRun": "2026-11-11T09:19:37.542Z"
   },
   "mcp-registry": {
-    "cursor": "2026-09-07T01:57:10.52287Z",
-    "lastRun": "2026-11-03T08:00:02.625Z"
+    "cursor": "2026-09-09T10:35:53.194664Z",
+    "lastRun": "2026-11-11T09:19:37.542Z"
   },
   "npm": {
-    "lastRun": "2026-11-03T08:00:02.625Z"
+    "lastRun": "2026-11-11T09:19:37.542Z"
   },
   "rss": {
-    "lastRun": "2026-11-03T08:00:02.625Z"
+    "lastRun": "2026-11-11T09:19:37.542Z"
   },
   "best-skills": {
     "vus": [
@@ -8409,6 +8426,6 @@
       "skills.sh:microsoft/entra-agent-id",
       "skills.sh:microsoft/discover-azure-skills"
     ],
-    "lastRun": "2026-11-03T08:00:02.625Z"
+    "lastRun": "2026-11-11T09:19:37.542Z"
   }
 }

@@ -1,0 +1,39 @@
+{
+  "id": "25ad339659d652e41c08526df37dce3a3f92ed71",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/wiroai/Wiro-Zed",
+  "title": "wiroai/Wiro-Zed",
+  "author": "wiroai",
+  "publishedAt": "2026-11-11T07:27:21.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Wiro AI MCP server for the Zed editor: search, price and run 1,000+ image, video, audio and LLM models, workflows and agents from Zed's Agent Panel.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai",
+      "generative-ai",
+      "image-generation",
+      "llm",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "rust",
+      "video-generation",
+      "wasm",
+      "wiro",
+      "wiro-ai",
+      "zed",
+      "zed-editor",
+      "zed-extension"
+    ],
+    "language": "Rust",
+    "license": "MIT",
+    "pushed_at": "2026-11-11T08:22:39Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-11T09:19:37.542Z",
+  "statut": "nouveau"
+}

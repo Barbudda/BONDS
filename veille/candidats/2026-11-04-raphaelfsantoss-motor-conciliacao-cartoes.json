@@ -1,0 +1,28 @@
+{
+  "id": "53172395e43dc27cce8d323353a5cc0bee9d9735",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/raphaelfsantoss/Motor_conciliacao_cartoes",
+  "title": "raphaelfsantoss/Motor_conciliacao_cartoes",
+  "author": "raphaelfsantoss",
+  "publishedAt": "2026-11-04T00:09:40.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Skill para o Claude que concilia o export do OMIE com faturas de cartão corporativo: o código compara valor e data, a IA identifica o fornecedor, e o resultado é um relatório em Excel com as inconsistências e os gastos sem pedido de compra.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "claude-skills",
+      "conciliacao",
+      "omie",
+      "python"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-04T00:10:42Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-04T08:00:02.039Z",
+  "statut": "nouveau"
+}

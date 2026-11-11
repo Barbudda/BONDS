@@ -1,0 +1,32 @@
+{
+  "id": "dc9caeff73698574e3a609e5030251fbf843506b",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/agustinsacco/wave-mcp",
+  "title": "agustinsacco/wave-mcp",
+  "author": "agustinsacco",
+  "publishedAt": "2026-11-08T05:37:02.000Z",
+  "stars": 0,
+  "score": 0,
+  "description": "MCP server for Wave accounting: live transactions, every public API entity, payments and reports, with context-safe pagination. Also a pi package.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "accounting",
+      "bookkeeping",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "pi-package",
+      "wave",
+      "waveapps"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-11-08T05:37:09Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-08T08:00:02.555Z",
+  "statut": "nouveau"
+}

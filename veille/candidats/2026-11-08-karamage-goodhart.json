@@ -1,0 +1,36 @@
+{
+  "id": "309d0cb4b71c1db8189a0e1395a011d5656ef3c6",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/karamage/goodhart",
+  "title": "karamage/goodhart",
+  "author": "karamage",
+  "publishedAt": "2026-11-08T05:28:07.000Z",
+  "stars": 1,
+  "score": 3,
+  "description": "Your coding agent says the tests pass. Did it fix the code, or the tests? Catches AI agents skipping tests, deleting assertions and neutering CI. Claude Code plugin + GitHub Action + CLI.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "ai-agents",
+      "ai-safety",
+      "claude-code",
+      "claude-code-plugin",
+      "coding-agent",
+      "github-actions",
+      "guardrails",
+      "linter",
+      "pre-commit",
+      "reward-hacking",
+      "test-quality",
+      "testing"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-11-08T06:14:24Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-08T08:00:02.555Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "a4d5590a12c0993f6ddf8e316e0080f5b636425e",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/leverage-computer/skills",
+  "title": "leverage-computer/skills",
+  "author": "leverage-computer",
+  "publishedAt": "2026-11-09T06:23:52.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent skills for Leverage Computer, the team agent workspace. Run Claude Code, Codex and Grok in the cloud, share sessions, team memory and approvals.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "cloud-agents",
+      "codex"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-11-09T06:40:47Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-09T08:00:02.847Z",
+  "statut": "nouveau"
+}

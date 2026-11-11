@@ -1,0 +1,33 @@
+{
+  "id": "ace69978a04ccfdf074d70e62d98346be40d5455",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/BenniAlencar/agent-intent-compiler",
+  "title": "BenniAlencar/agent-intent-compiler",
+  "author": "BenniAlencar",
+  "publishedAt": "2026-11-04T00:13:09.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Deterministic Intent Compiler & Typed DAG Execution Planner for Autonomous AI Agents & Model Context Protocol (MCP)",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "benni-os",
+      "dag-execution",
+      "intent-compiler",
+      "mcp-server",
+      "model-context-protocol",
+      "prompt-injection-defense",
+      "pydantic-v2",
+      "sovereign-ai"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-04T00:13:27Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-04T08:00:02.039Z",
+  "statut": "nouveau"
+}

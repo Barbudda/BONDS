@@ -1,0 +1,31 @@
+{
+  "id": "120f32f9a0fdabb19ee5bf3ef73f5769a446aa75",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/satisfying-systems/claude-skills",
+  "title": "satisfying-systems/claude-skills",
+  "author": "satisfying-systems",
+  "publishedAt": "2026-11-05T00:49:25.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent Skills for Claude Code from Satisfying Systems: a writer/reviewer split for AI coding, and a humanizer that can't change your facts. MIT.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-coding",
+      "claude",
+      "claude-code",
+      "claude-skills",
+      "code-review",
+      "llm"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-05T00:55:16Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-05T08:00:02.668Z",
+  "statut": "nouveau"
+}

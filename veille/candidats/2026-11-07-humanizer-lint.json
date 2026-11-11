@@ -1,0 +1,42 @@
+{
+  "id": "43103e2fb622c82a027efdd7b81578c4587d5299",
+  "source": "npm",
+  "kind": "skill",
+  "url": "https://www.npmjs.com/package/humanizer-lint",
+  "title": "humanizer-lint",
+  "author": "yanstd888",
+  "publishedAt": "2026-11-07T10:56:16.728Z",
+  "stars": 0,
+  "score": 2,
+  "description": "A local, zero-dependency prose linter that flags stiff, AI-sounding writing (stock phrases, flat sentence rhythm, repeated wording) and tells you what to revise. A style checker, not an AI detector.",
+  "raw": {
+    "version": "1.6.0",
+    "repository": "https://github.com/yanstd888/humanizer-lint",
+    "homepage": "https://humanizer.aiclub.ai.id",
+    "license": "MIT",
+    "keywords": [
+      "skills-sh",
+      "agent-skill",
+      "ai-humanizer",
+      "humanizer",
+      "anti-slop",
+      "prose-linter",
+      "stylometry",
+      "burstiness",
+      "mattr",
+      "multilingual-nlp",
+      "indonesian-nlp",
+      "copywriting",
+      "markdown-linter",
+      "claude-code",
+      "cursor-skill",
+      "windsurf",
+      "codex",
+      "gemini-cli"
+    ],
+    "downloadsWeekly": 1864,
+    "keyword": "agent-skill"
+  },
+  "collecteLe": "2026-11-07T11:52:18.297Z",
+  "statut": "nouveau"
+}

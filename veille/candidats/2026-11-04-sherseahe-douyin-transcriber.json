@@ -1,0 +1,36 @@
+{
+  "id": "cdb01da3e732707aa9c56d8ea76e9800f90b74be",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/SherseaHe/douyin-transcriber",
+  "title": "SherseaHe/douyin-transcriber",
+  "author": "SherseaHe",
+  "publishedAt": "2026-11-04T07:47:47.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "抖音视频转文字、口播文案提取 | Douyin video-to-text Agent Skill & Python CLI with FFmpeg + Doubao ASR. TXT/Markdown/JSON transcripts, verified caching, browser fallback. MIT.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "asr",
+      "audio-transcription",
+      "codex-skill",
+      "doubao",
+      "douyin",
+      "ffmpeg",
+      "python",
+      "speech-to-text",
+      "transcription",
+      "video-to-text",
+      "yt-dlp"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-04T07:51:33Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-04T08:00:02.039Z",
+  "statut": "nouveau"
+}

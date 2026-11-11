@@ -1,0 +1,34 @@
+{
+  "id": "f503acb1bf9f8e970ecf662a9adf8204dac0f1db",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/gladosAagman/linkedin-agent-skill",
+  "title": "gladosAagman/linkedin-agent-skill",
+  "author": "gladosAagman",
+  "publishedAt": "2026-11-09T06:42:05.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Sixteen Claude skills and two agents that run a LinkedIn account: posts, a 'see more' fold counter, an analytics audit that reads LinkedIn's export, carousel PDFs, newsletters, job search, voice profiling and a humanizer. Nothing posts without you.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude",
+      "claude-code",
+      "claude-plugin",
+      "content-creation",
+      "humanizer",
+      "job-search",
+      "linkedin",
+      "python",
+      "social-media"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-09T07:01:13Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-09T08:00:02.847Z",
+  "statut": "nouveau"
+}

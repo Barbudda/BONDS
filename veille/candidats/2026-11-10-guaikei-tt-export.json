@@ -1,0 +1,42 @@
+{
+  "id": "a51c421a53eb4fbff1227bf9d7e119809adcd501",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/guaikei/tt-export",
+  "title": "guaikei/tt-export",
+  "author": "guaikei",
+  "publishedAt": "2026-11-10T01:08:10.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "TikTok结构化导出：视频导出CSV / 评论导出表格 / 批量导出Excel / 报表交付，公开数据只读，输出可导入 Excel 与 BI 的结构化表格 (TikTok data export: CSV export, comment tables, Excel batches, report delivery)",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-skills",
+      "claude-code-skills",
+      "claude-skills",
+      "codex-skills",
+      "csv",
+      "cursor-skills",
+      "excel",
+      "export",
+      "openclaw-skill",
+      "openclaw-skills",
+      "qoder-skill",
+      "tiktok",
+      "trae-skill",
+      "trae-work-skill",
+      "video",
+      "workbuddy-skill",
+      "workbuddy-skills"
+    ],
+    "language": "JavaScript",
+    "license": null,
+    "pushed_at": "2026-11-10T01:08:48Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-10T08:01:39.745Z",
+  "statut": "nouveau"
+}

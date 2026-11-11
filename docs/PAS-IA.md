@@ -9,10 +9,10 @@
 - **[BLOQUANT]** : le projet ne peut pas être déclaré fini tant que le point échoue.
 - **[AVERTISSEMENT]** : signalé dans le rapport, n'empêche pas la livraison.
 - Outils cités : `scripts/audit.mjs` (partie déterministe : grep, README, commits, secrets et les
-  détecteurs numérotés des 39 signaux « vibecodé »), Impeccable `/audit` et `/critique` (skill
+  détecteurs numérotés des 45 signaux « vibecodé »), Impeccable `/audit` et `/critique` (skill
   `impeccable`), `playwright-cli` (captures et parcours), `chrome-devtools` (`lighthouse_audit`,
   trace perf, émulation), `hermes-humanizer` (réécriture du texte), `git log`.
-- « Signal n » renvoie à la table « Les 39 signaux « vibecodé » » plus bas. Le skill core
+- « Signal n » renvoie à la table « Les 45 signaux « vibecodé » » plus bas. Le skill core
   `signaux-vibecodes` la porte dans les projets, avec le pourquoi et les alternatives.
 - « Retour Rn » renvoie à `docs/RETOURS.md`, la mémoire de terrain : l'incident qui a fait
   naître le critère y est raconté, avec le projet et la date.
@@ -112,10 +112,21 @@ où chacun a correspondu à un défaut trouvé sur un site qu'on croyait propre 
 | BLOQUANT | Ce que la page promet existe : une capture, une démonstration ou une animation montre le produit réel, jamais une maquette présentée comme tel | relecture croisée page / produit |
 | AVERTISSEMENT | Un texte généré par le produit a été relu avec **plusieurs profils**, pas seulement celui de la démonstration (retour R53) | essai manuel du générateur |
 
-## Les 39 signaux « vibecodé »
+## Les 45 signaux « vibecodé »
 
-Source : reel « 30 reasons your site looks vibecoded » (aj.on.ai, 2026), adopté par Hugo comme
-référence. Un signal **BLOQUANT** n'a pas sa place dans un projet fini. Un signal **AVERTISSEMENT**
+Source d'origine : reel « 30 reasons your site looks vibecoded » (aj.on.ai, 2026), adopté par Hugo
+comme référence.
+
+> **Révision du 2026-11-11.** Le reel a été relu image par image, et la table ne le recopiait pas :
+> une douzaine de nos signaux n'y figurent pas (fond blanc pur, ombres portées, liseré coloré,
+> puces à coche, coins arrondis, grille de points, néon, pastels…), et une douzaine des siens
+> manquaient ici. Six d'entre eux sont entrés sous les numéros 40 à 45 ; les autres étaient déjà
+> couverts autrement (« vague button labels » par le n°35, « generic buzzword copy » par
+> `avoid-ai-writing`, « broken third-party embeds » n'étant pas détectable statiquement). La table
+> n'est donc pas « les 30 du reel plus des ajouts » : c'est **une liste maison, née de ce reel,
+> complétée par ce qui a réellement cassé sur cette machine**.
+
+Un signal **BLOQUANT** n'a pas sa place dans un projet fini. Un signal **AVERTISSEMENT**
 est un défaut de starter : acceptable seulement s'il est délibéré, consigné dans `DESIGN.md` et tenu
 partout. Détection : « audit.mjs n° X » désigne le détecteur du même numéro dans `scripts/audit.mjs`
 (grep déterministe) ; « revue visuelle » = captures `playwright-cli` relues en session ; Impeccable
@@ -162,6 +173,12 @@ partout. Détection : « audit.mjs n° X » désigne le détecteur du même num�
 | 37 | Photo de stock de professionnels souriants (équipe en blouse, poignée de main, réunion ensoleillée) | AVERTISSEMENT | revue visuelle | une vraie photo du client, datée et créditée ; à défaut, une surface travaillée plutôt qu'une image creuse |
 | 38 | Navigation cachée derrière un menu burger sur grand écran, et un seul bouton vague à la place des vrais chemins | AVERTISSEMENT | revue visuelle à 1440 px | les trois ou quatre destinations réelles visibles, et des boutons qui nomment leur destination |
 | 39 | Surtitre « Lieu · Année » au-dessus d'un titre d'accueil (« France · 2026 ») | AVERTISSEMENT | `audit.mjs` n° 39, sur le littéral entier, hors ligne de droits | rien, ou une mention qui informe vraiment : une date d'événement, un statut (« Bientôt disponible ») |
+| 40 | Informations de contact factices laissées en production (« 123 Main Street », « contact@example.com », « John Doe », un numéro d'exemple) | AVERTISSEMENT | `audit.mjs` n° 40, hors dossiers de test et de démonstration | les vraies coordonnées, ou aucune ; un visiteur qui tombe sur une adresse d'exemple ne revient pas |
+| 41 | Formulaire qui demande plus de six champs sur une page vitrine | AVERTISSEMENT | `audit.mjs` n° 41, champs cachés et boutons exclus | le minimum pour répondre, le reste à l'étape suivante |
+| 42 | Clic posé sur un `<div>` ou un `<span>` sans `role` ni `tabIndex` | AVERTISSEMENT | `audit.mjs` n° 42 | un `<button>` ou un `<a>`, qui donnent le clavier, le focus et l'annonce vocale gratuitement |
+| 43 | Huit valeurs d'espacement arbitraires différentes ou plus (`mt-[13px]`, `pb-[31px]`) | AVERTISSEMENT | `audit.mjs` n° 43, à partir de huit valeurs distinctes | l'échelle d'espacement du projet ; une valeur hors échelle se justifie, dix signifient qu'il n'y a plus d'échelle |
+| 44 | shadcn/ui laissé tel quel : rayons, ombres, couleurs et densité d'origine | AVERTISSEMENT | revue visuelle — **pas de détecteur** | retoucher au moins rayons, densité et couleur d'accent ; une bibliothèque non retouchée se reconnaît d'un coup d'œil |
+| 45 | Mode sombre à faible contraste : gris sur gris, texte secondaire illisible | AVERTISSEMENT | mesure sur le rendu — **pas de détecteur** | mesurer chaque paire texte/fond du thème sombre, pas seulement du thème clair |
 
 Bloquants de cette table : 1, 4, 7, 9, 12, 15, 31, 33, et 26-27 dès que le site collecte quoi que ce soit.
 

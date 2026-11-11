@@ -1,0 +1,30 @@
+{
+  "id": "f37cd2e8f65e3467b497638806579fe7b0575be1",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/fangdididi/trigger-rehearsal",
+  "title": "fangdididi/trigger-rehearsal",
+  "author": "fangdididi",
+  "publishedAt": "2026-11-04T06:17:14.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Rehearse a background agent's trigger rules before switching them on: lint loops and missing caps, replay real events, get ARM / TRIM / HOLD. 触发规则上线前彩排。",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "automation",
+      "claude-skills",
+      "codex-skills",
+      "event-driven"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-04T06:17:20Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-04T08:00:02.039Z",
+  "statut": "nouveau"
+}

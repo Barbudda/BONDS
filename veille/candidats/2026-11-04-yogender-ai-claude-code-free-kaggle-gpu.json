@@ -1,0 +1,31 @@
+{
+  "id": "270ca378f78b8d215eb8ac07760148abce275d8a",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/yogender-ai/claude-code-free-kaggle-gpu",
+  "title": "yogender-ai/claude-code-free-kaggle-gpu",
+  "author": "yogender-ai",
+  "publishedAt": "2026-11-04T07:41:54.000Z",
+  "stars": 1,
+  "score": 2,
+  "description": "Run Claude Code on your laptop, powered by Kaggle's free 2x Tesla T4 GPUs (Ollama + Gemma 4 + Cloudflare tunnel). Rs 0, no GPU needed.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "ai-coding",
+      "claude-code",
+      "cloudflare-tunnel",
+      "free-gpu",
+      "gemma",
+      "kaggle",
+      "ollama"
+    ],
+    "language": "Jupyter Notebook",
+    "license": "MIT",
+    "pushed_at": "2026-11-04T07:46:54Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-04T08:00:02.039Z",
+  "statut": "nouveau"
+}

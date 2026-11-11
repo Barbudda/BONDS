@@ -1,0 +1,32 @@
+{
+  "id": "e514f0cbb2a55e1ca822bbbc2a87fc0181fc075f",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/qubehub-ai/qubehub-mcp",
+  "title": "qubehub-ai/qubehub-mcp",
+  "author": "qubehub-ai",
+  "publishedAt": "2026-11-05T00:14:26.000Z",
+  "stars": 0,
+  "score": 0,
+  "description": "Connect Claude to QubeHub, the sales platform for real estate developers: ask about leads, deals, pipeline and live unit availability, read-only and under your own CRM role.",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "ai-agents",
+      "claude",
+      "claude-plugin",
+      "crm",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "real-estate"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-11-05T00:50:15Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-05T08:00:02.668Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "e7dcfbe519a39e98349e6ed89977db1a678b9f69",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/ramsha1554/android-fragmentation-skill",
+  "title": "ramsha1554/android-fragmentation-skill",
+  "author": "ramsha1554",
+  "publishedAt": "2026-11-09T05:48:47.000Z",
+  "stars": 1,
+  "score": 5,
+  "description": "Agent skill to audit and fix Android device fragmentation: screens, foldables, API levels, OEM background kills, test matrices",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "android",
+      "android-development",
+      "claude-code",
+      "codex",
+      "device-fragmentation",
+      "opencode",
+      "skill-md"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-09T07:36:58Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-09T08:00:02.847Z",
+  "statut": "nouveau"
+}

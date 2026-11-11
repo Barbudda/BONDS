@@ -1,0 +1,30 @@
+{
+  "id": "4dcc57dd7b89f4fd96d9ccf96f63fe6861c67788",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/StevenGuo42/llm-wiki-skills",
+  "title": "StevenGuo42/llm-wiki-skills",
+  "author": "StevenGuo42",
+  "publishedAt": "2026-11-09T02:02:03.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Claude Code skill that builds an Obsidian knowledge graph from your sources (Karpathy's LLM Wiki pattern, nashsu/llm_wiki compatible)",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "claude-skills",
+      "knowledge-graph",
+      "llm-wiki",
+      "obsidian"
+    ],
+    "language": "JavaScript",
+    "license": "GPL-3.0",
+    "pushed_at": "2026-11-09T02:19:48Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-09T08:00:02.847Z",
+  "statut": "nouveau"
+}

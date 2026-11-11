@@ -1,0 +1,30 @@
+{
+  "id": "f023078c1901b236c20c702d1ab4e66dd251ae7f",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/komi89396-prog/face-shape-photo-coach",
+  "title": "komi89396-prog/face-shape-photo-coach",
+  "author": "komi89396-prog",
+  "publishedAt": "2026-11-08T01:08:02.000Z",
+  "stars": 1,
+  "score": 5,
+  "description": "AI 拍照教练 skill：脸型识别→角度公式→app/滤镜链→废片抢救→shot list。方法出处：小红书 @懒西西《方圆脸拍照作弊公式》(10万+赞) | Face-shape photo coach agent skill, formula credit to XHS creator 懒西西",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agent",
+      "claude-skills",
+      "face-shape",
+      "photography",
+      "portrait-photography"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-11-08T01:40:05Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-08T08:00:02.555Z",
+  "statut": "nouveau"
+}

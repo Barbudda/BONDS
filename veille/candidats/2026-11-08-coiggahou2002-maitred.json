@@ -1,0 +1,30 @@
+{
+  "id": "19e8dd5d770b9fb1bd7d783a941fa435a180da1c",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/Coiggahou2002/maitred",
+  "title": "Coiggahou2002/maitred",
+  "author": "Coiggahou2002",
+  "publishedAt": "2026-11-08T05:58:30.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Your Mac stops freezing when AI agents work on it: a CPU + memory queue for heavy agent commands and a guard that stops runaway agent processes. One stdlib Python file.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "ai-agents",
+      "claude-code",
+      "launchd",
+      "macos",
+      "memory",
+      "scheduler"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-08T06:21:38Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-08T08:00:02.555Z",
+  "statut": "nouveau"
+}

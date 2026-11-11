@@ -1,0 +1,32 @@
+{
+  "id": "53affd2fdc1046b958b8880df163107dc25960bd",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/ania1129/prd-grounding",
+  "title": "ania1129/prd-grounding",
+  "author": "ania1129",
+  "publishedAt": "2026-11-10T07:54:12.000Z",
+  "stars": 1,
+  "score": 1,
+  "description": "Code-grounded PRD generator skill for product managers: 10-stage pipeline, one hard gate, auto-decided open questions.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "ai-skill",
+      "claude-code",
+      "codex",
+      "deepseek-harness",
+      "prd",
+      "product-management",
+      "prompt-engineering",
+      "requirements"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-10T07:58:15Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-10T08:01:39.745Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "a0f15fd68bc4c4be02a0a479465aa10282ec7ebe",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/fangdididi/night-shift-steps",
+  "title": "fangdididi/night-shift-steps",
+  "author": "fangdididi",
+  "publishedAt": "2026-11-10T00:23:43.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Agent skill that rewrites runbooks, SOPs, setup guides and safety steps in a controlled-language style so a tired or first-time reader can follow them literally. EN + 中文, with a procedure linter.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "claude-skills",
+      "controlled-language",
+      "runbook",
+      "sop",
+      "technical-writing"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-10T00:23:48Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-10T08:01:39.745Z",
+  "statut": "nouveau"
+}

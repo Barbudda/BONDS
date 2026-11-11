@@ -1,0 +1,33 @@
+{
+  "id": "1705f930d1142f17182a99813555d6c19c5aef67",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/ZhaoBoxiong/autosar-agent-skills",
+  "title": "ZhaoBoxiong/autosar-agent-skills",
+  "author": "ZhaoBoxiong",
+  "publishedAt": "2026-11-04T07:29:55.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "AUTOSAR agent skills: DBC communication matrix audit — zero-dependency linter for CAN/CAN FD",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "automotive",
+      "autosar",
+      "can",
+      "canfd",
+      "communication-matrix",
+      "dbc",
+      "embedded",
+      "lint"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-04T07:41:55Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-04T08:00:02.039Z",
+  "statut": "nouveau"
+}

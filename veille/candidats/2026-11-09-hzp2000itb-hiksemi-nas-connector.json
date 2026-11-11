@@ -1,0 +1,33 @@
+{
+  "id": "2d1d5a8d13999c2be38aed5fb8606c7488054598",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/hzp2000itb/hiksemi-nas-connector",
+  "title": "hzp2000itb/hiksemi-nas-connector",
+  "author": "hzp2000itb",
+  "publishedAt": "2026-11-09T06:12:37.000Z",
+  "stars": 1,
+  "score": 2,
+  "description": "只读的局域网 SMB NAS 连接器（MCP Server），供 WorkBuddy 检索文件、抽取 Office/PDF 正文、统计容量。实测兼容海康智存（hiksemi）—— 它的 Samba 会拒绝第三方客户端，本项目走 Windows 原生 SMB 栈绕开。",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "hiksemi",
+      "mcp",
+      "mcp-server",
+      "nas",
+      "python",
+      "read-only",
+      "samba",
+      "smb",
+      "workbuddy"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-09T06:23:35Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-09T08:00:02.847Z",
+  "statut": "nouveau"
+}

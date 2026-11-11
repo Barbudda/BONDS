@@ -1,0 +1,26 @@
+{
+  "id": "83673659d860e6f0aa7be72ff87f1228f3a3e178",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/agent-bev/bevgtin",
+  "title": "bevGTIN (ai.agent-bev/bevgtin)",
+  "author": "ai.agent-bev",
+  "publishedAt": "2026-11-10T23:46:36.214Z",
+  "stars": 0,
+  "score": 2,
+  "description": "bevGTIN — the beverage alcohol sourcing GTIN confirmation.",
+  "raw": {
+    "name": "ai.agent-bev/bevgtin",
+    "version": "0.2.0",
+    "repository": "https://github.com/agent-bev/bevgtin",
+    "websiteUrl": "https://gtin-bev.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-11-10T23:46:36.214269Z"
+  },
+  "collecteLe": "2026-11-11T09:19:37.542Z",
+  "statut": "nouveau"
+}

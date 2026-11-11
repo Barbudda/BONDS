@@ -1,0 +1,35 @@
+{
+  "id": "4ed9572a6e182d6ec14cfa553760a5a885cc0fe2",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/wangssc/ai-security-audit-skills",
+  "title": "wangssc/ai-security-audit-skills",
+  "author": "wangssc",
+  "publishedAt": "2026-11-08T04:15:17.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent skills that audit what an attacker exploits first: Electron app surface, LLM prompt/RAG/tool exposure, invisible Unicode. Read-only; every finding cites file and line.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skill",
+      "agent-skills",
+      "ai-security",
+      "claude-skills",
+      "electron",
+      "llm-security",
+      "prompt-injection",
+      "rag",
+      "security-audit",
+      "static-analysis",
+      "unicode"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-08T04:16:34Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-08T08:00:02.555Z",
+  "statut": "nouveau"
+}

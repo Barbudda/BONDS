@@ -1,0 +1,33 @@
+{
+  "id": "005877128369ece991f1eafead07aeb886866cec",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/AlpineAIsih/am-i-hallucinating",
+  "title": "AlpineAIsih/am-i-hallucinating",
+  "author": "AlpineAIsih",
+  "publishedAt": "2026-11-08T05:39:38.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Use when an AI agent is about to state a companys name, number or status: one MCP tool that checks each claim against the company registers and returns supported, contradicted, stale or not_checkable with the registers own value and date.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "agent-tools",
+      "ai-agents",
+      "company-registry",
+      "fact-checking",
+      "hallucination",
+      "llm",
+      "mcp",
+      "mcp-server",
+      "x402"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-11-08T06:14:18Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-08T08:00:02.555Z",
+  "statut": "nouveau"
+}

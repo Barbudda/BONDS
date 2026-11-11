@@ -1,0 +1,43 @@
+{
+  "id": "150a1a6d5fa16ee1d7191c7b8b1e54b600c675d9",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/guaikei/dy-snapshot",
+  "title": "guaikei/dy-snapshot",
+  "author": "guaikei",
+  "publishedAt": "2026-11-08T04:14:01.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "抖音数据快照：时点留档 / 涨粉回溯 / 版本对比 / 周期复盘，公开数据只读，输出结构化 JSON (Douyin data snapshot: point-in-time archive, follower trend replay, version diff, periodic review)",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-skills",
+      "analytics",
+      "archive",
+      "claude-code-skills",
+      "claude-skills",
+      "codex-skills",
+      "cursor-skills",
+      "douyin",
+      "openclaw-skill",
+      "openclaw-skills",
+      "qoder-skill",
+      "snapshot",
+      "trae-skill",
+      "trae-work-skill",
+      "trend",
+      "video",
+      "workbuddy-skill",
+      "workbuddy-skills"
+    ],
+    "language": "JavaScript",
+    "license": null,
+    "pushed_at": "2026-11-08T04:14:42Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-08T08:00:02.555Z",
+  "statut": "nouveau"
+}

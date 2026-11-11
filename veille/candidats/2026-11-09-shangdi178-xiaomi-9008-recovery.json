@@ -1,0 +1,32 @@
+{
+  "id": "0d482340695f86f584ce581b276c52a2c6cf6b94",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/shangdi178/xiaomi-9008-recovery",
+  "title": "shangdi178/xiaomi-9008-recovery",
+  "author": "shangdi178",
+  "publishedAt": "2026-11-09T07:23:41.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Xiaomi 9008/EDL unbrick playbook + agent skills - Redmi K70 case study (GPT/CRC diagnosis, official retail firmware repair, QSaharaServer + fh_loader)",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "9008",
+      "agent-skills",
+      "edl",
+      "firehose",
+      "qualcomm",
+      "redmi-k70",
+      "unbrick",
+      "xiaomi"
+    ],
+    "language": "PowerShell",
+    "license": "MIT",
+    "pushed_at": "2026-11-09T07:58:31Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-09T08:00:02.847Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "1fe8f5132c0585fb778d81e523690eb64a4e3a67",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/askdestava/destava-mcp",
+  "title": "askdestava/destava-mcp",
+  "author": "askdestava",
+  "publishedAt": "2026-11-05T01:27:46.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Destava job search for AI agents: search current job postings from companies' own career sites. Remote MCP server at https://destava.com/mcp, free, no account.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "gemini-cli-extension",
+      "job-search",
+      "mcp",
+      "mcp-server",
+      "remote-mcp"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-11-05T05:42:32Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-05T08:00:02.668Z",
+  "statut": "nouveau"
+}

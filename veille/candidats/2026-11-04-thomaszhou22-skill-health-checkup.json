@@ -1,0 +1,31 @@
+{
+  "id": "beb6fee01c34960ade48d9638de285f1bade3459",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Thomaszhou22/skill-health-checkup",
+  "title": "Thomaszhou22/skill-health-checkup",
+  "author": "Thomaszhou22",
+  "publishedAt": "2026-11-04T05:42:59.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Full physical exam for every installed agent skill: trigger overlaps, dead zones, description fitness, duplicates, bloat — one health report with fixes",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "audit",
+      "claude-skills",
+      "clawhub",
+      "openclaw",
+      "skill-management",
+      "trigger-optimization"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-04T05:43:05Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-04T08:00:02.039Z",
+  "statut": "nouveau"
+}

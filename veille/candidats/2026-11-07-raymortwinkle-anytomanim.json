@@ -1,0 +1,28 @@
+{
+  "id": "c9f24335fccad077ce1ac6f98793464bd666b94b",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/RayMorTwinkle/AnyToManim",
+  "title": "RayMorTwinkle/AnyToManim",
+  "author": "RayMorTwinkle",
+  "publishedAt": "2026-11-07T04:50:10.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "A skill, deterministic tools and an isolated evaluation that help coding agents make explainer animations with real continuity.",
+  "raw": {
+    "topic": "claude-code-skills",
+    "topics": [
+      "ai-agents",
+      "claude-code-skills",
+      "llm-evaluation",
+      "manim"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-07T04:52:27Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-07T11:52:18.297Z",
+  "statut": "nouveau"
+}

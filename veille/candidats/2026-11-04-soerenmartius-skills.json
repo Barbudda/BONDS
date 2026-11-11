@@ -1,0 +1,29 @@
+{
+  "id": "be71027f8749f92645d74eaf61a506d32afc0bf7",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/soerenmartius/skills",
+  "title": "soerenmartius/skills",
+  "author": "soerenmartius",
+  "publishedAt": "2026-11-04T05:54:49.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent skills I use day to day, straight from my ~/.claude/skills.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude",
+      "claude-code",
+      "macos",
+      "skills"
+    ],
+    "language": "Shell",
+    "license": "MIT",
+    "pushed_at": "2026-11-04T07:35:54Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-04T08:00:02.039Z",
+  "statut": "nouveau"
+}

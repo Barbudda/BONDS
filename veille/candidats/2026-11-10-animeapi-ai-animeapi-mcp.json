@@ -1,0 +1,32 @@
+{
+  "id": "691cd3819c522ed47dc2937979ff1122c21b2a31",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/animeapi-ai/animeapi-mcp",
+  "title": "animeapi-ai/animeapi-mcp",
+  "author": "animeapi-ai",
+  "publishedAt": "2026-11-10T06:31:17.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "AnimeAPI MCP server: anime image generation for AI agents at $0.003 per image. Remote server at https://animeapi.ai/mcp",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "anime",
+      "image-generation",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "remote-mcp-server",
+      "text-to-image"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-11-10T07:47:52Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-10T08:01:39.745Z",
+  "statut": "nouveau"
+}

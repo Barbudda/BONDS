@@ -1,0 +1,29 @@
+{
+  "id": "cc5224e9cd78252f9ca46adb3adbdce7b9763869",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/Shuang-Sec/claude-desktop-remote-subscription-patch",
+  "title": "Shuang-Sec/claude-desktop-remote-subscription-patch",
+  "author": "Shuang-Sec",
+  "publishedAt": "2026-11-10T07:16:21.000Z",
+  "stars": 0,
+  "score": 1,
+  "description": "Unofficial compatibility patch for using a remote Claude Code subscription with a separate Claude Desktop copy on Windows. Scripts and docs only; bring your own official Claude Desktop.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "claude",
+      "claude-code",
+      "claude-desktop",
+      "ssh",
+      "windows"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-11-10T07:34:08Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-10T08:01:39.745Z",
+  "statut": "nouveau"
+}

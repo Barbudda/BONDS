@@ -1,0 +1,21 @@
+{
+  "id": "605a80a50559aa465243820f2b8cb6fd374c33bd",
+  "source": "hn",
+  "kind": "inconnu",
+  "url": "https://news.ycombinator.com/item?id=50352757",
+  "title": "OpenAI seems to be silently re-enabling model training on Codex chats",
+  "author": "user052919",
+  "publishedAt": "2026-11-03T14:53:41.000Z",
+  "stars": 469,
+  "score": 1,
+  "description": "My company is pretty paranoid about leaking IP to the frontier labs through prompts, so we've all been diligent about disabling data sharing in Codex&#x2F;Claude Code&#x2F;etc. But yesterday my coworkers and I noticed that the setting had been silently reenabled in Codex. None of us knowingly opted",
+  "raw": {
+    "objectID": "50352757",
+    "hnUrl": "https://news.ycombinator.com/item?id=50352757",
+    "points": 469,
+    "num_comments": 144,
+    "query": "claude code"
+  },
+  "collecteLe": "2026-11-04T08:00:02.039Z",
+  "statut": "nouveau"
+}

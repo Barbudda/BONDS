@@ -1,0 +1,29 @@
+{
+  "id": "da19a6e0d2aac69db3a816e7625859c0d5327582",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/LINZIQI24GITHUB/finansi-a-share-data",
+  "title": "LINZIQI24GITHUB/finansi-a-share-data",
+  "author": "LINZIQI24GITHUB",
+  "publishedAt": "2026-11-05T07:35:06.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "A-share market data Agent Skill: bars, adjustment, ST/suspension, limit prices, calendar, cache health checks.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "a-share",
+      "agent-skills",
+      "claude-code",
+      "financial-data",
+      "quant"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-05T07:52:55Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-05T08:00:02.668Z",
+  "statut": "nouveau"
+}

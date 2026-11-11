@@ -1,0 +1,29 @@
+{
+  "id": "b9de3a9295770401ad1ded282d378bc0733add8a",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/top-proxy/skills",
+  "title": "top-proxy/skills",
+  "author": "top-proxy",
+  "publishedAt": "2026-11-08T07:25:22.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent skills for proxy users: repair Clash Verge and more. By top-proxy.com",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "clash-verge",
+      "claude-code",
+      "mihomo",
+      "proxy"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-08T07:25:27Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-08T08:00:02.555Z",
+  "statut": "nouveau"
+}

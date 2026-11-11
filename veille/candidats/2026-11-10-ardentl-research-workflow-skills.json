@@ -1,0 +1,35 @@
+{
+  "id": "b3b493e1bca11141c65a2aea62c0dc5e3cc2f02a",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/ArdentL/research-workflow-skills",
+  "title": "ArdentL/research-workflow-skills",
+  "author": "ArdentL",
+  "publishedAt": "2026-11-10T06:08:02.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "AI agent skills for full-text paper reading, research proposals, independent review, and evidence-based research decisions. Codex & Claude Code.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "claude-code",
+      "codex",
+      "codex-skills",
+      "evidence-tracking",
+      "literature-review",
+      "paper-reading",
+      "research-proposal",
+      "research-workflow",
+      "scientific-review"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-10T06:18:12Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-10T08:01:39.745Z",
+  "statut": "nouveau"
+}

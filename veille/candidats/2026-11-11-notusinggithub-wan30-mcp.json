@@ -1,0 +1,32 @@
+{
+  "id": "37efb59fac9a5c5f163bee92590e7c23b03d7eb3",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/NotUsingGithub/wan30-mcp",
+  "title": "NotUsingGithub/wan30-mcp",
+  "author": "NotUsingGithub",
+  "publishedAt": "2026-11-11T02:33:24.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Generate Wan 3.0 AI videos with Wan30 from Claude, Cursor, Codex and the terminal. MIT MCP client; purchased Wan30 credits required.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-video-generation",
+      "cli",
+      "image-to-video",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "text-to-video",
+      "wan30"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-11-11T07:29:52Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-11T09:19:37.542Z",
+  "statut": "nouveau"
+}

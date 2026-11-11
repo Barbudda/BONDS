@@ -1,0 +1,34 @@
+{
+  "id": "7427a6194f2681cb22baff01917ffa0ce34f5ff0",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/psthi/skill-librarian",
+  "title": "psthi/skill-librarian",
+  "author": "psthi",
+  "publishedAt": "2026-11-04T03:29:17.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Zero-daemon, two-tier on-demand skill router and CLI manager that eliminates SKILL.md startup context bloat (~88-91% token reduction) in Claude Code, Antigravity, and OpenCode.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "antigravity",
+      "claude-code",
+      "cli",
+      "context-window",
+      "developer-tools",
+      "opencode",
+      "prompt-engineering",
+      "token-optimization"
+    ],
+    "language": "Python",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-11-04T06:26:56Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-04T08:00:02.039Z",
+  "statut": "nouveau"
+}

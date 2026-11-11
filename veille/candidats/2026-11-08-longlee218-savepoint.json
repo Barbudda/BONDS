@@ -1,0 +1,31 @@
+{
+  "id": "9629cd35faf5f3dc7f940834408105f4b9dba140",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/longlee218/savepoint",
+  "title": "longlee218/savepoint",
+  "author": "longlee218",
+  "publishedAt": "2026-11-08T02:37:56.000Z",
+  "stars": 0,
+  "score": 1,
+  "description": "The ACID Transaction & Time-Travel Hypervisor for Autonomous AI Agents",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "ai-agents",
+      "claude-code",
+      "copy-on-write",
+      "mcp",
+      "rust",
+      "time-travel",
+      "transactions"
+    ],
+    "language": "Rust",
+    "license": "NOASSERTION",
+    "pushed_at": "2026-11-08T07:34:51Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-08T08:00:02.555Z",
+  "statut": "nouveau"
+}

@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "genere_le": "2026-11-05T10:42:07.478Z",
-  "bondsCommit": "5cbee212b5de1e216fa2f96678a968ae25d77fd2",
+  "genere_le": "2026-11-11T11:40:45.414Z",
+  "bondsCommit": "983ee38f634c70ac10b1b30e719622d5a72b3039",
   "compte": {
-    "core": 300,
+    "core": 302,
     "annexe": 811
   },
   "assets": [
@@ -3285,7 +3285,7 @@
       "name": "banques-references",
       "path": "core/skills/banques-references",
       "description": "Répertoire de banques de références visuelles gratuites, rangées par la décision qu'elles servent - composition, typographie, couleur, mouvement, icônes, texture, 3D, images, primitives accessibles. Chaque entrée dit quel défaut elle aide à fuir, avec sa licence et son coût. Inclut le protocole pour s'en servir sans produire un pastiche. À utiliser avant de choisir une palette, deux polices, une courbe d'animation ou un jeu d'icônes, quand un rendu « sent l'IA » sans qu'on sache dire pourquoi, et pour sortir d'un défaut nommé par les 38 signaux vibecodés.",
-      "hash": "c60b0043d82b684356648b16d912d922fcfbd8a5",
+      "hash": "0975924bb2bb16fbc31f1335132600b5cecf31af",
       "tools": [],
       "source": "local:BONDS",
       "sourceType": "local",
@@ -5992,6 +5992,49 @@
       }
     },
     {
+      "id": "skill:playbook-claude-code",
+      "type": "skill",
+      "tier": "core",
+      "name": "playbook-claude-code",
+      "path": "core/skills/playbook-claude-code",
+      "description": "Le recueil de 168 conseils d'usage de Claude Code tirés des fils de Boris Cherny, rangés par thème : exécution en parallèle, mode plan, CLAUDE.md, commandes, sous-agents, hooks, permissions, MCP, modèle et effort, vérification, sessions longues, rédaction de consignes, mode sans interface, revue de code, coût. À consulter quand une session patine, quand on se demande comment découper un chantier entre plusieurs Claude, comment écrire un CLAUDE.md qui tient, ou comment vérifier un rendu sans y passer la journée. Ne contient aucune règle de design ni de code métier.",
+      "hash": "d4bbf6c79f4705f03149435def53685d7358fc3f",
+      "tools": [],
+      "source": "https://github.com/SKZL-AI/boris-cherny-claude-code-playbook",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [
+        "win32",
+        "darwin",
+        "linux"
+      ],
+      "tags": [
+        "claude-code",
+        "methode",
+        "outillage",
+        "productivite"
+      ],
+      "categories": [
+        "vitrine-premium",
+        "saas-webapp",
+        "app-premium"
+      ],
+      "resume_fr": "Recueil de 168 conseils d'usage de Claude Code tirés des fils de Boris Cherny, rangés en 17 thèmes (exécution en parallèle, mode plan, CLAUDE.md, commandes, sous-agents, hooks, permissions, MCP, modèle et effort, vérification, sessions longues, rédaction de consignes, mode sans interface, revue de code, coût), chacun daté et relié à sa source.",
+      "importe_le": "2026-11-11",
+      "derniere_verif": null,
+      "note": "Envoyé par Hugo le 2026-11-11. Le dépôt n'a AUCUN SKILL.md : le contenu a été importé en références et le SKILL.md est écrit par BONDS, en français, pour dire où chercher et ce qui ne vaut pas ici. Le site HTML généré (index.html) n'a volontairement pas été copié : c'est un rendu du même contenu, et le garde-barrière y relevait le drapeau --dangerously-skip-permissions sans la négation qui l'accompagne dans TIPS.md. Trois écarts avec cette machine sont signalés dans le SKILL.md : iTerm2 et macOS, les outils uv et bun exclus ici, et le raisonnement par jeton facturé sans objet sur abonnement.",
+      "frontmatter": {
+        "version": "1.0.0",
+        "metadata": {
+          "auteur": "SKZL-AI, d'après les fils de @bcherny",
+          "tags": "claude-code methode outillage productivite"
+        }
+      }
+    },
+    {
       "id": "skill:pole-cto-commerce",
       "type": "skill",
       "tier": "core",
@@ -7096,8 +7139,8 @@
       "tier": "core",
       "name": "signaux-vibecodes",
       "path": "core/skills/signaux-vibecodes",
-      "description": "Les 39 signaux qui font dire « site vibecodé » (30 du reel aj.on.ai 2026, 4 relevés sur les projets, 4 de deux reels d'avant/après), chacun avec sa sévérité, la raison pour laquelle il sent l'IA et l'alternative concrète. À utiliser avant de designer une page (choisir palette, typographie et icônes hors défauts), pendant la revue d'une UI, et dans /bonds audit. Complète Impeccable et la checklist PAS-IA de BONDS.",
-      "hash": "29d0cdd1a3f6688727cdcff0eb6aa95571296486",
+      "description": "Les 45 signaux qui font dire « site vibecodé » (30 du reel aj.on.ai 2026, 4 relevés sur les projets, 4 de deux reels d'avant/après), chacun avec sa sévérité, la raison pour laquelle il sent l'IA et l'alternative concrète. À utiliser avant de designer une page (choisir palette, typographie et icônes hors défauts), pendant la revue d'une UI, et dans /bonds audit. Complète Impeccable et la checklist PAS-IA de BONDS.",
+      "hash": "b9162c637245fc2df202c9844c1a8242a31ad1d4",
       "tools": [],
       "source": "local",
       "sourceType": "local",
@@ -8336,6 +8379,40 @@
       "importe_le": "2026-09-09",
       "derniere_verif": "2026-09-09",
       "note": "repris de ~/.second/skills/ui-ux-pro-max ; utilisé dans 4 projets voisins"
+    },
+    {
+      "id": "skill:unslop",
+      "type": "skill",
+      "tier": "core",
+      "name": "unslop",
+      "path": "core/skills/unslop",
+      "description": "Turns vibecoded, AI-looking UI into a designed interface with its own character. Finds a direction from the product itself, then fixes spacing, color, icons, copy, type, layout, details, visuals and motion in that order, and can generate a real hero visual with an image tool when one is available. Use when the user asks to unslop, polish, clean up or redesign a screen so it stops looking AI-generated, or when a UI shows the usual tells like purple gradients, glows, gradient text, emoji labels, \"New ✨\" badges, glossy blobs, uppercase tracked labels, pulsing elements or uneven spacing. Works on React, Tailwind, HTML and CSS, for dashboards, apps and landing pages.",
+      "hash": "1626c7e69a998256d57482de62679a45f73ce27e",
+      "tools": [],
+      "source": "https://github.com/heydamir/unslop/tree/HEAD/skills/unslop",
+      "sourceType": "github",
+      "licence": "CC-BY-4.0",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "vitrine-premium",
+        "app-premium",
+        "landing-conversion"
+      ],
+      "resume_fr": "Transformer une interface qui sent l'IA en interface dessinée, par passes successives dans un ordre fixe : espacement, couleur, icônes, copie, typographie, mise en page, détails, visuels, mouvement. Sa thèse : retirer les défauts ne fait que la moitié du travail, et le reste consiste à donner à l'écran une chose que seul ce produit pouvait avoir.",
+      "importe_le": "2026-11-11",
+      "derniere_verif": null,
+      "note": "Envoyé par Hugo le 2026-11-11. Sa thèse confirme R97 de l'extérieur, et il apporte une règle que BONDS n'avait pas sous cette forme : la richesse va dans un ou deux moments de contenu, jamais sur le chrome.",
+      "frontmatter": {
+        "metadata": {
+          "author": "Damir Sokolovsky",
+          "x": "https://x.com/heydamir",
+          "site": "https://heydamir.design/unslop"
+        }
+      }
     },
     {
       "id": "skill:ux-writing",

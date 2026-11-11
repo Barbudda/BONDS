@@ -1,0 +1,34 @@
+{
+  "id": "b8f52ca5b536744bb78a6923168019a978c57d07",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/frejoyal/mcp-connaissances-recrutement",
+  "title": "frejoyal/mcp-connaissances-recrutement",
+  "author": "frejoyal",
+  "publishedAt": "2026-11-11T09:07:00.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Un serveur MCP qui réunit recherche de CV (Qdrant), wiki de règles et mémoire des préférences, avec un agent local mesuré sur le choix des outils.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "benchmark",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "ollama",
+      "python",
+      "qdrant",
+      "rag",
+      "tool-calling"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-11T09:10:00Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-11T09:19:37.542Z",
+  "statut": "nouveau"
+}

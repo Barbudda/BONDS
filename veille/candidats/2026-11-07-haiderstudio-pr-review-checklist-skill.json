@@ -1,0 +1,32 @@
+{
+  "id": "80264dfb8aab5aabc5793684bbb178045ee3961f",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/haiderstudio/pr-review-checklist-skill",
+  "title": "haiderstudio/pr-review-checklist-skill",
+  "author": "haiderstudio",
+  "publishedAt": "2026-11-06T10:10:05.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Review a pull request against a 10-check list, report only.",
+  "raw": {
+    "topic": "claude-code-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "claude-code",
+      "claude-code-skills",
+      "mit",
+      "open-source",
+      "pull-request",
+      "review"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-06T10:14:46Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-07T11:52:18.297Z",
+  "statut": "nouveau"
+}

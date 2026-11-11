@@ -1,0 +1,29 @@
+{
+  "id": "d3c9128ac094afa836e0602065270c119dca8a27",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/maxkxd/extremely-autonomous-agents",
+  "title": "EXTREMELY agency (agency.extremely/agency)",
+  "author": "agency.extremely",
+  "publishedAt": "2026-11-05T13:13:18.179Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Your agency of AI agents in your AI app: what agents did, approvals, requests, jobs and reports.",
+  "raw": {
+    "name": "agency.extremely/agency",
+    "version": "0.1.1",
+    "repository": "https://github.com/maxkxd/extremely-autonomous-agents",
+    "websiteUrl": "https://extremely.agency",
+    "remotes": [],
+    "packages": [
+      {
+        "registryType": "npm",
+        "identifier": "@extremely-agency/mcp"
+      }
+    ],
+    "status": "active",
+    "updatedAt": "2026-11-05T13:13:18.17912Z"
+  },
+  "collecteLe": "2026-11-07T11:52:18.297Z",
+  "statut": "nouveau"
+}

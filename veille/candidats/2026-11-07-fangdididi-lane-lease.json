@@ -1,0 +1,31 @@
+{
+  "id": "b4c4ce3266485c9cf3618cf12f085d9309e04a0e",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/fangdididi/lane-lease",
+  "title": "fangdididi/lane-lease",
+  "author": "fangdididi",
+  "publishedAt": "2026-11-07T09:20:13.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Pre-start exclusive path leases for parallel agents: claim/forbid/TTL board → GRANT/CONFLICT/OVERLAP/STALE/BREACH gate",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "claude-skills",
+      "codex",
+      "cursor",
+      "parallel-agents",
+      "skill",
+      "skill-md"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-07T09:20:19Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-07T11:52:18.297Z",
+  "statut": "nouveau"
+}

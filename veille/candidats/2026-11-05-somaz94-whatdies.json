@@ -1,0 +1,34 @@
+{
+  "id": "15a0ac6b30aab6eed4938e70d78a8191554ebdd6",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/somaz94/whatdies",
+  "title": "somaz94/whatdies",
+  "author": "somaz94",
+  "publishedAt": "2026-11-05T07:04:11.000Z",
+  "stars": 1,
+  "score": 2,
+  "description": "See what your AI agent's infrastructure command would actually destroy before it runs: a Claude Code hook that reads Terraform plans and kubectl state",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "ai-agents",
+      "ai-safety",
+      "claude-code",
+      "cli",
+      "devops",
+      "golang",
+      "guardrails",
+      "kubectl",
+      "kubernetes",
+      "terraform"
+    ],
+    "language": "Go",
+    "license": "MIT",
+    "pushed_at": "2026-11-05T07:39:27Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-05T08:00:02.668Z",
+  "statut": "nouveau"
+}

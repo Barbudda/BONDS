@@ -1,0 +1,31 @@
+{
+  "id": "2780d2ceff7820f7ee2dcd88191704d2d3721430",
+  "source": "npm",
+  "kind": "mcp",
+  "url": "https://www.npmjs.com/package/@procedures/mcp-dev-tools",
+  "title": "@procedures/mcp-dev-tools",
+  "author": "GitHub Actions",
+  "publishedAt": "2026-11-10T16:00:57.228Z",
+  "stars": 0,
+  "score": 4,
+  "description": "A ready-to-use MCP server for Claude Code and Claude Desktop: 91 developer tools (docker, mongo, sqlite, cue, vitest, workspace) with a strict call policy.",
+  "raw": {
+    "version": "0.54.1",
+    "repository": "https://github.com/mark1russell7/client",
+    "homepage": "https://mark1russell7.github.io/client/",
+    "license": "MIT",
+    "keywords": [
+      "mcp",
+      "model-context-protocol",
+      "claude",
+      "claude-code",
+      "mcp-server",
+      "developer-tools",
+      "ai-tools"
+    ],
+    "downloadsWeekly": 3339,
+    "keyword": "mcp-server"
+  },
+  "collecteLe": "2026-11-11T09:19:37.542Z",
+  "statut": "nouveau"
+}

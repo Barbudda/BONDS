@@ -1,0 +1,27 @@
+{
+  "id": "ea4f960547ff3a14250aff419983d610afbce570",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/obalabs/skills",
+  "title": "obalabs/skills",
+  "author": "obalabs",
+  "publishedAt": "2026-11-10T07:25:41.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent skills for Claude Code, Codex, Antigravity and Cursor",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "codex"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-10T07:25:46Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-10T08:01:39.745Z",
+  "statut": "nouveau"
+}

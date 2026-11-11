@@ -1,0 +1,43 @@
+{
+  "id": "91bf5abe572c7b254442d69ae06b2c6578af76b9",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/guaikei/xhs-board",
+  "title": "guaikei/xhs-board",
+  "author": "guaikei",
+  "publishedAt": "2026-11-07T00:27:40.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "小红薯作品榜单：爆款排行 / 高赞清单 / 热门博主 / 数据对比，公开数据只读，输出结构化 JSON (XHS note board: viral ranking, top-liked list, hot creators, data comparison)",
+  "raw": {
+    "topic": "claude-code-skills",
+    "topics": [
+      "agent-skills",
+      "ai-skills",
+      "board",
+      "claude-code-skills",
+      "claude-skills",
+      "codex-skills",
+      "cursor-skills",
+      "leaderboard",
+      "openclaw-skill",
+      "openclaw-skills",
+      "qoder-skill",
+      "ranking",
+      "rednote",
+      "trae-skill",
+      "trae-work-skill",
+      "workbuddy-skill",
+      "workbuddy-skills",
+      "xhs",
+      "xiaohongshu"
+    ],
+    "language": "JavaScript",
+    "license": null,
+    "pushed_at": "2026-11-07T00:28:17Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-07T11:52:18.297Z",
+  "statut": "nouveau"
+}

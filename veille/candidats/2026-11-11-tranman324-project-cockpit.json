@@ -1,0 +1,31 @@
+{
+  "id": "4952fafbbfbf5e2ddeec792190ee5c96e376c161",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Tranman324/project-cockpit",
+  "title": "Tranman324/project-cockpit",
+  "author": "Tranman324",
+  "publishedAt": "2026-11-11T04:08:57.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Capped STATUS/ROADMAP/REFERENCE docs that let any fresh Claude Code session resume a long-running project cold. Skill + SessionStart hook.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-skills",
+      "context-engineering",
+      "project-management"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-11T05:08:03Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-11T09:19:37.542Z",
+  "statut": "nouveau"
+}

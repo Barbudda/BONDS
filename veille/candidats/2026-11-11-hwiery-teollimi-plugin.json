@@ -1,0 +1,29 @@
+{
+  "id": "b414ee5c033c60b6203835fa9a58ba356998d680",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/hwiery/teollimi-plugin",
+  "title": "hwiery/teollimi-plugin",
+  "author": "hwiery",
+  "publishedAt": "2026-11-11T03:00:58.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Teollimi for Claude, ChatGPT and Codex: data breach history, open settlements and next steps, with sources (MCP + skill)",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "claude-plugin",
+      "codex-plugin",
+      "data-breach",
+      "mcp",
+      "privacy"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-11-11T03:01:04Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-11T09:19:37.542Z",
+  "statut": "nouveau"
+}

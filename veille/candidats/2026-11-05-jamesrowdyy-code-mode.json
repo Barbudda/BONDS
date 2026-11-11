@@ -1,0 +1,34 @@
+{
+  "id": "d0073ee20ea3d819da43bc4e7dd0c8ffeb4dee26",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/jamesrowdyy/code-mode",
+  "title": "jamesrowdyy/code-mode",
+  "author": "jamesrowdyy",
+  "publishedAt": "2026-11-05T02:53:34.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Code Mode for any API. Turns any OpenAPI spec into two MCP tools, search and execute, so your AI agent gets the whole API for under 1,000 tokens.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "claude-code",
+      "code-mode",
+      "codex",
+      "cursor",
+      "llm",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "openapi"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-11-05T02:53:42Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-05T08:00:02.668Z",
+  "statut": "nouveau"
+}

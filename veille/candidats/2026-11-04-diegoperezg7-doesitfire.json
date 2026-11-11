@@ -1,0 +1,32 @@
+{
+  "id": "2c197e596808c7d12492784786f2ab4a7ec03d38",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/diegoperezg7/doesitfire",
+  "title": "diegoperezg7/doesitfire",
+  "author": "diegoperezg7",
+  "publishedAt": "2026-11-04T00:19:56.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Does your SKILL.md actually fire? Test skill activation in Claude Code, Codex and OpenCode with one command.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "claude-code",
+      "codex",
+      "github-action",
+      "llm-evaluation",
+      "opencode",
+      "skill-md"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-04T05:46:59Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-04T08:00:02.039Z",
+  "statut": "nouveau"
+}

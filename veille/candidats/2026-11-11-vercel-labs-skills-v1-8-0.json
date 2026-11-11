@@ -1,0 +1,20 @@
+{
+  "id": "91007a34f6e6958ac6d2e1064359349f01caa5e9",
+  "source": "atom-feeds",
+  "kind": "skill",
+  "url": "https://github.com/vercel-labs/skills/releases/tag/v1.8.0",
+  "title": "vercel-labs/skills — v1.8.0",
+  "author": "github-actions[bot]",
+  "publishedAt": "2026-11-10T18:29:49.000Z",
+  "stars": 0,
+  "score": 8,
+  "description": "Changelog fix(update): keep locked skill paths inside the clone (#2726) feat(add): skip agents whose install path is a category dir (#2725) fix(installer): check all install targets before writing (#2724) fix(installer): never delete agent category dirs on install (#2723) fix(update): read only lock",
+  "raw": {
+    "repo": "vercel-labs/skills",
+    "feed": "releases",
+    "feedUrl": "https://github.com/vercel-labs/skills/releases.atom",
+    "entryId": "tag:github.com,2008:Repository/1134543109/v1.8.0"
+  },
+  "collecteLe": "2026-11-11T09:19:37.542Z",
+  "statut": "nouveau"
+}

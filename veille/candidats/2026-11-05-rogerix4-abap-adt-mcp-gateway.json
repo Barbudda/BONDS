@@ -1,0 +1,32 @@
+{
+  "id": "540d8054f79d29b9cdcc113b9c6485cdeee3b777",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/rogerix4/abap-adt-mcp-gateway",
+  "title": "rogerix4/abap-adt-mcp-gateway",
+  "author": "rogerix4",
+  "publishedAt": "2026-11-05T02:13:33.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Multi-system ABAP ADT MCP gateway: one MCP server for many SAP systems, one ADT session per system, a fixed 335-tool contract.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "abap",
+      "adt",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "sap",
+      "sap-btp",
+      "typescript"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-11-05T04:47:15Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-05T08:00:02.668Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "7fa7018f833d4a7870b7527a5289a5a13ca479d8",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/Software-Consulting/pinsharing-mcp",
+  "title": "Software-Consulting/pinsharing-mcp",
+  "author": "Software-Consulting",
+  "publishedAt": "2026-11-05T06:49:42.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Stdio bridge for the hosted PinSharing MCP server: geocoding, static maps and privacy-safe area maps from OpenStreetMap data.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "geocoding",
+      "maps",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "openstreetmap",
+      "static-maps"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-11-05T06:49:46Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-05T08:00:02.668Z",
+  "statut": "nouveau"
+}

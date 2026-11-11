@@ -1,0 +1,36 @@
+{
+  "id": "1aa61c762ab82f4621b5b540651933be82567357",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/claudememory/claude-memory",
+  "title": "claudememory/claude-memory",
+  "author": "claudememory",
+  "publishedAt": "2026-11-08T05:18:13.000Z",
+  "stars": 1,
+  "score": 4,
+  "description": "Claude memory: the top 10 ways to give Claude persistent, long-term memory, compared. Covers MCP memory servers, CLAUDE.md, memory plugins and tools for Claude Code, Claude Desktop and the Claude API. Setup, pros and cons, and which to pick for remembering context across sessions.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "agent-memory",
+      "ai-memory",
+      "claude",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-desktop",
+      "claude-memory",
+      "llm-memory",
+      "long-term-memory",
+      "mcp",
+      "mcp-server",
+      "persistent-memory"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-11-08T05:22:11Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-08T08:00:02.555Z",
+  "statut": "nouveau"
+}

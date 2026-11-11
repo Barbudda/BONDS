@@ -1,0 +1,29 @@
+{
+  "id": "c4c5f83332290a0c7ec739cd11a744f7e6b0dae7",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/fpvdb/fpv-db-mcp",
+  "title": "fpvdb/fpv-db-mcp",
+  "author": "fpvdb",
+  "publishedAt": "2026-11-08T07:42:43.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Source of the FPV-DB MCP server (https://fpv-db.com/mcp): FPV part specs and Betaflight/INAV CLI settings by release",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "betaflight",
+      "drone",
+      "fpv",
+      "inav",
+      "mcp-server"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-11-08T07:44:15Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-08T08:00:02.555Z",
+  "statut": "nouveau"
+}

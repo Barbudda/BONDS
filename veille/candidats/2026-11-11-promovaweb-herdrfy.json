@@ -1,0 +1,29 @@
+{
+  "id": "7080b409559f7da6860fc373b24f4a75fc3d1e25",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/promovaweb/herdrfy",
+  "title": "promovaweb/herdrfy",
+  "author": "promovaweb",
+  "publishedAt": "2026-11-11T08:55:54.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Skill que orquestra o Herdr e os agentes de código no Herdr TUI e no Herdr Desktop",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "codex",
+      "herdr",
+      "opencode"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-11-11T09:03:35Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-11T09:19:37.542Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "e90864ea64384475e56bcd197b3137b12cdf339e",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/foriLLL/rex-task-board",
+  "title": "foriLLL/rex-task-board",
+  "author": "foriLLL",
+  "publishedAt": "2026-11-11T07:49:56.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Live ASCII task board for coding agents in the Rex terminal: phases, progress, what needs you, and your past prompts.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "claude-code-plugin",
+      "codex",
+      "rex",
+      "task-board",
+      "terminal"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-11T07:52:06Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-11T09:19:37.542Z",
+  "statut": "nouveau"
+}

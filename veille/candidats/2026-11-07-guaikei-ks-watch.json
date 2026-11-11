@@ -1,0 +1,42 @@
+{
+  "id": "394ff9176d3170ac6f655e85ef30e85612050893",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/guaikei/ks-watch",
+  "title": "guaikei/ks-watch",
+  "author": "guaikei",
+  "publishedAt": "2026-11-07T05:13:32.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "快手舆情监控：评论情绪 / 负面预警 / 品牌提及 / 口碑风向，公开数据只读，输出结构化 JSON (Kuaishou sentiment watch: comment mood, negative alert, brand mention, reputation trend)",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-skills",
+      "claude-code-skills",
+      "claude-skills",
+      "codex-skills",
+      "cursor-skills",
+      "kuaishou",
+      "kwai",
+      "openclaw-skill",
+      "openclaw-skills",
+      "qoder-skill",
+      "reputation",
+      "sentiment",
+      "trae-skill",
+      "trae-work-skill",
+      "watch",
+      "workbuddy-skill",
+      "workbuddy-skills"
+    ],
+    "language": "JavaScript",
+    "license": null,
+    "pushed_at": "2026-11-07T05:14:08Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-07T11:52:18.297Z",
+  "statut": "nouveau"
+}

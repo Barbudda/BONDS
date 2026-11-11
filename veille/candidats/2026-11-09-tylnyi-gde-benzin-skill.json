@@ -1,0 +1,33 @@
+{
+  "id": "a2b3d954ff7910f0e165476ee0c86a8136225d0a",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/tylnyi/Gde-Benzin-Skill",
+  "title": "tylnyi/Gde-Benzin-Skill",
+  "author": "tylnyi",
+  "publishedAt": "2026-11-09T07:45:42.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Официальный Agent Skill для gde-benzin.ru: АЗС рядом, бензин и дизель, цены и переходы на карту. Python, без API-ключа.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "claude-code",
+      "codex",
+      "cursor",
+      "fuel-prices",
+      "gas-stations",
+      "python",
+      "russia"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-09T07:54:24Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-09T08:00:02.847Z",
+  "statut": "nouveau"
+}

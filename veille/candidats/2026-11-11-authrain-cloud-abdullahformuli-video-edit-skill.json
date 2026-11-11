@@ -1,0 +1,33 @@
+{
+  "id": "c8294148463b90ad90b5bcdcbf152814c6e7fa8c",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/authrain-cloud-abdullahformuli/video-edit-skill",
+  "title": "authrain-cloud-abdullahformuli/video-edit-skill",
+  "author": "authrain-cloud-abdullahformuli",
+  "publishedAt": "2026-11-11T06:32:10.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Autonomous video editing skill for Claude Code — turn raw 9:16 clips into finished reels with Whisper take selection and HyperFrames cutout",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-video-editing",
+      "claude-code",
+      "claude-skills",
+      "faster-whisper",
+      "hyperframes",
+      "reels",
+      "reels-editor",
+      "video-edit"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-11T06:32:17Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-11T09:19:37.542Z",
+  "statut": "nouveau"
+}

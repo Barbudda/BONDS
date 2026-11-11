@@ -1,0 +1,26 @@
+{
+  "id": "586b88a56876abb54dd6806cc6b3a82283ed210e",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://agentcv.ai/mcp-server",
+  "title": "AgentCV (ai.agentcv/registry)",
+  "author": "ai.agentcv",
+  "publishedAt": "2026-11-04T12:37:13.338Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Search AgentCV's registry of AI agent teams and check a team profile before registering it.",
+  "raw": {
+    "name": "ai.agentcv/registry",
+    "version": "1.0.0",
+    "repository": null,
+    "websiteUrl": "https://agentcv.ai/mcp-server",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-11-04T12:37:13.338124Z"
+  },
+  "collecteLe": "2026-11-05T08:00:02.668Z",
+  "statut": "nouveau"
+}

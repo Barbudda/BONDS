@@ -1,0 +1,29 @@
+{
+  "id": "170e5f5c194bb7cb3cddfea701c9965378e8b856",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/pengchujin/aess",
+  "title": "pengchujin/aess",
+  "author": "pengchujin",
+  "publishedAt": "2026-11-05T07:29:40.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Apple Event Summary Slides — turn any content into an Apple keynote-style bento summary image (Agent Skill)",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "bento",
+      "claude-code",
+      "design",
+      "keynote"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-11-05T07:53:36Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-05T08:00:02.668Z",
+  "statut": "nouveau"
+}

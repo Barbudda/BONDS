@@ -1,0 +1,21 @@
+{
+  "id": "865631e63669fe2c63879153d4d29d2f877a9156",
+  "source": "hn",
+  "kind": "inconnu",
+  "url": "https://github.com/hyphatech/spindle",
+  "title": "Show HN: Spindle – a full-featured, type-safe web framework for OCaml 5",
+  "author": "zaiev",
+  "publishedAt": "2026-11-05T10:45:28.000Z",
+  "stars": 3,
+  "score": 2,
+  "description": "Spindle is a multicore-by-design, eio-native web framework for modern OCaml. Its central idea is to provide an expressive, type-driven API and derive the rest: codecs, request validation, OpenAPI spec and frontend schemas (Zod and Melange). This keeps contracts in sync between server and client with",
+  "raw": {
+    "objectID": "50377613",
+    "hnUrl": "https://news.ycombinator.com/item?id=50377613",
+    "points": 3,
+    "num_comments": 0,
+    "query": "mcp server"
+  },
+  "collecteLe": "2026-11-07T11:52:18.297Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "254bcb1ce64b96d524f1dc6ee65519b218f5634c",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://apitree.ai/",
+  "title": "apitree — AI-Native API Marketplace (ai.apitree/apitree)",
+  "author": "ai.apitree",
+  "publishedAt": "2026-11-09T11:37:00.434Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Connect your AI agent to the apitree API marketplace.",
+  "raw": {
+    "name": "ai.apitree/apitree",
+    "version": "0.5.0",
+    "repository": null,
+    "websiteUrl": "https://apitree.ai",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-11-09T11:37:00.434189Z"
+  },
+  "collecteLe": "2026-11-10T08:01:39.745Z",
+  "statut": "nouveau"
+}

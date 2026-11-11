@@ -1,0 +1,20 @@
+{
+  "id": "88ed8e155892638102715ef600e8fa15f99c2523",
+  "source": "atom-feeds",
+  "kind": "skill",
+  "url": "https://github.com/pbakaus/impeccable/releases/tag/skill-v4.8.1",
+  "title": "pbakaus/impeccable — Skill 4.8.1",
+  "author": "pbakaus",
+  "publishedAt": "2026-11-08T02:47:12.000Z",
+  "stars": 0,
+  "score": 8,
+  "description": "The Stop hook asks less. Findings stay listed, and the agent fixes or skips each one with a short reason. It asks you only when it cannot decide. A design hook for Hermes Agent. Hermes checks every file it writes and runs the end-of-session review before it finishes. Enable it once with hermes plugi",
+  "raw": {
+    "repo": "pbakaus/impeccable",
+    "feed": "releases",
+    "feedUrl": "https://github.com/pbakaus/impeccable/releases.atom",
+    "entryId": "tag:github.com,2008:Repository/1097346685/skill-v4.8.1"
+  },
+  "collecteLe": "2026-11-08T08:00:02.555Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "938b2984ab0c4ece3f8922b20adfa91c2811493c",
+  "source": "hn",
+  "kind": "inconnu",
+  "url": "https://news.ycombinator.com/item?id=50388528",
+  "title": "Ask HN: Is MCP's real moat now adoption?",
+  "author": "mahulbh",
+  "publishedAt": "2026-11-06T05:21:21.000Z",
+  "stars": 2,
+  "score": 3,
+  "description": "MCP was pitched as a fix for M*N integration problem, expose your data and tools through MCP once, and any compatible agent can use them. Two things have since kinda changed? 1. An agent can now lookup APIs, documentation and call APIs on the fly. 2. MCP's scaling problem seems to have undercut its",
+  "raw": {
+    "objectID": "50388528",
+    "hnUrl": "https://news.ycombinator.com/item?id=50388528",
+    "points": 2,
+    "num_comments": 0,
+    "query": "mcp server"
+  },
+  "collecteLe": "2026-11-07T11:52:18.297Z",
+  "statut": "nouveau"
+}

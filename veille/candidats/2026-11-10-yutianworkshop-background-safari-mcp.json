@@ -1,0 +1,34 @@
+{
+  "id": "c2bd70d1784ca2cf535c6fd25b8ce35198f0fca4",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/Yutianworkshop/background-safari-mcp",
+  "title": "Yutianworkshop/background-safari-mcp",
+  "author": "Yutianworkshop",
+  "publishedAt": "2026-11-10T00:57:32.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "MCP server that lets an AI agent work in your real Safari in the background: trusted clicks without moving your mouse, cross-origin iframes, no extension. 让 AI 在后台操作你真实 Safari 的 MCP 服务器：不占用鼠标的可信点击、跨域 iframe、无需扩展。",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "accessibility",
+      "ai-agents",
+      "applescript",
+      "browser-automation",
+      "claude",
+      "claude-code",
+      "macos",
+      "mcp",
+      "mcp-server",
+      "safari"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-10T01:05:19Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-10T08:01:39.745Z",
+  "statut": "nouveau"
+}

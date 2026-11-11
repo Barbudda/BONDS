@@ -1,0 +1,43 @@
+{
+  "id": "d67666df09516c2cc550e60efe86b4460d849cdf",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/guaikei/dy-trend",
+  "title": "guaikei/dy-trend",
+  "author": "guaikei",
+  "publishedAt": "2026-11-06T03:54:06.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "抖音热点追踪：实时热榜 / 爆点监控 / 趋势分析 / 选题参考，公开数据只读，输出结构化 JSON (Douyin trend tracker: hot list, breakout monitoring, trend analysis, topic ideas)",
+  "raw": {
+    "topic": "claude-code-skills",
+    "topics": [
+      "agent-skills",
+      "ai-skills",
+      "claude-code-skills",
+      "claude-skills",
+      "codex-skills",
+      "cursor-skills",
+      "douyin",
+      "hot",
+      "hotlist",
+      "openclaw-skill",
+      "openclaw-skills",
+      "qoder-skill",
+      "search",
+      "trae-skill",
+      "trae-work-skill",
+      "trend",
+      "video",
+      "workbuddy-skill",
+      "workbuddy-skills"
+    ],
+    "language": "JavaScript",
+    "license": null,
+    "pushed_at": "2026-11-06T03:54:51Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-07T11:52:18.297Z",
+  "statut": "nouveau"
+}

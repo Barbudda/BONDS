@@ -1,0 +1,30 @@
+{
+  "id": "8702e3c79a4547d6e2b17b13cd65fe59f339db8b",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/fangdididi/announce-roll",
+  "title": "fangdididi/announce-roll",
+  "author": "fangdididi",
+  "publishedAt": "2026-11-08T03:32:39.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Announcement directory for interactive page controls: unique spoken names, clash/mute/mask detection, and intent resolution so agents click by one name.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "accessibility",
+      "agent-skills",
+      "claude",
+      "codex",
+      "cursor",
+      "html"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-08T03:32:45Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-08T08:00:02.555Z",
+  "statut": "nouveau"
+}

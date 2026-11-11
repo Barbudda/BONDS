@@ -1,0 +1,35 @@
+{
+  "id": "6fbbd112991049f079002a23fdb69d18498a5369",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/guillempuche/shorts-studio",
+  "title": "guillempuche/shorts-studio",
+  "author": "guillempuche",
+  "publishedAt": "2026-11-04T07:32:54.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Turn audio into vertical short videos with AI images, word-timed captions and FFmpeg: a CLI and MCP server for Reels, TikTok and YouTube Shorts.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-video",
+      "cli",
+      "content-automation",
+      "effect-ts",
+      "ffmpeg",
+      "mcp-server",
+      "reels",
+      "shorts",
+      "tiktok",
+      "whisper",
+      "youtube-shorts"
+    ],
+    "language": "TypeScript",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-11-04T07:33:10Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-04T08:00:02.039Z",
+  "statut": "nouveau"
+}

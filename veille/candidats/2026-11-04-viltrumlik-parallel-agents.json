@@ -1,0 +1,35 @@
+{
+  "id": "ce70be11381fe3a643cce0f2aef76a4b938476da",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Viltrumlik/parallel-agents",
+  "title": "Viltrumlik/parallel-agents",
+  "author": "Viltrumlik",
+  "publishedAt": "2026-11-04T07:32:37.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Run Claude Code, Codex, Cursor and Gemini CLI on the same repo without them overwriting each other.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skill",
+      "agent-skills",
+      "agents",
+      "claude",
+      "claude-code",
+      "claude-skills",
+      "code",
+      "codex",
+      "developer-tools",
+      "gemini-cli",
+      "multi-agent"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-04T07:43:24Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-04T08:00:02.039Z",
+  "statut": "nouveau"
+}

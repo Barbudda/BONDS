@@ -1,0 +1,21 @@
+{
+  "id": "7b5bafc2941187c61be1550dc76f97d1b5fbc639",
+  "source": "hn",
+  "kind": "inconnu",
+  "url": "https://huggingface.co/mesmertech/mesmer-ai-detector-4b",
+  "title": "Show HN: Training a SOTA Pangram-like detector on a 4070ti with Claude",
+  "author": "mesmertech",
+  "publishedAt": "2026-11-05T16:57:30.000Z",
+  "stars": 1,
+  "score": -2,
+  "description": "This is kinda claude-slop but I was really interested in figuring out a way to break Pangram, and to do that I first needed to have a way to be able to do batches of text. And with a 4070ti in my basement, I thought why not just let Claude go ham on training a pangram-like model... and perhaps an ev",
+  "raw": {
+    "objectID": "50381455",
+    "hnUrl": "https://news.ycombinator.com/item?id=50381455",
+    "points": 1,
+    "num_comments": 0,
+    "query": "claude code"
+  },
+  "collecteLe": "2026-11-07T11:52:18.297Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "0f64425d2ae331e79dd48f53bcae47ce16a1d0b7",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/carlobianchi89/epwtools-python",
+  "title": "carlobianchi89/epwtools-python",
+  "author": "carlobianchi89",
+  "publishedAt": "2026-11-04T01:35:21.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Python client, CLI and MCP server for EPW.tools: EnergyPlus weather files (EPW, DDY, STAT) for any location, past years, typical years and future climate",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ashrae",
+      "building-energy",
+      "building-simulation",
+      "climate-data",
+      "energyplus",
+      "epw",
+      "future-climate",
+      "hvac",
+      "mcp",
+      "mcp-server",
+      "python",
+      "tmy",
+      "weather-data"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-04T02:04:20Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-04T08:00:02.039Z",
+  "statut": "nouveau"
+}

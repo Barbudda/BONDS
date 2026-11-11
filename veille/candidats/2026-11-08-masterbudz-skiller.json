@@ -1,0 +1,29 @@
+{
+  "id": "6648262a7370f70df03e298972731a9183bef8e5",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/MasterBudz/skiller",
+  "title": "MasterBudz/skiller",
+  "author": "MasterBudz",
+  "publishedAt": "2026-11-08T00:35:25.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Skill per Claude Code: trova su GitHub la skill più votata per la tua sessione e la installa con un comando.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "ai-agents",
+      "claude-code",
+      "claude-skills",
+      "cli",
+      "skills"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-11-08T00:39:36Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-08T08:00:02.555Z",
+  "statut": "nouveau"
+}

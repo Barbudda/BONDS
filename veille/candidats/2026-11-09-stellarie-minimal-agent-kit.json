@@ -1,0 +1,30 @@
+{
+  "id": "cfc4ae7e896203f5e7bbc1607a418945942ae219",
+  "source": "github-search",
+  "kind": "plugin",
+  "url": "https://github.com/stellarie/minimal-agent-kit",
+  "title": "stellarie/minimal-agent-kit",
+  "author": "stellarie",
+  "publishedAt": "2026-11-09T02:09:42.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "A small, token-cheap rule kit for Claude Code and Codex: workflow, wiki, guard, STE, and memory",
+  "raw": {
+    "topic": "claude-plugin",
+    "topics": [
+      "ai-agents",
+      "bdd",
+      "claude-code",
+      "claude-plugin",
+      "codex",
+      "coding-agents"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-09T05:47:53Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-09T08:00:02.847Z",
+  "statut": "nouveau"
+}

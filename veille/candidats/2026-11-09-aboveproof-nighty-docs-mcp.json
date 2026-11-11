@@ -1,0 +1,36 @@
+{
+  "id": "b09246978096cb7c1b724402734a28ced6c9ec30",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/aboveproof/nighty-docs-mcp",
+  "title": "aboveproof/nighty-docs-mcp",
+  "author": "aboveproof",
+  "publishedAt": "2026-11-09T03:31:12.000Z",
+  "stars": 1,
+  "score": 3,
+  "description": "Read-only MCP server for searching and retrieving the official NightyScript documentation and examples.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "developer-tools",
+      "developer-tools-ai-agent",
+      "documentation",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "nighty",
+      "nighty-selfbot",
+      "nightyscript",
+      "nodejs",
+      "typescript",
+      "vercel"
+    ],
+    "language": "TypeScript",
+    "license": "GPL-3.0",
+    "pushed_at": "2026-11-09T04:37:20Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-09T08:00:02.847Z",
+  "statut": "nouveau"
+}

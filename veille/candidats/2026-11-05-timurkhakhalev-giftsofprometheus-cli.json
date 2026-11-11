@@ -1,0 +1,40 @@
+{
+  "id": "1dc9971e35c37ab161bb1b75792f6f769809ea60",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/timurkhakhalev/giftsofprometheus-cli",
+  "title": "timurkhakhalev/giftsofprometheus-cli",
+  "author": "timurkhakhalev",
+  "publishedAt": "2026-11-05T06:33:16.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Доклады AI-конференций на русском для вас и вашего AI-агента: поиск, транскрипты и избранное giftsofprometheus.com из терминала, Claude Code, Codex и Cursor",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "ai-conferences",
+      "ai-engineer",
+      "ai-engineering",
+      "claude-code",
+      "cli",
+      "codex",
+      "conference-talks",
+      "evals",
+      "llm",
+      "mcp",
+      "rag",
+      "russian",
+      "skills",
+      "transcripts"
+    ],
+    "language": "TypeScript",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-11-05T06:57:46Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-05T08:00:02.668Z",
+  "statut": "nouveau"
+}

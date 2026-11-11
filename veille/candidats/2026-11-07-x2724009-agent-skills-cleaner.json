@@ -1,0 +1,37 @@
+{
+  "id": "866798c3d2c83f041c7df80c6fd1d0f193846e33",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/x2724009/agent-skills-cleaner",
+  "title": "x2724009/agent-skills-cleaner",
+  "author": "x2724009",
+  "publishedAt": "2026-11-07T05:40:55.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Find, audit and clean up agent skills (SKILL.md) for Claude Code, Codex, Cursor, Gemini CLI, Copilot and more — scored by the models you actually run. Local web UI, undo for everything, zero dependencies.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "claude-code",
+      "claude-skills",
+      "cleanup",
+      "codex",
+      "cursor",
+      "developer-tools",
+      "gemini-cli",
+      "github-copilot",
+      "llm",
+      "skill-manager",
+      "skills"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-07T06:16:48Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-07T11:52:18.297Z",
+  "statut": "nouveau"
+}

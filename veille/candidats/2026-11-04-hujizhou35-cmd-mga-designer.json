@@ -1,0 +1,31 @@
+{
+  "id": "13a79989d1d89ccb2d36c6c71f06d24baa41dc64",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/hujizhou35-cmd/MGA-Designer",
+  "title": "hujizhou35-cmd/MGA-Designer",
+  "author": "hujizhou35-cmd",
+  "publishedAt": "2026-11-04T05:20:56.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Design medical graphical abstracts from manuscripts and published examples. Author-approved layouts and editable Adobe Illustrator artwork.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "adobe-illustrator",
+      "agent-skills",
+      "codex-plugin",
+      "graphical-abstract",
+      "mcp",
+      "medical-illustration",
+      "scientific-visualization"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-04T07:09:13Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-04T08:00:02.039Z",
+  "statut": "nouveau"
+}

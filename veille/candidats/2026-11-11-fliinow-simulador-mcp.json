@@ -1,0 +1,34 @@
+{
+  "id": "6649f647a332a413eca8737ffa324bbcf3ad2f9d",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Fliinow/simulador-mcp",
+  "title": "Fliinow/simulador-mcp",
+  "author": "Fliinow",
+  "publishedAt": "2026-11-11T08:42:19.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Public MCP server & REST API to simulate Fliinow travel financing in Spain (60–5.000 €, 3/6/9/12 months).",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code-plugin",
+      "financing",
+      "fintech",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "openapi",
+      "spain",
+      "travel"
+    ],
+    "language": null,
+    "license": null,
+    "pushed_at": "2026-11-11T08:50:45Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-11T09:19:37.542Z",
+  "statut": "nouveau"
+}

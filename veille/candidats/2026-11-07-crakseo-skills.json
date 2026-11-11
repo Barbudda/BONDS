@@ -1,0 +1,33 @@
+{
+  "id": "b01447a69158bb2f207475402980e13c7f7fb03e",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/CrakSEO/skills",
+  "title": "CrakSEO/skills",
+  "author": "CrakSEO",
+  "publishedAt": "2026-11-07T09:12:43.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent skills that connect Claude/Cursor/Codex to CrakSEO remote MCP servers for SEO, Search Console and URL indexing",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code-plugin",
+      "claude-skills",
+      "cursor",
+      "gemini-cli-extension",
+      "mcp",
+      "mcp-server",
+      "seo",
+      "skills"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-11-07T10:49:24Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-07T11:52:18.297Z",
+  "statut": "nouveau"
+}

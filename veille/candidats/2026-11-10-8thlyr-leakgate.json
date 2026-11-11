@@ -1,0 +1,32 @@
+{
+  "id": "3d0160583381e399c9a2d63b4b786b35cd06cdc2",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/8thlyr/leakgate",
+  "title": "8thlyr/leakgate",
+  "author": "8thlyr",
+  "publishedAt": "2026-11-10T07:41:42.000Z",
+  "stars": 0,
+  "score": 1,
+  "description": "Pre-commit gate for the secrets AI coding agents write into config: blocks .claude/settings.local.json-style leaks gitleaks misses.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "ai-agents",
+      "claude-code",
+      "devtools",
+      "gitleaks",
+      "mcp",
+      "pre-commit",
+      "secrets",
+      "security"
+    ],
+    "language": "Go",
+    "license": "MIT",
+    "pushed_at": "2026-11-10T07:44:34Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-10T08:01:39.745Z",
+  "statut": "nouveau"
+}

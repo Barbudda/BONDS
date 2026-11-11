@@ -1,0 +1,21 @@
+{
+  "id": "f060328a3b26b8168ac42f35ec7e9c00daa463d5",
+  "source": "hn",
+  "kind": "inconnu",
+  "url": "https://news.ycombinator.com/item?id=50353629",
+  "title": "Anthropic's HackerOne bot lawyered me out of a bounty",
+  "author": "francesco_m",
+  "publishedAt": "2026-11-03T15:59:32.000Z",
+  "stars": 2,
+  "score": -2,
+  "description": "I stumbled across a state-management and metering flaw in Claude Teams plan. Because of how it works I was able to effectively only pay the minimum required for a team and have infinite usage. Scaled up it would allow to have infinite inference on top frontier models for free. I wrote a clean analys",
+  "raw": {
+    "objectID": "50353629",
+    "hnUrl": "https://news.ycombinator.com/item?id=50353629",
+    "points": 2,
+    "num_comments": 0,
+    "query": "claude code"
+  },
+  "collecteLe": "2026-11-04T08:00:02.039Z",
+  "statut": "nouveau"
+}

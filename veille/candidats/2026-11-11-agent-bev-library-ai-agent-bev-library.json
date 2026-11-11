@@ -1,0 +1,26 @@
+{
+  "id": "11903ccc3484278c37c0080bd49cc80e6f44c7ee",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://bev-cuvee.org/",
+  "title": "agent-bev Library (ai.agent-bev/library)",
+  "author": "ai.agent-bev",
+  "publishedAt": "2026-11-10T20:53:56.582Z",
+  "stars": 0,
+  "score": 3,
+  "description": "The trade rulebook for beverage alcohol, country by country, each section with its official sources.",
+  "raw": {
+    "name": "ai.agent-bev/library",
+    "version": "0.1.0",
+    "repository": null,
+    "websiteUrl": "https://bev-cuvee.org",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-11-10T20:53:56.582365Z"
+  },
+  "collecteLe": "2026-11-11T09:19:37.542Z",
+  "statut": "nouveau"
+}

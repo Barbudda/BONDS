@@ -1,0 +1,20 @@
+{
+  "id": "f7d3d2f1a89398499e518aba77d47bd95a33d1aa",
+  "source": "atom-feeds",
+  "kind": "cli",
+  "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.322",
+  "title": "anthropics/claude-code — Claude Code v2.1.322",
+  "author": null,
+  "publishedAt": "2026-11-10T02:29:21.000Z",
+  "stars": 0,
+  "score": 7,
+  "description": "• Added fast mode on Vertex in the global, us and eu regions, falling back to standard speed if Vertex refuses it",
+  "raw": {
+    "repo": "anthropics/claude-code",
+    "feed": "changelog",
+    "feedUrl": "https://raw.githubusercontent.com/anthropics/claude-code/main/feed.xml",
+    "entryId": "https://github.com/anthropics/claude-code/releases/tag/v2.1.322"
+  },
+  "collecteLe": "2026-11-10T08:01:39.745Z",
+  "statut": "nouveau"
+}

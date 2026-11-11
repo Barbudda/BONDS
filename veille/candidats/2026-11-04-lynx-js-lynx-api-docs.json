@@ -1,0 +1,27 @@
+{
+  "id": "e73c7889616d6d1b96f4da9ad386fb767706f463",
+  "source": "npm",
+  "kind": "skill",
+  "url": "https://www.npmjs.com/package/@lynx-js/lynx-api-docs",
+  "title": "@lynx-js/lynx-api-docs",
+  "author": "GitHub Actions",
+  "publishedAt": "2026-11-03T15:43:29.907Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Install the public Lynx engine AI context bundle into a project and inject AGENTS.md references.",
+  "raw": {
+    "version": "0.3.10",
+    "repository": "https://github.com/lynx-family/lynx",
+    "homepage": "https://github.com/lynx-family/lynx#readme",
+    "license": "Apache-2.0",
+    "keywords": [
+      "lynx",
+      "agent-skill",
+      "api-docs"
+    ],
+    "downloadsWeekly": 273,
+    "keyword": "agent-skill"
+  },
+  "collecteLe": "2026-11-04T08:00:02.039Z",
+  "statut": "nouveau"
+}

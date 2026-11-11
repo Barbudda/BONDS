@@ -1,0 +1,41 @@
+{
+  "id": "12d5c43acb05e421bcce9d56805fe4941b6e2cf4",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/developerjillur/ffmpeg-v2",
+  "title": "developerjillur/ffmpeg-v2",
+  "author": "developerjillur",
+  "publishedAt": "2026-11-05T02:32:14.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Faster, verified FFmpeg workflows for macOS: tuned M4 Max profiles, durable media jobs, a typed CLI, Python integration and a local MCP server.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "apple-silicon",
+      "benchmarking",
+      "cli",
+      "ffmpeg",
+      "ffmpeg-wrapper",
+      "local-first",
+      "macos",
+      "mcp",
+      "mcp-server",
+      "media-processing",
+      "model-context-protocol",
+      "python",
+      "resource-management",
+      "sqlite",
+      "transcoding",
+      "video-encoding",
+      "video-processing"
+    ],
+    "language": "Python",
+    "license": "GPL-3.0",
+    "pushed_at": "2026-11-05T03:34:51Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-05T08:00:02.668Z",
+  "statut": "nouveau"
+}

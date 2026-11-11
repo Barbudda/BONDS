@@ -1,0 +1,32 @@
+{
+  "id": "15d63473f0b84461a82145ba65c621fbdb1f4af4",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Artree021/kicad-easyeda-pcb",
+  "title": "Artree021/kicad-easyeda-pcb",
+  "author": "Artree021",
+  "publishedAt": "2026-11-11T07:14:24.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "KiCad 与嘉立创EDA PCB 设计、逐网布线、迁移核验及 SMT 交付工作流 skill，附离线 .epro2 检查助手。MIT licensed.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "codex",
+      "easyeda",
+      "electronics",
+      "hardware",
+      "kicad",
+      "pcb-design",
+      "python"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-11T07:14:31Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-11T09:19:37.542Z",
+  "statut": "nouveau"
+}

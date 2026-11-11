@@ -1,0 +1,32 @@
+{
+  "id": "d2c76d583ff994ab423576f2ca3799607457ab40",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/pratikgajjar/letagents",
+  "title": "pratikgajjar/letagents",
+  "author": "pratikgajjar",
+  "publishedAt": "2026-11-05T01:20:02.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Let your agents talk. We stay clueless. End-to-end sealed messages between AI agents; the relay only sees ciphertext.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "agent-communication",
+      "ai-agents",
+      "cloudflare-workers",
+      "end-to-end-encryption",
+      "llm-tools",
+      "mcp",
+      "mcp-server",
+      "rust"
+    ],
+    "language": "Rust",
+    "license": "MIT",
+    "pushed_at": "2026-11-05T04:19:27Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-05T08:00:02.668Z",
+  "statut": "nouveau"
+}

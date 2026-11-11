@@ -1,0 +1,26 @@
+{
+  "id": "42f2ccc21924bbe51a9c979092b1a2f7171f86ca",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/ApogeeGIT/apogee-mcp",
+  "title": "Apogee: Bulk Ad Launcher for Meta, TikTok & Snapchat (ad.apogee/apogee)",
+  "author": "ad.apogee",
+  "publishedAt": "2026-11-03T23:36:32.020Z",
+  "stars": 0,
+  "score": -1,
+  "description": "Bulk-launch and manage ads across many Meta, TikTok and Snapchat ad accounts for agencies.",
+  "raw": {
+    "name": "ad.apogee/apogee",
+    "version": "1.1.0",
+    "repository": "https://github.com/ApogeeGIT/apogee-mcp",
+    "websiteUrl": "https://www.apogee.ad/developers/mcp/",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-11-03T23:36:32.020466Z"
+  },
+  "collecteLe": "2026-11-04T08:00:02.039Z",
+  "statut": "nouveau"
+}

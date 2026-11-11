@@ -1,0 +1,34 @@
+{
+  "id": "8b214439f11e36f443d65935c035aa6e1061d81c",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/KILN-skills/kiln",
+  "title": "KILN-skills/kiln",
+  "author": "KILN-skills",
+  "publishedAt": "2026-11-08T04:22:57.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "18 skills for AI coding agents: code review, tests, debugging, accessibility, performance, SEO, and shipping. Install: npx skills add KILN-skills/kiln",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "claude-code",
+      "claude-skills",
+      "code-review",
+      "codex",
+      "cursor",
+      "developer-tools",
+      "skill-md",
+      "web-development"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-08T07:38:15Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-08T08:00:02.555Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "653664db356ee2987cf36283e04b705261117d04",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/nkomianos/doorman",
+  "title": "nkomianos/doorman",
+  "author": "nkomianos",
+  "publishedAt": "2026-11-04T04:35:38.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "The attention layer for your AI agents: one local router, owned by you, that decides when any agent gets to interrupt you. MCP, Claude Code, Codex, phone.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "ai-agents",
+      "attention",
+      "claude-code",
+      "human-in-the-loop",
+      "mcp",
+      "notifications"
+    ],
+    "language": "JavaScript",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-11-04T07:02:44Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-04T08:00:02.039Z",
+  "statut": "nouveau"
+}

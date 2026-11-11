@@ -1,0 +1,30 @@
+{
+  "id": "130c31a2e9b9819f7887830dc534be262be006e9",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/Peteroooooooo/imagegen-skill",
+  "title": "Peteroooooooo/imagegen-skill",
+  "author": "Peteroooooooo",
+  "publishedAt": "2026-11-10T06:47:40.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent skill for Claude Code and Codex: generate and edit images through any OpenAI-compatible Images API (gpt-image-2)",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "codex",
+      "gpt-image",
+      "image-generation",
+      "openai"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-10T06:47:53Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-10T08:01:39.745Z",
+  "statut": "nouveau"
+}

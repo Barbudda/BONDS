@@ -1,0 +1,41 @@
+{
+  "id": "c198540d459bbefcfeab3e0b46ba8fd17e907259",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/romanticamaj/doc4ai-studio",
+  "title": "romanticamaj/doc4ai-studio",
+  "author": "romanticamaj",
+  "publishedAt": "2026-11-11T07:28:43.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "Converts PDFs, scans and Office files into Markdown your AI can trust. Picks MarkItDown, Docling or MinerU per document, checks every page, and serves the result over a web studio, CLI and MCP.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "claude-code",
+      "docling",
+      "document-conversion",
+      "document-parsing",
+      "fastapi",
+      "llm",
+      "markdown",
+      "markitdown",
+      "mcp",
+      "mcp-server",
+      "mineru",
+      "ocr",
+      "pdf",
+      "pdf-to-markdown",
+      "rag",
+      "self-hosted",
+      "traditional-chinese"
+    ],
+    "language": "Python",
+    "license": "AGPL-3.0",
+    "pushed_at": "2026-11-11T09:03:02Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-11T09:19:37.542Z",
+  "statut": "nouveau"
+}

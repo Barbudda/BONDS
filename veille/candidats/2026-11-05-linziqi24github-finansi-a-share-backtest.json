@@ -1,0 +1,29 @@
+{
+  "id": "bb9e4f02614cfc5f8cc724a2beffe94b2a7a6695",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/LINZIQI24GITHUB/finansi-a-share-backtest",
+  "title": "LINZIQI24GITHUB/finansi-a-share-backtest",
+  "author": "LINZIQI24GITHUB",
+  "publishedAt": "2026-11-05T07:47:00.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "A-share daily backtest Agent Skill with real execution constraints: T+1, limit-up/down, board lots, commissions, stamp duty, transfer fees.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "a-share",
+      "agent-skills",
+      "backtest",
+      "claude-code",
+      "quant"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-05T07:53:10Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-05T08:00:02.668Z",
+  "statut": "nouveau"
+}

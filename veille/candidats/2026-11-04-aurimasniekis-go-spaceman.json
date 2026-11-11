@@ -1,0 +1,36 @@
+{
+  "id": "42762c96fe5a6480f52d6d0a5d71f2b1db51774b",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/aurimasniekis/go-spaceman",
+  "title": "aurimasniekis/go-spaceman",
+  "author": "aurimasniekis",
+  "publishedAt": "2026-11-04T07:54:21.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "SpaceMan: self-hosted control plane for teams of coding agents (Claude Code, Codex) running in herdr-core terminals — queue, inbox, people in the loop, memory, events and recordings. Go + SQLite (pre-release)",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "agent-orchestration",
+      "ai-agents",
+      "claude-code",
+      "codex",
+      "coding-agents",
+      "golang",
+      "homelab",
+      "human-in-the-loop",
+      "nats-jetstream",
+      "self-hosted",
+      "sqlite",
+      "terminal"
+    ],
+    "language": null,
+    "license": null,
+    "pushed_at": "2026-11-04T07:54:24Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-04T08:00:02.039Z",
+  "statut": "nouveau"
+}

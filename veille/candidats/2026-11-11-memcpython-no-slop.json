@@ -1,0 +1,31 @@
+{
+  "id": "545dc50be8c00d90508426fb317574817c715f1e",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/memcpython/no-slop",
+  "title": "memcpython/no-slop",
+  "author": "memcpython",
+  "publishedAt": "2026-11-11T07:53:04.000Z",
+  "stars": 9,
+  "score": 4,
+  "description": "Make AI coding agents think before coding. No slop, no overengineering, no slop.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "ai-coding",
+      "ai-coding-agent",
+      "llm",
+      "llm-agents",
+      "prompt",
+      "prompt-engineering"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-11-11T08:04:29Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-11T09:19:37.542Z",
+  "statut": "nouveau"
+}

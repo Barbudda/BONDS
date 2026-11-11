@@ -1,0 +1,29 @@
+{
+  "id": "f1660880421418d37061a826c2e0df1de05378ba",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/xyunsh/skillarena",
+  "title": "xyunsh/skillarena",
+  "author": "xyunsh",
+  "publishedAt": "2026-11-08T00:19:57.000Z",
+  "stars": 1,
+  "score": 5,
+  "description": "Compare UI skills for AI coding agents: same brief, same model, with and without the skill.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "benchmark",
+      "claude-code",
+      "llm-evaluation",
+      "ui"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushed_at": "2026-11-08T05:02:32Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-08T08:00:02.555Z",
+  "statut": "nouveau"
+}

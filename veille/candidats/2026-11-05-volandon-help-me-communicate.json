@@ -1,0 +1,29 @@
+{
+  "id": "09774221d24572223ff931991dd337cac62311be",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/volandon/help-me-communicate",
+  "title": "volandon/help-me-communicate",
+  "author": "volandon",
+  "publishedAt": "2026-11-05T00:46:19.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Skill para Claude que te ayuda a descubrir qué quieres comunicar y a decirlo mejor con tu propia voz: ordenar la idea, redactar a partir de lo que dices y revisar tus textos de trabajo (informes, propuestas, emails y mensajes de chat). Funciona en español y en inglés.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "claude",
+      "claude-skills",
+      "comunication",
+      "writing"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-11-05T01:05:20Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-05T08:00:02.668Z",
+  "statut": "nouveau"
+}

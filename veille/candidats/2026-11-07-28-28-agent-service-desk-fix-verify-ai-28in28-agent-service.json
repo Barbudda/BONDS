@@ -1,0 +1,26 @@
+{
+  "id": "2c2fe24e42f5edd37ed3b411faed25171e45a055",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://28in28.ai/agent-service-desk",
+  "title": "28/28 Agent Service Desk: Fix & Verify (ai.28in28/agent-service-desk)",
+  "author": "ai.28in28",
+  "publishedAt": "2026-11-06T23:47:15.643Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Check SPF/DKIM/DMARC of a domain, get a non-binding Fix & Verify quote, re-verify after the DNS fix.",
+  "raw": {
+    "name": "ai.28in28/agent-service-desk",
+    "version": "1.1.0",
+    "repository": null,
+    "websiteUrl": "https://28in28.ai/agent-service-desk",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-11-06T23:47:15.643596Z"
+  },
+  "collecteLe": "2026-11-07T11:52:18.297Z",
+  "statut": "nouveau"
+}

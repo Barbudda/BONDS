@@ -1,0 +1,34 @@
+{
+  "id": "936c2856aa7098fae5980b21491b191fdc38e56c",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/minhpham1512/exam-pdf-to-excel-quiz",
+  "title": "minhpham1512/exam-pdf-to-excel-quiz",
+  "author": "minhpham1512",
+  "publishedAt": "2026-11-08T04:30:13.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent Skill: tách câu trắc nghiệm từ PDF đề thi sang Excel có ảnh trong ô, đáp án và lọc câu trùng. Dùng được với Claude Code, Codex, Gemini CLI, Copilot, Cursor, OpenCode.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "codex",
+      "cursor",
+      "excel",
+      "gemini-cli",
+      "github-copilot",
+      "pdf",
+      "quiz",
+      "skill"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-08T04:30:22Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-08T08:00:02.555Z",
+  "statut": "nouveau"
+}

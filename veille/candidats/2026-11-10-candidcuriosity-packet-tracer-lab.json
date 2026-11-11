@@ -1,0 +1,30 @@
+{
+  "id": "6af13d0f2364b004d5c37dc0e53136aa7e41198c",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/CandidCuriosity/packet-tracer-lab",
+  "title": "CandidCuriosity/packet-tracer-lab",
+  "author": "CandidCuriosity",
+  "publishedAt": "2026-11-10T05:45:53.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Agent Skill for building, verifying and documenting Packet Tracer labs in ModelScope Notebook with Codex or Claude Code.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "agent-skill",
+      "claude-code",
+      "codex",
+      "modelscope",
+      "network-labs",
+      "packet-tracer"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-10T07:16:35Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-10T08:01:39.745Z",
+  "statut": "nouveau"
+}

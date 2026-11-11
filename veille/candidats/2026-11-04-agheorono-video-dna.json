@@ -1,0 +1,30 @@
+{
+  "id": "afbfa0b608d5ebf5a3f77a5f878d5819337f6d9c",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/AGHEORONO/video-dna",
+  "title": "AGHEORONO/video-dna",
+  "author": "AGHEORONO",
+  "publishedAt": "2026-11-04T00:13:34.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Skill for Claude that edits videos with a story, a new theme and motion graphics in every cut",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "claude",
+      "claude-code",
+      "claude-skills",
+      "ffmpeg",
+      "motion-graphics",
+      "video-editing"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-04T00:37:39Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-04T08:00:02.039Z",
+  "statut": "nouveau"
+}

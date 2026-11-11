@@ -1,0 +1,32 @@
+{
+  "id": "df14a1f7d3cd97caecf22e0ab7a32f9e8cd349d2",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/inchTodd/amazon-error-compliance-skills",
+  "title": "inchTodd/amazon-error-compliance-skills",
+  "author": "inchTodd",
+  "publishedAt": "2026-11-04T00:59:45.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "亚马逊促销价、优惠券与 Listing 报错排查 Agent Skills，零依赖、不收集凭证 / Amazon promo, coupon & listing error triage skills for AI agents — zero deps, no credentials",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "amazon",
+      "amazon-promotions",
+      "amazon-seller",
+      "claude-code",
+      "claude-skills",
+      "cross-border-ecommerce",
+      "ecommerce"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-11-04T01:03:01Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-04T08:00:02.039Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "71912f8dc4c281e5978494474719a19e87f504e6",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/ghostyshell/browser-bridge",
+  "title": "ghostyshell/browser-bridge",
+  "author": "ghostyshell",
+  "publishedAt": "2026-11-11T08:30:46.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Drive your real Chrome from any CLI agent: parked tab group, numbered snapshots, click/type/scroll/screenshot over localhost.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "browser-automation",
+      "chrome-extension",
+      "chromectl",
+      "claude-code"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-11-11T08:53:33Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-11T09:19:37.542Z",
+  "statut": "nouveau"
+}

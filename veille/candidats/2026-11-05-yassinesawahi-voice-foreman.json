@@ -1,0 +1,29 @@
+{
+  "id": "a62f2d9355fa04b8437b3fe12322d71296a87c6b",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/YassineSawahi/voice-foreman",
+  "title": "YassineSawahi/voice-foreman",
+  "author": "YassineSawahi",
+  "publishedAt": "2026-11-05T07:41:34.000Z",
+  "stars": 0,
+  "score": 1,
+  "description": "Claude on a real phone call over Tailscale: it calls you when Claude Code sessions finish or need you, and takes the next task by voice",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "claude-code",
+      "omarchy",
+      "sip",
+      "tailscale",
+      "voice-assistant"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-05T07:49:54Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-05T08:00:02.668Z",
+  "statut": "nouveau"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "2440efe6b75443f3f62b1d5b2b0bb568d29b7ed5",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/animeapi-ai/animeapi-skill",
+  "title": "animeapi-ai/animeapi-skill",
+  "author": "animeapi-ai",
+  "publishedAt": "2026-11-10T06:32:55.000Z",
+  "stars": 0,
+  "score": 5,
+  "description": "Agent skill for AnimeAPI: anime image generation at $0.003 per image for Claude Code, Codex, Cursor, OpenClaw and other skill-aware agents",
+  "raw": {
+    "topic": "claude-code-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "anime",
+      "claude-code",
+      "claude-code-skills",
+      "image-generation",
+      "skills",
+      "text-to-image"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-10T07:47:56Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-10T08:01:39.745Z",
+  "statut": "nouveau"
+}

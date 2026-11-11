@@ -1,0 +1,27 @@
+{
+  "id": "af2f3d400a8facdb8cac6f6df1640ebec5471249",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/seifsg/llm-council",
+  "title": "seifsg/llm-council",
+  "author": "seifsg",
+  "publishedAt": "2026-11-05T04:34:44.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "A Claude skill: put any idea, offer, plan or decision in front of a council of independent simulated viewpoints and get a ranked action list.",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "claude-code",
+      "claude-skills",
+      "llm"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-11-05T08:00:06Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-05T08:00:02.668Z",
+  "statut": "nouveau"
+}

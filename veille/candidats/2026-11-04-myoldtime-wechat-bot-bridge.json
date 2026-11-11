@@ -1,0 +1,31 @@
+{
+  "id": "f403f5a9b4acd481b8bb949fb27b92130179073e",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/MyOldTime/wechat-bot-bridge",
+  "title": "MyOldTime/wechat-bot-bridge",
+  "author": "MyOldTime",
+  "publishedAt": "2026-11-04T04:25:39.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "通过 MCP 向自己的微信发送通知的 iLink Bot 桥接服务，支持 Windows 托盘与 Docker。",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "docker",
+      "ilink",
+      "mcp",
+      "mcp-server",
+      "python",
+      "wechat",
+      "windows"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-04T04:29:10Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-04T08:00:02.039Z",
+  "statut": "nouveau"
+}

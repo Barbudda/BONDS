@@ -1,0 +1,21 @@
+{
+  "id": "2855a6dd0b52b57a6fea13b09a1dc61d89d9a61f",
+  "source": "hn",
+  "kind": "inconnu",
+  "url": "https://github.com/adrbn/bo2-mac",
+  "title": "Show HN: Black Ops II statically recompiled to native ARM64 macOS",
+  "author": "adrbn",
+  "publishedAt": "2026-11-11T04:56:47.000Z",
+  "stars": 17,
+  "score": -2,
+  "description": "I grew up with Black Ops 2 and wanted to see if I could make it work on my 2020 MacBook Pro. So I used Claude Opus 5.5 to create a tool that converts your copy of the game (from Steam) to a native ARM64 Mac app, with almost 60fps in all areas. The whole game is statically recompilated ahead-of-time",
+  "raw": {
+    "objectID": "50449891",
+    "hnUrl": "https://news.ycombinator.com/item?id=50449891",
+    "points": 17,
+    "num_comments": 0,
+    "query": "claude skill"
+  },
+  "collecteLe": "2026-11-11T09:19:37.542Z",
+  "statut": "nouveau"
+}

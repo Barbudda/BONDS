@@ -1,0 +1,30 @@
+{
+  "id": "fbf07871e36cc99df2cc07bdf1e70057582e26aa",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/hi-thanhn/wamotion",
+  "title": "hi-thanhn/wamotion",
+  "author": "hi-thanhn",
+  "publishedAt": "2026-11-09T05:46:45.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Material for an agent that writes Remotion videos: sound bank, tempo, optional ears, 3D character kit, one review round.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "codex",
+      "motion-graphics",
+      "remotion",
+      "video"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushed_at": "2026-11-09T07:49:01Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-09T08:00:02.847Z",
+  "statut": "nouveau"
+}

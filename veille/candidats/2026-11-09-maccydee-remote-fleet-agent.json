@@ -1,0 +1,43 @@
+{
+  "id": "70d3d0262d1d0102d18ad4e742bb6f4d0801a0a6",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/maccydee/remote-fleet-agent",
+  "title": "maccydee/remote-fleet-agent",
+  "author": "maccydee",
+  "publishedAt": "2026-11-09T01:26:35.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "MCP server and local operations workspace for AI-assisted IT support. Investigate Windows, macOS and Linux devices over SSH, review repair plans and approve changes with Claude, Codex or other MCP clients.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "claude-code",
+      "codex",
+      "endpoint-management",
+      "fleet-management",
+      "gemini",
+      "it-operations",
+      "it-support",
+      "linux",
+      "macos",
+      "managed-service-provider",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "powershell",
+      "python",
+      "remote-administration",
+      "ssh",
+      "windows"
+    ],
+    "language": "Python",
+    "license": null,
+    "pushed_at": "2026-11-09T05:44:52Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-09T08:00:02.847Z",
+  "statut": "nouveau"
+}

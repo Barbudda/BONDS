@@ -1,0 +1,43 @@
+{
+  "id": "691f448811e4ee6ad397c9f5037dd55665ac0475",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/guaikei/xhs-daily",
+  "title": "guaikei/xhs-daily",
+  "author": "guaikei",
+  "publishedAt": "2026-11-10T07:52:22.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "小红薯每日热点搜索：高赞排序 / 时间筛选 / 行业热点 / 每日速览，公开数据只读，用关键词搜笔记的最多点赞排序配合近一日与近一周筛选取任意行业热点笔记 (XHS daily hot search: top-liked notes, time filter)",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-skills",
+      "claude-code-skills",
+      "claude-skills",
+      "codex-skills",
+      "cursor-skills",
+      "daily",
+      "hot",
+      "openclaw-skill",
+      "openclaw-skills",
+      "qoder-skill",
+      "rednote",
+      "search",
+      "trae-skill",
+      "trae-work-skill",
+      "workbuddy-skill",
+      "workbuddy-skills",
+      "xhs",
+      "xiaohongshu"
+    ],
+    "language": "JavaScript",
+    "license": null,
+    "pushed_at": "2026-11-10T07:53:29Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-10T08:01:39.745Z",
+  "statut": "nouveau"
+}

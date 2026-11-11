@@ -1,0 +1,35 @@
+{
+  "id": "bb53946fda4ee51fe84bb319349326d623c44060",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/sanrenmu/STM32CubeMX-Config-Skill-and-MCP",
+  "title": "sanrenmu/STM32CubeMX-Config-Skill-and-MCP",
+  "author": "sanrenmu",
+  "publishedAt": "2026-11-08T06:10:36.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "An STM32CubeMX configuration toolkit for AI coding assistants. The assistant can query a device's definitions and parameter ranges, write one JSON describing the target configuration, and let the tool compile it **offline** into an `.ioc` that STM32CubeMX 1.x loads directly. When code is needed, CubeMX generates the project.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "code-generation",
+      "ioc",
+      "mcp",
+      "mcp-server",
+      "mcp-tools",
+      "model-context-protocol",
+      "skill",
+      "skills",
+      "stm32",
+      "stm32cubemx"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-08T06:58:56Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-08T08:00:02.555Z",
+  "statut": "nouveau"
+}

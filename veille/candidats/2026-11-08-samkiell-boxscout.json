@@ -1,0 +1,29 @@
+{
+  "id": "2f194cbae0041aad8c46ad608b70c7c5784732ec",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/samkiell/boxscout",
+  "title": "samkiell/boxscout",
+  "author": "samkiell",
+  "publishedAt": "2026-11-08T04:41:57.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "QA your deployed app with an AI agent. Signup, login, checkout, smoke tests, reported with evidence.",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claudecode",
+      "mcp",
+      "qa",
+      "testing"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-11-08T05:03:55Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-08T08:00:02.555Z",
+  "statut": "nouveau"
+}

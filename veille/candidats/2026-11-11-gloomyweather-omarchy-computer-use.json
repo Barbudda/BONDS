@@ -1,0 +1,41 @@
+{
+  "id": "aa45c174602155d87c9b02571cf199af4cd3321a",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/gloomyweather/omarchy-computer-use",
+  "title": "gloomyweather/omarchy-computer-use",
+  "author": "gloomyweather",
+  "publishedAt": "2026-11-11T07:52:42.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "computer use for ai agents on omarchy and hyprland: screenshots, mouse, keyboard, ocr, accessibility tree and window control. a claude code plugin and mcp server.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "accessibility",
+      "ai-agents",
+      "arch-linux",
+      "at-spi",
+      "claude-code",
+      "claude-code-plugin",
+      "codex",
+      "computer-use",
+      "desktop-automation",
+      "hyprland",
+      "linux",
+      "mcp",
+      "mcp-server",
+      "ocr",
+      "omarchy",
+      "tesseract",
+      "wayland"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-11T08:18:52Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-11T09:19:37.542Z",
+  "statut": "nouveau"
+}

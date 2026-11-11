@@ -1,0 +1,26 @@
+{
+  "id": "412b8486a072c2dfd4df7aebf24a0e1417fa3fe3",
+  "source": "mcp-registry",
+  "kind": "mcp",
+  "url": "https://github.com/agent-blueprint/agent-blueprint-website",
+  "title": "Agent Blueprint (ai.agentblueprint/agent-blueprint)",
+  "author": "ai.agentblueprint",
+  "publishedAt": "2026-11-03T17:50:33.594Z",
+  "stars": 0,
+  "score": 4,
+  "description": "Measured agent costs, a one-page agent summary check, and an offline access map. No sign-in.",
+  "raw": {
+    "name": "ai.agentblueprint/agent-blueprint",
+    "version": "0.2.0",
+    "repository": "https://github.com/agent-blueprint/agent-blueprint-website",
+    "websiteUrl": "https://agentblueprint.ai/agents",
+    "remotes": [
+      "streamable-http"
+    ],
+    "packages": [],
+    "status": "active",
+    "updatedAt": "2026-11-03T17:50:33.59427Z"
+  },
+  "collecteLe": "2026-11-04T08:00:02.039Z",
+  "statut": "nouveau"
+}

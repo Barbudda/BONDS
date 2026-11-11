@@ -1,0 +1,28 @@
+{
+  "id": "0832f1a7a7d31156afc03c93e86a6cfe06a489fb",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/aicodeking/Fable-Cheap",
+  "title": "aicodeking/Fable-Cheap",
+  "author": "aicodeking",
+  "publishedAt": "2026-11-10T05:49:01.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "A Claude Code skill that makes Claude Fable cheaper and safer: edit don't rewrite, read narrowly, finish gate, attacker pass",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "ai-coding",
+      "claude-code",
+      "claude-skills",
+      "fable"
+    ],
+    "language": "Shell",
+    "license": "MIT",
+    "pushed_at": "2026-11-10T05:49:10Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-10T08:01:39.745Z",
+  "statut": "nouveau"
+}

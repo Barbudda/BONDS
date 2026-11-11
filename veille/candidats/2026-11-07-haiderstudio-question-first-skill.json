@@ -1,0 +1,32 @@
+{
+  "id": "33d6d86549aa498efe03ff8a127bc68c2c71cc82",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/haiderstudio/question-first-skill",
+  "title": "haiderstudio/question-first-skill",
+  "author": "haiderstudio",
+  "publishedAt": "2026-11-06T09:31:47.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Ask before coding — turn a vague task into a one-page plan.",
+  "raw": {
+    "topic": "claude-code-skills",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "claude-code",
+      "claude-code-skills",
+      "mit",
+      "open-source",
+      "planning",
+      "question"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-06T09:37:46Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-07T11:52:18.297Z",
+  "statut": "nouveau"
+}

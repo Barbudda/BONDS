@@ -1,0 +1,33 @@
+{
+  "id": "0d5a5468b3c71cf1f169687398ec13f94b73a749",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/japan-ai-tools/jp-keigo-guard",
+  "title": "japan-ai-tools/jp-keigo-guard",
+  "author": "japan-ai-tools",
+  "publishedAt": "2026-11-09T02:23:44.000Z",
+  "stars": 0,
+  "score": 1,
+  "description": "Finds double honorifics (二重敬語: お読みになられる, おっしゃられる, ご覧になられる) and the honorific chains that the Japanese guideline 「敬語の指針」(文化審議会答申 2007, p.31-32) lists as inappropriate (伺っていただく, ご案内していただく) in AI-written Japanese business text, and returns fixes. Forms the guideline accepts (お召し上がりになる, お見えになる, お伺いする) a",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "ai-agents",
+      "business-email",
+      "japanese",
+      "keigo",
+      "llm-evaluation",
+      "mcp",
+      "mcp-server",
+      "proofreading",
+      "python"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushed_at": "2026-11-09T02:24:09Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-09T08:00:02.847Z",
+  "statut": "nouveau"
+}

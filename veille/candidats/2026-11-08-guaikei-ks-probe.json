@@ -1,0 +1,42 @@
+{
+  "id": "40c74404f2082c6b19432d56d6f7b376b4b79bb8",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/guaikei/ks-probe",
+  "title": "guaikei/ks-probe",
+  "author": "guaikei",
+  "publishedAt": "2026-11-08T01:20:05.000Z",
+  "stars": 0,
+  "score": 2,
+  "description": "快手账号体检：健康度诊断 / 内容短板 / 发布节奏 / 改进清单，公开数据只读，输出结构化 JSON (Kuaishou account probe: health audit, content gap analysis, posting cadence, action checklist)",
+  "raw": {
+    "topic": "claude-skills",
+    "topics": [
+      "agent-skills",
+      "ai-skills",
+      "audit",
+      "claude-code-skills",
+      "claude-skills",
+      "codex-skills",
+      "cursor-skills",
+      "diagnosis",
+      "kuaishou",
+      "kwai",
+      "openclaw-skill",
+      "openclaw-skills",
+      "probe",
+      "qoder-skill",
+      "trae-skill",
+      "trae-work-skill",
+      "workbuddy-skill",
+      "workbuddy-skills"
+    ],
+    "language": "JavaScript",
+    "license": null,
+    "pushed_at": "2026-11-08T01:20:45Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-08T08:00:02.555Z",
+  "statut": "nouveau"
+}

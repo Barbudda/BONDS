@@ -1,0 +1,34 @@
+{
+  "id": "619d94cda03d7b224fa420471474ba12b79b3361",
+  "source": "github-search",
+  "kind": "inconnu",
+  "url": "https://github.com/JohnWayneeee/agentgc",
+  "title": "JohnWayneeee/agentgc",
+  "author": "JohnWayneeee",
+  "publishedAt": "2026-11-04T04:37:07.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Run many AI coding agents in parallel: isolated git worktree tasks (ports, databases), a service supervisor and safe cleanup for Claude Code, Codex and other CLI agents. Rust CLI.",
+  "raw": {
+    "topic": "claude-code",
+    "topics": [
+      "agent-orchestration",
+      "ai-agents",
+      "claude-code",
+      "cleanup",
+      "cli",
+      "codex",
+      "developer-tools",
+      "git-worktree",
+      "parallel-agents",
+      "rust"
+    ],
+    "language": "Rust",
+    "license": "MIT",
+    "pushed_at": "2026-11-04T07:52:51Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-04T08:00:02.039Z",
+  "statut": "nouveau"
+}

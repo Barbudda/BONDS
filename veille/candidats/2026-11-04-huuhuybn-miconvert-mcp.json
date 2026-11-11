@@ -1,0 +1,35 @@
+{
+  "id": "7638376ea5650c0b1d1e43e914f51c94adf9ca22",
+  "source": "github-search",
+  "kind": "mcp",
+  "url": "https://github.com/huuhuybn/miconvert-mcp",
+  "title": "huuhuybn/miconvert-mcp",
+  "author": "huuhuybn",
+  "publishedAt": "2026-11-04T06:12:50.000Z",
+  "stars": 0,
+  "score": 3,
+  "description": "Hosted MCP server for file conversion: OFD→PDF, STEP→STL, WEM→MP3, HEIC→JPG and 1,000+ pairs. No API key.",
+  "raw": {
+    "topic": "mcp-server",
+    "topics": [
+      "claude",
+      "claude-code-plugin",
+      "cursor",
+      "file-converter",
+      "gemini-cli-extension",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "ofd",
+      "step",
+      "stl"
+    ],
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-11-04T06:13:07Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-04T08:00:02.039Z",
+  "statut": "nouveau"
+}

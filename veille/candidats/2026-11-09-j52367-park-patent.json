@@ -1,0 +1,31 @@
+{
+  "id": "9b89953c304c40a1f157d4517d760cdaf2949d7a",
+  "source": "github-search",
+  "kind": "skill",
+  "url": "https://github.com/j52367/park-patent",
+  "title": "j52367/park-patent",
+  "author": "j52367",
+  "publishedAt": "2026-11-09T07:44:07.000Z",
+  "stars": 0,
+  "score": 4,
+  "description": "PARK — Patent Analysis Research Kit: Claude Code skills + deterministic CLI for Korean patent landscape analysis (KIPRIS, evidence-checked, multi-country)",
+  "raw": {
+    "topic": "agent-skills",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "kipris",
+      "korean",
+      "patent",
+      "patent-analysis",
+      "patent-landscape"
+    ],
+    "language": "Python",
+    "license": "Apache-2.0",
+    "pushed_at": "2026-11-09T07:44:14Z",
+    "archived": false,
+    "fork": false
+  },
+  "collecteLe": "2026-11-09T08:00:02.847Z",
+  "statut": "nouveau"
+}

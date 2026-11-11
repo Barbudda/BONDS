@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "genere_le": "2026-11-11T17:13:34.824Z",
-  "bondsCommit": "6f8610502336c0b8009dac6a5581170f6dd2344f",
+  "genere_le": "2026-11-11T17:21:44.306Z",
+  "bondsCommit": "000fbb7d9a60ec9ac0c9349faf386a7fe09d55f6",
   "compte": {
-    "core": 302,
+    "core": 303,
     "annexe": 811
   },
   "assets": [
@@ -408,6 +408,36 @@
       "importe_le": "2026-09-09",
       "derniere_verif": "2026-09-09",
       "note": "déjà utilisé par Esthetique Nautique"
+    },
+    {
+      "id": "agent:critique-utilisateurs",
+      "type": "agent",
+      "tier": "core",
+      "name": "critique-utilisateurs",
+      "path": "core/agents/critique-utilisateurs.md",
+      "description": "",
+      "hash": "7b17aa08b5ff124b026292d2c1319b720b44d9a1",
+      "tools": [],
+      "source": "bonds:core/agents/critique-utilisateurs.md",
+      "sourceType": "bonds",
+      "licence": null,
+      "langue": "fr",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [
+        "critique",
+        "ux",
+        "parcours",
+        "personas"
+      ],
+      "categories": [
+        "vitrine-premium"
+      ],
+      "resume_fr": "Panel de trois visiteurs exigeants qui critiquent sans politesse premières impressions, parcours et boutons importants, et rendent un top 7 des corrections.",
+      "importe_le": "2026-11-11",
+      "derniere_verif": null,
+      "note": "né sur Guéthary Surfboards, demande d'Hugo : retour d'expérience utilisateur brutal entre make it et upgrade it"
     },
     {
       "id": "agent:database-expert",

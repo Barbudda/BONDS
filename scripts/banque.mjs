@@ -22,7 +22,7 @@ import { P } from "./lib/paths.mjs";
 import { listDirs, readText, writeText } from "./lib/fs.mjs";
 import { log, parseArgs } from "./lib/log.mjs";
 
-const CATEGORIES = ["tokens", "motion", "composants", "fonds", "media"];
+const CATEGORIES = ["tokens", "motion", "composants", "fonds", "gabarits", "media"];
 const STATUTS = ["vérifié", "non-testé", "incompatible"];
 const CHAMPS = ["id", "titre", "categorie", "resume", "tags", "fichiers", "statut", "cree"];
 const SECTIONS_README = ["Ce que ça fait", "Intégration", "Réglages"];
@@ -110,8 +110,20 @@ function validerPiece(categorie, slug) {
     if (taille <= TAILLE_MAX_EMBARQUEE) sources[f] = code;
   }
 
+  if (categorie === "gabarits") {
+    if (!Array.isArray(meta.assemble) || !meta.assemble.length) erreurs.push("gabarit sans champ « assemble » (liste des pièces utilisées)");
+    for (const pid of Array.isArray(meta.assemble) ? meta.assemble : []) {
+      if (!existsSync(join(P.banque, pid, "meta.json"))) erreurs.push(`pièce assemblée introuvable : ${pid}`);
+    }
+  }
+
   if (demo) {
     const html = readFileSync(join(dir, "demo.html"), "utf8");
+    // Tout fichier local lié par la démo doit exister (un gabarit pointe vers les pièces en ../../).
+    for (const m of html.matchAll(/(?:src|href)="(\.{1,2}\/[^"?#]+)"/g)) {
+      // « introuvable » : fichier absent exprès, pour montrer l'état d'échec d'une image.
+      if (!/introuvable/.test(m[1]) && !existsSync(join(dir, m[1]))) erreurs.push(`demo.html lie un fichier absent : ${m[1]}`);
+    }
     const visible = texteVisible(html);
     if (/lorem ipsum/i.test(html)) erreurs.push("Lorem Ipsum dans demo.html");
     if (visible.includes("—")) avertissements.push("tiret cadratin dans le texte visible de demo.html");
@@ -135,6 +147,7 @@ for (const categorie of CATEGORIES) {
   const base = join(P.banque, categorie);
   if (!existsSync(base)) continue;
   for (const slug of listDirs(base)) {
+    if (slug.startsWith("_")) continue; // _sources, _brouillons : dossiers de travail, pas des pièces
     if (!existsSync(join(base, slug, "meta.json")) && categorie === "media") continue; // dossiers de travail
     resultats.push(validerPiece(categorie, slug));
   }
@@ -161,6 +174,14 @@ const pieces = resultats
   .filter((r) => r.piece && !r.erreurs.length)
   .map((r) => r.piece)
   .sort((a, b) => CATEGORIES.indexOf(a.categorie) - CATEGORIES.indexOf(b.categorie) || a.titre.localeCompare(b.titre, "fr"));
+
+// Liens inverses : chaque pièce sait dans quels gabarits elle sert.
+for (const g of pieces.filter((x) => x.categorie === "gabarits")) {
+  for (const pid of g.assemble || []) {
+    const cible = pieces.find((x) => x.id === pid);
+    if (cible) (cible.utilise_dans = cible.utilise_dans || []).push(g.id);
+  }
+}
 
 // Pas d'horodatage : le registre doit être identique à contenu identique (--check, diff git).
 const registre = { version: 1, pieces };

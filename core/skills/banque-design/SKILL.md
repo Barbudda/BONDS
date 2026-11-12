@@ -34,6 +34,52 @@ règle**, on ne les réécrit pas.
 5. Écrire dans `DESIGN.md` du projet quelles pièces viennent de la banque (id) : c'est ce qui
    permet de remonter un correctif dans la banque plus tard.
 
+## Composer un site avec des bouts de plusieurs pièces
+
+Le site ne se construit pas en recopiant un gabarit : on prend des bouts. Les pièces sont faites
+pour ça (section « Composer » de `banque/CONVENTIONS.md`).
+
+1. **Partir d'un gabarit comme carte, pas comme modèle.** `banque/gabarits/` montre des pages
+   entières assemblées avec des pièces (histoire épinglée, portfolio, vitrine en anneau). Le champ
+   `assemble` de leur `meta.json` dit quelles pièces font quoi ; on garde celles qui servent le
+   projet, on remplace les autres.
+2. **L'horloge commune.** Pour un récit au scroll, une seule `motion/scene-epinglee` pilote les
+   autres : les enfants reçoivent `--bq-k` / `--bq-sortie` / `--bq-sx` / `--bq-sy` pour leur CSS, et
+   les pièces pilotables (`el.bqPilote.progres(p)` : vidéo au scroll, mots qui sortent du flou,
+   flottants, compteurs, carte indicateur…) suivent la progression au lieu de leur propre déclencheur.
+3. **Les évènements relient le reste** : `bq:points:actif` (points chauds ↔ liste),
+   `bq:panier:ajout` (liste de produits → sélection locale ou vrai panier), `bq:anneau:change`,
+   `bq:photos`. Brancher une pièce sur une autre = écouter son évènement, jamais modifier son code.
+4. **Emporter les pièces** : dans la galerie, « Ajouter à ma composition » sur chaque pièce, puis
+   la commande proposée, ou directement :
+   `npm run banque-composer -- --pieces <id,id> --vers <projet>/public/bq --assembler`
+   (copie, `bq.css` + `bq.js` assemblés, `BANQUE.md` avec le balisage de chaque pièce,
+   `banque-lock.json` pour savoir plus tard si la banque a évolué). Lancer depuis BONDS.
+
+## Avec les photos du client
+
+Les pièces qui montrent un visuel suivent le « Contrat photo » de `banque/CONVENTIONS.md` : elles
+prennent une vraie `<img>` / `<picture>` / `<video>`, jamais un fond peint.
+
+1. **Choisir les pièces avec les photos sous les yeux.** Ouvrir `banque/index.html`, bouton
+   « Essayer avec mes photos », et sélectionner les photos du projet (`public/images/…`) : toutes
+   les démos se remplissent avec elles, réparties selon leur orientation. On voit tout de suite
+   quel hero tient avec une photo sombre, quelle galerie supporte des formats mélangés.
+2. **Remplacer le visuel de démo par la photo** dans le balisage du README : `src`, `srcset`,
+   `sizes`, `width`, `height`, un `alt` qui décrit ce que la photo montre pour ce site,
+   `loading="lazy"` hors du premier écran, `fetchpriority="high"` sur la photo du hero.
+3. **Cadrer** : `data-bq-point="x% y%"` sur chaque photo dont le sujet n'est pas au centre (la
+   démo de `composants/photo` donne la valeur en cliquant sur le sujet).
+4. **Texte sur photo** : envelopper dans `composants/photo` (`data-bq-photo`) ou laisser la pièce
+   appeler `BQ.photo.mesurer` ; le voile se renforce sur les photos claires. Vérifier 4,5:1 sur la
+   photo la plus claire du lot, pas sur la plus belle.
+5. **Crédit** : `figcaption` dès que la photo a un auteur ; règle d'image de `docs/PAS-IA.md`.
+6. **Poids** : préparer 3 largeurs en AVIF ou WebP (640, 1280, 1920), ou passer par l'optimiseur
+   du framework (`next/image` en `fill` dans le cadre de la pièce).
+7. **Fonds sur photo** : `fonds/duotone` (photo recolorée aux couleurs du thème), `fonds/tramage`
+   et `fonds/ascii` en mode photo, `fonds/grain` par-dessus, quand une série de photos hétérogènes
+   doit paraître faite pour le site.
+
 ## Règles
 
 - Ne pas empiler : une pièce de motion par intention (une entrée de section, un effet de survol

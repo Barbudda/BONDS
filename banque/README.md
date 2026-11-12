@@ -13,6 +13,23 @@ copie telle quelle dans un projet. Rien à installer, rien à compiler.
 4. Copier le dossier de la pièce (ou seulement ses `.css` / `.js`) dans le projet, et le balisage
    donné dans la notice.
 
+**Composer.** On ne recopie pas un gabarit : on prend des bouts de plusieurs pièces. Les
+gabarits (`gabarits/`) sont des pages entières faites uniquement de pièces de la banque, pour
+montrer comment elles se combinent ; chaque fiche dit ce qu'elle « assemble » et où une pièce est
+« utilisée ». Dans la galerie, « Ajouter à ma composition » sur chaque pièce retenue, puis la
+commande proposée copie le tout dans le projet :
+
+```bash
+npm run banque-composer -- --pieces motion/scene-epinglee,composants/points-chauds --vers ../MonProjet/public/bq --assembler
+```
+
+**Avec les photos du projet.** Le bouton « Essayer avec mes photos » de la galerie (ou « Mes
+photos » dans la barre d'une démo) remplit toutes les démos avec vos photos, réparties selon leur
+orientation. Elles restent dans le navigateur, rien n'est envoyé ni copié. Toutes les pièces qui
+montrent un visuel prennent une vraie `<img>`, `<picture>` ou `<video>` : cadrage par point
+d'intérêt, ratio réservé, voile qui s'adapte à une photo claire ou sombre, crédit. Le détail est
+dans la section « Contrat photo » de `CONVENTIONS.md` et dans `composants/photo`.
+
 Pour un nouveau site, l'ordre qui marche : un thème de `tokens/` (ou ses valeurs recopiées dans le
 `DESIGN.md` du projet), puis les composants, puis le motion, puis un fond si la page en a besoin.
 

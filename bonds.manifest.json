@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "genere_le": "2026-11-12T12:54:12.989Z",
-  "bondsCommit": "46b3bbd7df96bd398d39d5db8281a46d79386119",
+  "genere_le": "2026-11-12T16:01:35.367Z",
+  "bondsCommit": "29fd513733404e0918843dbcc1ca32d1193f7b94",
   "compte": {
     "core": 304,
     "annexe": 811
@@ -3322,7 +3322,7 @@
       "name": "banque-design",
       "path": "core/skills/banque-design",
       "description": "Pioche dans la banque de BONDS (dossier banque/ avec thèmes de tokens, motion, composants, fonds procéduraux, médias générés) au lieu de réécrire un hero, un reveal au scroll, un menu, un grain ou une transition. Chaque pièce est un dossier vanilla à copier, réglable par variables CSS et attributs data-bq-*. À utiliser dès qu'un site a besoin d'une animation, d'une section, d'un fond, d'une palette ou d'une courbe d'easing, et avant d'écrire du CSS ou du JS d'animation à la main.",
-      "hash": "374f58e5a0c6a07477cb153fa77c3e5630545e61",
+      "hash": "815a488584997bcac928595e00dc39166ada01db",
       "tools": [],
       "source": "local:BONDS",
       "sourceType": "local",

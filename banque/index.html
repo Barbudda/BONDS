@@ -43,6 +43,9 @@
     }
     .g-recherche::placeholder { color: var(--c-texte-doux); }
     .g-theme { font: 500 var(--t-xs) var(--f-mono); color: var(--c-texte-doux); display: flex; gap: 8px; align-items: center; }
+    .g-photos { font: 500 var(--t-xs) / 1 var(--f-mono); color: var(--c-texte); background: var(--c-surface); border: 1px solid var(--c-trait); border-radius: var(--r-s); padding: 8px 10px; cursor: pointer; }
+    .g-photos:hover { background: var(--c-surface-2); }
+    .g-photos[aria-pressed="true"] { background: var(--c-texte); color: var(--c-fond); border-color: var(--c-texte); }
     .g-theme select { font: inherit; color: var(--c-texte); background: var(--c-surface); border: 1px solid var(--c-trait); border-radius: var(--r-s); padding: 7px 8px; }
 
     .g-grille {
@@ -127,6 +130,18 @@
     .g-code__fichiers { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: var(--e-3); }
     .g-code__barre { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; font: 500 var(--t-xs) var(--f-mono); color: var(--c-texte-doux); }
     .g-fermer { position: absolute; top: 10px; right: 12px; }
+    .g-lien-piece { font: inherit; color: var(--c-accent); background: none; border: 0; padding: 0; cursor: pointer; text-decoration: underline; text-underline-offset: 3px; }
+    .g-compo-btn { font: 500 var(--t-xs) / 1 var(--f-mono); color: var(--c-texte); background: var(--c-surface); border: 1px solid var(--c-trait); border-radius: var(--r-s); padding: 8px 10px; cursor: pointer; }
+    .g-compo-btn:hover { background: var(--c-surface-2); }
+    .g-compo { position: fixed; right: var(--gouttiere); bottom: var(--e-5); z-index: 60; width: min(440px, calc(100vw - 32px)); max-height: 70vh; overflow: auto;
+      background: var(--c-fond); color: var(--c-texte); border: 1px solid var(--c-trait); border-radius: var(--r-m); box-shadow: var(--ombre-m); padding: var(--e-5); }
+    .g-compo h2 { font: 450 var(--t-l) / 1.2 var(--f-titre); margin: 0 0 var(--e-2); }
+    .g-compo p { font-size: var(--t-s); color: var(--c-texte-doux); margin: 0 0 var(--e-3); }
+    .g-compo ul { list-style: none; margin: 0 0 var(--e-4); padding: 0; font: 400 12.5px / 1.5 var(--f-mono); }
+    .g-compo li { display: flex; justify-content: space-between; gap: var(--e-3); padding: 6px 0; border-bottom: 1px solid var(--c-trait); }
+    .g-compo li button { font: inherit; background: none; border: 0; color: var(--c-texte-doux); cursor: pointer; padding: 0 4px; }
+    .g-compo pre { font: 400 12px / 1.5 var(--f-mono); background: var(--c-texte); color: var(--c-fond); padding: var(--e-3); border-radius: var(--r-s); white-space: pre-wrap; word-break: break-all; margin: 0 0 var(--e-3); }
+    .g-compo__actions { display: flex; gap: var(--e-2); flex-wrap: wrap; }
 
     @media (max-width: 900px) {
       .g-entete { grid-template-columns: 1fr; }
@@ -154,12 +169,27 @@
   <div class="g-outils">
     <div class="g-outils__in">
       <div class="g-onglets" id="onglets" role="group" aria-label="Catégories"></div>
+      <button type="button" class="g-compo-btn" id="compo-ouvrir" aria-expanded="false" aria-controls="compo">Ma composition (0)</button>
+      <button type="button" class="g-photos" id="photos" aria-pressed="false" title="Vos photos restent dans le navigateur">Essayer avec mes photos</button>
+      <input type="file" id="photos-fichiers" accept="image/*,video/*" multiple hidden>
       <label class="g-theme">Thème des aperçus <select id="theme"><option value="">atelier (défaut)</option></select></label>
       <input class="g-recherche" id="recherche" type="search" placeholder="Chercher : scroll, curseur, hero, grain…" aria-label="Chercher une pièce">
     </div>
   </div>
 
   <main class="g-grille" id="grille" aria-live="polite"></main>
+
+  <section class="g-compo" id="compo" hidden aria-labelledby="compo-titre">
+    <h2 id="compo-titre">Ma composition</h2>
+    <p>Les pièces choisies pour un projet. Les gabarits emportent aussi les pièces qu'ils assemblent. Lancez la commande depuis le dossier BONDS en remplaçant le dossier de destination.</p>
+    <ul id="compo-liste"></ul>
+    <pre id="compo-commande"></pre>
+    <div class="g-compo__actions">
+      <button type="button" class="g-bouton" id="compo-copier">Copier la commande</button>
+      <button type="button" class="g-bouton" id="compo-vider">Vider</button>
+      <button type="button" class="g-bouton" id="compo-fermer">Fermer</button>
+    </div>
+  </section>
 
   <dialog class="g-fiche" id="fiche" aria-labelledby="fiche-titre">
     <div class="g-fiche__corps">
@@ -171,6 +201,7 @@
           <span class="g-espace"></span>
           <button class="g-bouton" id="recharger">Rejouer</button>
           <a class="g-bouton" id="ouvrir" target="_blank" rel="noopener">Ouvrir seule</a>
+          <button class="g-bouton" id="ajouter-compo">Ajouter à ma composition</button>
           <button class="g-bouton" id="fermer">Fermer</button>
         </div>
         <div class="g-cadre" id="cadre" data-largeur="bureau"><iframe id="scene" title="Démo de la pièce"></iframe></div>
@@ -194,7 +225,7 @@
   (function () {
     var B = window.BANQUE || { pieces: [] };
     var pieces = B.pieces;
-    var NOMS = { tous: "Tout", tokens: "Tokens", motion: "Motion", composants: "Composants", fonds: "Fonds", media: "Médias" };
+    var NOMS = { tous: "Tout", tokens: "Tokens", motion: "Motion", composants: "Composants", fonds: "Fonds", gabarits: "Gabarits", media: "Médias" };
     var etat = { cat: "tous", q: "", theme: "" };
     try { etat.theme = localStorage.getItem("bq-theme") || ""; } catch (e) {}
 
@@ -206,7 +237,7 @@
     pieces.forEach(function (p) { parCat[p.categorie] = (parCat[p.categorie] || 0) + 1; });
     $("#compte").innerHTML = "<strong>" + pieces.length + "</strong>pièces au registre";
     var onglets = $("#onglets");
-    ["tous", "tokens", "motion", "composants", "fonds", "media"].forEach(function (c) {
+    ["tous", "gabarits", "tokens", "motion", "composants", "fonds", "media"].forEach(function (c) {
       var n = c === "tous" ? pieces.length : parCat[c] || 0;
       if (!n && c !== "tous") return;
       var b = document.createElement("button");
@@ -239,6 +270,31 @@
       document.querySelectorAll(".g-apercu").forEach(function (a) { a.dataset.charge = ""; });
       relancerApercus();
     };
+    /* Mes photos : choisies une fois, envoyées à chaque démo chargée (aperçus et fiche). */
+    var mesPhotos = [];
+    function envoyerPhotos(f) {
+      try { f.contentWindow.postMessage({ type: "bq-photos", fichiers: mesPhotos }, "*"); } catch (e) {}
+    }
+    var btnPhotos = $("#photos"), inputPhotos = $("#photos-fichiers");
+    btnPhotos.onclick = function () {
+      if (mesPhotos.length) {
+        mesPhotos = [];
+        btnPhotos.textContent = "Essayer avec mes photos";
+        btnPhotos.setAttribute("aria-pressed", "false");
+        document.querySelectorAll("iframe").forEach(envoyerPhotos);
+        return;
+      }
+      inputPhotos.click();
+    };
+    inputPhotos.onchange = function () {
+      mesPhotos = Array.prototype.slice.call(inputPhotos.files);
+      inputPhotos.value = "";
+      if (!mesPhotos.length) return;
+      btnPhotos.textContent = mesPhotos.length + " photo" + (mesPhotos.length > 1 ? "s" : "") + " : retirer";
+      btnPhotos.setAttribute("aria-pressed", "true");
+      document.querySelectorAll("iframe").forEach(envoyerPhotos);
+    };
+
     function urlDemo(p) {
       return p.demo + "?integre=1" + (etat.theme ? "&theme=" + encodeURIComponent(etat.theme) : "");
     }
@@ -292,7 +348,7 @@
             f = document.createElement("iframe");
             f.setAttribute("tabindex", "-1"); f.setAttribute("aria-hidden", "true"); f.setAttribute("loading", "lazy");
             f.title = "";
-            f.onload = function () { f.classList.add("est-charge"); };
+            f.onload = function () { f.classList.add("est-charge"); if (mesPhotos.length) envoyerPhotos(f); };
             f.src = urlDemo(p);
             echelle(a, f);
             a.appendChild(f);
@@ -322,9 +378,15 @@
         ["Dépendances", p.dependances && p.dependances.length ? esc(p.dependances.join(", ")) : "aucune"],
         p.poids ? ["Poids", esc(p.poids)] : null,
         p.reduced_motion ? ["Mouvement réduit", esc(p.reduced_motion)] : null,
+        p.assemble && p.assemble.length ? ["Assemble", lienPieces(p.assemble)] : null,
+        p.utilise_dans && p.utilise_dans.length ? ["Utilisé dans", lienPieces(p.utilise_dans)] : null,
         ["Statut", esc(p.statut)]
       ].filter(Boolean);
       $("#fiche-dl").innerHTML = dl.map(function (d) { return "<dt>" + d[0] + "</dt><dd>" + d[1] + "</dd>"; }).join("");
+      $("#fiche-dl").querySelectorAll("[data-ouvrir]").forEach(function (b) {
+        b.onclick = function () { var q = pieces.find(function (x) { return x.id === b.dataset.ouvrir; }); if (q) ouvrir(q); };
+      });
+      majBoutonCompo();
       if (p.demo) { scene.src = urlDemo(p); $("#ouvrir").href = p.demo + (etat.theme ? "?theme=" + etat.theme : ""); $("#ouvrir").hidden = false; }
       else { scene.removeAttribute("src"); $("#ouvrir").hidden = true; }
       montrer(vue);
@@ -332,6 +394,7 @@
       history.replaceState(null, "", "#" + p.id);
     }
     function fermer() { fiche.close(); }
+    scene.addEventListener("load", function () { if (mesPhotos.length) envoyerPhotos(scene); });
     fiche.addEventListener("close", function () { scene.src = "about:blank"; history.replaceState(null, "", location.pathname + location.search); });
     $("#fermer").onclick = fermer;
     $("#recharger").onclick = function () { if (courante && courante.demo) scene.src = urlDemo(courante); };
@@ -433,6 +496,52 @@
       }
       return out.join("\n");
     }
+
+    /* Ma composition : pièces retenues pour un projet, gardées dans ce navigateur. */
+    function lienPieces(ids) {
+      return ids.map(function (id) {
+        var q = pieces.find(function (x) { return x.id === id; });
+        return '<button type="button" class="g-lien-piece" data-ouvrir="' + esc(id) + '">' + esc(q ? q.titre : id) + "</button>";
+      }).join(", ");
+    }
+    var compo = [];
+    try { compo = JSON.parse(localStorage.getItem("bq-compo") || "[]").filter(function (id) { return pieces.some(function (x) { return x.id === id; }); }); } catch (e) { compo = []; }
+    function sauverCompo() { try { localStorage.setItem("bq-compo", JSON.stringify(compo)); } catch (e) {} }
+    function majBoutonCompo() {
+      var b = $("#ajouter-compo");
+      if (b && courante) b.textContent = compo.indexOf(courante.id) > -1 ? "Retirer de ma composition" : "Ajouter à ma composition";
+    }
+    function rendreCompo() {
+      $("#compo-ouvrir").textContent = "Ma composition (" + compo.length + ")";
+      $("#compo-liste").innerHTML = compo.length
+        ? compo.map(function (id) { return '<li><span>' + esc(id) + '</span><button type="button" data-retirer="' + esc(id) + '" aria-label="Retirer ' + esc(id) + '">×</button></li>'; }).join("")
+        : "<li><span>Aucune pièce. Ouvrez une pièce puis « Ajouter à ma composition ».</span></li>";
+      $("#compo-liste").querySelectorAll("[data-retirer]").forEach(function (b) {
+        b.onclick = function () { compo = compo.filter(function (x) { return x !== b.dataset.retirer; }); sauverCompo(); rendreCompo(); majBoutonCompo(); };
+      });
+      $("#compo-commande").textContent = compo.length
+        ? "npm run banque-composer -- --pieces " + compo.join(",") + " --vers ../MonProjet/public/bq --assembler"
+        : "";
+    }
+    $("#ajouter-compo").onclick = function () {
+      if (!courante) return;
+      var i = compo.indexOf(courante.id);
+      if (i > -1) compo.splice(i, 1); else compo.push(courante.id);
+      sauverCompo(); rendreCompo(); majBoutonCompo();
+    };
+    $("#compo-ouvrir").onclick = function () {
+      var panneau = $("#compo"); panneau.hidden = !panneau.hidden;
+      this.setAttribute("aria-expanded", String(!panneau.hidden));
+    };
+    $("#compo-fermer").onclick = function () { $("#compo").hidden = true; $("#compo-ouvrir").setAttribute("aria-expanded", "false"); };
+    $("#compo-vider").onclick = function () { compo = []; sauverCompo(); rendreCompo(); majBoutonCompo(); };
+    $("#compo-copier").onclick = function () {
+      var t = $("#compo-commande").textContent, b = this;
+      if (!t) return;
+      var fini = function () { b.textContent = "Copiée"; setTimeout(function () { b.textContent = "Copier la commande"; }, 1400); };
+      if (navigator.clipboard) navigator.clipboard.writeText(t).then(fini, function () { repli(t); fini(); }); else { repli(t); fini(); }
+    };
+    rendreCompo();
 
     rendre();
     var ancre = decodeURIComponent(location.hash.slice(1));

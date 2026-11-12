@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reflet qui balaie</title>
+  <link rel="stylesheet" href="../../socle/demo.css">
+  <link rel="stylesheet" href="./reflet-balayage.css">
+  <script src="./reflet-balayage.js" defer></script>
+  <script src="../../socle/demo.js" defer></script>
+  <style>
+    h2 { font: 400 var(--t-2xl) / var(--lh-serre) var(--f-titre); letter-spacing: var(--ls-titre); margin: 0 0 var(--e-3); max-width: 22ch; }
+    .intro { max-width: 60ch; color: var(--c-texte-doux); margin: 0 0 var(--e-6); }
+    .grille { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--e-5); align-items: start; }
+    .cadre { margin: 0; aspect-ratio: 4 / 5; border-radius: var(--r-m); background: var(--c-surface-2); }
+    .cadre > img { display: block; width: 100%; height: 100%; object-fit: cover; }
+    .cadre--large { aspect-ratio: 21 / 9; }
+    .legende { margin: var(--e-2) 0 0; font: 400 var(--t-xs) / 1.45 var(--f-texte); color: var(--c-texte-doux); }
+    .carte { padding: var(--e-5); border-radius: var(--r-l); background: #23272a; color: #f1eee8; }
+    .carte p { margin: 0; }
+    .carte .prix { font: 400 var(--t-2xl) / 1 var(--f-titre); margin: var(--e-3) 0 var(--e-4); }
+    .bouton { font: 500 var(--t-s) / 1 var(--f-texte); padding: 12px 18px; border-radius: 999px; border: 0; background: var(--c-accent); color: var(--c-accent-texte); cursor: pointer; }
+    .bouton--clair { background: #f1eee8; color: #23272a; }
+    .actions { display: flex; flex-wrap: wrap; gap: var(--e-3); margin-top: var(--e-4); }
+    .pilote { display: flex; align-items: center; gap: var(--e-4); margin: 0 0 var(--e-4); font: 400 var(--t-s) var(--f-mono); }
+    .pilote input { flex: 1; max-width: 320px; accent-color: var(--c-accent); }
+    @media (max-width: 820px) { .grille { grid-template-columns: 1fr; } .cadre--large { aspect-ratio: 4 / 5; } }
+  </style>
+</head>
+<body>
+  <section class="demo-section">
+    <h2>Un trait de lumière, quand il le faut</h2>
+    <p class="intro">Une bande claire en soft-light traverse le bloc en 1,5 s. Elle réveille un capot, un verre de thé, une planche fraîchement poncée. Au survol, à l'entrée à l'écran, sur un évènement ou par le code.</p>
+    <div class="grille">
+      <div>
+        <figure class="cadre" data-bq-reflet>
+          <img data-demo-photo="detail" src="../../socle/photos/detail.svg" width="1200" height="1500" sizes="(min-width: 821px) 33vw, 100vw" alt="Capot noir après la pose de céramique" loading="lazy" decoding="async">
+        </figure>
+        <p class="legende">Au survol (défaut) ou au focus clavier.</p>
+      </div>
+      <div>
+        <figure class="cadre" data-bq-reflet="manuel" id="manuel">
+          <img data-demo-photo="portrait" src="../../socle/photos/portrait.svg" width="1200" height="1600" sizes="(min-width: 821px) 33vw, 100vw" alt="Planche fraîchement poncée contre le mur" loading="lazy" decoding="async">
+        </figure>
+        <div class="actions"><button type="button" class="bouton" id="jouer">BQ.reflet.jouer(el)</button></div>
+      </div>
+      <div>
+        <article class="carte" data-bq-reflet="manuel" data-bq-reflet-evenement="demo:reserve" data-bq-reflet-source="document">
+          <p class="demo-note" style="color:#c9cfd2">Sur évènement</p>
+          <p>Lavage complet, intérieur et extérieur</p>
+          <p class="prix">Sur devis</p>
+          <button type="button" class="bouton bouton--clair" id="reserver">Réserver un créneau</button>
+        </article>
+        <p class="legende">Le bouton émet « demo:reserve » sur document : la carte rejoue son reflet.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="demo-section">
+    <p class="demo-note">data-bq-reflet="entree" data-bq-reflet-intervalle="6000" : à l'arrivée à l'écran, puis toutes les 6 s tant qu'il est visible.</p>
+    <figure class="cadre cadre--large" data-bq-reflet="entree" data-bq-reflet-intervalle="6000">
+      <img data-demo-photo="paysage" src="../../socle/photos/paysage.svg" width="1800" height="1200" sizes="100vw" alt="La côte en fin de journée" loading="lazy" decoding="async">
+    </figure>
+  </section>
+
+  <section class="demo-section">
+    <p class="demo-note">Pilote externe : data-bq-pilote="externe", la page appelle el.bqPilote.progres(p).</p>
+    <label class="pilote">p = <output id="valeur-p">0</output><input type="range" min="0" max="1" step="0.01" value="0" id="curseur-p" aria-label="Position du reflet"></label>
+    <figure class="cadre cadre--large" data-bq-reflet data-bq-pilote="externe" id="pilote">
+      <img data-demo-photo="carre" src="../../socle/photos/carre.svg" width="1400" height="1400" sizes="100vw" alt="Théière en fonte sur la table" loading="lazy" decoding="async">
+    </figure>
+  </section>
+  <div class="demo-espace"></div>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      document.getElementById("jouer").addEventListener("click", function () { BQ.reflet.jouer(document.getElementById("manuel")); });
+      document.getElementById("reserver").addEventListener("click", function () { document.dispatchEvent(new CustomEvent("demo:reserve")); });
+      var curseur = document.getElementById("curseur-p"), sortie = document.getElementById("valeur-p"), cible = document.getElementById("pilote");
+      curseur.addEventListener("input", function () {
+        sortie.textContent = curseur.value;
+        if (cible.bqPilote) cible.bqPilote.progres(+curseur.value);
+      });
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,239 @@
+/* Points chauds : des points posés sur une vraie photo, qui restent sur leur détail quand la
+   photo est recadrée (object-fit: cover). Sans JS : la photo, puis la liste des points en clair
+   sous elle. Avec JS (.bq-points--pret) : les points se posent sur l'image. */
+.bq-points {
+  position: relative;
+  display: block;
+  margin: 0;
+  color: var(--c-texte, #1f1b16);
+}
+.bq-points > img,
+.bq-points > picture > img,
+.bq-points__photo {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: var(--bq-points-ratio, 3 / 2);
+  object-fit: cover;
+  object-position: var(--bq-points-cadrage, 50% 50%);
+  background: var(--bq-photo-teinte, var(--c-surface-2, #e2dac9));
+  border-radius: var(--bq-points-rayon, 0);
+}
+.bq-points > picture { display: block; }
+
+/* ---- Le point : pastille + étiquette pilule + valeur dépliable ---- */
+.bq-points__point {
+  --bq-points-taille: 22px;
+  display: inline-flex;
+  align-items: flex-start;
+  gap: 8px;
+  margin: var(--e-2, 8px) var(--e-3, 12px) 0 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+.bq-points__pastille {
+  position: relative;
+  flex: none;
+  width: var(--bq-points-taille);
+  height: var(--bq-points-taille);
+  border-radius: 50%;
+  background: var(--c-accent, #b5532c);
+  color: var(--c-accent-texte, #fbf7f0);
+  box-shadow: 0 1px 3px rgb(20 18 15 / 0.35);
+  transition: transform var(--d-moyen, 280ms) var(--ease-sortie, cubic-bezier(0.16, 1, 0.3, 1));
+}
+/* Le « + » dessiné au centre, qui tourne en « × » quand le point est ouvert. */
+.bq-points__pastille::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(currentColor, currentColor) center / 10px 1.6px no-repeat,
+    linear-gradient(currentColor, currentColor) center / 1.6px 10px no-repeat;
+  transition: transform var(--d-moyen, 280ms) var(--ease-sortie, cubic-bezier(0.16, 1, 0.3, 1));
+}
+/* L'onde : un anneau qui s'élargit toutes les 2,4 s (transform + opacity seulement). */
+.bq-points__pastille::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  background: var(--c-accent, #b5532c);
+  opacity: 0;
+  pointer-events: none;
+}
+.bq-points__etiquette {
+  display: block;
+  padding: 6px 9px;
+  border-radius: 4px;
+  background: rgb(246 242 234 / var(--bq-points-fond, 0.72));
+  color: #1f1b16;
+  font: 500 10.5px / 1.25 var(--f-mono, ui-monospace, monospace);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+.bq-points__valeur {
+  display: block;
+  max-width: 24ch;
+  margin-top: 3px;
+  font: 500 12px / 1.4 var(--f-texte, system-ui, sans-serif);
+  letter-spacing: 0;
+  text-transform: none;
+  white-space: normal;
+  font-style: normal;
+}
+.bq-points__point:focus-visible { outline: none; }
+.bq-points__point:focus-visible .bq-points__pastille {
+  outline: 2px solid var(--c-focus, #1f5f8b);
+  outline-offset: 3px;
+}
+.bq-points__credit {
+  margin-top: var(--e-2, 8px);
+  font: 400 var(--t-xs, 0.75rem) / 1.45 var(--f-texte, system-ui, sans-serif);
+  color: var(--c-texte-doux, #5c5348);
+}
+
+/* ---- Avec JS : les points se posent sur la photo ---- */
+.bq-points--pret {
+  background: var(--bq-photo-teinte, var(--c-surface-2, #e2dac9));
+  border-radius: var(--bq-points-rayon, 0);
+}
+.bq-points--pret > img,
+.bq-points--pret > picture > img,
+.bq-points--pret .bq-points__photo {
+  transition: opacity var(--d-lent, 520ms) var(--ease-sortie, cubic-bezier(0.16, 1, 0.3, 1));
+}
+.bq-points--pret:not(.bq-points--charge) > img,
+.bq-points--pret:not(.bq-points--charge) > picture > img,
+.bq-points--pret:not(.bq-points--charge) .bq-points__photo { opacity: 0; }
+/* Échec : on garde la teinte, jamais l'icône cassée ni le texte alternatif. */
+.bq-points--echec > img,
+.bq-points--echec > picture > img,
+.bq-points--echec .bq-points__photo { visibility: hidden; }
+
+.bq-points--pret .bq-points__point {
+  --bq-points-k: 0;
+  --bq-points-tx: calc(var(--bq-points-taille) / -2);
+  --bq-points-ty: calc(var(--bq-points-taille) / -2);
+  position: absolute;
+  z-index: var(--bq-points-z, 2);
+  left: 0;
+  top: 0;
+  margin: 0;
+  transform-origin: calc(var(--bq-points-taille) / 2) calc(var(--bq-points-taille) / 2);
+  transform:
+    translate3d(
+      calc(var(--bq-points-tx) + var(--bq-sx, 0) * var(--bq-points-parallaxe-x, -30px)),
+      calc(var(--bq-points-ty) + var(--bq-sy, 0) * var(--bq-points-parallaxe-y, -20px)),
+      0)
+    scale(var(--bq-points-k));
+  opacity: min(1, calc(var(--bq-points-k) * 3));
+}
+.bq-points--pret .bq-points__point--on { z-index: calc(var(--bq-points-z, 2) + 1); }
+/* Étiquette à gauche de la pastille quand le point est près du bord droit. */
+.bq-points--pret .bq-points__point--gauche {
+  flex-direction: row-reverse;
+  --bq-points-tx: calc(-100% + var(--bq-points-taille) / 2);
+  transform-origin: calc(100% - var(--bq-points-taille) / 2) calc(var(--bq-points-taille) / 2);
+}
+/* Près du bas : la valeur se déplie vers le haut. */
+.bq-points--pret .bq-points__point--haut {
+  align-items: flex-end;
+  --bq-points-ty: calc(-100% + var(--bq-points-taille) / 2);
+  transform-origin: calc(var(--bq-points-taille) / 2) calc(100% - var(--bq-points-taille) / 2);
+}
+.bq-points--pret .bq-points__point--gauche.bq-points__point--haut {
+  transform-origin: calc(100% - var(--bq-points-taille) / 2) calc(100% - var(--bq-points-taille) / 2);
+}
+.bq-points--pret .bq-points__point--hors { visibility: hidden; }
+
+.bq-points--pret .bq-points__pastille::after { animation: bq-points-onde 2.4s var(--ease-sortie, cubic-bezier(0.16, 1, 0.3, 1)) infinite; }
+.bq-points--pret .bq-points__point:hover .bq-points__pastille { transform: scale(1.15); }
+.bq-points--pret .bq-points__point--on .bq-points__pastille::before { transform: rotate(45deg); }
+
+.bq-points--pret .bq-points__valeur {
+  /* Fermée, la valeur sort du flux : elle n'élargit pas l'étiquette. */
+  position: absolute;
+  max-height: 0;
+  margin-top: 0;
+  opacity: 0;
+  overflow: hidden;
+  transition:
+    max-height 0.45s var(--ease-sortie, cubic-bezier(0.16, 1, 0.3, 1)),
+    margin-top 0.45s var(--ease-sortie, cubic-bezier(0.16, 1, 0.3, 1)),
+    opacity var(--d-moyen, 280ms) var(--ease-sortie, cubic-bezier(0.16, 1, 0.3, 1));
+}
+.bq-points--pret .bq-points__point--on .bq-points__valeur {
+  position: static;
+  max-height: var(--bq-points-valeur-max, 2.8em);
+  margin-top: 3px;
+  opacity: 1;
+}
+.bq-points--pret .bq-points__credit {
+  position: absolute;
+  right: var(--e-2, 8px);
+  bottom: var(--e-2, 8px);
+  z-index: var(--bq-points-z, 2);
+  margin: 0;
+  padding: 3px 7px;
+  border-radius: var(--r-s, 3px);
+  background: rgb(20 18 15 / 0.6);
+  color: #f6f2ea;
+  font-size: 11px;
+}
+
+@keyframes bq-points-onde {
+  0% { transform: scale(1); opacity: 0.55; }
+  70% { transform: scale(2.27); opacity: 0; }
+  100% { transform: scale(2.27); opacity: 0; }
+}
+
+/* ---- Liste liée (facultative) : index, libellé, flèche ---- */
+.bq-points-liste {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border-top: 1px solid var(--c-trait, #d3cab8);
+}
+.bq-points-liste > li {
+  display: grid;
+  grid-template-columns: 30px 1fr 16px;
+  align-items: baseline;
+  gap: var(--e-2, 8px);
+  padding: var(--e-3, 12px) 0;
+  border-bottom: 1px solid var(--c-trait, #d3cab8);
+  cursor: default;
+  transition: color 0.3s var(--ease-sortie, cubic-bezier(0.16, 1, 0.3, 1));
+}
+.bq-points-liste__index { font: 500 11px / 1 var(--f-mono, ui-monospace, monospace); letter-spacing: 0.08em; color: var(--c-texte-doux, #5c5348); }
+.bq-points-liste__libelle { transition: transform 0.3s var(--ease-sortie, cubic-bezier(0.16, 1, 0.3, 1)); }
+.bq-points-liste__fleche { width: 16px; height: 16px; align-self: center; transition: transform 0.3s var(--ease-sortie, cubic-bezier(0.16, 1, 0.3, 1)); }
+.bq-points-liste > li:hover,
+.bq-points-liste > .bq-points-ligne--on { color: var(--c-accent, #b5532c); }
+.bq-points-liste > li:hover .bq-points-liste__index,
+.bq-points-liste > .bq-points-ligne--on .bq-points-liste__index { color: inherit; }
+.bq-points-liste > li:hover .bq-points-liste__libelle,
+.bq-points-liste > .bq-points-ligne--on .bq-points-liste__libelle { transform: translateX(6px); }
+.bq-points-liste > li:hover .bq-points-liste__fleche,
+.bq-points-liste > .bq-points-ligne--on .bq-points-liste__fleche { transform: translateX(4px); }
+
+@media (prefers-reduced-motion: reduce) {
+  .bq-points--pret .bq-points__point { --bq-points-k: 1 !important; transform: translate3d(var(--bq-points-tx), var(--bq-points-ty), 0); opacity: 1; }
+  .bq-points--pret .bq-points__pastille::after { animation: none; }
+  .bq-points--pret .bq-points__point:hover .bq-points__pastille { transform: none; }
+  .bq-points--pret .bq-points__valeur,
+  .bq-points--pret > img,
+  .bq-points--pret .bq-points__photo,
+  .bq-points__pastille,
+  .bq-points__pastille::before,
+  .bq-points-liste > li,
+  .bq-points-liste__libelle,
+  .bq-points-liste__fleche { transition: none; }
+}

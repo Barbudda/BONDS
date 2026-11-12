@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rangées au scroll</title>
+  <link rel="stylesheet" href="../../socle/demo.css">
+  <link rel="stylesheet" href="./rangees-scroll.css">
+  <script src="./rangees-scroll.js" defer></script>
+  <script src="../../socle/demo.js" defer></script>
+  <style>
+    h2 { font: 400 var(--t-2xl) / var(--lh-serre) var(--f-titre); letter-spacing: var(--ls-titre); margin: 0 0 var(--e-3); max-width: 22ch; }
+    .intro { max-width: 60ch; color: var(--c-texte-doux); margin: 0; }
+    .bloc { padding: var(--e-7) 0 var(--e-8); }
+    .petites { --bq-rangees-largeur: clamp(150px, 20vw, 260px); --bq-rangees-ratio: 1; --bq-rangees-rayon: var(--r-m); }
+    .pilote { display: flex; align-items: center; gap: var(--e-4); margin: 0 0 var(--e-4); font: 400 var(--t-s) var(--f-mono); }
+    .pilote input { flex: 1; max-width: 320px; accent-color: var(--c-accent); }
+  </style>
+</head>
+<body>
+  <section class="demo-section">
+    <h2>L'atelier en images, dans les deux sens</h2>
+    <p class="intro">Faites défiler la page : la première rangée glisse vers la droite, la seconde vers la gauche. Les pistes sont dupliquées, il n'y a jamais de trou. En mouvement réduit, les rangées restent fixes et se parcourent à la main.</p>
+  </section>
+
+  <section class="bloc bq-rangees" data-bq-rangees aria-label="Photos de l'atelier">
+    <div class="bq-rangees__rangee">
+      <ul class="bq-rangees__piste">
+        <li class="bq-rangees__tuile"><img data-demo-photo="paysage" src="../../socle/photos/paysage.svg" width="1800" height="1200" sizes="(min-width: 1273px) 420px, (min-width: 667px) 33vw, 220px" alt="Session du matin sur le pic" loading="lazy" decoding="async"></li>
+        <li class="bq-rangees__tuile"><img data-demo-photo="carre" src="../../socle/photos/carre.svg" width="1400" height="1400" sizes="(min-width: 1273px) 420px, (min-width: 667px) 33vw, 220px" alt="Pain de mousse sur les tréteaux" loading="lazy" decoding="async"></li>
+        <li class="bq-rangees__tuile"><img data-demo-photo="detail" src="../../socle/photos/detail.svg" width="1200" height="1500" sizes="(min-width: 1273px) 420px, (min-width: 667px) 33vw, 220px" alt="Rails poncés à la main" loading="lazy" decoding="async"></li>
+        <li class="bq-rangees__tuile"><img data-demo-photo="portrait" src="../../socle/photos/portrait.svg" width="1200" height="1600" sizes="(min-width: 1273px) 420px, (min-width: 667px) 33vw, 220px" alt="Planche finie contre le mur" loading="lazy" decoding="async"></li>
+        <li class="bq-rangees__tuile"><img data-demo-photo="paysage" src="../../socle/photos/paysage.svg" width="1800" height="1200" sizes="(min-width: 1273px) 420px, (min-width: 667px) 33vw, 220px" alt="La plage à marée basse" loading="lazy" decoding="async"></li>
+        <li class="bq-rangees__tuile"><img data-demo-photo="carre" src="../../socle/photos/carre.svg" width="1400" height="1400" sizes="(min-width: 1273px) 420px, (min-width: 667px) 33vw, 220px" alt="Théière en fonte sur la table" loading="lazy" decoding="async"></li>
+        <li class="bq-rangees__tuile"><img data-demo-photo="detail" src="../../socle/photos/detail.svg" width="1200" height="1500" sizes="(min-width: 1273px) 420px, (min-width: 667px) 33vw, 220px" alt="Gouttes sur un capot traité" loading="lazy" decoding="async"></li>
+        <li class="bq-rangees__tuile"><img data-demo-photo="portrait" src="../../socle/photos/portrait.svg" width="1200" height="1600" sizes="(min-width: 1273px) 420px, (min-width: 667px) 33vw, 220px" alt="Atelier en fin de journée" loading="lazy" decoding="async"></li>
+        <li class="bq-rangees__tuile"><img data-demo-photo="paysage" src="../../socle/photos/paysage.svg" width="1800" height="1200" sizes="(min-width: 1273px) 420px, (min-width: 667px) 33vw, 220px" alt="Dérives alignées sur l'établi" loading="lazy" decoding="async"></li>
+        <li class="bq-rangees__tuile"><img data-demo-photo="carre" src="../../socle/photos/carre.svg" width="1400" height="1400" sizes="(min-width: 1273px) 420px, (min-width: 667px) 33vw, 220px" alt="Vague qui ferme sur la barre" loading="lazy" decoding="async"></li>
+        <li class="bq-rangees__tuile"><img data-demo-photo="detail" src="../../socle/photos/detail.svg" width="1200" height="1500" sizes="(min-width: 1273px) 420px, (min-width: 667px) 33vw, 220px" alt="Bande de résine en train de sécher" loading="lazy" decoding="async"></li>
+      </ul>
+    </div>
+    <div class="bq-rangees__rangee">
+      <ul class="bq-rangees__piste">
+        <li class="bq-rangees__tuile"><img data-demo-photo="carre" src="../../socle/photos/carre.svg" width="1400" height="1400" sizes="(min-width: 1273px) 420px, (min-width: 667px) 33vw, 220px" alt="Pain de mousse sur les tréteaux" loading="lazy" decoding="async"></li>
+        <li class="bq-rangees__tuile"><img data-demo-photo="detail" src="../../socle/photos/detail.svg" width="1200" height="1500" sizes="(min-width: 1273px) 420px, (min-width: 667px) 33vw, 220px" alt="Rails poncés à la main" loading="lazy" decoding="async"></li>
+        <li class="bq-rangees__tuile"><img data-demo-photo="portrait" src="../../socle/photos/portrait.svg" width="1200" height="1600" sizes="(min-width: 1273px) 420px, (min-width: 667px) 33vw, 220px" alt="Planche finie contre le mur" loading="lazy" decoding="async"></li>
+        <li class="bq-rangees__tuile"><img data-demo-photo="paysage" src="../../socle/photos/paysage.svg" width="1800" height="1200" sizes="(min-width: 1273px) 420px, (min-width: 667px) 33vw, 220px" alt="La plage à marée basse" loading="lazy" decoding="async"></li>
+        <li class="bq-rangees__tuile"><img data-demo-photo="carre" src="../../socle/photos/carre.svg" width="1400" height="1400" sizes="(min-width: 1273px) 420px, (min-width: 667px) 33vw, 220px" alt="Théière en fonte sur la table" loading="lazy" decoding="async"></li>
+        <li class="bq-rangees__tuile"><img data-demo-photo="detail" src="../../socle/photos/detail.svg" width="1200" height="1500" sizes="(min-width: 1273px) 420px, (min-width: 667px) 33vw, 220px" alt="Gouttes sur un capot traité" loading="lazy" decoding="async"></li>
+        <li class="bq-rangees__tuile"><img data-demo-photo="portrait" src="../../socle/photos/portrait.svg" width="1200" height="1600" sizes="(min-width: 1273px) 420px, (min-width: 667px) 33vw, 220px" alt="Atelier en fin de journée" loading="lazy" decoding="async"></li>
+        <li class="bq-rangees__tuile"><img data-demo-photo="paysage" src="../../socle/photos/paysage.svg" width="1800" height="1200" sizes="(min-width: 1273px) 420px, (min-width: 667px) 33vw, 220px" alt="Dérives alignées sur l'établi" loading="lazy" decoding="async"></li>
+        <li class="bq-rangees__tuile"><img data-demo-photo="carre" src="../../socle/photos/carre.svg" width="1400" height="1400" sizes="(min-width: 1273px) 420px, (min-width: 667px) 33vw, 220px" alt="Vague qui ferme sur la barre" loading="lazy" decoding="async"></li>
+        <li class="bq-rangees__tuile"><img data-demo-photo="detail" src="../../socle/photos/detail.svg" width="1200" height="1500" sizes="(min-width: 1273px) 420px, (min-width: 667px) 33vw, 220px" alt="Bande de résine en train de sécher" loading="lazy" decoding="async"></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="demo-section">
+    <p class="demo-note">Trois rangées, tuiles carrées plus petites, vitesses différentes (data-bq-rangees-vitesse par rangée).</p>
+  </section>
+  <section class="bloc bq-rangees petites" data-bq-rangees aria-label="Détails de finition">
+    <div class="bq-rangees__rangee" data-bq-rangees-vitesse="0.2">
+      <ul class="bq-rangees__piste">
+        <li class="bq-rangees__tuile"><img data-demo-photo="detail" src="../../socle/photos/detail.svg" width="1200" height="1500" sizes="(min-width: 1273px) 420px, (min-width: 667px) 33vw, 220px" alt="Rails poncés à la main" loading="lazy" decoding="async"></li>
+        <li class="bq-rangees__tuile"><img data-demo-photo="portrait" src="../../socle/photos/portrait.svg" width="1200" height="1600" sizes="(min-width: 1273px) 420px, (min-width: 667px) 33vw, 220px" alt="Planche finie contre le mur" loading="lazy" decoding="async"></li>
+        <li class="bq-rangees__tuile"><img data-demo-photo="paysage" src="../../socle/photos/paysage.svg" width="1800" height="1200" sizes="(min-width: 1273px) 420px, (min-width: 667px) 33vw, 220px" alt="La plage à marée basse" loading="lazy" decoding="async"></li>
+        <li class="bq-rangees__tuile"><img data-demo-photo="carre" src="../../socle/photos/carre.svg" width="1400" height="1400" sizes="(min-width: 1273px) 420px, (min-width: 667px) 33vw, 220px" alt="Théière en fonte sur la table" loading="lazy" decoding="async"></li>
+        <li class="bq-rangees__tuile"><img data-demo-photo="detail" src="../../socle/photos/detail.svg" width="1200" height="1500" sizes="(min-width: 1273px) 420px, (min-width: 667px) 33vw, 220px" alt="Gouttes sur un capot traité" loading="lazy" decoding="async"></li>
+        <li class="bq-rangees__tuile"><img data-demo-photo="portrait" src="../../socle/photos/portrait.svg" width="1200" height="1600" sizes="(min-width: 1273px) 420px, (min-width: 667px) 33vw, 220px" alt="Atelier en fin de journée" loading="lazy" decoding="async"></li>
+        <li class="bq-rangees__tuile"><img data-demo-photo="paysage" src="../../socle/photos/paysage.svg" width="1800" height="1200" sizes="(min-width: 1273px) 420px, (min-width: 667px) 33vw, 220px" alt="Dérives alignées sur l'établi" loading="lazy" decoding="async"></li>
+        <li class="bq-rangees__tuile"><img data-demo-photo="carre" src="../../socle/photos/carre.svg" width="1400" height="1400" sizes="(min-width: 1273px) 420px, (min-width: 667px) 33vw, 220px" alt="Vague qui ferme sur la barre" loading="lazy" decoding="async"></li>
+        <li class="bq-rangees__tuile"><img data-demo-photo="detail" src="../../socle/photos/detail.svg" width="1200" height="1500" sizes="(min-width: 1273px) 420px, (min-width: 667px) 33vw, 220px" alt="Bande de résine en train de sécher" loading="lazy" decoding="async"></li>
+      </ul>
+    </div>
+    <div class="bq-rangees__rangee" data-bq-rangees-sens="gauche" data-bq-rangees-vitesse="0.45">
+      <ul class="bq-rangees__piste">
+        <li class="bq-rangees__tuile"><img data-demo-photo="portrait" src="../../socle/photos/portrait.svg" width="1200" height="1600" sizes="(min-width: 1273px) 420px, (min-width: 667px) 33vw, 220px" alt="Planche finie contre le mur" loading="lazy" decoding="async"></li>
+        <li class="bq-rangees__tuile"><img data-demo-photo="paysage" src="../../socle/photos/paysage.svg" width="1800" height="1200" sizes="(min-width: 1273px) 420px, (min-width: 667px) 33vw, 220px" alt="La plage à marée basse" loading="lazy" decoding="async"></li>
+        <li class="bq-rangees__tuile"><img data-demo-photo="carre" src="../../socle/photos/carre.svg" width="1400" height="1400" sizes="(min-width: 1273px) 420px, (min-width: 667px) 33vw, 220px" alt="Théière en fonte sur la table" loading="lazy" decoding="async"></li>
+        <li class="bq-rangees__tuile"><img data-demo-photo="detail" src="../../socle/photos/detail.svg" width="1200" height="1500" sizes="(min-width: 1273px) 420px, (min-width: 667px) 33vw, 220px" alt="Gouttes sur un capot traité" loading="lazy" decoding="async"></li>
+        <li class="bq-rangees__tuile"><img data-demo-photo="portrait" src="../../socle/photos/portrait.svg" width="1200" height="1600" sizes="(min-width: 1273px) 420px, (min-width: 667px) 33vw, 220px" alt="Atelier en fin de journée" loading="lazy" decoding="async"></li>
+        <li class="bq-rangees__tuile"><img data-demo-photo="paysage" src="../../socle/photos/paysage.svg" width="1800" height="1200" sizes="(min-width: 1273px) 420px, (min-width: 667px) 33vw, 220px" alt="Dérives alignées sur l'établi" loading="lazy" decoding="async"></li>
+        <li class="bq-rangees__tuile"><img data-demo-photo="carre" src="../../socle/photos/carre.svg" width="1400" height="1400" sizes="(min-width: 1273px) 420px, (min-width: 667px) 33vw, 220px" alt="Vague qui ferme sur la barre" loading="lazy" decoding="async"></li>
+        <li class="bq-rangees__tuile"><img data-demo-photo="detail" src="../../socle/photos/detail.svg" width="1200" height="1500" sizes="(min-width: 1273px) 420px, (min-width: 667px) 33vw, 220px" alt="Bande de résine en train de sécher" loading="lazy" decoding="async"></li>
+        <li class="bq-rangees__tuile"><img data-demo-photo="portrait" src="../../socle/photos/portrait.svg" width="1200" height="1600" sizes="(min-width: 1273px) 420px, (min-width: 667px) 33vw, 220px" alt="Session du matin sur le pic" loading="lazy" decoding="async"></li>
+      </ul>
+    </div>
+    <div class="bq-rangees__rangee" data-bq-rangees-sens="droite" data-bq-rangees-vitesse="0.3">
+      <ul class="bq-rangees__piste">
+        <li class="bq-rangees__tuile"><img data-demo-photo="paysage" src="../../socle/photos/paysage.svg" width="1800" height="1200" sizes="(min-width: 1273px) 420px, (min-width: 667px) 33vw, 220px" alt="Session du matin sur le pic" loading="lazy" decoding="async"></li>
+        <li class="bq-rangees__tuile"><img data-demo-photo="carre" src="../../socle/photos/carre.svg" width="1400" height="1400" sizes="(min-width: 1273px) 420px, (min-width: 667px) 33vw, 220px" alt="Pain de mousse sur les tréteaux" loading="lazy" decoding="async"></li>
+        <li class="bq-rangees__tuile"><img data-demo-photo="detail" src="../../socle/photos/detail.svg" width="1200" height="1500" sizes="(min-width: 1273px) 420px, (min-width: 667px) 33vw, 220px" alt="Rails poncés à la main" loading="lazy" decoding="async"></li>
+        <li class="bq-rangees__tuile"><img data-demo-photo="portrait" src="../../socle/photos/portrait.svg" width="1200" height="1600" sizes="(min-width: 1273px) 420px, (min-width: 667px) 33vw, 220px" alt="Planche finie contre le mur" loading="lazy" decoding="async"></li>
+        <li class="bq-rangees__tuile"><img data-demo-photo="paysage" src="../../socle/photos/paysage.svg" width="1800" height="1200" sizes="(min-width: 1273px) 420px, (min-width: 667px) 33vw, 220px" alt="La plage à marée basse" loading="lazy" decoding="async"></li>
+        <li class="bq-rangees__tuile"><img data-demo-photo="carre" src="../../socle/photos/carre.svg" width="1400" height="1400" sizes="(min-width: 1273px) 420px, (min-width: 667px) 33vw, 220px" alt="Théière en fonte sur la table" loading="lazy" decoding="async"></li>
+        <li class="bq-rangees__tuile"><img data-demo-photo="detail" src="../../socle/photos/detail.svg" width="1200" height="1500" sizes="(min-width: 1273px) 420px, (min-width: 667px) 33vw, 220px" alt="Gouttes sur un capot traité" loading="lazy" decoding="async"></li>
+        <li class="bq-rangees__tuile"><img data-demo-photo="portrait" src="../../socle/photos/portrait.svg" width="1200" height="1600" sizes="(min-width: 1273px) 420px, (min-width: 667px) 33vw, 220px" alt="Atelier en fin de journée" loading="lazy" decoding="async"></li>
+        <li class="bq-rangees__tuile"><img data-demo-photo="paysage" src="../../socle/photos/paysage.svg" width="1800" height="1200" sizes="(min-width: 1273px) 420px, (min-width: 667px) 33vw, 220px" alt="Dérives alignées sur l'établi" loading="lazy" decoding="async"></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="demo-section">
+    <p class="demo-note">Pilote externe : data-bq-pilote="externe", la page appelle el.bqPilote.progres(p).</p>
+    <label class="pilote">p = <output id="valeur-p">0</output><input type="range" min="0" max="1" step="0.01" value="0" id="curseur-p" aria-label="Progression des rangées"></label>
+  </section>
+  <section class="bloc bq-rangees" data-bq-rangees data-bq-pilote="externe" id="pilote" aria-label="Rangées pilotées">
+    <div class="bq-rangees__rangee">
+      <ul class="bq-rangees__piste">
+        <li class="bq-rangees__tuile"><img data-demo-photo="carre" src="../../socle/photos/carre.svg" width="1400" height="1400" sizes="(min-width: 1273px) 420px, (min-width: 667px) 33vw, 220px" alt="Pain de mousse sur les tréteaux" loading="lazy" decoding="async"></li>
+        <li class="bq-rangees__tuile"><img data-demo-photo="detail" src="../../socle/photos/detail.svg" width="1200" height="1500" sizes="(min-width: 1273px) 420px, (min-width: 667px) 33vw, 220px" alt="Rails poncés à la main" loading="lazy" decoding="async"></li>
+        <li class="bq-rangees__tuile"><img data-demo-photo="portrait" src="../../socle/photos/portrait.svg" width="1200" height="1600" sizes="(min-width: 1273px) 420px, (min-width: 667px) 33vw, 220px" alt="Planche finie contre le mur" loading="lazy" decoding="async"></li>
+        <li class="bq-rangees__tuile"><img data-demo-photo="paysage" src="../../socle/photos/paysage.svg" width="1800" height="1200" sizes="(min-width: 1273px) 420px, (min-width: 667px) 33vw, 220px" alt="La plage à marée basse" loading="lazy" decoding="async"></li>
+        <li class="bq-rangees__tuile"><img data-demo-photo="carre" src="../../socle/photos/carre.svg" width="1400" height="1400" sizes="(min-width: 1273px) 420px, (min-width: 667px) 33vw, 220px" alt="Théière en fonte sur la table" loading="lazy" decoding="async"></li>
+        <li class="bq-rangees__tuile"><img data-demo-photo="detail" src="../../socle/photos/detail.svg" width="1200" height="1500" sizes="(min-width: 1273px) 420px, (min-width: 667px) 33vw, 220px" alt="Gouttes sur un capot traité" loading="lazy" decoding="async"></li>
+        <li class="bq-rangees__tuile"><img data-demo-photo="portrait" src="../../socle/photos/portrait.svg" width="1200" height="1600" sizes="(min-width: 1273px) 420px, (min-width: 667px) 33vw, 220px" alt="Atelier en fin de journée" loading="lazy" decoding="async"></li>
+        <li class="bq-rangees__tuile"><img data-demo-photo="paysage" src="../../socle/photos/paysage.svg" width="1800" height="1200" sizes="(min-width: 1273px) 420px, (min-width: 667px) 33vw, 220px" alt="Dérives alignées sur l'établi" loading="lazy" decoding="async"></li>
+      </ul>
+    </div>
+    <div class="bq-rangees__rangee">
+      <ul class="bq-rangees__piste">
+        <li class="bq-rangees__tuile"><img data-demo-photo="detail" src="../../socle/photos/detail.svg" width="1200" height="1500" sizes="(min-width: 1273px) 420px, (min-width: 667px) 33vw, 220px" alt="Rails poncés à la main" loading="lazy" decoding="async"></li>
+        <li class="bq-rangees__tuile"><img data-demo-photo="portrait" src="../../socle/photos/portrait.svg" width="1200" height="1600" sizes="(min-width: 1273px) 420px, (min-width: 667px) 33vw, 220px" alt="Planche finie contre le mur" loading="lazy" decoding="async"></li>
+        <li class="bq-rangees__tuile"><img data-demo-photo="paysage" src="../../socle/photos/paysage.svg" width="1800" height="1200" sizes="(min-width: 1273px) 420px, (min-width: 667px) 33vw, 220px" alt="La plage à marée basse" loading="lazy" decoding="async"></li>
+        <li class="bq-rangees__tuile"><img data-demo-photo="carre" src="../../socle/photos/carre.svg" width="1400" height="1400" sizes="(min-width: 1273px) 420px, (min-width: 667px) 33vw, 220px" alt="Théière en fonte sur la table" loading="lazy" decoding="async"></li>
+        <li class="bq-rangees__tuile"><img data-demo-photo="detail" src="../../socle/photos/detail.svg" width="1200" height="1500" sizes="(min-width: 1273px) 420px, (min-width: 667px) 33vw, 220px" alt="Gouttes sur un capot traité" loading="lazy" decoding="async"></li>
+        <li class="bq-rangees__tuile"><img data-demo-photo="portrait" src="../../socle/photos/portrait.svg" width="1200" height="1600" sizes="(min-width: 1273px) 420px, (min-width: 667px) 33vw, 220px" alt="Atelier en fin de journée" loading="lazy" decoding="async"></li>
+        <li class="bq-rangees__tuile"><img data-demo-photo="paysage" src="../../socle/photos/paysage.svg" width="1800" height="1200" sizes="(min-width: 1273px) 420px, (min-width: 667px) 33vw, 220px" alt="Dérives alignées sur l'établi" loading="lazy" decoding="async"></li>
+        <li class="bq-rangees__tuile"><img data-demo-photo="carre" src="../../socle/photos/carre.svg" width="1400" height="1400" sizes="(min-width: 1273px) 420px, (min-width: 667px) 33vw, 220px" alt="Vague qui ferme sur la barre" loading="lazy" decoding="async"></li>
+      </ul>
+    </div>
+  </section>
+  <div class="demo-espace"></div>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      var curseur = document.getElementById("curseur-p"), sortie = document.getElementById("valeur-p"), cible = document.getElementById("pilote");
+      curseur.addEventListener("input", function () {
+        sortie.textContent = curseur.value;
+        if (cible.bqPilote) cible.bqPilote.progres(+curseur.value);
+      });
+    });
+  </script>
+</body>
+</html>

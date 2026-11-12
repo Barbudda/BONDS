@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cadre à repères</title>
+  <link rel="stylesheet" href="../../socle/demo.css">
+  <link rel="stylesheet" href="./cadre-reperes.css">
+  <script src="../../socle/demo.js" defer></script>
+  <style>
+    h2 { font: 400 var(--t-2xl) / var(--lh-serre) var(--f-titre); letter-spacing: var(--ls-titre); margin: 0 0 var(--e-3); max-width: 22ch; }
+    .intro { max-width: 60ch; color: var(--c-texte-doux); margin: 0 0 var(--e-6); }
+    /* Point de cadrage = position du viseur : il reste sur son détail quel que soit le ratio. */
+    .large { --bq-reperes-ratio: 21 / 9; --bq-reperes-rayon: var(--r-m); --bq-reperes-point: 70% 56%; }
+    .duo { display: grid; grid-template-columns: 1fr 1fr; gap: var(--e-5); margin-top: var(--e-5); }
+    .duo .bq-reperes { --bq-reperes-ratio: 4 / 5; --bq-reperes-rayon: var(--r-m); }
+    @media (max-width: 820px) {
+      .large { --bq-reperes-ratio: 4 / 5; }
+      .duo { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <section class="demo-section">
+    <h2>Annoter une photo, sobrement</h2>
+    <p class="intro">Coins de cadre, viseur et coordonnées en mono : de quoi pointer un détail sur une vraie photo. Clair sur photo sombre, sombre sur photo claire. Le viseur est posé au point de cadrage de la photo : il reste sur son détail quand le cadre passe de 21/9 à 4/5. Valeurs d'exemple.</p>
+
+    <figure class="bq-reperes large">
+      <img data-demo-photo="paysage" src="../../socle/photos/paysage.svg" width="1800" height="1200" sizes="100vw" alt="Le spot vu depuis la dune, en fin de journée" decoding="async">
+      <span class="bq-reperes__cadre" aria-hidden="true"></span>
+      <span class="bq-reperes__groupe" style="--bq-reperes-x: 70%; --bq-reperes-y: 56%">
+        <span class="bq-reperes__viseur" aria-hidden="true"></span>
+        <span class="bq-reperes__etiquette bq-reperes__etiquette--gauche">Le pic</span>
+      </span>
+      <p class="bq-reperes__coord"><span>43,6612° N</span><span>1,4423° O</span><span>Marée montante</span></p>
+      <figcaption class="bq-reperes__credit">Photo : nom de l'auteur</figcaption>
+    </figure>
+
+    <div class="duo">
+      <figure class="bq-reperes">
+        <img data-demo-photo="detail" src="../../socle/photos/detail.svg" width="1200" height="1500" sizes="(min-width: 821px) 50vw, 100vw" alt="Gouttes d'eau perlant sur un capot noir traité" loading="lazy" decoding="async">
+        <span class="bq-reperes__cadre" aria-hidden="true"></span>
+        <span class="bq-reperes__cadre bq-reperes__cadre--zone" style="--bq-reperes-x: 18%; --bq-reperes-y: 66%; --bq-reperes-l: 64%; --bq-reperes-h: 14%" aria-hidden="true"></span>
+        <p class="bq-reperes__coord bq-reperes__coord--haut-gauche"><span>Capot</span><span>Céramique, deux couches</span></p>
+      </figure>
+      <figure class="bq-reperes bq-reperes--sombre">
+        <img data-demo-photo="carre" src="../../socle/photos/carre.svg" width="1400" height="1400" sizes="(min-width: 821px) 50vw, 100vw" alt="Théière en fonte sur la table du salon" loading="lazy" decoding="async">
+        <span class="bq-reperes__cadre" aria-hidden="true"></span>
+        <span class="bq-reperes__groupe" style="--bq-reperes-x: 50%; --bq-reperes-y: 52%">
+          <span class="bq-reperes__viseur" aria-hidden="true"></span>
+          <span class="bq-reperes__etiquette">Fonte, 0,8 l</span>
+        </span>
+        <p class="bq-reperes__coord bq-reperes__coord--haut-droite"><span>Lot 14</span><span>Récolte d'avril</span></p>
+      </figure>
+    </div>
+  </section>
+
+  <section class="demo-section">
+    <p class="demo-note">Échec de chargement : la teinte recouvre l'icône cassée, les repères restent lisibles.</p>
+    <figure class="bq-reperes" style="--bq-reperes-ratio: 16 / 9; --bq-photo-teinte: #4a4f4c; max-width: 520px">
+      <img src="./introuvable.jpg" width="1600" height="900" alt="Photo absente">
+      <span class="bq-reperes__cadre" aria-hidden="true"></span>
+      <p class="bq-reperes__coord"><span>Fichier introuvable</span></p>
+    </figure>
+  </section>
+</body>
+</html>

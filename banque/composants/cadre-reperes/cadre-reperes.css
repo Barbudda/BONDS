@@ -1,0 +1,158 @@
+/* Cadre à repères : annotations sobres posées sur une photo. Cadre dont seuls les quatre coins
+   sont visibles (clip-path), viseur en croix, bloc de coordonnées en mono.
+   CSS seul. La classe .bq-reperes peut aussi s'ajouter à un cadre photo existant
+   (<figure class="bq-photo bq-reperes">) : les repères se posent par-dessus. */
+.bq-reperes {
+  --bq-reperes-trait: #f6f2ea;
+  --bq-reperes-texte: #f6f2ea;
+  --bq-reperes-plaque: rgb(20 18 15 / var(--bq-reperes-voile, 0.7));
+  position: relative;
+  display: block;
+  margin: 0;
+  overflow: hidden;
+  isolation: isolate;
+  border-radius: var(--bq-reperes-rayon, 0);
+  background: var(--bq-photo-teinte, var(--c-surface-2, #e2dac9));
+}
+.bq-reperes > img,
+.bq-reperes > picture > img,
+.bq-reperes__photo {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: var(--bq-reperes-ratio, 3 / 2);
+  object-fit: cover;
+  object-position: var(--bq-reperes-point, 50% 50%);
+  background: var(--bq-photo-teinte, var(--c-surface-2, #e2dac9));
+}
+.bq-reperes > picture { display: block; }
+/* Image absente ou en échec : la teinte recouvre l'icône cassée et le texte alternatif
+   (le pseudo-élément ne s'affiche que sur une image qui n'a pas pu se charger). */
+.bq-reperes > img::after,
+.bq-reperes > picture > img::after,
+.bq-reperes__photo::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: var(--bq-photo-teinte, var(--c-surface-2, #e2dac9));
+}
+
+/* Variante sombre : traits et texte foncés, plaque claire, pour une photo claire. Elle s'applique
+   aussi toute seule si la photo a été mesurée claire (data-bq-ton="clair", posé par BQ.photo). */
+.bq-reperes--sombre,
+.bq-reperes[data-bq-ton="clair"]:not(.bq-reperes--clair) {
+  --bq-reperes-trait: #1f1b16;
+  --bq-reperes-texte: #1f1b16;
+  --bq-reperes-plaque: rgb(246 242 234 / var(--bq-reperes-voile, 0.78));
+}
+
+/* ---- Cadre à coins ---- */
+.bq-reperes__cadre {
+  --bq-reperes-c: var(--bq-reperes-coin, 22px);
+  position: absolute;
+  z-index: var(--bq-reperes-z, 2);
+  inset: var(--bq-reperes-retrait, 16px);
+  border: var(--bq-reperes-epaisseur, 1.5px) solid var(--bq-reperes-trait);
+  pointer-events: none;
+  /* On garde les quatre coins (carrés de --bq-reperes-coin de côté) : les milieux des côtés sont découpés. */
+  clip-path: polygon(
+    0 0, var(--bq-reperes-c) 0, var(--bq-reperes-c) var(--bq-reperes-c), calc(100% - var(--bq-reperes-c)) var(--bq-reperes-c), calc(100% - var(--bq-reperes-c)) 0, 100% 0,
+    100% var(--bq-reperes-c), calc(100% - var(--bq-reperes-c)) var(--bq-reperes-c), calc(100% - var(--bq-reperes-c)) calc(100% - var(--bq-reperes-c)), 100% calc(100% - var(--bq-reperes-c)), 100% 100%,
+    calc(100% - var(--bq-reperes-c)) 100%, calc(100% - var(--bq-reperes-c)) calc(100% - var(--bq-reperes-c)), var(--bq-reperes-c) calc(100% - var(--bq-reperes-c)), var(--bq-reperes-c) 100%, 0 100%,
+    0 calc(100% - var(--bq-reperes-c)), var(--bq-reperes-c) calc(100% - var(--bq-reperes-c)), var(--bq-reperes-c) var(--bq-reperes-c), 0 var(--bq-reperes-c)
+  );
+}
+/* Cadre autour d'une zone précise : positions en % du cadre. */
+.bq-reperes__cadre--zone {
+  --bq-reperes-c: var(--bq-reperes-coin, 12px);
+  inset: auto;
+  left: var(--bq-reperes-x, 30%);
+  top: var(--bq-reperes-y, 30%);
+  width: var(--bq-reperes-l, 30%);
+  height: var(--bq-reperes-h, 30%);
+}
+
+/* ---- Viseur en croix ---- */
+.bq-reperes__viseur {
+  position: absolute;
+  z-index: var(--bq-reperes-z, 2);
+  left: var(--bq-reperes-x, 50%);
+  top: var(--bq-reperes-y, 50%);
+  width: var(--bq-reperes-viseur, 30px);
+  height: var(--bq-reperes-viseur, 30px);
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+  background:
+    linear-gradient(to right, var(--bq-reperes-trait) 0 36%, transparent 36% 64%, var(--bq-reperes-trait) 64%) center / 100% var(--bq-reperes-epaisseur, 1.5px) no-repeat,
+    linear-gradient(to bottom, var(--bq-reperes-trait) 0 36%, transparent 36% 64%, var(--bq-reperes-trait) 64%) center / var(--bq-reperes-epaisseur, 1.5px) 100% no-repeat;
+  filter: drop-shadow(0 0 1px rgb(0 0 0 / 0.35));
+}
+.bq-reperes__viseur::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 3px;
+  height: 3px;
+  margin: -1.5px 0 0 -1.5px;
+  border-radius: 50%;
+  background: var(--bq-reperes-trait);
+}
+.bq-reperes--sombre .bq-reperes__viseur,
+.bq-reperes[data-bq-ton="clair"]:not(.bq-reperes--clair) .bq-reperes__viseur { filter: drop-shadow(0 0 1px rgb(255 255 255 / 0.5)); }
+
+/* ---- Coordonnées et étiquettes en mono, sur plaque ---- */
+.bq-reperes__coord,
+.bq-reperes__etiquette {
+  position: absolute;
+  z-index: var(--bq-reperes-z, 2);
+  margin: 0;
+  padding: 6px 8px;
+  border-radius: var(--r-s, 3px);
+  background: var(--bq-reperes-plaque);
+  color: var(--bq-reperes-texte);
+  font: 500 10.5px / 1.45 var(--f-mono, ui-monospace, monospace);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  font-variant-numeric: tabular-nums;
+}
+.bq-reperes__coord { left: calc(var(--bq-reperes-retrait, 16px) + 10px); bottom: calc(var(--bq-reperes-retrait, 16px) + 10px); }
+.bq-reperes__coord span { display: block; }
+.bq-reperes__coord--haut-gauche { bottom: auto; top: calc(var(--bq-reperes-retrait, 16px) + 10px); }
+.bq-reperes__coord--haut-droite { left: auto; bottom: auto; right: calc(var(--bq-reperes-retrait, 16px) + 10px); top: calc(var(--bq-reperes-retrait, 16px) + 10px); text-align: right; }
+.bq-reperes__coord--bas-droite { left: auto; right: calc(var(--bq-reperes-retrait, 16px) + 10px); text-align: right; }
+/* Étiquette accrochée au viseur, juste à droite et en dessous. */
+.bq-reperes__etiquette {
+  left: calc(var(--bq-reperes-x, 50%) + var(--bq-reperes-viseur, 30px) / 2 + 6px);
+  top: calc(var(--bq-reperes-y, 50%) + 6px);
+  white-space: nowrap;
+}
+.bq-reperes__etiquette--gauche {
+  left: auto;
+  right: calc(100% - var(--bq-reperes-x, 50%) + var(--bq-reperes-viseur, 30px) / 2 + 6px);
+}
+.bq-reperes__credit {
+  position: absolute;
+  z-index: var(--bq-reperes-z, 2);
+  right: calc(var(--bq-reperes-retrait, 16px) + 10px);
+  bottom: calc(var(--bq-reperes-retrait, 16px) + 10px);
+  margin: 0;
+  padding: 3px 7px;
+  border-radius: var(--r-s, 3px);
+  background: var(--bq-reperes-plaque);
+  color: var(--bq-reperes-texte);
+  font: 400 11px / 1.4 var(--f-texte, system-ui, sans-serif);
+}
+
+@media (max-width: 520px) {
+  .bq-reperes { --bq-reperes-retrait: 10px; --bq-reperes-coin: 16px; }
+}
+
+/* Groupe : un viseur et son étiquette partagent la même position (--bq-reperes-x / -y). */
+.bq-reperes__groupe {
+  position: absolute;
+  z-index: var(--bq-reperes-z, 2);
+  inset: 0;
+  pointer-events: none;
+}

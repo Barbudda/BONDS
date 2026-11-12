@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Carte indicateur</title>
+  <link rel="stylesheet" href="../../socle/demo.css">
+  <link rel="stylesheet" href="./carte-indicateur.css">
+  <script src="./carte-indicateur.js" defer></script>
+  <script src="../../socle/demo.js" defer></script>
+  <style>
+    h2 { font: 400 var(--t-2xl) / var(--lh-serre) var(--f-titre); letter-spacing: var(--ls-titre); margin: 0 0 var(--e-3); max-width: 22ch; }
+    .intro { max-width: 60ch; color: var(--c-texte-doux); margin: 0 0 var(--e-6); }
+    .rang { display: flex; flex-wrap: wrap; gap: var(--e-5); align-items: start; }
+    .scene { position: relative; margin: 0; aspect-ratio: 5 / 4; overflow: hidden; border-radius: var(--r-l); background: var(--c-surface-2); }
+    .scene > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+    .scene .bq-indicateur { position: absolute; right: var(--e-5); bottom: var(--e-5); width: min(300px, calc(100% - 2 * var(--e-5))); }
+    .scene--gauche .bq-indicateur { right: auto; left: var(--e-5); }
+    .scenes { display: grid; grid-template-columns: 1fr 1fr; gap: var(--e-5); }
+    .pilote { display: flex; align-items: center; gap: var(--e-4); margin: 0 0 var(--e-4); font: 400 var(--t-s) var(--f-mono); }
+    .pilote input { flex: 1; max-width: 320px; accent-color: var(--c-accent); }
+    @media (max-width: 820px) {
+      .scenes { grid-template-columns: 1fr; }
+      .scene { aspect-ratio: 4 / 5; }
+    }
+  </style>
+</head>
+<body>
+  <section class="demo-section">
+    <h2>Un chiffre qui compte, et sa courbe</h2>
+    <p class="intro">Le vrai nombre est écrit dans le HTML : sans JS, la carte l'affiche tel quel. Chiffres d'exemple, à remplacer par ceux du client.</p>
+    <div class="rang">
+      <article class="bq-indicateur" data-bq-indicateur data-bq-indicateur-valeurs="4 7 9 18">
+        <header class="bq-indicateur__tete">
+          <p class="bq-indicateur__titre">Planches livrées</p>
+          <p class="bq-indicateur__note">Atelier, saison en cours</p>
+        </header>
+        <p class="bq-indicateur__chiffre"><span class="bq-indicateur__nombre">38</span><span class="bq-indicateur__unite">planches</span></p>
+        <p class="bq-indicateur__ecart"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8.5 6 4.5l4 4"/></svg>9 de plus que l'an passé</p>
+        <p class="bq-indicateur__pied" aria-hidden="true"><span>T1</span><span>T2</span><span>T3</span><span>T4</span></p>
+      </article>
+
+      <article class="bq-indicateur bq-indicateur--pleine" data-bq-indicateur>
+        <header class="bq-indicateur__tete">
+          <p class="bq-indicateur__titre">Note moyenne</p>
+          <p class="bq-indicateur__note">Avis laissés après un lavage complet</p>
+        </header>
+        <p class="bq-indicateur__chiffre"><span class="bq-indicateur__nombre">4,8</span><span class="bq-indicateur__unite">sur 5</span></p>
+        <p class="bq-indicateur__ecart">Stable depuis six mois</p>
+        <svg class="bq-indicateur__graphe" viewBox="0 0 220 70" aria-hidden="true" focusable="false">
+          <polygon class="bq-indicateur__aire" points="0,44 44,40 88,30 132,33 176,22 220,18 220,70 0,70"/>
+          <polyline class="bq-indicateur__ligne" points="0,44 44,40 88,30 132,33 176,22 220,18"/>
+          <circle class="bq-indicateur__fin" cx="220" cy="18" r="3"/>
+        </svg>
+        <p class="bq-indicateur__pied" aria-hidden="true"><span>Mai</span><span>Juin</span><span>Juil.</span><span>Août</span><span>Sept.</span><span>Oct.</span></p>
+      </article>
+    </div>
+  </section>
+
+  <section class="demo-section">
+    <p class="demo-note">Sur photo : voile sombre (bq-indicateur--photo) ou clair (bq-indicateur--photo-clair), unis et sans flou, calculés pour tenir 4,5:1 quelle que soit la photo.</p>
+    <div class="scenes">
+      <figure class="scene">
+        <img data-demo-photo="paysage" src="../../socle/photos/paysage.svg" width="1800" height="1200" sizes="(min-width: 821px) 50vw, 100vw" alt="La plage centrale au petit matin" loading="lazy" decoding="async">
+        <article class="bq-indicateur bq-indicateur--photo" data-bq-indicateur data-bq-indicateur-valeurs="16,1 16,4 17 16,8 17,5 18,5">
+          <header class="bq-indicateur__tete">
+            <p class="bq-indicateur__titre">Eau à 7 h</p>
+            <p class="bq-indicateur__note">Relevé de la plage centrale</p>
+          </header>
+          <p class="bq-indicateur__chiffre"><span class="bq-indicateur__nombre">18,5</span><span class="bq-indicateur__unite">°C</span></p>
+          <p class="bq-indicateur__ecart">1,2 °C de plus en une semaine</p>
+          <p class="bq-indicateur__pied" aria-hidden="true"><span>Lun</span><span>Mar</span><span>Mer</span><span>Jeu</span><span>Ven</span><span>Sam</span></p>
+        </article>
+      </figure>
+      <figure class="scene scene--gauche">
+        <img data-demo-photo="carre" src="../../socle/photos/carre.svg" width="1400" height="1400" sizes="(min-width: 821px) 50vw, 100vw" alt="Théière en fonte sur la table du salon" loading="lazy" decoding="async">
+        <article class="bq-indicateur bq-indicateur--photo-clair" data-bq-indicateur data-bq-indicateur-valeurs="12 14 13 19 22 24">
+          <header class="bq-indicateur__tete">
+            <p class="bq-indicateur__titre">Thés à la carte</p>
+            <p class="bq-indicateur__note">Récoltes de printemps comprises</p>
+          </header>
+          <p class="bq-indicateur__chiffre"><span class="bq-indicateur__nombre">1 240</span><span class="bq-indicateur__unite">tasses servies</span></p>
+          <p class="bq-indicateur__ecart">Sur le mois d'octobre</p>
+        </article>
+      </figure>
+    </div>
+  </section>
+
+  <section class="demo-section">
+    <p class="demo-note">Pilote externe : data-bq-pilote="externe", la page appelle el.bqPilote.progres(p).</p>
+    <label class="pilote">p = <output id="valeur-p">0</output><input type="range" min="0" max="1" step="0.01" value="0" id="curseur-p" aria-label="Progression de la carte"></label>
+    <article class="bq-indicateur" data-bq-indicateur data-bq-pilote="externe" id="pilote" data-bq-indicateur-points="0,60 30,55 60,58 90,44 120,40 150,30 180,26 220,12">
+      <header class="bq-indicateur__tete">
+        <p class="bq-indicateur__titre">Véhicules traités</p>
+        <p class="bq-indicateur__note">Depuis l'ouverture de la station</p>
+      </header>
+      <p class="bq-indicateur__chiffre"><span class="bq-indicateur__nombre">312</span><span class="bq-indicateur__unite">véhicules</span></p>
+      <p class="bq-indicateur__ecart">Rythme régulier</p>
+      <p class="bq-indicateur__pied" aria-hidden="true"><span>T1</span><span>T2</span><span>T3</span><span>T4</span></p>
+    </article>
+  </section>
+  <div class="demo-espace"></div>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      var curseur = document.getElementById("curseur-p"), sortie = document.getElementById("valeur-p"), cible = document.getElementById("pilote");
+      curseur.addEventListener("input", function () {
+        sortie.textContent = curseur.value;
+        if (cible.bqPilote) cible.bqPilote.progres(+curseur.value);
+      });
+    });
+  </script>
+</body>
+</html>

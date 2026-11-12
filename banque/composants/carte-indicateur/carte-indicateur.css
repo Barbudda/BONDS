@@ -1,0 +1,139 @@
+/* Carte indicateur : titre, note, grand nombre qui compte, étiquette d'écart, petit graphique
+   en ligne qui se dessine, pied de légende. Sans JS : la carte est affichée dans son état final
+   (le vrai nombre est dans le HTML). Le JS pose --bq-indicateur-k (entrée, 0 à 1) et
+   --bq-indicateur-t (tracé, 0 à 1). */
+.bq-indicateur {
+  --bq-indicateur-k: 1;
+  --bq-indicateur-t: 1;
+  position: relative;
+  z-index: var(--bq-indicateur-z, auto);
+  display: grid;
+  gap: var(--e-3, 12px);
+  box-sizing: border-box;
+  width: 100%;
+  max-width: var(--bq-indicateur-largeur, 320px);
+  margin: 0;
+  padding: var(--bq-indicateur-marge, var(--e-5, 24px));
+  border: 1px solid var(--c-trait, #d3cab8);
+  border-radius: var(--bq-indicateur-rayon, var(--r-l, 14px));
+  background: var(--c-surface, #ebe5d8);
+  color: var(--c-texte, #1f1b16);
+  box-shadow: var(--ombre-m, 0 6px 24px -8px rgb(31 27 22 / 0.18));
+  font: 400 var(--t-s, 0.875rem) / 1.4 var(--f-texte, system-ui, sans-serif);
+  opacity: var(--bq-indicateur-k);
+  transform:
+    perspective(900px)
+    translate3d(
+      calc(var(--bq-sx, 0) * -14px),
+      calc((1 - var(--bq-indicateur-k)) * var(--bq-indicateur-montee, 60px) + var(--bq-sy, 0) * -10px),
+      0)
+    rotateY(calc(var(--bq-sx, 0) * 8deg))
+    rotateX(calc(var(--bq-sy, 0) * -8deg));
+  --bq-indicateur-doux: var(--c-texte-doux, #5c5348);
+  --bq-indicateur-trait: var(--c-accent, #b5532c);
+  --bq-indicateur-ecart-fond: var(--c-accent-doux, #efd9cc);
+}
+.bq-indicateur__tete { display: grid; gap: 2px; }
+.bq-indicateur__titre {
+  margin: 0;
+  font: 500 var(--t-xs, 0.75rem) / 1.3 var(--f-mono, ui-monospace, monospace);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+.bq-indicateur__note { margin: 0; color: var(--bq-indicateur-doux); font-size: var(--t-xs, 0.75rem); }
+.bq-indicateur__chiffre {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 0 var(--e-2, 8px);
+  margin: var(--e-2, 8px) 0 0;
+  line-height: 1;
+}
+.bq-indicateur__nombre {
+  font: 400 var(--bq-indicateur-taille, clamp(2.6rem, 2rem + 2.4vw, 3.6rem)) / 1 var(--f-titre, Georgia, serif);
+  letter-spacing: var(--ls-titre, -0.02em);
+  font-variant-numeric: tabular-nums lining-nums;
+}
+.bq-indicateur__unite { color: var(--bq-indicateur-doux); font-size: var(--t-s, 0.875rem); }
+.bq-indicateur__ecart {
+  justify-self: start;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  margin: 0;
+  padding: 3px 8px;
+  border-radius: 999px;
+  background: var(--bq-indicateur-ecart-fond);
+  font: 500 var(--t-xs, 0.75rem) / 1.3 var(--f-texte, system-ui, sans-serif);
+}
+.bq-indicateur__ecart svg { width: 12px; height: 12px; flex: none; }
+.bq-indicateur__graphe {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-top: var(--e-2, 8px);
+  overflow: visible;
+  color: var(--bq-indicateur-trait);
+}
+.bq-indicateur__ligne {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.75;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-dasharray: 1;
+  stroke-dashoffset: calc(1 - var(--bq-indicateur-t));
+}
+.bq-indicateur__aire { fill: currentColor; opacity: calc(var(--bq-indicateur-t) * 0.12); }
+.bq-indicateur__fin { fill: currentColor; opacity: clamp(0, calc((var(--bq-indicateur-t) - 0.96) * 25), 1); }
+.bq-indicateur__pied {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--e-2, 8px);
+  margin: 0;
+  color: var(--bq-indicateur-doux);
+  font: 400 10.5px / 1.2 var(--f-mono, ui-monospace, monospace);
+  letter-spacing: 0.08em;
+}
+.bq-indicateur__sr {
+  position: absolute !important;
+  width: 1px; height: 1px;
+  margin: -1px; padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+.bq-indicateur__vue { display: inline-block; }
+
+/* ---- Variantes ---- */
+/* Pleine : fond d'accent doux, sans bordure, pour une page sans photo. */
+.bq-indicateur--pleine {
+  border-color: transparent;
+  background: var(--c-fond, #f3efe6);
+  box-shadow: var(--ombre-s, 0 1px 2px rgb(31 27 22 / 0.08)), inset 0 0 0 1px var(--c-trait, #d3cab8);
+}
+/* Sur photo, foncée : voile sombre uni (pas de flou). Calculé pour tenir 4,5:1 même sur une
+   photo blanche : fond >= 74 % opaque, texte clair, notes en #d9d1c3. */
+.bq-indicateur--photo {
+  border-color: rgb(246 242 234 / 0.16);
+  background: rgb(20 18 15 / var(--bq-indicateur-voile, 0.74));
+  color: #f6f2ea;
+  box-shadow: 0 10px 30px -12px rgb(0 0 0 / 0.45);
+  --bq-indicateur-doux: #d9d1c3;
+  --bq-indicateur-trait: #f0b48f;
+  --bq-indicateur-ecart-fond: rgb(246 242 234 / 0.14);
+}
+/* Sur photo, claire : voile clair uni, texte sombre. Tient 4,5:1 même sur une photo noire. */
+.bq-indicateur--photo-clair {
+  border-color: rgb(31 27 22 / 0.1);
+  background: rgb(246 242 234 / var(--bq-indicateur-voile, 0.9));
+  color: #1f1b16;
+  --bq-indicateur-doux: #4a4239;
+  --bq-indicateur-trait: #9a4422;
+  --bq-indicateur-ecart-fond: rgb(31 27 22 / 0.07);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bq-indicateur { --bq-indicateur-k: 1 !important; --bq-indicateur-t: 1 !important; transform: none; }
+}

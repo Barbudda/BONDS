@@ -1,0 +1,129 @@
+/* Hero à titre géant : un titre sur une ligne ajusté exactement à la largeur disponible (le JS
+   calcule la taille à partir de la mesure du texte), un détouré (vraie <img> PNG ou WebP
+   transparente) qui passe devant le titre, un bas de hero avec une phrase courte et un bouton.
+   Sans JS : le titre est grand (12vw) et peut passer à la ligne ; tout est visible. */
+.bq-hero-geant {
+  --bq-hero-geant-k-titre: 1;
+  --bq-hero-geant-k-phrase: 1;
+  --bq-hero-geant-k-bouton: 1;
+  --bq-hero-geant-k-detoure: 1;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: var(--e-5, 24px);
+  box-sizing: border-box;
+  min-height: var(--bq-hero-geant-hauteur, 100svh);
+  padding: var(--bq-hero-geant-haut, var(--e-5, 24px)) var(--bq-hero-geant-cote, var(--gouttiere, 24px)) var(--bq-hero-geant-bas, var(--e-6, 40px));
+  overflow: hidden;
+  isolation: isolate;
+  background: var(--bq-hero-geant-fond, var(--c-fond, #f3efe6));
+  color: var(--c-texte, #1f1b16);
+}
+.bq-hero-geant__titre {
+  position: relative;
+  z-index: 1;
+  margin: 0;
+  color: var(--bq-hero-geant-couleur, currentColor);
+  font-family: var(--bq-hero-geant-police, var(--f-titre, Georgia, serif));
+  font-weight: var(--bq-hero-geant-graisse, 400);
+  font-size: 12vw;
+  line-height: var(--bq-hero-geant-interligne, 0.92);
+  letter-spacing: var(--bq-hero-geant-approche, var(--ls-titre, -0.02em));
+  text-align: center;
+  text-wrap: balance;
+  opacity: var(--bq-hero-geant-k-titre);
+  transform: translate3d(0, calc((1 - var(--bq-hero-geant-k-titre)) * 40px), 0);
+}
+.bq-hero-geant__ligne { display: inline; }
+/* Ajusté par le JS : une seule ligne, taille posée en px sur le titre. */
+.bq-hero-geant--ajuste .bq-hero-geant__titre { white-space: nowrap; text-wrap: nowrap; }
+.bq-hero-geant--ajuste .bq-hero-geant__ligne { display: inline-block; }
+
+/* ---- Détouré : devant le titre ---- */
+.bq-hero-geant__detoure {
+  position: absolute;
+  z-index: var(--bq-hero-geant-z, 2);
+  left: 50%;
+  bottom: 0;
+  width: var(--bq-hero-geant-detoure-l, clamp(240px, 38vw, 520px));
+  margin: 0;
+  pointer-events: none;
+  opacity: var(--bq-hero-geant-k-detoure);
+  transform: translate3d(-50%, calc((1 - var(--bq-hero-geant-k-detoure)) * 30px), 0);
+}
+.bq-hero-geant__detoure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: var(--bq-hero-geant-detoure-h, 82svh);
+  object-fit: contain;
+  object-position: 50% 100%;
+  will-change: transform;
+  transition: transform var(--bq-hero-geant-aimant-sortie, 0.6s ease-in-out), opacity var(--d-lent, 520ms) var(--ease-sortie, cubic-bezier(0.16, 1, 0.3, 1));
+}
+.bq-hero-geant--aimante .bq-hero-geant__detoure img {
+  transition: transform var(--bq-hero-geant-aimant-entree, 0.3s ease-out), opacity var(--d-lent, 520ms) var(--ease-sortie, cubic-bezier(0.16, 1, 0.3, 1));
+}
+/* Pendant le chargement et en cas d'échec : rien plutôt qu'une icône cassée (le détouré n'a pas
+   de fond, une teinte n'aurait pas de sens). */
+.bq-hero-geant--pret .bq-hero-geant__detoure:not(.bq-hero-geant__detoure--charge) img { opacity: 0; }
+.bq-hero-geant__detoure--echec img { visibility: hidden; }
+@media (max-width: 639px) {
+  .bq-hero-geant__detoure {
+    top: 50%;
+    bottom: auto;
+    transform: translate3d(-50%, calc(-50% + (1 - var(--bq-hero-geant-k-detoure)) * 30px), 0);
+  }
+  .bq-hero-geant__detoure img { max-height: var(--bq-hero-geant-detoure-h-mobile, 56svh); object-position: 50% 50%; }
+}
+
+/* ---- Bas du hero ---- */
+.bq-hero-geant__bas {
+  position: relative;
+  z-index: calc(var(--bq-hero-geant-z, 2) + 1);
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: var(--e-5, 24px);
+}
+.bq-hero-geant__phrase {
+  max-width: clamp(160px, 22vw, 260px);
+  margin: 0;
+  font: 400 clamp(0.75rem, 1.4vw, 1.5rem) / 1.35 var(--f-texte, system-ui, sans-serif);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  opacity: var(--bq-hero-geant-k-phrase);
+  transform: translate3d(0, calc((1 - var(--bq-hero-geant-k-phrase)) * 20px), 0);
+}
+.bq-hero-geant__bouton {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  gap: var(--e-2, 8px);
+  padding: 14px 22px;
+  border-radius: 999px;
+  background: var(--c-accent, #b5532c);
+  color: var(--c-accent-texte, #fbf7f0);
+  font: 500 var(--t-s, 0.875rem) / 1 var(--f-texte, system-ui, sans-serif);
+  letter-spacing: 0.02em;
+  text-decoration: none;
+  opacity: var(--bq-hero-geant-k-bouton);
+  transform: translate3d(0, calc((1 - var(--bq-hero-geant-k-bouton)) * 20px), 0);
+  transition: background-color var(--d-moyen, 280ms) var(--ease-sortie, cubic-bezier(0.16, 1, 0.3, 1));
+}
+.bq-hero-geant__bouton:hover { background: color-mix(in srgb, var(--c-accent, #b5532c) 86%, #000); }
+.bq-hero-geant__bouton:focus-visible { outline: 2px solid var(--c-focus, #1f5f8b); outline-offset: 3px; }
+
+/* Variante : titre posé en bas, au-dessus de la phrase (utile sans détouré). */
+.bq-hero-geant--titre-bas { justify-content: flex-end; }
+
+@media (prefers-reduced-motion: reduce) {
+  .bq-hero-geant {
+    --bq-hero-geant-k-titre: 1 !important;
+    --bq-hero-geant-k-phrase: 1 !important;
+    --bq-hero-geant-k-bouton: 1 !important;
+    --bq-hero-geant-k-detoure: 1 !important;
+  }
+  .bq-hero-geant__detoure img { transition: none; transform: none !important; }
+}

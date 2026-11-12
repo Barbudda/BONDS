@@ -1,0 +1,63 @@
+{
+  "id": "composants/cadre-reperes",
+  "titre": "Cadre à repères",
+  "categorie": "composants",
+  "resume": "Annotations sobres sur une photo en CSS seul : cadre dont seuls les coins sont visibles (clip-path), viseur en croix, coordonnées en mono sur plaque lisible ; variantes claire et sombre.",
+  "tags": [
+    "photo",
+    "hud",
+    "cadre",
+    "viseur",
+    "coordonnées",
+    "annotation",
+    "css"
+  ],
+  "fichiers": [
+    "cadre-reperes.css"
+  ],
+  "dependances": [],
+  "reglages": [
+    {
+      "nom": "--bq-reperes-ratio",
+      "defaut": "3 / 2",
+      "effet": "ratio réservé de la photo"
+    },
+    {
+      "nom": "--bq-reperes-point",
+      "defaut": "50% 50%",
+      "effet": "point de cadrage"
+    },
+    {
+      "nom": "--bq-reperes-x / -y",
+      "defaut": "50%",
+      "effet": "position du viseur ou d'une zone"
+    },
+    {
+      "nom": "--bq-reperes-coin",
+      "defaut": "22px",
+      "effet": "longueur des coins visibles"
+    },
+    {
+      "nom": "--bq-reperes-retrait",
+      "defaut": "16px",
+      "effet": "distance du cadre aux bords"
+    },
+    {
+      "nom": "--bq-reperes-voile",
+      "defaut": "0.7 / 0.78",
+      "effet": "opacité de la plaque sous le texte"
+    },
+    {
+      "nom": "bq-reperes--sombre",
+      "defaut": "clair",
+      "effet": "traits foncés pour photo claire (auto avec data-bq-ton=\"clair\")"
+    }
+  ],
+  "reduced_motion": "Aucune animation : pièce statique.",
+  "poids": "6,5 ko CSS",
+  "compatibilite": "Navigateurs evergreen (clip-path polygon) ; aucun JS.",
+  "source": "mécanique tirée d'un prompt fourni par Hugo, réécrite pour la banque",
+  "licence": "usage libre dans les projets d'Hugo",
+  "statut": "non-testé",
+  "cree": "2026-11-12"
+}

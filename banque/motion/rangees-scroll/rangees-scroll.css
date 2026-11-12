@@ -1,0 +1,82 @@
+/* Rangées au scroll : des rangées de vraies photos qui glissent en sens opposés quand on fait
+   défiler la page. Sans JS et en mouvement réduit : rangées fixes qu'on fait défiler à la main.
+   Le JS pose .bq-rangees--anime, duplique les pistes (doublons aria-hidden) et déplace chaque
+   rangée par transform. */
+.bq-rangees {
+  display: grid;
+  gap: var(--bq-rangees-ecart, 12px);
+  margin: 0;
+  max-width: 100%;
+}
+.bq-rangees__rangee {
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scroll-snap-type: x proximity;
+  scrollbar-width: thin;
+  scroll-padding-inline: var(--bq-rangees-marge, var(--gouttiere, 16px));
+}
+.bq-rangees__piste {
+  display: flex;
+  gap: var(--bq-rangees-ecart, 12px);
+  width: max-content;
+  margin: 0;
+  padding: 0 var(--bq-rangees-marge, var(--gouttiere, 16px));
+  list-style: none;
+}
+.bq-rangees__tuile {
+  position: relative;
+  flex: none;
+  width: var(--bq-rangees-largeur, clamp(220px, 33vw, 420px));
+  aspect-ratio: var(--bq-rangees-ratio, 420 / 270);
+  margin: 0;
+  overflow: hidden;
+  border-radius: var(--bq-rangees-rayon, 16px);
+  background: var(--bq-photo-teinte, var(--c-surface-2, #e2dac9));
+  scroll-snap-align: start;
+}
+.bq-rangees__tuile img,
+.bq-rangees__tuile video {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: var(--bq-rangees-point, 50% 50%);
+}
+.bq-rangees__tuile a { display: block; height: 100%; color: inherit; }
+.bq-rangees__tuile a:focus-visible { outline: 2px solid var(--c-focus, #1f5f8b); outline-offset: -4px; }
+.bq-rangees__legende {
+  position: absolute;
+  left: 10px;
+  bottom: 10px;
+  margin: 0;
+  padding: 3px 7px;
+  border-radius: var(--r-s, 3px);
+  background: rgb(20 18 15 / 0.62);
+  color: #f6f2ea;
+  font: 400 11px / 1.4 var(--f-texte, system-ui, sans-serif);
+}
+.bq-rangees__rangee:focus-visible { outline: 2px solid var(--c-focus, #1f5f8b); outline-offset: 2px; }
+
+/* ---- Animé ---- */
+.bq-rangees--anime .bq-rangees__rangee {
+  overflow: hidden;
+  scroll-snap-type: none;
+}
+.bq-rangees__defile {
+  display: flex;
+  gap: var(--bq-rangees-ecart, 12px);
+  width: max-content;
+  will-change: transform;
+}
+.bq-rangees--anime .bq-rangees__piste { padding: 0; }
+.bq-rangees--anime .bq-rangees__tuile img,
+.bq-rangees--anime .bq-rangees__tuile video {
+  transition: opacity var(--d-lent, 520ms) var(--ease-sortie, cubic-bezier(0.16, 1, 0.3, 1));
+}
+.bq-rangees--anime .bq-rangees__tuile:not(.bq-rangees__tuile--charge) img { opacity: 0; }
+/* Échec : on garde la teinte, jamais l'icône cassée. */
+.bq-rangees__tuile--echec img { visibility: hidden; }
+
+@media (prefers-reduced-motion: reduce) {
+  .bq-rangees--anime .bq-rangees__tuile img { transition: none; }
+}

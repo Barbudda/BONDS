@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Points chauds</title>
+  <link rel="stylesheet" href="../../socle/demo.css">
+  <link rel="stylesheet" href="./points-chauds.css">
+  <script src="./points-chauds.js" defer></script>
+  <script src="../../socle/demo.js" defer></script>
+  <style>
+    h2 { font: 400 var(--t-2xl) / var(--lh-serre) var(--f-titre); letter-spacing: var(--ls-titre); margin: 0 0 var(--e-3); max-width: 20ch; }
+    .intro { max-width: 60ch; color: var(--c-texte-doux); margin: 0 0 var(--e-6); }
+    .fiche { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: var(--e-7); align-items: center; }
+    .fiche .bq-points { --bq-points-ratio: 4 / 5; --bq-points-rayon: var(--r-m); }
+    .fiche h3 { font: 400 var(--t-xl) / 1.15 var(--f-titre); margin: 0 0 var(--e-4); }
+    .fiche p { color: var(--c-texte-doux); margin: var(--e-4) 0 0; }
+    .spot { --bq-points-ratio: 21 / 9; --bq-points-rayon: var(--r-m); }
+    .pilote { display: flex; align-items: center; gap: var(--e-4); margin: 0 0 var(--e-4); font: 400 var(--t-s) var(--f-mono); }
+    .pilote input { flex: 1; max-width: 320px; accent-color: var(--c-accent); }
+    @media (max-width: 820px) {
+      .fiche { grid-template-columns: 1fr; gap: var(--e-5); }
+      .fiche .bq-points { --bq-points-ratio: 1 / 1; }
+      .spot { --bq-points-ratio: 4 / 5; }
+    }
+  </style>
+</head>
+<body>
+  <section class="demo-section">
+    <h2>Une planche, quatre détails à montrer</h2>
+    <p class="intro">Les points sont posés en pourcentage de la photo. Changez la largeur de la fenêtre : le cadre passe de 4/5 à 1/1 et la photo est recadrée, les points restent sur leur détail. Survol, clic, ou Tab puis flèches.</p>
+
+    <div class="fiche">
+      <figure class="bq-points" data-bq-points data-bq-points-lien="#fiche-planche">
+        <img class="bq-points__photo" data-demo-photo="portrait" src="../../socle/photos/portrait.svg"
+             width="1200" height="1600" data-bq-point="50% 40%"
+             sizes="(min-width: 821px) 55vw, 100vw"
+             alt="Planche de surf debout contre le mur de l'atelier" decoding="async">
+        <button type="button" class="bq-points__point" data-bq-points-xy="50 15">
+          <span class="bq-points__pastille" aria-hidden="true"></span>
+          <span class="bq-points__etiquette">Nez <span class="bq-points__valeur">Rocker de 12 cm, pour passer la mousse</span></span>
+        </button>
+        <button type="button" class="bq-points__point" data-bq-points-xy="50 44">
+          <span class="bq-points__pastille" aria-hidden="true"></span>
+          <span class="bq-points__etiquette">Latte <span class="bq-points__valeur">Peuplier de 3 mm, collé à la main</span></span>
+        </button>
+        <button type="button" class="bq-points__point" data-bq-points-xy="58.6 56">
+          <span class="bq-points__pastille" aria-hidden="true"></span>
+          <span class="bq-points__etiquette">Rails <span class="bq-points__valeur">Mi-pleins, plus tolérants en virage</span></span>
+        </button>
+        <button type="button" class="bq-points__point" data-bq-points-xy="50 74">
+          <span class="bq-points__pastille" aria-hidden="true"></span>
+          <span class="bq-points__etiquette">Dérives <span class="bq-points__valeur">Trois boîtiers, réglage à la vis</span></span>
+        </button>
+        <figcaption class="bq-points__credit">Photo : nom de l'auteur</figcaption>
+      </figure>
+
+      <div>
+        <h3>Ce qu'on règle à l'atelier</h3>
+        <ol class="bq-points-liste" id="fiche-planche">
+          <li><span class="bq-points-liste__index">01</span><span class="bq-points-liste__libelle">Le nez et son rocker</span><svg class="bq-points-liste__fleche" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></li>
+          <li><span class="bq-points-liste__index">02</span><span class="bq-points-liste__libelle">La latte centrale</span><svg class="bq-points-liste__fleche" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></li>
+          <li><span class="bq-points-liste__index">03</span><span class="bq-points-liste__libelle">Le volume des rails</span><svg class="bq-points-liste__fleche" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></li>
+          <li><span class="bq-points-liste__index">04</span><span class="bq-points-liste__libelle">Les boîtiers de dérives</span><svg class="bq-points-liste__fleche" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></li>
+        </ol>
+        <p class="demo-note">Survolez une ligne : le point correspondant s'ouvre. Évènement émis : bq:points:actif <span id="journal">(aucun)</span></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="demo-section">
+    <p class="demo-note">Bandeau 21/9, puis 4/5 sur mobile avec data-bq-point="70% 50%" : un point qui sort du cadre est masqué.</p>
+    <figure class="bq-points spot" data-bq-points>
+      <img class="bq-points__photo" data-demo-photo="paysage" src="../../socle/photos/paysage.svg"
+           width="1800" height="1200" data-bq-point="70% 50%" sizes="100vw"
+           alt="La côte au coucher du soleil, vue depuis la dune" loading="lazy" decoding="async">
+      <button type="button" class="bq-points__point" data-bq-points-xy="70 56">
+        <span class="bq-points__pastille" aria-hidden="true"></span>
+        <span class="bq-points__etiquette">Le pic <span class="bq-points__valeur">Droite et gauche, à marée montante</span></span>
+      </button>
+      <button type="button" class="bq-points__point" data-bq-points-xy="30 66">
+        <span class="bq-points__pastille" aria-hidden="true"></span>
+        <span class="bq-points__etiquette">Le chenal <span class="bq-points__valeur">Pour rejoindre le large sans ramer contre la barre</span></span>
+      </button>
+      <button type="button" class="bq-points__point" data-bq-points-xy="52 88">
+        <span class="bq-points__pastille" aria-hidden="true"></span>
+        <span class="bq-points__etiquette">La plage <span class="bq-points__valeur">Zone de l'école, débutants</span></span>
+      </button>
+    </figure>
+  </section>
+
+  <section class="demo-section">
+    <p class="demo-note">Pilote externe : data-bq-pilote="externe", la page appelle el.bqPilote.progres(p).</p>
+    <label class="pilote">p = <output id="valeur-p">0</output><input type="range" min="0" max="1" step="0.01" value="0" id="curseur-p" aria-label="Progression de l'apparition"></label>
+    <figure class="bq-points spot" data-bq-points data-bq-pilote="externe" id="pilote">
+      <img class="bq-points__photo" data-demo-photo="paysage" src="../../socle/photos/paysage.svg"
+           width="1800" height="1200" sizes="100vw" alt="La côte au coucher du soleil" loading="lazy" decoding="async">
+      <button type="button" class="bq-points__point" data-bq-points-xy="18 62"><span class="bq-points__pastille" aria-hidden="true"></span><span class="bq-points__etiquette">Un <span class="bq-points__valeur">Premier point</span></span></button>
+      <button type="button" class="bq-points__point" data-bq-points-xy="40 70"><span class="bq-points__pastille" aria-hidden="true"></span><span class="bq-points__etiquette">Deux <span class="bq-points__valeur">Deuxième point</span></span></button>
+      <button type="button" class="bq-points__point" data-bq-points-xy="62 58"><span class="bq-points__pastille" aria-hidden="true"></span><span class="bq-points__etiquette">Trois <span class="bq-points__valeur">Troisième point</span></span></button>
+      <button type="button" class="bq-points__point" data-bq-points-xy="84 66"><span class="bq-points__pastille" aria-hidden="true"></span><span class="bq-points__etiquette">Quatre <span class="bq-points__valeur">Quatrième point</span></span></button>
+    </figure>
+  </section>
+  <div class="demo-espace"></div>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      var curseur = document.getElementById("curseur-p"), sortie = document.getElementById("valeur-p"), cible = document.getElementById("pilote");
+      curseur.addEventListener("input", function () {
+        sortie.textContent = curseur.value;
+        if (cible.bqPilote) cible.bqPilote.progres(+curseur.value);
+      });
+      var journal = document.getElementById("journal");
+      document.addEventListener("bq:points:actif", function (e) {
+        journal.textContent = "(index " + e.detail.index + (e.detail.epingle ? ", épinglé" : "") + ")";
+      });
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,65 @@
+{
+  "id": "motion/rangees-scroll",
+  "titre": "Rangées au scroll",
+  "categorie": "motion",
+  "resume": "Rangées de vraies photos qui glissent en sens opposés avec le scroll, pistes dupliquées (aria-hidden) pour ne jamais montrer de trou, vitesse et sens par rangée, pilotable.",
+  "tags": [
+    "scroll",
+    "galerie",
+    "rangées",
+    "photos",
+    "défilement",
+    "marquee",
+    "pilotable"
+  ],
+  "fichiers": [
+    "rangees-scroll.css",
+    "rangees-scroll.js"
+  ],
+  "dependances": [],
+  "api": "BQ.rangees",
+  "reglages": [
+    {
+      "nom": "data-bq-rangees-vitesse",
+      "defaut": "0.3",
+      "effet": "px de glissement par px de défilement (section ou rangée)"
+    },
+    {
+      "nom": "data-bq-rangees-sens",
+      "defaut": "alterné",
+      "effet": "droite ou gauche, par rangée"
+    },
+    {
+      "nom": "data-bq-rangees-decalage",
+      "defaut": "200",
+      "effet": "décalage de départ en px"
+    },
+    {
+      "nom": "--bq-rangees-largeur",
+      "defaut": "clamp(220px, 33vw, 420px)",
+      "effet": "largeur des tuiles"
+    },
+    {
+      "nom": "--bq-rangees-ratio",
+      "defaut": "420 / 270",
+      "effet": "ratio des tuiles"
+    },
+    {
+      "nom": "--bq-rangees-rayon",
+      "defaut": "16px",
+      "effet": "arrondi des tuiles"
+    },
+    {
+      "nom": "data-bq-pilote=\"externe\"",
+      "defaut": "seule",
+      "effet": "pilotée par el.bqPilote.progres(p)"
+    }
+  ],
+  "reduced_motion": "Rien ne bouge : rangées fixes défilables à la main et au clavier, sans doublons.",
+  "poids": "2,6 ko CSS + 9,8 ko JS",
+  "compatibilite": "Navigateurs evergreen ; marche en file:// ; sans JS le contenu reste lisible.",
+  "source": "mécanique tirée d'un prompt fourni par Hugo, réécrite pour la banque",
+  "licence": "usage libre dans les projets d'Hugo",
+  "statut": "non-testé",
+  "cree": "2026-11-12"
+}

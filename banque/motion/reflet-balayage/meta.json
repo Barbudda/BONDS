@@ -1,0 +1,69 @@
+{
+  "id": "motion/reflet-balayage",
+  "titre": "Reflet qui balaie",
+  "categorie": "motion",
+  "resume": "Bande de lumière en soft-light qui traverse un bloc en 1,5 s : au survol, à l'entrée, sur un évènement de la page ou par BQ.reflet.jouer(el) ; position pilotable.",
+  "tags": [
+    "reflet",
+    "lumière",
+    "survol",
+    "soft-light",
+    "évènement",
+    "pilotable"
+  ],
+  "fichiers": [
+    "reflet-balayage.css",
+    "reflet-balayage.js"
+  ],
+  "dependances": [],
+  "api": "BQ.reflet",
+  "reglages": [
+    {
+      "nom": "data-bq-reflet",
+      "defaut": "survol",
+      "effet": "survol, entree ou manuel"
+    },
+    {
+      "nom": "data-bq-reflet-evenement",
+      "defaut": "aucun",
+      "effet": "évènement qui rejoue le reflet"
+    },
+    {
+      "nom": "data-bq-reflet-source",
+      "defaut": "l'élément",
+      "effet": "document, window ou sélecteur où écouter"
+    },
+    {
+      "nom": "data-bq-reflet-intervalle",
+      "defaut": "aucun",
+      "effet": "rejoue toutes les N ms à l'écran"
+    },
+    {
+      "nom": "--bq-reflet-duree",
+      "defaut": "1.5s",
+      "effet": "durée du passage"
+    },
+    {
+      "nom": "--bq-reflet-courbe",
+      "defaut": "cubic-bezier(0.65, 0, 0.35, 1)",
+      "effet": "courbe du passage"
+    },
+    {
+      "nom": "--bq-reflet-largeur",
+      "defaut": "45%",
+      "effet": "largeur de la bande"
+    },
+    {
+      "nom": "--bq-reflet-intensite",
+      "defaut": "1",
+      "effet": "intensité de la lumière"
+    }
+  ],
+  "reduced_motion": "Bande absente, jouer() ne fait rien.",
+  "poids": "1,1 ko CSS + 6,4 ko JS",
+  "compatibilite": "Navigateurs evergreen ; marche en file:// ; sans JS le contenu reste lisible.",
+  "source": "mécanique tirée d'un prompt fourni par Hugo, réécrite pour la banque",
+  "licence": "usage libre dans les projets d'Hugo",
+  "statut": "non-testé",
+  "cree": "2026-11-12"
+}

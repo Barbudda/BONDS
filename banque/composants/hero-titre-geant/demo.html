@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hero à titre géant</title>
+  <link rel="stylesheet" href="../../socle/demo.css">
+  <link rel="stylesheet" href="./hero-titre-geant.css">
+  <script src="./hero-titre-geant.js" defer></script>
+  <script src="../../socle/demo.js" defer></script>
+  <style>
+    .bq-hero-geant { --bq-hero-geant-hauteur: calc(100svh - 45px); }
+    .the { --bq-hero-geant-fond: #22302b; --bq-hero-geant-couleur: #efe6d4; color: #efe6d4; }
+    .the .bq-hero-geant__bouton { background: #efe6d4; color: #22302b; }
+    .the .bq-hero-geant__bouton:hover { background: #ffffff; }
+    .note-hero { position: absolute; z-index: 5; top: var(--e-4); right: var(--gouttiere); margin: 0; font: 400 var(--t-xs) / 1.4 var(--f-mono); color: var(--c-texte-doux); }
+    .the .note-hero { color: #c9c0ad; }
+    @media (max-width: 639px) { .note-hero { display: none; } }
+  </style>
+</head>
+<body>
+  <section class="bq-hero-geant" data-bq-hero-geant>
+    <p class="note-hero" aria-hidden="true">Titre ajusté à la ligne, détouré aimanté</p>
+    <h1 class="bq-hero-geant__titre"><span class="bq-hero-geant__ligne">Atelier Houle</span></h1>
+    <figure class="bq-hero-geant__detoure">
+      <img data-demo-photo="portrait" src="./detoure-demo.svg" width="900" height="1500"
+           sizes="(min-width: 640px) 38vw, 70vw"
+           alt="Planche de surf finie, debout, prête à partir" fetchpriority="high" decoding="async">
+    </figure>
+    <div class="bq-hero-geant__bas">
+      <p class="bq-hero-geant__phrase">Planches façonnées à la main, à deux pas de la plage</p>
+      <a class="bq-hero-geant__bouton" href="#contact">Prendre rendez-vous</a>
+    </div>
+  </section>
+
+  <section class="bq-hero-geant bq-hero-geant--titre-bas the" data-bq-hero-geant>
+    <p class="note-hero" aria-hidden="true">Variante sans détouré, titre en bas</p>
+    <h2 class="bq-hero-geant__titre"><span class="bq-hero-geant__ligne">Le Comptoir des Feuilles</span></h2>
+    <div class="bq-hero-geant__bas">
+      <p class="bq-hero-geant__phrase">Thés de récolte, servis à la théière</p>
+      <a class="bq-hero-geant__bouton" href="#carte">Voir la carte</a>
+    </div>
+  </section>
+
+  <section class="demo-section" id="contact">
+    <p class="demo-note">Le détouré de démo est un dessin SVG transparent. Avec « Mes photos », choisissez un PNG ou un WebP détouré : il passe devant le titre de la même façon. Sur tactile et en mouvement réduit, l'aimant est coupé.</p>
+  </section>
+</body>
+</html>

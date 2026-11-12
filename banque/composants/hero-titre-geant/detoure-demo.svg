@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1500" width="900" height="1500">
+  <!-- Détouré de démonstration (fond transparent) : une planche debout et sa housse.
+       À remplacer par un vrai PNG ou WebP détouré du client (bouton « Mes photos »). -->
+  <g transform="rotate(-7 450 760)">
+    <path d="M450 70 C 585 330 615 760 585 1250 C 545 1365 355 1365 315 1250 C 285 760 315 330 450 70 Z" fill="#f2eadc" stroke="#3a3530" stroke-width="6"/>
+    <path d="M450 92 C 532 330 552 760 532 1240" fill="none" stroke="#ffffff" stroke-width="14" stroke-linecap="round" opacity=".55"/>
+    <path d="M450 95 V 1325" stroke="#7a5a3c" stroke-width="6"/>
+    <path d="M330 1150 C 380 1180 520 1180 570 1150" fill="none" stroke="#b5532c" stroke-width="10" stroke-linecap="round"/>
+    <path d="M335 1190 C 385 1220 515 1220 565 1190" fill="none" stroke="#b5532c" stroke-width="10" stroke-linecap="round"/>
+    <path d="M430 1290 l 20 120 l 20 -120 Z" fill="#3a3530"/>
+  </g>
+  <path d="M600 1180 C 700 1240 760 1330 720 1440" fill="none" stroke="#3a3530" stroke-width="7" stroke-linecap="round"/>
+  <ellipse cx="450" cy="1468" rx="230" ry="20" fill="#3a3530" opacity=".18"/>
+</svg>

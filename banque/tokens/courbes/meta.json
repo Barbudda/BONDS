@@ -1,0 +1,27 @@
+{
+  "id": "tokens/courbes",
+  "titre": "Bibliothèque de courbes",
+  "categorie": "tokens",
+  "resume": "Vingt-deux courbes de temporisation nommées en français, ressorts en linear() compris, et une échelle de durées.",
+  "tags": ["courbes", "easing", "ressort", "linear()", "cubic-bezier", "durées", "mouvement"],
+  "fichiers": ["courbes.css"],
+  "dependances": [],
+  "reglages": [
+    { "nom": "--ease-sortie-douce | -moyenne | -franche", "defaut": "cubic-bezier", "effet": "décélérations, pour ce qui entre" },
+    { "nom": "--ease-expo, --ease-sortie-ronde", "defaut": "cubic-bezier", "effet": "grandes entrées, zooms" },
+    { "nom": "--ease-entree-douce | -franche", "defaut": "cubic-bezier", "effet": "accélérations, pour ce qui sort" },
+    { "nom": "--ease-entree-sortie-douce | -franche | -expo, --ease-interface", "defaut": "cubic-bezier", "effet": "déplacements d'un point à un autre" },
+    { "nom": "--ease-anticipation, --ease-depassement, --ease-anticipation-depassement", "defaut": "cubic-bezier", "effet": "recul et dépassement en un aller-retour" },
+    { "nom": "--ease-ressort-amorti, --ease-rebond-leger, --ease-ressort-vif, --ease-ressort-mou, --ease-elastique, --ease-rebond-sol", "defaut": "linear()", "effet": "ressorts, du plus sage au plus élastique" },
+    { "nom": "--ease-pas-a-pas, --ease-lineaire", "defaut": "steps(8, end), linear", "effet": "image par image, vitesse constante" },
+    { "nom": "--d-instant … --d-ambiance", "defaut": "90 / 160 / 280 / 520 / 900 / 1600 ms", "effet": "échelle de durées" },
+    { "nom": "--d-decalage", "defaut": "70ms", "effet": "écart entre deux éléments en cascade" }
+  ],
+  "reduced_motion": "Le fichier ne déclenche aucune animation. Dans la planche, rien ne joue seul et les pastilles changent de place sans transition ; les graphes restent affichés.",
+  "poids": "4,4 ko CSS",
+  "compatibilite": "cubic-bezier et steps partout ; linear() à partir de Chrome 113, Firefox 112, Safari 17.2.",
+  "source": "original",
+  "licence": "usage libre dans les projets d'Hugo",
+  "statut": "non-testé",
+  "cree": "2026-11-12"
+}

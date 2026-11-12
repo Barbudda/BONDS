@@ -1,0 +1,64 @@
+/* Thème « béton » : brutaliste éditorial. Gris béton, noir de coffrage, un seul accent
+   orange signalisation. Rayons à zéro, filets noirs, ombres à plat, mouvement sec.
+   Polices : Schibsted Grotesk (titres et texte), IBM Plex Mono (légendes, numéros, code).
+   L'orange se pose en aplat avec du texte noir dessus, jamais en couleur de texte sur le gris
+   (2,33:1). */
+@import url("https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400..900&family=IBM+Plex+Mono:wght@400;500&display=swap");
+
+:root {
+  /* Couleurs */
+  --c-fond: #d9d8d3;
+  --c-surface: #cdccc6;
+  --c-surface-2: #bfbeb7;
+  --c-texte: #141413;
+  --c-texte-doux: #4a4a46;
+  --c-trait: #141413;
+  --c-accent: #f25c05;
+  --c-accent-texte: #141413;
+  --c-accent-doux: #e9c3a4;
+  --c-focus: #141413;
+
+  /* Typographie */
+  --f-titre: "Schibsted Grotesk", "Helvetica Neue", sans-serif;
+  --f-texte: "Schibsted Grotesk", "Helvetica Neue", sans-serif;
+  --f-mono: "IBM Plex Mono", ui-monospace, monospace;
+  --t-xs: 0.75rem;
+  --t-s: 0.8125rem;
+  --t-m: 1rem;
+  --t-l: clamp(1.125rem, 1rem + 0.45vw, 1.35rem);
+  --t-xl: clamp(1.5rem, 1.2rem + 1.2vw, 2.2rem);
+  --t-2xl: clamp(2.1rem, 1.4rem + 2.8vw, 3.8rem);
+  --t-3xl: clamp(3rem, 1.6rem + 5.4vw, 6.6rem);
+  --t-hero: clamp(3.6rem, 1.2rem + 10vw, 12rem);
+  --lh-serre: 0.92;
+  --lh-texte: 1.45;
+  --ls-titre: -0.04em;
+
+  /* Espace et forme */
+  --e-1: 4px;
+  --e-2: 8px;
+  --e-3: 12px;
+  --e-4: 16px;
+  --e-5: 24px;
+  --e-6: 40px;
+  --e-7: 64px;
+  --e-8: 96px;
+  --e-9: 160px;
+  --r-s: 0px;
+  --r-m: 0px;
+  --r-l: 0px;
+  --ombre-s: 0 1px 0 rgb(20 20 19 / 0.3);
+  --ombre-m: 0 3px 0 rgb(20 20 19 / 0.9);
+  --largeur-max: 1440px;
+  --gouttiere: clamp(12px, 3vw, 32px);
+
+  /* Mouvement : sec et court. Le ressort dépasse de 0,6 %, autant dire qu'il claque. */
+  --ease-sortie: cubic-bezier(0.2, 0, 0, 1);
+  --ease-entree: cubic-bezier(0.9, 0, 1, 0.4);
+  --ease-entree-sortie: cubic-bezier(0.85, 0, 0.15, 1);
+  --ease-ressort: linear(0, 0.005 1.3%, 0.023 2.8%, 0.054 4.5%, 0.098 6.3%, 0.19 9.5%, 0.51 19.5%, 0.604 22.8%, 0.686 26.2%, 0.753 29.3%, 0.812 32.7%, 0.862 36.2%, 0.902 39.7%, 0.938 43.8%, 0.965 48.3%, 0.984 53.2%, 0.997 58.8%, 1.006 72.3%, 1);
+  --d-rapide: 100ms;
+  --d-moyen: 180ms;
+  --d-lent: 320ms;
+  --d-tres-lent: 560ms;
+}

@@ -1,0 +1,81 @@
+/* Thème « thé vert » : maison de thé. Papier de riz en fond, vert matcha profond pour le texte,
+   un seul accent laque rouge, employé avec parcimonie. Typographie très éditoriale.
+   Polices : Cormorant Garamond (titres, romain et italique), Zen Kaku Gothic New (texte),
+   DM Mono (légendes).
+   Cormorant a un petit œil : l'échelle est plus grande que celle des autres thèmes. */
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Zen+Kaku+Gothic+New:wght@400;500;700&family=DM+Mono:wght@400;500&display=swap");
+
+:root {
+  /* Couleurs */
+  --c-fond: #eff0e4;
+  --c-surface: #e4e6d6;
+  --c-surface-2: #d7dbc8;
+  --c-texte: #1f3324;
+  --c-texte-doux: #4f5e4c;
+  --c-trait: #c9cdb8;
+  --c-accent: #a3271f;
+  --c-accent-texte: #f6efe4;
+  --c-accent-doux: #ecd3c8;
+  --c-focus: #3f6b2f;
+
+  /* Typographie */
+  --f-titre: "Cormorant Garamond", "Iowan Old Style", Georgia, serif;
+  --f-texte: "Zen Kaku Gothic New", "Hiragino Sans", system-ui, sans-serif;
+  --f-mono: "DM Mono", ui-monospace, monospace;
+  --t-xs: 0.75rem;
+  --t-s: 0.875rem;
+  --t-m: 1rem;
+  --t-l: clamp(1.2rem, 1.05rem + 0.5vw, 1.45rem);
+  --t-xl: clamp(1.6rem, 1.3rem + 1.2vw, 2.3rem);
+  --t-2xl: clamp(2.2rem, 1.6rem + 2.4vw, 3.7rem);
+  --t-3xl: clamp(3rem, 2rem + 4.2vw, 5.8rem);
+  --t-hero: clamp(3.8rem, 2rem + 8vw, 10.5rem);
+  --lh-serre: 1.02;
+  --lh-texte: 1.75;
+  --ls-titre: -0.012em;
+
+  /* Espace et forme : beaucoup d'air, angles presque vifs. */
+  --e-1: 4px;
+  --e-2: 8px;
+  --e-3: 12px;
+  --e-4: 18px;
+  --e-5: 28px;
+  --e-6: 48px;
+  --e-7: 80px;
+  --e-8: 128px;
+  --e-9: 192px;
+  --r-s: 1px;
+  --r-m: 2px;
+  --r-l: 4px;
+  --ombre-s: 0 1px 1px rgb(31 51 36 / 0.07);
+  --ombre-m: 0 10px 30px -14px rgb(31 51 36 / 0.2);
+  --largeur-max: 1160px;
+  --gouttiere: clamp(20px, 5vw, 72px);
+
+  /* Mouvement : lent, sans à-coup. Le ressort dépasse de 1,5 %, à peine un souffle. */
+  --ease-sortie: cubic-bezier(0.33, 1, 0.68, 1);
+  --ease-entree: cubic-bezier(0.4, 0, 0.7, 0.2);
+  --ease-entree-sortie: cubic-bezier(0.45, 0, 0.25, 1);
+  --ease-ressort: linear(0, 0.026 3%, 0.103 6.5%, 0.198 9.7%, 0.529 19.7%, 0.626 23%, 0.711 26.3%, 0.837 32.7%, 0.926 39.5%, 0.984 47.7%, 1.011 57.5%, 1.015 68.5%, 1);
+  --d-rapide: 220ms;
+  --d-moyen: 380ms;
+  --d-lent: 720ms;
+  --d-tres-lent: 1300ms;
+}
+
+/* Variante sombre : le salon le soir, vert matcha profond en fond. La laque s'éclaircit et
+   porte un texte sombre. À poser sur <html> ou sur une section. */
+[data-theme="sombre"] {
+  --c-fond: #1c2a1f;
+  --c-surface: #24352a;
+  --c-surface-2: #2d4133;
+  --c-texte: #e9e8d8;
+  --c-texte-doux: #a5b09b;
+  --c-trait: #3a4f3f;
+  --c-accent: #d9604f;
+  --c-accent-texte: #1a0e0c;
+  --c-accent-doux: #4a2a24;
+  --c-focus: #b9d38f;
+  --ombre-s: 0 1px 1px rgb(9 16 11 / 0.4);
+  --ombre-m: 0 10px 30px -14px rgb(9 16 11 / 0.65);
+}

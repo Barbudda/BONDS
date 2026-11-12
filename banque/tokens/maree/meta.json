@@ -1,0 +1,74 @@
+{
+  "id": "tokens/maree",
+  "titre": "Marée",
+  "categorie": "tokens",
+  "resume": "Atlantique et surf : écume, bleu-encre, sable, accent jaune ciré. Clair, avec variante sombre.",
+  "tags": [
+    "thème",
+    "clair",
+    "océan",
+    "surf",
+    "grotesque",
+    "variante-sombre"
+  ],
+  "fichiers": [
+    "tokens.css",
+    "tokens.json"
+  ],
+  "dependances": [
+    "Google Fonts : Bricolage Grotesque, Figtree, DM Mono"
+  ],
+  "polices": [
+    "Bricolage Grotesque",
+    "Figtree",
+    "DM Mono"
+  ],
+  "reglages": [
+    {
+      "nom": "--c-accent",
+      "defaut": "#e0a112",
+      "effet": "l'unique accent ; à changer avec --c-accent-texte et --c-accent-doux"
+    },
+    {
+      "nom": "--c-fond",
+      "defaut": "#edf1ed",
+      "effet": "fond de page"
+    },
+    {
+      "nom": "--f-titre",
+      "defaut": "Bricolage Grotesque",
+      "effet": "police des titres"
+    },
+    {
+      "nom": "--f-texte",
+      "defaut": "Figtree",
+      "effet": "police du texte"
+    },
+    {
+      "nom": "--r-m",
+      "defaut": "10px",
+      "effet": "rayon des boutons et des champs"
+    },
+    {
+      "nom": "--d-moyen",
+      "defaut": "320ms",
+      "effet": "durée de référence des transitions d'interface"
+    },
+    {
+      "nom": "data-theme=\"sombre\"",
+      "defaut": "absent",
+      "effet": "variante sombre, sur <html> ou sur une section"
+    }
+  ],
+  "contrastes": {
+    "texte-doux sur fond": "6,37:1",
+    "accent-texte sur accent": "7,17:1"
+  },
+  "reduced_motion": "Le thème ne déclenche aucune animation. Dans la planche, les pastilles changent de place sans transition.",
+  "poids": "2,7 ko CSS + 2,5 ko JSON",
+  "compatibilite": "Navigateurs evergreen ; --ease-ressort utilise linear() (Chrome 113, Firefox 112, Safari 17.2).",
+  "source": "original",
+  "licence": "usage libre dans les projets d'Hugo",
+  "statut": "non-testé",
+  "cree": "2026-11-12"
+}

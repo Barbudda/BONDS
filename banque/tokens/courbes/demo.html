@@ -1,0 +1,365 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bibliothèque de courbes</title>
+  <link rel="stylesheet" href="../../socle/demo.css">
+  <link rel="stylesheet" href="./courbes.css">
+  <script src="../../socle/demo.js" defer></script>
+  <style>
+    [hidden] { display: none !important; }
+    .cb { max-width: var(--largeur-max); margin: 0 auto; padding: 0 var(--gouttiere) var(--e-8); overflow-x: clip; }
+    .cb-entete { padding: var(--e-8) 0 var(--e-6); }
+    .cb-entete h1 { margin: 0; max-width: 14ch; font: 400 var(--t-3xl) / var(--lh-serre) var(--f-titre); letter-spacing: var(--ls-titre); }
+    .cb-entete p { max-width: 60ch; margin: var(--e-5) 0 0; font-size: var(--t-l); color: var(--c-texte-doux); }
+
+    .cb-reglages { position: sticky; top: var(--cb-haut, 0px); z-index: 5; display: flex; flex-wrap: wrap; align-items: center; gap: var(--e-3) var(--e-5); padding: var(--e-3) 0; background: var(--c-fond); border-top: 1px solid var(--c-trait); border-bottom: 1px solid var(--c-trait); font: 400 var(--t-s) / 1.3 var(--f-texte); }
+    .cb-reglages select, .cb-bouton { font: 500 var(--t-s) / 1.2 var(--f-texte); color: var(--c-texte); background: var(--c-surface); border: 1px solid var(--c-trait); border-radius: var(--r-m); padding: var(--e-2) var(--e-3); cursor: pointer; }
+    .cb-bouton:hover, .cb-reglages select:hover { background: var(--c-surface-2); }
+    .cb-bouton--plein { background: var(--c-accent); border-color: var(--c-accent); color: var(--c-accent-texte); }
+    .cb-bouton--plein:hover { background: color-mix(in srgb, var(--c-accent) 86%, var(--c-texte)); }
+    .cb-note { display: none; margin: 0; color: var(--c-texte-doux); }
+    .cb-annonce { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+    .cb-famille { padding-top: var(--e-7); }
+    .cb-famille > h2 { margin: 0 0 var(--e-2); font: 400 var(--t-xl) / 1.15 var(--f-titre); letter-spacing: var(--ls-titre); }
+    .cb-famille > p { margin: 0 0 var(--e-5); max-width: 64ch; color: var(--c-texte-doux); }
+
+    .cb-courbe { display: grid; grid-template-columns: 132px minmax(0, 1fr); gap: var(--e-2) var(--e-5); padding: var(--e-5) 0; border-top: 1px solid var(--c-trait); }
+    .cb-graphe { grid-row: span 3; width: 132px; height: 132px; background: var(--c-surface); border: 1px solid var(--c-trait); border-radius: var(--r-m); overflow: visible; }
+    .cb-graphe .cb-repere { stroke: var(--c-trait); stroke-width: 1; vector-effect: non-scaling-stroke; }
+    .cb-graphe .cb-trace { fill: none; stroke: var(--c-accent); stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; vector-effect: non-scaling-stroke; }
+    .cb-courbe h3 { margin: 0; font: 500 var(--t-s) / 1.4 var(--f-mono); overflow-wrap: anywhere; }
+    .cb-courbe__usage { margin: 2px 0 0; font-size: var(--t-s); color: var(--c-texte-doux); max-width: 62ch; }
+    .cb-rail { margin: var(--e-3) 38% var(--e-2) 9%; padding-bottom: 5px; border-bottom: 1px solid var(--c-trait); border-right: 1px solid var(--c-texte-doux); }
+    .cb-chariot { transition-property: transform; }
+    .cb-pastille { display: block; width: 20px; height: 20px; border-radius: 50%; background: var(--c-accent); }
+    .cb-courbe.est-parti .cb-chariot { transform: translateX(calc(100% - 20px)); }
+    .cb-actions { display: flex; flex-wrap: wrap; align-items: center; gap: var(--e-2); }
+    .cb-actions .cb-bouton { font-size: var(--t-xs); padding: 6px var(--e-3); }
+    .cb-valeur { flex: 1 1 200px; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font: 400 var(--t-xs) / 1.4 var(--f-mono); color: var(--c-texte-doux); }
+    @media (max-width: 600px) {
+      .cb-courbe { grid-template-columns: minmax(0, 1fr); }
+      .cb-graphe { grid-row: auto; }
+    }
+
+    .cb-durees { display: grid; gap: var(--e-2); }
+    .cb-duree { display: grid; grid-template-columns: 150px 70px minmax(0, 1fr) minmax(0, 2fr); gap: var(--e-4); align-items: center; font: 400 var(--t-xs) / 1.4 var(--f-mono); }
+    .cb-duree span:nth-child(4) { font-family: var(--f-texte); font-size: var(--t-s); color: var(--c-texte-doux); }
+    .cb-duree__rail { display: block; height: 6px; background: var(--c-surface-2); }
+    .cb-duree__jauge { display: block; height: 100%; background: var(--c-texte); transform: scaleX(0); transform-origin: left; transition: transform linear; }
+    .cb-durees.est-parti .cb-duree__jauge { transform: scaleX(1); }
+    @media (max-width: 600px) { .cb-duree { grid-template-columns: 120px 60px minmax(0, 1fr); } .cb-duree span:nth-child(4) { grid-column: 1 / -1; } }
+
+    @media (prefers-reduced-motion: reduce) {
+      .cb-chariot, .cb-duree__jauge { transition-duration: 0s !important; }
+      .cb-note { display: block; }
+    }
+  </style>
+</head>
+<body>
+  <main class="cb">
+    <header class="cb-entete">
+      <h1>Bibliothèque de courbes</h1>
+      <p>Vingt-deux courbes nommées, à copier dans une transition ou une animation. Le graphe montre la progression en fonction du temps, la pastille montre ce que ça donne sur un déplacement.</p>
+    </header>
+
+    <div class="cb-reglages">
+      <label>Durée
+        <select data-duree aria-label="Durée des pastilles">
+          <option value="">conseillée pour chaque courbe</option>
+          <option value="200">200 ms</option>
+          <option value="400">400 ms</option>
+          <option value="800">800 ms</option>
+          <option value="1600">1600 ms</option>
+        </select>
+      </label>
+      <button type="button" class="cb-bouton cb-bouton--plein" data-tout>Jouer toutes les courbes</button>
+      <p class="cb-note">Animations réduites par votre système : les pastilles changent de place sans transition, les graphes restent exacts.</p>
+      <span class="cb-annonce" aria-live="polite" data-annonce></span>
+    </div>
+
+    <noscript><p>Cette planche dessine les courbes avec JavaScript. Sans lui, ouvrez courbes.css : chaque courbe y est commentée.</p></noscript>
+
+    <div data-familles></div>
+
+    <section class="cb-famille" aria-labelledby="t-durees">
+      <h2 id="t-durees">Durées</h2>
+      <p>La durée se choisit selon la distance parcourue et la taille de l'élément : un survol est court, un panneau plein écran prend son temps.</p>
+      <div class="cb-durees" data-durees>
+        <div class="cb-duree"><span>--d-instant</span><span data-valeur="--d-instant"></span><span class="cb-duree__rail"><span class="cb-duree__jauge" style="transition-duration: var(--d-instant)"></span></span><span>Retour d'appui, changement d'état d'une case</span></div>
+        <div class="cb-duree"><span>--d-rapide</span><span data-valeur="--d-rapide"></span><span class="cb-duree__rail"><span class="cb-duree__jauge" style="transition-duration: var(--d-rapide)"></span></span><span>Survol, focus, infobulle</span></div>
+        <div class="cb-duree"><span>--d-moyen</span><span data-valeur="--d-moyen"></span><span class="cb-duree__rail"><span class="cb-duree__jauge" style="transition-duration: var(--d-moyen)"></span></span><span>Menu, onglet, accordéon</span></div>
+        <div class="cb-duree"><span>--d-lent</span><span data-valeur="--d-lent"></span><span class="cb-duree__rail"><span class="cb-duree__jauge" style="transition-duration: var(--d-lent)"></span></span><span>Panneau latéral, fenêtre modale, entrée d'un bloc</span></div>
+        <div class="cb-duree"><span>--d-tres-lent</span><span data-valeur="--d-tres-lent"></span><span class="cb-duree__rail"><span class="cb-duree__jauge" style="transition-duration: var(--d-tres-lent)"></span></span><span>Entrée de section au scroll, transition de page</span></div>
+        <div class="cb-duree"><span>--d-ambiance</span><span data-valeur="--d-ambiance"></span><span class="cb-duree__rail"><span class="cb-duree__jauge" style="transition-duration: var(--d-ambiance)"></span></span><span>Fond, décor, boucle lente qui ne porte aucune information</span></div>
+        <div class="cb-duree"><span>--d-decalage</span><span data-valeur="--d-decalage"></span><span></span><span>Écart entre deux éléments d'une liste qui entrent en cascade</span></div>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    (function () {
+      // nom, usage, durée conseillée en ms
+      var FAMILLES = [
+        ["Sorties", "Départ vif, arrivée en douceur. Le choix par défaut pour tout ce qui apparaît : l'œil voit la réponse tout de suite.", [
+          ["sortie-douce", "Survol, infobulle, petit changement de couleur ou d'opacité.", 240],
+          ["sortie-moyenne", "Menu déroulant, accordéon, carte qui se déplie.", 320],
+          ["sortie-franche", "Entrée d'un bloc au scroll, panneau latéral, fenêtre modale.", 600],
+          ["expo", "Grand déplacement ou titre d'accueil : presque tout le trajet au début, puis un long atterrissage.", 900],
+          ["sortie-ronde", "Zoom d'image, agrandissement : arrivée plus arrondie que les précédentes.", 500]
+        ]],
+        ["Entrées", "Départ lent, fin rapide. Pour ce qui s'en va : l'élément accélère en quittant l'écran, sans traîner.", [
+          ["entree-douce", "Fermeture d'une infobulle, fondu de sortie.", 200],
+          ["entree-franche", "Panneau ou fenêtre modale qui se ferme, élément jeté hors champ.", 320]
+        ]],
+        ["Entrée puis sortie", "Pour un élément qui reste visible du début à la fin et va d'un point à un autre.", [
+          ["entree-sortie-douce", "Boucle d'ambiance, va-et-vient lent, respiration d'un décor.", 1200],
+          ["entree-sortie-franche", "Curseur d'onglet, interrupteur, réorganisation d'une grille.", 400],
+          ["entree-sortie-expo", "Transition de page, rideau, changement de diapositive plein écran.", 900],
+          ["interface", "Courbe passe-partout d'une interface : départ immédiat, arrivée longue. À prendre quand on hésite.", 280]
+        ]],
+        ["Recul et dépassement", "Un seul aller-retour, en cubic-bezier, donc compatibles avec tous les navigateurs. À animer sur transform, jamais sur une largeur ou une opacité.", [
+          ["anticipation", "L'élément recule avant de partir : bouton qui s'efface, carte renvoyée dans la pile.", 400],
+          ["depassement", "L'élément dépasse sa cible puis revient : pastille de notification, case cochée, puce qui apparaît.", 400],
+          ["anticipation-depassement", "Les deux à la fois : interrupteur expressif, élément ludique. Une fois par page au plus.", 600]
+        ]],
+        ["Ressorts", "Fonctions linear() calculées sur un oscillateur amorti. Pour les mouvements qui répondent à un geste : glisser, relâcher, appuyer.", [
+          ["ressort-amorti", "Ressort sans dépassement : tiroir, feuille qui remonte du bas, fin de glisser-déposer.", 500],
+          ["rebond-leger", "Dépasse de 7 % : ouverture d'un menu contextuel, bouton qui revient après appui.", 550],
+          ["ressort-vif", "Dépasse de 20 % : badge qui arrive, vignette qu'on relâche.", 700],
+          ["ressort-mou", "Dépasse de 37 %, deux oscillations : élément suspendu, illustration qui se balance.", 1000],
+          ["elastique", "Dépasse de 62 % et oscille longtemps : effet volontairement exagéré, à réserver à un détail.", 1500],
+          ["rebond-sol", "Chute puis rebonds, sans jamais dépasser la cible : objet qui tombe en place.", 900]
+        ]],
+        ["Hors famille", "Deux fonctions qui ne sont pas des courbes au sens propre, mais qu'il faut avoir sous la main.", [
+          ["pas-a-pas", "Huit sauts nets : animation image par image, compteur, curseur de machine à écrire.", 800],
+          ["lineaire", "Vitesse constante : rotation continue, défilement en boucle, barre de progression.", 800]
+        ]]
+      ];
+
+      var NS = "http://www.w3.org/2000/svg";
+      var racine = document.documentElement;
+      var style = getComputedStyle(racine);
+      var reduit = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      var selectDuree = document.querySelector("[data-duree]");
+      var annonce = document.querySelector("[data-annonce]");
+
+      // Points (temps, progression) d'une fonction de temporisation CSS.
+      function points(valeur) {
+        var m, p = [], i;
+        if ((m = valeur.match(/^cubic-bezier\(([^)]+)\)/))) {
+          var n = m[1].split(",").map(Number);
+          for (i = 0; i <= 80; i++) {
+            var t = i / 80, u = 1 - t;
+            p.push([3 * u * u * t * n[0] + 3 * u * t * t * n[2] + t * t * t,
+                    3 * u * u * t * n[1] + 3 * u * t * t * n[3] + t * t * t]);
+          }
+          return p;
+        }
+        if ((m = valeur.match(/^linear\(([^)]+)\)/))) {
+          var arrets = m[1].split(",").map(function (a) {
+            var morceaux = a.trim().split(/\s+/);
+            return [morceaux[1] ? parseFloat(morceaux[1]) / 100 : null, parseFloat(morceaux[0])];
+          });
+          arrets[0][0] = arrets[0][0] === null ? 0 : arrets[0][0];
+          var fin = arrets[arrets.length - 1];
+          fin[0] = fin[0] === null ? 1 : fin[0];
+          // Les arrêts sans position se répartissent entre leurs voisins, comme le fait le navigateur.
+          for (i = 1; i < arrets.length - 1; i++) {
+            if (arrets[i][0] !== null) continue;
+            var j = i;
+            while (arrets[j][0] === null) j++;
+            for (var k = i; k < j; k++) arrets[k][0] = arrets[i - 1][0] + (arrets[j][0] - arrets[i - 1][0]) * (k - i + 1) / (j - i + 1);
+          }
+          return arrets;
+        }
+        if ((m = valeur.match(/^steps\((\d+)/))) {
+          var pas = +m[1];
+          for (i = 0; i < pas; i++) { p.push([i / pas, i / pas]); p.push([(i + 1) / pas, i / pas]); }
+          p.push([1, 1]);
+          return p;
+        }
+        return [[0, 0], [1, 1]];
+      }
+
+      // Graphe : le temps de gauche à droite, la progression de bas en haut.
+      // L'axe vertical va de -0,35 à 1,7 pour montrer reculs et dépassements.
+      var BAS = -0.35, HAUT = 1.7;
+      function y(v) { return (HAUT - v) / (HAUT - BAS) * 100; }
+      function graphe(valeur, nom) {
+        var svg = document.createElementNS(NS, "svg");
+        svg.setAttribute("viewBox", "-6 -4 112 108");
+        svg.setAttribute("class", "cb-graphe");
+        svg.setAttribute("role", "img");
+        svg.setAttribute("aria-label", "Graphe de la courbe " + nom);
+        [0, 1].forEach(function (v) {
+          var l = document.createElementNS(NS, "line");
+          l.setAttribute("x1", 0); l.setAttribute("x2", 100);
+          l.setAttribute("y1", y(v)); l.setAttribute("y2", y(v));
+          l.setAttribute("class", "cb-repere");
+          svg.appendChild(l);
+        });
+        var trace = document.createElementNS(NS, "polyline");
+        trace.setAttribute("class", "cb-trace");
+        trace.setAttribute("points", points(valeur).map(function (pt) {
+          return (pt[0] * 100).toFixed(2) + "," + y(pt[1]).toFixed(2);
+        }).join(" "));
+        svg.appendChild(trace);
+        return svg;
+      }
+
+      function copier(texte, bouton) {
+        function fait() {
+          var avant = bouton.textContent;
+          bouton.textContent = "Copié";
+          annonce.textContent = texte + " copié dans le presse-papiers";
+          setTimeout(function () { bouton.textContent = avant; }, 1300);
+        }
+        function secours() {
+          var zone = document.createElement("textarea");
+          zone.value = texte;
+          zone.setAttribute("readonly", "");
+          zone.style.cssText = "position:fixed;top:0;left:0;opacity:0";
+          document.body.appendChild(zone);
+          zone.select();
+          try { document.execCommand("copy"); fait(); } catch (e) { annonce.textContent = "Copie impossible : sélectionnez la valeur à la main"; }
+          zone.remove();
+        }
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(texte).then(fait, secours);
+        else secours();
+      }
+
+      function bouton(texte, classe) {
+        var b = document.createElement("button");
+        b.type = "button";
+        b.className = "cb-bouton" + (classe ? " " + classe : "");
+        b.textContent = texte;
+        return b;
+      }
+
+      var cartes = [];
+      function jouer(carte) {
+        if (carte.enCours) return;
+        carte.enCours = true;
+        var d = +selectDuree.value || carte.duree;
+        carte.chariot.style.transitionDuration = d + "ms";
+        carte.el.classList.add("est-parti");
+        setTimeout(function () {
+          carte.el.classList.remove("est-parti");
+          setTimeout(function () { carte.enCours = false; }, (reduit ? 0 : d) + 60);
+        }, (reduit ? 0 : d) + 500);
+      }
+
+      var hote = document.querySelector("[data-familles]");
+      FAMILLES.forEach(function (f, n) {
+        var section = document.createElement("section");
+        section.className = "cb-famille";
+        section.setAttribute("aria-labelledby", "t-famille-" + n);
+        var h2 = document.createElement("h2");
+        h2.id = "t-famille-" + n;
+        h2.textContent = f[0];
+        var intro = document.createElement("p");
+        intro.textContent = f[1];
+        section.appendChild(h2);
+        section.appendChild(intro);
+
+        f[2].forEach(function (c) {
+          var variable = "--ease-" + c[0];
+          var valeur = style.getPropertyValue(variable).trim();
+          var el = document.createElement("article");
+          el.className = "cb-courbe";
+          el.appendChild(graphe(valeur, c[0]));
+
+          var tete = document.createElement("div");
+          var h3 = document.createElement("h3");
+          h3.textContent = variable;
+          var usage = document.createElement("p");
+          usage.className = "cb-courbe__usage";
+          usage.textContent = c[1] + " Durée conseillée : " + c[2] + " ms.";
+          tete.appendChild(h3);
+          tete.appendChild(usage);
+          el.appendChild(tete);
+
+          var rail = document.createElement("div");
+          rail.className = "cb-rail";
+          var chariot = document.createElement("div");
+          chariot.className = "cb-chariot";
+          chariot.style.transitionTimingFunction = "var(" + variable + ")";
+          var pastille = document.createElement("span");
+          pastille.className = "cb-pastille";
+          chariot.appendChild(pastille);
+          rail.appendChild(chariot);
+          el.appendChild(rail);
+
+          var actions = document.createElement("div");
+          actions.className = "cb-actions";
+          var carte = { el: el, chariot: chariot, duree: c[2], enCours: false };
+          var bJouer = bouton("Jouer");
+          bJouer.setAttribute("aria-label", "Jouer " + c[0]);
+          bJouer.addEventListener("click", function () { jouer(carte); });
+          var bVar = bouton("Copier var()");
+          bVar.setAttribute("aria-label", "Copier var(" + variable + ")");
+          bVar.addEventListener("click", function () { copier("var(" + variable + ")", bVar); });
+          var bVal = bouton("Copier la valeur");
+          bVal.setAttribute("aria-label", "Copier la valeur de " + c[0]);
+          bVal.addEventListener("click", function () { copier(valeur, bVal); });
+          var code = document.createElement("code");
+          code.className = "cb-valeur";
+          code.textContent = valeur;
+          code.title = valeur;
+          actions.appendChild(bJouer);
+          actions.appendChild(bVar);
+          actions.appendChild(bVal);
+          actions.appendChild(code);
+          el.appendChild(actions);
+
+          section.appendChild(el);
+          cartes.push(carte);
+        });
+        hote.appendChild(section);
+      });
+
+      // Durées : valeurs lues dans le CSS, jauges qui se remplissent en temps réel.
+      var durees = document.querySelector("[data-durees]");
+      document.querySelectorAll("[data-valeur]").forEach(function (e) {
+        e.textContent = style.getPropertyValue(e.dataset.valeur).trim();
+      });
+      var dureesEnCours = false;
+      function jouerDurees() {
+        if (dureesEnCours) return;
+        dureesEnCours = true;
+        durees.classList.add("est-parti");
+        setTimeout(function () { durees.classList.remove("est-parti"); }, 2300);
+        setTimeout(function () { dureesEnCours = false; }, 4000);
+      }
+
+      document.querySelector("[data-tout]").addEventListener("click", function () {
+        cartes.forEach(jouer);
+        jouerDurees();
+      });
+
+      // La barre de réglages se cale sous la barre des démos quand elle existe.
+      window.addEventListener("load", function () {
+        var barre = document.querySelector(".demo-barre");
+        if (barre) racine.style.setProperty("--cb-haut", barre.offsetHeight + "px");
+      });
+
+      // Chaque courbe joue une fois quand elle arrive à l'écran.
+      if (!reduit && "IntersectionObserver" in window) {
+        var io = new IntersectionObserver(function (entrees) {
+          entrees.forEach(function (e) {
+            if (!e.isIntersecting) return;
+            io.unobserve(e.target);
+            if (e.target === durees) { jouerDurees(); return; }
+            cartes.forEach(function (carte) { if (carte.el === e.target) jouer(carte); });
+          });
+        }, { threshold: 0.6 });
+        cartes.forEach(function (carte) { io.observe(carte.el); });
+        io.observe(durees);
+      }
+    })();
+  </script>
+</body>
+</html>

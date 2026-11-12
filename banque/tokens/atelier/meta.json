@@ -1,0 +1,69 @@
+{
+  "id": "tokens/atelier",
+  "titre": "Atelier",
+  "categorie": "tokens",
+  "resume": "Thème par défaut de la banque : papier chaud, encre brune, accent terre cuite.",
+  "tags": [
+    "thème",
+    "clair",
+    "chaud",
+    "artisan",
+    "serif",
+    "défaut"
+  ],
+  "fichiers": [
+    "tokens.css",
+    "tokens.json"
+  ],
+  "dependances": [
+    "Google Fonts : Fraunces, Instrument Sans, JetBrains Mono"
+  ],
+  "polices": [
+    "Fraunces",
+    "Instrument Sans",
+    "JetBrains Mono"
+  ],
+  "reglages": [
+    {
+      "nom": "--c-accent",
+      "defaut": "#b5532c",
+      "effet": "l'unique accent ; à changer avec --c-accent-texte et --c-accent-doux"
+    },
+    {
+      "nom": "--c-fond",
+      "defaut": "#f3efe6",
+      "effet": "fond de page"
+    },
+    {
+      "nom": "--f-titre",
+      "defaut": "Fraunces",
+      "effet": "police des titres"
+    },
+    {
+      "nom": "--f-texte",
+      "defaut": "Instrument Sans",
+      "effet": "police du texte"
+    },
+    {
+      "nom": "--r-m",
+      "defaut": "6px",
+      "effet": "rayon des boutons et des champs"
+    },
+    {
+      "nom": "--d-moyen",
+      "defaut": "280ms",
+      "effet": "durée de référence des transitions d'interface"
+    }
+  ],
+  "contrastes": {
+    "texte-doux sur fond": "6,57:1",
+    "accent-texte sur accent": "4,64:1"
+  },
+  "reduced_motion": "Le thème ne déclenche aucune animation. Dans la planche, les pastilles changent de place sans transition.",
+  "poids": "1,9 ko CSS + 1,9 ko JSON",
+  "compatibilite": "Navigateurs evergreen ; --ease-ressort utilise linear() (Chrome 113, Firefox 112, Safari 17.2).",
+  "source": "original",
+  "licence": "usage libre dans les projets d'Hugo",
+  "statut": "non-testé",
+  "cree": "2026-11-12"
+}

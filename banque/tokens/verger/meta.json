@@ -1,0 +1,69 @@
+{
+  "id": "tokens/verger",
+  "titre": "Verger",
+  "categorie": "tokens",
+  "resume": "Terroir et restauration : crème, encre vert sombre, accent vert olive, jaune coing en surlignage.",
+  "tags": [
+    "thème",
+    "clair",
+    "terroir",
+    "restaurant",
+    "serif",
+    "olive"
+  ],
+  "fichiers": [
+    "tokens.css",
+    "tokens.json"
+  ],
+  "dependances": [
+    "Google Fonts : Young Serif, Karla, DM Mono"
+  ],
+  "polices": [
+    "Young Serif",
+    "Karla",
+    "DM Mono"
+  ],
+  "reglages": [
+    {
+      "nom": "--c-accent",
+      "defaut": "#56651f",
+      "effet": "l'unique accent ; à changer avec --c-accent-texte et --c-accent-doux"
+    },
+    {
+      "nom": "--c-fond",
+      "defaut": "#f4eeda",
+      "effet": "fond de page"
+    },
+    {
+      "nom": "--f-titre",
+      "defaut": "Young Serif",
+      "effet": "police des titres"
+    },
+    {
+      "nom": "--f-texte",
+      "defaut": "Karla",
+      "effet": "police du texte"
+    },
+    {
+      "nom": "--r-m",
+      "defaut": "5px",
+      "effet": "rayon des boutons et des champs"
+    },
+    {
+      "nom": "--d-moyen",
+      "defaut": "300ms",
+      "effet": "durée de référence des transitions d'interface"
+    }
+  ],
+  "contrastes": {
+    "texte-doux sur fond": "6,15:1",
+    "accent-texte sur accent": "5,77:1"
+  },
+  "reduced_motion": "Le thème ne déclenche aucune animation. Dans la planche, les pastilles changent de place sans transition.",
+  "poids": "2,1 ko CSS + 2,0 ko JSON",
+  "compatibilite": "Navigateurs evergreen ; --ease-ressort utilise linear() (Chrome 113, Firefox 112, Safari 17.2).",
+  "source": "original",
+  "licence": "usage libre dans les projets d'Hugo",
+  "statut": "non-testé",
+  "cree": "2026-11-12"
+}

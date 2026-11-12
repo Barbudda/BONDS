@@ -1,0 +1,62 @@
+/* Thème « atelier » : papier chaud, encre brune, accent terre cuite.
+   C'est le thème par défaut de la banque : ces valeurs sont celles du :root de socle/demo.css.
+   Polices : Fraunces (titres), Instrument Sans (texte), JetBrains Mono (code, légendes). */
+@import url("https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300..700&family=Instrument+Sans:wght@400..600&family=JetBrains+Mono:wght@400;500&display=swap");
+
+:root {
+  /* Couleurs */
+  --c-fond: #f3efe6;
+  --c-surface: #ebe5d8;
+  --c-surface-2: #e2dac9;
+  --c-texte: #1f1b16;
+  --c-texte-doux: #5c5348;
+  --c-trait: #d3cab8;
+  --c-accent: #b5532c;
+  --c-accent-texte: #fbf7f0;
+  --c-accent-doux: #efd9cc;
+  --c-focus: #1f5f8b;
+
+  /* Typographie */
+  --f-titre: "Fraunces", Georgia, serif;
+  --f-texte: "Instrument Sans", system-ui, sans-serif;
+  --f-mono: "JetBrains Mono", ui-monospace, monospace;
+  --t-xs: 0.75rem;
+  --t-s: 0.875rem;
+  --t-m: 1rem;
+  --t-l: clamp(1.125rem, 1rem + 0.4vw, 1.3rem);
+  --t-xl: clamp(1.4rem, 1.2rem + 0.9vw, 1.9rem);
+  --t-2xl: clamp(1.9rem, 1.5rem + 1.8vw, 3rem);
+  --t-3xl: clamp(2.6rem, 1.9rem + 3.2vw, 4.6rem);
+  --t-hero: clamp(3.2rem, 2rem + 6vw, 8rem);
+  --lh-serre: 1.05;
+  --lh-texte: 1.55;
+  --ls-titre: -0.02em;
+
+  /* Espace et forme */
+  --e-1: 4px;
+  --e-2: 8px;
+  --e-3: 12px;
+  --e-4: 16px;
+  --e-5: 24px;
+  --e-6: 40px;
+  --e-7: 64px;
+  --e-8: 104px;
+  --e-9: 160px;
+  --r-s: 3px;
+  --r-m: 6px;
+  --r-l: 14px;
+  --ombre-s: 0 1px 2px rgb(31 27 22 / 0.08);
+  --ombre-m: 0 6px 24px -8px rgb(31 27 22 / 0.18);
+  --largeur-max: 1240px;
+  --gouttiere: clamp(16px, 4vw, 48px);
+
+  /* Mouvement */
+  --ease-sortie: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-entree: cubic-bezier(0.7, 0, 0.84, 0);
+  --ease-entree-sortie: cubic-bezier(0.65, 0, 0.35, 1);
+  --ease-ressort: linear(0, 0.18 7%, 0.66 18%, 0.94 28%, 1.05 37%, 1.06 45%, 1.02 58%, 0.995 72%, 1);
+  --d-rapide: 160ms;
+  --d-moyen: 280ms;
+  --d-lent: 520ms;
+  --d-tres-lent: 900ms;
+}

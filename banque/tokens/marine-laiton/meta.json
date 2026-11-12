@@ -1,0 +1,74 @@
+{
+  "id": "tokens/marine-laiton",
+  "titre": "Marine laiton",
+  "categorie": "tokens",
+  "resume": "Nautisme : blanc cassé de voile, bleu marine, accent laiton. Clair, avec variante sombre.",
+  "tags": [
+    "thème",
+    "clair",
+    "nautisme",
+    "marine",
+    "serif",
+    "variante-sombre"
+  ],
+  "fichiers": [
+    "tokens.css",
+    "tokens.json"
+  ],
+  "dependances": [
+    "Google Fonts : Libre Caslon Display, Libre Franklin, IBM Plex Mono"
+  ],
+  "polices": [
+    "Libre Caslon Display",
+    "Libre Franklin",
+    "IBM Plex Mono"
+  ],
+  "reglages": [
+    {
+      "nom": "--c-accent",
+      "defaut": "#b08a3a",
+      "effet": "l'unique accent ; à changer avec --c-accent-texte et --c-accent-doux"
+    },
+    {
+      "nom": "--c-fond",
+      "defaut": "#f1f1ea",
+      "effet": "fond de page"
+    },
+    {
+      "nom": "--f-titre",
+      "defaut": "Libre Caslon Display",
+      "effet": "police des titres"
+    },
+    {
+      "nom": "--f-texte",
+      "defaut": "Libre Franklin",
+      "effet": "police du texte"
+    },
+    {
+      "nom": "--r-m",
+      "defaut": "3px",
+      "effet": "rayon des boutons et des champs"
+    },
+    {
+      "nom": "--d-moyen",
+      "defaut": "300ms",
+      "effet": "durée de référence des transitions d'interface"
+    },
+    {
+      "nom": "data-theme=\"sombre\"",
+      "defaut": "absent",
+      "effet": "variante sombre, sur <html> ou sur une section"
+    }
+  ],
+  "contrastes": {
+    "texte-doux sur fond": "6,60:1",
+    "accent-texte sur accent": "4,88:1"
+  },
+  "reduced_motion": "Le thème ne déclenche aucune animation. Dans la planche, les pastilles changent de place sans transition.",
+  "poids": "2,8 ko CSS + 2,5 ko JSON",
+  "compatibilite": "Navigateurs evergreen ; --ease-ressort utilise linear() (Chrome 113, Firefox 112, Safari 17.2).",
+  "source": "original",
+  "licence": "usage libre dans les projets d'Hugo",
+  "statut": "non-testé",
+  "cree": "2026-11-12"
+}

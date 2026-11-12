@@ -1,0 +1,27 @@
+{
+  "id": "motion/marquee",
+  "titre": "Marquee",
+  "categorie": "motion",
+  "resume": "Bandeau défilant infini en CSS pur, vitesse en px/s, pause au survol et au focus, variante liée au scroll.",
+  "tags": ["bandeau", "défilement", "css", "scroll", "logos"],
+  "fichiers": ["marquee.css", "marquee.js"],
+  "dependances": [],
+  "api": "BQ.marquee",
+  "reglages": [
+    { "nom": "--bq-marquee-duree", "defaut": "40s", "effet": "durée d'un tour sans script" },
+    { "nom": "--bq-marquee-ecart", "defaut": "var(--e-6)", "effet": "espace entre les éléments et entre les pistes" },
+    { "nom": "--bq-marquee-fondu", "defaut": "0px", "effet": "largeur du fondu sur les bords" },
+    { "nom": "data-bq-marquee-sens=\"gauche|droite\"", "defaut": "gauche", "effet": "direction du défilement" },
+    { "nom": "data-bq-marquee-survol=\"continue\"", "defaut": "pause", "effet": "ne s'arrête pas au survol" },
+    { "nom": "data-bq-marquee-vitesse", "defaut": "60", "effet": "vitesse en px/s (script)" },
+    { "nom": "data-bq-marquee-scroll", "defaut": "absent (0.6 sans valeur)", "effet": "px de bandeau par px de scroll (script)" },
+    { "nom": "data-bq-marquee-bouton=\"id\"", "defaut": "absent", "effet": "bouton de pause du bandeau désigné (script)" }
+  ],
+  "reduced_motion": "Bandeau immobile, copie masquée, contenu qui passe à la ligne.",
+  "poids": "2,1 ko CSS + 6,4 ko JS",
+  "compatibilite": "Navigateurs evergreen ; défile sans JS si la piste est dupliquée dans le HTML.",
+  "source": "original",
+  "licence": "usage libre dans les projets d'Hugo",
+  "statut": "non-testé",
+  "cree": "2026-11-12"
+}

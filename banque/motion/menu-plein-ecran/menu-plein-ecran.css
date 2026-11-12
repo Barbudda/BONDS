@@ -1,0 +1,119 @@
+/* Menu plein écran. Tout l'état « menu fermé / bouton burger » n'existe que sous
+   html.bq-menu-pret (classe posée par le JS) : sans JS, le bouton est absent et la navigation
+   s'affiche en clair dans la page. */
+
+/* --- Bouton burger --- */
+.bq-menu__bouton { display: none; }
+.bq-menu-pret .bq-menu__bouton {
+  position: relative;
+  z-index: calc(var(--bq-menu-z, 100) + 1);
+  display: inline-flex;
+  align-items: center;
+  gap: var(--e-2, 8px);
+  min-height: 44px;
+  padding: 0 var(--e-3, 12px);
+  border: 0;
+  border-radius: var(--r-s, 3px);
+  background: none;
+  color: var(--c-texte, #1f1b16);
+  font: 500 var(--t-s, 0.875rem) / 1 var(--f-texte, system-ui, sans-serif);
+  cursor: pointer;
+  transition: color var(--d-moyen, 280ms) ease;
+}
+.bq-menu-pret .bq-menu__bouton[aria-expanded="true"] { color: var(--bq-menu-texte, var(--c-fond, #f3efe6)); }
+.bq-menu-pret .bq-menu__bouton[aria-expanded="true"]:focus-visible { outline-color: currentColor; }
+
+.bq-menu__icone { flex: none; width: 24px; height: 24px; overflow: visible; }
+.bq-menu__trait {
+  transform-box: fill-box;
+  transform-origin: center;
+  transition: transform var(--d-moyen, 280ms) var(--ease-sortie, cubic-bezier(0.16, 1, 0.3, 1));
+}
+[aria-expanded="true"] .bq-menu__trait--haut { transform: translateY(3px) rotate(45deg); }
+[aria-expanded="true"] .bq-menu__trait--bas { transform: translateY(-3px) rotate(-45deg); }
+
+/* --- Panneau --- */
+.bq-menu-pret .bq-menu {
+  position: fixed;
+  inset: 0;
+  z-index: var(--bq-menu-z, 100);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: var(--e-6, 40px);
+  padding: calc(var(--e-8, 104px) * 0.9) var(--gouttiere, 24px) var(--e-6, 40px);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  background: var(--bq-menu-fond, var(--c-texte, #1f1b16));
+  color: var(--bq-menu-texte, var(--c-fond, #f3efe6));
+  visibility: hidden;
+  clip-path: inset(0 0 100% 0);
+  /* Fermeture : plus courte que l'ouverture, et la visibilité attend la fin du rideau. */
+  transition:
+    clip-path calc(var(--bq-menu-duree, 700ms) * 0.7) var(--ease-entree-sortie, cubic-bezier(0.65, 0, 0.35, 1)),
+    visibility 0s linear calc(var(--bq-menu-duree, 700ms) * 0.7);
+}
+.bq-menu-pret .bq-menu--ouvert {
+  visibility: visible;
+  clip-path: inset(0 0 0 0);
+  transition:
+    clip-path var(--bq-menu-duree, 700ms) var(--ease-entree-sortie, cubic-bezier(0.65, 0, 0.35, 1)),
+    visibility 0s;
+}
+html.bq-menu-verrou { overflow: hidden; }
+
+.bq-menu__liste {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.bq-menu-pret .bq-menu__lien {
+  display: block;
+  overflow: hidden;               /* le masque */
+  padding: 0.08em 0;              /* laisse passer accents et jambages */
+  color: inherit;
+  text-decoration: none;
+  font: 400 var(--bq-menu-corps, var(--t-3xl, 3rem)) / 1.08 var(--f-titre, Georgia, serif);
+  letter-spacing: var(--ls-titre, -0.02em);
+  transition: opacity var(--d-moyen, 280ms) ease;
+}
+.bq-menu-pret .bq-menu__lien > span {
+  display: block;
+  transform: translate3d(0, 110%, 0);
+  transition: transform var(--d-rapide, 160ms) var(--ease-entree, cubic-bezier(0.7, 0, 0.84, 0));
+}
+.bq-menu-pret .bq-menu--ouvert .bq-menu__lien > span {
+  transform: none;
+  transition: transform var(--d-tres-lent, 900ms) var(--ease-sortie, cubic-bezier(0.16, 1, 0.3, 1));
+  transition-delay: calc(var(--bq-menu-delai, 220ms) + var(--bq-menu-i, 0) * var(--bq-menu-decalage, 70ms));
+}
+.bq-menu-pret .bq-menu__lien:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
+.bq-menu-pret .bq-menu__lien[aria-current] { font-style: italic; }
+@media (hover: hover) {
+  .bq-menu-pret .bq-menu__liste:hover .bq-menu__lien:not(:hover) { opacity: 0.45; }
+}
+
+.bq-menu-pret .bq-menu__pied {
+  opacity: 0;
+  transition: opacity var(--d-rapide, 160ms) ease;
+}
+.bq-menu-pret .bq-menu--ouvert .bq-menu__pied {
+  opacity: 1;
+  transition: opacity var(--d-lent, 520ms) ease calc(var(--bq-menu-duree, 700ms) * 0.8);
+}
+
+/* Mouvement réduit : le panneau apparaît et disparaît d'un coup, liens en place. */
+@media (prefers-reduced-motion: reduce) {
+  .bq-menu-pret .bq-menu,
+  .bq-menu-pret .bq-menu--ouvert,
+  .bq-menu-pret .bq-menu__lien > span,
+  .bq-menu-pret .bq-menu--ouvert .bq-menu__lien > span,
+  .bq-menu-pret .bq-menu__pied,
+  .bq-menu-pret .bq-menu--ouvert .bq-menu__pied,
+  .bq-menu__trait {
+    transition: none;
+  }
+  .bq-menu-pret .bq-menu { clip-path: none; }
+  .bq-menu-pret .bq-menu__lien > span { transform: none; }
+  .bq-menu-pret .bq-menu__pied { opacity: 1; }
+}

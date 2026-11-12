@@ -1,0 +1,62 @@
+/* Préchargeur. L'écran n'existe que sous html.bq-prechargeur-actif, classe posée par le script :
+   sans JS, en mouvement réduit ou à la deuxième page de la session, il n'apparaît jamais. */
+.bq-prechargeur { display: none; }
+
+html.bq-prechargeur-actif {
+  overflow: hidden;
+  /* Filet de sécurité : si le script s'interrompt, la page se libère seule au bout de 8 s. */
+  animation: bq-prechargeur-libere 0s linear 8s forwards;
+}
+html.bq-prechargeur-actif .bq-prechargeur {
+  position: fixed;
+  inset: 0;
+  z-index: var(--bq-prechargeur-z, 1000);
+  display: grid;
+  align-content: end;
+  justify-items: start;
+  gap: var(--e-3, 12px);
+  padding: var(--gouttiere, 24px);
+  background: var(--bq-prechargeur-fond, var(--c-texte, #1f1b16));
+  color: var(--bq-prechargeur-texte, var(--c-fond, #f3efe6));
+  transition: transform var(--bq-prechargeur-duree, 900ms) var(--ease-entree-sortie, cubic-bezier(0.65, 0, 0.35, 1));
+  animation: bq-prechargeur-secours 0s linear 8s forwards;
+}
+@keyframes bq-prechargeur-secours { to { visibility: hidden; } }
+@keyframes bq-prechargeur-libere { to { overflow: visible; } }
+
+.bq-prechargeur__nom {
+  font: 500 var(--t-s, 0.875rem) / 1.2 var(--f-mono, ui-monospace, monospace);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  opacity: 0.7;
+}
+.bq-prechargeur__compte {
+  font: 300 var(--bq-prechargeur-corps, var(--t-hero, 6rem)) / 0.85 var(--f-titre, Georgia, serif);
+  font-variant-numeric: tabular-nums lining-nums;
+  letter-spacing: var(--ls-titre, -0.02em);
+  transition:
+    transform calc(var(--bq-prechargeur-duree, 900ms) * 0.6) var(--ease-entree, cubic-bezier(0.7, 0, 0.84, 0)),
+    opacity calc(var(--bq-prechargeur-duree, 900ms) * 0.4) ease;
+}
+.bq-prechargeur__barre {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: var(--bq-prechargeur-trait, 2px);
+  background: currentColor;
+  transform: scaleX(0);
+  transform-origin: 0 50%;
+}
+
+/* Sortie en rideau vers le haut ; le compteur part un peu avant. */
+html.bq-prechargeur-actif .bq-prechargeur--sort { transform: translate3d(0, -100%, 0); }
+.bq-prechargeur--sort .bq-prechargeur__compte {
+  transform: translate3d(0, -40%, 0);
+  opacity: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html.bq-prechargeur-actif { overflow: visible; }
+  html.bq-prechargeur-actif .bq-prechargeur { display: none; }
+}

@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Préchargeur</title>
+  <link rel="stylesheet" href="../../socle/demo.css">
+  <link rel="stylesheet" href="./prechargeur.css">
+  <!-- Sans defer, dans <head> : la classe sur <html> est posée avant le premier rendu. -->
+  <script src="./prechargeur.js"></script>
+  <script src="../../socle/demo.js" defer></script>
+  <style>
+    h1 { font: 400 var(--t-hero) / 0.95 var(--f-titre); letter-spacing: var(--ls-titre); margin: 0 0 var(--e-5); max-width: 10ch; }
+    .chapo { max-width: 48ch; color: var(--c-texte-doux); font-size: var(--t-l); margin: 0 0 var(--e-6); }
+    .rejouer {
+      padding: 12px 20px; border: 1px solid var(--c-texte); border-radius: var(--r-s); cursor: pointer;
+      background: none; color: var(--c-texte); font: 500 var(--t-s) / 1 var(--f-texte);
+    }
+    .assiette { margin-top: var(--e-7); max-width: 520px; }
+    .assiette svg { width: 100%; height: auto; border-radius: var(--r-l); }
+    /* Exemple d'entrée synchronisée avec la sortie du rideau. */
+    .bq-prechargeur-actif h1 { opacity: 0; transform: translate3d(0, 24px, 0); }
+    h1 { transition: opacity var(--d-lent) ease, transform var(--d-tres-lent) var(--ease-sortie); }
+    .rideau-parti h1 { opacity: 1; transform: none; }
+    @media (prefers-reduced-motion: reduce) { h1 { transition: none; opacity: 1 !important; transform: none !important; } }
+  </style>
+</head>
+<body>
+  <div class="bq-prechargeur" data-bq-prechargeur>
+    <span class="bq-prechargeur__nom">Le Comptoir des Halles</span>
+    <span class="bq-prechargeur__compte" data-bq-prechargeur-compte aria-hidden="true">0</span>
+    <span class="bq-prechargeur__barre" data-bq-prechargeur-barre></span>
+  </div>
+
+  <main class="demo-section">
+    <p class="demo-note">L'écran d'entrée ne joue qu'une fois par session (onglet). Cette page n'a ni photo ni police lourde : le compteur monte donc en 600 ms, la durée minimale.</p>
+    <h1>Cuisine de marché, à deux pas des halles</h1>
+    <p class="chapo">Une carte courte qui change avec les arrivages, un menu du midi et une cave tenue par des vignerons que l'on connaît.</p>
+    <button class="rejouer" type="button" id="rejouer">Rejouer le préchargeur</button>
+
+    <figure class="assiette">
+      <svg viewBox="0 0 520 320" role="img" aria-label="Assiette vue de dessus avec un poisson et des légumes">
+        <rect width="520" height="320" fill="#e2dac9"/>
+        <circle cx="260" cy="160" r="124" fill="#fbf7f0"/>
+        <circle cx="260" cy="160" r="96" fill="none" stroke="#d3cab8" stroke-width="1.5"/>
+        <path d="M196 164c30-34 96-34 124 0c-28 30-94 30-124 0z" fill="#5c5348"/>
+        <path d="M320 164l26-18v36z" fill="#5c5348"/>
+        <circle cx="216" cy="160" r="3" fill="#fbf7f0"/>
+        <circle cx="236" cy="214" r="12" fill="#b5532c"/>
+        <circle cx="266" cy="222" r="9" fill="#5f7a4c"/>
+        <circle cx="292" cy="212" r="11" fill="#b5532c"/>
+        <path d="M222 112c14-10 28-10 42 0" stroke="#5f7a4c" stroke-width="5" stroke-linecap="round" fill="none"/>
+      </svg>
+    </figure>
+  </main>
+
+  <script>
+    // Démo seulement : bouton pour revoir l'écran, et titre qui entre quand le rideau part.
+    document.getElementById("rejouer").addEventListener("click", function () {
+      document.documentElement.classList.remove("rideau-parti");
+      window.BQ.prechargeur.rejouer();
+    });
+    function partir() { document.documentElement.classList.add("rideau-parti"); }
+    document.addEventListener("bq:prechargeur:sortie", partir);
+    document.addEventListener("bq:prechargeur:fin", partir);
+  </script>
+</body>
+</html>

@@ -1,0 +1,22 @@
+/* Texte défilant au scroll. Sans JS (ou en mouvement réduit), c'est un texte ordinaire qui
+   revient à la ligne. Le script pose .bq-defilant--actif : le texte passe sur une seule ligne,
+   est répété pour couvrir la largeur, et glisse avec le scroll. */
+
+.bq-defilant {
+  overflow: hidden;
+  overflow: clip;
+}
+
+.bq-defilant--actif .bq-defilant__piste {
+  display: flex;
+  width: max-content;
+  white-space: nowrap;
+  will-change: transform;
+}
+
+/* Un bloc = une copie du texte. L'écart est dans le bloc pour que toutes les copies aient la
+   même largeur. */
+.bq-defilant__bloc {
+  flex: none;
+  padding-right: var(--bq-defilant-ecart, 0.5em);
+}

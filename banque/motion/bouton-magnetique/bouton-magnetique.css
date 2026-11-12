@@ -1,0 +1,25 @@
+/* Bouton magnétique. Le déplacement est posé en transform par le JS ; ce fichier ne gère que
+   la mise en boîte et le retour de pression. Sans JS le bouton reste un bouton normal. */
+[data-bq-magnetique] {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  touch-action: manipulation;
+  /* `scale` est une propriété à part : elle ne se bat pas avec le transform du JS. */
+  transition: scale var(--d-rapide, 160ms) var(--ease-sortie, cubic-bezier(0.16, 1, 0.3, 1));
+}
+
+[data-bq-magnetique]:active {
+  scale: var(--bq-magnetique-pression, 0.97);
+}
+
+/* Contenu qui glisse un peu moins que le bouton : donne de l'épaisseur à l'effet. */
+[data-bq-magnetique-interieur] {
+  display: inline-block;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  [data-bq-magnetique] { transition: none; }
+  [data-bq-magnetique]:active { scale: none; }
+}

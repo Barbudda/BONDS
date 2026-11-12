@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Texte découpé</title>
+  <link rel="stylesheet" href="../../socle/demo.css">
+  <link rel="stylesheet" href="./texte-decoupe.css">
+  <script src="../../socle/demo.js" defer></script>
+  <script src="./texte-decoupe.js" defer></script>
+  <style>
+    .entete { min-height: 82vh; display: grid; align-content: end; }
+    h1 { font: 400 var(--t-hero) / var(--lh-serre) var(--f-titre); letter-spacing: var(--ls-titre); margin: 0 0 var(--e-5); max-width: 13ch; }
+    h2 { font: 400 var(--t-3xl) / var(--lh-serre) var(--f-titre); letter-spacing: var(--ls-titre); margin: var(--e-3) 0 var(--e-5); max-width: 18ch; }
+    .chapo { font-size: var(--t-xl); line-height: 1.35; max-width: 34ch; margin: 0; }
+    .texte { max-width: 52ch; color: var(--c-texte-doux); margin: 0; }
+    .mot { font: 300 var(--t-hero) / 1 var(--f-titre); letter-spacing: var(--ls-titre); margin: var(--e-3) 0 0; color: var(--c-accent); }
+    .deux { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: var(--e-7); align-items: end; }
+  </style>
+</head>
+<body>
+  <header class="demo-section entete">
+    <p class="demo-note">data-bq-decoupe data-bq-decoupe-quand="chargement"</p>
+    <h1 data-bq-decoupe data-bq-decoupe-quand="chargement">Le thé se cueille au printemps et se boit toute l'année</h1>
+    <p class="chapo" data-bq-decoupe data-bq-decoupe-quand="chargement" data-bq-decoupe-decalage="70ms">Une maison de thé de quartier : des feuilles entières, pesées devant vous, et une table pour goûter avant de choisir.</p>
+  </header>
+
+  <section class="demo-section">
+    <p class="demo-note">data-bq-decoupe="mots"</p>
+    <h2 data-bq-decoupe="mots">On infuse court, on goûte, on recommence</h2>
+    <p class="texte">Redimensionnez la fenêtre : les lignes du titre du haut sont recalculées après 150 ms de calme, sans rejouer l'entrée.</p>
+  </section>
+
+  <section class="demo-section deux">
+    <div>
+      <p class="demo-note">data-bq-decoupe="lettres"</p>
+      <p class="mot" data-bq-decoupe="lettres">Sencha</p>
+    </div>
+    <div>
+      <p class="demo-note">data-bq-decoupe (lignes) sur un paragraphe</p>
+      <p class="chapo" data-bq-decoupe>Un vert japonais passé à la vapeur. Herbe coupée, un peu d'iode, une fin sucrée quand l'eau n'est pas trop chaude.</p>
+    </div>
+  </section>
+  <div class="demo-espace"></div>
+</body>
+</html>

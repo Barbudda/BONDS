@@ -1,0 +1,118 @@
+/* Notifications empilées (toasts). La zone est fixe dans un coin, les cartes s'empilent en
+   colonne, la plus récente au plus près du bord. */
+.bq-notification {
+  position: fixed;
+  z-index: var(--bq-notification-z, 200);
+  right: var(--bq-notification-marge, 20px);
+  bottom: var(--bq-notification-marge, 20px);
+  display: flex;
+  flex-direction: column;
+  gap: var(--bq-notification-ecart, 10px);
+  width: min(var(--bq-notification-largeur, 360px), calc(100vw - 2 * var(--bq-notification-marge, 20px)));
+  margin: 0;
+  padding: 0;
+  pointer-events: none;   /* la zone ne bloque pas la page, seules les cartes captent */
+}
+.bq-notification[data-bq-notification="bas-gauche"] { right: auto; left: var(--bq-notification-marge, 20px); }
+.bq-notification[data-bq-notification="bas-centre"] { right: 0; left: 0; margin-inline: auto; }
+.bq-notification[data-bq-notification="haut-droite"],
+.bq-notification[data-bq-notification="haut-centre"] {
+  bottom: auto;
+  top: var(--bq-notification-marge, 20px);
+  flex-direction: column-reverse;
+  --bq-notification-depart: -16px;
+}
+.bq-notification[data-bq-notification="haut-centre"] { right: 0; left: 0; margin-inline: auto; }
+
+.bq-notification__carte {
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  gap: var(--e-3, 12px);
+  padding: 14px 12px 14px 16px;
+  border: 1px solid var(--c-trait, #d3cab8);
+  border-left: 3px solid var(--bq-notification-ton, var(--c-texte-doux, #5c5348));
+  border-radius: var(--r-m, 6px);
+  background: var(--bq-notification-fond, var(--c-fond, #f3efe6));
+  color: var(--c-texte, #1f1b16);
+  box-shadow: var(--ombre-m, 0 6px 24px -8px rgb(31 27 22 / 0.18));
+  font: 400 var(--t-s, 0.875rem) / 1.45 var(--f-texte, system-ui, sans-serif);
+  pointer-events: auto;
+  touch-action: pan-y;    /* le glissement horizontal sert à fermer */
+  transition:
+    transform var(--bq-notification-duree, 520ms) var(--ease-ressort, linear(0, 0.18 7%, 0.66 18%, 0.94 28%, 1.05 37%, 1.06 45%, 1.02 58%, 0.995 72%, 1)),
+    opacity var(--d-rapide, 160ms) ease;
+}
+.bq-notification__carte--succes { --bq-notification-ton: var(--bq-notification-succes, #3f7a4f); }
+.bq-notification__carte--erreur { --bq-notification-ton: var(--bq-notification-erreur, #b23a2a); }
+.bq-notification__carte--info { --bq-notification-ton: var(--bq-notification-info, var(--c-focus, #1f5f8b)); }
+
+/* Entrée (état de départ, retiré à l'image suivante) et sortie. */
+.bq-notification__carte--entre {
+  opacity: 0;
+  transform: translate3d(0, var(--bq-notification-depart, 16px), 0) scale(0.96);
+}
+.bq-notification__carte--sort {
+  opacity: 0;
+  pointer-events: none;
+  transition:
+    transform var(--d-moyen, 280ms) var(--ease-entree, cubic-bezier(0.7, 0, 0.84, 0)),
+    opacity var(--d-rapide, 160ms) ease;
+}
+.bq-notification__carte--glisse {
+  transition: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.bq-notification__icone {
+  flex: none;
+  width: 20px;
+  height: 20px;
+  margin-top: 1px;
+  color: var(--bq-notification-ton, var(--c-texte-doux, #5c5348));
+}
+.bq-notification__corps { flex: 1; min-width: 0; }
+.bq-notification__titre { margin: 0; font-weight: 600; }
+.bq-notification__texte { margin: 0; color: var(--c-texte-doux, #5c5348); }
+
+.bq-notification__fermer {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  margin: -6px -4px -6px 0;
+  padding: 0;
+  border: 0;
+  border-radius: var(--r-s, 3px);
+  background: none;
+  color: var(--c-texte-doux, #5c5348);
+  cursor: pointer;
+}
+.bq-notification__fermer:hover { color: var(--c-texte, #1f1b16); background: var(--c-surface, #ebe5d8); }
+.bq-notification__fermer:focus-visible { outline: 2px solid var(--c-focus, #1f5f8b); outline-offset: 1px; }
+.bq-notification__fermer svg { width: 16px; height: 16px; }
+
+/* Téléphone : pleine largeur, en bas, quelle que soit la position choisie. */
+@media (max-width: 520px) {
+  .bq-notification,
+  .bq-notification[data-bq-notification] {
+    left: var(--bq-notification-marge, 20px);
+    right: var(--bq-notification-marge, 20px);
+    top: auto;
+    bottom: var(--bq-notification-marge, 20px);
+    width: auto;
+    flex-direction: column;
+    --bq-notification-depart: 16px;
+  }
+}
+
+/* Mouvement réduit : simple fondu, pas de déplacement ni de ressort. */
+@media (prefers-reduced-motion: reduce) {
+  .bq-notification__carte,
+  .bq-notification__carte--sort {
+    transition: opacity var(--d-rapide, 160ms) ease;
+  }
+  .bq-notification__carte--entre { transform: none; }
+}

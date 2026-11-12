@@ -1,0 +1,27 @@
+{
+  "id": "motion/image-devoilee",
+  "titre": "Image dévoilée",
+  "categorie": "motion",
+  "resume": "Image révélée par clip-path (rideau, iris, diagonale) avec un léger dézoom, à l'arrivée à l'écran ou liée au scroll.",
+  "tags": ["scroll", "image", "clip-path", "masque", "révélation", "dézoom"],
+  "fichiers": ["image-devoilee.css", "image-devoilee.js"],
+  "dependances": [],
+  "api": "BQ.devoile",
+  "reglages": [
+    { "nom": "data-bq-devoile=\"rideau|iris|diagonale\"", "defaut": "rideau", "effet": "forme du masque" },
+    { "nom": "data-bq-devoile-mode=\"entree|lie\"", "defaut": "entree", "effet": "joué une fois, ou lié à la progression du scroll" },
+    { "nom": "data-bq-devoile-debut", "defaut": "0.95", "effet": "mode lie : hauteur d'écran où l'ouverture commence" },
+    { "nom": "data-bq-devoile-fin", "defaut": "0.4", "effet": "mode lie : hauteur d'écran où l'image est dévoilée" },
+    { "nom": "--bq-devoile-duree", "defaut": "900ms", "effet": "mode entree : durée du masque" },
+    { "nom": "--bq-devoile-zoom", "defaut": "0.16", "effet": "agrandissement de départ de l'image" },
+    { "nom": "--bq-devoile-rayon", "defaut": "72%", "effet": "iris : rayon final" },
+    { "nom": "--bq-devoile-origine", "defaut": "50% 50%", "effet": "iris : centre de l'ouverture" }
+  ],
+  "reduced_motion": "Image affichée entière et immobile, sans masque ni dézoom.",
+  "poids": "1,9 ko CSS + 5,0 ko JS",
+  "compatibilite": "Navigateurs evergreen ; sans JS l'image est visible.",
+  "source": "original",
+  "licence": "usage libre dans les projets d'Hugo",
+  "statut": "non-testé",
+  "cree": "2026-11-12"
+}

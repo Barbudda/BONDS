@@ -1,0 +1,25 @@
+{
+  "id": "motion/texte-decoupe",
+  "titre": "Texte découpé",
+  "categorie": "motion",
+  "resume": "Coupe un texte en lignes, mots ou lettres et le fait monter sous un masque, en décalé, sans le casser pour les lecteurs d'écran.",
+  "tags": ["texte", "split", "masque", "titre", "entrée", "stagger"],
+  "fichiers": ["texte-decoupe.css", "texte-decoupe.js"],
+  "dependances": [],
+  "api": "BQ.decoupe",
+  "reglages": [
+    { "nom": "data-bq-decoupe=\"lignes|mots|lettres\"", "defaut": "lignes", "effet": "finesse de la découpe" },
+    { "nom": "data-bq-decoupe-quand=\"scroll|chargement\"", "defaut": "scroll", "effet": "moment du déclenchement" },
+    { "nom": "data-bq-decoupe-decalage", "defaut": "90ms / 45ms / 22ms", "effet": "écart entre deux morceaux (lignes / mots / lettres)" },
+    { "nom": "--bq-decoupe-decalage", "defaut": "selon le mode", "effet": "même réglage côté CSS" },
+    { "nom": "--bq-decoupe-duree", "defaut": "900ms", "effet": "durée de la montée d'un morceau" },
+    { "nom": "--bq-decoupe-distance", "defaut": "125%", "effet": "hauteur de départ sous le masque" }
+  ],
+  "reduced_motion": "Le texte n'est pas découpé : il s'affiche tel quel, sans transition.",
+  "poids": "1,6 ko CSS + 6,0 ko JS",
+  "compatibilite": "Navigateurs evergreen ; sans JS le texte reste un texte normal.",
+  "source": "original",
+  "licence": "usage libre dans les projets d'Hugo",
+  "statut": "non-testé",
+  "cree": "2026-11-12"
+}

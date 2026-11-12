@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Progression par section</title>
+  <link rel="stylesheet" href="../../socle/demo.css">
+  <link rel="stylesheet" href="./progression-section.css">
+  <script src="../../socle/demo.js" defer></script>
+  <script src="./progression-section.js" defer></script>
+  <style>
+    .page section { min-height: 92vh; display: grid; align-content: center; scroll-margin-top: 48px; }
+    .page section:focus { outline: none; }
+    h1 { font: 400 var(--t-hero) / var(--lh-serre) var(--f-titre); letter-spacing: var(--ls-titre); margin: 0 0 var(--e-5); max-width: 12ch; }
+    h2 { font: 400 var(--t-3xl) / var(--lh-serre) var(--f-titre); letter-spacing: var(--ls-titre); margin: var(--e-2) 0 var(--e-5); max-width: 16ch; }
+    .page p { max-width: 50ch; margin: 0 0 var(--e-4); }
+    .doux { color: var(--c-texte-doux); }
+    .projets { list-style: none; padding: 0; margin: 0; border-top: 1px solid var(--c-texte); max-width: 720px; }
+    .projets li { display: flex; justify-content: space-between; gap: var(--e-5); padding: var(--e-4) 0; border-bottom: 1px solid var(--c-trait); }
+    .projets span { color: var(--c-texte-doux); }
+    .contact a { color: var(--c-texte); text-underline-offset: 3px; }
+  </style>
+</head>
+<body>
+  <nav class="bq-progression" data-bq-progression aria-label="Sections de la page">
+    <ol>
+      <li><a href="#accueil"><span class="bq-progression__libelle">Accueil</span></a></li>
+      <li><a href="#projets"><span class="bq-progression__libelle">Projets</span></a></li>
+      <li><a href="#methode"><span class="bq-progression__libelle">Méthode</span></a></li>
+      <li><a href="#atelier"><span class="bq-progression__libelle">L'atelier</span></a></li>
+      <li><a href="#contact"><span class="bq-progression__libelle">Contact</span></a></li>
+    </ol>
+  </nav>
+
+  <main class="page">
+    <section class="demo-section" id="accueil">
+      <p class="demo-note">data-bq-progression : le repère à droite suit la section en cours (masqué sous 720 px)</p>
+      <h1>Menuiserie sur mesure, dessinée et posée par la même main</h1>
+      <p class="doux">Portfolio d'atelier. Cliquez un repère, ou parcourez-les à la touche Tab.</p>
+    </section>
+
+    <section class="demo-section" id="projets">
+      <h2>Projets récents</h2>
+      <ul class="projets">
+        <li>Bibliothèque en chêne, sous pente <span>Agencement</span></li>
+        <li>Cuisine en frêne, plan de travail en pierre <span>Cuisine</span></li>
+        <li>Escalier quart tournant, limon central <span>Escalier</span></li>
+        <li>Comptoir et banquettes pour un café <span>Commerce</span></li>
+      </ul>
+    </section>
+
+    <section class="demo-section" id="methode">
+      <h2>La méthode</h2>
+      <p>Un relevé chez vous, un dessin à l'échelle, puis une maquette d'angle en bois réel pour valider les assemblages et la teinte.</p>
+      <p class="doux">Rien ne part en fabrication avant que vous ayez touché l'échantillon.</p>
+    </section>
+
+    <section class="demo-section" id="atelier">
+      <h2>L'atelier</h2>
+      <p>Une ancienne grange, deux établis, une scie à format et un coin pour les finitions à l'abri de la poussière.</p>
+      <p class="doux">Visite possible le vendredi après-midi, sur rendez-vous.</p>
+    </section>
+
+    <section class="demo-section contact" id="contact">
+      <h2>Parlons de votre projet</h2>
+      <p>Envoyez un plan, des photos, ou seulement une idée : <a href="#accueil">les coordonnées sont en haut de page</a>.</p>
+    </section>
+  </main>
+</body>
+</html>

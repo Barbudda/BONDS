@@ -1,0 +1,85 @@
+/* Transitions de page avec la View Transitions API.
+   1. Entre deux documents : la règle @view-transition suffit, à charger sur LES DEUX pages.
+   2. Dans un même document : transition-page.js appelle document.startViewTransition.
+   Sans l'API, ou en mouvement réduit, la navigation est simplement normale.
+   Le type se choisit sur <html data-bq-transition-type="fondu|glisse|rideau"> (fondu par défaut). */
+
+@media (prefers-reduced-motion: no-preference) {
+  @view-transition { navigation: auto; }
+}
+
+::view-transition-group(*) {
+  animation-duration: var(--bq-transition-duree, 480ms);
+  animation-timing-function: var(--ease-entree-sortie, cubic-bezier(0.65, 0, 0.35, 1));
+}
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation-duration: var(--bq-transition-duree, 480ms);
+  animation-timing-function: var(--ease-entree-sortie, cubic-bezier(0.65, 0, 0.35, 1));
+  animation-fill-mode: both;
+  mix-blend-mode: normal;
+}
+
+/* --- fondu (défaut) : l'ancienne page s'efface d'abord, la nouvelle arrive ensuite --- */
+::view-transition-old(root) { animation-name: bq-transition-efface; }
+::view-transition-new(root) { animation-name: bq-transition-apparait; }
+@keyframes bq-transition-efface {
+  0% { opacity: 1; }
+  45%, 100% { opacity: 0; }
+}
+@keyframes bq-transition-apparait {
+  0%, 35% { opacity: 0; }
+  100% { opacity: 1; }
+}
+
+/* --- glisse : même fondu, avec un court déplacement vertical --- */
+html[data-bq-transition-type="glisse"]::view-transition-old(root) { animation-name: bq-transition-part-haut; }
+html[data-bq-transition-type="glisse"]::view-transition-new(root) { animation-name: bq-transition-vient-bas; }
+html[data-bq-transition-type="glisse"][data-bq-transition-sens="arriere"]::view-transition-old(root) { animation-name: bq-transition-part-bas; }
+html[data-bq-transition-type="glisse"][data-bq-transition-sens="arriere"]::view-transition-new(root) { animation-name: bq-transition-vient-haut; }
+@keyframes bq-transition-part-haut {
+  0% { opacity: 1; transform: none; }
+  50%, 100% { opacity: 0; transform: translate3d(0, calc(var(--bq-transition-distance, 32px) * -1), 0); }
+}
+@keyframes bq-transition-vient-bas {
+  0%, 30% { opacity: 0; transform: translate3d(0, var(--bq-transition-distance, 32px), 0); }
+  100% { opacity: 1; transform: none; }
+}
+@keyframes bq-transition-part-bas {
+  0% { opacity: 1; transform: none; }
+  50%, 100% { opacity: 0; transform: translate3d(0, var(--bq-transition-distance, 32px), 0); }
+}
+@keyframes bq-transition-vient-haut {
+  0%, 30% { opacity: 0; transform: translate3d(0, calc(var(--bq-transition-distance, 32px) * -1), 0); }
+  100% { opacity: 1; transform: none; }
+}
+
+/* --- rideau : la nouvelle page se découvre de bas en haut par-dessus l'ancienne --- */
+html[data-bq-transition-type="rideau"]::view-transition-image-pair(root) { isolation: auto; }
+html[data-bq-transition-type="rideau"]::view-transition-old(root) { animation-name: bq-transition-recule; }
+html[data-bq-transition-type="rideau"]::view-transition-new(root) { animation-name: bq-transition-rideau; }
+html[data-bq-transition-type="rideau"][data-bq-transition-sens="arriere"]::view-transition-new(root) { animation-name: bq-transition-rideau-haut; }
+@keyframes bq-transition-recule {
+  from { transform: none; }
+  to { transform: translate3d(0, calc(var(--bq-transition-distance, 32px) * -2), 0); }
+}
+@keyframes bq-transition-rideau {
+  from { clip-path: inset(100% 0 0 0); }
+  to { clip-path: inset(0 0 0 0); }
+}
+@keyframes bq-transition-rideau-haut {
+  from { clip-path: inset(0 0 100% 0); }
+  to { clip-path: inset(0 0 0 0); }
+}
+
+/* Élément partagé entre deux pages : même nom des deux côtés, unique dans chaque page.
+   <img class="bq-transition-partage" style="--bq-transition-nom: fiche-table"> */
+.bq-transition-partage { view-transition-name: var(--bq-transition-nom, none); }
+
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-group(*),
+  ::view-transition-old(*),
+  ::view-transition-new(*) {
+    animation: none !important;
+  }
+}

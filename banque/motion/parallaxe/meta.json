@@ -1,0 +1,23 @@
+{
+  "id": "motion/parallaxe",
+  "titre": "Parallaxe",
+  "categorie": "motion",
+  "resume": "Décale légèrement un élément par rapport au scroll, en CSS natif quand c'est possible, sinon par une boucle qui ne tourne qu'à l'écran.",
+  "tags": ["scroll", "parallaxe", "profondeur", "image", "scroll-driven"],
+  "fichiers": ["parallaxe.css", "parallaxe.js"],
+  "dependances": [],
+  "api": "BQ.parallaxe",
+  "reglages": [
+    { "nom": "data-bq-parallaxe", "defaut": "0.2", "effet": "vitesse : positif = retient le scroll, négatif = devance" },
+    { "nom": "--bq-parallaxe-vitesse", "defaut": "0.2", "effet": "même réglage en CSS, lu si l'attribut est vide" },
+    { "nom": "--bq-parallaxe-force", "defaut": "1", "effet": "multiplicateur ; 0 dans une media query coupe l'effet" },
+    { "nom": "--bq-parallaxe-marge", "defaut": "12%", "effet": "dépassement de l'image dans .bq-parallaxe__cadre" }
+  ],
+  "reduced_motion": "Aucun décalage : les éléments restent à leur place.",
+  "poids": "1,5 ko CSS + 4,6 ko JS",
+  "compatibilite": "Navigateurs evergreen. CSS natif avec animation-timeline (Chrome et Edge 115+, Safari 26+), boucle JS ailleurs ; sans JS, éléments immobiles.",
+  "source": "original",
+  "licence": "usage libre dans les projets d'Hugo",
+  "statut": "non-testé",
+  "cree": "2026-11-12"
+}

@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="fr" data-bq-transition-type="glisse">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Transition de page</title>
+  <link rel="stylesheet" href="../../socle/demo.css">
+  <link rel="stylesheet" href="./transition-page.css">
+  <script src="../../socle/demo.js" defer></script>
+  <script src="./transition-page.js" defer></script>
+  <style>
+    h1 { font: 400 var(--t-3xl) / var(--lh-serre) var(--f-titre); letter-spacing: var(--ls-titre); margin: 0 0 var(--e-4); max-width: 14ch; }
+    h2 { font: 400 var(--t-2xl) / 1.1 var(--f-titre); letter-spacing: var(--ls-titre); margin: 0 0 var(--e-4); }
+    .chapo { max-width: 52ch; color: var(--c-texte-doux); margin: 0 0 var(--e-6); }
+    .projets { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: var(--e-5); margin: 0; padding: 0; list-style: none; }
+    .projets a { display: block; color: var(--c-texte); text-decoration: none; }
+    .projets svg { width: 100%; height: auto; border-radius: var(--r-m); }
+    .projets span { display: block; padding-top: var(--e-3); font: 500 var(--t-l) / 1.2 var(--f-titre); }
+    .projets small { display: block; color: var(--c-texte-doux); font: 400 var(--t-s) / 1.5 var(--f-mono); }
+    .bloc { margin-top: var(--e-8); padding-top: var(--e-6); border-top: 1px solid var(--c-trait); }
+    .onglets { display: flex; gap: var(--e-2); margin-bottom: var(--e-5); }
+    .onglets a, .choix button {
+      padding: 9px 14px; border: 1px solid var(--c-texte); border-radius: var(--r-s); cursor: pointer;
+      background: none; color: var(--c-texte); text-decoration: none; font: 500 var(--t-s) / 1 var(--f-texte);
+    }
+    .onglets a[aria-current], .choix button[aria-pressed="true"] { background: var(--c-texte); color: var(--c-fond); }
+    .vue { background: var(--c-surface); border: 1px solid var(--c-trait); border-radius: var(--r-l); padding: var(--e-6); min-height: 240px; }
+    .vue p { max-width: 54ch; margin: 0 0 var(--e-3); }
+    .vue:focus { outline: none; }
+    .choix { display: flex; flex-wrap: wrap; align-items: center; gap: var(--e-2); margin-bottom: var(--e-6); }
+    .choix .demo-note { margin: 0 var(--e-3) 0 0; }
+  </style>
+</head>
+<body>
+  <main class="demo-section">
+    <div class="choix" role="group" aria-label="Type de transition">
+      <p class="demo-note">data-bq-transition-type sur &lt;html&gt; :</p>
+      <button type="button" data-type="fondu" aria-pressed="false">fondu</button>
+      <button type="button" data-type="glisse" aria-pressed="true">glisse</button>
+      <button type="button" data-type="rideau" aria-pressed="false">rideau</button>
+    </div>
+
+    <p class="demo-note">1. Entre deux documents : cliquez sur un projet. La vignette et le titre voyagent d'une page à l'autre (élément partagé).</p>
+    <h1>Chantiers récents de l'atelier</h1>
+    <p class="chapo">Ouverte en double-clic (file://), la démo peut naviguer sans transition selon le navigateur : c'est le repli prévu. Servie par un serveur local ou en ligne, la transition joue dans les navigateurs qui gèrent les View Transitions entre documents.</p>
+
+    <ul class="projets">
+      <li>
+        <a href="./page-2.html">
+          <svg class="bq-transition-partage" style="--bq-transition-nom: projet-visuel" viewBox="0 0 400 280" role="img" aria-label="Coque de voilier sur ber, vue de profil">
+            <rect width="400" height="280" fill="#cfe0ea"/>
+            <rect y="210" width="400" height="70" fill="#d3cab8"/>
+            <path d="M50 120h300c-10 50-60 78-150 78S60 170 50 120z" fill="#1f5f8b"/>
+            <path d="M50 120h300" stroke="#fbf7f0" stroke-width="6"/>
+            <path d="M190 198l-18 34h56l-18-34z" fill="#1f1b16"/>
+            <path d="M110 190v40M290 190v40" stroke="#5c5348" stroke-width="6" stroke-linecap="round"/>
+          </svg>
+          <span class="bq-transition-partage" style="--bq-transition-nom: projet-titre">Carénage d'un First 30</span>
+          <small>Sablage, primaire époxy, antifouling</small>
+        </a>
+      </li>
+      <li>
+        <a href="./page-2.html">
+          <svg viewBox="0 0 400 280" role="img" aria-label="Pont en teck vu de dessus">
+            <rect width="400" height="280" fill="#8a5a36"/>
+            <path d="M0 40h400M0 80h400M0 120h400M0 160h400M0 200h400M0 240h400" stroke="#1f1b16" stroke-width="3"/>
+            <circle cx="300" cy="140" r="26" fill="#d3cab8"/>
+            <circle cx="300" cy="140" r="10" fill="#5c5348"/>
+          </svg>
+          <span>Pont en teck refait à neuf</span>
+          <small>Dépose, joints, ponçage</small>
+        </a>
+      </li>
+      <li>
+        <a href="./page-2.html">
+          <svg viewBox="0 0 400 280" role="img" aria-label="Moteur in-bord schématisé">
+            <rect width="400" height="280" fill="#e2dac9"/>
+            <rect x="110" y="90" width="180" height="110" rx="10" fill="#5c5348"/>
+            <rect x="140" y="60" width="50" height="30" rx="4" fill="#1f1b16"/>
+            <path d="M290 150h70" stroke="#1f1b16" stroke-width="10" stroke-linecap="round"/>
+            <circle cx="160" cy="145" r="24" fill="#b5532c"/>
+          </svg>
+          <span>Remotorisation d'un pêche-promenade</span>
+          <small>Dépose, alignement, essais en mer</small>
+        </a>
+      </li>
+    </ul>
+
+    <div class="bloc">
+      <p class="demo-note">2. Dans le même document : data-bq-transition + document.startViewTransition. Le sens (avant, arrière) inverse le glissement.</p>
+      <h2>Comment se passe un chantier</h2>
+      <nav class="onglets" aria-label="Étapes du chantier">
+        <a href="#vue-devis" data-bq-transition-vers="devis">Le devis</a>
+        <a href="#vue-chantier" data-bq-transition-vers="chantier">Le chantier</a>
+        <a href="#vue-remise" data-bq-transition-vers="remise">La remise à l'eau</a>
+      </nav>
+      <div data-bq-transition>
+        <section class="vue" id="vue-devis" data-bq-transition-vue="devis">
+          <p><strong>Le devis.</strong> On vient voir le bateau à flot ou à terre, on liste ce qui doit être fait cette saison et ce qui peut attendre.</p>
+          <p>Vous recevez un devis détaillé poste par poste, que vous pouvez accepter en partie.</p>
+        </section>
+        <section class="vue" id="vue-chantier" data-bq-transition-vue="chantier">
+          <p><strong>Le chantier.</strong> Le bateau entre au hangar à la date convenue. Vous recevez des photos à chaque étape importante.</p>
+          <p>Toute découverte en cours de route (osmose, bois gorgé d'eau) fait l'objet d'un appel avant d'aller plus loin.</p>
+        </section>
+        <section class="vue" id="vue-remise" data-bq-transition-vue="remise">
+          <p><strong>La remise à l'eau.</strong> Grutage, contrôle des passe-coques, essai moteur au ponton.</p>
+          <p>On fait le tour du bord ensemble avant de vous rendre les clés.</p>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <script>
+    // Démo seulement : change le type de transition sur <html> (retenu pour page-2 le temps de l'onglet).
+    (function () {
+      var html = document.documentElement;
+      var boutons = document.querySelectorAll(".choix button");
+      function appliquer(type) {
+        html.setAttribute("data-bq-transition-type", type);
+        Array.prototype.forEach.call(boutons, function (b) {
+          b.setAttribute("aria-pressed", b.getAttribute("data-type") === type ? "true" : "false");
+        });
+        try { sessionStorage.setItem("bq-demo-transition", type); } catch (e) {}
+      }
+      try { var garde = sessionStorage.getItem("bq-demo-transition"); if (garde) appliquer(garde); } catch (e) {}
+      Array.prototype.forEach.call(boutons, function (b) {
+        b.addEventListener("click", function () { appliquer(b.getAttribute("data-type")); });
+      });
+    })();
+  </script>
+</body>
+</html>

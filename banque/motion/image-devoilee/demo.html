@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Image dévoilée</title>
+  <link rel="stylesheet" href="../../socle/demo.css">
+  <link rel="stylesheet" href="./image-devoilee.css">
+  <script src="../../socle/demo.js" defer></script>
+  <script src="./image-devoilee.js" defer></script>
+  <style>
+    h2 { font: 400 var(--t-3xl) / var(--lh-serre) var(--f-titre); letter-spacing: var(--ls-titre); margin: var(--e-2) 0 var(--e-5); max-width: 15ch; }
+    .texte { max-width: 44ch; color: var(--c-texte-doux); margin: 0; }
+    .duo { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: var(--e-7); align-items: center; }
+    .cadre { aspect-ratio: 4 / 5; border-radius: var(--r-l); }
+    .cadre--large { aspect-ratio: 16 / 8; }
+    .cadre--rond { aspect-ratio: 1; border-radius: 50%; max-width: 420px; }
+    figure { margin: 0; }
+    figcaption { margin-top: var(--e-3); font-size: var(--t-s); color: var(--c-texte-doux); }
+  </style>
+</head>
+<body>
+  <div class="demo-espace">Descendez</div>
+
+  <section class="demo-section duo">
+    <div>
+      <p class="demo-note">data-bq-devoile (rideau)</p>
+      <h2>La salle, avant le premier service</h2>
+      <p class="texte">Une seule rangée de tables le long de la baie vitrée. Le rideau s'ouvre une fois, à l'arrivée de l'image.</p>
+    </div>
+    <figure>
+      <div class="cadre" data-bq-devoile>
+        <svg class="bq-devoile__image" viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Dessin : une salle de restaurant, trois tables devant une grande fenêtre">
+          <rect width="400" height="500" fill="#e2dac9"/>
+          <rect x="40" y="50" width="320" height="230" fill="#9fb3b0"/>
+          <path d="M146 50 V280 M254 50 V280 M40 160 H360" stroke="#f3efe6" stroke-width="4"/>
+          <rect y="330" width="400" height="170" fill="#cdbf9f"/>
+          <ellipse cx="92" cy="372" rx="58" ry="16" fill="#f3efe6"/><path d="M92 386 V452" stroke="#1f1b16" stroke-width="1.5"/>
+          <ellipse cx="214" cy="404" rx="70" ry="19" fill="#f3efe6"/><path d="M214 421 V496" stroke="#1f1b16" stroke-width="1.5"/>
+          <ellipse cx="338" cy="366" rx="52" ry="14" fill="#f3efe6"/><path d="M338 378 V440" stroke="#1f1b16" stroke-width="1.5"/>
+          <circle cx="214" cy="396" r="7" fill="#b5532c"/>
+        </svg>
+      </div>
+      <figcaption>Onze heures et demie, les nappes viennent d'être posées.</figcaption>
+    </figure>
+  </section>
+
+  <section class="demo-section duo">
+    <figure>
+      <div class="cadre cadre--rond" data-bq-devoile="iris">
+        <svg class="bq-devoile__image" viewBox="0 0 400 400" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Dessin : une assiette vue de dessus">
+          <rect width="400" height="400" fill="#cdbf9f"/>
+          <circle cx="200" cy="200" r="150" fill="#f3efe6"/>
+          <circle cx="200" cy="200" r="104" fill="none" stroke="#d3cab8" stroke-width="1.5"/>
+          <path d="M150 214 C170 160 236 156 252 204 C262 236 220 262 186 250 C166 243 148 232 150 214 Z" fill="#b5532c" opacity="0.8"/>
+          <path d="M168 176 l18 12 M210 162 l8 20 M246 186 l-16 14" stroke="#5c5348" stroke-width="1.5" stroke-linecap="round"/>
+        </svg>
+      </div>
+    </figure>
+    <div>
+      <p class="demo-note">data-bq-devoile="iris"</p>
+      <h2>Une assiette, trois gestes</h2>
+      <p class="texte">L'iris convient aux images carrées ou rondes : un plat vu de dessus, un portrait, un détail.</p>
+    </div>
+  </section>
+
+  <section class="demo-section">
+    <p class="demo-note">data-bq-devoile="diagonale" data-bq-devoile-mode="lie" : suit le scroll, dans les deux sens</p>
+    <div class="cadre cadre--large" data-bq-devoile="diagonale" data-bq-devoile-mode="lie">
+      <svg class="bq-devoile__image" viewBox="0 0 800 400" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Dessin : le passe de la cuisine, des casseroles suspendues">
+        <rect width="800" height="400" fill="#5c5348"/>
+        <rect y="250" width="800" height="150" fill="#1f1b16"/>
+        <path d="M60 70 H740" stroke="#d3cab8" stroke-width="3" stroke-linecap="round"/>
+        <path d="M160 70 V120 M330 70 V110 M500 70 V126 M650 70 V112" stroke="#d3cab8" stroke-width="1.5"/>
+        <path d="M120 120 h80 v44 a40 22 0 0 1 -80 0 Z" fill="#b5532c"/>
+        <path d="M296 110 h68 v34 a34 18 0 0 1 -68 0 Z" fill="#cdbf9f"/>
+        <path d="M452 126 h96 v52 a48 26 0 0 1 -96 0 Z" fill="#9fb3b0"/>
+        <path d="M620 112 h60 v30 a30 16 0 0 1 -60 0 Z" fill="#efd9cc"/>
+        <rect x="80" y="236" width="640" height="14" fill="#cdbf9f"/>
+      </svg>
+    </div>
+  </section>
+  <div class="demo-espace"></div>
+</body>
+</html>

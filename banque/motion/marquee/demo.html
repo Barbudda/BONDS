@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Marquee</title>
+  <link rel="stylesheet" href="../../socle/demo.css">
+  <link rel="stylesheet" href="./marquee.css">
+  <script src="../../socle/demo.js" defer></script>
+  <script src="./marquee.js" defer></script>
+  <style>
+    .bloc { padding: var(--e-7) 0; border-bottom: 1px solid var(--c-trait); }
+    .bloc > .demo-note { padding: 0 var(--gouttiere); margin: 0 0 var(--e-5); }
+    .grand li { font: 400 var(--t-3xl) / 1.1 var(--f-titre); letter-spacing: var(--ls-titre); }
+    .grand li:nth-child(even) { font-style: italic; color: var(--c-accent); }
+    .puce { width: 10px; height: 10px; border-radius: 50%; background: var(--c-texte); flex: none; }
+    .bande { background: var(--c-texte); color: var(--c-fond); padding: 14px 0; --bq-marquee-ecart: 28px; }
+    .bande li { font: 500 var(--t-s) / 1 var(--f-mono); letter-spacing: 0.06em; text-transform: uppercase; }
+    .bande a { color: inherit; text-underline-offset: 4px; }
+    .bande a:focus-visible { outline-color: var(--c-fond); }
+    .commande { margin: var(--e-4) var(--gouttiere) 0; }
+    .commande button {
+      font: 500 var(--t-s) / 1 var(--f-texte); padding: 9px 14px; cursor: pointer;
+      background: none; color: var(--c-texte); border: 1px solid var(--c-texte); border-radius: var(--r-s);
+    }
+    .commande button[aria-pressed="true"] { background: var(--c-texte); color: var(--c-fond); }
+    .contour li { font: 500 var(--t-2xl) / 1.1 var(--f-texte); }
+  </style>
+</head>
+<body>
+  <div class="bloc">
+    <p class="demo-note">CSS pur : deux pistes dans le HTML, la seconde aria-hidden. Vitesse calée à 70 px/s par le script. Pause au survol.</p>
+    <div class="bq-marquee grand" data-bq-marquee data-bq-marquee-vitesse="70" style="--bq-marquee-fondu: 80px">
+      <ul class="bq-marquee__piste">
+        <li>Bar de ligne</li><li class="puce" aria-hidden="true"></li>
+        <li>Asperges des Landes</li><li class="puce" aria-hidden="true"></li>
+        <li>Agneau de lait</li><li class="puce" aria-hidden="true"></li>
+        <li>Fraises gariguettes</li><li class="puce" aria-hidden="true"></li>
+      </ul>
+      <ul class="bq-marquee__piste" aria-hidden="true">
+        <li>Bar de ligne</li><li class="puce"></li>
+        <li>Asperges des Landes</li><li class="puce"></li>
+        <li>Agneau de lait</li><li class="puce"></li>
+        <li>Fraises gariguettes</li><li class="puce"></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="bloc">
+    <p class="demo-note">Une seule piste dans le HTML (le script la duplique), sens droite, liens focalisables (Tab met en pause), bouton de pause.</p>
+    <div class="bq-marquee bande" id="bandeau-infos" data-bq-marquee data-bq-marquee-sens="droite" data-bq-marquee-vitesse="45">
+      <ul class="bq-marquee__piste">
+        <li>Ouvert du mardi au samedi</li>
+        <li><a href="#">Réserver une table</a></li>
+        <li>Menu du marché le midi</li>
+        <li><a href="#">Voir la carte des vins</a></li>
+        <li>Terrasse dès les beaux jours</li>
+      </ul>
+    </div>
+    <p class="commande"><button type="button" data-bq-marquee-bouton="bandeau-infos">Mettre le bandeau en pause</button></p>
+  </div>
+
+  <div class="bloc">
+    <p class="demo-note">data-bq-marquee-scroll="0.8" : le défilement de la page pousse le bandeau, dans un sens puis dans l'autre. Faites défiler.</p>
+    <div class="bq-marquee contour" data-bq-marquee data-bq-marquee-scroll="0.8" data-bq-marquee-vitesse="30">
+      <ul class="bq-marquee__piste">
+        <li>Location de voiliers</li><li class="puce" aria-hidden="true"></li>
+        <li>Sorties à la journée</li><li class="puce" aria-hidden="true"></li>
+        <li>Stages de voile habitable</li><li class="puce" aria-hidden="true"></li>
+        <li>Hivernage et entretien</li><li class="puce" aria-hidden="true"></li>
+      </ul>
+    </div>
+  </div>
+  <div class="demo-espace">Continuez à défiler pour voir la variante scroll</div>
+  <div class="demo-espace"></div>
+</body>
+</html>

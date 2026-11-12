@@ -1,0 +1,68 @@
+/* Accordéon sur <details>/<summary>. Il s'ouvre et se ferme sans JS ; l'animation de hauteur est
+   en CSS pur là où interpolate-size existe, et reprise par accordeon.js ailleurs. */
+.bq-accordeon {
+  border-top: 1px solid var(--c-trait, #d3cab8);
+}
+.bq-accordeon details {
+  border-bottom: 1px solid var(--c-trait, #d3cab8);
+}
+
+.bq-accordeon summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--e-5, 24px);
+  padding: var(--bq-accordeon-marge, var(--e-5, 24px)) 0;
+  cursor: pointer;
+  list-style: none;
+  color: var(--c-texte, #1f1b16);
+  font: 500 var(--t-l, 1.2rem) / 1.3 var(--f-titre, Georgia, serif);
+}
+.bq-accordeon summary::-webkit-details-marker { display: none; }
+.bq-accordeon summary::marker { content: ""; }
+.bq-accordeon summary:focus-visible {
+  outline: 2px solid var(--c-focus, #1f5f8b);
+  outline-offset: 3px;
+  border-radius: var(--r-s, 3px);
+}
+
+/* Icône + qui devient − : le trait vertical pivote et se couche sur l'horizontal. */
+.bq-accordeon__icone {
+  flex: none;
+  width: var(--bq-accordeon-icone, 20px);
+  height: var(--bq-accordeon-icone, 20px);
+  overflow: visible;
+  color: var(--bq-accordeon-couleur-icone, var(--c-accent, #b5532c));
+}
+.bq-accordeon__icone-v {
+  transform-box: fill-box;
+  transform-origin: center;
+  transition: transform var(--bq-accordeon-duree, 380ms) var(--ease-sortie, cubic-bezier(0.16, 1, 0.3, 1));
+}
+.bq-accordeon details[open]:not(.bq-accordeon--ferme) .bq-accordeon__icone-v { transform: rotate(90deg); }
+
+.bq-accordeon__contenu {
+  padding: 0 0 var(--bq-accordeon-marge, var(--e-5, 24px));
+  max-width: var(--bq-accordeon-mesure, 62ch);
+  color: var(--c-texte-doux, #5c5348);
+}
+.bq-accordeon__contenu > :first-child { margin-top: 0; }
+.bq-accordeon__contenu > :last-child { margin-bottom: 0; }
+
+/* Animation native : la hauteur du contenu s'interpole de 0 à auto. */
+@supports (interpolate-size: allow-keywords) {
+  .bq-accordeon { interpolate-size: allow-keywords; }
+  .bq-accordeon details::details-content {
+    block-size: 0;
+    overflow: clip;
+    transition:
+      block-size var(--bq-accordeon-duree, 380ms) var(--ease-sortie, cubic-bezier(0.16, 1, 0.3, 1)),
+      content-visibility var(--bq-accordeon-duree, 380ms) allow-discrete;
+  }
+  .bq-accordeon details[open]::details-content { block-size: auto; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bq-accordeon__icone-v { transition: none; }
+  .bq-accordeon details::details-content { transition: none; }
+}

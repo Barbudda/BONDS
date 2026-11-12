@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cartes empilées</title>
+  <link rel="stylesheet" href="../../socle/demo.css">
+  <link rel="stylesheet" href="./cartes-empilees.css">
+  <script src="../../socle/demo.js" defer></script>
+  <script src="./cartes-empilees.js" defer></script>
+  <style>
+    h2 { font: 400 var(--t-3xl) / var(--lh-serre) var(--f-titre); letter-spacing: var(--ls-titre); margin: var(--e-2) 0 var(--e-7); max-width: 16ch; }
+    .sorties { --bq-empile-haut: 88px; --bq-empile-cran: 18px; --bq-empile-fin: var(--e-7); }
+    .sortie {
+      display: grid; grid-template-columns: 1.1fr 1fr; gap: var(--e-6); align-items: end;
+      min-height: min(62vh, 520px); padding: var(--e-6);
+      background: var(--c-surface); border: 1px solid var(--c-trait); border-radius: var(--r-l);
+    }
+    .sortie:nth-child(2) { background: var(--c-surface-2); }
+    .sortie:nth-child(3) { background: var(--c-accent-doux); }
+    .sortie:nth-child(4) { background: var(--c-texte); color: var(--c-fond); border-color: var(--c-texte); }
+    .sortie:nth-child(4) p { color: #d3cab8; }
+    .sortie h3 { font: 400 var(--t-2xl) / 1.1 var(--f-titre); letter-spacing: var(--ls-titre); margin: 0 0 var(--e-3); }
+    .sortie p { margin: 0; color: var(--c-texte-doux); max-width: 42ch; }
+    .sortie__quand { font: 500 var(--t-s) / 1.3 var(--f-mono); margin-bottom: var(--e-5) !important; }
+    .sortie svg { width: 100%; height: auto; align-self: center; }
+    @media (max-width: 700px) { .sortie { grid-template-columns: 1fr; } .sortie svg { max-width: 220px; } }
+  </style>
+</head>
+<body>
+  <div class="demo-espace">Descendez</div>
+
+  <section class="demo-section">
+    <p class="demo-note">data-bq-empile : chaque carte colle un cran plus bas et rétrécit sous la suivante</p>
+    <h2>Quatre façons de sortir du port</h2>
+    <ol class="bq-empile sorties" data-bq-empile>
+      <li class="bq-empile__carte sortie">
+        <div>
+          <p class="sortie__quand">La demi-journée</p>
+          <h3>Tour de la baie</h3>
+          <p>On longe la côte au moteur puis à la voile, on mouille devant la plage pour le café, retour avant la renverse.</p>
+        </div>
+        <svg viewBox="0 0 240 160" aria-hidden="true"><path d="M20 120 C70 104 120 132 170 116 S220 108 228 114" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><path d="M118 108 V34 L168 100 Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M112 104 V46 L84 100 Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+      </li>
+      <li class="bq-empile__carte sortie">
+        <div>
+          <p class="sortie__quand">La journée</p>
+          <h3>Les îles, par le chenal nord</h3>
+          <p>Départ avec la marée, pique-nique à bord, une heure à terre. Prévoir un coupe-vent, même en août.</p>
+        </div>
+        <svg viewBox="0 0 240 160" aria-hidden="true"><path d="M30 118 C60 70 96 70 120 118 Z M132 118 C150 90 178 90 200 118 Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M14 132 H226" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><circle cx="184" cy="46" r="14" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+      </li>
+      <li class="bq-empile__carte sortie">
+        <div>
+          <p class="sortie__quand">Le soir</p>
+          <h3>Coucher de soleil au large</h3>
+          <p>Deux heures, voiles hautes si le vent le permet. On rentre aux feux, c'est le moment où le port est le plus beau.</p>
+        </div>
+        <svg viewBox="0 0 240 160" aria-hidden="true"><path d="M70 110 a50 50 0 0 1 100 0" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M20 110 H220 M48 126 H192 M80 142 H160" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><path d="M120 40 V24 M72 60 l-12 -10 M168 60 l12 -10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+      </li>
+      <li class="bq-empile__carte sortie">
+        <div>
+          <p class="sortie__quand">Sur demande</p>
+          <h3>Le bateau pour vous seuls</h3>
+          <p>Un anniversaire, une demande, une sortie entre collègues. On construit le parcours ensemble, au téléphone.</p>
+        </div>
+        <svg viewBox="0 0 240 160" aria-hidden="true"><circle cx="120" cy="80" r="52" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M120 28 V132 M68 80 H172 M120 80 l30 -34" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><circle cx="120" cy="80" r="6" fill="currentColor"/></svg>
+      </li>
+    </ol>
+  </section>
+
+  <section class="demo-section">
+    <p class="demo-note">la page reprend son cours</p>
+  </section>
+  <div class="demo-espace"></div>
+</body>
+</html>

@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Brouillage de texte</title>
+  <link rel="stylesheet" href="../../socle/demo.css">
+  <link rel="stylesheet" href="./brouillage-texte.css">
+  <script src="../../socle/demo.js" defer></script>
+  <script src="./brouillage-texte.js" defer></script>
+  <style>
+    .nav { display: flex; flex-wrap: wrap; gap: var(--e-5); margin: 0 0 var(--e-8); padding: 0 0 var(--e-4); border-bottom: 1px solid var(--c-trait); }
+    .nav a { color: var(--c-texte); text-decoration: none; font-size: var(--t-s); letter-spacing: 0.06em; text-transform: uppercase; }
+    .surtitre { display: block; margin: 0 0 var(--e-4); color: var(--c-accent); font-size: var(--t-s); letter-spacing: 0.08em; text-transform: uppercase; }
+    h2 { font: 400 var(--t-3xl) / var(--lh-serre) var(--f-titre); letter-spacing: var(--ls-titre); margin: 0 0 var(--e-5); max-width: 16ch; }
+    .chapo { max-width: 48ch; color: var(--c-texte-doux); margin: 0 0 var(--e-6); }
+    .bouton {
+      display: inline-block; padding: 16px 24px; border: 1px solid var(--c-texte); border-radius: var(--r-s);
+      background: none; color: var(--c-texte); cursor: pointer; text-decoration: none;
+      font-size: var(--t-s); letter-spacing: 0.06em; text-transform: uppercase;
+      transition: background-color var(--d-moyen) ease, color var(--d-moyen) ease;
+    }
+    .bouton:hover { background: var(--c-texte); color: var(--c-fond); }
+    .fiche { margin: var(--e-8) 0 0; display: grid; grid-template-columns: auto 1fr; gap: var(--e-2) var(--e-6); font-size: var(--t-s); }
+    .fiche dt { color: var(--c-texte-doux); font-family: var(--f-mono); }
+    .fiche dd { margin: 0; }
+  </style>
+</head>
+<body>
+  <section class="demo-section">
+    <p class="demo-note">data-bq-brouillage (survol et focus clavier) sur les libellés de navigation</p>
+    <nav class="nav" aria-label="Exemple de navigation">
+      <a href="#" data-bq-brouillage>Prestations</a>
+      <a href="#" data-bq-brouillage>Réalisations</a>
+      <a href="#" data-bq-brouillage>Atelier</a>
+      <a href="#" data-bq-brouillage>Prendre rendez-vous</a>
+    </nav>
+
+    <span class="surtitre" data-bq-brouillage="entree" data-bq-brouillage-duree="1100">Protection céramique</span>
+    <h2>Une carrosserie qui garde son brillant, lavage après lavage</h2>
+    <p class="chapo">Le surtitre au-dessus se décode une fois, quand il entre à l'écran (data-bq-brouillage="entree"). Le titre, lui, ne bouge pas : l'effet est réservé aux petits libellés.</p>
+    <a class="bouton" href="#"><span data-bq-brouillage data-bq-brouillage-duree="500">Demander un devis</span></a>
+
+    <dl class="fiche">
+      <dt>data-bq-brouillage="les-deux"</dt>
+      <dd><span data-bq-brouillage="les-deux">Correction en deux passes</span></dd>
+      <dt>data-bq-brouillage-jeu="01"</dt>
+      <dd><span data-bq-brouillage data-bq-brouillage-jeu="01">Véhicule rendu propre et sec</span></dd>
+      <dt>data-bq-brouillage-pas="90"</dt>
+      <dd><span data-bq-brouillage data-bq-brouillage-pas="90" data-bq-brouillage-duree="1200">Rythme plus lent, plus lisible</span></dd>
+    </dl>
+  </section>
+</body>
+</html>

@@ -1,0 +1,68 @@
+/* Défilement horizontal.
+   Par défaut (sans JS, sur mobile, avec le mouvement réduit) : une rangée qui se fait défiler au
+   doigt, avec scroll-snap. Le JS pose .bq-horizontal--epingle sur grand écran : la section
+   s'allonge, son cadre reste collé et la piste avance pendant le scroll vertical. */
+
+.bq-horizontal { position: relative; }
+
+.bq-horizontal__cadre {
+  display: flex;
+  flex-direction: column;
+  gap: var(--e-5, 24px);
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scroll-snap-type: x mandatory;
+  scroll-padding-inline: var(--bq-horizontal-marge, var(--gouttiere, 24px));
+  scrollbar-width: thin;
+}
+
+.bq-horizontal__entete { padding-inline: var(--bq-horizontal-marge, var(--gouttiere, 24px)); }
+/* En mode natif, l'en-tête ne part pas avec la rangée. */
+.bq-horizontal:not(.bq-horizontal--epingle) .bq-horizontal__entete { position: sticky; left: 0; }
+
+.bq-horizontal__piste {
+  position: relative;
+  display: flex;
+  align-self: flex-start;
+  gap: var(--bq-horizontal-ecart, var(--e-5, 24px));
+  width: max-content;
+  margin: 0;
+  padding: 0 var(--bq-horizontal-marge, var(--gouttiere, 24px));
+  list-style: none;
+}
+.bq-horizontal__piste > * {
+  flex: none;
+  width: var(--bq-horizontal-largeur, min(78vw, 520px));
+  scroll-snap-align: start;
+}
+
+/* La jauge n'a de sens qu'en mode épinglé. */
+.bq-horizontal__jauge { display: none; }
+
+/* Mode épinglé (classe posée par le JS). */
+.bq-horizontal--epingle {
+  height: calc(100vh - var(--bq-horizontal-haut, 0px) + var(--bq-horizontal-distance, 0px) * var(--bq-horizontal-ratio, 1));
+}
+.bq-horizontal--epingle .bq-horizontal__cadre {
+  position: sticky;
+  top: var(--bq-horizontal-haut, 0px);
+  height: calc(100vh - var(--bq-horizontal-haut, 0px));
+  justify-content: center;
+  overflow: hidden;
+  overflow: clip;
+  scroll-snap-type: none;
+}
+.bq-horizontal--epingle .bq-horizontal__piste { will-change: transform; }
+.bq-horizontal--epingle .bq-horizontal__jauge {
+  display: block;
+  height: 2px;
+  margin-inline: var(--bq-horizontal-marge, var(--gouttiere, 24px));
+  background: var(--c-trait, #d3cab8);
+}
+.bq-horizontal__jauge > span {
+  display: block;
+  height: 100%;
+  background: var(--c-accent, #b5532c);
+  transform: scaleX(0);
+  transform-origin: 0 50%;
+}

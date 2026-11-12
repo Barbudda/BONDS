@@ -1,0 +1,104 @@
+/* Liste à aperçu flottant. Sans JS et au tactile, chaque ligne garde sa vignette en bout de
+   ligne. Avec JS et une souris (classe .bq-apercu--pret), les vignettes quittent les lignes et un
+   aperçu unique suit le curseur. */
+.bq-apercu {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid var(--c-trait, #d3cab8);
+}
+
+.bq-apercu__ligne {
+  display: flex;
+  align-items: center;
+  gap: var(--e-5, 24px);
+  padding: var(--bq-apercu-marge, var(--e-5, 24px)) 0;
+  border-bottom: 1px solid var(--c-trait, #d3cab8);
+  color: var(--c-texte, #1f1b16);
+  text-decoration: none;
+  transition: opacity var(--d-moyen, 280ms) ease;
+}
+.bq-apercu__titre {
+  flex: 1;
+  min-width: 0;
+  font: 400 var(--t-2xl, 2rem) / var(--lh-serre, 1.05) var(--f-titre, Georgia, serif);
+  letter-spacing: var(--ls-titre, -0.02em);
+}
+.bq-apercu__detail {
+  flex: none;
+  color: var(--c-texte-doux, #5c5348);
+  font: 400 var(--t-s, 0.875rem) / 1.3 var(--f-mono, ui-monospace, monospace);
+}
+
+/* Vignette dans la ligne : l'état sans JS et tactile. */
+.bq-apercu__visuel {
+  flex: none;
+  width: var(--bq-apercu-vignette, 72px);
+  aspect-ratio: var(--bq-apercu-ratio, 4 / 5);
+  border-radius: var(--r-s, 3px);
+  overflow: hidden;
+}
+.bq-apercu__visuel > *,
+.bq-apercu__vue > * {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.bq-apercu--pret .bq-apercu__visuel { display: none; }
+
+/* Les autres lignes s'effacent un peu : on voit laquelle est décrite par l'aperçu. */
+@media (hover: hover) {
+  .bq-apercu--pret:hover .bq-apercu__ligne:not(:hover) { opacity: var(--bq-apercu-retrait, 0.45); }
+}
+
+/* L'aperçu flottant, créé par le JS dans <body>. */
+.bq-apercu__flottant {
+  position: fixed;
+  left: 0;
+  top: 0;
+  z-index: var(--bq-apercu-z, 40);
+  width: var(--bq-apercu-largeur, clamp(200px, 24vw, 340px));
+  aspect-ratio: var(--bq-apercu-ratio, 4 / 5);
+  pointer-events: none;
+  will-change: transform;
+}
+.bq-apercu__cadre {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  border-radius: var(--bq-apercu-rayon, var(--r-m, 6px));
+  background: var(--c-surface-2, #e2dac9);
+  box-shadow: var(--ombre-m, 0 6px 24px -8px rgb(31 27 22 / 0.18));
+  opacity: 0;
+  transform: scale(0.92);
+  transition:
+    opacity var(--d-rapide, 160ms) ease,
+    transform var(--d-moyen, 280ms) var(--ease-sortie, cubic-bezier(0.16, 1, 0.3, 1));
+}
+.bq-apercu__flottant--visible .bq-apercu__cadre {
+  opacity: 1;
+  transform: none;
+}
+.bq-apercu__vue {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  transform: scale(1.06);
+  transition:
+    opacity var(--d-moyen, 280ms) ease,
+    transform var(--d-lent, 520ms) var(--ease-sortie, cubic-bezier(0.16, 1, 0.3, 1));
+}
+.bq-apercu__vue--active {
+  opacity: 1;
+  transform: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bq-apercu__ligne,
+  .bq-apercu__cadre,
+  .bq-apercu__vue {
+    transition: none;
+    transform: none;
+  }
+}

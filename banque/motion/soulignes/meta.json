@@ -1,0 +1,24 @@
+{
+  "id": "motion/soulignes",
+  "titre": "Soulignés de lien",
+  "categorie": "motion",
+  "resume": "Six soulignements de lien animés en CSS pur, qui suivent le texte sur plusieurs lignes.",
+  "tags": ["survol", "lien", "soulignement", "css", "navigation"],
+  "fichiers": ["soulignes.css"],
+  "dependances": [],
+  "reglages": [
+    { "nom": "bq-souligne--glisse|centre|relance|surligne|epaissit|ondule", "defaut": "aucune", "effet": "choix de la variante (classe)" },
+    { "nom": "--bq-souligne-couleur", "defaut": "currentColor", "effet": "couleur du trait" },
+    { "nom": "--bq-souligne-epaisseur", "defaut": "1px", "effet": "épaisseur du trait au repos" },
+    { "nom": "--bq-souligne-ecart", "defaut": "2px", "effet": "espace entre le texte et le trait" },
+    { "nom": "--bq-souligne-duree", "defaut": "280ms", "effet": "durée de la transition" },
+    { "nom": "--bq-souligne-surlignage", "defaut": "var(--c-accent-doux)", "effet": "couleur du surlignage" }
+  ],
+  "reduced_motion": "Les états changent sans transition, l'onde ne coule pas.",
+  "poids": "6,5 ko CSS",
+  "compatibilite": "Navigateurs evergreen ; la variante ondule demande mask (préfixé pour Safari ancien).",
+  "source": "original",
+  "licence": "usage libre dans les projets d'Hugo",
+  "statut": "non-testé",
+  "cree": "2026-11-12"
+}

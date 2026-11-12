@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="fr" data-bq-transition-type="glisse">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Transition de page : la fiche projet</title>
+  <link rel="stylesheet" href="../../socle/demo.css">
+  <link rel="stylesheet" href="./transition-page.css">
+  <script>
+    // Démo seulement : reprend le type choisi sur demo.html, avant le premier rendu.
+    try {
+      var t = sessionStorage.getItem("bq-demo-transition");
+      if (t) document.documentElement.setAttribute("data-bq-transition-type", t);
+    } catch (e) {}
+  </script>
+  <script src="../../socle/demo.js" defer></script>
+  <style>
+    .retour { display: inline-block; margin-bottom: var(--e-6); color: var(--c-texte); font: 500 var(--t-s) / 1 var(--f-mono); text-underline-offset: 4px; }
+    .fiche { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: var(--e-7); align-items: start; }
+    .fiche svg { width: 100%; height: auto; border-radius: var(--r-l); }
+    h1 { display: inline-block; font: 400 var(--t-3xl) / var(--lh-serre) var(--f-titre); letter-spacing: var(--ls-titre); margin: 0 0 var(--e-5); }
+    .fiche p { max-width: 46ch; margin: 0 0 var(--e-4); }
+    dl { display: grid; grid-template-columns: auto 1fr; gap: var(--e-2) var(--e-5); margin: var(--e-6) 0 0; font: 400 var(--t-s) / 1.5 var(--f-mono); }
+    dt { color: var(--c-texte-doux); }
+    dd { margin: 0; }
+    @media (max-width: 800px) { .fiche { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <main class="demo-section">
+    <a class="retour" href="./demo.html">Retour aux chantiers</a>
+    <div class="fiche">
+      <svg class="bq-transition-partage" style="--bq-transition-nom: projet-visuel" viewBox="0 0 400 280" role="img" aria-label="Coque de voilier sur ber, vue de profil">
+        <rect width="400" height="280" fill="#cfe0ea"/>
+        <rect y="210" width="400" height="70" fill="#d3cab8"/>
+        <path d="M50 120h300c-10 50-60 78-150 78S60 170 50 120z" fill="#1f5f8b"/>
+        <path d="M50 120h300" stroke="#fbf7f0" stroke-width="6"/>
+        <path d="M190 198l-18 34h56l-18-34z" fill="#1f1b16"/>
+        <path d="M110 190v40M290 190v40" stroke="#5c5348" stroke-width="6" stroke-linecap="round"/>
+      </svg>
+      <div>
+        <h1 class="bq-transition-partage" style="--bq-transition-nom: projet-titre">Carénage d'un First 30</h1>
+        <p>La coque portait plusieurs couches d'antifouling écaillées. On est revenu au gelcoat par sablage doux avant de repartir sur une base saine.</p>
+        <p>Deux couches de primaire époxy, puis un antifouling à matrice dure adapté à un bateau qui régate.</p>
+        <dl>
+          <dt>Travaux</dt><dd>Sablage, primaire, antifouling, anodes</dd>
+          <dt>Immobilisation</dt><dd>Deux semaines au hangar</dd>
+          <dt>Saison</dt><dd>Hiver, avant la remise à l'eau</dd>
+        </dl>
+      </div>
+    </div>
+  </main>
+</body>
+</html>

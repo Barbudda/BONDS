@@ -1,0 +1,107 @@
+/* Effets de scroll 100 % CSS (animation-timeline). Aucun JS.
+   Tout est enfermé dans @supports + prefers-reduced-motion : no-preference. Ailleurs, chaque
+   élément garde son état final, sans rien de caché. Quatre effets indépendants :
+     .bq-scroll-natif--lecture    barre de progression de lecture
+     .bq-scroll-natif--deplie     image qui se déplie en entrant
+     .bq-scroll-natif--resserre   titre qui se resserre à sa taille
+     .bq-scroll-natif--fondu      section qui apparaît puis s'efface
+   Attention : `animation` remet animation-timeline à zéro, d'où l'ordre des déclarations. */
+
+/* Sans prise en charge, une barre de lecture figée ne veut rien dire : elle n'existe pas. */
+.bq-scroll-natif--lecture { display: none; }
+
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+
+    /* 1. Barre de lecture : suit le scroll de la page entière. */
+    .bq-scroll-natif--lecture {
+      display: block;
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: var(--bq-scroll-natif-lecture-z, 60);
+      height: var(--bq-scroll-natif-lecture-epaisseur, 3px);
+      background: var(--bq-scroll-natif-lecture-couleur, var(--c-accent, #b5532c));
+      transform-origin: 0 50%;
+      pointer-events: none;
+      animation: bq-scroll-natif-lecture linear both;
+      animation-timeline: scroll(root block);
+    }
+
+    /* 1 bis. Barre liée à un article plutôt qu'à la page : poser .bq-scroll-natif--article sur
+       l'article et .bq-scroll-natif--portee sur un ancêtre commun à l'article et à la barre. */
+    .bq-scroll-natif--portee { timeline-scope: --bq-scroll-natif-article; }
+    .bq-scroll-natif--article { view-timeline: --bq-scroll-natif-article block; }
+    .bq-scroll-natif--lecture.bq-scroll-natif--lecture-article {
+      animation-timeline: --bq-scroll-natif-article;
+      animation-range: contain 0% contain 100%;
+    }
+
+    /* 2. Image qui se déplie : part rognée, arrive pleine. */
+    .bq-scroll-natif--deplie {
+      animation: bq-scroll-natif-deplie linear both;
+      animation-timeline: view();
+      animation-range: var(--bq-scroll-natif-deplie-debut, entry 10%) var(--bq-scroll-natif-deplie-fin, cover 45%);
+    }
+
+    /* 3. Titre qui se resserre : part un peu plus grand et pâle, se pose à sa taille. */
+    .bq-scroll-natif--resserre {
+      transform-origin: var(--bq-scroll-natif-resserre-origine, 0 100%);
+      animation: bq-scroll-natif-resserre linear both;
+      animation-timeline: view();
+      animation-range: var(--bq-scroll-natif-resserre-debut, entry 0%) var(--bq-scroll-natif-resserre-fin, cover 40%);
+    }
+
+    /* 4. Fondu de section : entre par le bas, sort par le haut. */
+    .bq-scroll-natif--fondu {
+      animation: bq-scroll-natif-fondu linear both;
+      animation-timeline: view();
+    }
+  }
+}
+
+@keyframes bq-scroll-natif-lecture {
+  from { transform: scaleX(0); }
+  to { transform: scaleX(1); }
+}
+
+@keyframes bq-scroll-natif-deplie {
+  from {
+    clip-path: inset(var(--bq-scroll-natif-deplie-haut, 12%) var(--bq-scroll-natif-deplie-cote, 20%) round var(--bq-scroll-natif-deplie-rayon, var(--r-l, 14px)));
+  }
+  to {
+    clip-path: inset(0% 0% round var(--bq-scroll-natif-deplie-rayon, var(--r-l, 14px)));
+  }
+}
+
+@keyframes bq-scroll-natif-resserre {
+  from {
+    opacity: var(--bq-scroll-natif-resserre-opacite, 0.3);
+    transform: scale(var(--bq-scroll-natif-resserre-echelle, 1.12));
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* Les repères nommés (entry, exit) évitent deux animations concurrentes sur opacity. */
+@keyframes bq-scroll-natif-fondu {
+  entry 0% {
+    opacity: 0;
+    transform: translate3d(0, var(--bq-scroll-natif-fondu-distance, 40px), 0);
+  }
+  entry 55% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+  exit 45% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+  exit 100% {
+    opacity: 0;
+    transform: translate3d(0, calc(var(--bq-scroll-natif-fondu-distance, 40px) * -1), 0);
+  }
+}

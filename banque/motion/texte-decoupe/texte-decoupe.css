@@ -1,0 +1,46 @@
+/* Texte découpé. Rien n'est caché tant que le JS n'a pas découpé le texte (classe
+   .bq-decoupe--pret posée sur l'élément) : sans JS, le titre reste un titre normal. */
+
+/* Le texte d'origine, gardé pour les lecteurs d'écran. */
+.bq-decoupe__sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* Le masque : clip-path plutôt qu'overflow, pour garder la ligne de base du texte et laisser
+   dépasser jambages et accents (marges négatives). */
+.bq-decoupe__masque {
+  display: inline-block;
+  clip-path: inset(-0.12em -0.15em -0.22em -0.15em);
+}
+.bq-decoupe__masque--ligne { display: block; }
+.bq-decoupe__masque--mot { white-space: nowrap; }
+
+.bq-decoupe__morceau {
+  display: inline-block;
+  transition: transform var(--bq-decoupe-duree, var(--d-tres-lent, 900ms)) var(--ease-sortie, cubic-bezier(0.16, 1, 0.3, 1));
+  transition-delay: calc(var(--bq-decoupe-i, 0) * var(--bq-decoupe-decalage, var(--bq-decoupe-pas, 90ms)));
+}
+.bq-decoupe__masque--ligne > .bq-decoupe__morceau { display: block; }
+
+/* Écart par défaut entre deux morceaux, selon la finesse de la découpe. */
+.bq-decoupe--mots { --bq-decoupe-pas: 45ms; }
+.bq-decoupe--lettres { --bq-decoupe-pas: 22ms; }
+
+/* État caché : chaque morceau attend sous son masque. */
+.bq-decoupe--pret:not(.bq-decoupe--vu) .bq-decoupe__morceau {
+  transform: translate3d(0, var(--bq-decoupe-distance, 125%), 0);
+  will-change: transform;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bq-decoupe__morceau {
+    transition: none !important;
+    transform: none !important;
+  }
+}

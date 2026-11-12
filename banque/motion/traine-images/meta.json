@@ -1,0 +1,29 @@
+{
+  "id": "motion/traine-images",
+  "titre": "Traînée d'images",
+  "categorie": "motion",
+  "resume": "Des images apparaissent sous le curseur au survol d'une zone puis s'effacent, avec un pool recyclé.",
+  "tags": ["curseur", "survol", "images", "portfolio", "web-animations"],
+  "fichiers": ["traine-images.css", "traine-images.js"],
+  "dependances": [],
+  "api": "BQ.traine",
+  "reglages": [
+    { "nom": "data-bq-traine-seuil", "defaut": "90", "effet": "distance en px entre deux apparitions" },
+    { "nom": "data-bq-traine-duree", "defaut": "900", "effet": "durée de vie d'une image en ms" },
+    { "nom": "data-bq-traine-pool", "defaut": "8", "effet": "nombre d'éléments recyclés" },
+    { "nom": "data-bq-traine-rotation", "defaut": "8", "effet": "rotation aléatoire maximale en degrés" },
+    { "nom": "data-bq-traine-derive", "defaut": "28", "effet": "glissement en px dans le sens du geste" },
+    { "nom": "--bq-traine-largeur", "defaut": "180px", "effet": "largeur d'une image" },
+    { "nom": "--bq-traine-ratio", "defaut": "4 / 5", "effet": "proportions d'une image" },
+    { "nom": "--bq-traine-rayon", "defaut": "var(--r-m)", "effet": "arrondi" },
+    { "nom": "--bq-traine-debord", "defaut": "hidden", "effet": "visible pour laisser dépasser les images" },
+    { "nom": "--bq-traine-z", "defaut": "0", "effet": "niveau de la couche d'images" }
+  ],
+  "reduced_motion": "Pas de traînée : les images sources restent affichées en bande statique.",
+  "poids": "1,5 ko CSS + 4,9 ko JS",
+  "compatibilite": "Navigateurs evergreen (Pointer Events, Web Animations) ; bande statique au tactile et sans JS.",
+  "source": "original",
+  "licence": "usage libre dans les projets d'Hugo",
+  "statut": "non-testé",
+  "cree": "2026-11-12"
+}

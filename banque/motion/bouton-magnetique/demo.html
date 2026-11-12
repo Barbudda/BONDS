@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bouton magnétique</title>
+  <link rel="stylesheet" href="../../socle/demo.css">
+  <link rel="stylesheet" href="./bouton-magnetique.css">
+  <script src="../../socle/demo.js" defer></script>
+  <script src="./bouton-magnetique.js" defer></script>
+  <style>
+    h2 { font: 400 var(--t-3xl) / var(--lh-serre) var(--f-titre); letter-spacing: var(--ls-titre); margin: 0 0 var(--e-4); max-width: 15ch; }
+    .chapo { max-width: 46ch; color: var(--c-texte-doux); margin: 0 0 var(--e-6); }
+    .rang { display: flex; flex-wrap: wrap; align-items: center; gap: var(--e-7); }
+    .bouton {
+      padding: 18px 30px; border: 0; border-radius: 999px; cursor: pointer;
+      background: var(--c-accent); color: var(--c-accent-texte);
+      font: 500 var(--t-m) / 1 var(--f-texte); text-decoration: none;
+    }
+    .bouton--contour { background: none; color: var(--c-texte); box-shadow: inset 0 0 0 1px var(--c-texte); }
+    .rond {
+      width: 132px; height: 132px; border-radius: 50%; border: 1px solid var(--c-texte);
+      background: none; color: var(--c-texte); cursor: pointer; text-decoration: none;
+      font: 500 var(--t-s) / 1.25 var(--f-mono); text-align: center;
+    }
+    .rond:hover { background: var(--c-texte); color: var(--c-fond); }
+    .rond, .bouton { transition: background-color var(--d-moyen) ease, color var(--d-moyen) ease, scale var(--d-rapide) var(--ease-sortie); }
+    .bloc { margin-top: var(--e-8); padding-top: var(--e-6); border-top: 1px solid var(--c-trait); }
+  </style>
+</head>
+<body>
+  <section class="demo-section">
+    <p class="demo-note">data-bq-magnetique : approchez le curseur sans survoler</p>
+    <h2>Une planche shapée pour vos vagues, pas pour un catalogue</h2>
+    <p class="chapo">On part de votre poids, de votre niveau et des spots que vous surfez. Premier rendez-vous à l'atelier, sans engagement.</p>
+    <div class="rang">
+      <a class="bouton" href="#" data-bq-magnetique>
+        <span data-bq-magnetique-interieur>Prendre rendez-vous</span>
+      </a>
+      <a class="bouton bouton--contour" href="#" data-bq-magnetique data-bq-magnetique-force="0.2">
+        <span data-bq-magnetique-interieur>Voir les planches en cours</span>
+      </a>
+    </div>
+
+    <div class="bloc">
+      <p class="demo-note">data-bq-magnetique-rayon="140" data-bq-magnetique-force="0.5" : grand rayon, prise forte, à réserver à un seul élément par écran</p>
+      <a class="rond" href="#" data-bq-magnetique data-bq-magnetique-rayon="140" data-bq-magnetique-force="0.5">
+        <span data-bq-magnetique-interieur>Visiter<br>l'atelier</span>
+      </a>
+    </div>
+
+    <div class="bloc">
+      <p class="demo-note">Au clavier (Tab) et au tactile, les boutons ne bougent pas : seul le focus s'affiche.</p>
+    </div>
+  </section>
+</body>
+</html>

@@ -1,0 +1,96 @@
+/* Curseur suiveur : un point collé au pointeur, un anneau qui suit avec retard.
+   Le JS pose les translate ; les changements d'état (taille, fond, étiquette) sont des transitions
+   CSS sur les éléments intérieurs. Rien de tout ça n'existe sans JS ni au tactile. */
+.bq-curseur {
+  position: fixed;
+  left: 0;
+  top: 0;
+  z-index: var(--bq-curseur-z, 9999);
+  pointer-events: none;
+  opacity: 0;
+  color: var(--bq-curseur-couleur, var(--c-texte, #1f1b16));
+  transition: opacity var(--d-rapide, 160ms) ease;
+}
+.bq-curseur--visible { opacity: 1; }
+.bq-curseur--natif { opacity: 0; }
+
+.bq-curseur__point,
+.bq-curseur__anneau {
+  position: absolute;
+  left: 0;
+  top: 0;
+  will-change: transform;
+}
+
+.bq-curseur__point i,
+.bq-curseur__anneau i {
+  display: block;
+  border-radius: 50%;
+  transition:
+    transform var(--d-moyen, 280ms) var(--ease-sortie, cubic-bezier(0.16, 1, 0.3, 1)),
+    background-color var(--d-rapide, 160ms) ease,
+    border-color var(--d-rapide, 160ms) ease;
+}
+.bq-curseur__point i {
+  width: var(--bq-curseur-point, 6px);
+  height: var(--bq-curseur-point, 6px);
+  margin: calc(var(--bq-curseur-point, 6px) / -2) 0 0 calc(var(--bq-curseur-point, 6px) / -2);
+  background: currentColor;
+}
+.bq-curseur__anneau i {
+  width: var(--bq-curseur-taille, 36px);
+  height: var(--bq-curseur-taille, 36px);
+  margin: calc(var(--bq-curseur-taille, 36px) / -2) 0 0 calc(var(--bq-curseur-taille, 36px) / -2);
+  border: 1px solid currentColor;
+}
+
+.bq-curseur__texte {
+  position: absolute;
+  left: 0;
+  top: 0;
+  transform: translate(-50%, -50%) scale(0.6);
+  opacity: 0;
+  white-space: nowrap;
+  color: var(--bq-curseur-etiquette-texte, var(--c-accent-texte, #fbf7f0));
+  font: 500 11px / 1 var(--f-mono, ui-monospace, monospace);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  transition:
+    opacity var(--d-rapide, 160ms) ease,
+    transform var(--d-moyen, 280ms) var(--ease-sortie, cubic-bezier(0.16, 1, 0.3, 1));
+}
+
+/* Sur un lien ou un bouton : l'anneau s'ouvre, le point s'efface. */
+.bq-curseur--lien .bq-curseur__anneau i { transform: scale(var(--bq-curseur-echelle-lien, 1.5)); }
+.bq-curseur--lien .bq-curseur__point i { transform: scale(0); }
+
+/* Sur un média annoncé (data-bq-curseur="voir") : disque plein avec étiquette. */
+.bq-curseur--etiquette .bq-curseur__anneau i {
+  transform: scale(var(--bq-curseur-echelle-etiquette, 2.2));
+  background: var(--bq-curseur-etiquette-fond, var(--c-accent, #b5532c));
+  border-color: transparent;
+}
+.bq-curseur--etiquette .bq-curseur__point i { transform: scale(0); }
+.bq-curseur--etiquette .bq-curseur__texte { opacity: 1; transform: translate(-50%, -50%) scale(1); }
+
+.bq-curseur--presse .bq-curseur__anneau i { transform: scale(0.82); }
+.bq-curseur--presse.bq-curseur--lien .bq-curseur__anneau i { transform: scale(1.25); }
+.bq-curseur--presse.bq-curseur--etiquette .bq-curseur__anneau i { transform: scale(1.95); }
+
+/* Curseur natif conservé : seul l'anneau accompagne. */
+.bq-curseur--sans-point .bq-curseur__point { display: none; }
+
+/* Fusion optionnelle (data-bq-curseur-fusion) : lisible sur clair comme sur sombre. */
+.bq-curseur--fusion { mix-blend-mode: difference; color: #fff; }
+.bq-curseur--fusion.bq-curseur--etiquette .bq-curseur__anneau i { background: #fff; }
+.bq-curseur--fusion .bq-curseur__texte { color: #000; }
+
+/* Le curseur natif n'est masqué qu'après un premier mouvement de souris, et jamais sur les
+   champs, les zones éditables, les iframes ni ce qui porte data-bq-curseur="natif". */
+html.bq-curseur-masque *:not(input):not(textarea):not(select):not(option):not(iframe):not([contenteditable]):not([contenteditable] *):not([data-bq-curseur="natif"]):not([data-bq-curseur="natif"] *) {
+  cursor: none;
+}
+
+@media (prefers-reduced-motion: reduce), (hover: none), (pointer: coarse) {
+  .bq-curseur { display: none; }
+}

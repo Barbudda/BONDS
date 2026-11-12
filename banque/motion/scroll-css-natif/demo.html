@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Scroll CSS natif</title>
+  <link rel="stylesheet" href="../../socle/demo.css">
+  <link rel="stylesheet" href="./scroll-css-natif.css">
+  <script src="../../socle/demo.js" defer></script>
+  <style>
+    body { overflow-x: clip; }
+    .colonne { max-width: 760px; }
+    h1 { font: 400 var(--t-hero) / var(--lh-serre) var(--f-titre); letter-spacing: var(--ls-titre); margin: 0 0 var(--e-5); }
+    h2 { font: 400 var(--t-3xl) / var(--lh-serre) var(--f-titre); letter-spacing: var(--ls-titre); margin: var(--e-3) 0 var(--e-5); }
+    .colonne p { max-width: 58ch; }
+    .chapo { font-size: var(--t-xl); line-height: 1.35; }
+    .photo { margin: var(--e-7) 0; }
+    .photo svg { width: 100%; height: auto; }
+    .photo figcaption { margin-top: var(--e-3); font-size: var(--t-s); color: var(--c-texte-doux); }
+    .encart { background: var(--c-surface); border: 1px solid var(--c-trait); border-radius: var(--r-l); padding: var(--e-6); margin: var(--e-7) 0; }
+    .encart h3 { font: 500 var(--t-xl) / 1.2 var(--f-titre); margin: 0 0 var(--e-3); }
+    .encart p { margin: 0; color: var(--c-texte-doux); }
+    .repli { display: none; padding: var(--e-3) var(--e-4); border: 1px solid var(--c-trait); border-radius: var(--r-m); }
+    @supports not (animation-timeline: view()) { .repli { display: block; } }
+    @media (prefers-reduced-motion: reduce) { .repli { display: block; } }
+  </style>
+</head>
+<body>
+  <div class="bq-scroll-natif--lecture" aria-hidden="true"></div>
+
+  <article class="demo-section colonne">
+    <p class="demo-note repli">Ce navigateur ne gère pas animation-timeline, ou le mouvement réduit est activé : vous voyez le repli statique, tout le contenu est en place.</p>
+    <p class="demo-note">.bq-scroll-natif--lecture (la barre tout en haut)</p>
+    <h1>Le carnet de la cuisine</h1>
+    <p class="chapo">Chaque semaine, la carte change avec ce que le maraîcher dépose le mardi matin. Voici comment on décide.</p>
+    <p>La livraison arrive avant l'ouverture. On étale tout sur le passe, on goûte cru, et on écrit la carte au feutre sur le carrelage avant de la recopier. Ce qui est abîmé part en bouillon, ce qui est beau reste presque tel quel.</p>
+
+    <figure class="photo">
+      <p class="demo-note">.bq-scroll-natif--deplie</p>
+      <svg class="bq-scroll-natif--deplie" viewBox="0 0 760 430" role="img" aria-label="Dessin : une table dressée, deux assiettes et une carafe">
+        <rect width="760" height="430" fill="#e2dac9"/>
+        <rect y="250" width="760" height="180" fill="#cdbf9f"/>
+        <ellipse cx="230" cy="318" rx="118" ry="34" fill="#f3efe6"/>
+        <ellipse cx="230" cy="314" rx="76" ry="20" fill="#efd9cc"/>
+        <ellipse cx="520" cy="338" rx="130" ry="38" fill="#f3efe6"/>
+        <ellipse cx="520" cy="333" rx="84" ry="22" fill="#b5532c" opacity="0.55"/>
+        <path d="M372 150 h44 l10 130 a32 12 0 0 1 -64 0 Z" fill="#9fb3b0" opacity="0.8"/>
+        <path d="M372 150 h44" stroke="#1f1b16" stroke-width="1.5" stroke-linecap="round"/>
+        <path d="M640 250 V96 M612 96 h56" stroke="#5c5348" stroke-width="1.5" stroke-linecap="round"/>
+      </svg>
+      <figcaption>La table six, celle qui donne sur le passe.</figcaption>
+    </figure>
+
+    <p class="demo-note">.bq-scroll-natif--resserre</p>
+    <h2 class="bq-scroll-natif--resserre">Mardi, on goûte tout cru</h2>
+    <p>Un légume qui n'a pas de goût cru n'en aura pas davantage cuit. C'est la seule règle qu'on ne discute pas. Le reste se négocie : la cuisson, la sauce, l'assiette.</p>
+    <p>Quand un produit manque, le plat sort de la carte. On ne le remplace pas par un cousin venu de loin.</p>
+
+    <div class="encart bq-scroll-natif--fondu">
+      <p class="demo-note">.bq-scroll-natif--fondu</p>
+      <h3>Le menu du midi</h3>
+      <p>Une entrée, un plat, écrits le matin même. Le dessert se choisit à table, il y en a toujours deux.</p>
+    </div>
+
+    <p>Le soir, la carte s'allonge un peu. Deux plats de plus, une pièce à partager, et le fromage d'un seul producteur, servi à température.</p>
+
+    <div class="encart bq-scroll-natif--fondu">
+      <h3>Réserver</h3>
+      <p>Par téléphone l'après-midi, ou en passant. La salle est petite, les grandes tables se préviennent quelques jours avant.</p>
+    </div>
+  </article>
+  <div class="demo-espace"></div>
+</body>
+</html>

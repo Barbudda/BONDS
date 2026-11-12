@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Inclinaison 3D</title>
+  <link rel="stylesheet" href="../../socle/demo.css">
+  <link rel="stylesheet" href="./inclinaison.css">
+  <script src="../../socle/demo.js" defer></script>
+  <script src="./inclinaison.js" defer></script>
+  <style>
+    .duo { display: grid; grid-template-columns: minmax(0, 420px) minmax(0, 1fr); gap: var(--e-7); align-items: center; }
+    .fiche {
+      display: block; border-radius: var(--r-l); overflow: hidden; text-decoration: none;
+      background: var(--c-texte); color: var(--c-fond); box-shadow: var(--ombre-m);
+    }
+    .fiche svg { width: 100%; height: auto; }
+    .fiche__texte { padding: var(--e-5); display: grid; gap: var(--e-2); }
+    .fiche__nom { font: 400 var(--t-xl) / 1.1 var(--f-titre); }
+    .fiche__cotes { font: 400 var(--t-s) / 1.4 var(--f-mono); opacity: 0.75; }
+    h2 { font: 400 var(--t-2xl) / var(--lh-serre) var(--f-titre); letter-spacing: var(--ls-titre); margin: 0 0 var(--e-4); max-width: 18ch; }
+    .duo p { color: var(--c-texte-doux); max-width: 44ch; }
+    .rang { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: var(--e-5); margin-top: var(--e-8); }
+    .carte { background: var(--c-surface); border: 1px solid var(--c-trait); border-radius: var(--r-m); padding: var(--e-5); }
+    .carte h3 { font: 500 var(--t-l) / 1.2 var(--f-titre); margin: 0 0 var(--e-2); }
+    .carte p { margin: 0; color: var(--c-texte-doux); }
+    @media (max-width: 760px) { .duo { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <section class="demo-section">
+    <p class="demo-note">data-bq-inclinaison : survolez la fiche (6° au plus, reflet discret)</p>
+    <div class="duo">
+      <a class="fiche" href="#" data-bq-inclinaison>
+        <svg viewBox="0 0 420 300" role="img" aria-label="Planche de surf vue de dessus, posée en diagonale">
+          <rect width="420" height="300" fill="#2c3e46"/>
+          <g transform="rotate(-24 210 150)">
+            <path d="M40 150c40-34 280-40 340 0c-60 40-300 34-340 0z" fill="#efe6d2"/>
+            <path d="M52 150h318" stroke="#b5532c" stroke-width="1.5" stroke-linecap="round"/>
+            <path d="M318 132c14 4 22 10 26 18c-4 8-12 14-26 18z" fill="#b5532c"/>
+          </g>
+        </svg>
+        <span class="fiche__texte">
+          <span class="fiche__nom">Le fish du matin</span>
+          <span class="fiche__cotes">5'8 x 21 x 2 1/2, twin, résine teintée</span>
+        </span>
+      </a>
+      <div>
+        <h2>Une fiche qui se laisse regarder sous la lumière</h2>
+        <p>À utiliser sur la pièce que l'on veut faire toucher du regard : une planche, une bouteille, une carte de membre. Une par écran.</p>
+      </div>
+    </div>
+
+    <div class="rang">
+      <article class="carte" data-bq-inclinaison data-bq-inclinaison-max="3" data-bq-inclinaison-reflet="non">
+        <p class="demo-note">max="3", reflet="non"</p>
+        <h3>Réparation</h3><p>Pets, dérives arrachées, délaminage : devis sous deux jours.</p>
+      </article>
+      <article class="carte" data-bq-inclinaison data-bq-inclinaison-max="3" data-bq-inclinaison-reflet="non">
+        <p class="demo-note">max="3", reflet="non"</p>
+        <h3>Sur mesure</h3><p>Du relevé au glaçage, comptez trois à cinq semaines selon la saison.</p>
+      </article>
+    </div>
+    <p class="demo-note" style="margin-top: var(--e-5)">Sur des cartes de texte, rester à 3° sans reflet : au-delà, le texte devient pénible à lire.</p>
+  </section>
+</body>
+</html>

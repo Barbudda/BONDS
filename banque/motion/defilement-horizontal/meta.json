@@ -1,0 +1,25 @@
+{
+  "id": "motion/defilement-horizontal",
+  "titre": "Défilement horizontal",
+  "categorie": "motion",
+  "resume": "Section épinglée dont le contenu avance horizontalement pendant le scroll vertical ; hauteur calculée, scroll natif avec scroll-snap sur mobile.",
+  "tags": ["scroll", "sticky", "horizontal", "épinglé", "scroll-snap", "étapes"],
+  "fichiers": ["defilement-horizontal.css", "defilement-horizontal.js"],
+  "dependances": [],
+  "api": "BQ.horizontal",
+  "reglages": [
+    { "nom": "data-bq-horizontal-min", "defaut": "800", "effet": "largeur de fenêtre (px) à partir de laquelle la section s'épingle" },
+    { "nom": "--bq-horizontal-largeur", "defaut": "min(78vw, 520px)", "effet": "largeur d'un panneau" },
+    { "nom": "--bq-horizontal-ecart", "defaut": "24px", "effet": "espace entre deux panneaux" },
+    { "nom": "--bq-horizontal-marge", "defaut": "var(--gouttiere)", "effet": "retrait à gauche et à droite de la rangée" },
+    { "nom": "--bq-horizontal-ratio", "defaut": "1", "effet": "scroll vertical nécessaire par pixel horizontal" },
+    { "nom": "--bq-horizontal-haut", "defaut": "0px", "effet": "hauteur d'un en-tête fixe à laisser libre" }
+  ],
+  "reduced_motion": "Pas d'épinglage : la rangée garde son scroll horizontal natif avec scroll-snap.",
+  "poids": "2,2 ko CSS + 5,8 ko JS",
+  "compatibilite": "Navigateurs evergreen ; sans JS ou sous le seuil, scroll horizontal natif.",
+  "source": "original",
+  "licence": "usage libre dans les projets d'Hugo",
+  "statut": "non-testé",
+  "cree": "2026-11-12"
+}

@@ -1,0 +1,60 @@
+/* Traînée d'images. Sans JS, au tactile et en mouvement réduit, les images sources restent
+   affichées en bande statique : rien n'est perdu. Avec JS et une souris, la bande est masquée
+   (classe .bq-traine--pret) et les images apparaissent sous le curseur. */
+[data-bq-traine] {
+  position: relative;
+  isolation: isolate;
+}
+
+[data-bq-traine-images] {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--e-3, 12px);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+[data-bq-traine-images] > * {
+  flex: none;
+  width: calc(var(--bq-traine-largeur, 180px) * 0.6);
+  aspect-ratio: var(--bq-traine-ratio, 4 / 5);
+  border-radius: var(--bq-traine-rayon, var(--r-m, 6px));
+  overflow: hidden;
+}
+[data-bq-traine-images] > * > svg,
+[data-bq-traine-images] > * > img,
+.bq-traine__image > * > svg,
+.bq-traine__image > * > img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.bq-traine--pret [data-bq-traine-images] { display: none; }
+
+.bq-traine__couche {
+  position: absolute;
+  inset: 0;
+  z-index: var(--bq-traine-z, 0);
+  overflow: var(--bq-traine-debord, hidden);
+  border-radius: inherit;
+  pointer-events: none;
+}
+
+.bq-traine__image {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: var(--bq-traine-largeur, 180px);
+  aspect-ratio: var(--bq-traine-ratio, 4 / 5);
+  border-radius: var(--bq-traine-rayon, var(--r-m, 6px));
+  overflow: hidden;
+  opacity: 0;
+  will-change: transform, opacity;
+  box-shadow: var(--ombre-m, 0 6px 24px -8px rgb(31 27 22 / 0.18));
+}
+.bq-traine__image > * {
+  display: block;
+  width: 100%;
+  height: 100%;
+}

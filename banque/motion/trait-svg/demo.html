@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Trait SVG</title>
+  <link rel="stylesheet" href="../../socle/demo.css">
+  <link rel="stylesheet" href="./trait-svg.css">
+  <script src="../../socle/demo.js" defer></script>
+  <script src="./trait-svg.js" defer></script>
+  <style>
+    h2 { font: 400 var(--t-3xl) / var(--lh-serre) var(--f-titre); letter-spacing: var(--ls-titre); margin: var(--e-2) 0 var(--e-5); max-width: 16ch; }
+    .texte { max-width: 46ch; color: var(--c-texte-doux); margin: 0; }
+    .parcours { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: var(--e-7); align-items: start; }
+    .parcours__texte { position: sticky; top: 96px; }
+    .carte { width: 100%; height: auto; }
+    .carte .cote { fill: none; stroke: var(--c-trait); stroke-width: 1.5; stroke-linecap: round; }
+    .carte .route { fill: none; stroke: var(--c-accent); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .carte circle { fill: var(--c-fond); stroke: var(--c-texte); stroke-width: 1.5; }
+    .carte text { font: 500 15px var(--f-texte); fill: var(--c-texte); }
+    .carte .mer { font: 400 13px var(--f-mono); fill: var(--c-texte-doux); letter-spacing: 0.08em; }
+    .signe { display: grid; gap: var(--e-5); justify-items: start; }
+    .signature { width: min(320px, 80%); height: auto; }
+    .signature path { fill: none; stroke: var(--c-texte); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+    .appel { display: flex; align-items: center; gap: var(--e-4); flex-wrap: wrap; }
+    .fleche { width: 120px; height: auto; }
+    .fleche path { fill: none; stroke: var(--c-accent); stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+    .bouton { display: inline-block; padding: 12px 20px; border-radius: var(--r-m); background: var(--c-texte); color: var(--c-fond); text-decoration: none; font-weight: 500; }
+    @media (max-width: 760px) { .parcours { grid-template-columns: 1fr; } .parcours__texte { position: static; } }
+  </style>
+</head>
+<body>
+  <div class="demo-espace">Descendez</div>
+
+  <section class="demo-section parcours">
+    <div class="parcours__texte">
+      <p class="demo-note">data-bq-trait (lié au scroll) ; les points portent data-bq-trait-fixe</p>
+      <h2>Quatre jours le long de la côte</h2>
+      <p class="texte">Le stage descend du nord au sud, un spot par jour selon la houle. La route se trace à mesure que vous descendez la page, et se rembobine si vous remontez.</p>
+    </div>
+    <svg class="carte" data-bq-trait viewBox="0 0 440 900" role="img" aria-label="Carte dessinée : un trajet le long de la côte, de Seignosse à Biarritz, en passant par Hossegor et Capbreton">
+      <path class="cote" data-bq-trait-fixe d="M150 10 C140 150 168 250 150 380 C136 490 176 600 196 700 C206 760 236 830 262 890"/>
+      <text class="mer" x="26" y="430">OCÉAN</text>
+      <path class="route" d="M196 70 C250 120 300 150 250 215 C210 268 200 300 216 350 C232 400 300 420 290 480 C282 530 226 548 232 610 C238 670 330 690 320 760 C316 790 296 808 290 830"/>
+      <circle data-bq-trait-fixe cx="196" cy="70" r="7"/>
+      <text x="216" y="66">Seignosse</text>
+      <circle data-bq-trait-fixe cx="216" cy="350" r="7"/>
+      <text x="236" y="346">Hossegor</text>
+      <circle data-bq-trait-fixe cx="232" cy="610" r="7"/>
+      <text x="252" y="606">Capbreton</text>
+      <circle data-bq-trait-fixe cx="290" cy="830" r="7"/>
+      <text x="310" y="836">Biarritz</text>
+    </svg>
+  </section>
+
+  <section class="demo-section signe">
+    <p class="demo-note">data-bq-trait="entree" data-bq-trait-ordre="suite" : joué une fois, un tracé après l'autre</p>
+    <h2>Chaque planche part signée</h2>
+    <svg class="signature" data-bq-trait="entree" viewBox="0 0 320 120" role="img" aria-label="Signature manuscrite du shaper">
+      <path d="M18 84 C30 30 52 22 56 50 C60 78 34 96 30 78 C26 58 70 40 84 62 C92 76 78 90 90 86 C104 80 104 54 118 56 C130 58 118 86 132 84 C148 82 150 50 164 30 C158 60 156 82 170 84 C186 86 190 58 204 58 C216 58 206 84 220 84 C240 84 252 66 270 60"/>
+      <path d="M36 104 C110 96 200 98 296 92"/>
+    </svg>
+    <div class="appel">
+      <a class="bouton" href="#">Commander une planche</a>
+      <svg class="fleche" data-bq-trait="entree" viewBox="0 0 120 60" aria-hidden="true">
+        <path d="M112 12 C84 4 46 14 14 40"/>
+        <path d="M30 22 L12 41 L38 44"/>
+      </svg>
+    </div>
+  </section>
+  <div class="demo-espace"></div>
+</body>
+</html>

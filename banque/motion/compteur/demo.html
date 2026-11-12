@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Compteur</title>
+  <link rel="stylesheet" href="../../socle/demo.css">
+  <link rel="stylesheet" href="./compteur.css">
+  <script src="../../socle/demo.js" defer></script>
+  <script src="./compteur.js" defer></script>
+  <style>
+    h2 { font: 400 var(--t-3xl) / var(--lh-serre) var(--f-titre); letter-spacing: var(--ls-titre); margin: var(--e-2) 0 var(--e-3); max-width: 16ch; }
+    .intro { max-width: 50ch; color: var(--c-texte-doux); margin: 0 0 var(--e-7); }
+    .fiche { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); margin: 0; border-top: 1px solid var(--c-texte); }
+    .fiche > li { padding: var(--e-5) var(--e-5) var(--e-5) 0; border-bottom: 1px solid var(--c-trait); }
+    .fiche h3 { margin: 0; font-weight: 400; font-size: var(--t-s); color: var(--c-texte-doux); }
+    .fiche .fiche__nombre { color: var(--c-texte); max-width: none; margin: var(--e-2) 0 0; font: 300 var(--t-3xl) / 1 var(--f-titre); letter-spacing: var(--ls-titre); }
+    .fiche p { margin: var(--e-3) 0 0; font-size: var(--t-s); color: var(--c-texte-doux); max-width: 28ch; }
+    .ligne { font-size: var(--t-xl); line-height: 1.4; max-width: 32ch; margin: 0 0 var(--e-5); }
+    .ligne strong { font-weight: 600; color: var(--c-accent); }
+  </style>
+</head>
+<body>
+  <div class="demo-espace">Descendez</div>
+
+  <section class="demo-section">
+    <p class="demo-note">data-bq-compteur : la valeur finale est le texte du HTML</p>
+    <h2>Infuser un sencha, sans se tromper</h2>
+    <p class="intro">Les repères qu'on donne au comptoir avec chaque sachet. Ce sont des points de départ : goûtez, puis ajustez.</p>
+    <ul class="fiche">
+      <li>
+        <h3>Eau</h3>
+        <p class="fiche__nombre"><span data-bq-compteur data-bq-compteur-depuis="20">70 °C</span></p>
+        <p>Laissez l'eau redescendre quelques minutes après l'ébullition.</p>
+      </li>
+      <li>
+        <h3>Feuilles</h3>
+        <p class="fiche__nombre"><span data-bq-compteur data-bq-compteur-delai="120">2,5 g</span></p>
+        <p>Pour une tasse. Une cuillère à café rase, à peu près.</p>
+      </li>
+      <li>
+        <h3>Volume</h3>
+        <p class="fiche__nombre"><span data-bq-compteur data-bq-compteur-delai="240">15 cl</span></p>
+        <p>Une petite tasse : le sencha se boit court.</p>
+      </li>
+      <li>
+        <h3>Temps</h3>
+        <p class="fiche__nombre"><span data-bq-compteur data-bq-compteur-delai="360">90 s</span></p>
+        <p>Au-delà, l'amertume prend le dessus.</p>
+      </li>
+    </ul>
+  </section>
+
+  <section class="demo-section">
+    <p class="demo-note">dans une phrase, avec séparateur de milliers et décimales (montants d'exemple, sans valeur)</p>
+    <p class="ligne">Format monétaire : <strong data-bq-compteur data-bq-compteur-duree="1800">12&#8239;480,50&nbsp;€</strong> s'écrit avec une espace fine et une virgule.</p>
+    <p class="ligne">Avec un préfixe : <strong data-bq-compteur>+ 35 %</strong>, le signe ne bouge pas pendant le décompte.</p>
+  </section>
+  <div class="demo-espace"></div>
+</body>
+</html>

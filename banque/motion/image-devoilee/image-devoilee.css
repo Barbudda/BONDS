@@ -1,0 +1,55 @@
+/* Image dévoilée. Une seule variable, --bq-devoile-p (0 = cachée, 1 = dévoilée), pilote le
+   masque du cadre et le dézoom de l'image. L'état caché n'existe que sous .bq-devoile--pret,
+   classe posée par le script : sans JS l'image est simplement là. */
+
+[data-bq-devoile] {
+  position: relative;
+  overflow: hidden;
+}
+.bq-devoile__image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* rideau (défaut) : deux pans qui s'écartent depuis le centre */
+.bq-devoile--pret {
+  --bq-devoile-p: 0;
+  clip-path: inset(0 calc((1 - var(--bq-devoile-p)) * 50%));
+  will-change: clip-path;
+}
+/* iris : un cercle qui s'ouvre */
+.bq-devoile--pret[data-bq-devoile="iris"] {
+  clip-path: circle(calc(var(--bq-devoile-p) * var(--bq-devoile-rayon, 72%)) at var(--bq-devoile-origine, 50% 50%));
+}
+/* diagonale : un coin qui se découvre depuis le haut à gauche */
+.bq-devoile--pret[data-bq-devoile="diagonale"] {
+  clip-path: polygon(0 0, calc(var(--bq-devoile-p) * 200%) 0, 0 calc(var(--bq-devoile-p) * 200%));
+}
+
+/* L'image part légèrement agrandie et revient à sa taille. */
+.bq-devoile--pret .bq-devoile__image {
+  transform: scale(calc(1 + (1 - var(--bq-devoile-p)) * var(--bq-devoile-zoom, 0.16)));
+  will-change: transform;
+}
+
+/* Mode « entree » : .bq-devoile--vu arrive avec l'élément à l'écran et branche la transition. */
+.bq-devoile--vu {
+  --bq-devoile-p: 1;
+  transition: clip-path var(--bq-devoile-duree, var(--d-tres-lent, 900ms)) var(--ease-sortie, cubic-bezier(0.16, 1, 0.3, 1));
+}
+.bq-devoile--vu .bq-devoile__image {
+  transition: transform calc(var(--bq-devoile-duree, var(--d-tres-lent, 900ms)) * 1.5) var(--ease-sortie, cubic-bezier(0.16, 1, 0.3, 1));
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bq-devoile--pret {
+    clip-path: none !important;
+    transition: none !important;
+  }
+  .bq-devoile--pret .bq-devoile__image {
+    transform: none !important;
+    transition: none !important;
+  }
+}

@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Texte défilant au scroll</title>
+  <link rel="stylesheet" href="../../socle/demo.css">
+  <link rel="stylesheet" href="./texte-defilant-scroll.css">
+  <script src="../../socle/demo.js" defer></script>
+  <script src="./texte-defilant-scroll.js" defer></script>
+  <style>
+    .bandeau { padding: var(--e-7) 0; border-block: 1px solid var(--c-trait); }
+    .ligne { margin: 0; font: 300 var(--t-hero) / 1.1 var(--f-titre); letter-spacing: var(--ls-titre); padding-inline: var(--gouttiere); }
+    .ligne.bq-defilant--actif { padding-inline: 0; }
+    .ligne--accent { color: var(--c-accent); font-style: italic; }
+    .ligne i { font-style: normal; color: var(--c-texte-doux); padding-inline: 0.2em; }
+    .texte { max-width: 50ch; color: var(--c-texte-doux); margin: 0; }
+    h2 { font: 400 var(--t-3xl) / var(--lh-serre) var(--f-titre); letter-spacing: var(--ls-titre); margin: var(--e-2) 0 var(--e-5); max-width: 16ch; }
+  </style>
+</head>
+<body>
+  <div class="demo-espace">Descendez, puis scrollez vite</div>
+
+  <section class="bandeau">
+    <p class="demo-section demo-note" style="padding-block: 0 var(--e-5)">deux lignes en sens opposés : data-bq-defilant-sens="-1" et "1"</p>
+    <p class="ligne bq-defilant" data-bq-defilant>
+      <span class="bq-defilant__piste">Planches shapées à la main <i aria-hidden="true">/</i> Réparations <i aria-hidden="true">/</i> Glaçage sur mesure <i aria-hidden="true">/</i></span>
+    </p>
+    <p class="ligne ligne--accent bq-defilant" data-bq-defilant data-bq-defilant-sens="1">
+      <span class="bq-defilant__piste">Mousse, résine, patience <i aria-hidden="true">/</i> Trois semaines d'atelier <i aria-hidden="true">/</i></span>
+    </p>
+  </section>
+
+  <section class="demo-section">
+    <h2>La ligne suit la page, puis se calme</h2>
+    <p class="texte">La dérive fait avancer le texte tant que l'on scrolle. L'élan le pousse un peu plus loin quand on scrolle vite, puis il revient à sa place, amorti. Remontez : tout repart dans l'autre sens.</p>
+  </section>
+
+  <section class="bandeau">
+    <p class="demo-section demo-note" style="padding-block: 0 var(--e-5)">data-bq-defilant-incline="6" data-bq-defilant-elan="120" : penche avec la vitesse</p>
+    <p class="ligne bq-defilant" data-bq-defilant data-bq-defilant-incline="6" data-bq-defilant-elan="120">
+      <span class="bq-defilant__piste">Houle longue, vent de terre <i aria-hidden="true">/</i> Marée montante <i aria-hidden="true">/</i></span>
+    </p>
+  </section>
+  <div class="demo-espace"></div>
+</body>
+</html>

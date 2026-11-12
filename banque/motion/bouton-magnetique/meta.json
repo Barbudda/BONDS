@@ -1,0 +1,24 @@
+{
+  "id": "motion/bouton-magnetique",
+  "titre": "Bouton magnétique",
+  "categorie": "motion",
+  "resume": "Bouton attiré par le curseur dans un rayon, retour en ressort, inactif au tactile.",
+  "tags": ["survol", "curseur", "bouton", "ressort", "cta"],
+  "fichiers": ["bouton-magnetique.css", "bouton-magnetique.js"],
+  "dependances": [],
+  "api": "BQ.magnetique",
+  "reglages": [
+    { "nom": "data-bq-magnetique-rayon", "defaut": "90", "effet": "distance en px autour du bouton où l'attraction commence" },
+    { "nom": "data-bq-magnetique-force", "defaut": "0.35", "effet": "part de la distance au centre parcourue par le bouton" },
+    { "nom": "--bq-magnetique-pression", "defaut": "0.97", "effet": "échelle du bouton pendant le clic" },
+    { "nom": "init(el, { raideur })", "defaut": "180", "effet": "raideur du ressort de retour" },
+    { "nom": "init(el, { amorti })", "defaut": "14", "effet": "amortissement du ressort, plus bas = plus de rebond" }
+  ],
+  "reduced_motion": "Script inactif, bouton fixe, pas de retour de pression.",
+  "poids": "0,9 ko CSS + 5,3 ko JS",
+  "compatibilite": "Navigateurs evergreen avec Pointer Events ; inactif au tactile ; sans JS le bouton reste un bouton normal.",
+  "source": "original",
+  "licence": "usage libre dans les projets d'Hugo",
+  "statut": "non-testé",
+  "cree": "2026-11-12"
+}

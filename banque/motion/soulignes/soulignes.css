@@ -1,0 +1,122 @@
+/* Six soulignements de lien animés, en CSS pur.
+   Les cinq premiers sont des dégradés en background : ils suivent le texte sur plusieurs lignes.
+   Le sixième (ondulé) passe par un pseudo-élément masqué et demande un lien sur une seule ligne.
+   L'état « actif » vaut pour le survol (appareils qui survolent) et pour le focus clavier. */
+.bq-souligne {
+  color: inherit;
+  text-decoration: none;
+  background-repeat: no-repeat;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+
+/* 1. glisse : le trait entre par la gauche, sort par la droite. */
+.bq-souligne--glisse {
+  background-image: linear-gradient(var(--bq-souligne-couleur, currentColor), var(--bq-souligne-couleur, currentColor));
+  background-position: 100% 100%;
+  background-size: 0% var(--bq-souligne-epaisseur, 1px);
+  padding-bottom: var(--bq-souligne-ecart, 2px);
+  transition: background-size var(--bq-souligne-duree, var(--d-moyen, 280ms)) var(--ease-sortie, cubic-bezier(0.16, 1, 0.3, 1));
+}
+
+/* 2. centre : le trait s'ouvre depuis le milieu. */
+.bq-souligne--centre {
+  background-image: linear-gradient(var(--bq-souligne-couleur, currentColor), var(--bq-souligne-couleur, currentColor));
+  background-position: 50% 100%;
+  background-size: 0% var(--bq-souligne-epaisseur, 1px);
+  padding-bottom: var(--bq-souligne-ecart, 2px);
+  transition: background-size var(--bq-souligne-duree, var(--d-moyen, 280ms)) var(--ease-sortie, cubic-bezier(0.16, 1, 0.3, 1));
+}
+
+/* 3. relance : trait toujours présent, qui sort à droite et revient par la gauche. */
+.bq-souligne--relance {
+  background-image:
+    linear-gradient(var(--bq-souligne-couleur, currentColor), var(--bq-souligne-couleur, currentColor)),
+    linear-gradient(var(--bq-souligne-couleur, currentColor), var(--bq-souligne-couleur, currentColor));
+  background-position: 100% 100%, 0% 100%;
+  background-size: 100% var(--bq-souligne-epaisseur, 1px), 0% var(--bq-souligne-epaisseur, 1px);
+  padding-bottom: var(--bq-souligne-ecart, 2px);
+}
+
+/* 4. surligne : un surlignage monte derrière le texte. */
+.bq-souligne--surligne {
+  background-image: linear-gradient(var(--bq-souligne-surlignage, var(--c-accent-doux, #efd9cc)), var(--bq-souligne-surlignage, var(--c-accent-doux, #efd9cc)));
+  background-position: 0% 100%;
+  background-size: 100% var(--bq-souligne-epaisseur, 1px);
+  padding: 0 0.12em;
+  margin: 0 -0.12em;
+  transition: background-size var(--bq-souligne-duree, var(--d-moyen, 280ms)) var(--ease-sortie, cubic-bezier(0.16, 1, 0.3, 1));
+}
+
+/* 5. epaissit : soulignement natif qui s'épaissit et se rapproche. */
+.bq-souligne--epaissit {
+  text-decoration: underline;
+  text-decoration-color: var(--bq-souligne-couleur, currentColor);
+  text-decoration-thickness: var(--bq-souligne-epaisseur, 1px);
+  text-underline-offset: 0.3em;
+  transition:
+    text-decoration-thickness var(--bq-souligne-duree, var(--d-moyen, 280ms)) var(--ease-sortie, cubic-bezier(0.16, 1, 0.3, 1)),
+    text-underline-offset var(--bq-souligne-duree, var(--d-moyen, 280ms)) var(--ease-sortie, cubic-bezier(0.16, 1, 0.3, 1));
+}
+
+/* 6. ondule : trait ondulé qui se met à couler. Une seule ligne. */
+.bq-souligne--ondule {
+  position: relative;
+  display: inline-block;
+  white-space: nowrap;
+  padding-bottom: 0.3em;
+}
+.bq-souligne--ondule::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 6px;
+  background: var(--bq-souligne-couleur, currentColor);
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='6' viewBox='0 0 16 6'%3E%3Cpath d='M0 3c2 0 2-2 4-2s2 2 4 2 2 2 4 2 2-2 4-2' fill='none' stroke='%23000' stroke-width='1.3' stroke-linecap='round'/%3E%3C/svg%3E") 0 50% / 16px 6px repeat-x;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='6' viewBox='0 0 16 6'%3E%3Cpath d='M0 3c2 0 2-2 4-2s2 2 4 2 2 2 4 2 2-2 4-2' fill='none' stroke='%23000' stroke-width='1.3' stroke-linecap='round'/%3E%3C/svg%3E") 0 50% / 16px 6px repeat-x;
+  opacity: 0.55;
+  transition: opacity var(--d-rapide, 160ms) ease;
+}
+@keyframes bq-souligne-onde {
+  to { -webkit-mask-position: -16px 50%; mask-position: -16px 50%; }
+}
+
+/* États actifs. Le survol est réservé aux appareils qui survolent (pas d'état collé au tactile). */
+@media (hover: hover) {
+  .bq-souligne--glisse:hover { background-position: 0% 100%; background-size: 100% var(--bq-souligne-epaisseur, 1px); }
+  .bq-souligne--centre:hover { background-size: 100% var(--bq-souligne-epaisseur, 1px); }
+  .bq-souligne--relance:hover { animation: bq-souligne-relance calc(var(--bq-souligne-duree, var(--d-moyen, 280ms)) * 2.2) var(--ease-entree-sortie, cubic-bezier(0.65, 0, 0.35, 1)); }
+  .bq-souligne--surligne:hover { background-size: 100% 100%; }
+  .bq-souligne--epaissit:hover { text-decoration-thickness: calc(var(--bq-souligne-epaisseur, 1px) * 3); text-underline-offset: 0.2em; }
+  .bq-souligne--ondule:hover::after { opacity: 1; animation: bq-souligne-onde 700ms linear infinite; }
+}
+.bq-souligne--glisse:focus-visible { background-position: 0% 100%; background-size: 100% var(--bq-souligne-epaisseur, 1px); }
+.bq-souligne--centre:focus-visible { background-size: 100% var(--bq-souligne-epaisseur, 1px); }
+.bq-souligne--surligne:focus-visible { background-size: 100% 100%; }
+.bq-souligne--epaissit:focus-visible { text-decoration-thickness: calc(var(--bq-souligne-epaisseur, 1px) * 3); text-underline-offset: 0.2em; }
+.bq-souligne--ondule:focus-visible::after { opacity: 1; }
+
+@keyframes bq-souligne-relance {
+  0% { background-size: 100% var(--bq-souligne-epaisseur, 1px), 0% var(--bq-souligne-epaisseur, 1px); }
+  45% { background-size: 0% var(--bq-souligne-epaisseur, 1px), 0% var(--bq-souligne-epaisseur, 1px); }
+  55% { background-size: 0% var(--bq-souligne-epaisseur, 1px), 0% var(--bq-souligne-epaisseur, 1px); }
+  100% { background-size: 0% var(--bq-souligne-epaisseur, 1px), 100% var(--bq-souligne-epaisseur, 1px); }
+}
+
+/* Lien de la page courante : état actif permanent, sans animation. */
+.bq-souligne--glisse[aria-current],
+.bq-souligne--centre[aria-current] { background-position: 0% 100%; background-size: 100% var(--bq-souligne-epaisseur, 1px); }
+.bq-souligne--surligne[aria-current] { background-size: 100% 100%; }
+.bq-souligne--epaissit[aria-current] { text-decoration-thickness: calc(var(--bq-souligne-epaisseur, 1px) * 3); }
+.bq-souligne--ondule[aria-current]::after { opacity: 1; }
+
+/* Mouvement réduit : les états changent, sans transition ni onde. */
+@media (prefers-reduced-motion: reduce) {
+  .bq-souligne,
+  .bq-souligne::after {
+    transition: none !important;
+    animation: none !important;
+  }
+}

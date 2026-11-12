@@ -1,0 +1,28 @@
+{
+  "id": "motion/compteur",
+  "titre": "Compteur",
+  "categorie": "motion",
+  "resume": "Nombre qui compte jusqu'à sa valeur en arrivant à l'écran, au format fr-FR, avec décimales, préfixe et suffixe lus dans le HTML.",
+  "tags": ["scroll", "nombre", "chiffre", "compteur", "tabular-nums", "intersection-observer"],
+  "fichiers": ["compteur.css", "compteur.js"],
+  "dependances": [],
+  "api": "BQ.compteur",
+  "reglages": [
+    { "nom": "data-bq-compteur", "defaut": "lu dans le texte", "effet": "valeur d'arrivée en notation JS" },
+    { "nom": "data-bq-compteur-depuis", "defaut": "0", "effet": "valeur de départ" },
+    { "nom": "data-bq-compteur-duree", "defaut": "1400", "effet": "durée du décompte en ms" },
+    { "nom": "data-bq-compteur-delai", "defaut": "0", "effet": "attente avant le départ en ms" },
+    { "nom": "data-bq-compteur-decimales", "defaut": "lu dans le texte", "effet": "nombre de décimales pendant le décompte" },
+    { "nom": "data-bq-compteur-prefixe", "defaut": "lu dans le texte", "effet": "texte avant le nombre" },
+    { "nom": "data-bq-compteur-suffixe", "defaut": "lu dans le texte", "effet": "texte après le nombre" },
+    { "nom": "data-bq-compteur-locale", "defaut": "fr-FR", "effet": "format des nombres" },
+    { "nom": "--bq-compteur-alignement", "defaut": "inherit", "effet": "alignement du nombre dans sa largeur réservée" }
+  ],
+  "reduced_motion": "Pas de décompte : la valeur finale écrite dans le HTML est affichée.",
+  "poids": "0,7 ko CSS + 5,1 ko JS",
+  "compatibilite": "Navigateurs evergreen ; sans JS la valeur finale est affichée.",
+  "source": "original",
+  "licence": "usage libre dans les projets d'Hugo",
+  "statut": "non-testé",
+  "cree": "2026-11-12"
+}

@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Accordéon</title>
+  <link rel="stylesheet" href="../../socle/demo.css">
+  <link rel="stylesheet" href="./accordeon.css">
+  <script src="../../socle/demo.js" defer></script>
+  <script src="./accordeon.js" defer></script>
+  <style>
+    .deux { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: var(--e-7); align-items: start; }
+    h2 { font: 400 var(--t-2xl) / var(--lh-serre) var(--f-titre); letter-spacing: var(--ls-titre); margin: 0 0 var(--e-4); }
+    .deux > div > p { color: var(--c-texte-doux); max-width: 32ch; }
+    .bloc { margin-top: var(--e-8); }
+    @media (max-width: 800px) { .deux { grid-template-columns: 1fr; gap: var(--e-5); } }
+  </style>
+</head>
+<body>
+  <section class="demo-section">
+    <div class="deux">
+      <div>
+        <p class="demo-note">data-bq-accordeon="unique" : une seule réponse ouverte à la fois</p>
+        <h2>Avant de commander une planche</h2>
+        <p>Les questions que l'on nous pose le plus souvent à l'atelier.</p>
+      </div>
+      <div class="bq-accordeon" data-bq-accordeon="unique">
+        <details open>
+          <summary>
+            Combien de temps faut-il pour une planche sur mesure ?
+            <svg class="bq-accordeon__icone" viewBox="0 0 20 20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+              <path d="M3 10h14"/><path class="bq-accordeon__icone-v" d="M10 3v14"/>
+            </svg>
+          </summary>
+          <div class="bq-accordeon__contenu">
+            <p>Comptez trois à cinq semaines entre le relevé et la remise. Le shape lui-même prend deux jours ; c'est la stratification, le séchage et le ponçage qui demandent du temps.</p>
+            <p>En pleine saison, la file d'attente s'allonge : mieux vaut commander à l'automne pour le printemps.</p>
+          </div>
+        </details>
+        <details>
+          <summary>
+            Je débute, est-ce qu'une planche sur mesure a du sens ?
+            <svg class="bq-accordeon__icone" viewBox="0 0 20 20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+              <path d="M3 10h14"/><path class="bq-accordeon__icone-v" d="M10 3v14"/>
+            </svg>
+          </summary>
+          <div class="bq-accordeon__contenu">
+            <p>Oui, à condition de rester sur un volume généreux. On vous orientera vers un mini-malibu ou un longboard, plus tolérants, plutôt que vers la planche de vos rêves.</p>
+          </div>
+        </details>
+        <details>
+          <summary>
+            Peut-on choisir la couleur et la décoration ?
+            <svg class="bq-accordeon__icone" viewBox="0 0 20 20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+              <path d="M3 10h14"/><path class="bq-accordeon__icone-v" d="M10 3v14"/>
+            </svg>
+          </summary>
+          <div class="bq-accordeon__contenu">
+            <p>Résine teintée, pinlines, incrustation de tissu : tout se discute au moment du relevé. Certaines teintes foncées chauffent au soleil et demandent plus de soin.</p>
+          </div>
+        </details>
+        <details>
+          <summary>
+            Réparez-vous les planches d'autres ateliers ?
+            <svg class="bq-accordeon__icone" viewBox="0 0 20 20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+              <path d="M3 10h14"/><path class="bq-accordeon__icone-v" d="M10 3v14"/>
+            </svg>
+          </summary>
+          <div class="bq-accordeon__contenu">
+            <p>Oui, toutes les planches en polyester et en époxy. Déposez-la à l'atelier, on vous donne un délai après l'avoir vue sèche.</p>
+          </div>
+        </details>
+      </div>
+    </div>
+
+    <div class="deux bloc">
+      <div>
+        <p class="demo-note">data-bq-accordeon : chaque volet est indépendant</p>
+        <h2>Entretien</h2>
+      </div>
+      <div class="bq-accordeon" data-bq-accordeon>
+        <details>
+          <summary>
+            Rinçage et stockage
+            <svg class="bq-accordeon__icone" viewBox="0 0 20 20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+              <path d="M3 10h14"/><path class="bq-accordeon__icone-v" d="M10 3v14"/>
+            </svg>
+          </summary>
+          <div class="bq-accordeon__contenu">
+            <p>Eau douce après chaque session, séchage à l'ombre, housse ouverte. Jamais dans une voiture au soleil.</p>
+          </div>
+        </details>
+        <details>
+          <summary>
+            Que faire après un choc
+            <svg class="bq-accordeon__icone" viewBox="0 0 20 20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+              <path d="M3 10h14"/><path class="bq-accordeon__icone-v" d="M10 3v14"/>
+            </svg>
+          </summary>
+          <div class="bq-accordeon__contenu">
+            <p>Sortez de l'eau : la mousse boit. Un morceau d'adhésif étanche suffit pour finir la journée, puis laissez sécher avant toute réparation.</p>
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+</body>
+</html>

@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Notifications</title>
+  <link rel="stylesheet" href="../../socle/demo.css">
+  <link rel="stylesheet" href="./notification.css">
+  <script src="../../socle/demo.js" defer></script>
+  <script src="./notification.js" defer></script>
+  <style>
+    h2 { font: 400 var(--t-2xl) / var(--lh-serre) var(--f-titre); letter-spacing: var(--ls-titre); margin: 0 0 var(--e-4); max-width: 18ch; }
+    .chapo { max-width: 50ch; color: var(--c-texte-doux); margin: 0 0 var(--e-6); }
+    .rang { display: flex; flex-wrap: wrap; gap: var(--e-3); margin-bottom: var(--e-7); }
+    .rang button, form button {
+      padding: 12px 18px; border: 1px solid var(--c-texte); border-radius: var(--r-s); cursor: pointer;
+      background: none; color: var(--c-texte); font: 500 var(--t-s) / 1 var(--f-texte);
+    }
+    form { display: grid; gap: var(--e-3); max-width: 380px; padding-top: var(--e-6); border-top: 1px solid var(--c-trait); }
+    label { font: 500 var(--t-s) / 1.2 var(--f-texte); }
+    input, select {
+      font: inherit; color: var(--c-texte); background: var(--c-surface);
+      border: 1px solid var(--c-trait); border-radius: var(--r-s); padding: 10px 12px; width: 100%;
+    }
+    form button { justify-self: start; background: var(--c-texte); color: var(--c-fond); }
+  </style>
+</head>
+<body>
+  <section class="demo-section">
+    <p class="demo-note">data-bq-notifie sur un bouton : aucun code à écrire. Survolez la pile pour suspendre les minuteurs ; au tactile, glissez une carte sur le côté.</p>
+    <h2>Les retours d'un formulaire de réservation</h2>
+    <p class="chapo">Trois tons, une seule forme. Le succès et l'info partent seuls au bout de cinq secondes, l'erreur reste jusqu'à ce qu'on la ferme.</p>
+
+    <div class="rang">
+      <button type="button" data-bq-notifie="succes" data-bq-notifie-titre="Table réservée" data-bq-notifie-texte="Samedi à 20 h, quatre couverts. Un courriel de confirmation vient de partir.">Succès</button>
+      <button type="button" data-bq-notifie="erreur" data-bq-notifie-titre="Créneau complet" data-bq-notifie-texte="Il ne reste plus de table à 20 h ce samedi. Essayez 19 h ou 21 h 30.">Erreur</button>
+      <button type="button" data-bq-notifie="info" data-bq-notifie-texte="La terrasse est fermée en cas de pluie : votre table sera déplacée en salle.">Info</button>
+      <button type="button" data-bq-notifie="info" data-bq-notifie-titre="Notification courte" data-bq-notifie-texte="Celle-ci disparaît au bout de deux secondes." data-bq-notifie-duree="2000">Durée de 2 s</button>
+    </div>
+
+    <form id="reservation" novalidate>
+      <p class="demo-note">Depuis le code : BQ.notification.afficher({ type, titre, texte })</p>
+      <label for="couverts">Nombre de couverts</label>
+      <select id="couverts">
+        <option>2</option><option>4</option><option>6</option><option value="12">12 (grande tablée)</option>
+      </select>
+      <label for="courriel">Votre courriel</label>
+      <input id="courriel" type="email" autocomplete="email" placeholder="prenom@exemple.fr">
+      <button type="submit">Demander la table</button>
+    </form>
+  </section>
+
+  <!-- La zone est dans le HTML dès le départ : les lecteurs d'écran annoncent alors chaque ajout. -->
+  <div data-bq-notification="bas-droite"></div>
+
+  <script>
+    // Démo seulement : faux envoi de formulaire.
+    document.getElementById("reservation").addEventListener("submit", function (e) {
+      e.preventDefault();
+      var courriel = document.getElementById("courriel");
+      var couverts = document.getElementById("couverts").value;
+      if (!courriel.value || courriel.value.indexOf("@") < 1) {
+        window.BQ.notification.afficher({ type: "erreur", titre: "Courriel manquant", texte: "Indiquez une adresse pour recevoir la confirmation." });
+        courriel.focus();
+      } else if (couverts === "12") {
+        window.BQ.notification.afficher({ type: "info", titre: "Grande tablée", texte: "Au-delà de huit couverts, on vous rappelle pour composer le menu." });
+      } else {
+        window.BQ.notification.afficher({ type: "succes", titre: "Demande envoyée", texte: "Table pour " + couverts + ". Réponse sous peu à " + courriel.value + "." });
+      }
+    });
+  </script>
+</body>
+</html>

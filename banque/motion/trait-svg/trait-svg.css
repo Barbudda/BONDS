@@ -1,0 +1,23 @@
+/* Trait SVG. Le script pose pathLength="1" sur chaque tracé et la classe .bq-trait__ligne :
+   la longueur du trait vaut alors 1 quelle que soit sa forme, et --bq-trait-p (0 à 1) dit quelle
+   part est dessinée. Sans JS, aucune de ces règles ne s'applique : le dessin est complet.
+   Le léger dépassement (1.01 / 1.005) évite le point parasite d'une extrémité ronde à 0. */
+
+.bq-trait__ligne {
+  stroke-dasharray: 1 1.01;
+  stroke-dashoffset: calc(1.005 * (1 - var(--bq-trait-p, 1)));
+}
+
+/* Mode « entree » : le trait se dessine d'un coup quand il arrive à l'écran. */
+.bq-trait--entree .bq-trait__ligne {
+  transition: stroke-dashoffset var(--bq-trait-duree, 1400ms) var(--ease-entree-sortie, cubic-bezier(0.65, 0, 0.35, 1));
+  transition-delay: calc(var(--bq-trait-i, 0) * var(--bq-trait-decalage, 220ms));
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bq-trait__ligne {
+    stroke-dasharray: none;
+    stroke-dashoffset: 0;
+    transition: none;
+  }
+}

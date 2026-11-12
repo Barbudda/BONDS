@@ -1,0 +1,29 @@
+{
+  "id": "motion/menu-plein-ecran",
+  "titre": "Menu plein écran",
+  "categorie": "motion",
+  "resume": "Burger qui ouvre un panneau plein écran en rideau, liens en masque décalé, focus piégé, Échap, scroll bloqué.",
+  "tags": ["navigation", "menu", "burger", "clic", "focus-trap", "masque"],
+  "fichiers": ["menu-plein-ecran.css", "menu-plein-ecran.js"],
+  "dependances": [],
+  "api": "BQ.menu",
+  "reglages": [
+    { "nom": "--bq-menu-fond", "defaut": "var(--c-texte)", "effet": "fond du panneau" },
+    { "nom": "--bq-menu-texte", "defaut": "var(--c-fond)", "effet": "couleur des liens et du bouton menu ouvert" },
+    { "nom": "--bq-menu-duree", "defaut": "700ms", "effet": "durée du rideau à l'ouverture" },
+    { "nom": "--bq-menu-delai", "defaut": "220ms", "effet": "attente avant l'entrée du premier lien" },
+    { "nom": "--bq-menu-decalage", "defaut": "70ms", "effet": "écart entre deux liens" },
+    { "nom": "--bq-menu-corps", "defaut": "var(--t-3xl)", "effet": "taille des liens" },
+    { "nom": "--bq-menu-z", "defaut": "100", "effet": "niveau d'empilement du panneau" },
+    { "nom": "data-bq-menu-libelle", "defaut": "absent", "effet": "span du bouton dont le texte passe à Fermer" },
+    { "nom": "data-bq-menu-fermer", "defaut": "Fermer", "effet": "libellé du bouton menu ouvert" },
+    { "nom": "data-bq-menu-clic=\"garde\"", "defaut": "ferme", "effet": "ne ferme pas le menu au clic sur un lien" }
+  ],
+  "reduced_motion": "Le panneau apparaît et disparaît d'un coup, liens déjà en place, icône sans transition.",
+  "poids": "4,4 ko CSS + 5,4 ko JS",
+  "compatibilite": "Navigateurs evergreen ; sans JS la navigation s'affiche en clair, sans bouton.",
+  "source": "original",
+  "licence": "usage libre dans les projets d'Hugo",
+  "statut": "non-testé",
+  "cree": "2026-11-12"
+}

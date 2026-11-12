@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Soulignés de lien</title>
+  <link rel="stylesheet" href="../../socle/demo.css">
+  <link rel="stylesheet" href="./soulignes.css">
+  <script src="../../socle/demo.js" defer></script>
+  <style>
+    .planche { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: var(--e-7) var(--e-6); }
+    .planche > div { border-top: 1px solid var(--c-trait); padding-top: var(--e-4); }
+    .planche .demo-note { margin: 0 0 var(--e-5); }
+    .grand { font: 400 var(--t-2xl) / 1.15 var(--f-titre); letter-spacing: var(--ls-titre); }
+    nav { display: flex; flex-wrap: wrap; gap: var(--e-5); font: 500 var(--t-m) / 1.2 var(--f-texte); margin-bottom: var(--e-7); }
+    .texte { max-width: 58ch; margin-top: var(--e-7); font-size: var(--t-l); }
+  </style>
+</head>
+<body>
+  <section class="demo-section">
+    <p class="demo-note">Survolez, puis parcourez au clavier (Tab). Le lien « Location » montre l'état aria-current="page".</p>
+    <nav aria-label="Exemple de navigation">
+      <a class="bq-souligne bq-souligne--glisse" href="#" aria-current="page">Location</a>
+      <a class="bq-souligne bq-souligne--glisse" href="#">Sorties en mer</a>
+      <a class="bq-souligne bq-souligne--glisse" href="#">Stages</a>
+      <a class="bq-souligne bq-souligne--glisse" href="#">Hivernage</a>
+      <a class="bq-souligne bq-souligne--glisse" href="#">Contact</a>
+    </nav>
+
+    <div class="planche">
+      <div>
+        <p class="demo-note">1. bq-souligne--glisse</p>
+        <a class="bq-souligne bq-souligne--glisse grand" href="#">Louer un voilier à la journée</a>
+      </div>
+      <div>
+        <p class="demo-note">2. bq-souligne--centre</p>
+        <a class="bq-souligne bq-souligne--centre grand" href="#">Voir la flotte</a>
+      </div>
+      <div>
+        <p class="demo-note">3. bq-souligne--relance</p>
+        <a class="bq-souligne bq-souligne--relance grand" href="#">Consulter les marées</a>
+      </div>
+      <div>
+        <p class="demo-note">4. bq-souligne--surligne</p>
+        <a class="bq-souligne bq-souligne--surligne grand" href="#">Préparer sa première sortie</a>
+      </div>
+      <div>
+        <p class="demo-note">5. bq-souligne--epaissit</p>
+        <a class="bq-souligne bq-souligne--epaissit grand" href="#">Lire les conditions de location</a>
+      </div>
+      <div>
+        <p class="demo-note">6. bq-souligne--ondule (une ligne)</p>
+        <a class="bq-souligne bq-souligne--ondule grand" href="#">Prendre le large</a>
+      </div>
+    </div>
+
+    <p class="texte">Dans un paragraphe, les variantes en dégradé suivent le texte quand il passe à la ligne : <a class="bq-souligne bq-souligne--relance" href="#">chaque bateau part avec son armement de sécurité complet et un plein de carburant</a>, et le chef de base fait le tour du bord avec vous avant le départ. Pour les mots à mettre en avant, <a class="bq-souligne bq-souligne--surligne" href="#">le surlignage</a> reste le plus lisible.</p>
+  </section>
+</body>
+</html>

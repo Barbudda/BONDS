@@ -1,0 +1,27 @@
+{
+  "id": "motion/transition-page",
+  "titre": "Transition de page",
+  "categorie": "motion",
+  "resume": "Transitions entre pages avec la View Transitions API : entre documents en CSS seul, dans un même document en JS, repli en navigation normale.",
+  "tags": ["transition", "navigation", "view-transitions", "page", "élément-partagé"],
+  "fichiers": ["transition-page.css", "transition-page.js"],
+  "dependances": [],
+  "api": "BQ.transition",
+  "reglages": [
+    { "nom": "data-bq-transition-type=\"fondu|glisse|rideau\"", "defaut": "fondu", "effet": "type de transition, sur <html>" },
+    { "nom": "--bq-transition-duree", "defaut": "480ms", "effet": "durée de la transition" },
+    { "nom": "--bq-transition-distance", "defaut": "32px", "effet": "longueur du glissement" },
+    { "nom": "--bq-transition-nom", "defaut": "none", "effet": "nom de l'élément partagé (avec la classe bq-transition-partage)" },
+    { "nom": "data-bq-transition", "defaut": "première vue", "effet": "conteneur de vues ; une valeur désigne la vue de départ" },
+    { "nom": "data-bq-transition-vue", "defaut": "requis", "effet": "déclare une vue" },
+    { "nom": "data-bq-transition-vers", "defaut": "requis", "effet": "lien ou bouton qui affiche la vue" },
+    { "nom": "data-bq-transition-focus", "defaut": "la vue", "effet": "élément qui reçoit le focus après la bascule" }
+  ],
+  "reduced_motion": "Aucune transition : navigation et bascule de vue immédiates.",
+  "poids": "3,9 ko CSS + 4,7 ko JS",
+  "compatibilite": "Entre documents : Chrome et Edge 126+, Safari 18.2+ ; même document : Chrome 111+, Safari 18+, Firefox 144+. Ailleurs, navigation normale.",
+  "source": "original",
+  "licence": "usage libre dans les projets d'Hugo",
+  "statut": "non-testé",
+  "cree": "2026-11-12"
+}

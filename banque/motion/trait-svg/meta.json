@@ -1,0 +1,26 @@
+{
+  "id": "motion/trait-svg",
+  "titre": "Trait SVG",
+  "categorie": "motion",
+  "resume": "Tracé SVG qui se dessine avec la progression du scroll ou à l'arrivée à l'écran : signature, flèche, carte de parcours.",
+  "tags": ["scroll", "svg", "tracé", "stroke-dashoffset", "signature", "carte"],
+  "fichiers": ["trait-svg.css", "trait-svg.js"],
+  "dependances": [],
+  "api": "BQ.trait",
+  "reglages": [
+    { "nom": "data-bq-trait=\"scroll|entree\"", "defaut": "scroll", "effet": "lié à la progression du scroll, ou joué une fois à l'arrivée" },
+    { "nom": "data-bq-trait-ordre=\"ensemble|suite\"", "defaut": "ensemble", "effet": "tracés dessinés ensemble ou l'un après l'autre" },
+    { "nom": "data-bq-trait-debut", "defaut": "0.85", "effet": "hauteur d'écran où le dessin commence (mode scroll)" },
+    { "nom": "data-bq-trait-fin", "defaut": "0.5", "effet": "hauteur d'écran où le dessin est fini (mode scroll)" },
+    { "nom": "data-bq-trait-fixe", "defaut": "absent", "effet": "sur un tracé : il ne s'anime pas" },
+    { "nom": "--bq-trait-duree", "defaut": "1400ms", "effet": "durée du tracé en mode entree" },
+    { "nom": "--bq-trait-decalage", "defaut": "220ms", "effet": "écart entre deux tracés en mode entree" }
+  ],
+  "reduced_motion": "Dessin affiché complet d'emblée, sans animation.",
+  "poids": "0,9 ko CSS + 6,2 ko JS",
+  "compatibilite": "Navigateurs evergreen ; sans JS le dessin est complet.",
+  "source": "original",
+  "licence": "usage libre dans les projets d'Hugo",
+  "statut": "non-testé",
+  "cree": "2026-11-12"
+}

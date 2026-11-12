@@ -1,0 +1,32 @@
+/* Inclinaison 3D. Le JS écrit le transform de la carte et celui du reflet ; ce fichier pose le
+   cadre. Sans JS, au tactile et en mouvement réduit, la carte reste à plat. */
+[data-bq-inclinaison] {
+  position: relative;
+}
+@media (hover: hover) {
+  [data-bq-inclinaison]:hover { will-change: transform; }
+}
+
+/* Reflet : une tache de lumière plus grande que la carte, déplacée en transform. */
+.bq-inclinaison__reflet {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  border-radius: inherit;
+  pointer-events: none;
+  opacity: 0;
+  mix-blend-mode: var(--bq-inclinaison-fusion, normal);
+}
+.bq-inclinaison__reflet i {
+  position: absolute;
+  inset: -50%;
+  background: radial-gradient(
+    circle closest-side,
+    rgb(255 255 255 / var(--bq-inclinaison-reflet, 0.16)),
+    rgb(255 255 255 / 0) 100%
+  );
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bq-inclinaison__reflet { display: none; }
+}

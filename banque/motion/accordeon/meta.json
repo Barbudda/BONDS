@@ -1,0 +1,25 @@
+{
+  "id": "motion/accordeon",
+  "titre": "Accordéon",
+  "categorie": "motion",
+  "resume": "FAQ sur details/summary avec hauteur animée (interpolate-size, repli Web Animations) et icône plus/moins.",
+  "tags": ["faq", "accordéon", "clic", "details", "hauteur"],
+  "fichiers": ["accordeon.css", "accordeon.js"],
+  "dependances": [],
+  "api": "BQ.accordeon",
+  "reglages": [
+    { "nom": "data-bq-accordeon=\"unique\"", "defaut": "volets indépendants", "effet": "ouvrir un volet ferme les autres" },
+    { "nom": "--bq-accordeon-duree", "defaut": "380ms", "effet": "durée de l'ouverture et de la fermeture" },
+    { "nom": "--bq-accordeon-marge", "defaut": "var(--e-5)", "effet": "marge verticale du titre et bas du contenu" },
+    { "nom": "--bq-accordeon-icone", "defaut": "20px", "effet": "taille de l'icône" },
+    { "nom": "--bq-accordeon-couleur-icone", "defaut": "var(--c-accent)", "effet": "couleur de l'icône" },
+    { "nom": "--bq-accordeon-mesure", "defaut": "62ch", "effet": "largeur maximale du texte de réponse" }
+  ],
+  "reduced_motion": "Ouverture et fermeture instantanées, icône sans transition.",
+  "poids": "2,4 ko CSS + 5,8 ko JS",
+  "compatibilite": "Tous navigateurs avec details ; hauteur animée en CSS pur avec interpolate-size (Chrome et Edge 131+), par le script ailleurs.",
+  "source": "original",
+  "licence": "usage libre dans les projets d'Hugo",
+  "statut": "non-testé",
+  "cree": "2026-11-12"
+}

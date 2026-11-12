@@ -1,0 +1,25 @@
+{
+  "id": "motion/brouillage-texte",
+  "titre": "Brouillage de texte",
+  "categorie": "motion",
+  "resume": "Libellé en chasse fixe qui se décode de gauche à droite au survol, au focus ou à l'entrée, vrai texte gardé pour les lecteurs d'écran.",
+  "tags": ["texte", "survol", "scramble", "mono", "entrée"],
+  "fichiers": ["brouillage-texte.css", "brouillage-texte.js"],
+  "dependances": [],
+  "api": "BQ.brouillage",
+  "reglages": [
+    { "nom": "data-bq-brouillage=\"survol|entree|les-deux\"", "defaut": "survol", "effet": "déclencheur de l'effet" },
+    { "nom": "data-bq-brouillage-duree", "defaut": "700", "effet": "durée du décodage en ms" },
+    { "nom": "data-bq-brouillage-pas", "defaut": "40", "effet": "intervalle en ms entre deux tirages" },
+    { "nom": "data-bq-brouillage-jeu", "defaut": "ABCDEFGHJKLMNPRSTUVXYZ0123456789/+#", "effet": "caractères tirés au hasard" },
+    { "nom": "--bq-brouillage-police", "defaut": "var(--f-mono)", "effet": "police à chasse fixe" },
+    { "nom": "--bq-brouillage-retrait", "defaut": "0.55", "effet": "opacité des caractères pas encore décodés" }
+  ],
+  "reduced_motion": "Script inactif : texte statique, DOM inchangé.",
+  "poids": "0,9 ko CSS + 5,5 ko JS",
+  "compatibilite": "Navigateurs evergreen ; sans JS le texte est affiché tel quel.",
+  "source": "original",
+  "licence": "usage libre dans les projets d'Hugo",
+  "statut": "non-testé",
+  "cree": "2026-11-12"
+}

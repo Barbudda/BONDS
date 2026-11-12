@@ -1,0 +1,45 @@
+/* Cartes empilées. L'empilement est du CSS pur (position: sticky, chaque carte s'arrête un cran
+   plus bas que la précédente) : il marche sans JS. Le script n'ajoute que la légère réduction
+   des cartes déjà recouvertes.
+   Le conteneur doit rester en display: block : dans une grille, chaque carte serait enfermée
+   dans sa cellule et ne pourrait plus coller. */
+
+.bq-empile {
+  display: block;
+  margin: 0;
+  padding: 0 0 var(--bq-empile-fin, 0px);
+  list-style: none;
+}
+
+.bq-empile__carte {
+  position: sticky;
+  top: calc(var(--bq-empile-haut, 72px) + var(--bq-empile-i, 0) * var(--bq-empile-cran, 16px));
+  transform-origin: 50% 0;
+}
+.bq-empile__carte + .bq-empile__carte { margin-top: var(--bq-empile-ecart, var(--e-6, 40px)); }
+
+/* Rang de chaque carte sans JS (le script le pose aussi, au-delà de huit cartes). */
+.bq-empile__carte:nth-child(2) { --bq-empile-i: 1; }
+.bq-empile__carte:nth-child(3) { --bq-empile-i: 2; }
+.bq-empile__carte:nth-child(4) { --bq-empile-i: 3; }
+.bq-empile__carte:nth-child(5) { --bq-empile-i: 4; }
+.bq-empile__carte:nth-child(6) { --bq-empile-i: 5; }
+.bq-empile__carte:nth-child(7) { --bq-empile-i: 6; }
+.bq-empile__carte:nth-child(8) { --bq-empile-i: 7; }
+
+/* --plat : une carte est plus haute que l'écran, on renonce à l'empilement (posé par le JS).
+   --mesure : état transitoire, le temps de lire les positions naturelles. */
+.bq-empile--plat .bq-empile__carte,
+.bq-empile--mesure .bq-empile__carte {
+  position: relative;
+  top: auto;
+  transform: none !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bq-empile__carte {
+    position: relative;
+    top: auto;
+    transform: none !important;
+  }
+}

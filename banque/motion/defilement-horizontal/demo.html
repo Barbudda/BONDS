@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Défilement horizontal</title>
+  <link rel="stylesheet" href="../../socle/demo.css">
+  <link rel="stylesheet" href="./defilement-horizontal.css">
+  <script src="../../socle/demo.js" defer></script>
+  <script src="./defilement-horizontal.js" defer></script>
+  <style>
+    h2 { font: 400 var(--t-3xl) / var(--lh-serre) var(--f-titre); letter-spacing: var(--ls-titre); margin: var(--e-2) 0 0; max-width: 18ch; }
+    .passes { --bq-horizontal-largeur: min(80vw, 460px); }
+    .passe { display: grid; gap: var(--e-4); align-content: start; }
+    .passe__vue { aspect-ratio: 4 / 3; border-radius: var(--r-l); background: var(--c-surface); border: 1px solid var(--c-trait); overflow: hidden; }
+    .passe__vue svg { width: 100%; height: 100%; }
+    .passe h3 { font: 500 var(--t-xl) / 1.2 var(--f-titre); margin: 0; }
+    .passe p { margin: 0; color: var(--c-texte-doux); max-width: 40ch; }
+    .passe a { color: var(--c-texte); text-underline-offset: 3px; }
+    .suite { max-width: 52ch; }
+  </style>
+</head>
+<body>
+  <div class="demo-espace">Descendez</div>
+
+  <section class="bq-horizontal passes" data-bq-horizontal aria-labelledby="titre-passes">
+    <div class="bq-horizontal__cadre">
+      <div class="bq-horizontal__entete">
+        <p class="demo-note">data-bq-horizontal : épinglé à partir de 800 px, scroll natif en dessous</p>
+        <h2 id="titre-passes">Une préparation complète, passe après passe</h2>
+      </div>
+      <ol class="bq-horizontal__piste">
+        <li class="passe">
+          <div class="passe__vue"><svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="400" height="300" fill="#e2dac9"/><path d="M40 210 C60 150 110 120 170 116 H250 C300 120 340 150 362 210 Z" fill="#9fb3b0"/><path d="M120 60 v40 M170 40 v52 M220 52 v44 M270 66 v36" stroke="#1f1b16" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="2 9"/><rect y="210" width="400" height="90" fill="#cdbf9f"/></svg></div>
+          <h3>Prélavage</h3>
+          <p>Mousse active, temps de pose, rinçage à basse pression. On ne touche pas la carrosserie tant que le sable est dessus.</p>
+        </li>
+        <li class="passe">
+          <div class="passe__vue"><svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="400" height="300" fill="#ebe5d8"/><rect x="60" y="70" width="280" height="170" rx="10" fill="#9fb3b0"/><rect x="150" y="120" width="96" height="60" rx="12" fill="#efd9cc" stroke="#1f1b16" stroke-width="1.5"/><path d="M96 220 l70 -34 M250 150 l60 -30" stroke="#f3efe6" stroke-width="1.5" stroke-linecap="round"/></svg></div>
+          <h3>Décontamination</h3>
+          <p>Barre d'argile et lubrifiant sur chaque panneau, jusqu'à ce que la main glisse sans accrocher.</p>
+        </li>
+        <li class="passe">
+          <div class="passe__vue"><svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="400" height="300" fill="#e2dac9"/><rect x="0" y="150" width="400" height="150" fill="#5c5348"/><circle cx="200" cy="150" r="74" fill="#efd9cc" stroke="#1f1b16" stroke-width="1.5"/><circle cx="200" cy="150" r="16" fill="#1f1b16"/><path d="M146 150 a54 54 0 0 1 54 -54" fill="none" stroke="#b5532c" stroke-width="1.5" stroke-linecap="round"/></svg></div>
+          <h3>Polissage</h3>
+          <p>Deux passes, coupe puis finition, panneau par panneau, sous une lampe qui ne pardonne rien.</p>
+        </li>
+        <li class="passe">
+          <div class="passe__vue"><svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="400" height="300" fill="#9fb3b0"/><path d="M0 200 C100 150 300 150 400 200 V300 H0 Z" fill="#1f1b16"/><path d="M70 196 C150 164 250 164 330 196" fill="none" stroke="#f3efe6" stroke-width="1.5" stroke-linecap="round"/><circle cx="120" cy="90" r="5" fill="#f3efe6"/><circle cx="210" cy="60" r="4" fill="#f3efe6"/><circle cx="290" cy="104" r="6" fill="#f3efe6"/></svg></div>
+          <h3>Protection</h3>
+          <p>Céramique ou cire, selon l'usage de la voiture et le temps que vous voulez passer à l'entretenir.</p>
+        </li>
+        <li class="passe">
+          <div class="passe__vue"><svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="400" height="300" fill="#ebe5d8"/><circle cx="200" cy="160" r="88" fill="#1f1b16"/><circle cx="200" cy="160" r="52" fill="#cdbf9f"/><path d="M200 108 V212 M148 160 H252 M163 123 l74 74 M237 123 l-74 74" stroke="#1f1b16" stroke-width="1.5" stroke-linecap="round"/></svg></div>
+          <h3>Finitions</h3>
+          <p>Jantes, plastiques, vitres, joints. Puis un tour complet à la lumière du jour avant de vous rendre les clés. <a href="#suite">Voir la suite de la page</a></p>
+        </li>
+      </ol>
+      <div class="bq-horizontal__jauge" aria-hidden="true"><span></span></div>
+    </div>
+  </section>
+
+  <section class="demo-section" id="suite" tabindex="-1">
+    <p class="demo-note">la page reprend son cours</p>
+    <p class="suite">Sous 800 px de large, ou avec le mouvement réduit, la même rangée se fait défiler au doigt, chaque étape s'aimantant à gauche. Avec la touche Tab, le lien de la dernière étape amène la page à la bonne hauteur.</p>
+  </section>
+  <div class="demo-espace"></div>
+</body>
+</html>

@@ -1,0 +1,113 @@
+/* Zoom hero : le média part plein écran et se réduit en carte arrondie pendant le scroll.
+   Trois états :
+   1. statique (sans JS et sans animation-timeline, ou mouvement réduit) : un hero plein écran ;
+   2. natif : animation liée au scroll en CSS pur, là où animation-timeline existe ;
+   3. .bq-zoom-hero--js : le script écrit --bq-zoom-hero-p (0 à 1), le CSS calcule le reste.
+   L'arrondi passe par clip-path (et non border-radius) : il est divisé par l'échelle pour
+   garder la valeur demandée à l'écran. */
+
+.bq-zoom-hero { position: relative; }
+
+.bq-zoom-hero__cadre {
+  position: relative;
+  display: grid;
+  min-height: 100vh;
+  min-height: 100svh;
+  overflow: hidden;
+  overflow: clip;
+}
+
+.bq-zoom-hero__media {
+  grid-area: 1 / 1;
+  position: relative;
+  overflow: hidden;
+  transform-origin: 50% var(--bq-zoom-hero-ancrage, 50%);
+}
+.bq-zoom-hero__media > img,
+.bq-zoom-hero__media > video,
+.bq-zoom-hero__media > svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.bq-zoom-hero__contenu {
+  grid-area: 1 / 1;
+  position: relative;
+  z-index: 1;
+  align-self: end;
+  padding: var(--e-7, 64px) var(--gouttiere, 24px);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+
+  /* 2. Natif */
+  @supports (animation-timeline: view()) {
+    .bq-zoom-hero {
+      height: var(--bq-zoom-hero-course, 220vh);
+      view-timeline: --bq-zoom-hero block;
+    }
+    .bq-zoom-hero__cadre {
+      position: sticky;
+      top: 0;
+      min-height: 0;
+      height: 100vh;
+      height: 100svh;
+    }
+    .bq-zoom-hero__media {
+      will-change: transform, clip-path;
+      animation: bq-zoom-hero-media linear both;
+      animation-timeline: --bq-zoom-hero;
+      animation-range: contain 0% contain 100%;
+    }
+    .bq-zoom-hero__contenu {
+      animation: bq-zoom-hero-contenu linear both;
+      animation-timeline: --bq-zoom-hero;
+      animation-range: contain 0% contain 18%;
+    }
+  }
+
+  /* 3. Repli JS */
+  .bq-zoom-hero--js { height: var(--bq-zoom-hero-course, 220vh); }
+  .bq-zoom-hero--js .bq-zoom-hero__cadre {
+    position: sticky;
+    top: 0;
+    min-height: 0;
+    height: 100vh;
+    height: 100svh;
+  }
+  .bq-zoom-hero--js .bq-zoom-hero__media {
+    will-change: transform, clip-path;
+    animation: none;
+    transform: scale(calc(1 - var(--bq-zoom-hero-p, 0) * (1 - var(--bq-zoom-hero-echelle, 0.72))));
+    clip-path: inset(0 round calc(
+      var(--bq-zoom-hero-p, 0) * var(--bq-zoom-hero-rayon, 28px)
+      / (1 - var(--bq-zoom-hero-p, 0) * (1 - var(--bq-zoom-hero-echelle, 0.72)))
+    ));
+  }
+  .bq-zoom-hero--js .bq-zoom-hero__contenu {
+    animation: none;
+    opacity: clamp(0, calc(1 - var(--bq-zoom-hero-p, 0) * 5.5), 1);
+    transform: translate3d(0, calc(var(--bq-zoom-hero-p, 0) * -80px), 0);
+  }
+}
+
+@keyframes bq-zoom-hero-media {
+  from {
+    transform: scale(1);
+    clip-path: inset(0 round 0px);
+  }
+  to {
+    transform: scale(var(--bq-zoom-hero-echelle, 0.72));
+    clip-path: inset(0 round calc(var(--bq-zoom-hero-rayon, 28px) / var(--bq-zoom-hero-echelle, 0.72)));
+  }
+}
+
+@keyframes bq-zoom-hero-contenu {
+  to {
+    opacity: 0;
+    transform: translate3d(0, -36px, 0);
+  }
+}

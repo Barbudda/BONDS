@@ -1,0 +1,29 @@
+{
+  "id": "motion/liste-apercu",
+  "titre": "Liste à aperçu flottant",
+  "categorie": "motion",
+  "resume": "Liste de projets ou de prestations dont l'aperçu suit le curseur avec inertie et se pose à côté de la ligne au clavier.",
+  "tags": ["survol", "curseur", "liste", "portfolio", "inertie"],
+  "fichiers": ["liste-apercu.css", "liste-apercu.js"],
+  "dependances": [],
+  "api": "BQ.apercu",
+  "reglages": [
+    { "nom": "data-bq-apercu-inertie", "defaut": "0.14", "effet": "suivi du curseur, plus bas = plus de retard" },
+    { "nom": "data-bq-apercu-decalage", "defaut": "24", "effet": "écart en px entre le curseur et l'aperçu" },
+    { "nom": "data-bq-apercu-rotation", "defaut": "4", "effet": "inclinaison maximale en degrés pendant le déplacement" },
+    { "nom": "--bq-apercu-largeur", "defaut": "clamp(200px, 24vw, 340px)", "effet": "largeur de l'aperçu flottant" },
+    { "nom": "--bq-apercu-ratio", "defaut": "4 / 5", "effet": "proportions de l'aperçu et des vignettes" },
+    { "nom": "--bq-apercu-rayon", "defaut": "var(--r-m)", "effet": "arrondi de l'aperçu" },
+    { "nom": "--bq-apercu-vignette", "defaut": "72px", "effet": "largeur de la vignette en ligne (tactile, sans JS)" },
+    { "nom": "--bq-apercu-marge", "defaut": "var(--e-5)", "effet": "marge verticale d'une ligne" },
+    { "nom": "--bq-apercu-retrait", "defaut": "0.45", "effet": "opacité des lignes non survolées" },
+    { "nom": "--bq-apercu-z", "defaut": "40", "effet": "niveau d'empilement de l'aperçu" }
+  ],
+  "reduced_motion": "L'aperçu ne suit plus le curseur : il se pose à côté de la ligne survolée ou focalisée, sans transition.",
+  "poids": "2,8 ko CSS + 7,6 ko JS",
+  "compatibilite": "Navigateurs evergreen avec Pointer Events ; vignettes en ligne au tactile et sans JS.",
+  "source": "original",
+  "licence": "usage libre dans les projets d'Hugo",
+  "statut": "non-testé",
+  "cree": "2026-11-12"
+}

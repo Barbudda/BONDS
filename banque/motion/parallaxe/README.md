@@ -1,0 +1,87 @@
+# Parallaxe
+
+## Ce que ça fait
+
+Décale légèrement un élément par rapport au défilement : `data-bq-parallaxe="0.2"` retient 20 %
+du scroll (l'élément paraît plus loin), une valeur négative le fait devancer la page. Quand le
+navigateur gère `animation-timeline: view()`, tout passe par le CSS ; sinon une boucle
+`requestAnimationFrame` prend le relais, uniquement pendant que l'élément est à l'écran.
+
+## Quand s'en servir / quand l'éviter
+
+- Oui : une image dans sa fenêtre, un objet décoratif, deux ou trois éléments à des vitesses
+  différentes pour donner de la profondeur.
+- Non : sur du texte courant, sur un bouton ou un formulaire, sur plus d'une poignée d'éléments
+  par écran. Au-delà de `0.3` l'effet se voit trop et les éléments se chevauchent.
+- Jamais sur un élément `position: sticky` ou `fixed`.
+
+## Intégration
+
+```html
+<link rel="stylesheet" href="parallaxe.css">
+<script src="parallaxe.js" defer></script>
+
+<!-- Un élément libre -->
+<img data-bq-parallaxe="-0.08" src="…" alt="…">
+
+<!-- Une image qui glisse dans son cadre -->
+<div class="bq-parallaxe__cadre" style="aspect-ratio: 4 / 5">
+  <img data-bq-parallaxe="0.12" src="…" alt="…">
+</div>
+```
+
+Le décalage vaut `-vitesse x (distance entre le centre de l'élément et le centre de l'écran)` :
+il est nul quand l'élément est au milieu de l'écran, donc la mise en page d'origine reste juste.
+Le déplacement utilise la propriété `translate` : un `transform` déjà posé sur l'élément est
+conservé.
+
+Sans JS du tout : `class="bq-parallaxe" style="--bq-parallaxe-vitesse: 0.2"` marche dans les
+navigateurs qui gèrent les animations liées au scroll, et reste immobile ailleurs.
+
+## Réglages
+
+| Réglage | Défaut | Effet |
+|---|---|---|
+| `data-bq-parallaxe` | `0.2` | vitesse : positif = retient le scroll, négatif = devance |
+| `--bq-parallaxe-vitesse` | `0.2` | même réglage en CSS (lu si l'attribut est vide) |
+| `--bq-parallaxe-force` | `1` | multiplicateur ; `0` dans une media query coupe l'effet sur mobile |
+| `--bq-parallaxe-marge` | `12%` | dépassement de l'image en haut et en bas de `.bq-parallaxe__cadre` |
+| `BQ.parallaxe.init(el, { natif: false })` | `true` | force la boucle JS (pour tester le repli) |
+
+## Variantes
+
+- Image dans un cadre : `.bq-parallaxe__cadre` + vitesse de `0.08` à `0.15`. Au-delà, monter
+  `--bq-parallaxe-marge` (compter environ `vitesse x 100` en pourcentage).
+- Objets flottants : vitesses de signes opposés sur deux voisins (`0.1` et `-0.06`).
+- Coupé sur mobile : `@media (max-width: 640px) { .ma-section { --bq-parallaxe-force: 0; } }`.
+
+## Accessibilité et mouvement réduit
+
+Avec `prefers-reduced-motion: reduce`, rien ne bouge : ni animation CSS, ni boucle JS. Sans JS,
+les éléments restent à leur place. Le contenu n'est jamais masqué par l'effet.
+
+## Performance
+
+Chemin natif : animation `translate` pilotée par le scroll, sur le compositeur, zéro JS par image.
+Chemin de repli : positions mesurées une fois puis à chaque changement de taille (ResizeObserver
+sur `body`), aucune lecture de mise en page dans la boucle, écriture seulement si la valeur
+change, boucle arrêtée quand aucun élément n'est visible ou que l'onglet est caché.
+
+## Avec React / Next.js
+
+```jsx
+"use client";
+import { useEffect, useRef } from "react";
+
+export function Parallaxe({ vitesse = 0.12, children }) {
+  const ref = useRef(null);
+  useEffect(() => {
+    const r = window.BQ.parallaxe.init(ref.current);
+    return () => r.destroy();
+  }, [vitesse]);
+  return <div ref={ref} data-bq-parallaxe={vitesse}>{children}</div>;
+}
+```
+
+Charger `parallaxe.js` une fois (`<Script strategy="afterInteractive">`) ou transformer l'IIFE en
+module : remplacer `BQ.parallaxe = { init }` par `export { init }`.

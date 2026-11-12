@@ -1,0 +1,25 @@
+{
+  "id": "motion/progression-section",
+  "titre": "Progression par section",
+  "categorie": "motion",
+  "resume": "Repères latéraux qui suivent la section en cours (IntersectionObserver), clic = défilement fluide, aria-current sur le lien actif.",
+  "tags": ["scroll", "navigation", "sections", "ancres", "intersection-observer", "aria-current"],
+  "fichiers": ["progression-section.css", "progression-section.js"],
+  "dependances": [],
+  "api": "BQ.progression",
+  "reglages": [
+    { "nom": "data-bq-progression-ligne", "defaut": "0.4", "effet": "hauteur d'écran que la section traverse pour devenir active" },
+    { "nom": "--bq-progression-bord", "defaut": "20px", "effet": "distance au bord de l'écran" },
+    { "nom": "--bq-progression-trait", "defaut": "28px", "effet": "longueur du repère actif" },
+    { "nom": "--bq-progression-z", "defaut": "40", "effet": "empilement" },
+    { "nom": ".bq-progression--gauche", "defaut": "absent", "effet": "colonne à gauche" },
+    { "nom": ".bq-progression--discret", "defaut": "absent", "effet": "libellé actif visible au survol seulement" }
+  ],
+  "reduced_motion": "Défilement instantané au clic, repères sans transition ; le suivi de section reste actif.",
+  "poids": "3,3 ko CSS + 3,9 ko JS",
+  "compatibilite": "Navigateurs evergreen ; sans JS, liens d'ancre ordinaires. Masqué sous 720 px.",
+  "source": "original",
+  "licence": "usage libre dans les projets d'Hugo",
+  "statut": "non-testé",
+  "cree": "2026-11-12"
+}

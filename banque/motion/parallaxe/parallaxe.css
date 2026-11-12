@@ -1,0 +1,39 @@
+/* Parallaxe légère. Deux chemins, même formule :
+   1. navigateur avec animation-timeline : view()  -> tout se passe ici, en CSS, sans boucle JS
+      (le script se contente de copier la vitesse de l'attribut dans --bq-parallaxe-vitesse) ;
+   2. sinon -> le script déplace l'élément avec requestAnimationFrame tant qu'il est visible.
+   Le déplacement passe par la propriété `translate`, pour ne pas écraser un `transform` existant.
+   Décalage = -vitesse x (distance entre le centre de l'élément et le centre de l'écran). */
+
+@media (prefers-reduced-motion: no-preference) {
+  [data-bq-parallaxe],
+  .bq-parallaxe { will-change: translate; }
+
+  @supports (animation-timeline: view()) {
+    .bq-parallaxe {
+      animation: bq-parallaxe linear both;
+      animation-timeline: view();
+      animation-range: cover 0% cover 100%;
+    }
+  }
+}
+
+@keyframes bq-parallaxe {
+  from { translate: 0 calc(var(--bq-parallaxe-vitesse, 0.2) * var(--bq-parallaxe-force, 1) * (-50vh - 50%)); }
+  to { translate: 0 calc(var(--bq-parallaxe-vitesse, 0.2) * var(--bq-parallaxe-force, 1) * (50vh + 50%)); }
+}
+
+/* Cadre facultatif : une image plus haute que sa fenêtre, qui glisse derrière elle. */
+.bq-parallaxe__cadre {
+  position: relative;
+  overflow: hidden;
+}
+.bq-parallaxe__cadre > [data-bq-parallaxe],
+.bq-parallaxe__cadre > .bq-parallaxe {
+  position: absolute;
+  left: 0;
+  top: calc(var(--bq-parallaxe-marge, 12%) * -1);
+  width: 100%;
+  height: calc(100% + 2 * var(--bq-parallaxe-marge, 12%));
+  object-fit: cover;
+}

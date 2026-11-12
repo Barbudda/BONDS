@@ -1,0 +1,61 @@
+/* Bandeau défilant infini en CSS pur : deux pistes identiques côte à côte, chacune glisse de sa
+   propre largeur plus l'écart, puis recommence. La seconde piste est aria-hidden.
+   Le JS est facultatif : il duplique la piste, cale la vitesse en px/s et gère la variante scroll. */
+.bq-marquee {
+  display: flex;
+  gap: var(--bq-marquee-ecart, var(--e-6, 40px));
+  overflow: hidden;
+  -webkit-mask-image: linear-gradient(to right, transparent, #000 var(--bq-marquee-fondu, 0px), #000 calc(100% - var(--bq-marquee-fondu, 0px)), transparent);
+  mask-image: linear-gradient(to right, transparent, #000 var(--bq-marquee-fondu, 0px), #000 calc(100% - var(--bq-marquee-fondu, 0px)), transparent);
+}
+
+.bq-marquee__piste {
+  display: flex;
+  flex: none;
+  align-items: center;
+  justify-content: space-around;
+  gap: var(--bq-marquee-ecart, var(--e-6, 40px));
+  min-width: 100%;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  white-space: nowrap;
+  animation: bq-marquee var(--bq-marquee-duree, 40s) linear infinite;
+}
+
+[data-bq-marquee-sens="droite"] .bq-marquee__piste { animation-direction: reverse; }
+
+@keyframes bq-marquee {
+  to { transform: translate3d(calc(-100% - var(--bq-marquee-ecart, var(--e-6, 40px))), 0, 0); }
+}
+
+/* Pause : au focus toujours, au survol sur les appareils qui survolent, et sur demande. */
+.bq-marquee:focus-within .bq-marquee__piste,
+.bq-marquee--pause .bq-marquee__piste { animation-play-state: paused; }
+@media (hover: hover) {
+  .bq-marquee:not([data-bq-marquee-survol="continue"]):hover .bq-marquee__piste { animation-play-state: paused; }
+}
+
+/* Variante pilotée par le JS (liée au scroll) : l'animation CSS se tait. */
+.bq-marquee--pilote .bq-marquee__piste {
+  animation: none;
+  will-change: transform;
+}
+
+/* Mouvement réduit : une seule piste, à l'arrêt, qui passe à la ligne. */
+@media (prefers-reduced-motion: reduce) {
+  .bq-marquee {
+    -webkit-mask-image: none;
+    mask-image: none;
+  }
+  .bq-marquee__piste {
+    animation: none;
+    transform: none !important;
+    flex: 1 1 auto;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    min-width: 0;
+    white-space: normal;
+  }
+  .bq-marquee__piste[aria-hidden="true"] { display: none; }
+}

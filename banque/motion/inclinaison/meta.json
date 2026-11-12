@@ -1,0 +1,25 @@
+{
+  "id": "motion/inclinaison",
+  "titre": "Inclinaison 3D",
+  "categorie": "motion",
+  "resume": "Carte qui s'incline de 6° au plus vers le curseur avec un reflet discret, retour amorti.",
+  "tags": ["survol", "curseur", "carte", "3d", "reflet"],
+  "fichiers": ["inclinaison.css", "inclinaison.js"],
+  "dependances": [],
+  "api": "BQ.inclinaison",
+  "reglages": [
+    { "nom": "data-bq-inclinaison-max", "defaut": "6", "effet": "angle maximal en degrés, plafonné à 12" },
+    { "nom": "data-bq-inclinaison-lissage", "defaut": "0.12", "effet": "amorti du suivi et du retour" },
+    { "nom": "data-bq-inclinaison-perspective", "defaut": "900", "effet": "distance de perspective en px" },
+    { "nom": "data-bq-inclinaison-reflet=\"non\"", "defaut": "reflet actif", "effet": "supprime le reflet" },
+    { "nom": "--bq-inclinaison-reflet", "defaut": "0.16", "effet": "opacité maximale du reflet" },
+    { "nom": "--bq-inclinaison-fusion", "defaut": "normal", "effet": "mode de fusion du reflet" }
+  ],
+  "reduced_motion": "Script inactif : carte à plat, sans reflet.",
+  "poids": "0,9 ko CSS + 5,5 ko JS",
+  "compatibilite": "Navigateurs evergreen avec Pointer Events ; inactif au tactile et sans JS.",
+  "source": "original",
+  "licence": "usage libre dans les projets d'Hugo",
+  "statut": "non-testé",
+  "cree": "2026-11-12"
+}

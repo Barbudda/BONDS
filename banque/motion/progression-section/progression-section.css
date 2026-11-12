@@ -1,0 +1,108 @@
+/* Progression par section : une colonne de repères fixée au bord de l'écran. Le repère de la
+   section en cours s'allonge et montre son libellé ; les autres se nomment au survol et au focus.
+   Sans JS, ce sont de simples liens d'ancre. */
+
+.bq-progression {
+  position: fixed;
+  top: 50%;
+  right: var(--bq-progression-bord, 20px);
+  z-index: var(--bq-progression-z, 40);
+  transform: translateY(-50%);
+}
+.bq-progression--gauche {
+  right: auto;
+  left: var(--bq-progression-bord, 20px);
+}
+
+.bq-progression ol,
+.bq-progression ul {
+  display: grid;
+  justify-items: end;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.bq-progression--gauche ol,
+.bq-progression--gauche ul { justify-items: start; }
+
+.bq-progression a {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 10px;
+  min-height: 28px;
+  padding-left: 12px;
+  color: var(--c-texte-doux, #5c5348);
+  font: 500 var(--t-xs, 0.75rem) / 1 var(--f-texte, inherit);
+  text-decoration: none;
+}
+.bq-progression--gauche a {
+  flex-direction: row-reverse;
+  padding-left: 0;
+  padding-right: 12px;
+}
+.bq-progression a:focus-visible {
+  outline: 2px solid var(--c-focus, #1f5f8b);
+  outline-offset: 2px;
+}
+
+/* Le repère : un trait court, qui s'allonge par transform (pas par width). */
+.bq-progression a::after {
+  content: "";
+  flex: none;
+  width: var(--bq-progression-trait, 28px);
+  height: 1.5px;
+  background: currentColor;
+  transform: scaleX(0.4);
+  transform-origin: 100% 50%;
+  transition: transform var(--d-moyen, 280ms) var(--ease-sortie, cubic-bezier(0.16, 1, 0.3, 1));
+}
+.bq-progression--gauche a::after { transform-origin: 0 50%; }
+
+.bq-progression__libelle {
+  padding: 5px 8px;
+  border-radius: var(--r-s, 3px);
+  background: var(--c-fond, #f3efe6);
+  color: var(--c-texte, #1f1b16);
+  white-space: nowrap;
+  opacity: 0;
+  transform: translate3d(6px, 0, 0);
+  transition:
+    opacity var(--d-rapide, 160ms) var(--ease-sortie, cubic-bezier(0.16, 1, 0.3, 1)),
+    transform var(--d-moyen, 280ms) var(--ease-sortie, cubic-bezier(0.16, 1, 0.3, 1));
+}
+.bq-progression--gauche .bq-progression__libelle { transform: translate3d(-6px, 0, 0); }
+
+/* Section en cours */
+.bq-progression a[aria-current] { color: var(--c-accent, #b5532c); }
+.bq-progression a[aria-current]::after { transform: scaleX(1); }
+.bq-progression a[aria-current] .bq-progression__libelle,
+.bq-progression a:focus-visible .bq-progression__libelle {
+  opacity: 1;
+  transform: none;
+}
+/* Variante : le libellé de la section en cours reste caché, il n'apparaît qu'au survol. */
+.bq-progression--discret a[aria-current]:not(:focus-visible) .bq-progression__libelle {
+  opacity: 0;
+  transform: translate3d(6px, 0, 0);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .bq-progression a:hover::after { transform: scaleX(0.75); }
+  .bq-progression a[aria-current]:hover::after { transform: scaleX(1); }
+  .bq-progression a:hover .bq-progression__libelle,
+  .bq-progression--discret a[aria-current]:hover .bq-progression__libelle {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* Sur petit écran un repère latéral gêne la lecture : on le retire (le menu fait le travail). */
+@media (max-width: 720px) {
+  .bq-progression { display: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bq-progression a::after,
+  .bq-progression__libelle { transition: none; }
+}

@@ -1,0 +1,65 @@
+/* Gabarit « vitrine en anneau » : mise en page et colle seulement.
+   Bureau : la scène à gauche, le panneau de 380 px à droite, le tout dans la hauteur de la
+   fenêtre sous l'en-tête. Téléphone : une colonne, le panneau s'amarre sous la scène. */
+
+:root {
+  --vitrine-barre: 0px;                 /* hauteur de la barre des démos, posée par gabarit.js */
+  --bq-look-accent: var(--c-accent);    /* sur :root : la feuille du bas de liste-produits-look vit dans body */
+}
+
+/* En-tête : le bouton « Sélection » est un enfant direct de la barre (la pièce n'a pas
+   d'emplacement prévu pour lui). Sous 860 px on le garde visible à côté du bouton Menu. */
+.vitrine__selection { flex: none; }
+@media (max-width: 859.98px) {
+  .bq-entete > .vitrine__selection { order: 1; margin-left: auto; }
+  .bq-entete > .bq-entete__bascule { order: 2; }
+  .bq-entete > .bq-entete__nav { order: 3; }
+}
+/* Téléphone étroit : marque, sélection et Menu tiennent sur une seule ligne. */
+@media (max-width: 479.98px) {
+  .vitrine-entete { column-gap: var(--e-2); }
+  .vitrine-entete .vitrine__selection { padding-inline: 10px; font-size: var(--t-s); }
+  /* Le mot « Menu » reste lu par les lecteurs d'écran, seuls les traits restent affichés. */
+  .vitrine-entete .bq-entete__bascule-texte { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+}
+
+/* Page sans hero : le contenu commence sous la barre fixe. */
+.vitrine {
+  --vitrine-entete: var(--bq-entete-hauteur, 68px);
+  padding-top: var(--vitrine-entete);
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+}
+.vitrine__scene { position: relative; min-width: 0; display: grid; grid-template-rows: auto minmax(0, 1fr); }
+.vitrine__tete { padding: var(--e-5) var(--gouttiere) 0; }
+.vitrine__sur { margin: 0 0 var(--e-2); font: 500 var(--t-xs) / 1.4 var(--f-mono); letter-spacing: 0.12em; text-transform: uppercase; color: var(--c-texte-doux); }
+.vitrine__tete h1 { margin: 0; font: 400 var(--t-2xl) / var(--lh-serre) var(--f-titre); letter-spacing: var(--ls-titre); }
+.vitrine__aide { margin: var(--e-2) 0 0; max-width: 48ch; font-size: var(--t-s); color: var(--c-texte-doux); }
+.vitrine__exemple { margin: 0 0 var(--e-4); font-size: var(--t-s); color: var(--c-texte-doux); }
+
+.vitrine .bq-anneau { --bq-anneau-ombre-largeur: 110%; --bq-anneau-hauteur: clamp(380px, 100svh - var(--vitrine-entete) - var(--vitrine-barre) - 250px, 860px); }
+.vitrine__look { padding: var(--e-5) var(--gouttiere) var(--e-6); background: var(--c-fond); }
+
+@media (min-width: 1100px) {
+  .vitrine {
+    grid-template-columns: minmax(0, 1fr) 380px;
+    min-height: calc(100svh - var(--vitrine-barre));
+  }
+  .vitrine__look {
+    padding: var(--e-6) var(--e-5);
+    border-left: 1px solid var(--c-trait);
+    /* Le panneau reste en vue pendant que l'agrandi couvre la scène. */
+    align-self: start; position: sticky; top: calc(var(--vitrine-entete) + var(--vitrine-barre));
+    max-height: calc(100svh - var(--vitrine-entete) - var(--vitrine-barre)); overflow-y: auto;
+  }
+}
+
+/* Téléphone : le panneau s'amarre sous la scène, coins arrondis, léger chevauchement. */
+@media (max-width: 749.98px) {
+  .vitrine .bq-anneau { --bq-anneau-hauteur: clamp(380px, 70svh, 620px); }
+  .vitrine__look {
+    position: relative; z-index: 2;
+    margin-top: -20px; border-radius: 20px 20px 0 0;
+    border-top: 1px solid var(--c-trait);
+  }
+}

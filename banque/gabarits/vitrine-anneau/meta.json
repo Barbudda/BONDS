@@ -1,0 +1,30 @@
+{
+  "id": "gabarits/vitrine-anneau",
+  "titre": "Vitrine en anneau (boutique d'un atelier de surf)",
+  "categorie": "gabarits",
+  "resume": "Page complète : six planches sur un anneau, agrandi avec pins, panneau planche, dérive et housse à prix d'exemple, sélection locale dont le compteur vit dans l'en-tête.",
+  "tags": ["gabarit", "boutique", "carrousel", "anneau", "produits", "sélection", "surf"],
+  "fichiers": ["gabarit.css", "gabarit.js"],
+  "assemble": [
+    "composants/entete-navigation",
+    "motion/carrousel-anneau",
+    "motion/agrandir-flip",
+    "composants/liste-produits-look",
+    "composants/selection-locale",
+    "motion/reflet-balayage"
+  ],
+  "dependances": [],
+  "reglages": [
+    { "nom": "data-vitrine-id / -prix / -tailles (sur chaque figure)", "defaut": "dans le HTML", "effet": "ce que la ligne planche du panneau affiche pour ce visuel" },
+    { "nom": "data-vitrine-ligne", "defaut": "première ligne du panneau", "effet": "ligne réécrite à chaque bq:anneau:change" },
+    { "nom": "--bq-anneau-hauteur (sur .vitrine .bq-anneau)", "defaut": "fenêtre moins en-tête, titre et commandes", "effet": "hauteur de la scène" },
+    { "nom": "data-bq-selection-cle", "defaut": "bq-gabarit-vitrine-anneau", "effet": "clé de stockage de la sélection" }
+  ],
+  "reduced_motion": "Pas de lecture auto, de ressort ni de reflet ; l'agrandi s'ouvre sans trajet et les lignes du panneau s'affichent sans entrée. Tout reste utilisable.",
+  "poids": "3,3 ko CSS + 3,4 ko JS de colle, plus les pièces assemblées",
+  "compatibilite": "Navigateurs evergreen ; sans JS les planches et le panneau restent lisibles, sans ajout à la sélection.",
+  "source": "original, mécaniques de la fiche gabarits/_sources/vitrine-anneau.md",
+  "licence": "usage libre dans les projets d'Hugo",
+  "statut": "non-testé",
+  "cree": "2026-11-12"
+}

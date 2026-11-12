@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gabarit : portfolio de créateur (Hugo, sites d'artisans)</title>
+  <link rel="stylesheet" href="../../socle/demo.css">
+  <!-- Pièces de la banque, chargées depuis leur dossier (aucune copie) -->
+  <link rel="stylesheet" href="../../composants/hero-titre-geant/hero-titre-geant.css">
+  <link rel="stylesheet" href="../../motion/rangees-scroll/rangees-scroll.css">
+  <link rel="stylesheet" href="../../composants/sections-superposees/sections-superposees.css">
+  <link rel="stylesheet" href="../../motion/lecture-progressive/lecture-progressive.css">
+  <link rel="stylesheet" href="../../composants/liste-prestations/liste-prestations.css">
+  <link rel="stylesheet" href="../../motion/cartes-empilees/cartes-empilees.css">
+  <link rel="stylesheet" href="../../composants/boutons/boutons.css">
+  <link rel="stylesheet" href="../../composants/formulaire-contact/formulaire-contact.css">
+  <link rel="stylesheet" href="./gabarit.css">
+  <script src="../../composants/hero-titre-geant/hero-titre-geant.js" defer></script>
+  <script src="../../motion/rangees-scroll/rangees-scroll.js" defer></script>
+  <script src="../../motion/lecture-progressive/lecture-progressive.js" defer></script>
+  <script src="../../motion/cartes-empilees/cartes-empilees.js" defer></script>
+  <script src="../../composants/formulaire-contact/formulaire-contact.js" defer></script>
+  <script src="../../socle/demo.js" defer></script>
+</head>
+<body>
+  <main>
+    <!-- composants/hero-titre-geant : titre ajusté à la ligne, détouré aimanté devant -->
+    <section class="bq-hero-geant" data-bq-hero-geant id="haut">
+      <h1 class="bq-hero-geant__titre"><span class="bq-hero-geant__ligne">Hugo, sites d'artisans</span></h1>
+      <figure class="bq-hero-geant__detoure">
+        <img data-demo-photo="portrait" src="../../composants/hero-titre-geant/detoure-demo.svg" width="900" height="1500"
+             sizes="(min-width: 640px) 38vw, 70vw" alt="Visuel détouré du portfolio, posé devant le titre" fetchpriority="high" decoding="async">
+      </figure>
+      <div class="bq-hero-geant__bas">
+        <p class="bq-hero-geant__phrase">Développeur web freelance. Des sites pour celles et ceux qui fabriquent</p>
+        <a class="bq-hero-geant__bouton" href="#contact">Parler de votre projet</a>
+      </div>
+    </section>
+
+    <!-- motion/rangees-scroll : deux rangées de captures qui glissent en sens inverse -->
+    <section class="bq-rangees vitrine" data-bq-rangees aria-label="Aperçus de projets (visuels d'exemple)">
+      <div class="bq-rangees__rangee">
+        <ul class="bq-rangees__piste">
+          <li class="bq-rangees__tuile"><img data-demo-photo="paysage" src="../../socle/photos/paysage.svg" width="1800" height="1200" alt="Projet d'exemple : page d'accueil d'un atelier de shape" loading="lazy" decoding="async"></li>
+          <li class="bq-rangees__tuile"><img data-demo-photo="detail" src="../../socle/photos/detail.svg" width="1200" height="1500" alt="Projet d'exemple : détail d'une fiche produit" loading="lazy" decoding="async"></li>
+          <li class="bq-rangees__tuile"><img data-demo-photo="carre" src="../../socle/photos/carre.svg" width="1400" height="1400" alt="Projet d'exemple : page de contact d'un fournil" loading="lazy" decoding="async"></li>
+          <li class="bq-rangees__tuile"><img data-demo-photo="paysage" src="../../socle/photos/paysage.svg" width="1800" height="1200" alt="Projet d'exemple : galerie d'une menuiserie" loading="lazy" decoding="async"></li>
+          <li class="bq-rangees__tuile"><img data-demo-photo="portrait" src="../../socle/photos/portrait.svg" width="1200" height="1600" alt="Projet d'exemple : version mobile d'une vitrine" loading="lazy" decoding="async"></li>
+        </ul>
+      </div>
+      <div class="bq-rangees__rangee" data-bq-rangees-sens="gauche">
+        <ul class="bq-rangees__piste">
+          <li class="bq-rangees__tuile"><img data-demo-photo="carre" src="../../socle/photos/carre.svg" width="1400" height="1400" alt="Projet d'exemple : carte d'un salon de thé" loading="lazy" decoding="async"></li>
+          <li class="bq-rangees__tuile"><img data-demo-photo="paysage" src="../../socle/photos/paysage.svg" width="1800" height="1200" alt="Projet d'exemple : page tarifs d'un atelier vélo" loading="lazy" decoding="async"></li>
+          <li class="bq-rangees__tuile"><img data-demo-photo="detail" src="../../socle/photos/detail.svg" width="1200" height="1500" alt="Projet d'exemple : détail de typographie" loading="lazy" decoding="async"></li>
+          <li class="bq-rangees__tuile"><img data-demo-photo="paysage" src="../../socle/photos/paysage.svg" width="1800" height="1200" alt="Projet d'exemple : page horaires d'une céramiste" loading="lazy" decoding="async"></li>
+          <li class="bq-rangees__tuile"><img data-demo-photo="portrait" src="../../socle/photos/portrait.svg" width="1200" height="1600" alt="Projet d'exemple : menu replié sur téléphone" loading="lazy" decoding="async"></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- composants/sections-superposees : chaque panneau remonte sur le précédent, un sur deux en sombre -->
+    <div class="bq-superposees bq-superposees--alterne">
+
+      <section class="bq-superposees__panneau" id="a-propos">
+        <div class="bq-superposees__contenu propos">
+          <p class="sur">À propos</p>
+          <!-- motion/lecture-progressive : le texte s'allume à mesure qu'on le lit -->
+          <p class="propos__texte" data-bq-lecture="mot">Je conçois et je code des sites pour des artisans : shapers, menuisiers, boulangers, céramistes. Vos photos, vos mots, une page qui se charge vite et qui donne envie de pousser la porte de l'atelier.</p>
+          <!-- composants/boutons -->
+          <div class="bq-bouton-groupe">
+            <a class="bq-bouton" href="#contact">Écrire à Hugo</a>
+            <a class="bq-bouton bq-bouton--lien" href="#projets">Voir des projets</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="bq-superposees__panneau" id="services">
+        <div class="bq-superposees__contenu">
+          <p class="sur">Services</p>
+          <h2 class="titre">Ce que je peux faire pour votre atelier</h2>
+          <!-- composants/liste-prestations : numéros produits par un compteur CSS -->
+          <ol class="bq-prestations services">
+            <li class="bq-prestations__item">
+              <div class="bq-prestations__corps">
+                <h3 class="bq-prestations__nom">Site vitrine</h3>
+                <p class="bq-prestations__detail">Une page ou quelques-unes : qui vous êtes, ce que vous fabriquez, comment venir. Écrit avec vos mots, monté avec vos photos.</p>
+              </div>
+              <dl class="bq-prestations__meta">
+                <div class="bq-prestations__prix"><dt>Tarif</dt><dd>Sur devis</dd></div>
+              </dl>
+            </li>
+            <li class="bq-prestations__item">
+              <div class="bq-prestations__corps">
+                <h3 class="bq-prestations__nom">Boutique en ligne</h3>
+                <p class="bq-prestations__detail">Vos pièces en vente sans usine à gaz : fiches claires, panier simple, paiement confié à un service reconnu.</p>
+              </div>
+              <dl class="bq-prestations__meta">
+                <div class="bq-prestations__prix"><dt>Tarif</dt><dd>Sur devis</dd></div>
+              </dl>
+            </li>
+            <li class="bq-prestations__item">
+              <div class="bq-prestations__corps">
+                <h3 class="bq-prestations__nom">Refonte</h3>
+                <p class="bq-prestations__detail">Votre site existe mais ne vous ressemble plus. On garde ce qui marche, on refait le reste.</p>
+              </div>
+              <dl class="bq-prestations__meta">
+                <div class="bq-prestations__prix"><dt>Tarif</dt><dd>Sur devis</dd></div>
+              </dl>
+            </li>
+            <li class="bq-prestations__item">
+              <div class="bq-prestations__corps">
+                <h3 class="bq-prestations__nom">Référencement local</h3>
+                <p class="bq-prestations__detail">Être trouvé par les gens du coin : pages propres, fiche d'établissement à jour, textes qui disent le métier.</p>
+              </div>
+              <dl class="bq-prestations__meta">
+                <div class="bq-prestations__prix"><dt>Tarif</dt><dd>Sur devis</dd></div>
+              </dl>
+            </li>
+            <li class="bq-prestations__item">
+              <div class="bq-prestations__corps">
+                <h3 class="bq-prestations__nom">Suivi après la mise en ligne</h3>
+                <p class="bq-prestations__detail">Un horaire qui change, une nouvelle série à montrer : vous m'écrivez, je mets à jour.</p>
+              </div>
+              <dl class="bq-prestations__meta">
+                <div class="bq-prestations__prix"><dt>Tarif</dt><dd>Sur devis</dd></div>
+              </dl>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="bq-superposees__panneau" id="projets">
+        <div class="bq-superposees__contenu">
+          <p class="sur">Projets (exemples fictifs, à remplacer par de vrais chantiers)</p>
+          <h2 class="titre">Trois sites, trois métiers</h2>
+          <!-- motion/cartes-empilees : chaque carte se colle et la suivante la recouvre -->
+          <ol class="bq-empile projets" data-bq-empile data-bq-empile-reduction="0.03">
+            <li class="bq-empile__carte projet">
+              <div class="projet__texte">
+                <p class="projet__num" aria-hidden="true">01</p>
+                <p class="projet__genre">Vitrine et histoire de marque</p>
+                <h3>Un atelier de shape</h3>
+                <p>Une page qui raconte la fabrication d'une planche, puis le râtelier et la prise de rendez-vous.</p>
+                <a class="bq-bouton bq-bouton--secondaire" href="#contact">Un projet de ce genre ?</a>
+              </div>
+              <figure class="bq-empile__photo">
+                <img data-demo-photo="paysage" src="../../socle/photos/paysage.svg" width="1800" height="1200" alt="Projet d'exemple : la page d'accueil de l'atelier de shape" loading="lazy" decoding="async">
+                <figcaption class="bq-empile__legende">Projet d'exemple</figcaption>
+              </figure>
+            </li>
+            <li class="bq-empile__carte projet">
+              <div class="projet__texte">
+                <p class="projet__num" aria-hidden="true">02</p>
+                <p class="projet__genre">Boutique</p>
+                <h3>Une menuiserie</h3>
+                <p>Des pièces uniques, donc une boutique courte : une fiche par meuble, et une sélection à envoyer par message.</p>
+                <a class="bq-bouton bq-bouton--secondaire" href="#contact">Un projet de ce genre ?</a>
+              </div>
+              <figure class="bq-empile__photo">
+                <img data-demo-photo="detail" src="../../socle/photos/detail.svg" width="1200" height="1500" alt="Projet d'exemple : une fiche de la boutique" loading="lazy" decoding="async">
+                <figcaption class="bq-empile__legende">Projet d'exemple</figcaption>
+              </figure>
+            </li>
+            <li class="bq-empile__carte projet">
+              <div class="projet__texte">
+                <p class="projet__num" aria-hidden="true">03</p>
+                <p class="projet__genre">Refonte</p>
+                <h3>Un fournil de quartier</h3>
+                <p>Les horaires et les fournées du jour d'abord, tout le reste ensuite. Lisible d'une main, sur le trottoir.</p>
+                <a class="bq-bouton bq-bouton--secondaire" href="#contact">Un projet de ce genre ?</a>
+              </div>
+              <figure class="bq-empile__photo">
+                <img data-demo-photo="carre" src="../../socle/photos/carre.svg" width="1400" height="1400" alt="Projet d'exemple : la page du fournil sur téléphone" loading="lazy" decoding="async">
+                <figcaption class="bq-empile__legende">Projet d'exemple</figcaption>
+              </figure>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="bq-superposees__panneau" id="contact">
+        <div class="bq-superposees__contenu contact">
+          <div>
+            <p class="sur">Contact</p>
+            <h2 class="titre">Racontez-moi votre atelier</h2>
+            <p class="contact__intro">Quelques lignes suffisent : ce que vous fabriquez, ce que le site doit permettre, et pour quand.</p>
+          </div>
+          <!-- composants/formulaire-contact : envoi simulé dans ce gabarit -->
+          <form class="bq-formulaire" data-bq-formulaire data-bq-formulaire-simule="succes" method="post">
+            <p class="bq-formulaire__consigne">Tous les champs sont à remplir, sauf le téléphone.</p>
+            <div class="bq-formulaire__champ bq-formulaire__champ--demi">
+              <label class="bq-formulaire__label" for="c-nom">Nom</label>
+              <input class="bq-formulaire__saisie" id="c-nom" name="nom" type="text" autocomplete="name" required>
+              <p class="bq-formulaire__erreur" hidden></p>
+            </div>
+            <div class="bq-formulaire__champ bq-formulaire__champ--demi">
+              <label class="bq-formulaire__label" for="c-email">Adresse e-mail</label>
+              <input class="bq-formulaire__saisie" id="c-email" name="email" type="email" autocomplete="email" required>
+              <p class="bq-formulaire__erreur" hidden></p>
+            </div>
+            <div class="bq-formulaire__champ bq-formulaire__champ--demi">
+              <label class="bq-formulaire__label" for="c-tel">Téléphone <span class="bq-formulaire__facultatif">(facultatif)</span></label>
+              <input class="bq-formulaire__saisie" id="c-tel" name="telephone" type="tel" autocomplete="tel" aria-describedby="c-tel-aide">
+              <p class="bq-formulaire__aide" id="c-tel-aide">Seulement si vous préférez être rappelé.</p>
+              <p class="bq-formulaire__erreur" hidden></p>
+            </div>
+            <div class="bq-formulaire__champ">
+              <label class="bq-formulaire__label" for="c-message">Votre projet</label>
+              <textarea class="bq-formulaire__saisie" id="c-message" name="message" required minlength="20"></textarea>
+              <p class="bq-formulaire__erreur" hidden></p>
+            </div>
+            <div class="bq-formulaire__piege" aria-hidden="true">
+              <label for="c-site">Laissez ce champ vide</label>
+              <input id="c-site" name="site_web" type="text" tabindex="-1" autocomplete="off">
+            </div>
+            <p class="bq-formulaire__mention">Ces informations servent uniquement à vous répondre. Dans ce gabarit, rien n'est envoyé.</p>
+            <button class="bq-formulaire__envoi" type="submit"><span class="bq-formulaire__envoi-texte">Envoyer le message</span></button>
+            <p class="bq-formulaire__alerte" role="alert" hidden></p>
+            <div class="bq-formulaire__succes" role="status" tabindex="-1" hidden>
+              <h2 class="bq-formulaire__succes-titre">Message bien reçu</h2>
+              <p>Je vous réponds par e-mail pour convenir d'un premier échange.</p>
+              <p><button class="bq-formulaire__envoi" type="button" data-bq-formulaire-recommencer>Écrire un autre message</button></p>
+            </div>
+          </form>
+        </div>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

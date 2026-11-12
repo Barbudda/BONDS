@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gabarit : vitrine en anneau (boutique d'un atelier de surf)</title>
+  <link rel="stylesheet" href="../../socle/demo.css">
+  <!-- Pièces de la banque, chargées depuis leur dossier (aucune copie) -->
+  <link rel="stylesheet" href="../../composants/entete-navigation/entete-navigation.css">
+  <link rel="stylesheet" href="../../motion/carrousel-anneau/carrousel-anneau.css">
+  <link rel="stylesheet" href="../../motion/agrandir-flip/agrandir-flip.css">
+  <link rel="stylesheet" href="../../composants/liste-produits-look/liste-produits-look.css">
+  <link rel="stylesheet" href="../../composants/selection-locale/selection-locale.css">
+  <link rel="stylesheet" href="../../motion/reflet-balayage/reflet-balayage.css">
+  <link rel="stylesheet" href="./gabarit.css">
+  <script src="../../composants/entete-navigation/entete-navigation.js" defer></script>
+  <script src="../../motion/agrandir-flip/agrandir-flip.js" defer></script>
+  <script src="../../motion/carrousel-anneau/carrousel-anneau.js" defer></script>
+  <script src="../../composants/liste-produits-look/liste-produits-look.js" defer></script>
+  <script src="../../composants/selection-locale/selection-locale.js" defer></script>
+  <script src="../../motion/reflet-balayage/reflet-balayage.js" defer></script>
+  <script src="../../socle/demo.js" defer></script>
+  <script src="./gabarit.js" defer></script>
+</head>
+<body>
+  <!-- composants/entete-navigation : sans hero, donc toujours opaque -->
+  <a class="bq-entete__evitement" href="#contenu">Aller au contenu</a>
+  <header class="bq-entete vitrine-entete" data-bq-entete>
+    <a class="bq-entete__marque" href="#contenu">Atelier des Dunes</a>
+    <button class="bq-entete__bascule" type="button" aria-expanded="false" aria-controls="menu-principal" hidden>
+      <span class="bq-entete__bascule-traits" aria-hidden="true"></span>
+      <span class="bq-entete__bascule-texte">Menu</span>
+    </button>
+    <nav class="bq-entete__nav" id="menu-principal" aria-label="Navigation principale">
+      <ul class="bq-entete__liste">
+        <li><a href="#ratelier" aria-current="page">Le râtelier</a></li>
+        <li><a href="#look">Le montage</a></li>
+      </ul>
+    </nav>
+    <!-- composants/selection-locale : le bouton et son compteur vivent dans l'en-tête.
+         motion/reflet-balayage : un reflet passe sur le bouton à chaque ajout. -->
+    <button type="button" class="bq-selection__bouton vitrine__selection" data-bq-selection-ouvre
+            data-bq-reflet="manuel" data-bq-reflet-evenement="bq:panier:ajout" data-bq-reflet-source="document">
+      Sélection <span class="bq-selection__compte" data-bq-selection-compte>0</span>
+    </button>
+  </header>
+
+  <main id="contenu" tabindex="-1" class="vitrine">
+    <div class="vitrine__scene">
+      <div class="vitrine__tete">
+        <p class="vitrine__sur">Le râtelier</p>
+        <h1>Six planches, à faire tourner</h1>
+        <p class="vitrine__aide">Glissez, ou cliquez une planche du fond. Un clic sur celle de devant l'agrandit.</p>
+      </div>
+
+      <!-- motion/carrousel-anneau : les planches. Le clic sur celle de devant passe par
+           motion/agrandir-flip (chargé), avec les pins écrits sur chaque figure. -->
+      <section class="bq-anneau" id="ratelier" data-bq-anneau data-bq-anneau-curseur data-bq-anneau-pause-sur="#look" aria-label="Les planches de l'atelier">
+        <div class="bq-anneau__scene">
+        <figure class="bq-anneau__corps" data-bq-anneau-nom="Longboard neuf pieds" data-bq-flip-surtitre="Planche 01"
+                data-vitrine-id="planche-longboard" data-vitrine-prix="890" data-vitrine-tailles='["9 pieds", "9 pieds 2", "9 pieds 6"]'
+                data-bq-flip-pins='[{"x": 50, "y": 8, "titre": "Planche", "texte": "Nose rond, pour marcher jusqu&#39;au bout.", "id": "planche"}, {"x": 50, "y": 88, "titre": "Dérive", "texte": "Simple, en fibre, vendue à part.", "id": "derive"}, {"x": 30, "y": 50, "titre": "Housse", "texte": "Toile épaisse, cousue sur mesure.", "id": "housse"}]'>
+          <img data-demo-photo="portrait" src="../../motion/carrousel-anneau/planches/planche-1.svg" width="360" height="640" alt="Longboard crème à bande terre cuite, debout">
+        </figure>
+        <figure class="bq-anneau__corps" data-bq-anneau-nom="Fish deux dérives" data-bq-flip-surtitre="Planche 02"
+                data-vitrine-id="planche-fish" data-vitrine-prix="640" data-vitrine-tailles='["5 pieds 4", "5 pieds 6", "5 pieds 8"]'
+                data-bq-flip-pins='[{"x": 50, "y": 10, "titre": "Planche", "texte": "Large et plat, il part tôt.", "id": "planche"}, {"x": 42, "y": 86, "titre": "Dérive", "texte": "Simple, en fibre, vendue à part.", "id": "derive"}, {"x": 68, "y": 48, "titre": "Housse", "texte": "Toile épaisse, cousue sur mesure.", "id": "housse"}]'>
+          <img data-demo-photo="portrait" src="../../motion/carrousel-anneau/planches/planche-2.svg" width="360" height="640" alt="Fish vert profond à queue d'hirondelle, debout">
+        </figure>
+        <figure class="bq-anneau__corps" data-bq-anneau-nom="Gun de grosse houle" data-bq-flip-surtitre="Planche 03"
+                data-vitrine-id="planche-gun" data-vitrine-prix="780" data-vitrine-tailles='["7 pieds 6", "8 pieds"]'
+                data-bq-flip-pins='[{"x": 50, "y": 7, "titre": "Planche", "texte": "Étroit et tendu, pour les jours sérieux.", "id": "planche"}, {"x": 50, "y": 90, "titre": "Dérive", "texte": "Simple, en fibre, vendue à part.", "id": "derive"}, {"x": 32, "y": 46, "titre": "Housse", "texte": "Toile épaisse, cousue sur mesure.", "id": "housse"}]'>
+          <img data-demo-photo="portrait" src="../../motion/carrousel-anneau/planches/planche-3.svg" width="360" height="640" alt="Gun ocre, long et étroit, debout">
+        </figure>
+        <figure class="bq-anneau__corps" data-bq-anneau-nom="Œuf sept pieds" data-bq-flip-surtitre="Planche 04"
+                data-vitrine-id="planche-oeuf" data-vitrine-prix="690" data-vitrine-tailles='["6 pieds 10", "7 pieds", "7 pieds 2"]'
+                data-bq-flip-pins='[{"x": 50, "y": 12, "titre": "Planche", "texte": "Du volume partout, facile à la rame.", "id": "planche"}, {"x": 50, "y": 86, "titre": "Dérive", "texte": "Simple, en fibre, vendue à part.", "id": "derive"}, {"x": 68, "y": 52, "titre": "Housse", "texte": "Toile épaisse, cousue sur mesure.", "id": "housse"}]'>
+          <img data-demo-photo="portrait" src="../../motion/carrousel-anneau/planches/planche-4.svg" width="360" height="640" alt="Planche œuf vert sauge, debout">
+        </figure>
+        <figure class="bq-anneau__corps" data-bq-anneau-nom="Shortboard" data-bq-flip-surtitre="Planche 05"
+                data-vitrine-id="planche-shortboard" data-vitrine-prix="610" data-vitrine-tailles='["5 pieds 10", "6 pieds", "6 pieds 2"]'
+                data-bq-flip-pins='[{"x": 50, "y": 10, "titre": "Planche", "texte": "Nerveux, pour les vagues creuses.", "id": "planche"}, {"x": 56, "y": 88, "titre": "Dérive", "texte": "Simple, en fibre, vendue à part.", "id": "derive"}, {"x": 32, "y": 50, "titre": "Housse", "texte": "Toile épaisse, cousue sur mesure.", "id": "housse"}]'>
+          <img data-demo-photo="portrait" src="../../motion/carrousel-anneau/planches/planche-5.svg" width="360" height="640" alt="Shortboard blanc cassé à tail carré, debout">
+        </figure>
+        <figure class="bq-anneau__corps" data-bq-anneau-nom="Twin compact" data-bq-flip-surtitre="Planche 06"
+                data-vitrine-id="planche-twin" data-vitrine-prix="650" data-vitrine-tailles='["5 pieds 2", "5 pieds 4"]'
+                data-bq-flip-pins='[{"x": 50, "y": 14, "titre": "Planche", "texte": "Court, large, joueur.", "id": "planche"}, {"x": 44, "y": 84, "titre": "Dérive", "texte": "Simple, en fibre, vendue à part.", "id": "derive"}, {"x": 68, "y": 46, "titre": "Housse", "texte": "Toile épaisse, cousue sur mesure.", "id": "housse"}]'>
+          <img data-demo-photo="portrait" src="../../motion/carrousel-anneau/planches/planche-6.svg" width="360" height="640" alt="Twin terre cuite, court et large, debout">
+        </figure>
+        </div>
+      </section>
+    </div>
+
+    <!-- composants/liste-produits-look : planche, dérive, housse. gabarit.js change la première
+         ligne quand l'anneau tourne. -->
+    <aside class="bq-look bq-look--rail vitrine__look" id="look" data-bq-look data-bq-look-remise="10" data-bq-look-ecoute="#ratelier" aria-labelledby="look-titre">
+      <h2 class="bq-look__titre" id="look-titre">Dans ce montage</h2>
+      <p class="vitrine__exemple">Prix d'exemple, inventés pour la démonstration. Rien n'est vendu ici.</p>
+      <ol class="bq-look__liste">
+        <li class="bq-look__ligne" data-vitrine-ligne data-bq-look-id="planche-longboard" data-bq-look-pin="planche" data-bq-look-prix="890"
+            data-bq-look-libelle="Taille" data-bq-look-options='["9 pieds", "9 pieds 2", "9 pieds 6"]'>
+          <a class="bq-look__vignette" href="#ratelier" tabindex="-1" aria-hidden="true">
+            <img data-demo-photo="portrait" src="../../motion/carrousel-anneau/planches/planche-1.svg" width="360" height="640" alt="" decoding="async">
+          </a>
+          <div class="bq-look__texte">
+            <p class="bq-look__type">Planche</p>
+            <a class="bq-look__nom" href="#ratelier">Longboard neuf pieds</a>
+            <p class="bq-look__prix">890 €</p>
+          </div>
+        </li>
+        <li class="bq-look__ligne" data-bq-look-id="derive-fibre" data-bq-look-pin="derive" data-bq-look-prix="85"
+            data-bq-look-libelle="Longueur" data-bq-look-options='["7 pouces","8 pouces","9 pouces"]'>
+          <a class="bq-look__vignette" href="#look" tabindex="-1" aria-hidden="true">
+            <img data-demo-photo="detail" src="../../socle/photos/detail.svg" width="1200" height="1500" alt="" loading="lazy" decoding="async">
+          </a>
+          <div class="bq-look__texte">
+            <p class="bq-look__type">Dérive</p>
+            <a class="bq-look__nom" href="#look">Dérive simple en fibre</a>
+            <p class="bq-look__prix">85 €</p>
+          </div>
+        </li>
+        <li class="bq-look__ligne" data-bq-look-id="housse-toile" data-bq-look-pin="housse" data-bq-look-prix="120"
+            data-bq-look-libelle="Taille" data-bq-look-options='["Taille unique"]'>
+          <a class="bq-look__vignette" href="#look" tabindex="-1" aria-hidden="true">
+            <img data-demo-photo="carre" src="../../socle/photos/carre.svg" width="1400" height="1400" alt="" loading="lazy" decoding="async">
+          </a>
+          <div class="bq-look__texte">
+            <p class="bq-look__type">Housse</p>
+            <a class="bq-look__nom" href="#look">Housse en toile épaisse</a>
+            <p class="bq-look__prix">120 €</p>
+          </div>
+        </li>
+      </ol>
+    </aside>
+  </main>
+
+  <!-- composants/selection-locale : la racine reçoit le dialogue et le message bref. Elle est
+       hors de l'en-tête pour que le message ne suive pas ses déplacements. -->
+  <div data-bq-selection data-bq-selection-cle="bq-gabarit-vitrine-anneau" data-bq-selection-fichier="ma-selection-atelier.txt"></div>
+</body>
+</html>

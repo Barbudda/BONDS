@@ -1,0 +1,31 @@
+{
+  "id": "gabarits/portfolio-createur",
+  "titre": "Portfolio de créateur (Hugo, sites d'artisans)",
+  "categorie": "gabarits",
+  "resume": "Page complète : titre géant et détouré aimanté, rangées de captures qui glissent, puis quatre panneaux qui se recouvrent en clair et sombre (à propos, services numérotés, projets empilés, contact).",
+  "tags": ["gabarit", "portfolio", "freelance", "hero", "panneaux", "cartes empilées", "formulaire"],
+  "fichiers": ["gabarit.css"],
+  "assemble": [
+    "composants/hero-titre-geant",
+    "motion/rangees-scroll",
+    "composants/sections-superposees",
+    "motion/lecture-progressive",
+    "composants/boutons",
+    "composants/liste-prestations",
+    "motion/cartes-empilees",
+    "composants/formulaire-contact"
+  ],
+  "dependances": [],
+  "reglages": [
+    { "nom": "--bq-prestations-num (sur .services)", "defaut": "clamp(3rem, 9vw, 7rem)", "effet": "largeur de la colonne des numéros" },
+    { "nom": "--bq-empile-haut / --bq-empile-cran (sur .projets)", "defaut": "84px / 22px", "effet": "où la pile se colle et tranche visible de chaque carte" },
+    { "nom": "data-bq-formulaire-simule", "defaut": "succes", "effet": "envoi simulé, à retirer en production" }
+  ],
+  "reduced_motion": "Texte à propos allumé d'emblée, rangées immobiles, cartes empilées sans réduction, aimant coupé : tout le contenu reste visible.",
+  "poids": "3,5 ko CSS de colle, plus les pièces assemblées",
+  "compatibilite": "Navigateurs evergreen ; sans JS la page reste lisible et le formulaire s'envoie nativement.",
+  "source": "original, mécaniques de la fiche gabarits/_sources/portfolio-createur.md",
+  "licence": "usage libre dans les projets d'Hugo",
+  "statut": "non-testé",
+  "cree": "2026-11-12"
+}

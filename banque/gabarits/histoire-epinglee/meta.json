@@ -1,0 +1,37 @@
+{
+  "id": "gabarits/histoire-epinglee",
+  "titre": "Histoire épinglée (atelier de shape)",
+  "categorie": "gabarits",
+  "resume": "Page complète : une scène épinglée de 600vh pilote vidéo, tirages, brume, textes, points chauds et carte de chiffres, puis un panneau de cartes et de compteurs la recouvre.",
+  "tags": ["gabarit", "scène épinglée", "scroll", "vidéo", "storytelling", "artisan", "surf"],
+  "fichiers": ["gabarit.css", "gabarit.js"],
+  "assemble": [
+    "composants/entete-navigation",
+    "motion/scene-epinglee",
+    "motion/video-scrub",
+    "composants/cadre-reperes",
+    "motion/flottants",
+    "motion/mots-nets",
+    "fonds/brume",
+    "composants/points-chauds",
+    "composants/carte-indicateur",
+    "composants/sections-superposees",
+    "motion/inclinaison",
+    "motion/compteur",
+    "composants/pied-de-page"
+  ],
+  "dependances": [],
+  "reglages": [
+    { "nom": "data-bq-scene-hauteur", "defaut": "600", "effet": "longueur de l'histoire en vh" },
+    { "nom": "data-bq-scene=\"de a\" / data-bq-scene-sortie=\"de a\"", "defaut": "voir README", "effet": "plages d'entrée et de sortie de chaque calque" },
+    { "nom": "--histoire-halo", "defaut": "fond du thème, 22px", "effet": "halo de lecture des textes posés sur l'image" },
+    { "nom": "--bq-superposees-z (sur .suite)", "defaut": "5", "effet": "le panneau passe au-dessus de la scène" }
+  ],
+  "reduced_motion": "Pas d'épinglage : image fixe à la place de la vidéo, puis titre, phrase, planche, paragraphe, carte et panneau se lisent de haut en bas ; tirages, brume, repères et voile masqués.",
+  "poids": "7,6 ko CSS + 4,6 ko JS de colle, plus les pièces assemblées",
+  "compatibilite": "Navigateurs evergreen ; sans JS la page reste lisible. Le travelling de démonstration demande MediaRecorder et un serveur (pas file://), sinon image fixe.",
+  "source": "original, mécaniques de la fiche gabarits/_sources/scene-epinglee-volante.md",
+  "licence": "usage libre dans les projets d'Hugo",
+  "statut": "non-testé",
+  "cree": "2026-11-12"
+}

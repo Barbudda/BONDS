@@ -1,0 +1,76 @@
+{
+  "id": "composants/liste-produits-look",
+  "titre": "Liste « dans ce look »",
+  "categorie": "composants",
+  "resume": "Panneau de lignes produit avec choix d'option, ajout un par un ou groupé (jamais d'option devinée), feuille du bas sur mobile. S'arrête à l'évènement bq:panier:ajout : aucun paiement.",
+  "tags": [
+    "produits",
+    "boutique",
+    "look",
+    "options",
+    "tailles",
+    "panier",
+    "feuille mobile",
+    "pins"
+  ],
+  "fichiers": [
+    "liste-produits-look.css",
+    "liste-produits-look.js"
+  ],
+  "dependances": [],
+  "api": "BQ.look",
+  "reglages": [
+    {
+      "nom": "data-bq-look-remise",
+      "defaut": "10",
+      "effet": "% retiré du prix groupé (0 = pas de prix barré)"
+    },
+    {
+      "nom": "data-bq-look-devise / -langue",
+      "defaut": "EUR / fr-FR",
+      "effet": "format des prix"
+    },
+    {
+      "nom": "data-bq-look-feuille",
+      "defaut": "750",
+      "effet": "largeur de fenêtre sous laquelle le choix devient une feuille du bas"
+    },
+    {
+      "nom": "data-bq-look-delai",
+      "defaut": "600",
+      "effet": "ms de l'état chargement quand personne ne répond à l'évènement"
+    },
+    {
+      "nom": "data-bq-look-id / -prix / -options / -libelle / -pin",
+      "defaut": "par ligne",
+      "effet": "données de chaque ligne ; options en JSON"
+    },
+    {
+      "nom": "--bq-look-vignette",
+      "defaut": "92px",
+      "effet": "largeur de la vignette"
+    },
+    {
+      "nom": "--bq-look-ratio",
+      "defaut": "4 / 5",
+      "effet": "ratio de la vignette"
+    },
+    {
+      "nom": "--bq-look-accent",
+      "defaut": "--c-accent",
+      "effet": "couleur des états actifs"
+    },
+    {
+      "nom": "bq-look--rail",
+      "defaut": "absent",
+      "effet": "sur mobile, lignes en rail horizontal à aimantation"
+    }
+  ],
+  "reduced_motion": "Lignes visibles d'emblée, aucun rideau ni onde, feuille et choix sans transition, ajout sans délai.",
+  "poids": "15,5 ko CSS + 25,6 ko JS",
+  "compatibilite": "Navigateurs evergreen ; sans JS, liste de produits avec photo, lien et prix.",
+  "source": "mécanique tirée d'un prompt fourni par Hugo, réécrite pour la banque",
+  "licence": "usage libre dans les projets d'Hugo",
+  "statut": "non-testé",
+  "cree": "2026-11-12"
+}

@@ -1,0 +1,65 @@
+{
+  "id": "composants/selection-locale",
+  "titre": "Sélection locale",
+  "categorie": "composants",
+  "resume": "Un « panier » sans paiement : écoute bq:panier:ajout, garde la liste dans localStorage, compteur, message bref, dialogue avec retrait, sous-total indicatif et export texte.",
+  "tags": [
+    "panier",
+    "sélection",
+    "localStorage",
+    "dialog",
+    "compteur",
+    "export",
+    "sans paiement"
+  ],
+  "fichiers": [
+    "selection-locale.css",
+    "selection-locale.js"
+  ],
+  "dependances": [],
+  "api": "BQ.selection",
+  "reglages": [
+    {
+      "nom": "data-bq-selection-cle",
+      "defaut": "bq-selection",
+      "effet": "clé localStorage"
+    },
+    {
+      "nom": "data-bq-selection-devise / -langue",
+      "defaut": "EUR / fr-FR",
+      "effet": "format du sous-total"
+    },
+    {
+      "nom": "data-bq-selection-duree",
+      "defaut": "2500",
+      "effet": "durée du message bref (ms)"
+    },
+    {
+      "nom": "data-bq-selection-fichier",
+      "defaut": "ma-selection.txt",
+      "effet": "nom du fichier exporté"
+    },
+    {
+      "nom": "data-bq-selection-ouvre",
+      "defaut": "sur un bouton",
+      "effet": "ouvre le dialogue"
+    },
+    {
+      "nom": "data-bq-selection-compte",
+      "defaut": "sur un élément",
+      "effet": "reçoit le nombre d'articles"
+    },
+    {
+      "nom": "--bq-selection-z",
+      "defaut": "95",
+      "effet": "empilement du message"
+    }
+  ],
+  "reduced_motion": "Message et dialogue apparaissent sans transition.",
+  "poids": "6,6 ko CSS + 17,2 ko JS",
+  "compatibilite": "Navigateurs evergreen (élément dialog) ; si localStorage est refusé, la liste vit le temps de la page.",
+  "source": "mécanique tirée d'un prompt fourni par Hugo, réécrite pour la banque",
+  "licence": "usage libre dans les projets d'Hugo",
+  "statut": "non-testé",
+  "cree": "2026-11-12"
+}

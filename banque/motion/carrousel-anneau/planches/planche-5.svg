@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 640" width="360" height="640">
+  <!-- Planche détourée dessinée pour la démo (fond transparent). À remplacer par un vrai détouré du projet. -->
+  <defs><clipPath id="c"><path d="M180 170 C 222 220 240 320 238 410 C 236 500 224 580 214 606 L 146 606 C 136 580 124 500 122 410 C 120 320 138 220 180 170 Z"/></clipPath></defs>
+  <path d="M180 170 C 222 220 240 320 238 410 C 236 500 224 580 214 606 L 146 606 C 136 580 124 500 122 410 C 120 320 138 220 180 170 Z" fill="#f4efe6"/>
+  <g clip-path="url(#c)">
+    <rect x="60" y="300" width="240" height="6" fill="#1f1b16"/>
+    <path d="M100 170 C 150 310 150 500 120 640 L 60 640 L 60 170 Z" fill="#ffffff" opacity=".16"/>
+    <path d="M180 170 V 640" stroke="#6b4f35" stroke-width="2.5" opacity=".8"/>
+  </g>
+  <path d="M180 170 C 222 220 240 320 238 410 C 236 500 224 580 214 606 L 146 606 C 136 580 124 500 122 410 C 120 320 138 220 180 170 Z" fill="none" stroke="#2b2622" stroke-width="2.5" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Duotone</title>
+  <link rel="stylesheet" href="../../socle/demo.css">
+  <link rel="stylesheet" href="./duotone.css">
+  <script src="../../socle/demo.js" defer></script>
+  <script src="./duotone.js" defer></script>
+  <style>
+    .scene { position: relative; isolation: isolate; overflow: hidden; min-height: 92vh; display: grid; align-content: end; gap: var(--e-4); padding: var(--e-8) var(--gouttiere) var(--e-7); color: var(--bq-duotone-clair, var(--c-fond)); }
+    .scene h1 { font: 400 var(--t-hero) / var(--lh-serre) var(--f-titre); letter-spacing: var(--ls-titre); margin: 0; max-width: 11ch; }
+    .scene p { margin: 0; max-width: 44ch; font-size: var(--t-l); }
+    .scene small { font-size: var(--t-s); max-width: 52ch; opacity: 0.86; }
+    .planche { display: grid; grid-template-columns: repeat(4, 1fr); gap: var(--e-5); padding: var(--e-7) var(--gouttiere); max-width: var(--largeur-max); margin: 0 auto; }
+    .planche figure { margin: 0; }
+    .planche figcaption strong { display: block; font-weight: 500; color: var(--c-texte); }
+    .dosage { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--e-5); padding: 0 var(--gouttiere) var(--e-8); max-width: var(--largeur-max); margin: 0 auto; }
+    .dosage figure { margin: 0; }
+    @media (max-width: 900px) { .planche { grid-template-columns: repeat(2, 1fr); } .dosage { grid-template-columns: 1fr; } }
+    .reglages { position: fixed; right: 16px; bottom: 16px; z-index: 40; width: min(300px, calc(100vw - 32px)); max-height: 72vh; overflow: auto; display: grid; gap: var(--e-3); padding: var(--e-4); background: var(--c-fond); color: var(--c-texte); border: 1px solid var(--c-trait); border-radius: var(--r-m); box-shadow: var(--ombre-m); font: 400 var(--t-xs) / 1.3 var(--f-mono); }
+    .reglages h2 { font: inherit; font-weight: 500; margin: 0; }
+    .reglages label { display: grid; grid-template-columns: 1fr auto; gap: 2px 8px; }
+    .reglages input, .reglages select { grid-column: 1 / -1; width: 100%; font: inherit; accent-color: var(--c-accent); }
+    .reglages pre { margin: 0; padding: var(--e-3); background: var(--c-surface); border-radius: var(--r-s); white-space: pre-wrap; word-break: break-word; }
+    .reglages button { font: inherit; padding: 6px 10px; background: var(--c-texte); color: var(--c-fond); border: 0; border-radius: var(--r-s); cursor: pointer; }
+    @media (max-width: 800px) { .reglages { position: static; width: auto; max-height: none; margin: var(--e-4); } }
+  </style>
+</head>
+<body>
+  <section class="scene">
+    <div class="bq-duotone bq-duotone--fond" data-bq-duotone data-bq-duotone-cible="parent" data-demo-cible style="--bq-duotone-voile: 0.8; --bq-duotone-voile-fin: 95%">
+      <img data-demo-photo="paysage" src="../../socle/photos/paysage.svg" width="1800" height="1200" alt="La côte vue depuis la dune, en fin de journée" data-bq-point="50% 45%" fetchpriority="high" decoding="async">
+    </div>
+    <h1>Thés d'origine, servis à la théière</h1>
+    <p>Une trentaine de thés choisis chez les producteurs, infusés à la bonne température. Le salon ouvre du mardi au samedi, la boutique aussi.</p>
+    <small>La photo est recolorée dans le texte et le fond du thème, en filtre SVG. Bouton « Mes photos » dans la barre pour essayer avec les vôtres, puis changez de thème.</small>
+  </section>
+
+  <div class="planche">
+    <figure>
+      <div class="bq-duotone" data-bq-duotone style="--bq-duotone-ratio: 4 / 5">
+        <img data-demo-photo="portrait" src="../../socle/photos/portrait.svg" width="1200" height="1600" alt="Planche posée contre le mur de l'atelier" loading="lazy" decoding="async">
+      </div>
+      <figcaption class="bq-duotone__legende"><strong>Bichromie</strong>ombres dans le texte, lumières dans le fond</figcaption>
+    </figure>
+    <figure>
+      <div class="bq-duotone" data-bq-duotone="trichromie" style="--bq-duotone-ratio: 4 / 5">
+        <img data-demo-photo="carre" src="../../socle/photos/carre.svg" width="1400" height="1400" alt="Théière en fonte sur la table" loading="lazy" decoding="async">
+      </div>
+      <figcaption class="bq-duotone__legende"><strong>Trichromie</strong>l'accent du thème dans les valeurs moyennes</figcaption>
+    </figure>
+    <figure>
+      <div class="bq-duotone" data-bq-duotone="teinte" style="--bq-duotone-ratio: 4 / 5">
+        <img data-demo-photo="detail" src="../../socle/photos/detail.svg" width="1200" height="1500" alt="Gouttes d'eau sur un capot noir" loading="lazy" decoding="async">
+      </div>
+      <figcaption class="bq-duotone__legende"><strong>Monochrome teinté</strong>une seule couleur, du presque noir au presque blanc</figcaption>
+    </figure>
+    <figure>
+      <div class="bq-duotone" data-bq-duotone="chaud" style="--bq-duotone-ratio: 4 / 5">
+        <img data-demo-photo="portrait" src="../../socle/photos/portrait.svg" width="1200" height="1600" alt="Pain de mousse sur les tréteaux" loading="lazy" decoding="async">
+      </div>
+      <figcaption class="bq-duotone__legende"><strong>Désaturé chaud</strong>les couleurs de la photo, assourdies et réchauffées</figcaption>
+    </figure>
+  </div>
+
+  <div class="dosage">
+    <figure>
+      <div class="bq-duotone" data-bq-duotone data-bq-duotone-intensite="0.35" style="--bq-duotone-ratio: 3 / 2">
+        <img data-demo-photo="paysage" src="../../socle/photos/paysage.svg" width="1800" height="1200" alt="Le salon vu depuis la rue" loading="lazy" decoding="async">
+      </div>
+      <figcaption class="bq-duotone__legende">Intensité 0.35 : la photo garde ses couleurs, accordées au thème</figcaption>
+    </figure>
+    <figure>
+      <div class="bq-duotone" data-bq-duotone data-bq-duotone-intensite="0.7" style="--bq-duotone-ratio: 3 / 2">
+        <img data-demo-photo="paysage" src="../../socle/photos/paysage.svg" width="1800" height="1200" alt="Le comptoir et les boîtes à thé" loading="lazy" decoding="async">
+      </div>
+      <figcaption class="bq-duotone__legende">Intensité 0.7</figcaption>
+    </figure>
+    <figure>
+      <div class="bq-duotone" data-bq-duotone data-bq-duotone-lumiere="var(--c-accent-doux)" data-bq-duotone-contraste="1.25" style="--bq-duotone-ratio: 3 / 2">
+        <img data-demo-photo="paysage" src="../../socle/photos/paysage.svg" width="1800" height="1200" alt="Les théières en fonte sur l'étagère" loading="lazy" decoding="async">
+      </div>
+      <figcaption class="bq-duotone__legende">Lumières dans l'accent doux, contraste 1.25</figcaption>
+    </figure>
+  </div>
+
+  <aside class="reglages" aria-label="Réglages du duotone">
+    <h2>Réglages</h2>
+    <label><span>Variante</span><select data-regle="data-bq-duotone"><option value="bichromie">bichromie</option><option value="trichromie">trichromie</option><option value="teinte">monochrome teinté</option><option value="chaud">désaturé chaud</option></select></label>
+    <label><span>Intensité</span><output></output><input type="range" min="0" max="1" step="0.05" value="1" data-regle="data-bq-duotone-intensite"></label>
+    <label><span>Contraste</span><output></output><input type="range" min="0.6" max="1.8" step="0.05" value="1" data-regle="data-bq-duotone-contraste"></label>
+    <label><span>Équilibre (trichromie)</span><output></output><input type="range" min="0.15" max="0.85" step="0.05" value="0.5" data-regle="data-bq-duotone-equilibre"></label>
+    <label><span>Voile sous le texte</span><output></output><input type="range" min="0" max="1" step="0.05" value="0.8" data-regle="--bq-duotone-voile"></label>
+    <pre><code></code></pre>
+    <button type="button">Copier</button>
+  </aside>
+
+  <script>
+  (function () {
+    var cible = document.querySelector("[data-demo-cible]");
+    var panneau = document.querySelector(".reglages");
+    var champs = Array.prototype.slice.call(panneau.querySelectorAll("[data-regle]"));
+    var code = panneau.querySelector("code");
+    function appliquer() {
+      var attrs = [], vars = [];
+      champs.forEach(function (c) {
+        var nom = c.getAttribute("data-regle");
+        var sortie = c.parentNode.querySelector("output");
+        if (sortie) sortie.textContent = c.value;
+        if (nom.indexOf("--") === 0) {
+          cible.style.setProperty(nom, c.value);
+          vars.push(nom + ": " + c.value);
+        } else {
+          cible.setAttribute(nom, c.value);
+          attrs.push(nom + '="' + c.value + '"');
+        }
+      });
+      code.textContent = "<div class=\"bq-duotone bq-duotone--fond\"\n  " + attrs.join("\n  ") + "\n  style=\"" + vars.join("; ") + "\">\n  <img src=\"photo.jpg\" alt=\"…\"\n    width=\"1800\" height=\"1200\"\n    data-bq-point=\"50% 45%\">\n</div>";
+    }
+    panneau.addEventListener("input", appliquer);
+    appliquer();
+    panneau.querySelector("button").addEventListener("click", function () {
+      var plage = document.createRange();
+      plage.selectNodeContents(code);
+      var sel = window.getSelection();
+      sel.removeAllRanges();
+      sel.addRange(plage);
+      try { document.execCommand("copy"); this.textContent = "Copié"; } catch (e) {}
+    });
+    // Changement de thème dans la barre : toucher un attribut suffit, la pièce relit ses couleurs.
+    document.addEventListener("change", function (e) {
+      if (e.target.closest && e.target.closest(".demo-barre")) {
+        setTimeout(function () {
+          document.querySelectorAll("[data-bq-duotone]").forEach(function (el) { el.setAttribute("data-demo-theme", Date.now()); });
+        }, 600);
+      }
+    });
+  })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sélection locale</title>
+  <link rel="stylesheet" href="../../socle/demo.css">
+  <link rel="stylesheet" href="./selection-locale.css">
+  <link rel="stylesheet" href="../liste-produits-look/liste-produits-look.css">
+  <script src="../../socle/demo.js" defer></script>
+  <script src="../liste-produits-look/liste-produits-look.js" defer></script>
+  <script src="./selection-locale.js" defer></script>
+  <style>
+    .bandeau { display: flex; align-items: center; justify-content: space-between; gap: var(--e-4); padding: var(--e-4) var(--gouttiere); max-width: var(--largeur-max); margin: 0 auto; border-bottom: 1px solid var(--c-trait); }
+    .bandeau strong { font: 400 var(--t-l) / 1 var(--f-titre); }
+    h1 { font: 400 var(--t-3xl) / var(--lh-serre) var(--f-titre); letter-spacing: var(--ls-titre); margin: 0 0 var(--e-3); max-width: 16ch; }
+    h2 { font: 400 var(--t-xl) / 1.1 var(--f-titre); margin: 0 0 var(--e-3); }
+    .intro { max-width: 62ch; color: var(--c-texte-doux); margin: 0 0 var(--e-6); }
+    .duo { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 420px); gap: var(--e-7); align-items: start; }
+    .exemple { margin: 0 0 var(--e-3); font: 400 var(--t-xs) / 1.4 var(--f-mono); color: var(--c-texte-doux); }
+    .mains { display: grid; gap: var(--e-3); justify-items: start; }
+    .mains button { font: 500 var(--t-s) / 1.2 var(--f-texte); min-height: 44px; padding: 0 var(--e-4); color: var(--c-texte); background: var(--c-surface); border: 1px solid var(--c-trait); border-radius: var(--r-m); cursor: pointer; }
+    .mains button:hover { background: var(--c-surface-2); }
+    pre { font: 400 12.5px / 1.5 var(--f-mono); background: var(--c-surface); border: 1px solid var(--c-trait); border-radius: var(--r-m); padding: var(--e-4); overflow: auto; white-space: pre-wrap; margin: 0; }
+    @media (max-width: 899px) { .duo { grid-template-columns: 1fr; gap: var(--e-6); } }
+  </style>
+</head>
+<body>
+  <div class="bandeau" data-bq-selection>
+    <strong>Atelier de shape</strong>
+    <button type="button" class="bq-selection__bouton" data-bq-selection-ouvre>
+      Ma sélection <span class="bq-selection__compte" data-bq-selection-compte>0</span>
+    </button>
+  </div>
+
+  <section class="demo-section">
+    <h1>Une sélection qui reste dans le navigateur</h1>
+    <p class="intro">Chaque ajout émet bq:panier:ajout. Cette pièce l'écoute, garde la liste dans localStorage et la montre dans une boîte de dialogue. Rechargez la page : la sélection est toujours là. Rien n'est commandé, rien n'est payé.</p>
+
+    <div class="duo">
+      <div class="mains">
+        <h2>Sans la liste de produits</h2>
+        <p class="exemple">N'importe quel bouton du site peut émettre l'évènement. Prix d'exemple.</p>
+        <button type="button" data-article='{"id":"cours-shape","nom":"Journée de shape à l atelier","option":"Samedi","prix":180,"quantite":1}'>Ajouter une journée de shape</button>
+        <button type="button" data-article='{"id":"reparation","nom":"Réparation d un pet","option":null,"prix":35,"quantite":1}'>Ajouter une réparation</button>
+        <pre id="journal">bq:selection:change : en attente</pre>
+      </div>
+
+      <aside class="bq-look" data-bq-look data-bq-look-remise="10" aria-labelledby="look-titre">
+        <h2 class="bq-look__titre" id="look-titre">Dans ce look</h2>
+        <p class="exemple">Prix d'exemple, inventés pour la démonstration.</p>
+        <ol class="bq-look__liste">
+          <li class="bq-look__ligne" data-bq-look-id="planche-fish" data-bq-look-prix="640"
+              data-bq-look-libelle="Taille" data-bq-look-options='["5 pieds 4","5 pieds 6","5 pieds 8"]'>
+            <a class="bq-look__vignette" href="#planche" tabindex="-1" aria-hidden="true">
+              <img data-demo-photo="portrait" src="../../socle/photos/portrait.svg" width="1200" height="1600" alt="" loading="lazy" decoding="async">
+            </a>
+            <div class="bq-look__texte">
+              <p class="bq-look__type">Planche</p>
+              <a class="bq-look__nom" href="#planche">Fish deux dérives, résine teintée</a>
+              <p class="bq-look__prix">640 €</p>
+            </div>
+          </li>
+          <li class="bq-look__ligne" data-bq-look-id="derive-fibre" data-bq-look-prix="85"
+              data-bq-look-libelle="Longueur" data-bq-look-options='["7 pouces","8 pouces","9 pouces"]'>
+            <a class="bq-look__vignette" href="#derive" tabindex="-1" aria-hidden="true">
+              <img data-demo-photo="detail" src="../../socle/photos/detail.svg" width="1200" height="1500" alt="" loading="lazy" decoding="async">
+            </a>
+            <div class="bq-look__texte">
+              <p class="bq-look__type">Dérive</p>
+              <a class="bq-look__nom" href="#derive">Dérive simple en fibre</a>
+              <p class="bq-look__prix">85 €</p>
+            </div>
+          </li>
+          <li class="bq-look__ligne" data-bq-look-id="housse-toile" data-bq-look-prix="120">
+            <a class="bq-look__vignette" href="#housse" tabindex="-1" aria-hidden="true">
+              <img data-demo-photo="carre" src="../../socle/photos/carre.svg" width="1400" height="1400" alt="" loading="lazy" decoding="async">
+            </a>
+            <div class="bq-look__texte">
+              <p class="bq-look__type">Housse</p>
+              <a class="bq-look__nom" href="#housse">Housse en toile épaisse</a>
+              <p class="bq-look__prix">120 €</p>
+            </div>
+          </li>
+        </ol>
+      </aside>
+    </div>
+  </section>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      Array.prototype.forEach.call(document.querySelectorAll("[data-article]"), function (b) {
+        b.addEventListener("click", function () {
+          var a = JSON.parse(b.getAttribute("data-article"));
+          b.dispatchEvent(new CustomEvent("bq:panier:ajout", { bubbles: true, detail: { articles: [a] } }));
+        });
+      });
+    });
+    document.addEventListener("bq:selection:change", function (e) {
+      var j = document.getElementById("journal");
+      if (j) j.textContent = "bq:selection:change (" + e.detail.raison + ") : " + e.detail.nombre + " article(s), sous-total indicatif " + e.detail.total;
+    });
+  </script>
+</body>
+</html>

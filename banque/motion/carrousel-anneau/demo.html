@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Carrousel en anneau</title>
+  <link rel="stylesheet" href="../../socle/demo.css">
+  <link rel="stylesheet" href="./carrousel-anneau.css">
+  <link rel="stylesheet" href="../agrandir-flip/agrandir-flip.css">
+  <script src="../../socle/demo.js" defer></script>
+  <script src="../agrandir-flip/agrandir-flip.js" defer></script>
+  <script src="./carrousel-anneau.js" defer></script>
+  <style>
+    .entete { padding: var(--e-6) var(--gouttiere) 0; max-width: var(--largeur-max); margin: 0 auto; }
+    .entete h1 { font: 400 var(--t-3xl) / var(--lh-serre) var(--f-titre); letter-spacing: var(--ls-titre); margin: 0 0 var(--e-3); max-width: 14ch; }
+    .entete p { max-width: 62ch; color: var(--c-texte-doux); margin: 0; }
+    .outils { display: flex; flex-wrap: wrap; align-items: center; gap: var(--e-3); padding: var(--e-4) var(--gouttiere); max-width: var(--largeur-max); margin: 0 auto; font: 400 var(--t-s) / 1.4 var(--f-mono); color: var(--c-texte-doux); }
+    .outils button { font: inherit; color: var(--c-texte); background: var(--c-surface); border: 1px solid var(--c-trait); border-radius: var(--r-s); padding: 6px 10px; cursor: pointer; }
+    .outils button[aria-pressed="true"] { background: var(--c-texte); color: var(--c-fond); border-color: var(--c-texte); }
+    #vitrine { --bq-anneau-hauteur: clamp(420px, 72vh, 780px); --bq-anneau-ombre-largeur: 62%; padding-bottom: var(--e-5); }
+    #vitrine.bq-anneau--cadres { --bq-anneau-ratio: 0.62; --bq-anneau-ombre-largeur: 104%; }
+    h2 { font: 400 var(--t-2xl) / var(--lh-serre) var(--f-titre); letter-spacing: var(--ls-titre); margin: 0 0 var(--e-3); }
+    .intro { max-width: 60ch; color: var(--c-texte-doux); margin: 0 0 var(--e-5); }
+    #cadres { --bq-anneau-hauteur: 460px; --bq-anneau-ratio: 0.75; --bq-anneau-ombre-largeur: 100%; max-width: 760px; }
+  </style>
+</head>
+<body>
+  <header class="entete">
+    <h1>Six planches sur un anneau</h1>
+    <p>Glissez la scène, utilisez les flèches du clavier ou le pavé tactile. Un clic sur une planche du fond l'amène devant, un clic sur celle de devant l'agrandit. Sous 750 px de large, l'anneau devient une ligne diagonale.</p>
+  </header>
+
+  <div class="outils">
+    <span>Disposition des visuels :</span>
+    <button type="button" id="bascule-cadres" aria-pressed="false">Cadres (photos ordinaires)</button>
+    <span id="journal">bq:anneau:change : en attente</span>
+  </div>
+
+  <section class="bq-anneau" id="vitrine" data-bq-anneau data-bq-anneau-curseur aria-label="Les planches de l'atelier">
+    <div class="bq-anneau__scene">
+      <figure class="bq-anneau__corps" data-bq-anneau-nom="Longboard neuf pieds"
+              data-bq-flip-pins='[{"x":50,"y":8,"titre":"Nose rond","texte":"Large, pour marcher jusqu au bout.","id":"nose"},{"x":50,"y":53,"titre":"Bande de résine","texte":"Teintée dans la masse.","id":"bande"},{"x":50,"y":90,"titre":"Tail","texte":"Carré, une dérive centrale.","id":"tail"}]'>
+        <img data-demo-photo="portrait" src="./planches/planche-1.svg" width="360" height="640" alt="Longboard crème à bande terre cuite, debout">
+      </figure>
+      <figure class="bq-anneau__corps" data-bq-anneau-nom="Fish deux dérives">
+        <img data-demo-photo="portrait" src="./planches/planche-2.svg" width="360" height="640" alt="Fish vert profond à queue d'hirondelle, debout">
+      </figure>
+      <figure class="bq-anneau__corps" data-bq-anneau-nom="Gun de grosse houle">
+        <img data-demo-photo="portrait" src="./planches/planche-3.svg" width="360" height="640" alt="Gun ocre, long et étroit, debout">
+      </figure>
+      <figure class="bq-anneau__corps" data-bq-anneau-nom="Œuf sept pieds">
+        <img data-demo-photo="portrait" src="./planches/planche-4.svg" width="360" height="640" alt="Planche œuf vert sauge, debout">
+      </figure>
+      <figure class="bq-anneau__corps" data-bq-anneau-nom="Shortboard">
+        <img data-demo-photo="portrait" src="./planches/planche-5.svg" width="360" height="640" alt="Shortboard blanc cassé à tail carré, debout">
+      </figure>
+      <figure class="bq-anneau__corps" data-bq-anneau-nom="Twin compact">
+        <img data-demo-photo="portrait" src="./planches/planche-6.svg" width="360" height="640" alt="Twin terre cuite, court et large, debout">
+      </figure>
+    </div>
+  </section>
+
+  <section class="demo-section">
+    <h2>Variante cadres, ligne diagonale forcée</h2>
+    <p class="intro">Des photos ordinaires dans un cadre, sans lecture automatique. Le bouton « Mes photos » en haut de page remplace tous les visuels par les vôtres : elles restent dans votre navigateur.</p>
+    <p class="demo-note">class="bq-anneau bq-anneau--cadres" data-bq-anneau-mode="ligne" data-bq-anneau-auto="non"</p>
+    <div class="bq-anneau bq-anneau--cadres" id="cadres" data-bq-anneau data-bq-anneau-mode="ligne" data-bq-anneau-auto="non" data-bq-anneau-voir="plein" aria-label="Photos de l'atelier">
+      <div class="bq-anneau__scene">
+        <figure class="bq-anneau__corps" data-bq-anneau-nom="Le pain de mousse">
+          <img data-demo-photo="portrait" src="../../socle/photos/portrait.svg" width="1200" height="1600" alt="Planche posée contre le mur de l'atelier" loading="lazy" decoding="async">
+        </figure>
+        <figure class="bq-anneau__corps" data-bq-anneau-nom="Le détail" data-bq-point="50% 30%">
+          <img data-demo-photo="detail" src="../../socle/photos/detail.svg" width="1200" height="1500" alt="Détail de matière en gros plan" loading="lazy" decoding="async">
+        </figure>
+        <figure class="bq-anneau__corps" data-bq-anneau-nom="La côte">
+          <img data-demo-photo="portrait" src="../../socle/photos/paysage.svg" width="1800" height="1200" alt="Vue de la côte" loading="lazy" decoding="async">
+        </figure>
+        <figure class="bq-anneau__corps" data-bq-anneau-nom="Image absente (échec propre)">
+          <img src="data:image/jpeg;base64,introuvable" width="1200" height="1600" alt="Photo volontairement absente" loading="lazy" decoding="async">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      var vitrine = document.getElementById("vitrine");
+      var bouton = document.getElementById("bascule-cadres");
+      var journal = document.getElementById("journal");
+      function cadres(oui) {
+        vitrine.classList.toggle("bq-anneau--cadres", oui);
+        bouton.setAttribute("aria-pressed", String(oui));
+        if (window.BQ && BQ.anneau) BQ.anneau.init(vitrine).rafraichir();
+      }
+      bouton.addEventListener("click", function () { cadres(bouton.getAttribute("aria-pressed") !== "true"); });
+      // De vraies photos (opaques) se montrent mieux en cadres qu'en détourés.
+      document.addEventListener("bq:photos", function (e) { cadres(e.detail && e.detail.nombre > 0); });
+      vitrine.addEventListener("bq:anneau:change", function (e) {
+        journal.textContent = "bq:anneau:change : index " + e.detail.index + ", " + e.detail.nom;
+      });
+    });
+  </script>
+</body>
+</html>

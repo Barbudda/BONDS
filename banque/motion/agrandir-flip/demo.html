@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Agrandir (FLIP)</title>
+  <link rel="stylesheet" href="../../socle/demo.css">
+  <link rel="stylesheet" href="./agrandir-flip.css">
+  <script src="../../socle/demo.js" defer></script>
+  <script src="./agrandir-flip.js" defer></script>
+  <style>
+    h1 { font: 400 var(--t-3xl) / var(--lh-serre) var(--f-titre); letter-spacing: var(--ls-titre); margin: 0 0 var(--e-3); max-width: 16ch; }
+    h2 { font: 400 var(--t-2xl) / var(--lh-serre) var(--f-titre); letter-spacing: var(--ls-titre); margin: 0 0 var(--e-3); }
+    .intro { max-width: 60ch; color: var(--c-texte-doux); margin: 0 0 var(--e-6); }
+    .galerie { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: var(--e-4); }
+    .galerie img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: var(--r-m); background: var(--c-surface-2); }
+    .galerie img.large { aspect-ratio: 1; object-position: 30% 60%; }
+    .galerie a { display: block; border-radius: var(--r-m); }
+    .duo { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: var(--e-5); min-height: 520px; }
+    .duo__scene { display: grid; place-items: center; background: var(--c-surface); border-radius: var(--r-l); padding: var(--e-5); overflow: hidden; }
+    .duo__scene > button { padding: 0; border: 0; background: none; border-radius: var(--r-m); width: min(220px, 60%); }
+    .duo__scene > button img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; border-radius: var(--r-m); background: var(--c-surface-2); }
+    .duo__texte { align-self: center; }
+    .duo__texte li { margin-bottom: var(--e-2); }
+    #journal { font: 400 var(--t-s) / 1.5 var(--f-mono); color: var(--c-texte-doux); }
+    @media (max-width: 749px) { .duo { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <section class="demo-section">
+    <h1>Un clic, et la photo grandit depuis sa place</h1>
+    <p class="intro">Chaque vignette est une simple image avec l'attribut data-bq-flip. Elle s'ouvre en plein écran, puis revient exactement où elle était. Essayez au clavier : Tab, Entrée, Échap.</p>
+    <div class="galerie">
+      <img data-bq-flip data-demo-photo="portrait" src="../../socle/photos/portrait.svg" width="1200" height="1600" alt="Planche posée contre le mur de l'atelier" loading="lazy" decoding="async">
+      <img data-bq-flip data-bq-flip-surtitre="Vue 02" data-bq-flip-titre="La côte en fin de journée" data-demo-photo="paysage" src="../../socle/photos/paysage.svg" width="1800" height="1200" alt="Vue de la côte" loading="lazy" decoding="async">
+      <img class="large" data-bq-flip data-demo-photo="carre" src="../../socle/photos/carre.svg" width="1400" height="1400" alt="Objet posé sur une table" loading="lazy" decoding="async">
+      <a href="../../socle/photos/detail.svg" data-bq-flip data-bq-flip-titre="Le détail, en lien vers la grande image">
+        <img data-demo-photo="detail" src="../../socle/photos/detail.svg" width="1200" height="1500" alt="Détail de matière en gros plan" loading="lazy" decoding="async">
+      </a>
+    </div>
+  </section>
+
+  <section class="demo-section">
+    <h2>Dans un calque, avec des pins</h2>
+    <p class="intro">Ici l'agrandi ne couvre que le panneau de gauche (data-bq-flip-dans), et porte trois repères numérotés. Le survol d'une ligne de la liste allume le pin correspondant, et inversement.</p>
+    <div class="duo">
+      <div class="duo__scene" id="scene">
+        <button type="button" data-bq-flip data-bq-flip-dans="#scene" data-bq-flip-surtitre="Planche 01" data-bq-flip-titre="Le montage complet"
+                data-bq-flip-pins='[{"x":50,"y":20,"titre":"Planche","texte":"Shape à la main.","id":"planche"},{"x":62,"y":70,"titre":"Dérive","texte":"Simple, en fibre.","id":"derive"},{"x":34,"y":50,"titre":"Housse","texte":"Toile épaisse.","id":"housse"}]'>
+          <img data-demo-photo="portrait" src="../../socle/photos/portrait.svg" width="1200" height="1600" alt="Planche debout dans l'atelier" decoding="async">
+        </button>
+      </div>
+      <div class="duo__texte">
+        <ol id="liste">
+          <li data-pin="planche">Planche</li>
+          <li data-pin="derive">Dérive</li>
+          <li data-pin="housse">Housse</li>
+        </ol>
+        <p id="journal">Évènements : en attente</p>
+      </div>
+    </div>
+  </section>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      var journal = document.getElementById("journal");
+      ["bq:flip:ouvre", "bq:flip:ferme", "bq:flip:pin"].forEach(function (nom) {
+        document.addEventListener(nom, function (e) {
+          var d = e.detail || {};
+          journal.textContent = "Évènements : " + nom + (d.action ? " (" + d.action + ", " + d.id + ")" : "");
+        });
+      });
+      // La liste désigne un pin par son id : le même évènement qu'émet composants/liste-produits-look.
+      Array.prototype.forEach.call(document.querySelectorAll("#liste li"), function (li) {
+        function dire(actif) { document.dispatchEvent(new CustomEvent("bq:look:actif", { detail: { id: li.getAttribute("data-pin"), actif: actif } })); }
+        li.addEventListener("mouseenter", function () { dire(true); });
+        li.addEventListener("mouseleave", function () { dire(false); });
+      });
+    });
+  </script>
+</body>
+</html>

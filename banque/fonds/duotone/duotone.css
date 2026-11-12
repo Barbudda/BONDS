@@ -1,0 +1,117 @@
+/* Duotone : une vraie photo recolorée dans les couleurs du thème. Le cadre réserve son ratio et
+   recadre la photo en cover autour de son point d'intérêt.
+   Avec duotone.js, un filtre SVG fait la recoloration (classe bq-duotone--svg posée par le script).
+   Sans JS, le repli ci-dessous donne une bichromie approchée : photo en niveaux de gris
+   multipliée sur la couleur claire, puis couleur sombre en fusion « lighten » dans les ombres. */
+.bq-duotone {
+  --bq-duotone-o: var(--bq-duotone-ombre, var(--c-texte, #1f1b16));
+  --bq-duotone-l: var(--bq-duotone-lumiere, var(--c-fond, #f3efe6));
+  position: relative;
+  display: block;
+  margin: 0;
+  overflow: hidden;
+  isolation: isolate;
+  aspect-ratio: var(--bq-duotone-ratio, auto);
+  background: var(--bq-duotone-l);
+}
+.bq-duotone > img,
+.bq-duotone > picture,
+.bq-duotone > picture > img,
+.bq-duotone > video {
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+}
+.bq-duotone > img,
+.bq-duotone > picture > img,
+.bq-duotone > video {
+  object-fit: cover;
+  object-position: var(--bq-duotone-point, 50% 50%);
+}
+
+/* ---- Repli sans JS ---------------------------------------------------------------------------
+   Il suppose --bq-duotone-ombre plus sombre que --bq-duotone-lumiere (le script, lui, trie les
+   deux couleurs tout seul). Sur un thème nuit, inverser les deux variables sur le cadre. */
+.bq-duotone:not(.bq-duotone--svg) > img,
+.bq-duotone:not(.bq-duotone--svg) > picture > img,
+.bq-duotone:not(.bq-duotone--svg) > video {
+  filter: grayscale(var(--bq-duotone-intensite, 1)) contrast(1.05);
+  mix-blend-mode: multiply;
+}
+.bq-duotone:not(.bq-duotone--svg)::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  background: var(--bq-duotone-o);
+  mix-blend-mode: lighten;
+  opacity: var(--bq-duotone-intensite, 1);
+}
+/* monochrome teinté : même principe, autour d'une seule couleur */
+[data-bq-duotone="teinte"]:not(.bq-duotone--svg) {
+  --bq-duotone-t: var(--bq-duotone-teinte, var(--c-accent, #b5532c));
+  --bq-duotone-o: color-mix(in srgb, var(--bq-duotone-t) 14%, #000);
+  --bq-duotone-l: color-mix(in srgb, var(--bq-duotone-t) 10%, #fff);
+}
+/* désaturé chaud : pas de bichromie, la photo perd ses couleurs et se réchauffe */
+[data-bq-duotone="chaud"]:not(.bq-duotone--svg) { background: none; }
+[data-bq-duotone="chaud"]:not(.bq-duotone--svg) > img,
+[data-bq-duotone="chaud"]:not(.bq-duotone--svg) > picture > img,
+[data-bq-duotone="chaud"]:not(.bq-duotone--svg) > video {
+  filter: saturate(calc(1 - 0.68 * var(--bq-duotone-intensite, 1))) sepia(calc(0.22 * var(--bq-duotone-intensite, 1)));
+  mix-blend-mode: normal;
+}
+[data-bq-duotone="chaud"]:not(.bq-duotone--svg)::before { content: none; }
+
+/* ---- Avec le script --------------------------------------------------------------------------
+   Teinte d'attente pendant le chargement, fondu court à l'arrivée, teinte seule en cas d'échec. */
+.bq-duotone--svg { background: var(--bq-duotone-attente, var(--c-surface-2, #e2dac9)); }
+.bq-duotone--svg > img,
+.bq-duotone--svg > picture > img,
+.bq-duotone--svg > video {
+  transition: opacity var(--bq-duotone-fondu, var(--d-lent, 520ms)) var(--ease-sortie, cubic-bezier(0.16, 1, 0.3, 1));
+}
+.bq-duotone--svg:not(.bq-duotone--charge) > img,
+.bq-duotone--svg:not(.bq-duotone--charge) > picture > img,
+.bq-duotone--svg:not(.bq-duotone--charge) > video { opacity: 0; }
+.bq-duotone--echec > img,
+.bq-duotone--echec > picture > img { visibility: hidden; }
+.bq-duotone__filtre { position: absolute; width: 0; height: 0; pointer-events: none; }
+
+/* ---- Variantes de pose -----------------------------------------------------------------------
+   En fond de section : le parent porte position: relative et isolation: isolate. */
+.bq-duotone--fond {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  aspect-ratio: auto;
+  pointer-events: none;
+}
+/* Voile sous un texte posé sur la photo, dans la couleur sombre du duotone. 0 : pas de voile. */
+.bq-duotone::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+  background: linear-gradient(
+    var(--bq-duotone-voile-sens, to top),
+    color-mix(in srgb, var(--bq-duotone-sombre, var(--bq-duotone-o)) calc(var(--bq-duotone-voile, 0) * 100%), transparent),
+    transparent var(--bq-duotone-voile-fin, 75%)
+  );
+}
+
+/* Crédit et légende */
+.bq-duotone__legende {
+  margin-top: var(--e-2, 8px);
+  font: 400 var(--t-xs, 0.75rem) / 1.45 var(--f-texte, system-ui, sans-serif);
+  color: var(--c-texte-doux, #5c5348);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bq-duotone--svg > img,
+  .bq-duotone--svg > picture > img,
+  .bq-duotone--svg > video { transition: none; }
+}

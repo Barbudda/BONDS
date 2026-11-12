@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Liste « dans ce look »</title>
+  <link rel="stylesheet" href="../../socle/demo.css">
+  <link rel="stylesheet" href="./liste-produits-look.css">
+  <link rel="stylesheet" href="../../motion/agrandir-flip/agrandir-flip.css">
+  <script src="../../socle/demo.js" defer></script>
+  <script src="../../motion/agrandir-flip/agrandir-flip.js" defer></script>
+  <script src="./liste-produits-look.js" defer></script>
+  <style>
+    h1 { font: 400 var(--t-3xl) / var(--lh-serre) var(--f-titre); letter-spacing: var(--ls-titre); margin: 0 0 var(--e-3); max-width: 16ch; }
+    .intro { max-width: 62ch; color: var(--c-texte-doux); margin: 0 0 var(--e-6); }
+    .duo { display: grid; grid-template-columns: minmax(0, 1fr) 380px; gap: var(--e-6); align-items: start; }
+    .duo__scene { position: relative; display: grid; place-items: center; min-height: 560px; background: var(--c-surface); border-radius: var(--r-l); padding: var(--e-5); }
+    .duo__scene > button { padding: 0; border: 0; background: none; width: min(300px, 70%); border-radius: var(--r-m); }
+    .duo__scene > button img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; border-radius: var(--r-m); background: var(--c-surface-2); }
+    .duo__scene > p { position: absolute; left: var(--e-4); bottom: var(--e-3); margin: 0; font: 400 var(--t-xs) / 1.4 var(--f-mono); color: var(--c-texte-doux); }
+    .exemple { margin: 0 0 var(--e-3); font: 400 var(--t-xs) / 1.4 var(--f-mono); color: var(--c-texte-doux); }
+    #journal { margin-top: var(--e-6); font: 400 12.5px / 1.5 var(--f-mono); background: var(--c-surface); border: 1px solid var(--c-trait); border-radius: var(--r-m); padding: var(--e-4); overflow: auto; white-space: pre-wrap; }
+    @media (max-width: 899px) { .duo { grid-template-columns: 1fr; } .duo__scene { min-height: 380px; } }
+  </style>
+</head>
+<body>
+  <section class="demo-section">
+    <h1>Une planche, sa dérive, sa housse</h1>
+    <p class="intro">Le bouton « + » ouvre le choix de l'option. « Ajouter le look complet » ne prend que les articles dont l'option a été choisie ou confirmée, et nomme ceux qui manquent. La pièce s'arrête à l'évènement bq:panier:ajout : aucun paiement, aucun panier.</p>
+
+    <div class="duo">
+      <div class="duo__scene" id="scene">
+        <button type="button" data-bq-flip data-bq-flip-dans="#scene" data-bq-flip-surtitre="Look 01" data-bq-flip-titre="Le montage complet"
+                data-bq-flip-pins='[{"x":50,"y":22,"titre":"Planche","texte":"Shape à la main.","id":"planche"},{"x":58,"y":72,"titre":"Dérive","texte":"Simple, en fibre.","id":"derive"},{"x":34,"y":48,"titre":"Housse","texte":"Toile épaisse.","id":"housse"}]'>
+          <img data-demo-photo="portrait" src="../../socle/photos/portrait.svg" width="1200" height="1600" alt="Planche debout dans l'atelier" decoding="async">
+        </button>
+        <p>Cliquez la photo : les pins et les lignes se répondent.</p>
+      </div>
+
+      <aside class="bq-look" id="look" data-bq-look data-bq-look-remise="10" aria-labelledby="look-titre">
+        <h2 class="bq-look__titre" id="look-titre">Dans ce look</h2>
+        <p class="exemple">Prix d'exemple, inventés pour la démonstration.</p>
+        <ol class="bq-look__liste">
+          <li class="bq-look__ligne" data-bq-look-id="planche-fish" data-bq-look-pin="planche" data-bq-look-prix="640">
+            <a class="bq-look__vignette" href="#planche" tabindex="-1" aria-hidden="true">
+              <img data-demo-photo="portrait" src="../../socle/photos/portrait.svg" width="1200" height="1600" alt="" loading="lazy" decoding="async">
+            </a>
+            <div class="bq-look__texte">
+              <p class="bq-look__type">Planche</p>
+              <a class="bq-look__nom" href="#planche">Fish deux dérives, résine teintée</a>
+              <p class="bq-look__prix">640 €</p>
+            </div>
+            <script type="application/json">
+              { "libelle": "Taille", "options": [
+                { "nom": "5'4", "prix": 620 },
+                { "nom": "5'6", "prix": 640 },
+                { "nom": "5'8", "prix": 660 },
+                { "nom": "5'10", "prix": 680, "epuise": true }
+              ] }
+            </script>
+          </li>
+          <li class="bq-look__ligne" data-bq-look-id="derive-fibre" data-bq-look-pin="derive" data-bq-look-prix="85"
+              data-bq-look-libelle="Longueur" data-bq-look-options='["7 pouces","8 pouces","9 pouces"]'>
+            <a class="bq-look__vignette" href="#derive" tabindex="-1" aria-hidden="true">
+              <img data-demo-photo="detail" src="../../socle/photos/detail.svg" width="1200" height="1500" alt="" loading="lazy" decoding="async">
+            </a>
+            <div class="bq-look__texte">
+              <p class="bq-look__type">Dérive</p>
+              <a class="bq-look__nom" href="#derive">Dérive simple en fibre</a>
+              <p class="bq-look__prix">85 €</p>
+            </div>
+          </li>
+          <li class="bq-look__ligne" data-bq-look-id="housse-toile" data-bq-look-pin="housse" data-bq-look-prix="120"
+              data-bq-look-libelle="Taille" data-bq-look-options='["Taille unique"]'>
+            <a class="bq-look__vignette" href="#housse" tabindex="-1" aria-hidden="true">
+              <img data-demo-photo="carre" src="../../socle/photos/carre.svg" width="1400" height="1400" alt="" loading="lazy" decoding="async">
+            </a>
+            <div class="bq-look__texte">
+              <p class="bq-look__type">Housse</p>
+              <a class="bq-look__nom" href="#housse">Housse en toile épaisse</a>
+              <p class="bq-look__prix">120 €</p>
+            </div>
+          </li>
+          <li class="bq-look__ligne" data-bq-look-id="wax-eau-froide" data-bq-look-prix="4.5">
+            <div class="bq-look__vignette">
+              <img src="data:image/jpeg;base64,introuvable" width="400" height="500" alt="" loading="lazy" decoding="async">
+            </div>
+            <div class="bq-look__texte">
+              <p class="bq-look__type">Wax</p>
+              <a class="bq-look__nom" href="#wax">Pain de wax eau froide</a>
+              <p class="bq-look__prix"></p>
+            </div>
+          </li>
+        </ol>
+      </aside>
+    </div>
+
+    <pre id="journal" aria-label="Dernier évènement émis">bq:panier:ajout : en attente d'un ajout</pre>
+  </section>
+
+  <script>
+    document.addEventListener("bq:panier:ajout", function (e) {
+      var d = e.detail;
+      document.getElementById("journal").textContent =
+        "bq:panier:ajout (source : " + d.source + ", remise : " + d.remise + " %)\n" + JSON.stringify(d.articles, null, 2);
+    });
+  </script>
+</body>
+</html>

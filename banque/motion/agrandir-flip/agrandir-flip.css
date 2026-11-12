@@ -1,0 +1,226 @@
+/* Agrandir (FLIP) : un visuel grandit depuis sa place dans un calque, puis y retourne.
+   Le calque est créé à l'ouverture et retiré à la fermeture : rien dans la page au repos. */
+[data-bq-flip] { cursor: zoom-in; }
+[data-bq-flip]:focus-visible { outline: 2px solid var(--c-focus, #1f5f8b); outline-offset: 3px; }
+
+/* Hôte d'un calque « dans un élément » (posé seulement si l'hôte est en position statique). */
+.bq-flip-hote { position: relative; }
+
+.bq-flip {
+  position: fixed;
+  inset: 0;
+  z-index: var(--bq-flip-z, 100);
+  color: var(--c-texte, #1f1b16);
+  font-family: var(--f-texte, system-ui, sans-serif);
+  overflow: hidden;
+  overscroll-behavior: contain;
+}
+.bq-flip--dans { position: absolute; }
+
+.bq-flip__fond {
+  position: absolute;
+  inset: 0;
+  background: var(--bq-flip-fond, var(--c-fond, #f3efe6));
+  opacity: 0;
+  transition: opacity var(--d-moyen, 280ms) var(--ease-sortie, cubic-bezier(0.16, 1, 0.3, 1));
+}
+.bq-flip--ouvert .bq-flip__fond { opacity: var(--bq-flip-fond-opacite, 1); }
+
+/* Zone où le visuel agrandi se loge : tout le calque moins le titre et l'indication. */
+.bq-flip__zone {
+  position: absolute;
+  inset: var(--bq-flip-haut, 76px) var(--bq-flip-marge, clamp(16px, 4vw, 48px)) var(--bq-flip-bas, 56px);
+  display: grid;
+  place-items: center;
+}
+.bq-flip__cadre {
+  position: relative;
+  transform-origin: 0 100%;
+  will-change: transform, clip-path;
+}
+.bq-flip__cadre--anime {
+  transition:
+    transform var(--bq-flip-duree, 0.95s) var(--bq-flip-courbe, cubic-bezier(0.22, 1, 0.36, 1)),
+    clip-path var(--bq-flip-duree, 0.95s) var(--bq-flip-courbe, cubic-bezier(0.22, 1, 0.36, 1));
+}
+.bq-flip__image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  object-fit: cover;
+  user-select: none;
+  -webkit-user-drag: none;
+}
+
+/* Titre, fermer, indication : arrivent après le départ du visuel, partent avant son retour. */
+.bq-flip__titre,
+.bq-flip__fermer,
+.bq-flip__indication {
+  opacity: 0;
+  transition: opacity var(--d-moyen, 280ms) var(--ease-sortie, cubic-bezier(0.16, 1, 0.3, 1)),
+              transform var(--d-lent, 520ms) var(--ease-sortie, cubic-bezier(0.16, 1, 0.3, 1));
+}
+.bq-flip--ouvert .bq-flip__titre,
+.bq-flip--ouvert .bq-flip__fermer,
+.bq-flip--ouvert .bq-flip__indication { opacity: 1; transform: none; transition-delay: 0.22s; }
+
+.bq-flip__titre {
+  position: absolute;
+  top: var(--e-4, 16px);
+  left: var(--bq-flip-marge, clamp(16px, 4vw, 48px));
+  right: calc(var(--bq-flip-marge, clamp(16px, 4vw, 48px)) + 60px);
+  margin: 0;
+  transform: translateY(8px);
+  font: 400 var(--t-xl, 1.6rem) / 1.1 var(--f-titre, Georgia, serif);
+  letter-spacing: var(--ls-titre, -0.02em);
+  pointer-events: none;
+}
+.bq-flip__surtitre {
+  display: block;
+  margin-bottom: 4px;
+  font: 500 var(--t-xs, 0.75rem) / 1.3 var(--f-mono, ui-monospace, monospace);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--c-texte-doux, #5c5348);
+}
+.bq-flip .bq-flip__fermer {
+  position: absolute;
+  top: var(--e-4, 16px);
+  right: var(--bq-flip-marge, clamp(16px, 4vw, 48px));
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  padding: 0;
+  border: 1px solid var(--c-trait, #d3cab8);
+  border-radius: 50%;
+  background: var(--c-surface, #ebe5d8);
+  color: inherit;
+  cursor: pointer;
+}
+.bq-flip__fermer svg { transition: transform var(--d-lent, 520ms) var(--ease-sortie, cubic-bezier(0.16, 1, 0.3, 1)); }
+.bq-flip__fermer:hover svg { transform: rotate(90deg); }
+.bq-flip__fermer:hover { background: var(--c-surface-2, #e2dac9); }
+.bq-flip__fermer:focus-visible,
+.bq-flip__pin:focus-visible { outline: 2px solid var(--c-focus, #1f5f8b); outline-offset: 3px; }
+.bq-flip__indication {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: var(--e-4, 16px);
+  margin: 0;
+  text-align: center;
+  font: 400 var(--t-xs, 0.75rem) / 1.4 var(--f-mono, ui-monospace, monospace);
+  color: var(--c-texte-doux, #5c5348);
+  pointer-events: none;
+}
+
+/* Pins : pastilles numérotées posées en pourcentage sur le visuel agrandi. */
+.bq-flip__pins { position: absolute; inset: 0; margin: 0; padding: 0; list-style: none; }
+.bq-flip__point {
+  position: absolute;
+  width: 0;
+  height: 0;
+  opacity: 0;
+  transform: scale(0);
+}
+.bq-flip--ouvert .bq-flip__point {
+  animation: bq-flip-pin 0.7s var(--ease-ressort, cubic-bezier(0.2, 1.25, 0.3, 1)) both;
+  animation-delay: calc(var(--bq-flip-i, 0) * 110ms + 0.6s);
+}
+.bq-flip .bq-flip__pin {
+  position: absolute;
+  left: -12px;
+  top: -12px;
+  width: 24px;
+  height: 24px;
+  display: grid;
+  place-items: center;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: var(--bq-flip-pin-fond, #fbf7f0);
+  color: var(--bq-flip-pin-texte, #1f1b16);
+  font: 500 11px / 1 var(--f-mono, ui-monospace, monospace);
+  box-shadow: 0 1px 3px rgb(20 18 15 / 0.35);
+  cursor: pointer;
+  transition: transform var(--d-moyen, 280ms) var(--ease-sortie, cubic-bezier(0.16, 1, 0.3, 1)),
+              background-color var(--d-rapide, 160ms), color var(--d-rapide, 160ms);
+}
+.bq-flip__pin::before,
+.bq-flip__pin::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  border: 1px solid var(--bq-flip-pin-fond, #fbf7f0);
+  box-shadow: 0 0 0 1px rgb(20 18 15 / 0.12);
+  opacity: 0;
+  pointer-events: none;
+  animation: bq-flip-onde 2.6s cubic-bezier(0.2, 0.6, 0.3, 1) infinite;
+}
+.bq-flip__pin::after { animation-delay: 1.3s; }
+.bq-flip__point:hover .bq-flip__pin,
+.bq-flip__pin:focus-visible,
+.bq-flip__point--chaud .bq-flip__pin,
+.bq-flip__point--ouvert .bq-flip__pin {
+  transform: scale(1.18);
+  background: var(--c-accent, #b5532c);
+  color: var(--c-accent-texte, #fbf7f0);
+}
+.bq-flip__bulle {
+  position: absolute;
+  left: 0;
+  bottom: 20px;
+  width: max-content;
+  max-width: min(240px, 60vw);
+  padding: 8px 12px;
+  border: 1px solid var(--c-trait, #d3cab8);
+  border-radius: var(--r-m, 6px);
+  background: var(--c-surface, #ebe5d8);
+  box-shadow: var(--ombre-m, 0 6px 24px -8px rgb(31 27 22 / 0.18));
+  font: 400 var(--t-s, 0.875rem) / 1.4 var(--f-texte, system-ui, sans-serif);
+  color: var(--c-texte, #1f1b16);
+  transform: translate(-50%, 4px);
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: opacity var(--d-rapide, 160ms), transform var(--d-moyen, 280ms) var(--ease-sortie, cubic-bezier(0.16, 1, 0.3, 1)), visibility 0s var(--d-moyen, 280ms);
+  z-index: 1;
+}
+.bq-flip__bulle strong { display: block; font-weight: 600; }
+.bq-flip__point--bas .bq-flip__bulle { bottom: auto; top: 20px; }
+.bq-flip__point--gauche .bq-flip__bulle { transform: translate(-14px, 4px); }
+.bq-flip__point--droite .bq-flip__bulle { transform: translate(calc(-100% + 14px), 4px); }
+.bq-flip__point:hover .bq-flip__bulle,
+.bq-flip__point:focus-within .bq-flip__bulle,
+.bq-flip__point--ouvert .bq-flip__bulle {
+  opacity: 1;
+  visibility: visible;
+  transform: translate(-50%, 0);
+  transition-delay: 0s;
+}
+.bq-flip__point--gauche:hover .bq-flip__bulle,
+.bq-flip__point--gauche:focus-within .bq-flip__bulle,
+.bq-flip__point--gauche.bq-flip__point--ouvert .bq-flip__bulle { transform: translate(-14px, 0); }
+.bq-flip__point--droite:hover .bq-flip__bulle,
+.bq-flip__point--droite:focus-within .bq-flip__bulle,
+.bq-flip__point--droite.bq-flip__point--ouvert .bq-flip__bulle { transform: translate(calc(-100% + 14px), 0); }
+.bq-flip__point:hover, .bq-flip__point:focus-within, .bq-flip__point--ouvert { z-index: 2; }
+
+@keyframes bq-flip-pin {
+  from { opacity: 0; transform: scale(0); }
+  to { opacity: 1; transform: scale(1); }
+}
+@keyframes bq-flip-onde {
+  0% { opacity: 0.75; transform: scale(1); }
+  70%, 100% { opacity: 0; transform: scale(2.5); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bq-flip__fond, .bq-flip__titre, .bq-flip__fermer, .bq-flip__indication,
+  .bq-flip__fermer svg, .bq-flip__pin, .bq-flip__bulle, .bq-flip__cadre--anime { transition: none; }
+  .bq-flip--ouvert .bq-flip__point { animation: none; opacity: 1; transform: none; }
+  .bq-flip__pin::before, .bq-flip__pin::after { animation: none; }
+}

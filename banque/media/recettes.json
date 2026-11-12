@@ -66,6 +66,54 @@
         {
           "id": "ardoise",
           "prompt": "Seamless tileable texture, natural cleft slate surface top-down, charcoal blue-grey, subtle layered relief, flat even light, no chalk, tiles seamlessly."
+        },
+        {
+          "id": "terrazzo",
+          "prompt": "Seamless tileable texture, polished terrazzo floor top-down, cream base with small chips of terracotta, grey and black marble, matte, flat even light, tiles seamlessly."
+        },
+        {
+          "id": "papier-kraft",
+          "prompt": "Seamless tileable texture, brown kraft paper top-down, visible fibres and slight mottling, flat even light, no creases, tiles seamlessly."
+        },
+        {
+          "id": "liege",
+          "prompt": "Seamless tileable texture, natural cork board top-down, fine granules, warm tan, flat even light, tiles seamlessly."
+        },
+        {
+          "id": "chaux",
+          "prompt": "Seamless tileable texture, hand-troweled lime plaster wall, warm off-white with subtle clouding and trowel strokes, flat even light, tiles seamlessly."
+        },
+        {
+          "id": "bois-flotte",
+          "prompt": "Seamless tileable texture, sun-bleached driftwood surface top-down, silver-grey grain with soft cracks, flat even light, tiles seamlessly."
+        },
+        {
+          "id": "inox-brosse",
+          "prompt": "Seamless tileable texture, brushed stainless steel sheet, fine straight brushing lines, neutral cool grey, soft even light without hotspots, tiles seamlessly."
+        },
+        {
+          "id": "ceramique-emaillee",
+          "prompt": "Seamless tileable texture, handmade glazed ceramic tiles, deep celadon green, slight colour variation and crackle, flat even light, thin grout lines, tiles seamlessly."
+        },
+        {
+          "id": "neoprene",
+          "prompt": "Seamless tileable texture, black wetsuit neoprene with fine jersey knit surface, close-up, soft even light, tiles seamlessly."
+        },
+        {
+          "id": "cire-surf",
+          "prompt": "Seamless tileable texture, surf wax bumps rubbed on a white surfboard deck, close-up top-down, soft even light, tiles seamlessly."
+        },
+        {
+          "id": "washi",
+          "prompt": "Seamless tileable texture, Japanese washi paper with long visible kozo fibres, warm white, backlit softly, tiles seamlessly."
+        },
+        {
+          "id": "granit-bouchard",
+          "prompt": "Seamless tileable texture, bush-hammered grey granite top-down, fine speckles, matte, flat even light, tiles seamlessly."
+        },
+        {
+          "id": "velours-cotele",
+          "prompt": "Seamless tileable texture, wide wale corduroy fabric in rust colour, top-down, soft side light showing the ribs, tiles seamlessly."
         }
       ]
     },
@@ -129,6 +177,54 @@
         {
           "id": "voile-faseye",
           "prompt": "Close shot of the edge of a white sail gently flapping in the wind against a clear pale sky, slow motion, static camera."
+        },
+        {
+          "id": "pluie-vitre",
+          "prompt": "Raindrops running down a window pane, blurred warm interior lights behind, evening, static macro shot."
+        },
+        {
+          "id": "feu-cheminee",
+          "prompt": "Close shot of a calm wood fire in a stone fireplace, slow flames, embers glowing, static camera."
+        },
+        {
+          "id": "mousse-lavage",
+          "prompt": "Macro of thick white car wash foam slowly sliding down a dark glossy car door panel, soft studio light, static camera."
+        },
+        {
+          "id": "vague-profil",
+          "prompt": "Side view of a clean glassy wave peeling slowly along a reef, turquoise water, morning light, smooth slow motion, camera on a tripod on the shore."
+        },
+        {
+          "id": "reflets-coque",
+          "prompt": "Sun reflections from rippling harbour water dancing on the white hull of a moored boat, close shot, static camera."
+        },
+        {
+          "id": "infusion-verre",
+          "prompt": "Loose tea leaves slowly unfurling and colouring hot water amber inside a clear glass teapot, dark background, side light, static macro shot."
+        },
+        {
+          "id": "sable-souffle",
+          "prompt": "Fine dry sand blown by the wind across the ripples of a beach at ground level, low golden sun, static camera."
+        },
+        {
+          "id": "coucher-ocean",
+          "prompt": "Timelapse of the sun setting into a calm ocean horizon, colours shifting from gold to soft pink, no clouds near the sun, static wide shot."
+        },
+        {
+          "id": "pins-lumiere",
+          "prompt": "Looking up through maritime pine branches swaying gently, sunlight flickering through needles, static camera."
+        },
+        {
+          "id": "cordage-tendu",
+          "prompt": "Close shot of a mooring rope tightening and loosening gently on a brass cleat as a boat moves on calm water, static camera."
+        },
+        {
+          "id": "vapeur-cuisine",
+          "prompt": "Steam rising from a large copper pot on a professional stove, backlit by a window, kitchen out of focus, static camera, no people."
+        },
+        {
+          "id": "papier-feuillete",
+          "prompt": "Pages of an old notebook slowly turning by themselves in a light breeze on a wooden table, soft window light, static camera."
         }
       ]
     },
@@ -156,6 +252,18 @@
         {
           "id": "brume-foret-30",
           "prompt": "Morning mist drifting slowly between pine trunks in a coastal forest, soft diffuse light, almost static camera, 30 seconds, muted green palette."
+        },
+        {
+          "id": "ombres-store-30",
+          "prompt": "Slatted window blind shadows slowly moving across a warm plaster wall and an empty wooden bench as the sun moves, 30 seconds, static camera."
+        },
+        {
+          "id": "houle-horizon-30",
+          "prompt": "Wide shot of gentle ocean swell under an overcast sky, waves rolling slowly toward the camera, 30 seconds, static camera, muted blue grey."
+        },
+        {
+          "id": "flamme-bougie-30",
+          "prompt": "A single candle flame on a dark background, almost still, tiny flickers, 30 seconds, static macro shot."
         }
       ]
     },
@@ -204,6 +312,78 @@
         {
           "id": "ponton-matin",
           "prompt": "Wooden pontoon stretching into a calm harbour at early morning, coiled ropes, brass cleats, soft fog, muted blues, centred perspective with negative space."
+        },
+        {
+          "id": "atelier-shape-large",
+          "prompt": "Wide view of a small surfboard factory at golden hour, racks of finished boards in soft colours along the wall, open garage door to the street, no people."
+        },
+        {
+          "id": "atelier-shape-detail",
+          "prompt": "Close-up of the nose of a freshly glassed surfboard on a rack, resin gloss catching the light, shallow depth of field."
+        },
+        {
+          "id": "atelier-shape-nuit",
+          "prompt": "Surfboard shaping room at night lit only by two side lamps, a foam blank half shaped, deep shadows, calm."
+        },
+        {
+          "id": "the-large",
+          "prompt": "Wide view of a quiet tea house interior, low wooden tables, paper screens, shelves of tea canisters, soft afternoon light, empty."
+        },
+        {
+          "id": "the-detail",
+          "prompt": "Close-up of dry tea leaves in a small ceramic dish next to a bamboo scoop, soft side light, dark wood surface."
+        },
+        {
+          "id": "the-jardin",
+          "prompt": "Small tea garden with neat rows of tea bushes in morning mist, gentle hills, soft green palette, no people."
+        },
+        {
+          "id": "detailing-large",
+          "prompt": "Wide view of an empty premium car detailing studio, polished concrete floor, linear ceiling lights reflected on the floor, one dark car under a cover, calm."
+        },
+        {
+          "id": "detailing-detail",
+          "prompt": "Close-up of a dual action polisher pad resting on a perfectly glossy dark blue car wing, reflections of studio lights, no people."
+        },
+        {
+          "id": "detailing-jantes",
+          "prompt": "Close-up of a clean alloy wheel with water beads after washing, dark background, studio light, no brand."
+        },
+        {
+          "id": "terroir-large",
+          "prompt": "Wide view of a small countryside restaurant dining room, wooden tables set with linen, stone walls, late lunch light, empty."
+        },
+        {
+          "id": "terroir-cuisine",
+          "prompt": "Close-up of seasonal vegetables and herbs laid out on a worn wooden kitchen counter, morning light, rustic, no people."
+        },
+        {
+          "id": "terroir-cave",
+          "prompt": "Small cellar with wooden shelves of unlabelled wine bottles and a wooden table, warm low light, calm."
+        },
+        {
+          "id": "nautisme-large",
+          "prompt": "Wide view of a quiet marina at golden hour, a few classic sailboats, calm water reflections, soft sky."
+        },
+        {
+          "id": "nautisme-detail",
+          "prompt": "Close-up of a varnished wooden tiller and brass fittings on a classic sailboat, soft sunlight, shallow depth of field."
+        },
+        {
+          "id": "nautisme-mer",
+          "prompt": "Bow of a sailboat cutting through deep blue water seen from the deck, spray, sunny day, no people."
+        },
+        {
+          "id": "boutique-detail",
+          "prompt": "Close-up of a few carefully folded linen garments on an oak shelf, soft afternoon light, minimal."
+        },
+        {
+          "id": "atelier-artisan",
+          "prompt": "Woodworking workbench with hand tools neatly arranged, shavings, window light, calm, no people."
+        },
+        {
+          "id": "bureau-studio",
+          "prompt": "Calm small design studio desk by a window, sketches and paper samples, a laptop closed, plants, soft daylight, no people."
         }
       ]
     },
@@ -232,6 +412,42 @@
         {
           "id": "laiton-portrait",
           "prompt": "Vertical shot, brass ship cleat and a coiled white rope on a teak deck, soft sunset light, shallow depth of field, top third clean."
+        },
+        {
+          "id": "atelier-portrait",
+          "prompt": "Vertical shot, surfboards standing in a rack in a sunlit workshop, warm light, top third clean for text."
+        },
+        {
+          "id": "detailing-portrait",
+          "prompt": "Vertical shot, glossy black car flank with a long soft light reflection, dark studio, top third clean."
+        },
+        {
+          "id": "terroir-portrait",
+          "prompt": "Vertical shot, a rustic table with bread, quince and a glass of wine, window light, top third clean."
+        },
+        {
+          "id": "voile-portrait",
+          "prompt": "Vertical shot looking up at a white sail against a blue sky, mast and rigging lines, top third clean."
+        },
+        {
+          "id": "plage-portrait",
+          "prompt": "Vertical shot of an empty beach at dawn with soft waves, wet sand reflections, top third sky for text."
+        },
+        {
+          "id": "pins-portrait",
+          "prompt": "Vertical shot of a sandy path through maritime pines toward the ocean, morning light, top third clean."
+        },
+        {
+          "id": "chaux-portrait",
+          "prompt": "Vertical shot of a white lime plaster wall with a shadow of an olive branch, top half empty for text."
+        },
+        {
+          "id": "matcha-portrait",
+          "prompt": "Vertical shot, a bowl of frothy matcha and a bamboo whisk on dark wood, top third dark for text."
+        },
+        {
+          "id": "port-portrait",
+          "prompt": "Vertical shot of fishing boats in a small Basque harbour, colourful hulls, calm water, top third sky."
         }
       ]
     },
@@ -275,6 +491,46 @@
         {
           "id": "derive-surf",
           "prompt": "A single fibreglass surfboard fin, translucent amber resin, side view, studio product photo, isolated on a transparent background, no shadow."
+        },
+        {
+          "id": "bol-matcha",
+          "prompt": "Handmade ceramic matcha bowl with a dark speckled glaze, three-quarter view, studio product photo, isolated on a transparent background, no shadow."
+        },
+        {
+          "id": "pain-mousse",
+          "prompt": "Raw white polyurethane surfboard foam blank, side view, studio product photo, isolated on a transparent background, no shadow."
+        },
+        {
+          "id": "chiffon-microfibre",
+          "prompt": "Neatly folded grey microfibre detailing towel, three-quarter view, studio product photo, isolated on a transparent background, no text, no shadow."
+        },
+        {
+          "id": "bouteille-vin",
+          "prompt": "Unlabelled dark green wine bottle with a natural cork, front view, studio product photo, isolated on a transparent background, no shadow."
+        },
+        {
+          "id": "panier-osier",
+          "prompt": "Small woven wicker basket with a linen cloth, three-quarter view, studio product photo, isolated on a transparent background, no shadow."
+        },
+        {
+          "id": "lanterne-laiton",
+          "prompt": "Old brass ship lantern with glass, three-quarter view, studio product photo, isolated on a transparent background, no shadow."
+        },
+        {
+          "id": "pain-campagne",
+          "prompt": "A rustic sourdough country loaf with a floured crust, three-quarter view, studio product photo, isolated on a transparent background, no shadow."
+        },
+        {
+          "id": "pot-miel",
+          "prompt": "Glass jar of golden honey with a plain linen cap tied with string, unlabelled, studio product photo, isolated on a transparent background, no shadow."
+        },
+        {
+          "id": "rabot",
+          "prompt": "Electric surfboard planer, unbranded, side view, studio product photo, isolated on a transparent background, no text, no shadow."
+        },
+        {
+          "id": "branche-olivier",
+          "prompt": "A single olive branch with leaves and a few green olives, studio product photo, isolated on a transparent background, no shadow."
         }
       ]
     },
@@ -308,6 +564,30 @@
         {
           "id": "coing-trait",
           "prompt": "Minimal line drawing of a quince with a leaf, single colour, even stroke, flat vector, no fill, editorial illustration style."
+        },
+        {
+          "id": "soleil-lignes",
+          "prompt": "Minimal line art half sun rising over three horizontal lines, single colour, even stroke, flat vector, no fill."
+        },
+        {
+          "id": "voilier-trait",
+          "prompt": "Minimal single line drawing of a small sailboat, single colour, even stroke, flat vector, no fill."
+        },
+        {
+          "id": "planche-trait",
+          "prompt": "Minimal line drawing of a surfboard outline with its stringer, front view, single colour, even stroke, flat vector, no fill."
+        },
+        {
+          "id": "theiere-trait",
+          "prompt": "Minimal line drawing of a small round teapot, single colour, even stroke, flat vector, no fill."
+        },
+        {
+          "id": "ancre-trait",
+          "prompt": "Minimal line drawing of a ship anchor with a rope, single colour, even stroke, flat vector, no fill."
+        },
+        {
+          "id": "montagne-trait",
+          "prompt": "Minimal line drawing of a Basque mountain ridge with a few layered lines, single colour, even stroke, flat vector, no fill."
         }
       ]
     },
@@ -334,6 +614,198 @@
         {
           "id": "tasse-gif",
           "prompt": "A small tea cup with steam rising and curling in a loop, flat two-colour illustration, dark green on rice paper colour, simple."
+        },
+        {
+          "id": "chargement-gif",
+          "prompt": "A small stylised sun slowly rotating its rays in a loop, flat two-colour illustration, terracotta on cream, simple."
+        },
+        {
+          "id": "succes-gif",
+          "prompt": "A hand-drawn checkmark drawing itself inside a circle in a loop, flat two-colour illustration, dark green on cream, simple."
+        },
+        {
+          "id": "vide-gif",
+          "prompt": "An empty paper bag gently swaying in a loop, flat two-colour illustration, dark ink on off-white, simple."
+        },
+        {
+          "id": "voilier-gif",
+          "prompt": "A tiny sailboat bobbing on small waves in a loop, flat two-colour illustration, navy on off-white, simple."
+        }
+      ]
+    },
+    {
+      "id": "studio",
+      "titre": "Fonds de studio aux couleurs des thèmes",
+      "usage": "Arrière-plans de compositions produit : poser un objet détouré du pack objets dessus, ou s'en servir de fond de hero. Un fond par thème de banque/tokens, plus trois teintes d'accent.",
+      "style": "photo",
+      "defaut": {
+        "type": "image",
+        "model": "nano_banana_pro",
+        "params": {
+          "resolution": "2k",
+          "aspect_ratio": "16:9"
+        }
+      },
+      "recettes": [
+        {
+          "id": "studio-atelier",
+          "prompt": "Empty photography studio with a seamless paper backdrop sweep in warm parchment cream (#f3efe6), soft window light from the left, gentle light falloff toward the right, visible floor curve, nothing else in frame, generous empty space."
+        },
+        {
+          "id": "studio-maree",
+          "prompt": "Empty photography studio with a seamless paper backdrop sweep in pale sea-glass grey green (#d2dcd8), soft window light from the left, gentle light falloff toward the right, visible floor curve, nothing else in frame, generous empty space."
+        },
+        {
+          "id": "studio-nuit-cuivre",
+          "prompt": "Empty photography studio with a seamless paper backdrop sweep in deep warm charcoal brown (#312a25), soft window light from the left, gentle light falloff toward the right, visible floor curve, nothing else in frame, generous empty space."
+        },
+        {
+          "id": "studio-beton",
+          "prompt": "Empty photography studio with a seamless paper backdrop sweep in concrete grey (#bfbeb7), soft window light from the left, gentle light falloff toward the right, visible floor curve, nothing else in frame, generous empty space."
+        },
+        {
+          "id": "studio-verger",
+          "prompt": "Empty photography studio with a seamless paper backdrop sweep in soft straw cream (#e0d6b8), soft window light from the left, gentle light falloff toward the right, visible floor curve, nothing else in frame, generous empty space."
+        },
+        {
+          "id": "studio-the-vert",
+          "prompt": "Empty photography studio with a seamless paper backdrop sweep in pale celadon rice paper (#d7dbc8), soft window light from the left, gentle light falloff toward the right, visible floor curve, nothing else in frame, generous empty space."
+        },
+        {
+          "id": "studio-marine-laiton",
+          "prompt": "Empty photography studio with a seamless paper backdrop sweep in sail white (#f1f1ea), soft window light from the left, gentle light falloff toward the right, visible floor curve, nothing else in frame, generous empty space."
+        },
+        {
+          "id": "studio-terracotta",
+          "prompt": "Empty photography studio with a seamless paper backdrop sweep in terracotta (#b5532c), soft window light from the left, gentle light falloff toward the right, visible floor curve, nothing else in frame, generous empty space."
+        },
+        {
+          "id": "studio-olive",
+          "prompt": "Empty photography studio with a seamless paper backdrop sweep in olive green (#56651f), soft window light from the left, gentle light falloff toward the right, visible floor curve, nothing else in frame, generous empty space."
+        },
+        {
+          "id": "studio-laiton",
+          "prompt": "Empty photography studio with a seamless paper backdrop sweep in muted brass gold (#b08a3a), soft window light from the left, gentle light falloff toward the right, visible floor curve, nothing else in frame, generous empty space."
+        }
+      ]
+    },
+    {
+      "id": "paysages",
+      "titre": "Panoramas pour bandeaux larges",
+      "usage": "Bandeaux 21:9 de haut de page ou de séparation entre sections, en object-fit: cover avec object-position réglé. Côte basque, Atlantique, campagne.",
+      "style": "photo",
+      "defaut": {
+        "type": "image",
+        "model": "nano_banana_pro",
+        "params": {
+          "resolution": "2k",
+          "aspect_ratio": "21:9"
+        }
+      },
+      "recettes": [
+        {
+          "id": "falaises-flysch",
+          "prompt": "Panoramic view of layered flysch cliffs on the Basque coast at low tide, rock strata lines leading into the sea, soft evening light."
+        },
+        {
+          "id": "plage-aube",
+          "prompt": "Panoramic empty Atlantic beach at dawn, long gentle waves, wet sand mirror, pastel sky."
+        },
+        {
+          "id": "port-basque",
+          "prompt": "Panoramic small Basque fishing harbour with white and red houses, colourful boats, calm water, morning light."
+        },
+        {
+          "id": "dunes-oyats",
+          "prompt": "Panoramic coastal dunes with marram grass, path through the sand, ocean glimpse, soft afternoon light."
+        },
+        {
+          "id": "foret-pins",
+          "prompt": "Panoramic maritime pine forest with sandy ground and ferns, sunbeams, calm."
+        },
+        {
+          "id": "pyrenees",
+          "prompt": "Panoramic green Pyrenees foothills with layered ridges fading into haze, scattered farmhouses, soft light."
+        },
+        {
+          "id": "vignes",
+          "prompt": "Panoramic vineyard rows on gentle hills at golden hour, long shadows, warm palette."
+        },
+        {
+          "id": "horizon-gris",
+          "prompt": "Panoramic minimal ocean horizon under an overcast sky, calm grey-blue sea, very large empty space."
+        },
+        {
+          "id": "riviere-matin",
+          "prompt": "Panoramic calm river with mist at sunrise, reeds in the foreground, soft light."
+        },
+        {
+          "id": "rade-voiliers",
+          "prompt": "Panoramic bay with several moored sailboats at golden hour, calm water, distant hills."
+        }
+      ]
+    },
+    {
+      "id": "macro",
+      "titre": "Macros de matière",
+      "usage": "Visuels de cartes, de prestations et de sections « savoir-faire » en 4:5. Ne montrent jamais de visage : remplaçables par les vraies photos du client sans casser la mise en page.",
+      "style": "photo",
+      "defaut": {
+        "type": "image",
+        "model": "nano_banana_pro",
+        "params": {
+          "resolution": "2k",
+          "aspect_ratio": "4:5"
+        }
+      },
+      "recettes": [
+        {
+          "id": "gouttes-feuille",
+          "prompt": "Macro of water droplets on a fresh green leaf, soft morning light, shallow depth of field."
+        },
+        {
+          "id": "resine-coulee",
+          "prompt": "Macro of clear resin being poured and spreading over fibreglass cloth, studio light, glossy."
+        },
+        {
+          "id": "the-versement",
+          "prompt": "Macro of amber tea pouring into a white porcelain cup, backlit, dark background."
+        },
+        {
+          "id": "vernis-reflet",
+          "prompt": "Macro of a flawless glossy car paint surface reflecting a soft light strip, deep metallic blue."
+        },
+        {
+          "id": "pate-farine",
+          "prompt": "Macro of flour dusted bread dough on a wooden board, soft window light."
+        },
+        {
+          "id": "noeud-cordage",
+          "prompt": "Macro of a tight sailor's knot in a white rope, soft sunlight, shallow depth of field."
+        },
+        {
+          "id": "copeaux-bois",
+          "prompt": "Macro of curly wood shavings coming off a hand plane on ash wood, side light."
+        },
+        {
+          "id": "sel-cristaux",
+          "prompt": "Macro of coarse sea salt crystals on dark slate, side light."
+        },
+        {
+          "id": "ecume-bulles",
+          "prompt": "Macro of sea foam bubbles on wet sand, soft overcast light."
+        },
+        {
+          "id": "fibres-lin",
+          "prompt": "Macro of natural linen threads and weave, warm side light."
+        },
+        {
+          "id": "goutte-miel",
+          "prompt": "Macro of a drop of honey falling from a wooden dipper, backlit, warm tones."
+        },
+        {
+          "id": "polissage-trace",
+          "prompt": "Macro of a car paint panel half polished, swirl marks on one side and mirror finish on the other, studio light."
         }
       ]
     }

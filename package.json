@@ -17,7 +17,8 @@
     "install-skill": "node scripts/install-skill.mjs",
     "inventaire": "node scripts/inventaire.mjs",
     "test-audit": "node scripts/test-audit.mjs",
-    "banque": "node scripts/banque.mjs"
+    "banque": "node scripts/banque.mjs",
+    "banque-media": "node scripts/banque-media.mjs"
   },
   "dependencies": {
     "fast-xml-parser": "^5.2.5",

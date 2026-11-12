@@ -1,0 +1,341 @@
+{
+  "$comment": "Recettes de génération Higgsfield. Source de vérité des médias de la banque : un média rangé garde l'id, le modèle, les paramètres et le prompt qui l'ont produit, donc il se régénère ou se décline. Voir banque/media/README.md.",
+  "style_commun": {
+    "photo": "Real photograph, natural light, fine film grain, true slightly desaturated colours, no advertising retouch, no text, no logo, no recognisable person.",
+    "video": "Static shot or very slow camera move, real cinema camera look, no cuts, no text, no logo, no people. Made to loop as a website background: first and last frames visually close."
+  },
+  "packs": [
+    {
+      "id": "textures",
+      "titre": "Textures sans raccord",
+      "usage": "Fonds de section, cartes, surimpressions en multiply. Répéter en background-repeat ou poser en cover.",
+      "style": "photo",
+      "defaut": {
+        "type": "image",
+        "model": "nano_banana_pro",
+        "params": {
+          "resolution": "2k",
+          "aspect_ratio": "1:1"
+        }
+      },
+      "recettes": [
+        {
+          "id": "papier-coton",
+          "prompt": "Seamless tileable texture, top-down macro of warm off-white cotton rag paper, visible soft fibres and gentle deckled grain, perfectly flat even diffuse daylight, no shadows, no vignette, no folds, edges tile seamlessly."
+        },
+        {
+          "id": "lin-brut",
+          "prompt": "Seamless tileable texture, top-down view of natural undyed linen fabric, slub weave clearly visible, oatmeal colour, flat even diffuse light, no wrinkles, no vignette, tiles seamlessly."
+        },
+        {
+          "id": "beton-cire",
+          "prompt": "Seamless tileable texture, polished concrete floor seen from directly above, warm grey, subtle trowel marks and tiny air pores, soft matte sheen, flat even light, no vignette, tiles seamlessly."
+        },
+        {
+          "id": "sable-mouille",
+          "prompt": "Seamless tileable texture, wet Atlantic beach sand from directly above at low tide, fine ripples and tiny shell fragments, cool beige, overcast flat light, no footprints, tiles seamlessly."
+        },
+        {
+          "id": "frene-clair",
+          "prompt": "Seamless tileable texture, planed ash wood board top-down, straight pale grain, natural oil finish, flat even light, no knots, no vignette, tiles seamlessly."
+        },
+        {
+          "id": "fibre-resine",
+          "prompt": "Seamless tileable texture, macro of glassed surfboard fibreglass cloth laminated in clear resin over white foam, visible weave pattern and tiny micro bubbles, soft studio light, tiles seamlessly."
+        },
+        {
+          "id": "the-feuilles",
+          "prompt": "Seamless tileable texture, dense layer of dried rolled green oolong tea leaves seen from above, natural deep green and olive tones, soft side light, no bowl, no edges, tiles seamlessly."
+        },
+        {
+          "id": "laiton-brosse",
+          "prompt": "Seamless tileable texture, brushed brass sheet top-down, fine horizontal brushing lines, warm muted gold, soft even light without hotspots, no reflections of objects, tiles seamlessly."
+        },
+        {
+          "id": "cuir-pleine-fleur",
+          "prompt": "Seamless tileable texture, full grain vegetable tanned leather, natural cognac colour, fine pores and slight patina, flat diffuse light, no stitching, tiles seamlessly."
+        },
+        {
+          "id": "gres-basque",
+          "prompt": "Seamless tileable texture, weathered sandstone wall surface from a Basque coastal village, ochre and grey, fine erosion detail, overcast flat light, no mortar lines, tiles seamlessly."
+        },
+        {
+          "id": "toile-voile",
+          "prompt": "Seamless tileable texture, close-up of off-white Dacron sailcloth, tight weave with faint crinkle, soft daylight, no seams, no logos, tiles seamlessly."
+        },
+        {
+          "id": "ardoise",
+          "prompt": "Seamless tileable texture, natural cleft slate surface top-down, charcoal blue-grey, subtle layered relief, flat even light, no chalk, tiles seamlessly."
+        }
+      ]
+    },
+    {
+      "id": "boucles",
+      "titre": "Boucles vidéo d'ambiance",
+      "usage": "Fonds de hero en <video autoplay muted loop playsinline> avec poster, toujours sous un scrim et avec un bouton pause (composant hero-plein-cadre).",
+      "style": "video",
+      "defaut": {
+        "type": "video",
+        "model": "seedance_2_0",
+        "params": {
+          "resolution": "720p",
+          "duration": 8,
+          "aspect_ratio": "16:9",
+          "generate_audio": false,
+          "mode": "std"
+        }
+      },
+      "recettes": [
+        {
+          "id": "houle-vue-haut",
+          "prompt": "Drone shot looking straight down at deep blue Atlantic swell rolling slowly over a sandbar, white foam lines forming and dissolving, very slow forward drift, calm morning light."
+        },
+        {
+          "id": "ecume-sable",
+          "prompt": "Low angle close shot of a thin sheet of sea foam sliding up wet sand and retreating, late afternoon golden light, shallow depth of field, static camera."
+        },
+        {
+          "id": "caustiques-mur",
+          "prompt": "Sunlight reflected from a swimming pool dancing as water caustics on a white lime plaster wall, gentle slow motion, static camera, nothing else in frame."
+        },
+        {
+          "id": "vapeur-the",
+          "prompt": "Steam rising slowly from a small handleless ceramic tea cup on a dark wooden table, strong backlight from a window, black background, static macro shot, slow and quiet."
+        },
+        {
+          "id": "ombre-feuillage",
+          "prompt": "Soft shadows of olive tree leaves moving gently in the breeze on a warm beige plaster wall, late afternoon sun, static camera, no objects."
+        },
+        {
+          "id": "perles-carrosserie",
+          "prompt": "Extreme close-up of water beads on a freshly waxed black car bonnet, a soft rectangular studio light reflection slides slowly across, macro, dark and premium, static camera."
+        },
+        {
+          "id": "poussiere-atelier",
+          "prompt": "Fine foam dust floating in a single shaft of sunlight inside a dim surfboard shaping room, side lit, slow motion, static camera, no people."
+        },
+        {
+          "id": "encre-eau",
+          "prompt": "Dark indigo ink slowly blooming and curling in clear water against an off-white background, macro, slow motion, static camera."
+        },
+        {
+          "id": "nuages-ocean",
+          "prompt": "Timelapse of slow soft clouds drifting above a calm grey-blue ocean horizon, no sun flare, muted palette, static wide shot."
+        },
+        {
+          "id": "oyats-dune",
+          "prompt": "Marram grass on a coastal dune swaying in the wind, backlit by low sun, shallow depth of field, static camera, sand grains drifting."
+        },
+        {
+          "id": "voile-faseye",
+          "prompt": "Close shot of the edge of a white sail gently flapping in the wind against a clear pale sky, slow motion, static camera."
+        }
+      ]
+    },
+    {
+      "id": "boucles-longues",
+      "titre": "Boucles longues (30 s)",
+      "usage": "Fonds très calmes où une boucle de 8 s se verrait. 480p : à poser sous du grain (fonds/grain) ou flouté.",
+      "style": "video",
+      "defaut": {
+        "type": "video",
+        "model": "seedance_2_5",
+        "params": {
+          "resolution": "480p",
+          "duration": 30,
+          "aspect_ratio": "16:9",
+          "generate_audio": false,
+          "mode": "t2v"
+        }
+      },
+      "recettes": [
+        {
+          "id": "mer-calme-30",
+          "prompt": "Very calm sea surface at dawn, tiny ripples, pastel grey light, slow lateral camera drift, 30 seconds, no horizon objects, no boats."
+        },
+        {
+          "id": "brume-foret-30",
+          "prompt": "Morning mist drifting slowly between pine trunks in a coastal forest, soft diffuse light, almost static camera, 30 seconds, muted green palette."
+        }
+      ]
+    },
+    {
+      "id": "ambiances-metier",
+      "titre": "Ambiances métier",
+      "usage": "Maquettes et prototypes pour présenter une direction à un client. À remplacer par ses vraies photos avant mise en ligne, ou à créditer « image générée » (docs/PAS-IA.md).",
+      "style": "photo",
+      "defaut": {
+        "type": "image",
+        "model": "nano_banana_pro",
+        "params": {
+          "resolution": "2k",
+          "aspect_ratio": "16:9"
+        }
+      },
+      "recettes": [
+        {
+          "id": "atelier-shape",
+          "prompt": "Inside a small surfboard shaping room, a raw white foam blank resting on two padded stands, low raking side light from a single wall lamp revealing the curves, planer and sanding blocks on a shelf, dust in the air, no people."
+        },
+        {
+          "id": "maison-the",
+          "prompt": "Gongfu tea service on a dark walnut table, small clay teapot, three tiny porcelain cups, a bamboo tray, soft window light from the left, calm and minimal, top three-quarter view."
+        },
+        {
+          "id": "detailing-capot",
+          "prompt": "Black sports car bonnet in a dark detailing studio, long rectangular softbox reflection perfectly mirrored on the flawless paint, foam residue drying on one side, premium and quiet, no brand."
+        },
+        {
+          "id": "table-terroir",
+          "prompt": "Rustic restaurant table with a stonewashed linen cloth, a ceramic plate of roasted quince with honey, a glass of white wine, crumbs of bread, late lunch sunlight, top three-quarter view."
+        },
+        {
+          "id": "voilier-aube",
+          "prompt": "Small classic wooden sailboat at anchor in a quiet bay at dawn, mirror-like water, pale peach and blue sky, wide shot, lots of negative space in the upper half."
+        },
+        {
+          "id": "mains-artisan",
+          "prompt": "Close-up of weathered hands sanding the rail of a surfboard with a sanding block, fine dust, warm side light, shallow depth of field, face out of frame."
+        },
+        {
+          "id": "vitrine-boutique",
+          "prompt": "Small independent shop interior with oak shelves and a few carefully spaced products, soft afternoon light, white walls slightly warm, empty, calm, wide shot."
+        },
+        {
+          "id": "ponton-matin",
+          "prompt": "Wooden pontoon stretching into a calm harbour at early morning, coiled ropes, brass cleats, soft fog, muted blues, centred perspective with negative space."
+        }
+      ]
+    },
+    {
+      "id": "ambiances-verticales",
+      "titre": "Ambiances verticales (mobile, stories)",
+      "usage": "Version portrait des heros pour le mobile (<picture> avec media) et les visuels réseaux sociaux.",
+      "style": "photo",
+      "defaut": {
+        "type": "image",
+        "model": "nano_banana_pro",
+        "params": {
+          "resolution": "2k",
+          "aspect_ratio": "9:16"
+        }
+      },
+      "recettes": [
+        {
+          "id": "vague-portrait",
+          "prompt": "Vertical shot of a single glassy wave peeling in clear turquoise water, seen from the water level, morning sun, lots of sky at the top for text."
+        },
+        {
+          "id": "the-portrait",
+          "prompt": "Vertical shot, a clay teapot pouring a thin stream of amber tea into a tiny cup, black background, backlit steam, top third empty for text."
+        },
+        {
+          "id": "laiton-portrait",
+          "prompt": "Vertical shot, brass ship cleat and a coiled white rope on a teak deck, soft sunset light, shallow depth of field, top third clean."
+        }
+      ]
+    },
+    {
+      "id": "objets",
+      "titre": "Objets détourés",
+      "usage": "Compositions de hero et cartes produit : PNG à fond transparent, à poser sur une couleur du thème avec une ombre de contact CSS.",
+      "style": null,
+      "defaut": {
+        "type": "image",
+        "model": "gpt_image_2_6",
+        "params": {
+          "quality": "medium",
+          "resolution": "2k",
+          "background": "transparent",
+          "output_format": "png",
+          "aspect_ratio": "1:1"
+        }
+      },
+      "recettes": [
+        {
+          "id": "planche-face",
+          "prompt": "A hand-shaped shortboard surfboard standing vertically, seen from the front, clear glassed finish with a subtle sand coloured tint and a thin dark stringer, studio product photo, isolated on a transparent background, no shadow."
+        },
+        {
+          "id": "theiere-fonte",
+          "prompt": "Small Japanese cast iron teapot, matte black with fine hobnail texture, three-quarter view, studio product photo, isolated on a transparent background, no shadow."
+        },
+        {
+          "id": "flacon-detailing",
+          "prompt": "Unlabelled amber glass bottle with a black trigger sprayer, three-quarter view, studio product photo, isolated on a transparent background, no text, no shadow."
+        },
+        {
+          "id": "coing",
+          "prompt": "A single ripe quince with one leaf, natural yellow with soft fuzz, studio product photo, isolated on a transparent background, no shadow."
+        },
+        {
+          "id": "barre-laiton",
+          "prompt": "Small brass ship wheel, aged patina, front view, studio product photo, isolated on a transparent background, no shadow."
+        },
+        {
+          "id": "derive-surf",
+          "prompt": "A single fibreglass surfboard fin, translucent amber resin, side view, studio product photo, isolated on a transparent background, no shadow."
+        }
+      ]
+    },
+    {
+      "id": "vecteurs",
+      "titre": "Vecteurs (SVG)",
+      "usage": "Ornements et motifs vectoriels. Toujours relire et nettoyer le SVG (SVGOMG), remplacer les couleurs par currentColor.",
+      "style": null,
+      "defaut": {
+        "type": "image",
+        "model": "gpt_image_2_6",
+        "params": {
+          "quality": "medium",
+          "output_format": "svg",
+          "aspect_ratio": "1:1"
+        }
+      },
+      "recettes": [
+        {
+          "id": "vagues-lignes",
+          "prompt": "Minimal vector pattern of parallel wavy lines suggesting ocean swell, single colour dark ink on transparent, even stroke width, no fill, flat."
+        },
+        {
+          "id": "rose-des-vents",
+          "prompt": "Minimal line art compass rose, single colour, thin even strokes, nautical, flat vector, no text."
+        },
+        {
+          "id": "feuille-the",
+          "prompt": "Minimal single line drawing of a tea leaf with a bud, single colour, even stroke, flat vector, no fill."
+        },
+        {
+          "id": "coing-trait",
+          "prompt": "Minimal line drawing of a quince with a leaf, single colour, even stroke, flat vector, no fill, editorial illustration style."
+        }
+      ]
+    },
+    {
+      "id": "boucles-gif",
+      "titre": "Petites boucles GIF",
+      "usage": "Micro-illustrations animées pour une page 404, un état vide ou une confirmation. Préférer une vidéo courte en production si le poids dépasse 300 ko.",
+      "style": null,
+      "defaut": {
+        "type": "image",
+        "model": "gpt_image_2_6",
+        "params": {
+          "output_format": "gif",
+          "size": "288x288",
+          "frame_count": 12,
+          "frame_duration_ms": 120
+        }
+      },
+      "recettes": [
+        {
+          "id": "vague-gif",
+          "prompt": "A tiny stylised wave curling and breaking in a loop, flat two-colour illustration, deep blue on off-white, simple."
+        },
+        {
+          "id": "tasse-gif",
+          "prompt": "A small tea cup with steam rising and curling in a loop, flat two-colour illustration, dark green on rice paper colour, simple."
+        }
+      ]
+    }
+  ]
+}

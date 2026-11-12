@@ -30,8 +30,12 @@ faire ; il manquait des exemples finis, déjà conformes, à copier.
    Lorem Ipsum et polices par défaut, signale tirets cadratins et emojis, et écrit `registre.js`
    que la galerie `banque/index.html` lit sans serveur. Même règle que le manifeste : jamais édité à
    la main.
-6. **Les médias générés sont des recettes** (`banque/media/recettes.json`) : modèle, paramètres,
-   prompt. Le fichier téléchargé n'est qu'un tirage, rangé par `scripts/banque-media.mjs`.
+6. **Les médias générés sont une réserve pour l'après-essai.** Hugo ne gardera pas Higgsfield :
+   l'essai sert à constituer un stock de fichiers locaux, versionnés avec BONDS. Chaque fichier
+   garde sa recette (`banque/media/recettes.json` : modèle, paramètres, prompt) ; les prompts,
+   écrits sans syntaxe propre à Higgsfield, se recollent plus tard dans un autre générateur.
+   `scripts/banque-media.mjs` découpe les recettes en lots d'une conversation Claude chat et range
+   les liens dès leur retour, avant qu'ils n'expirent.
 7. **Un skill core `banque-design`** apprend aux sessions des projets à chercher dans le registre,
    copier une pièce et la régler, au lieu de la réécrire.
 

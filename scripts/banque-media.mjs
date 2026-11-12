@@ -3,6 +3,7 @@
 //
 // Usage :
 //   node scripts/banque-media.mjs --liste                 état de chaque recette (rangée ou non)
+//   node scripts/banque-media.mjs --lots [taille]         découpe ce qui reste en lots (media/lots/lot-NN.md)
 //   node scripts/banque-media.mjs --prompt <packs|tout>   message prêt à coller dans Claude chat
 //   node scripts/banque-media.mjs --ranger <fichier>      télécharge et range les médias listés
 //   options : --dry-run (n'écrit rien), --ecraser (remplace un média déjà rangé), --help
@@ -17,7 +18,7 @@
 // Pour chaque pack touché, le script écrit banque/media/<pack>/ : les fichiers, meta.json,
 // README.md et demo.html (planche). Lancer ensuite `npm run banque` pour mettre à jour la galerie.
 
-import { existsSync, readFileSync, writeFileSync, mkdirSync, readdirSync } from "node:fs";
+import { existsSync, readFileSync, writeFileSync, mkdirSync, readdirSync, rmSync } from "node:fs";
 import { join, extname } from "node:path";
 
 import { P } from "./lib/paths.mjs";
@@ -27,7 +28,7 @@ const args = parseArgs();
 const DOSSIER = join(P.banque, "media");
 const RECETTES = join(DOSSIER, "recettes.json");
 
-if (args.help || (!args.liste && !args.prompt && !args.ranger)) {
+if (args.help || (!args.liste && !args.prompt && !args.ranger && !args.lots)) {
   console.log(readFileSync(new URL(import.meta.url), "utf8").split("\n").slice(1, 20).map((l) => l.replace(/^\/\/ ?/, "")).join("\n"));
   process.exit(args.help ? 0 : 1);
 }
@@ -64,30 +65,66 @@ if (args.liste) {
   process.exit(0);
 }
 
-// --prompt --------------------------------------------------------------------------------------
-if (args.prompt) {
-  const voulu = args.prompt === true || args.prompt === "tout" ? R.packs.map((p) => p.id) : String(args.prompt).split(",");
-  const packs = R.packs.filter((p) => voulu.includes(p.id));
-  if (!packs.length) { log.err(`aucun pack « ${args.prompt} » (packs : ${R.packs.map((p) => p.id).join(", ")})`); process.exit(1); }
+// Message à coller dans Claude chat pour une liste de recettes ------------------------------------
+function message(items, titre) {
   const lignes = [];
+  if (titre) lignes.push(`# ${titre}`, "");
   lignes.push(
     "Utilise Higgsfield avec mes générations illimitées de l'essai (use_unlim: true) pour produire les médias ci-dessous.",
-    "Une génération à la fois (l'essai en autorise une image et une vidéo simultanées). Pour chaque recette : le modèle et les paramètres indiqués, le prompt tel quel, aucune variante.",
+    "L'essai autorise une image et une vidéo en même temps : lance une vidéo, puis les images pendant qu'elle se calcule. Pour chaque recette : le modèle et les paramètres indiqués, le prompt tel quel, aucune variante.",
     "Si une recette échoue, passe à la suivante et note-la. Quand tout est fini, réponds UNIQUEMENT avec un bloc de code qui contient une ligne par média réussi au format :",
     "<id> <url du fichier>",
     "puis la liste des recettes échouées.",
     ""
   );
-  for (const pack of packs) {
-    lignes.push(`## Pack ${pack.id} (${pack.titre})`);
-    for (const r of pack.recettes) {
-      if (fichierRange(pack.id, r.id) && !args.ecraser) continue;
-      lignes.push(`- id: ${r.id} | ${typeDe(pack, r)} | modèle: ${modele(pack, r)} | paramètres: ${JSON.stringify(params(pack, r))}`);
-      lignes.push(`  prompt: ${promptComplet(pack, r)}`);
-    }
-    lignes.push("");
+  for (const { pack, r } of items) {
+    lignes.push(`- id: ${r.id} | ${typeDe(pack, r)} | modèle: ${modele(pack, r)} | paramètres: ${JSON.stringify(params(pack, r))}`);
+    lignes.push(`  prompt: ${promptComplet(pack, r)}`);
   }
-  console.log(lignes.join("\n"));
+  return lignes.join("\n") + "\n";
+}
+const aFaire = (packs) => packs.flatMap((pack) => pack.recettes.filter((r) => args.ecraser || !fichierRange(pack.id, r.id)).map((r) => ({ pack, r })));
+
+// --prompt --------------------------------------------------------------------------------------
+if (args.prompt) {
+  const voulu = args.prompt === true || args.prompt === "tout" ? R.packs.map((p) => p.id) : String(args.prompt).split(",");
+  const packs = R.packs.filter((p) => voulu.includes(p.id));
+  if (!packs.length) { log.err(`aucun pack « ${args.prompt} » (packs : ${R.packs.map((p) => p.id).join(", ")})`); process.exit(1); }
+  console.log(message(aFaire(packs)));
+  process.exit(0);
+}
+
+// --lots -----------------------------------------------------------------------------------------
+// Découpe tout ce qui reste à générer en lots d'une conversation chacun. Une conversation Claude
+// chat tient sans peine une douzaine d'appels ; au-delà elle ralentit et finit par se couper.
+// Chaque lot mêle vidéos et images pour occuper les deux files de l'essai en même temps.
+if (args.lots) {
+  const taille = args.lots === true ? 12 : Number(args.lots) > 0 ? Number(args.lots) : 12;
+  const restants = aFaire(R.packs);
+  const videos = restants.filter((x) => typeDe(x.pack, x.r) === "video");
+  const images = restants.filter((x) => typeDe(x.pack, x.r) !== "video");
+  const nbLots = Math.ceil(restants.length / taille);
+  const lots = Array.from({ length: nbLots }, () => []);
+  // Vidéos réparties d'abord à parts égales, images ensuite pour remplir.
+  videos.forEach((x, i) => lots[i % nbLots].push(x));
+  let k = 0;
+  for (const x of images) {
+    while (lots[k % nbLots].length >= taille) k++;
+    lots[k % nbLots].push(x); k++;
+  }
+  const dossierLots = join(DOSSIER, "lots");
+  if (!args["dry-run"]) {
+    mkdirSync(dossierLots, { recursive: true });
+    for (const f of readdirSync(dossierLots)) if (/^lot-\d+\.md$/.test(f)) rmSync(join(dossierLots, f));
+  }
+  lots.forEach((lot, i) => {
+    lot.sort((a, b) => (typeDe(b.pack, b.r) === "video") - (typeDe(a.pack, a.r) === "video"));
+    const nom = `lot-${String(i + 1).padStart(2, "0")}.md`;
+    const nv = lot.filter((x) => typeDe(x.pack, x.r) === "video").length;
+    if (!args["dry-run"]) writeFileSync(join(dossierLots, nom), message(lot, `Lot ${i + 1} sur ${nbLots} : ${lot.length} médias dont ${nv} vidéo(s)`));
+    log.info(`${nom} : ${lot.length} médias, ${nv} vidéo(s)`);
+  });
+  log.ok(`${restants.length} recettes restantes en ${nbLots} lots dans media/lots/`);
   process.exit(0);
 }
 

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 1400" width="1400" height="1400">
+  <!-- Visuel de remplacement 1:1 pour les démos. À remplacer par une vraie photo (bouton « Mes photos »). -->
+  <rect width="1400" height="1400" fill="#cdd3c6"/>
+  <rect y="860" width="1400" height="540" fill="#8b6f52"/>
+  <ellipse cx="700" cy="900" rx="430" ry="90" fill="#efe7da"/>
+  <path d="M470 900 C 470 700 560 600 700 600 C 840 600 930 700 930 900 Z" fill="#2c2b28"/>
+  <path d="M930 760 C 1040 740 1080 820 1010 880" fill="none" stroke="#2c2b28" stroke-width="34" stroke-linecap="round"/>
+  <path d="M470 760 L 360 700" stroke="#2c2b28" stroke-width="30" stroke-linecap="round"/>
+  <rect x="660" y="560" width="80" height="50" rx="12" fill="#2c2b28"/>
+  <g fill="none" stroke="#f6f1e8" stroke-width="10" stroke-linecap="round" opacity=".7">
+    <path d="M640 520 C 610 470 670 440 640 380"/><path d="M760 520 C 730 470 790 440 760 380"/>
+  </g>
+</svg>

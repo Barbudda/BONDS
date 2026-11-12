@@ -1,0 +1,27 @@
+{
+  "id": "composants/photo",
+  "titre": "Cadre photo",
+  "categorie": "composants",
+  "resume": "Vraie photo au ratio réservé, recadrée sur son point d'intérêt, fondu au chargement, crédit, et mesure du ton sous le texte pour adapter le voile.",
+  "tags": ["photo", "image", "cadrage", "point d'intérêt", "voile", "luminance", "chargement", "crédit"],
+  "fichiers": ["photo.css", "photo.js"],
+  "dependances": [],
+  "api": "BQ.photo",
+  "reglages": [
+    { "nom": "data-bq-photo-ratio", "defaut": "auto", "effet": "ratio réservé du cadre" },
+    { "nom": "data-bq-point", "defaut": "50% 50%", "effet": "point d'intérêt gardé au recadrage" },
+    { "nom": "data-bq-photo-teinte", "defaut": "--c-surface-2", "effet": "couleur d'attente et d'échec" },
+    { "nom": "data-bq-photo-flou", "defaut": "aucun", "effet": "miniature floue pendant le chargement" },
+    { "nom": "data-bq-photo-zone", "defaut": "bas", "effet": "zone dont on mesure le ton" },
+    { "nom": "data-bq-photo-cible", "defaut": "le cadre", "effet": "élément qui reçoit aussi data-bq-ton et la dominante" },
+    { "nom": "--bq-photo-voile", "defaut": "0.62", "effet": "opacité du voile sous le texte" },
+    { "nom": "--bq-photo-ajustement", "defaut": "cover", "effet": "contain pour ne jamais couper un produit" }
+  ],
+  "reduced_motion": "Pas de fondu au chargement ; la photo apparaît directement.",
+  "poids": "3,3 ko CSS + 6,9 ko JS",
+  "compatibilite": "Navigateurs evergreen ; mesure du ton seulement pour les images de même origine ou CORS, pas en file://.",
+  "source": "original",
+  "licence": "usage libre dans les projets d'Hugo",
+  "statut": "non-testé",
+  "cree": "2026-11-12"
+}

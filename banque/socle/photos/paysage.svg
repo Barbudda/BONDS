@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1800 1200" width="1800" height="1200">
+  <!-- Visuel de remplacement 3:2 pour les démos. À remplacer par une vraie photo (bouton « Mes photos »). -->
+  <rect width="1800" height="1200" fill="#d9cbb3"/>
+  <rect width="1800" height="560" fill="#c9b79a"/>
+  <circle cx="1260" cy="470" r="150" fill="#ead8c0"/>
+  <path d="M0 560 C 300 520 520 600 820 560 S 1400 520 1800 570 V 1200 H 0 Z" fill="#7d8b86"/>
+  <path d="M0 700 C 360 660 640 740 960 700 S 1500 660 1800 710 V 1200 H 0 Z" fill="#5f6e6b"/>
+  <path d="M0 860 C 420 820 760 900 1100 860 S 1580 830 1800 870 V 1200 H 0 Z" fill="#43514f"/>
+  <path d="M0 1010 C 480 980 860 1050 1240 1015 S 1640 990 1800 1020 V 1200 H 0 Z" fill="#2f3a39"/>
+  <g fill="none" stroke="#ead8c0" stroke-width="3" stroke-linecap="round" opacity=".55">
+    <path d="M1150 640 h220"/><path d="M1190 672 h140"/><path d="M1220 704 h80"/>
+  </g>
+</svg>

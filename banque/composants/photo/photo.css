@@ -1,0 +1,93 @@
+/* Cadre photo : ratio réservé, cadrage par point d'intérêt, teinte d'attente, fondu au
+   chargement, crédit. Sans JS : la photo s'affiche normalement, recadrée au centre. */
+.bq-photo {
+  position: relative;
+  display: block;
+  margin: 0;
+  overflow: hidden;
+  aspect-ratio: var(--bq-photo-ratio, auto);
+  background: var(--bq-photo-teinte, var(--c-surface-2, #e2dac9));
+  border-radius: var(--bq-photo-rayon, 0);
+  isolation: isolate;
+}
+.bq-photo > img,
+.bq-photo > picture,
+.bq-photo > picture > img,
+.bq-photo > video {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+.bq-photo > img,
+.bq-photo > picture > img,
+.bq-photo > video {
+  object-fit: var(--bq-photo-ajustement, cover);
+  object-position: var(--bq-photo-point, 50% 50%);
+}
+/* Image floue de prévisualisation (data-bq-photo-flou) sous la vraie photo. */
+.bq-photo[data-bq-photo-flou]::before {
+  content: "";
+  position: absolute;
+  inset: -24px;
+  z-index: -1;
+  background: var(--bq-photo-lqip) center / cover no-repeat;
+  filter: blur(18px);
+}
+
+/* Fondu au chargement : seulement si le script a tourné. */
+.bq-photo-pret .bq-photo > img,
+.bq-photo-pret .bq-photo > picture > img,
+.bq-photo-pret .bq-photo > video {
+  transition: opacity var(--bq-photo-fondu, var(--d-lent, 520ms)) var(--ease-sortie, cubic-bezier(0.16, 1, 0.3, 1));
+}
+.bq-photo-pret .bq-photo:not(.bq-photo--charge) > img,
+.bq-photo-pret .bq-photo:not(.bq-photo--charge) > picture > img,
+.bq-photo-pret .bq-photo:not(.bq-photo--charge) > video { opacity: 0; }
+/* Échec : on garde la teinte, jamais l'icône d'image cassée ni le texte alternatif. */
+.bq-photo--echec > img,
+.bq-photo--echec > picture > img { visibility: hidden; }
+
+/* Crédit et légende */
+.bq-photo__legende {
+  margin-top: var(--e-2, 8px);
+  font: 400 var(--t-xs, 0.75rem) / 1.45 var(--f-texte, system-ui, sans-serif);
+  color: var(--c-texte-doux, #5c5348);
+}
+.bq-photo__legende a { color: inherit; text-underline-offset: 2px; }
+/* Crédit posé sur l'image, en bas à droite, lisible sur photo claire ou sombre. */
+.bq-photo--credit-dedans .bq-photo__legende {
+  position: absolute;
+  right: var(--e-2, 8px);
+  bottom: var(--e-2, 8px);
+  margin: 0;
+  max-width: calc(100% - 16px);
+  padding: 3px 7px;
+  border-radius: var(--r-s, 3px);
+  background: rgb(20 18 15 / 0.55);
+  color: #f6f2ea;
+  font-size: 11px;
+}
+
+/* Texte posé sur la photo : voile qui suit le ton mesuré (data-bq-ton). */
+.bq-photo__texte {
+  position: absolute;
+  inset: auto 0 0 0;
+  padding: var(--e-6, 40px) var(--e-5, 24px) var(--e-5, 24px);
+  color: #f6f2ea;
+  background: linear-gradient(to top, rgb(16 14 12 / var(--bq-photo-voile, 0.62)), rgb(16 14 12 / 0));
+}
+.bq-photo[data-bq-ton="clair"] .bq-photo__texte {
+  /* Photo claire sous le texte : voile plus dense. */
+  background: linear-gradient(to top, rgb(16 14 12 / calc(var(--bq-photo-voile, 0.62) + 0.14)), rgb(16 14 12 / 0.05));
+}
+.bq-photo--texte-sombre[data-bq-ton="clair"] .bq-photo__texte {
+  /* Variante : sur photo claire, texte sombre et voile clair plutôt que voile noir. */
+  color: var(--c-texte, #1f1b16);
+  background: linear-gradient(to top, rgb(246 242 234 / 0.78), rgb(246 242 234 / 0));
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bq-photo-pret .bq-photo > img,
+  .bq-photo-pret .bq-photo > picture > img,
+  .bq-photo-pret .bq-photo > video { transition: none; }
+}

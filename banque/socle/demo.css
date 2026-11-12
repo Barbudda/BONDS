@@ -77,6 +77,18 @@ img, video, canvas, svg { display: block; max-width: 100%; }
   font: inherit; color: var(--c-texte); background: var(--c-surface);
   border: 1px solid var(--c-trait); border-radius: var(--r-s); padding: 4px 6px;
 }
+@media (max-width: 560px) {
+  .demo-barre { gap: var(--e-2); flex-wrap: wrap; padding: 8px 12px; }
+  .demo-barre__titre { display: none; }
+  .demo-barre label { margin-left: auto; }
+  .demo-barre select { max-width: 7.5rem; }
+}
+.demo-barre__photos, .demo-barre__remettre {
+  font: inherit; color: var(--c-texte); background: var(--c-surface);
+  border: 1px solid var(--c-trait); border-radius: var(--r-s); padding: 4px 8px; cursor: pointer;
+}
+.demo-barre__photos:focus-within { outline: 2px solid var(--c-focus); outline-offset: 2px; }
+.demo-barre__photos:hover, .demo-barre__remettre:hover { background: var(--c-surface-2); }
 html.demo-integre .demo-barre { display: none; }
 html.demo-integre { scrollbar-width: none; }
 html.demo-integre::-webkit-scrollbar { display: none; }

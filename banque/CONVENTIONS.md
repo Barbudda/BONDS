@@ -12,6 +12,7 @@
 | `motion/` | Animations et micro-interactions : scroll, texte, survol, curseur, transitions, chargement |
 | `composants/` | Sections et blocs d'interface prêts à poser : heros, navigation, pied de page, galerie, FAQ, formulaire… |
 | `fonds/` | Fonds procéduraux : shaders WebGL, grain SVG, canvas génératif, motifs. Aucun fichier image requis |
+| `gabarits/` | Pages complètes **assemblées uniquement avec des pièces de la banque** : elles montrent comment combiner, et chaque bout se reprend seul |
 | `media/` | Recettes de génération (prompts Higgsfield) et médias générés rangés par pack |
 | `socle/` | Uniquement le cadre des démos (`demo.css`). Jamais requis par une pièce |
 
@@ -97,6 +98,80 @@ celles dont elle a besoin, toujours avec repli.
 --d-rapide --d-moyen --d-lent --d-tres-lent   /* ≈ 160 / 280 / 520 / 900 ms */
 ```
 
+## Composer : prendre des bouts de plusieurs pièces
+
+Un site se fait en combinant des pièces : le hero d'un gabarit, la scène épinglée d'un autre, les
+points chauds d'un troisième. Les pièces sont écrites pour cohabiter et se piloter entre elles.
+
+1. **Cohabiter.** Une pièce ne touche qu'à sa racine et à ses enfants : aucun style sur `html`,
+   `body` ou une balise nue, aucune variable globale hors `window.BQ`, aucune hypothèse d'être seule
+   sur la page. Plusieurs instances par page fonctionnent. Les empilements se règlent par
+   `--bq-<nom>-z`, jamais par un z-index énorme codé en dur.
+2. **Se laisser piloter.** Une pièce dont l'animation dépend d'une progression (scroll, temps,
+   lecture) l'expose : son instance renvoie `{ destroy, progres(p) }` avec `p` entre 0 et 1, et
+   l'option `pilote: "externe"` (ou l'attribut `data-bq-pilote="externe"`) coupe son propre
+   déclencheur (IntersectionObserver, écouteur de scroll, minuteur). Un parent, ou le code du site,
+   appelle alors `progres(p)` à chaque image. Sans pilote externe, la pièce marche seule comme avant.
+   Chaque élément racine d'une pièce pilotable porte son pilote dans la propriété
+   `el.bqPilote = { progres(p) }` : c'est ainsi que la scène (ou le code du site) le retrouve sans
+   connaître la pièce.
+3. **L'horloge commune : `motion/scene-epinglee`.** Une section épinglée produit une progression
+   lissée `p` et la position lissée du pointeur. Chaque enfant marqué `data-bq-scene="0.16 0.27"`
+   (entrée) et éventuellement `data-bq-scene-sortie="0.34 0.42"` reçoit `--bq-k` (entrée, 0 à 1),
+   `--bq-sortie` (0 à 1), `--bq-sx` / `--bq-sy` (pointeur, -0,5 à 0,5) : le CSS de la page s'en sert
+   directement. Un enfant qui est une pièce pilotable (`data-bq-scene-piece`) voit son
+   `progres(k)` appelé. La scène émet `bq:scene` sur sa racine (`detail: { p, sx, sy }`).
+4. **Se parler par évènements.** Les pièces ne s'appellent jamais entre elles par leurs entrailles.
+   Évènements communs : `bq:photos` (photos remplacées), `bq:scene` (progression),
+   `bq:<nom>:<action>` pour le reste (`bq:panier:ajout`, `bq:anneau:change`). Une coopération
+   facultative passe par la détection de `window.BQ.<autre>`, avec un repli quand elle est absente.
+5. **Gabarits.** Un gabarit (`gabarits/<slug>/`) est une page complète qui charge les pièces de la
+   banque par chemin relatif (`../../motion/<x>/<x>.js`) au lieu de les recopier, plus un
+   `gabarit.css` / `gabarit.js` qui ne contient que la mise en page et la colle. Son `meta.json`
+   liste les pièces dans `assemble` ; `npm run banque` vérifie qu'elles existent et que chaque
+   fichier lié est présent. Son README dit, bout par bout, quelle pièce fait quoi et comment la
+   reprendre seule.
+6. **Emporter des bouts dans un projet.** `npm run banque-composer -- --pieces <id,id> --vers <dossier>`
+   copie les fichiers des pièces choisies (ou de tout un gabarit) dans le projet et écrit un
+   `BANQUE.md` avec le balisage de chacune.
+
+## Contrat photo (toute pièce qui montre un visuel)
+
+Les sites d'Hugo sont faits avec les photos de ses clients. Une pièce qui affiche un visuel
+(hero, galerie, carte, aperçu, traînée, dévoilement, parallaxe…) doit donc **marcher d'abord avec
+de vraies photos**, et pas seulement avec une illustration de démo.
+
+1. **Le visuel est un vrai élément média** : `<img>`, `<picture>` ou `<video>` dans le balisage, jamais
+   un `background-image` posé en CSS ni un `<div>` peint. Le balisage du README est celui qu'on
+   colle avec les photos du projet :
+   ```html
+   <img src="photo-1280.jpg"
+        srcset="photo-640.jpg 640w, photo-1280.jpg 1280w, photo-1920.jpg 1920w"
+        sizes="(min-width: 900px) 50vw, 100vw"
+        width="1920" height="1280" alt="Ce que la photo montre, pour ce site"
+        loading="lazy" decoding="async">
+   ```
+   `<picture>` avec `<source type="image/avif">` et `media` (recadrage mobile) doit marcher aussi :
+   la pièce cible l'`<img>` intérieur, jamais le `<picture>` lui-même pour le style de cadrage.
+2. **Cadrage** : l'image remplit son cadre en `object-fit: cover`. Le point d'intérêt se règle par
+   `data-bq-point="30% 60%"` sur l'image ou son cadre (lu par `BQ.photo`, ou repris par la pièce en
+   `object-position`), avec repli `50% 50%`. Le cadre réserve son ratio (`aspect-ratio`, réglable par
+   `--bq-<nom>-ratio`) : aucun saut de mise en page au chargement.
+3. **Pendant le chargement** : le cadre montre `--bq-photo-teinte` (repli `--c-surface-2`), l'image
+   apparaît en fondu court une fois décodée. Une image qui échoue laisse la teinte, jamais une icône
+   cassée ni un texte alternatif qui déborde.
+4. **Texte posé sur une photo** : toujours un voile (scrim) réglable (`--bq-<nom>-voile`), calculé
+   pour tenir 4,5:1 sur une photo claire. `BQ.photo` sait mesurer la luminance de la zone sous le
+   texte et poser `data-bq-ton="clair|sombre"` : la pièce s'en sert pour inverser texte et voile.
+5. **Légende et crédit** : `<figure>` + `<figcaption>` quand la photo a un auteur ou une source.
+   Le crédit est prévu dans le style de la pièce (règle d'image de `docs/PAS-IA.md`).
+6. **Vidéo** : `<video muted loop playsinline preload="metadata" poster="…">`, lecture coupée en
+   mouvement réduit et hors écran, bouton pause visible si elle dure plus de 5 s.
+7. **Démo** : chaque emplacement de photo d'une démo porte `data-demo-photo="paysage|portrait|carre|detail"`
+   et pointe vers un visuel de remplacement de `socle/photos/`. Le bouton « Mes photos » de la barre
+   (ou de la galerie) y injecte les photos choisies par l'utilisateur ; la pièce doit le supporter
+   (écouter l'évènement `load` des images, ou `bq:photos` émis sur `document`, pour remesurer).
+
 ## Direction : ce qu'une pièce de la banque ne fait jamais
 
 Repris de `docs/PAS-IA.md` (les signaux « vibecodés ») : une pièce de la banque doit pouvoir
@@ -138,7 +213,8 @@ partir en production sans trahir l'IA.
 ```
 
 `statut` passe à `vérifié` quand la pièce a tourné dans un vrai site (même règle que le reste de
-BONDS). `categorie` vaut `tokens`, `motion`, `composants`, `fonds` ou `media`.
+BONDS). `categorie` vaut `tokens`, `motion`, `composants`, `fonds`, `gabarits` ou `media`. Un gabarit ajoute
+`"assemble": ["motion/scene-epinglee", "composants/photo", …]`.
 
 ## README.md d'une pièce
 

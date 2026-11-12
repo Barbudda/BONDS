@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cadre photo</title>
+  <link rel="stylesheet" href="../../socle/demo.css">
+  <link rel="stylesheet" href="./photo.css">
+  <script src="../../socle/demo.js" defer></script>
+  <script src="./photo.js" defer></script>
+  <style>
+    h2 { font: 400 var(--t-2xl) / var(--lh-serre) var(--f-titre); letter-spacing: var(--ls-titre); margin: 0 0 var(--e-3); }
+    .intro { max-width: 60ch; color: var(--c-texte-doux); margin: 0 0 var(--e-6); }
+    .grille { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: var(--e-5); align-items: start; }
+    .point-zone { position: relative; cursor: crosshair; }
+    .point-zone .repere { position: absolute; width: 22px; height: 22px; margin: -11px 0 0 -11px; border: 2px solid #fff; border-radius: 50%; box-shadow: 0 0 0 1px rgb(0 0 0 / .5); pointer-events: none; }
+    .apercus { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: var(--e-3); margin-top: var(--e-4); }
+    pre { font: 400 12.5px / 1.5 var(--f-mono); background: var(--c-surface); border: 1px solid var(--c-trait); border-radius: var(--r-m); padding: var(--e-4); overflow: auto; }
+    .titre-photo { font: 400 var(--t-xl) / 1.1 var(--f-titre); margin: 0 0 4px; }
+  </style>
+</head>
+<body>
+  <section class="demo-section">
+    <h2>Une photo qui se cadre, se charge et se lit bien</h2>
+    <p class="intro">Essayez avec vos propres photos : bouton « Mes photos » en haut. Elles restent dans votre navigateur.</p>
+
+    <p class="demo-note">Point d'intérêt : cliquez sur la grande photo pour placer le point. Les trois recadrages suivent.</p>
+    <div class="point-zone" id="zone">
+      <figure class="bq-photo" data-bq-photo data-bq-photo-ratio="16 / 9" data-bq-point="50% 50%" id="maitre">
+        <img data-demo-photo="paysage" src="../../socle/photos/paysage.svg" width="1800" height="1200" alt="Vue de la côte au coucher du soleil" decoding="async">
+      </figure>
+      <span class="repere" id="repere" style="left:50%;top:50%"></span>
+    </div>
+    <div class="apercus" aria-hidden="true">
+      <figure class="bq-photo" data-bq-photo data-bq-photo-ratio="21 / 9" data-bq-photo-ton="non"><img src="../../socle/photos/paysage.svg" alt=""></figure>
+      <figure class="bq-photo" data-bq-photo data-bq-photo-ratio="3 / 4" data-bq-photo-ton="non"><img src="../../socle/photos/paysage.svg" alt=""></figure>
+      <figure class="bq-photo" data-bq-photo data-bq-photo-ratio="1" data-bq-photo-ton="non"><img src="../../socle/photos/paysage.svg" alt=""></figure>
+    </div>
+    <pre id="code"></pre>
+  </section>
+
+  <section class="demo-section">
+    <p class="demo-note">Texte sur photo : le voile s'adapte au ton mesuré sous le texte (data-bq-ton).</p>
+    <div class="grille">
+      <figure class="bq-photo" data-bq-photo data-bq-photo-ratio="4 / 5" data-bq-photo-zone="bas" style="--bq-photo-rayon: var(--r-m)">
+        <img data-demo-photo="portrait" src="../../socle/photos/portrait.svg" width="1200" height="1600" alt="Planche posée contre le mur de l'atelier" loading="lazy" decoding="async">
+        <figcaption class="bq-photo__texte"><p class="titre-photo">Le shape</p><p>Rails, rocker et concaves, réglés à la main.</p></figcaption>
+      </figure>
+      <figure class="bq-photo bq-photo--texte-sombre" data-bq-photo data-bq-photo-ratio="4 / 5" data-bq-photo-zone="bas" style="--bq-photo-rayon: var(--r-m)">
+        <img data-demo-photo="carre" src="../../socle/photos/carre.svg" width="1400" height="1400" alt="Théière en fonte sur la table" loading="lazy" decoding="async">
+        <figcaption class="bq-photo__texte"><p class="titre-photo">Le service</p><p>Variante texte sombre sur photo claire.</p></figcaption>
+      </figure>
+      <figure class="bq-photo bq-photo--credit-dedans" data-bq-photo data-bq-photo-ratio="4 / 5" style="--bq-photo-rayon: var(--r-m)">
+        <img data-demo-photo="detail" src="../../socle/photos/detail.svg" width="1200" height="1500" alt="Gouttes d'eau sur un capot noir" loading="lazy" decoding="async">
+        <figcaption class="bq-photo__legende">Photo : nom de l'auteur</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="demo-section">
+    <p class="demo-note">Échec de chargement : la teinte reste, pas d'icône cassée. Légende sous l'image.</p>
+    <div class="grille">
+      <figure class="bq-photo" data-bq-photo data-bq-photo-ratio="3 / 2" data-bq-photo-teinte="#c9b79a">
+        <img src="./introuvable.jpg" width="1800" height="1200" alt="Photo absente">
+        <figcaption class="bq-photo__legende">Fichier introuvable : la teinte d'attente reste en place.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <script>
+    (function () {
+      var zone = document.getElementById("zone"), maitre = document.getElementById("maitre"), repere = document.getElementById("repere"), code = document.getElementById("code");
+      var cadres = document.querySelectorAll(".apercus .bq-photo");
+      function ecrire(p) {
+        maitre.style.setProperty("--bq-photo-point", p);
+        cadres.forEach(function (c) { c.style.setProperty("--bq-photo-point", p); });
+        code.textContent = '<figure class="bq-photo" data-bq-photo data-bq-photo-ratio="16 / 9" data-bq-point="' + p + '">\n  <img src="photo.jpg" width="1800" height="1200" alt="…" loading="lazy" decoding="async">\n</figure>';
+      }
+      zone.addEventListener("click", function (e) {
+        var r = maitre.getBoundingClientRect();
+        var x = Math.round(((e.clientX - r.left) / r.width) * 100), y = Math.round(((e.clientY - r.top) / r.height) * 100);
+        repere.style.left = x + "%"; repere.style.top = y + "%";
+        ecrire(x + "% " + y + "%");
+      });
+      var img = maitre.querySelector("img");
+      function synchro() { cadres.forEach(function (c) { var i = c.querySelector("img"); if (i.src !== img.currentSrc) i.src = img.currentSrc || img.src; }); }
+      img.addEventListener("load", synchro);
+      ecrire("50% 50%");
+    })();
+  </script>
+</body>
+</html>

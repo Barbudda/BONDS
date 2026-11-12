@@ -1,0 +1,443 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Banque de design et de motion</title>
+  <link rel="stylesheet" href="socle/demo.css">
+  <script src="registre.js"></script>
+  <style>
+    body { min-height: 100vh; }
+    .g-entete {
+      display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: end; gap: var(--e-5);
+      padding: var(--e-7) var(--gouttiere) var(--e-5);
+      max-width: 1600px; margin: 0 auto;
+    }
+    .g-marque { font: 380 clamp(3rem, 2rem + 5vw, 6.5rem) / 0.9 var(--f-titre); letter-spacing: -0.035em; margin: 0; }
+    .g-marque em { font-style: italic; color: var(--c-accent); font-weight: 300; }
+    .g-chapeau { max-width: 52ch; margin: var(--e-4) 0 0; color: var(--c-texte-doux); }
+    .g-compte { font: 500 var(--t-xs) / 1.4 var(--f-mono); color: var(--c-texte-doux); text-align: right; }
+    .g-compte strong { display: block; font: 400 var(--t-2xl) / 1 var(--f-titre); color: var(--c-texte); }
+
+    .g-outils {
+      position: sticky; top: 0; z-index: 20;
+      display: flex; flex-wrap: wrap; align-items: center; gap: var(--e-3) var(--e-5);
+      padding: var(--e-3) var(--gouttiere);
+      background: color-mix(in srgb, var(--c-fond) 94%, transparent);
+      border-block: 1px solid var(--c-trait);
+    }
+    .g-outils__in { max-width: 1600px; margin: 0 auto; width: 100%; display: flex; flex-wrap: wrap; align-items: center; gap: var(--e-3) var(--e-5); }
+    .g-onglets { display: flex; flex-wrap: wrap; gap: 2px; }
+    .g-onglet {
+      font: 500 var(--t-s) / 1 var(--f-texte); color: var(--c-texte-doux);
+      background: none; border: 0; padding: 9px 12px; border-radius: var(--r-s); cursor: pointer;
+    }
+    .g-onglet sup { font: 500 10px var(--f-mono); margin-left: 3px; }
+    .g-onglet:hover { color: var(--c-texte); background: var(--c-surface); }
+    .g-onglet[aria-pressed="true"] { color: var(--c-accent-texte); background: var(--c-texte); }
+    .g-recherche {
+      flex: 1 1 220px; max-width: 360px; margin-left: auto;
+      font: 400 var(--t-s) var(--f-texte); color: var(--c-texte);
+      background: var(--c-surface); border: 1px solid var(--c-trait); border-radius: var(--r-s);
+      padding: 9px 12px;
+    }
+    .g-recherche::placeholder { color: var(--c-texte-doux); }
+    .g-theme { font: 500 var(--t-xs) var(--f-mono); color: var(--c-texte-doux); display: flex; gap: 8px; align-items: center; }
+    .g-theme select { font: inherit; color: var(--c-texte); background: var(--c-surface); border: 1px solid var(--c-trait); border-radius: var(--r-s); padding: 7px 8px; }
+
+    .g-grille {
+      display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr));
+      gap: var(--e-6) var(--e-5);
+      padding: var(--e-6) var(--gouttiere) var(--e-9);
+      max-width: 1600px; margin: 0 auto;
+    }
+    .g-carte { display: flex; flex-direction: column; gap: var(--e-3); text-align: left; background: none; border: 0; padding: 0; color: inherit; cursor: pointer; font: inherit; }
+    .g-apercu {
+      position: relative; aspect-ratio: 16 / 10; overflow: hidden;
+      background: var(--c-surface); border: 1px solid var(--c-trait); border-radius: var(--r-m);
+      transition: border-color var(--d-rapide) var(--ease-sortie);
+    }
+    .g-carte:hover .g-apercu, .g-carte:focus-visible .g-apercu { border-color: var(--c-texte-doux); }
+    .g-apercu iframe {
+      position: absolute; left: 0; top: 0; border: 0; pointer-events: none;
+      width: 1280px; height: 800px; transform-origin: 0 0;
+      opacity: 0; transition: opacity var(--d-lent) var(--ease-sortie);
+    }
+    .g-apercu iframe.est-charge { opacity: 1; }
+    .g-apercu__vide { position: absolute; inset: 0; display: grid; place-items: center; font: 500 var(--t-xs) var(--f-mono); color: var(--c-texte-doux); }
+    .g-apercu img { width: 100%; height: 100%; object-fit: cover; }
+    .g-carte__haut { display: flex; justify-content: space-between; gap: var(--e-3); align-items: baseline; }
+    .g-carte__titre { font: 450 var(--t-l) / 1.2 var(--f-titre); margin: 0; }
+    .g-carte__cat { font: 500 10.5px / 1 var(--f-mono); text-transform: uppercase; letter-spacing: 0.08em; color: var(--c-texte-doux); white-space: nowrap; }
+    .g-carte__resume { margin: 0; color: var(--c-texte-doux); font-size: var(--t-s); line-height: 1.5; }
+    .g-tags { display: flex; flex-wrap: wrap; gap: 4px 10px; font: 400 11px / 1.3 var(--f-mono); color: var(--c-texte-doux); }
+    .g-vide { grid-column: 1 / -1; padding: var(--e-8) 0; color: var(--c-texte-doux); }
+
+    /* Fiche détaillée */
+    .g-fiche {
+      width: 100vw; height: 100dvh; max-width: none; max-height: none; margin: 0; padding: 0; border: 0;
+      background: var(--c-fond); color: var(--c-texte);
+    }
+    .g-fiche::backdrop { background: rgb(20 17 13 / 0.5); }
+    .g-fiche__corps { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(360px, 1fr); height: 100%; }
+    .g-fiche__scene { display: flex; flex-direction: column; border-right: 1px solid var(--c-trait); min-height: 0; }
+    .g-fiche__barre { display: flex; align-items: center; gap: var(--e-3); padding: 10px var(--e-4); border-bottom: 1px solid var(--c-trait); font: 500 var(--t-xs) var(--f-mono); }
+    .g-fiche__barre .g-espace { flex: 1; }
+    .g-bouton {
+      font: 500 var(--t-xs) / 1 var(--f-mono); color: var(--c-texte); text-decoration: none;
+      background: var(--c-surface); border: 1px solid var(--c-trait); border-radius: var(--r-s);
+      padding: 8px 10px; cursor: pointer;
+    }
+    .g-bouton:hover { background: var(--c-surface-2); }
+    .g-bouton[aria-pressed="true"] { background: var(--c-texte); color: var(--c-fond); border-color: var(--c-texte); }
+    .g-cadre { flex: 1; display: grid; place-items: center; background: var(--c-surface); min-height: 0; padding: var(--e-4); }
+    .g-cadre iframe { width: 100%; height: 100%; border: 1px solid var(--c-trait); border-radius: var(--r-m); background: var(--c-fond); transition: width var(--d-lent) var(--ease-entree-sortie); }
+    .g-cadre[data-largeur="tablette"] iframe { width: 768px; max-width: 100%; }
+    .g-cadre[data-largeur="mobile"] iframe { width: 375px; max-width: 100%; }
+
+    .g-fiche__infos { overflow-y: auto; padding: var(--e-6) var(--e-6) var(--e-8); }
+    .g-fiche__cat { font: 500 var(--t-xs) var(--f-mono); color: var(--c-texte-doux); text-transform: uppercase; letter-spacing: 0.08em; }
+    .g-fiche__titre { font: 400 var(--t-2xl) / 1.05 var(--f-titre); letter-spacing: var(--ls-titre); margin: var(--e-2) 0 var(--e-3); }
+    .g-fiche__resume { color: var(--c-texte-doux); margin: 0 0 var(--e-4); }
+    .g-fiche__dl { display: grid; grid-template-columns: auto 1fr; gap: 6px var(--e-4); font-size: var(--t-s); margin: 0 0 var(--e-5); }
+    .g-fiche__dl dt { font: 500 var(--t-xs) / 1.8 var(--f-mono); color: var(--c-texte-doux); }
+    .g-fiche__dl dd { margin: 0; }
+    .g-fiche__dl code { font: 400 0.92em var(--f-mono); }
+    .g-sous-onglets { display: flex; gap: var(--e-4); border-bottom: 1px solid var(--c-trait); margin-bottom: var(--e-5); }
+    .g-sous-onglets button { font: 500 var(--t-s) var(--f-texte); color: var(--c-texte-doux); background: none; border: 0; padding: 10px 0; border-bottom: 2px solid transparent; cursor: pointer; margin-bottom: -1px; }
+    .g-sous-onglets button[aria-selected="true"] { color: var(--c-texte); border-bottom-color: var(--c-accent); }
+
+    .g-md { font-size: var(--t-s); line-height: 1.6; }
+    .g-md h1 { display: none; }
+    .g-md h2 { font: 450 var(--t-l) / 1.2 var(--f-titre); margin: var(--e-6) 0 var(--e-3); }
+    .g-md h2:first-child, .g-md h1 + h2 { margin-top: 0; }
+    .g-md h3 { font: 600 var(--t-s) var(--f-texte); margin: var(--e-5) 0 var(--e-2); }
+    .g-md p, .g-md ul, .g-md ol { margin: 0 0 var(--e-3); }
+    .g-md ul, .g-md ol { padding-left: 1.2em; }
+    .g-md code { font: 400 0.9em var(--f-mono); background: var(--c-surface); padding: 1px 4px; border-radius: 3px; }
+    .g-md pre, .g-code pre {
+      font: 400 12.5px / 1.55 var(--f-mono); background: var(--c-texte); color: var(--c-fond);
+      padding: var(--e-4); border-radius: var(--r-m); overflow: auto; margin: 0 0 var(--e-4); tab-size: 2;
+    }
+    .g-md pre code { background: none; padding: 0; color: inherit; }
+    .g-md table { width: 100%; border-collapse: collapse; margin: 0 0 var(--e-4); font-size: 0.95em; }
+    .g-md th, .g-md td { text-align: left; vertical-align: top; padding: 7px 8px 7px 0; border-bottom: 1px solid var(--c-trait); }
+    .g-md th { font: 500 var(--t-xs) var(--f-mono); color: var(--c-texte-doux); }
+    .g-md a { color: var(--c-accent); }
+    .g-code__fichiers { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: var(--e-3); }
+    .g-code__barre { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; font: 500 var(--t-xs) var(--f-mono); color: var(--c-texte-doux); }
+    .g-fermer { position: absolute; top: 10px; right: 12px; }
+
+    @media (max-width: 900px) {
+      .g-entete { grid-template-columns: 1fr; }
+      .g-compte { text-align: left; }
+      .g-fiche__corps { grid-template-columns: 1fr; grid-template-rows: 55dvh auto; height: auto; min-height: 100%; }
+      .g-fiche__scene { border-right: 0; border-bottom: 1px solid var(--c-trait); }
+      .g-fiche { overflow-y: auto; }
+      .g-fiche__infos { overflow: visible; padding: var(--e-5) var(--gouttiere) var(--e-8); }
+      .g-recherche { margin-left: 0; max-width: none; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .g-apercu iframe, .g-cadre iframe { transition: none; }
+    }
+  </style>
+</head>
+<body>
+  <header class="g-entete">
+    <div>
+      <h1 class="g-marque">La <em>banque</em></h1>
+      <p class="g-chapeau">Design, motion et fonds pour les sites. Chaque pièce s'ouvre seule, se règle par variables et attributs, et se copie telle quelle dans un projet.</p>
+    </div>
+    <p class="g-compte" id="compte"></p>
+  </header>
+
+  <div class="g-outils">
+    <div class="g-outils__in">
+      <div class="g-onglets" id="onglets" role="group" aria-label="Catégories"></div>
+      <label class="g-theme">Thème des aperçus <select id="theme"><option value="">atelier (défaut)</option></select></label>
+      <input class="g-recherche" id="recherche" type="search" placeholder="Chercher : scroll, curseur, hero, grain…" aria-label="Chercher une pièce">
+    </div>
+  </div>
+
+  <main class="g-grille" id="grille" aria-live="polite"></main>
+
+  <dialog class="g-fiche" id="fiche" aria-labelledby="fiche-titre">
+    <div class="g-fiche__corps">
+      <section class="g-fiche__scene" aria-label="Démo">
+        <div class="g-fiche__barre">
+          <button class="g-bouton" data-largeur="bureau" aria-pressed="true">Bureau</button>
+          <button class="g-bouton" data-largeur="tablette" aria-pressed="false">Tablette</button>
+          <button class="g-bouton" data-largeur="mobile" aria-pressed="false">Mobile</button>
+          <span class="g-espace"></span>
+          <button class="g-bouton" id="recharger">Rejouer</button>
+          <a class="g-bouton" id="ouvrir" target="_blank" rel="noopener">Ouvrir seule</a>
+          <button class="g-bouton" id="fermer">Fermer</button>
+        </div>
+        <div class="g-cadre" id="cadre" data-largeur="bureau"><iframe id="scene" title="Démo de la pièce"></iframe></div>
+      </section>
+      <section class="g-fiche__infos">
+        <p class="g-fiche__cat" id="fiche-cat"></p>
+        <h2 class="g-fiche__titre" id="fiche-titre"></h2>
+        <p class="g-fiche__resume" id="fiche-resume"></p>
+        <dl class="g-fiche__dl" id="fiche-dl"></dl>
+        <div class="g-sous-onglets" role="tablist">
+          <button role="tab" aria-selected="true" data-vue="notice">Notice</button>
+          <button role="tab" aria-selected="false" data-vue="code">Code</button>
+          <button role="tab" aria-selected="false" data-vue="reglages">Réglages</button>
+        </div>
+        <div id="vue"></div>
+      </section>
+    </div>
+  </dialog>
+
+  <script>
+  (function () {
+    var B = window.BANQUE || { pieces: [] };
+    var pieces = B.pieces;
+    var NOMS = { tous: "Tout", tokens: "Tokens", motion: "Motion", composants: "Composants", fonds: "Fonds", media: "Médias" };
+    var etat = { cat: "tous", q: "", theme: "" };
+    try { etat.theme = localStorage.getItem("bq-theme") || ""; } catch (e) {}
+
+    var $ = function (s, r) { return (r || document).querySelector(s); };
+    var esc = function (s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); };
+
+    /* Compte et onglets */
+    var parCat = {};
+    pieces.forEach(function (p) { parCat[p.categorie] = (parCat[p.categorie] || 0) + 1; });
+    $("#compte").innerHTML = "<strong>" + pieces.length + "</strong>pièces au registre";
+    var onglets = $("#onglets");
+    ["tous", "tokens", "motion", "composants", "fonds", "media"].forEach(function (c) {
+      var n = c === "tous" ? pieces.length : parCat[c] || 0;
+      if (!n && c !== "tous") return;
+      var b = document.createElement("button");
+      b.className = "g-onglet"; b.dataset.cat = c;
+      b.setAttribute("aria-pressed", c === etat.cat);
+      b.innerHTML = esc(NOMS[c]) + "<sup>" + n + "</sup>";
+      b.onclick = function () { etat.cat = c; majOnglets(); rendre(); };
+      onglets.appendChild(b);
+    });
+    function majOnglets() { onglets.querySelectorAll("button").forEach(function (b) { b.setAttribute("aria-pressed", b.dataset.cat === etat.cat); }); }
+
+    /* Thèmes */
+    var selTheme = $("#theme");
+    pieces.filter(function (p) { return p.categorie === "tokens" && p.fichiers && p.fichiers.indexOf("tokens.css") > -1; }).forEach(function (p) {
+      var o = document.createElement("option"); o.value = p.id.split("/")[1]; o.textContent = p.titre; selTheme.appendChild(o);
+    });
+    selTheme.value = etat.theme;
+    function appliquerThemeGalerie() {
+      var l = document.getElementById("bq-theme");
+      if (!etat.theme) { if (l) l.remove(); return; }
+      if (!l) { l = document.createElement("link"); l.rel = "stylesheet"; l.id = "bq-theme"; document.head.appendChild(l); }
+      l.href = "tokens/" + etat.theme + "/tokens.css";
+    }
+    appliquerThemeGalerie();
+    selTheme.onchange = function () {
+      etat.theme = selTheme.value;
+      try { localStorage.setItem("bq-theme", etat.theme); } catch (e) {}
+      appliquerThemeGalerie();
+      document.querySelectorAll(".g-apercu iframe").forEach(function (f) { f.remove(); });
+      document.querySelectorAll(".g-apercu").forEach(function (a) { a.dataset.charge = ""; });
+      relancerApercus();
+    };
+    function urlDemo(p) {
+      return p.demo + "?integre=1" + (etat.theme ? "&theme=" + encodeURIComponent(etat.theme) : "");
+    }
+
+    /* Recherche */
+    var minuteur;
+    $("#recherche").addEventListener("input", function (e) {
+      clearTimeout(minuteur);
+      minuteur = setTimeout(function () { etat.q = e.target.value.trim().toLowerCase(); rendre(); }, 120);
+    });
+
+    /* Grille */
+    var grille = $("#grille");
+    function correspond(p) {
+      if (etat.cat !== "tous" && p.categorie !== etat.cat) return false;
+      if (!etat.q) return true;
+      var foin = [p.titre, p.resume, p.id, (p.tags || []).join(" ")].join(" ").toLowerCase();
+      return etat.q.split(/\s+/).every(function (m) { return foin.indexOf(m) > -1; });
+    }
+    function rendre() {
+      var liste = pieces.filter(correspond);
+      grille.innerHTML = "";
+      if (!liste.length) { grille.innerHTML = '<p class="g-vide">Aucune pièce ne correspond. Essayez un mot plus court.</p>'; return; }
+      liste.forEach(function (p) {
+        var b = document.createElement("button");
+        b.className = "g-carte"; b.type = "button";
+        var vignette = p.vignette ? '<img src="' + esc(p.chemin + "/" + p.vignette) + '" alt="" loading="lazy">' : "";
+        b.innerHTML =
+          '<div class="g-apercu" data-id="' + esc(p.id) + '">' + (vignette || '<span class="g-apercu__vide">aperçu</span>') + "</div>" +
+          '<div class="g-carte__haut"><h3 class="g-carte__titre">' + esc(p.titre) + '</h3><span class="g-carte__cat">' + esc(NOMS[p.categorie] || p.categorie) + "</span></div>" +
+          '<p class="g-carte__resume">' + esc(p.resume) + "</p>" +
+          '<div class="g-tags">' + (p.tags || []).slice(0, 5).map(function (t) { return "<span>" + esc(t) + "</span>"; }).join("") + "</div>";
+        b.onclick = function () { ouvrir(p); };
+        grille.appendChild(b);
+      });
+      relancerApercus();
+    }
+
+    /* Aperçus vivants : iframes chargées près de l'écran, déchargées loin de lui pour ne pas
+       dépasser la limite de contextes WebGL du navigateur. */
+    var io;
+    function relancerApercus() {
+      if (io) io.disconnect();
+      io = new IntersectionObserver(function (entrees) {
+        entrees.forEach(function (e) {
+          var a = e.target;
+          var p = pieces.find(function (x) { return x.id === a.dataset.id; });
+          if (!p || !p.demo || p.vignette) return;
+          var f = a.querySelector("iframe");
+          if (e.isIntersecting && !f) {
+            f = document.createElement("iframe");
+            f.setAttribute("tabindex", "-1"); f.setAttribute("aria-hidden", "true"); f.setAttribute("loading", "lazy");
+            f.title = "";
+            f.onload = function () { f.classList.add("est-charge"); };
+            f.src = urlDemo(p);
+            echelle(a, f);
+            a.appendChild(f);
+          } else if (!e.isIntersecting && f) {
+            f.remove();
+          }
+        });
+      }, { rootMargin: "200px 0px" });
+      grille.querySelectorAll(".g-apercu").forEach(function (a) { io.observe(a); });
+    }
+    function echelle(a, f) { f.style.transform = "scale(" + a.clientWidth / 1280 + ")"; }
+    window.addEventListener("resize", function () {
+      grille.querySelectorAll(".g-apercu").forEach(function (a) { var f = a.querySelector("iframe"); if (f) echelle(a, f); });
+    });
+
+    /* Fiche */
+    var fiche = $("#fiche"), scene = $("#scene"), cadre = $("#cadre"), courante = null, vue = "notice";
+    function ouvrir(p) {
+      courante = p;
+      $("#fiche-cat").textContent = (NOMS[p.categorie] || p.categorie) + "  ·  " + p.id;
+      $("#fiche-titre").textContent = p.titre;
+      $("#fiche-resume").textContent = p.resume;
+      var dl = [
+        ["Dossier", "<code>banque/" + esc(p.id) + "/</code>"],
+        ["Fichiers", (p.fichiers || []).map(function (f) { return "<code>" + esc(f) + "</code>"; }).join(", ")],
+        p.api ? ["API", "<code>" + esc(p.api) + "</code>"] : null,
+        ["Dépendances", p.dependances && p.dependances.length ? esc(p.dependances.join(", ")) : "aucune"],
+        p.poids ? ["Poids", esc(p.poids)] : null,
+        p.reduced_motion ? ["Mouvement réduit", esc(p.reduced_motion)] : null,
+        ["Statut", esc(p.statut)]
+      ].filter(Boolean);
+      $("#fiche-dl").innerHTML = dl.map(function (d) { return "<dt>" + d[0] + "</dt><dd>" + d[1] + "</dd>"; }).join("");
+      if (p.demo) { scene.src = urlDemo(p); $("#ouvrir").href = p.demo + (etat.theme ? "?theme=" + etat.theme : ""); $("#ouvrir").hidden = false; }
+      else { scene.removeAttribute("src"); $("#ouvrir").hidden = true; }
+      montrer(vue);
+      if (!fiche.open) fiche.showModal();
+      history.replaceState(null, "", "#" + p.id);
+    }
+    function fermer() { fiche.close(); }
+    fiche.addEventListener("close", function () { scene.src = "about:blank"; history.replaceState(null, "", location.pathname + location.search); });
+    $("#fermer").onclick = fermer;
+    $("#recharger").onclick = function () { if (courante && courante.demo) scene.src = urlDemo(courante); };
+    fiche.querySelectorAll("[data-largeur]").forEach(function (b) {
+      if (b.tagName !== "BUTTON") return;
+      b.onclick = function () {
+        cadre.dataset.largeur = b.dataset.largeur;
+        fiche.querySelectorAll("button[data-largeur]").forEach(function (x) { x.setAttribute("aria-pressed", x === b); });
+      };
+    });
+    fiche.querySelectorAll("[role=tab]").forEach(function (t) { t.onclick = function () { montrer(t.dataset.vue); }; });
+
+    function montrer(v) {
+      vue = v;
+      fiche.querySelectorAll("[role=tab]").forEach(function (t) { t.setAttribute("aria-selected", t.dataset.vue === v); });
+      var cible = $("#vue"), p = courante;
+      if (v === "notice") { cible.className = "g-md"; cible.innerHTML = markdown(p.readme || "Pas de notice."); return; }
+      if (v === "reglages") {
+        cible.className = "g-md";
+        var r = p.reglages || [];
+        cible.innerHTML = r.length
+          ? "<table><thead><tr><th>Réglage</th><th>Défaut</th><th>Effet</th></tr></thead><tbody>" +
+            r.map(function (x) { return "<tr><td><code>" + esc(x.nom) + "</code></td><td><code>" + esc(x.defaut) + "</code></td><td>" + esc(x.effet) + "</td></tr>"; }).join("") +
+            "</tbody></table>"
+          : "<p>Aucun réglage déclaré.</p>";
+        return;
+      }
+      cible.className = "g-code";
+      var noms = Object.keys(p.sources || {});
+      if (!noms.length) { cible.innerHTML = "<p>Code non embarqué (fichier trop lourd ou binaire) : ouvrir le dossier.</p>"; return; }
+      cible.innerHTML = '<div class="g-code__fichiers"></div><div class="g-code__barre"><span id="code-nom"></span><button class="g-bouton" id="copier">Copier</button></div><pre><code id="code"></code></pre>';
+      var zone = cible.querySelector(".g-code__fichiers");
+      function voir(n) {
+        $("#code-nom").textContent = n;
+        $("#code").textContent = p.sources[n];
+        zone.querySelectorAll("button").forEach(function (b) { b.setAttribute("aria-pressed", b.textContent === n); });
+      }
+      noms.forEach(function (n) {
+        var b = document.createElement("button"); b.className = "g-bouton"; b.textContent = n; b.onclick = function () { voir(n); }; zone.appendChild(b);
+      });
+      $("#copier").onclick = function () {
+        var bouton = this, texte = $("#code").textContent;
+        var fini = function () { bouton.textContent = "Copié"; setTimeout(function () { bouton.textContent = "Copier"; }, 1400); };
+        if (navigator.clipboard) navigator.clipboard.writeText(texte).then(fini, function () { repli(texte); fini(); });
+        else { repli(texte); fini(); }
+      };
+      voir(noms[0]);
+    }
+    function repli(t) { var a = document.createElement("textarea"); a.value = t; document.body.appendChild(a); a.select(); try { document.execCommand("copy"); } catch (e) {} a.remove(); }
+
+    /* Markdown minimal : titres, paragraphes, listes, tableaux, blocs de code, code en ligne, gras, liens. */
+    function enLigne(s) {
+      return esc(s)
+        .replace(/`([^`]+)`/g, "<code>$1</code>")
+        .replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>")
+        .replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, function (m, t, u) { return /^(https?:|\.|#|[a-z0-9-]+\/)/i.test(u) ? '<a href="' + u + '" target="_blank" rel="noopener">' + t + "</a>" : t; });
+    }
+    function markdown(src) {
+      var lignes = src.replace(/\r/g, "").split("\n"), out = [], i = 0;
+      while (i < lignes.length) {
+        var l = lignes[i];
+        if (/^```/.test(l)) {
+          var bloc = []; i++;
+          while (i < lignes.length && !/^```/.test(lignes[i])) bloc.push(lignes[i++]);
+          i++; out.push("<pre><code>" + esc(bloc.join("\n")) + "</code></pre>"); continue;
+        }
+        var h = /^(#{1,4})\s+(.*)$/.exec(l);
+        if (h) { out.push("<h" + h[1].length + ">" + enLigne(h[2]) + "</h" + h[1].length + ">"); i++; continue; }
+        if (/^\|/.test(l)) {
+          var rangs = [];
+          while (i < lignes.length && /^\|/.test(lignes[i])) rangs.push(lignes[i++]);
+          var cellules = function (r) { return r.replace(/^\||\|$/g, "").split(/(?<!\\)\|/).map(function (c) { return c.trim().replace(/\\\|/g, "|"); }); };
+          var tete = cellules(rangs[0]), corps = rangs.slice(2);
+          out.push("<table><thead><tr>" + tete.map(function (c) { return "<th>" + enLigne(c) + "</th>"; }).join("") + "</tr></thead><tbody>" +
+            corps.map(function (r) { return "<tr>" + cellules(r).map(function (c) { return "<td>" + enLigne(c) + "</td>"; }).join("") + "</tr>"; }).join("") + "</tbody></table>");
+          continue;
+        }
+        if (/^\s*[-*]\s+/.test(l) || /^\s*\d+\.\s+/.test(l)) {
+          var ordonnee = /^\s*\d+\./.test(l), items = [];
+          while (i < lignes.length && (/^\s*[-*]\s+/.test(lignes[i]) || /^\s*\d+\.\s+/.test(lignes[i]) || (/^\s{2,}\S/.test(lignes[i]) && items.length))) {
+            if (/^\s{2,}\S/.test(lignes[i]) && !/^\s*([-*]|\d+\.)\s+/.test(lignes[i])) items[items.length - 1] += " " + lignes[i].trim();
+            else items.push(lignes[i].replace(/^\s*([-*]|\d+\.)\s+/, ""));
+            i++;
+          }
+          var t = ordonnee ? "ol" : "ul";
+          out.push("<" + t + ">" + items.map(function (x) { return "<li>" + enLigne(x) + "</li>"; }).join("") + "</" + t + ">");
+          continue;
+        }
+        if (/^>\s?/.test(l)) {
+          var cit = [];
+          while (i < lignes.length && /^>\s?/.test(lignes[i])) cit.push(lignes[i++].replace(/^>\s?/, ""));
+          out.push("<p><em>" + enLigne(cit.join(" ")) + "</em></p>"); continue;
+        }
+        if (!l.trim()) { i++; continue; }
+        var para = [];
+        while (i < lignes.length && lignes[i].trim() && !/^(```|#{1,4}\s|\||\s*[-*]\s|\s*\d+\.\s|>)/.test(lignes[i])) para.push(lignes[i++]);
+        if (!para.length) { para.push(lignes[i++]); }
+        out.push("<p>" + enLigne(para.join(" ")) + "</p>");
+      }
+      return out.join("\n");
+    }
+
+    rendre();
+    var ancre = decodeURIComponent(location.hash.slice(1));
+    if (ancre) { var p = pieces.find(function (x) { return x.id === ancre; }); if (p) ouvrir(p); }
+  })();
+  </script>
+</body>
+</html>

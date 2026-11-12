@@ -16,8 +16,14 @@
       padding: 12px 20px; border: 1px solid var(--c-texte); border-radius: var(--r-s); cursor: pointer;
       background: none; color: var(--c-texte); font: 500 var(--t-s) / 1 var(--f-texte);
     }
-    .assiette { margin-top: var(--e-7); max-width: 520px; }
-    .assiette svg { width: 100%; height: auto; border-radius: var(--r-l); }
+    /* Photos de la page (démo) : ratio réservé, teinte d'attente, cover. */
+    .vue { margin: 0; overflow: hidden; aspect-ratio: 1; border-radius: var(--r-m); background: var(--c-surface-2); }
+    .vue img { display: block; width: 100%; height: 100%; max-width: none; object-fit: cover; }
+    .mosaique { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: var(--e-3); }
+    .vue--grande { grid-row: span 2; aspect-ratio: auto; border-radius: var(--r-l); }
+    .suite { display: grid; grid-template-columns: 1fr 1fr; gap: var(--e-3); }
+    .suite .vue { aspect-ratio: 3 / 2; }
+    @media (max-width: 640px) { .mosaique { grid-template-columns: 1fr 1fr; } .vue--grande { grid-column: 1 / -1; grid-row: auto; aspect-ratio: 3 / 2; } .suite { grid-template-columns: 1fr; } }
     /* Exemple d'entrée synchronisée avec la sortie du rideau. */
     .bq-prechargeur-actif h1 { opacity: 0; transform: translate3d(0, 24px, 0); }
     h1 { transition: opacity var(--d-lent) ease, transform var(--d-tres-lent) var(--ease-sortie); }
@@ -29,29 +35,33 @@
   <div class="bq-prechargeur" data-bq-prechargeur>
     <span class="bq-prechargeur__nom">Le Comptoir des Halles</span>
     <span class="bq-prechargeur__compte" data-bq-prechargeur-compte aria-hidden="true">0</span>
+    <span class="bq-prechargeur__detail" aria-hidden="true">Photos <span data-bq-prechargeur-detail>0 / 0</span></span>
     <span class="bq-prechargeur__barre" data-bq-prechargeur-barre></span>
   </div>
 
   <main class="demo-section">
-    <p class="demo-note">L'écran d'entrée ne joue qu'une fois par session (onglet). Cette page n'a ni photo ni police lourde : le compteur monte donc en 600 ms, la durée minimale.</p>
+    <p class="demo-note">L'écran d'entrée ne joue qu'une fois par session (onglet). Le compteur suit les cinq photos du premier écran : avec les visuels de remplacement, tout est là en 600 ms, la durée minimale. Choisissez de vraies photos avec « Mes photos », puis « Rejouer ».</p>
     <h1>Cuisine de marché, à deux pas des halles</h1>
     <p class="chapo">Une carte courte qui change avec les arrivages, un menu du midi et une cave tenue par des vignerons que l'on connaît.</p>
     <button class="rejouer" type="button" id="rejouer">Rejouer le préchargeur</button>
 
-    <figure class="assiette">
-      <svg viewBox="0 0 520 320" role="img" aria-label="Assiette vue de dessus avec un poisson et des légumes">
-        <rect width="520" height="320" fill="#e2dac9"/>
-        <circle cx="260" cy="160" r="124" fill="#fbf7f0"/>
-        <circle cx="260" cy="160" r="96" fill="none" stroke="#d3cab8" stroke-width="1.5"/>
-        <path d="M196 164c30-34 96-34 124 0c-28 30-94 30-124 0z" fill="#5c5348"/>
-        <path d="M320 164l26-18v36z" fill="#5c5348"/>
-        <circle cx="216" cy="160" r="3" fill="#fbf7f0"/>
-        <circle cx="236" cy="214" r="12" fill="#b5532c"/>
-        <circle cx="266" cy="222" r="9" fill="#5f7a4c"/>
-        <circle cx="292" cy="212" r="11" fill="#b5532c"/>
-        <path d="M222 112c14-10 28-10 42 0" stroke="#5f7a4c" stroke-width="5" stroke-linecap="round" fill="none"/>
-      </svg>
-    </figure>
+    <p class="demo-note" style="margin-top: var(--e-7)">Haut de page : cinq photos sans loading="lazy", donc comptées (le détail en bas à droite de l'écran d'entrée les égrène).</p>
+    <div class="mosaique">
+      <figure class="vue vue--grande">
+        <img data-demo-photo="paysage" data-bq-point="50% 60%" style="object-position: 50% 60%" src="../../socle/photos/paysage.svg" width="1800" height="1200"
+             alt="La salle du Comptoir, côté halles" fetchpriority="high" decoding="async">
+      </figure>
+      <figure class="vue"><img data-demo-photo="carre" src="../../socle/photos/carre.svg" width="1400" height="1400" alt="Assiette de poisson du jour" decoding="async"></figure>
+      <figure class="vue"><img data-demo-photo="portrait" src="../../socle/photos/portrait.svg" width="1200" height="1600" alt="Le chef devant le passe" decoding="async"></figure>
+      <figure class="vue"><img data-demo-photo="detail" src="../../socle/photos/detail.svg" width="1200" height="1500" alt="Légumes du maraîcher" decoding="async"></figure>
+      <figure class="vue"><img data-demo-photo="carre" src="../../socle/photos/carre.svg" width="1400" height="1400" alt="La cave, rangée des blancs" decoding="async"></figure>
+    </div>
+
+    <p class="demo-note" style="margin-top: var(--e-8)">Plus bas : deux photos en loading="lazy". Elles ne sont pas attendues, l'entrée ne dure pas plus longtemps à cause d'elles.</p>
+    <div class="suite">
+      <figure class="vue"><img data-demo-photo="paysage" src="../../socle/photos/paysage.svg" width="1800" height="1200" alt="La terrasse en été" loading="lazy" decoding="async"></figure>
+      <figure class="vue"><img data-demo-photo="paysage" src="../../socle/photos/paysage.svg" width="1800" height="1200" alt="Le marché du samedi" loading="lazy" decoding="async"></figure>
+    </div>
   </main>
 
   <script>

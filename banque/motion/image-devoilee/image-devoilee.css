@@ -1,17 +1,33 @@
 /* Image dévoilée. Une seule variable, --bq-devoile-p (0 = cachée, 1 = dévoilée), pilote le
    masque du cadre et le dézoom de l'image. L'état caché n'existe que sous .bq-devoile--pret,
-   classe posée par le script : sans JS l'image est simplement là. */
+   classe posée par le script : sans JS la photo est simplement là.
+   Contrat photo : le cadre réserve son ratio et porte la teinte d'attente, la photo le remplit
+   en cover autour de son point d'intérêt, et le masque ne s'ouvre qu'une fois la photo décodée. */
 
 [data-bq-devoile] {
   position: relative;
   overflow: hidden;
+  aspect-ratio: var(--bq-devoile-ratio, auto);
+  background: var(--bq-photo-teinte, var(--c-surface-2, #e2dac9));
 }
 .bq-devoile__image {
   display: block;
   width: 100%;
   height: 100%;
-  object-fit: cover;
 }
+/* La classe se pose sur l'<img>, la <video>, ou le <picture> (on cadre alors l'image dedans). */
+.bq-devoile__image:not(picture),
+picture.bq-devoile__image > img {
+  object-fit: cover;
+  object-position: var(--bq-devoile-point, 50% 50%);
+}
+picture.bq-devoile__image > img {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+/* Échec de chargement : la teinte reste, jamais d'icône cassée ni d'alt qui déborde. */
+.bq-devoile--echec .bq-devoile__image { visibility: hidden; }
 
 /* rideau (défaut) : deux pans qui s'écartent depuis le centre */
 .bq-devoile--pret {
@@ -28,28 +44,42 @@
   clip-path: polygon(0 0, calc(var(--bq-devoile-p) * 200%) 0, 0 calc(var(--bq-devoile-p) * 200%));
 }
 
-/* L'image part légèrement agrandie et revient à sa taille. */
-.bq-devoile--pret .bq-devoile__image {
-  transform: scale(calc(1 + (1 - var(--bq-devoile-p)) * var(--bq-devoile-zoom, 0.16)));
-  will-change: transform;
+/* Mode « entree », en attente : le cadre n'est pas encore masqué, seulement transparent. Un cadre
+   masqué à 100 % n'a plus de surface visible et l'IntersectionObserver ne le verrait jamais
+   arriver. Le script pose .bq-devoile--arme (masque fermé) juste avant .bq-devoile--vu. */
+.bq-devoile--pret:not([data-bq-devoile-mode="lie"]):not(.bq-devoile--arme) {
+  clip-path: none;
+  opacity: 0;
 }
 
-/* Mode « entree » : .bq-devoile--vu arrive avec l'élément à l'écran et branche la transition. */
+/* L'image part légèrement agrandie et revient à sa taille. Tant qu'elle n'est pas décodée, elle
+   reste transparente : en mode lie, le masque s'ouvre alors sur la teinte, puis la photo fond. */
+.bq-devoile--pret .bq-devoile__image {
+  transform: scale(calc(1 + (1 - var(--bq-devoile-p)) * var(--bq-devoile-zoom, 0.16)));
+  transition: opacity var(--bq-devoile-fondu, var(--d-moyen, 280ms)) linear;
+  will-change: transform;
+}
+.bq-devoile--pret:not(.bq-devoile--charge) .bq-devoile__image { opacity: 0; }
+
+/* Mode « entree » : .bq-devoile--vu arrive quand le cadre est à l'écran ET la photo décodée. */
 .bq-devoile--vu {
   --bq-devoile-p: 1;
   transition: clip-path var(--bq-devoile-duree, var(--d-tres-lent, 900ms)) var(--ease-sortie, cubic-bezier(0.16, 1, 0.3, 1));
 }
 .bq-devoile--vu .bq-devoile__image {
-  transition: transform calc(var(--bq-devoile-duree, var(--d-tres-lent, 900ms)) * 1.5) var(--ease-sortie, cubic-bezier(0.16, 1, 0.3, 1));
+  transition: transform calc(var(--bq-devoile-duree, var(--d-tres-lent, 900ms)) * 1.5) var(--ease-sortie, cubic-bezier(0.16, 1, 0.3, 1)),
+    opacity var(--bq-devoile-fondu, var(--d-moyen, 280ms)) linear;
 }
 
 @media (prefers-reduced-motion: reduce) {
   .bq-devoile--pret {
     clip-path: none !important;
+    opacity: 1 !important;
     transition: none !important;
   }
   .bq-devoile--pret .bq-devoile__image {
     transform: none !important;
     transition: none !important;
+    opacity: 1 !important;
   }
 }

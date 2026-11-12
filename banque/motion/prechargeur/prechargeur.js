@@ -1,6 +1,8 @@
-/* Préchargeur : écran d'entrée dont le compteur 0 -> 100 suit le VRAI chargement (images de la
-   page, polices via document.fonts.ready, événement load). Pas de faux délai au-delà de `min`
-   (1,2 s au plus). Sortie en rideau, puis plus rien jusqu'à la fin de la session.
+/* Préchargeur : écran d'entrée dont le compteur 0 -> 100 suit le VRAI chargement (photos du
+   premier écran chargées et décodées, polices via document.fonts.ready, événement load). Pas de
+   faux délai au-delà de `min` (1,2 s au plus). Sortie en rideau, puis plus rien jusqu'à la fin
+   de la session. Photos comptées : toute <img> qui n'est pas en loading="lazy", plus celles qui
+   portent data-bq-prechargeur-attendre. [data-bq-prechargeur-detail] affiche « 3 / 7 ».
 
    À charger dans <head> SANS defer : la classe html.bq-prechargeur-actif est posée dès
    l'exécution, avant le premier rendu, ce qui évite un éclair de page.
@@ -64,27 +66,59 @@
     el.setAttribute("aria-valuenow", "0");
     if (!el.hasAttribute("aria-label")) el.setAttribute("aria-label", "Chargement de la page");
 
+    var detail = el.querySelector("[data-bq-prechargeur-detail]");
+
+    // Photos comptées : celles du premier écran, c'est-à-dire toutes les <img> qui ne sont pas
+    // en loading="lazy" (plus celles marquées data-bq-prechargeur-attendre). Une photo compte
+    // quand elle est chargée ET décodée : le rideau ne se lève jamais sur un cadre encore vide.
+    // Une photo en échec compte aussi, pour ne pas bloquer l'entrée.
     var images = Array.prototype.filter.call(document.images, function (img) {
-      return img.loading !== "lazy" && !el.contains(img);
+      if (el.contains(img)) return false;
+      return img.loading !== "lazy" || img.hasAttribute("data-bq-prechargeur-attendre");
     });
     var total = images.length + 1;   // + 1 pour les polices
     var fait = 0;
+    var photosFaites = 0;
+    var toutesDecodees = !images.length;
     var charge = document.readyState === "complete";
     var termine = false;
     var ecoutes = [];
 
     function unDePlus() { fait++; }
+    function ecrireDetail() {
+      if (detail) detail.textContent = photosFaites + " / " + images.length;
+    }
     images.forEach(function (img) {
-      if (img.complete) { fait++; return; }
       var fini = false;
-      var surFin = function () { if (!fini) { fini = true; fait++; } };
-      img.addEventListener("load", surFin);
-      img.addEventListener("error", surFin);
+      function surFin() {
+        if (fini || termine) return;
+        fini = true;
+        fait++;
+        photosFaites++;
+        if (photosFaites === images.length) toutesDecodees = true;
+        ecrireDetail();
+      }
+      function decoder() {
+        if (img.naturalWidth) img.classList.remove("bq-prechargeur--echec");
+        if (img.decode && img.naturalWidth) img.decode().then(surFin, surFin);
+        else { echec(); }
+      }
+      // Photo en échec : comptée quand même, et cachée (le fond de son cadre reste).
+      function echec() {
+        img.classList.add("bq-prechargeur--echec");
+        surFin();
+      }
+      // Une image marquée « attendre » mais différée est demandée tout de suite.
+      if (img.loading === "lazy") img.loading = "eager";
+      if (img.complete) { decoder(); return; }
+      img.addEventListener("load", decoder);
+      img.addEventListener("error", echec);
       ecoutes.push(function () {
-        img.removeEventListener("load", surFin);
-        img.removeEventListener("error", surFin);
+        img.removeEventListener("load", decoder);
+        img.removeEventListener("error", echec);
       });
     });
+    ecrireDetail();
     if (document.fonts && document.fonts.ready && document.fonts.ready.then) {
       document.fonts.ready.then(function () { if (!termine) unDePlus(); }, function () { if (!termine) unDePlus(); });
     } else {
@@ -93,7 +127,7 @@
 
     function surLoad() { charge = true; }
     window.addEventListener("load", surLoad);
-    var garde = window.setTimeout(function () { charge = true; }, max);
+    var garde = window.setTimeout(function () { charge = true; toutesDecodees = true; }, max);
 
     var debut = performance.now();
     var dernier = debut;
@@ -148,7 +182,8 @@
     function boucle(t) {
       var dt = Math.max(0, t - dernier);
       dernier = t;
-      var reel = charge ? 1 : Math.min(fait / total, 0.99);
+      // 100 seulement quand la page est chargée et que les photos comptées sont décodées.
+      var reel = charge && toutesDecodees ? 1 : Math.min(fait / total, 0.99);
       // Le compteur suit le chargement réel, sans aller plus vite que la durée minimale :
       // pas de saut de 12 à 100, pas d'attente inventée non plus.
       var plafondVitesse = dt / Math.max(min, 250);

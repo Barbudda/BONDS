@@ -1,7 +1,9 @@
 /* Curseur suiveur : point exact + anneau en retard (lerp), états sur liens et médias.
    Activé par un attribut data-bq-curseur sans valeur (en général sur <body>) ; les éléments qui
    portent data-bq-curseur="voir" (ou un autre mot) changent l'état.
-   API : BQ.curseur.init(racine?, { lissage }) -> { destroy } */
+   Photos : avec data-bq-curseur-photos sur l'hôte, toute photo ou vidéo placée dans un lien ou
+   un bouton prend l'état « voir » toute seule, sans attribut à poser image par image.
+   API : BQ.curseur.init(racine?, { lissage, photos }) -> { destroy } */
 (function () {
   var BQ = (window.BQ = window.BQ || {});
   var VIDE = { destroy: function () {} };
@@ -9,21 +11,50 @@
   var CLIQUABLE = "a[href], button, summary, label, [role='button'], [role='link'], [role='tab']";
   var ETATS = "[data-bq-curseur]:not([data-bq-curseur='']):not([data-bq-curseur='natif'])";
 
+  function habiller(hote) {
+    var defaire = [];
+    Array.prototype.forEach.call(hote.querySelectorAll(".bq-curseur__photo"), function (cadre) {
+      var img = cadre.querySelector("img");
+      var point = (img && img.getAttribute("data-bq-point")) || cadre.getAttribute("data-bq-point");
+      if (point) cadre.style.setProperty("--bq-curseur-point-photo", point);
+      if (!img) return;
+      function ok() { cadre.classList.remove("bq-curseur__photo--echec"); }
+      function ko() { cadre.classList.add("bq-curseur__photo--echec"); }
+      img.addEventListener("load", ok);
+      img.addEventListener("error", ko);
+      if (img.complete && !img.naturalWidth && img.getAttribute("src")) ko();
+      defaire.push(function () {
+        img.removeEventListener("load", ok);
+        img.removeEventListener("error", ko);
+        cadre.classList.remove("bq-curseur__photo--echec");
+      });
+    });
+    return function () { defaire.forEach(function (f) { f(); }); };
+  }
+
   function init(racine, options) {
     racine = racine || document;
     options = options || {};
     var hote = racine.matches && racine.matches("[data-bq-curseur='']") ? racine :
       racine.querySelector("[data-bq-curseur='']");
-    if (!hote || !window.matchMedia || !window.PointerEvent) return VIDE;
+    if (!hote) return VIDE;
+    // Cadres photo facultatifs (.bq-curseur__photo) : point d'intérêt et échec propre, dans tous
+    // les modes, y compris au tactile où le curseur lui-même n'existe pas.
+    var deshabiller = habiller(hote);
+    var SANS_CURSEUR = { destroy: deshabiller };
+    if (!window.matchMedia || !window.PointerEvent) return SANS_CURSEUR;
     // Jamais au tactile, jamais en mouvement réduit : le curseur natif fait le travail.
-    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return VIDE;
-    if (!window.matchMedia("(hover: hover) and (pointer: fine)").matches) return VIDE;
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return SANS_CURSEUR;
+    if (!window.matchMedia("(hover: hover) and (pointer: fine)").matches) return SANS_CURSEUR;
 
     var html = document.documentElement;
     var lissage = parseFloat(hote.getAttribute("data-bq-curseur-lissage"));
     if (isNaN(lissage)) lissage = options.lissage != null ? options.lissage : 0.18;
     lissage = Math.min(Math.max(lissage, 0.02), 1);
     var gardeNatif = hote.getAttribute("data-bq-curseur-natif") === "garde";
+    // État « voir » automatique sur les photos cliquables : attribut data-bq-curseur-photos sur
+    // l'hôte ou sur une zone (sa valeur est le libellé), ou option photos: true | "Libellé".
+    var libelleOption = typeof options.photos === "string" ? options.photos : "";
 
     var el = document.createElement("div");
     el.className = "bq-curseur";
@@ -81,7 +112,16 @@
         if (libelle == null) libelle = nom === "voir" ? "Voir" : "";
         return { nom: nom, texte: libelle };
       }
-      if (cible.closest(CLIQUABLE)) return { nom: "lien", texte: "" };
+      var cliquable = cible.closest(CLIQUABLE);
+      if (cliquable && hote.contains(cliquable)) {
+        var zone = cliquable.closest("[data-bq-curseur-photos]");
+        // Le pointeur est sur la photo elle-même (pas sur la légende du même lien).
+        var media = (zone || options.photos) ? cible.closest("img, picture, video") : null;
+        if (media && cliquable.contains(media)) {
+          return { nom: "voir", texte: (zone && zone.getAttribute("data-bq-curseur-photos")) || libelleOption || "Voir" };
+        }
+      }
+      if (cliquable) return { nom: "lien", texte: "" };
       return { nom: "", texte: "" };
     }
 
@@ -130,6 +170,7 @@
         raf = 0;
         html.classList.remove("bq-curseur-masque");
         if (el.parentNode) el.parentNode.removeChild(el);
+        deshabiller();
       }
     };
   }

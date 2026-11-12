@@ -2,13 +2,47 @@
    Tout est enfermé dans @supports + prefers-reduced-motion : no-preference. Ailleurs, chaque
    élément garde son état final, sans rien de caché. Quatre effets indépendants :
      .bq-scroll-natif--lecture    barre de progression de lecture
-     .bq-scroll-natif--deplie     image qui se déplie en entrant
+     .bq-scroll-natif--deplie     photo qui se déplie en entrant (classe sur l'<img>)
      .bq-scroll-natif--resserre   titre qui se resserre à sa taille
      .bq-scroll-natif--fondu      section qui apparaît puis s'efface
    Attention : `animation` remet animation-timeline à zéro, d'où l'ordre des déclarations. */
 
 /* Sans prise en charge, une barre de lecture figée ne veut rien dire : elle n'existe pas. */
 .bq-scroll-natif--lecture { display: none; }
+
+/* Photo qui se déplie : la classe se pose directement sur l'<img> (ou la <video>). Contrat photo
+   sans JS : la place est réservée par width/height ou par --bq-scroll-natif-ratio, la photo est
+   recadrée en cover sur --bq-scroll-natif-point, et le fond de l'image porte la teinte d'attente
+   (le masque se déplie donc sur la teinte si la photo n'est pas encore là, jamais sur du vide). */
+img.bq-scroll-natif--deplie,
+video.bq-scroll-natif--deplie,
+picture.bq-scroll-natif--deplie > img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: var(--bq-scroll-natif-ratio, auto);
+  object-fit: cover;
+  object-position: var(--bq-scroll-natif-point, 50% 50%);
+  background: var(--bq-photo-teinte, var(--c-surface-2, #e2dac9));
+}
+picture.bq-scroll-natif--deplie { display: block; }
+/* data-bq-point lu en CSS là où attr() typé existe (Chrome et Edge 133+) ; ailleurs, passer par
+   --bq-scroll-natif-point. */
+@supports (object-position: attr(data-bq-point type(<position>), 50% 50%)) {
+  img.bq-scroll-natif--deplie[data-bq-point],
+  video.bq-scroll-natif--deplie[data-bq-point] {
+    object-position: attr(data-bq-point type(<position>), 50% 50%);
+  }
+}
+/* Échec de chargement, sans JS : une image cassée accepte un pseudo-élément (Chrome, Edge,
+   Firefox). Il recouvre l'icône et le texte alternatif avec la teinte. */
+img.bq-scroll-natif--deplie { position: relative; overflow: hidden; }
+img.bq-scroll-natif--deplie::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: var(--bq-photo-teinte, var(--c-surface-2, #e2dac9));
+}
 
 @supports (animation-timeline: view()) {
   @media (prefers-reduced-motion: no-preference) {

@@ -18,3 +18,35 @@
   max-width: none;
   display: block;
 }
+
+/* ---- Mode photo : une vraie <img> dans le conteneur ------------------------------------------
+   Sans JS, ou si les pixels ne sont pas lisibles, l'image reste affichée telle quelle, cadrée en
+   cover. Une fois les caractères dessinés, l'image devient transparente mais reste dans le DOM. */
+[data-bq-ascii] > img,
+[data-bq-ascii] > picture > img {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  object-fit: cover;
+  object-position: 50% 50%;
+}
+.bq-ascii--photo:not(.bq-ascii--rendu) > .bq-ascii__toile { display: none; }
+.bq-ascii--rendu > img,
+.bq-ascii--rendu > picture > img { opacity: 0; }
+/* photo introuvable : elle se retire, le champ de bruit prend sa place */
+.bq-ascii--echec > img,
+.bq-ascii--echec > picture > img { visibility: hidden; }
+
+/* variante cadre : la photo en caractères est un visuel dans le flux, au ratio réservé */
+[data-bq-ascii].bq-ascii--cadre {
+  position: relative;
+  inset: auto;
+  z-index: auto;
+  display: block;
+  margin: 0;
+  aspect-ratio: var(--bq-ascii-ratio, 3 / 2);
+  background-color: var(--bq-ascii-fond, var(--c-fond, #f3efe6));
+}

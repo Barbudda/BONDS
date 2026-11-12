@@ -12,16 +12,15 @@
     h2 { font: 400 var(--t-3xl) / var(--lh-serre) var(--f-titre); letter-spacing: var(--ls-titre); margin: 0 0 var(--e-5); max-width: 14ch; }
     .texte { max-width: 44ch; color: var(--c-texte-doux); margin: 0; }
     .duo { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: var(--e-7); align-items: center; }
-    .fenetre { aspect-ratio: 4 / 5; border-radius: var(--r-l); background: var(--c-surface-2); }
-    .fenetre--large { aspect-ratio: 16 / 8; }
-    .scene { display: block; }
+    .fenetre { --bq-parallaxe-ratio: 4 / 5; border-radius: var(--r-l); }
+    .fenetre--large { --bq-parallaxe-ratio: 16 / 8; }
     .rangee { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--e-5); align-items: start; }
-    .planche { display: grid; gap: var(--e-3); }
-    .planche svg { width: 100%; height: auto; }
-    .planche p { margin: 0; font: 400 var(--t-s) / 1.4 var(--f-mono); color: var(--c-texte-doux); }
+    .planche { display: grid; gap: var(--e-3); margin: 0; }
+    .planche img { width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; border-radius: var(--r-m); background: var(--c-surface-2); }
+    .planche figcaption { font: 400 var(--t-s) / 1.4 var(--f-mono); color: var(--c-texte-doux); }
     @media (max-width: 640px) {
       /* Sur petit écran on coupe l'effet des planches : une seule variable. */
-      .rangee { --bq-parallaxe-force: 0; }
+      .rangee { --bq-parallaxe-force: 0; gap: var(--e-3); }
     }
   </style>
 </head>
@@ -30,52 +29,42 @@
 
   <section class="demo-section duo">
     <div>
-      <p class="demo-note">image dans un cadre, data-bq-parallaxe="0.12"</p>
+      <p class="demo-note">photo dans un cadre, data-bq-parallaxe="0.12"</p>
       <h2>La salle de shape donne sur les dunes</h2>
-      <p class="texte">L'image est 24 % plus haute que sa fenêtre et glisse derrière elle. Le texte, lui, ne bouge pas : on ne décale jamais ce qui se lit.</p>
+      <p class="texte">La photo dépasse de son cadre juste ce qu'il faut pour sa vitesse, et glisse derrière lui sans jamais montrer de bord. Le texte, lui, ne bouge pas : on ne décale jamais ce qui se lit.</p>
     </div>
     <div class="fenetre bq-parallaxe__cadre">
-      <svg class="scene" data-bq-parallaxe="0.12" viewBox="0 0 400 620" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Dessin : une dune, la mer et un soleil bas">
-        <rect width="400" height="620" fill="#e2dac9"/>
-        <circle cx="286" cy="190" r="54" fill="#efd9cc"/>
-        <rect y="300" width="400" height="90" fill="#9fb3b0"/>
-        <path d="M0 322 H400 M0 344 H400 M0 366 H400" stroke="#f3efe6" stroke-width="1.5" stroke-linecap="round" opacity="0.6"/>
-        <path d="M0 400 C90 360 170 372 240 398 S350 430 400 392 V620 H0 Z" fill="#cdbf9f"/>
-        <path d="M0 470 C110 430 200 452 280 480 S370 500 400 478 V620 H0 Z" fill="#b5532c" opacity="0.28"/>
-        <path d="M70 455 l10 -34 M96 462 l6 -40 M118 468 l12 -30" stroke="#5c5348" stroke-width="1.5" stroke-linecap="round"/>
-      </svg>
+      <img data-bq-parallaxe="0.12" data-bq-point="50% 55%" data-demo-photo="portrait" src="../../socle/photos/portrait.svg"
+           width="1200" height="1600" alt="La dune et la mer vues depuis la porte de l'atelier"
+           loading="lazy" decoding="async">
     </div>
   </section>
 
   <section class="demo-section">
-    <p class="demo-note">trois vitesses : 0.08, -0.06, 0.16 (coupées sous 640 px par --bq-parallaxe-force: 0)</p>
+    <p class="demo-note">trois photos libres, vitesses 0.08, -0.06, 0.16 (coupées sous 640 px par --bq-parallaxe-force: 0)</p>
     <h2>Trois gabarits au mur</h2>
     <div class="rangee">
-      <div class="planche" data-bq-parallaxe="0.08">
-        <svg viewBox="0 0 120 360" aria-hidden="true"><path d="M60 8 C92 70 100 170 96 260 C94 310 80 350 60 352 C40 350 26 310 24 260 C20 170 28 70 60 8 Z" fill="#ebe5d8" stroke="#1f1b16" stroke-width="1.5"/><path d="M60 8 V352" stroke="#b5532c" stroke-width="1.5"/></svg>
-        <p>Fish, queue en hirondelle</p>
-      </div>
-      <div class="planche" data-bq-parallaxe="-0.06">
-        <svg viewBox="0 0 120 360" aria-hidden="true"><path d="M60 6 C84 80 92 180 88 270 C86 320 76 352 60 354 C44 352 34 320 32 270 C28 180 36 80 60 6 Z" fill="#efd9cc" stroke="#1f1b16" stroke-width="1.5"/><path d="M60 6 V354" stroke="#1f1b16" stroke-width="1.5"/></svg>
-        <p>Shortboard, rails fins</p>
-      </div>
-      <div class="planche" data-bq-parallaxe="0.16">
-        <svg viewBox="0 0 120 360" aria-hidden="true"><path d="M60 14 C100 60 106 170 102 262 C100 318 84 350 60 352 C36 350 20 318 18 262 C14 170 20 60 60 14 Z" fill="#e2dac9" stroke="#1f1b16" stroke-width="1.5"/><path d="M60 14 V352" stroke="#b5532c" stroke-width="1.5"/></svg>
-        <p>Mid-length, nez rond</p>
-      </div>
+      <figure class="planche" data-bq-parallaxe="0.08">
+        <img data-demo-photo="detail" src="../../socle/photos/detail.svg" width="1200" height="1500" alt="Fish posé contre le mur de l'atelier" loading="lazy" decoding="async">
+        <figcaption>Fish, queue en hirondelle</figcaption>
+      </figure>
+      <figure class="planche" data-bq-parallaxe="-0.06">
+        <img data-demo-photo="portrait" src="../../socle/photos/portrait.svg" width="1200" height="1600" alt="Shortboard aux rails fins" loading="lazy" decoding="async">
+        <figcaption>Shortboard, rails fins</figcaption>
+      </figure>
+      <figure class="planche" data-bq-parallaxe="0.16">
+        <img data-demo-photo="detail" src="../../socle/photos/detail.svg" width="1200" height="1500" alt="Mid-length au nez rond" loading="lazy" decoding="async">
+        <figcaption>Mid-length, nez rond</figcaption>
+      </figure>
     </div>
   </section>
 
   <section class="demo-section">
-    <p class="demo-note">bandeau large, data-bq-parallaxe="0.1"</p>
+    <p class="demo-note">bandeau large, data-bq-parallaxe="0.18" : plus la vitesse monte, plus la photo déborde</p>
     <div class="fenetre fenetre--large bq-parallaxe__cadre">
-      <svg class="scene" data-bq-parallaxe="0.1" viewBox="0 0 800 480" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Dessin : une ligne de houle au large">
-        <rect width="800" height="480" fill="#9fb3b0"/>
-        <rect width="800" height="170" fill="#e2dac9"/>
-        <path d="M0 230 C120 204 220 252 340 228 S560 204 800 236" fill="none" stroke="#f3efe6" stroke-width="2" stroke-linecap="round"/>
-        <path d="M0 292 C150 262 260 318 400 290 S640 262 800 300" fill="none" stroke="#f3efe6" stroke-width="2" stroke-linecap="round" opacity="0.75"/>
-        <path d="M0 362 C170 330 300 388 460 358 S680 332 800 368" fill="none" stroke="#f3efe6" stroke-width="2" stroke-linecap="round" opacity="0.5"/>
-      </svg>
+      <img data-bq-parallaxe="0.18" data-demo-photo="paysage" src="../../socle/photos/paysage.svg"
+           width="1800" height="1200" alt="Une ligne de houle au large"
+           loading="lazy" decoding="async">
     </div>
   </section>
   <div class="demo-espace"></div>

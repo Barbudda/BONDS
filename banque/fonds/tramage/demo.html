@@ -14,6 +14,15 @@
     .scene p { margin: 0; max-width: 44ch; font-size: var(--t-l); }
     .scene small { color: var(--c-texte-doux); font-size: var(--t-s); max-width: 52ch; }
     .affiche { min-height: 70vh; }
+    /* Sur une photo tramée, le texte se pose sur un aplat de papier : dans la trame, rien ne tient. */
+    .photo { align-content: end; }
+    .plaque { display: grid; gap: var(--e-3); max-width: 560px; padding: var(--e-5); background: var(--c-fond); }
+    .plaque h1 { font-size: var(--t-3xl); max-width: 14ch; }
+    .plaque p { font-size: var(--t-m); }
+    .planche { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--e-5); padding: var(--e-7) var(--gouttiere); max-width: var(--largeur-max); margin: 0 auto; }
+    .planche figure { margin: 0; display: grid; gap: var(--e-2); align-content: start; }
+    .planche figcaption { font: 400 var(--t-xs) / 1.45 var(--f-mono); color: var(--c-texte-doux); }
+    @media (max-width: 800px) { .planche { grid-template-columns: 1fr; } }
     .reglages { position: fixed; right: 16px; bottom: 16px; z-index: 40; width: min(300px, calc(100vw - 32px)); max-height: 72vh; overflow: auto; display: grid; gap: var(--e-3); padding: var(--e-4); background: var(--c-fond); border: 1px solid var(--c-trait); border-radius: var(--r-m); box-shadow: var(--ombre-m); font: 400 var(--t-xs) / 1.3 var(--f-mono); }
     .reglages h2 { font: inherit; font-weight: 500; margin: 0; }
     .reglages label { display: grid; grid-template-columns: 1fr auto; gap: 2px 8px; }
@@ -24,10 +33,42 @@
   </style>
 </head>
 <body>
+  <section class="scene photo">
+    <div data-bq-tramage data-demo-cible>
+      <img data-demo-photo="paysage" src="../../socle/photos/paysage.svg" width="1800" height="1200" alt="La côte vue depuis la dune, en fin de journée" data-bq-point="50% 55%" decoding="async">
+    </div>
+    <div class="plaque">
+      <h1>Planches shapées à la main, à Guéthary</h1>
+      <p>Longboards, fishs et mid-lengths sur mesure. L'atelier est ouvert l'après-midi : passez voir les pains en cours et choisir votre résine.</p>
+      <small>La photo est tramée dans le texte et le fond du thème. Bouton « Mes photos » dans la barre pour essayer avec les vôtres.</small>
+    </div>
+  </section>
+
+  <div class="planche">
+    <figure>
+      <div data-bq-tramage class="bq-tramage--cadre" style="--bq-tramage-ratio: 4 / 5" data-bq-tramage-trame="atkinson" data-bq-tramage-point="2">
+        <img data-demo-photo="portrait" src="../../socle/photos/portrait.svg" width="1200" height="1600" alt="Planche posée contre le mur de l'atelier" loading="lazy" decoding="async">
+      </div>
+      <figcaption>Atkinson, point de 2 px : grain fin, aspect photocopie</figcaption>
+    </figure>
+    <figure>
+      <div data-bq-tramage class="bq-tramage--cadre" style="--bq-tramage-ratio: 4 / 5" data-bq-tramage-tons="3" data-bq-tramage-point="3">
+        <img data-demo-photo="carre" src="../../socle/photos/carre.svg" width="1400" height="1400" alt="Théière en fonte sur la table" loading="lazy" decoding="async">
+      </div>
+      <figcaption>Trois tons : l'accent du thème prend les valeurs moyennes</figcaption>
+    </figure>
+    <figure>
+      <div data-bq-tramage class="bq-tramage--cadre" style="--bq-tramage-ratio: 4 / 5" data-bq-tramage-papier="var(--c-texte)" data-bq-tramage-encre="var(--c-accent)" data-bq-tramage-point="5" data-bq-tramage-contraste="1.4">
+        <img data-demo-photo="detail" src="../../socle/photos/detail.svg" width="1200" height="1500" alt="Gouttes d'eau sur un capot noir" loading="lazy" decoding="async">
+      </div>
+      <figcaption>Accent et couleur du texte, gros point de 5 px, contraste 1.4 : affiche</figcaption>
+    </figure>
+  </div>
+
   <section class="scene">
-    <div data-bq-tramage data-demo-cible></div>
-    <h1>Planches shapées à la main, à Guéthary</h1>
-    <p>Longboards, fishs et mid-lengths sur mesure. L'atelier est ouvert l'après-midi : passez voir les pains en cours et choisir votre résine.</p>
+    <div data-bq-tramage></div>
+    <h1>Sans photo : le dégradé</h1>
+    <p>Sans image dans le conteneur, la pièce trame un dégradé, un soleil ou une houle, en mouvement lent.</p>
     <small>Deux couleurs seulement : le papier (--c-fond) et l'encre (--c-accent). Le texte se pose côté papier, la trame se densifie à l'opposé.</small>
   </section>
 
@@ -38,15 +79,14 @@
     <small>data-bq-tramage="soleil" data-bq-tramage-encre="#1f5f8b"</small>
   </section>
 
-  <aside class="reglages" aria-label="Réglages de la trame" data-base="div">
-    <h2>Réglages</h2>
-    <label><span>Forme</span><select data-regle="data-bq-tramage"><option value="degrade">dégradé</option><option value="soleil">soleil</option><option value="houle">houle</option></select></label>
+  <aside class="reglages" aria-label="Réglages de la trame">
+    <h2>Réglages de la photo</h2>
+    <label><span>Trame</span><select data-regle="data-bq-tramage-trame"><option value="bayer">Bayer (ordonnée)</option><option value="atkinson">Atkinson (diffusion)</option></select></label>
+    <label><span>Tons</span><select data-regle="data-bq-tramage-tons"><option value="2">2 : texte et fond</option><option value="3">3 : avec l'accent</option></select></label>
     <label><span>Point (px)</span><output></output><input type="range" min="1" max="10" step="1" value="3" data-regle="data-bq-tramage-point"></label>
-    <label><span>Angle du dégradé (deg)</span><output></output><input type="range" min="0" max="360" step="5" value="270" data-regle="data-bq-tramage-angle"></label>
-    <label><span>Contraste</span><output></output><input type="range" min="0.3" max="3" step="0.05" value="1" data-regle="data-bq-tramage-contraste"></label>
-    <label><span>Biais (quantité d'encre)</span><output></output><input type="range" min="-0.6" max="0.6" step="0.02" value="-0.3" data-regle="data-bq-tramage-biais"></label>
-    <label><span>Relief (bruit)</span><output></output><input type="range" min="0" max="1" step="0.05" value="0.35" data-regle="data-bq-tramage-relief"></label>
-    <label><span>Vitesse</span><output></output><input type="range" min="0" max="5" step="0.1" value="1" data-regle="data-bq-tramage-vitesse"></label>
+    <label><span>Seuil (plus d'encre à droite)</span><output></output><input type="range" min="0.2" max="0.8" step="0.01" value="0.5" data-regle="data-bq-tramage-seuil"></label>
+    <label><span>Contraste</span><output></output><input type="range" min="0.5" max="2.5" step="0.05" value="1.15" data-regle="data-bq-tramage-contraste"></label>
+    <label><span>Niveaux automatiques</span><select data-regle="data-bq-tramage-niveaux"><option value="1">oui</option><option value="0">non</option></select></label>
     <pre><code></code></pre>
     <button type="button">Copier</button>
   </aside>
@@ -58,23 +98,15 @@
     var champs = Array.prototype.slice.call(panneau.querySelectorAll("[data-regle]"));
     var code = panneau.querySelector("code");
     function appliquer() {
-      var attrs = [], vars = [];
+      var attrs = [];
       champs.forEach(function (c) {
         var nom = c.getAttribute("data-regle");
-        var v = c.value + (c.getAttribute("data-unite") || "");
         var sortie = c.parentNode.querySelector("output");
-        if (sortie) sortie.textContent = v;
-        if (nom.indexOf("--") === 0) {
-          cible.style.setProperty(nom, v);
-          vars.push("  " + nom + ": " + v + ";");
-        } else {
-          cible.setAttribute(nom, v);
-          attrs.push(nom + '="' + v + '"');
-        }
+        if (sortie) sortie.textContent = c.value;
+        cible.setAttribute(nom, c.value);
+        attrs.push(nom + '="' + c.value + '"');
       });
-      var texte = "<" + panneau.getAttribute("data-base") + (attrs.length ? "\n  " + attrs.join("\n  ") : "") + "></div>";
-      if (vars.length) texte += "\n\n" + panneau.getAttribute("data-selecteur") + " {\n" + vars.join("\n") + "\n}";
-      code.textContent = texte;
+      code.textContent = "<div data-bq-tramage\n  " + attrs.join("\n  ") + ">\n  <img src=\"photo.jpg\" alt=\"…\"\n    width=\"1800\" height=\"1200\"\n    data-bq-point=\"50% 55%\">\n</div>";
     }
     panneau.addEventListener("input", appliquer);
     appliquer();
@@ -89,7 +121,9 @@
     // Changement de thème dans la barre : toucher un attribut suffit, la pièce relit ses couleurs.
     document.addEventListener("change", function (e) {
       if (e.target.closest && e.target.closest(".demo-barre")) {
-        setTimeout(function () { cible.setAttribute("data-demo-theme", Date.now()); }, 600);
+        setTimeout(function () {
+          document.querySelectorAll("[data-bq-tramage]").forEach(function (el) { el.setAttribute("data-demo-theme", Date.now()); });
+        }, 600);
       }
     });
   })();

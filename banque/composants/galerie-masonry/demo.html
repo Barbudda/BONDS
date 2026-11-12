@@ -11,71 +11,84 @@
   <style>
     h1 { margin: 0 0 var(--e-2); max-width: 18ch; font: 400 var(--t-3xl) / var(--lh-serre) var(--f-titre); letter-spacing: var(--ls-titre); }
     .intro { margin: 0 0 var(--e-6); max-width: 54ch; color: var(--c-texte-doux); }
-    .g-ciel { fill: var(--c-accent-doux); }
-    .g-clair { fill: var(--c-surface-2); }
-    .g-mer { fill: color-mix(in srgb, var(--c-texte) 55%, var(--c-accent-doux)); }
-    .g-sable { fill: var(--c-surface); }
-    .g-plein { fill: var(--c-texte); }
-    .g-blanc { fill: var(--c-fond); stroke: var(--c-texte); stroke-width: 1.5; stroke-linejoin: round; }
-    .g-trait { fill: none; stroke: var(--c-texte); stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
-    .g-accent { fill: var(--c-accent); }
   </style>
 </head>
 <body>
   <section class="demo-section">
     <h1>La flotte et le ponton, saison après saison</h1>
-    <p class="intro">Cliquez une vignette, ou tabulez dessus puis Entrée. Dans la visionneuse : flèches gauche et droite, Échap pour revenir. Illustrations de démonstration, sans photo.</p>
+    <p class="intro">Cliquez une vignette, ou tabulez dessus puis Entrée. Dans la visionneuse : flèches gauche et droite, Échap pour revenir. Visuels de remplacement : le bouton « Mes photos » y met les vôtres, paysages et portraits mêlés.</p>
 
     <div class="bq-galerie" data-bq-galerie data-bq-galerie-titre="Photos de la flotte">
       <figure class="bq-galerie__item">
-        <a class="bq-galerie__lien" href="#">
-          <svg viewBox="0 0 300 380" role="img" aria-label="Un voilier sous grand-voile et génois, vu de travers"><rect class="g-ciel" width="300" height="380"/><rect class="g-mer" y="270" width="300" height="110"/><path class="g-blanc" d="M150 40V250H70Z"/><path class="g-blanc" d="M160 80V250H235Z"/><path class="g-plein" d="M50 258H250L232 286H72Z"/></svg>
+        <a class="bq-galerie__lien" href="../../socle/photos/portrait.svg">
+          <img data-demo-photo="portrait" src="../../socle/photos/portrait.svg" width="1200" height="1600" alt="Un voilier sous grand-voile et génois, vu de travers" decoding="async">
         </a>
         <figcaption class="bq-galerie__legende">Le 8 mètres au près dans la baie<span class="bq-galerie__credit">Photo : crédit à renseigner</span></figcaption>
       </figure>
       <figure class="bq-galerie__item">
-        <a class="bq-galerie__lien" href="#">
-          <svg viewBox="0 0 300 200" role="img" aria-label="Le ponton et cinq mâts alignés"><rect class="g-clair" width="300" height="200"/><rect class="g-mer" y="140" width="300" height="60"/><path class="g-trait" d="M40 140V40M95 140V60M150 140V30M205 140V55M260 140V45"/><rect class="g-plein" x="0" y="134" width="300" height="8"/></svg>
+        <a class="bq-galerie__lien" href="../../socle/photos/paysage.svg">
+          <img data-demo-photo="paysage" src="../../socle/photos/paysage.svg" width="1800" height="1200" alt="Le ponton et cinq mâts alignés" decoding="async">
         </a>
         <figcaption class="bq-galerie__legende">Ponton C à marée haute<span class="bq-galerie__credit">Photo : crédit à renseigner</span></figcaption>
       </figure>
       <figure class="bq-galerie__item">
-        <a class="bq-galerie__lien" href="#">
-          <svg viewBox="0 0 300 300" role="img" aria-label="Un winch et une écoute lovée"><rect class="g-sable" width="300" height="300"/><circle class="g-blanc" cx="150" cy="150" r="70"/><circle class="g-plein" cx="150" cy="150" r="26"/><path class="g-trait" d="M150 80c80 0 110 60 60 110s-130 40-130-20"/><circle class="g-accent" cx="150" cy="150" r="8"/></svg>
+        <a class="bq-galerie__lien" href="../../socle/photos/carre.svg">
+          <img data-demo-photo="carre" src="../../socle/photos/carre.svg" width="1400" height="1400" alt="Un winch et une écoute lovée" decoding="async">
         </a>
         <figcaption class="bq-galerie__legende">Winch révisé avant la saison<span class="bq-galerie__credit">Photo : crédit à renseigner</span></figcaption>
       </figure>
       <figure class="bq-galerie__item">
-        <a class="bq-galerie__lien" href="#">
-          <svg viewBox="0 0 300 420" role="img" aria-label="La digue et son phare au couchant"><rect class="g-ciel" width="300" height="420"/><rect class="g-mer" y="300" width="300" height="120"/><path class="g-plein" d="M0 300H300V286H120L0 292Z"/><path class="g-blanc" d="M196 286V170H220V286Z"/><rect class="g-accent" x="194" y="150" width="28" height="20"/><circle class="g-clair" cx="70" cy="110" r="34"/></svg>
+        <a class="bq-galerie__lien" href="../../socle/photos/detail.svg">
+          <img data-demo-photo="detail" src="../../socle/photos/detail.svg" width="1200" height="1500" alt="La digue et son phare au couchant" loading="lazy" decoding="async">
         </a>
         <figcaption class="bq-galerie__legende">La digue de Socoa au retour<span class="bq-galerie__credit">Photo : crédit à renseigner</span></figcaption>
       </figure>
       <figure class="bq-galerie__item">
-        <a class="bq-galerie__lien" href="#">
-          <svg viewBox="0 0 300 220" role="img" aria-label="Une coque en cale sèche sur ses bers"><rect class="g-sable" width="300" height="220"/><path class="g-blanc" d="M30 80H270C250 130 200 150 150 150S50 130 30 80Z"/><path class="g-plein" d="M140 150h20v40h-20z"/><path class="g-trait" d="M70 190l30-52M230 190l-30-52M40 190h220"/></svg>
+        <a class="bq-galerie__lien" href="../../socle/photos/paysage.svg">
+          <img data-demo-photo="paysage" src="../../socle/photos/paysage.svg" width="1800" height="1200" alt="Une coque en cale sèche sur ses bers" loading="lazy" decoding="async">
         </a>
         <figcaption class="bq-galerie__legende">Carénage d'hiver au chantier<span class="bq-galerie__credit">Photo : crédit à renseigner</span></figcaption>
       </figure>
       <figure class="bq-galerie__item">
-        <a class="bq-galerie__lien" href="#">
-          <svg viewBox="0 0 300 340" role="img" aria-label="Un spi gonflé vu de l'arrière"><rect class="g-clair" width="300" height="340"/><rect class="g-mer" y="260" width="300" height="80"/><path class="g-accent" d="M150 30C230 80 250 170 220 240H80C50 170 70 80 150 30Z"/><path class="g-trait" d="M150 30V250"/><path class="g-plein" d="M110 250h80l-10 22h-60z"/></svg>
+        <a class="bq-galerie__lien" href="../../socle/photos/portrait.svg">
+          <img data-demo-photo="portrait" src="../../socle/photos/portrait.svg" width="1200" height="1600" alt="Un spi gonflé vu de l'arrière" loading="lazy" decoding="async">
         </a>
         <figcaption class="bq-galerie__legende">Sortie sous spi par vent de nord-ouest<span class="bq-galerie__credit">Photo : crédit à renseigner</span></figcaption>
       </figure>
       <figure class="bq-galerie__item">
-        <a class="bq-galerie__lien" href="#">
-          <svg viewBox="0 0 300 180" role="img" aria-label="La table à cartes, un compas et une règle"><rect class="g-sable" width="300" height="180"/><rect class="g-blanc" x="30" y="30" width="240" height="120"/><path class="g-trait" d="M60 120C110 60 180 110 240 60M90 60l30 60M150 50v90"/><circle class="g-accent" cx="150" cy="96" r="6"/></svg>
+        <a class="bq-galerie__lien" href="../../socle/photos/paysage.svg">
+          <img data-demo-photo="paysage" src="../../socle/photos/paysage.svg" width="1800" height="1200" alt="La table à cartes, un compas et une règle" loading="lazy" decoding="async">
         </a>
         <figcaption class="bq-galerie__legende">Préparation de la route à la table à cartes<span class="bq-galerie__credit">Photo : crédit à renseigner</span></figcaption>
       </figure>
       <figure class="bq-galerie__item">
-        <a class="bq-galerie__lien" href="#">
-          <svg viewBox="0 0 300 300" role="img" aria-label="Deux équipiers assis au rappel, vus de dos"><rect class="g-ciel" width="300" height="300"/><rect class="g-mer" y="170" width="300" height="130"/><path class="g-plein" d="M0 230L300 200V300H0Z"/><circle class="g-blanc" cx="110" cy="160" r="18"/><path class="g-blanc" d="M86 226c0-30 10-46 24-46s24 16 24 46z"/><circle class="g-blanc" cx="190" cy="150" r="18"/><path class="g-blanc" d="M166 218c0-30 10-46 24-46s24 16 24 46z"/></svg>
+        <a class="bq-galerie__lien" href="../../socle/photos/carre.svg">
+          <img data-demo-photo="carre" src="../../socle/photos/carre.svg" width="1400" height="1400" alt="Deux équipiers assis au rappel, vus de dos" loading="lazy" decoding="async">
         </a>
         <figcaption class="bq-galerie__legende">Au rappel pendant un bord de près<span class="bq-galerie__credit">Photo : crédit à renseigner</span></figcaption>
       </figure>
     </div>
   </section>
+
+  <section class="demo-section">
+    <p class="demo-note">Variante bq-galerie--recadree : vignettes au même format (--bq-galerie-ratio: 4 / 5), recadrées sur leur point d'intérêt. La visionneuse montre toujours la photo entière.</p>
+    <div class="bq-galerie bq-galerie--recadree" data-bq-galerie data-bq-galerie-titre="Détails du bord" style="--bq-galerie-colonnes: 4; --bq-galerie-ratio: 4 / 5; --bq-galerie-gouttiere: 8px">
+      <figure class="bq-galerie__item"><a class="bq-galerie__lien" href="../../socle/photos/paysage.svg"><img data-demo-photo="paysage" src="../../socle/photos/paysage.svg" width="1800" height="1200" alt="La baie vue du ponton" data-bq-point="70% 40%" loading="lazy" decoding="async"></a><figcaption class="bq-galerie__legende">La baie, soleil à droite</figcaption></figure>
+      <figure class="bq-galerie__item"><a class="bq-galerie__lien" href="../../socle/photos/portrait.svg"><img data-demo-photo="portrait" src="../../socle/photos/portrait.svg" width="1200" height="1600" alt="Une planche de pont" loading="lazy" decoding="async"></a><figcaption class="bq-galerie__legende">Le pont en teck</figcaption></figure>
+      <figure class="bq-galerie__item"><a class="bq-galerie__lien" href="../../socle/photos/carre.svg"><img data-demo-photo="carre" src="../../socle/photos/carre.svg" width="1400" height="1400" alt="Le carré, table mise" loading="lazy" decoding="async"></a><figcaption class="bq-galerie__legende">Le carré</figcaption></figure>
+      <figure class="bq-galerie__item"><a class="bq-galerie__lien" href="../../socle/photos/detail.svg"><img data-demo-photo="detail" src="../../socle/photos/detail.svg" width="1200" height="1500" alt="Gouttes sur le capot de descente" loading="lazy" decoding="async"></a><figcaption class="bq-galerie__legende">Après le grain</figcaption></figure>
+    </div>
+  </section>
+
+  <script>
+    // Propre à la démo : le lien de chaque vignette suit la photo choisie avec « Mes photos »,
+    // pour que la visionneuse ouvre la vôtre. En production, le href pointe vers la grande image.
+    document.addEventListener("bq:photos", function () {
+      document.querySelectorAll(".bq-galerie__lien").forEach(function (lien) {
+        var img = lien.querySelector("img");
+        if (img) lien.setAttribute("href", img.getAttribute("src"));
+      });
+    });
+  </script>
 </body>
 </html>

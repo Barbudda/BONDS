@@ -14,8 +14,8 @@
     .chapo { max-width: 52ch; color: var(--c-texte-doux); margin: 0 0 var(--e-6); }
     .projets { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: var(--e-5); margin: 0; padding: 0; list-style: none; }
     .projets a { display: block; color: var(--c-texte); text-decoration: none; }
-    .projets svg { width: 100%; height: auto; border-radius: var(--r-m); }
-    .projets span { display: block; padding-top: var(--e-3); font: 500 var(--t-l) / 1.2 var(--f-titre); }
+    .projets { --bq-transition-ratio: 4 / 3; }
+    .projets a > span:not(.bq-transition__photo) { display: block; padding-top: var(--e-3); font: 500 var(--t-l) / 1.2 var(--f-titre); }
     .projets small { display: block; color: var(--c-texte-doux); font: 400 var(--t-s) / 1.5 var(--f-mono); }
     .bloc { margin-top: var(--e-8); padding-top: var(--e-6); border-top: 1px solid var(--c-trait); }
     .onglets { display: flex; gap: var(--e-2); margin-bottom: var(--e-5); }
@@ -40,46 +40,34 @@
       <button type="button" data-type="rideau" aria-pressed="false">rideau</button>
     </div>
 
-    <p class="demo-note">1. Entre deux documents : cliquez sur un projet. La vignette et le titre voyagent d'une page à l'autre (élément partagé).</p>
+    <p class="demo-note">1. Entre deux documents : cliquez sur un projet. La vignette du premier projet devient la photo du hero de la page suivante, le titre voyage avec elle (éléments partagés).</p>
     <h1>Chantiers récents de l'atelier</h1>
     <p class="chapo">Ouverte en double-clic (file://), la démo peut naviguer sans transition selon le navigateur : c'est le repli prévu. Servie par un serveur local ou en ligne, la transition joue dans les navigateurs qui gèrent les View Transitions entre documents.</p>
 
     <ul class="projets">
       <li>
-        <a href="./page-2.html">
-          <svg class="bq-transition-partage" style="--bq-transition-nom: projet-visuel" viewBox="0 0 400 280" role="img" aria-label="Coque de voilier sur ber, vue de profil">
-            <rect width="400" height="280" fill="#cfe0ea"/>
-            <rect y="210" width="400" height="70" fill="#d3cab8"/>
-            <path d="M50 120h300c-10 50-60 78-150 78S60 170 50 120z" fill="#1f5f8b"/>
-            <path d="M50 120h300" stroke="#fbf7f0" stroke-width="6"/>
-            <path d="M190 198l-18 34h56l-18-34z" fill="#1f1b16"/>
-            <path d="M110 190v40M290 190v40" stroke="#5c5348" stroke-width="6" stroke-linecap="round"/>
-          </svg>
+        <a href="./page-2.html" data-bq-transition-precharge="../../socle/photos/paysage.svg">
+          <span class="bq-transition__photo bq-transition-partage" style="--bq-transition-nom: projet-visuel">
+            <img data-demo-photo="paysage" src="../../socle/photos/paysage.svg" width="1800" height="1200" alt="Coque de voilier sur ber, vue de profil" loading="lazy" decoding="async">
+          </span>
           <span class="bq-transition-partage" style="--bq-transition-nom: projet-titre">Carénage d'un First 30</span>
           <small>Sablage, primaire époxy, antifouling</small>
         </a>
       </li>
       <li>
         <a href="./page-2.html">
-          <svg viewBox="0 0 400 280" role="img" aria-label="Pont en teck vu de dessus">
-            <rect width="400" height="280" fill="#8a5a36"/>
-            <path d="M0 40h400M0 80h400M0 120h400M0 160h400M0 200h400M0 240h400" stroke="#1f1b16" stroke-width="3"/>
-            <circle cx="300" cy="140" r="26" fill="#d3cab8"/>
-            <circle cx="300" cy="140" r="10" fill="#5c5348"/>
-          </svg>
+          <span class="bq-transition__photo">
+            <img data-demo-photo="carre" src="../../socle/photos/carre.svg" width="1400" height="1400" alt="Pont en teck vu de dessus" loading="lazy" decoding="async">
+          </span>
           <span>Pont en teck refait à neuf</span>
           <small>Dépose, joints, ponçage</small>
         </a>
       </li>
       <li>
         <a href="./page-2.html">
-          <svg viewBox="0 0 400 280" role="img" aria-label="Moteur in-bord schématisé">
-            <rect width="400" height="280" fill="#e2dac9"/>
-            <rect x="110" y="90" width="180" height="110" rx="10" fill="#5c5348"/>
-            <rect x="140" y="60" width="50" height="30" rx="4" fill="#1f1b16"/>
-            <path d="M290 150h70" stroke="#1f1b16" stroke-width="10" stroke-linecap="round"/>
-            <circle cx="160" cy="145" r="24" fill="#b5532c"/>
-          </svg>
+          <span class="bq-transition__photo">
+            <img data-demo-photo="detail" src="../../socle/photos/detail.svg" width="1200" height="1500" alt="Moteur in-bord dans sa cale" loading="lazy" decoding="async">
+          </span>
           <span>Remotorisation d'un pêche-promenade</span>
           <small>Dépose, alignement, essais en mer</small>
         </a>
@@ -126,6 +114,31 @@
       try { var garde = sessionStorage.getItem("bq-demo-transition"); if (garde) appliquer(garde); } catch (e) {}
       Array.prototype.forEach.call(boutons, function (b) {
         b.addEventListener("click", function () { appliquer(b.getAttribute("data-type")); });
+      });
+
+      // Démo seulement : la photo choisie avec « Mes photos » pour le premier projet est gardée
+      // (réduite) le temps de l'onglet, pour que page-2 montre la même. Sur un vrai site, les
+      // deux pages pointent simplement vers les mêmes fichiers.
+      var CLE = "bq-demo-transition-photo";
+      window.addEventListener("pageshow", function (e) {
+        // Page rechargée : les photos choisies ne sont plus là, on oublie aussi la copie.
+        if (!e.persisted && !document.querySelector("[data-demo-photo-perso]")) { try { sessionStorage.removeItem(CLE); } catch (err) {} }
+      });
+      document.addEventListener("bq:photos", function (e) {
+        var img = document.querySelector(".bq-transition-partage img");
+        if (!img) return;
+        if (!e.detail || !e.detail.nombre) { try { sessionStorage.removeItem(CLE); } catch (err) {} return; }
+        function garder() {
+          try {
+            var k = Math.min(1, 1600 / img.naturalWidth);
+            var c = document.createElement("canvas");
+            c.width = Math.round(img.naturalWidth * k);
+            c.height = Math.round(img.naturalHeight * k);
+            c.getContext("2d").drawImage(img, 0, 0, c.width, c.height);
+            sessionStorage.setItem(CLE, c.toDataURL("image/jpeg", 0.82));
+          } catch (err) {}
+        }
+        if (img.decode) img.decode().then(garder, function () {}); else img.addEventListener("load", garder, { once: true });
       });
     })();
   </script>

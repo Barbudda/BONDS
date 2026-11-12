@@ -1,5 +1,6 @@
 /* Bandeau d'appel à l'action de fin de page : une grande phrase à gauche, le bouton et les
-   informations pratiques calés en bas à droite. CSS seul. */
+   informations pratiques calés en bas à droite. Variante avec photo de fond sous un voile ; le
+   script est facultatif (aide photo). */
 .bq-cta {
   --_fond: var(--bq-cta-fond, var(--c-surface, #ebe5d8));
   --_texte: var(--c-texte, #1f1b16);
@@ -71,6 +72,45 @@
   --bq-cta-focus: var(--c-fond, #f3efe6);
 }
 
+/* Variante : photo de fond sous un voile. Le texte passe en clair, le voile est calculé pour
+   tenir 4,5:1 même sur une photo blanche (68 % d'un brun presque noir). Si le script connaît le
+   ton de la photo (data-bq-ton="sombre"), le voile s'allège et laisse voir l'image. */
+.bq-cta--photo {
+  --_encre: var(--bq-cta-encre, #f6f2ea);
+  --_texte: var(--_encre);
+  --_doux: var(--_encre);
+  --_trait: color-mix(in srgb, var(--_encre) 45%, transparent);
+  --_dose: var(--bq-cta-voile, 68%);
+  --bq-cta-focus: var(--_encre);
+
+  position: relative; isolation: isolate; overflow: hidden;
+  aspect-ratio: var(--bq-cta-ratio, auto);
+  /* Teinte d'attente foncée : le texte clair reste lisible si la photo tarde ou manque. */
+  background: var(--bq-cta-teinte, #2a2622);
+}
+.bq-cta--photo[data-bq-ton="sombre"] { --_dose: var(--bq-cta-voile-leger, 46%); }
+.bq-cta__fond { position: absolute; inset: 0; z-index: -1; margin: 0; }
+.bq-cta__fond > picture { display: contents; }
+.bq-cta__fond img,
+.bq-cta__fond video {
+  display: block; width: 100%; height: 100%;
+  object-fit: cover;
+  object-position: var(--bq-cta-point, 50% 50%);
+  transition: opacity var(--bq-cta-fondu, var(--d-lent, 520ms)) var(--ease-sortie, cubic-bezier(0.16, 1, 0.3, 1));
+}
+.bq-cta__fond[data-bq-etat="attente"] img { opacity: 0; }
+.bq-cta__fond[data-bq-etat="echec"] img,
+.bq-cta__fond[data-bq-etat="echec"] video { visibility: hidden; }
+.bq-cta__fond::after {
+  content: ""; position: absolute; inset: 0;
+  background: color-mix(in srgb, var(--bq-cta-voile-teinte, #14110e) var(--_dose), transparent);
+}
+.bq-cta__credit {
+  position: absolute; z-index: 1; right: var(--e-3, 12px); bottom: var(--e-2, 8px);
+  font: 400 11px / 1.4 var(--f-texte, system-ui, sans-serif);
+  color: var(--_encre);
+}
+
 @media (prefers-reduced-motion: reduce) {
-  .bq-cta__bouton { transition: none; }
+  .bq-cta__bouton, .bq-cta__fond img { transition: none; }
 }

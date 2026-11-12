@@ -23,3 +23,37 @@
   image-rendering: crisp-edges;
   image-rendering: pixelated;
 }
+
+/* ---- Mode photo : une vraie <img> dans le conteneur ------------------------------------------
+   Sans JS, ou si les pixels ne sont pas lisibles, l'image reste affichée telle quelle, cadrée en
+   cover. Une fois la trame dessinée, l'image devient transparente mais reste dans le DOM. */
+[data-bq-tramage] > img,
+[data-bq-tramage] > picture > img {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  object-fit: cover;
+  object-position: 50% 50%;
+}
+/* le papier remplace les hachures : c'est la teinte d'attente et celle d'un échec */
+.bq-tramage--photo {
+  background: var(--bq-tramage-papier, var(--c-fond, #f3efe6));
+}
+.bq-tramage--photo:not(.bq-tramage--rendu) > .bq-tramage__toile { display: none; }
+.bq-tramage--rendu > img,
+.bq-tramage--rendu > picture > img { opacity: 0; }
+.bq-tramage--echec > img,
+.bq-tramage--echec > picture > img { visibility: hidden; }
+
+/* variante cadre : la photo tramée est un visuel dans le flux, au ratio réservé */
+[data-bq-tramage].bq-tramage--cadre {
+  position: relative;
+  inset: auto;
+  z-index: auto;
+  display: block;
+  margin: 0;
+  aspect-ratio: var(--bq-tramage-ratio, 3 / 2);
+}

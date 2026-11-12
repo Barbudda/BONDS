@@ -77,6 +77,32 @@
 .bq-curseur--presse.bq-curseur--lien .bq-curseur__anneau i { transform: scale(1.25); }
 .bq-curseur--presse.bq-curseur--etiquette .bq-curseur__anneau i { transform: scale(1.95); }
 
+/* Cadre photo facultatif pour les vignettes survolées : ratio réservé, teinte d'attente, photo en
+   cover cadrée sur son point d'intérêt (data-bq-point). Existe aussi sans JS et au tactile. */
+.bq-curseur__photo {
+  position: relative;
+  display: block;
+  margin: 0;
+  overflow: hidden;
+  aspect-ratio: var(--bq-curseur-ratio, 4 / 3);
+  border-radius: var(--bq-curseur-rayon, var(--r-m, 6px));
+  background: var(--bq-photo-teinte, var(--c-surface-2, #e2dac9));
+}
+.bq-curseur__photo > img,
+.bq-curseur__photo > video,
+.bq-curseur__photo > picture > img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  object-fit: cover;
+  object-position: var(--bq-curseur-point-photo, 50% 50%);
+}
+.bq-curseur__photo > picture { display: block; width: 100%; height: 100%; }
+/* Échec : la teinte reste, jamais d'icône cassée. */
+.bq-curseur__photo--echec > img,
+.bq-curseur__photo--echec > picture > img { visibility: hidden; }
+
 /* Curseur natif conservé : seul l'anneau accompagne. */
 .bq-curseur--sans-point .bq-curseur__point { display: none; }
 

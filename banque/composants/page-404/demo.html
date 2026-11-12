@@ -7,6 +7,8 @@
   <link rel="stylesheet" href="../../socle/demo.css">
   <link rel="stylesheet" href="./page-404.css">
   <script src="../../socle/demo.js" defer></script>
+  <!-- Facultatif : la pièce « photo » fournit la mesure du ton sous le code. -->
+  <script src="../photo/photo.js" defer></script>
   <script src="./page-404.js" defer></script>
 </head>
 <body>
@@ -42,5 +44,43 @@
       </nav>
     </div>
   </main>
+
+  <section class="demo-section">
+    <p class="demo-note">Variante bq-erreur--photo (ici avec bq-erreur--integree) : une photo du lieu, le code posé dans son angle.</p>
+  </section>
+
+  <div class="bq-erreur bq-erreur--photo bq-erreur--integree" data-bq-erreur>
+    <p class="bq-erreur__code" aria-hidden="true">404</p>
+    <figure class="bq-erreur__photo">
+      <img data-demo-photo="carre" src="../../socle/photos/carre.svg" width="1400" height="1400" alt="Le ponton vide au petit matin" data-bq-point="50% 60%" loading="lazy" decoding="async">
+      <figcaption class="bq-erreur__credit">Photo : crédit à renseigner</figcaption>
+    </figure>
+
+    <div class="bq-erreur__message">
+      <p class="bq-erreur__repere">Erreur 404</p>
+      <h2 class="bq-erreur__titre">Personne au ponton à cette adresse</h2>
+      <p class="bq-erreur__texte">La page <span class="bq-erreur__chemin" data-bq-erreur-chemin>/sorties/coucher-de-soleil</span> n'existe pas ou a changé de nom avec la nouvelle saison.</p>
+      <div class="bq-erreur__actions">
+        <a class="bq-erreur__bouton" href="#accueil">Revenir à l'accueil</a>
+      </div>
+    </div>
+
+    <div class="bq-erreur__sorties">
+      <div>
+        <h3 class="bq-erreur__sous-titre" id="erreur-recherche-2">Chercher sur le site</h3>
+        <form class="bq-erreur__recherche" role="search" aria-labelledby="erreur-recherche-2" action="#recherche" method="get">
+          <input class="bq-erreur__champ" type="search" name="q" aria-label="Votre recherche" placeholder="Une sortie, un tarif, une date">
+          <button class="bq-erreur__bouton bq-erreur__bouton--second" type="submit">Chercher</button>
+        </form>
+      </div>
+      <nav aria-labelledby="erreur-liens-2">
+        <h3 class="bq-erreur__sous-titre" id="erreur-liens-2">Les pages les plus demandées</h3>
+        <ul class="bq-erreur__liens">
+          <li><a href="#flotte"><strong>La flotte</strong><span>Six voiliers de 6 à 11 mètres</span></a></li>
+          <li><a href="#tarifs"><strong>Tarifs et saisons</strong><span>Journée, week-end, semaine</span></a></li>
+        </ul>
+      </nav>
+    </div>
+  </div>
 </body>
 </html>

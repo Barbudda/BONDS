@@ -4,7 +4,8 @@
 
 Bloc pratique d'un lieu : horaires de la semaine avec le jour courant mis en avant, statut calculé
 (« Ouvert, ferme à 14 h », « Fermé, ouvre demain à 12 h »), adresse, lien d'itinéraire, et un plan
-dessiné en SVG aux couleurs du thème. Aucune carte embarquée, aucun cookie tiers.
+dessiné en SVG aux couleurs du thème, avec en option une photo de la façade. Aucune carte
+embarquée, aucun cookie tiers.
 
 ## Quand s'en servir / quand l'éviter
 
@@ -48,6 +49,18 @@ dessiné en SVG aux couleurs du thème. Aucune carte embarquée, aucun cookie ti
     </a>
   </div>
 
+  <!-- photo de la façade, facultative -->
+  <figure class="bq-horaires__facade">
+    <div class="bq-horaires__cadre">
+      <img src="facade-960.jpg"
+           srcset="facade-640.jpg 640w, facade-960.jpg 960w, facade-1440.jpg 1440w"
+           sizes="(min-width: 860px) 50vw, 100vw"
+           width="1440" height="960" alt="La façade de l'auberge, volets rouges, vue depuis le chemin"
+           data-bq-point="50% 55%" loading="lazy" decoding="async">
+    </div>
+    <figcaption>L'entrée, côté chemin. Photo : Prénom Nom</figcaption>
+  </figure>
+
   <figure class="bq-horaires__plan">
     <svg class="bq-horaires__carte" viewBox="0 0 480 360" role="img" aria-label="Plan schématique : dire en une phrase comment on arrive">
       <!-- voir « Dessiner le plan » -->
@@ -69,6 +82,20 @@ six formes. Classes prêtes, toutes colorées par le thème : `bq-horaires__cart
 décalquer une capture de carte dans un éditeur vectoriel, ne garder que deux ou trois rues, le
 repère et un point de départ connu (place, gare, parking). La démo sert de modèle.
 
+### Avec vos photos
+
+- **À quoi sert la façade.** À reconnaître le lieu en arrivant : la porte, l'enseigne, vue de
+  l'endroit d'où l'on vient. L'`alt` dit ce qui la distingue (« volets rouges, à gauche de la
+  pharmacie »). Une photo d'ambiance de l'intérieur n'a pas sa place ici.
+- **Format.** Cadre en `3 / 2` (`--bq-horaires-facade-ratio`). Sur grand écran la façade est
+  au-dessus du plan, dans la colonne de droite ; en mobile, entre les informations et le plan.
+  Une photo verticale est recadrée en bande : viser la porte avec `data-bq-point`, ou passer le
+  cadre en `4 / 5`.
+- **Photo claire ou sombre.** Aucun texte sur la photo ; légende et crédit sont dessous.
+- **Photo absente.** La teinte `--bq-horaires-teinte` reste dans le cadre, sans icône cassée.
+- Le plan reste un SVG dessiné (ce n'est pas une photo) ; façade et plan sont indépendants, on
+  peut n'en garder qu'un.
+
 ## Réglages
 
 | Réglage | Défaut | Effet |
@@ -78,6 +105,9 @@ repère et un point de départ connu (place, gare, parking). La démo sert de mo
 | `data-bq-horaires-plages` | vide = fermé | plages d'ouverture du jour |
 | `data-bq-horaires-aujourdhui` | `aujourd'hui` | texte de l'étiquette du jour courant |
 | `--bq-horaires-ratio` | `4 / 3` | format du plan |
+| `--bq-horaires-facade-ratio` | `3 / 2` | format réservé de la photo de façade |
+| `data-bq-point` (sur l'image) ou `--bq-horaires-point` | `50% 50%` | point d'intérêt de la façade |
+| `--bq-horaires-teinte` | `var(--c-surface-2)` | couleur du cadre avant l'arrivée de la photo, et si elle manque |
 | `--bq-horaires-rayon` | `var(--r-s)` | rayon du plan |
 | `--bq-horaires-espace` | `var(--e-7)` = 64 px | marge intérieure haute et basse |
 | `BQ.horaires.init(el, { fuseau, maintenant })` | | `maintenant` : fonction qui renvoie `{ jour, minutes }`, pour tester un instant précis |
@@ -90,6 +120,7 @@ statut faux.
 
 - `bq-horaires--plan-gauche` : plan à gauche sur grand écran.
 - Sans plan : retirer le `<figure>`, le bloc d'informations prend la première colonne.
+- Avec la façade seule, ou la façade et le plan : ajouter `figure.bq-horaires__facade`.
 - Sans statut : retirer le paragraphe `__statut`, le jour courant reste mis en avant.
 
 ## Accessibilité et mouvement réduit
@@ -100,7 +131,8 @@ Le statut s'écrit en toutes lettres ; son voyant (plein si ouvert, creux si fer
 Le plan est une image (`role="img"`) dont le `aria-label` dit comment on arrive : c'est lui qui
 porte l'information, pas le dessin. Le lien d'itinéraire ouvre un service de cartographie dans
 l'onglet courant. Sans JS : les horaires complets restent lisibles, sans statut ni jour courant.
-Aucune animation hors la transition du lien, coupée avec `prefers-reduced-motion: reduce`.
+Animations : la transition du lien et le fondu d'arrivée de la façade, coupés avec
+`prefers-reduced-motion: reduce`.
 
 ## Performance
 

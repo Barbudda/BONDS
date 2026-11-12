@@ -1,10 +1,41 @@
 /* Parallaxe légère : data-bq-parallaxe="0.2" retient 20 % du défilement (l'élément paraît plus
    loin), une valeur négative le fait devancer la page (il paraît plus près).
    Si le navigateur gère animation-timeline : view(), le CSS fait tout et aucune boucle ne tourne.
+   Photos : dans .bq-parallaxe__cadre, le débord de l'image est calculé en CSS à partir de la
+   vitesse (jamais de bord visible). Le script pose data-bq-point en object-position, garde la
+   teinte du cadre jusqu'au chargement et cache une image qui échoue.
    API : BQ.parallaxe.init(racine?, { natif }) -> { destroy } */
 (function () {
   var BQ = (window.BQ = window.BQ || {});
   var NATIF = !!(window.CSS && CSS.supports && CSS.supports("animation-timeline: view()"));
+
+  /* Contrat photo sur un élément <img> ou <video> animé. Renvoie de quoi se débrancher. */
+  function photo(el, fondu, surCharge) {
+    var tag = el.tagName;
+    if (tag !== "IMG" && tag !== "VIDEO") return null;
+    var cadre = el.closest ? el.closest(".bq-parallaxe__cadre") : null;
+    var point = el.getAttribute("data-bq-point") || (cadre && cadre.getAttribute("data-bq-point"));
+    if (point) el.style.objectPosition = point;
+    if (tag !== "IMG") return null;
+    function ok() {
+      el.classList.remove("bq-parallaxe--attente", "bq-parallaxe--echec");
+      if (surCharge) surCharge();
+    }
+    function ko() {
+      el.classList.remove("bq-parallaxe--attente");
+      el.classList.add("bq-parallaxe--echec");
+    }
+    el.addEventListener("load", ok);
+    el.addEventListener("error", ko);
+    if (!el.complete) { if (fondu && cadre) el.classList.add("bq-parallaxe--attente"); }
+    else if (!el.naturalWidth && el.getAttribute("src")) ko();
+    return function () {
+      el.removeEventListener("load", ok);
+      el.removeEventListener("error", ko);
+      el.classList.remove("bq-parallaxe--attente", "bq-parallaxe--echec");
+      if (point) el.style.objectPosition = "";
+    };
+  }
 
   function init(racine, options) {
     racine = racine || document;
@@ -13,16 +44,36 @@
     var elements = Array.prototype.slice.call(racine.querySelectorAll("[data-bq-parallaxe]"));
     if (racine.matches && racine.matches("[data-bq-parallaxe]")) elements.unshift(racine);
     if (!elements.length) return vide;
-    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return vide;
+
+    var reduit = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    var planifier = function () {};
+    var photos = [];
+    elements.forEach(function (el) {
+      // L'élément animé est la photo elle-même, ou un bloc libre (figure) qui en contient.
+      var cibles = el.tagName === "IMG" || el.tagName === "VIDEO" ? [el] : Array.prototype.slice.call(el.querySelectorAll("img"));
+      cibles.forEach(function (c) {
+        var retirer = photo(c, !reduit, function () { planifier(); });
+        if (retirer) photos.push(retirer);
+      });
+    });
+    function liberer() { photos.forEach(function (retirer) { retirer(); }); }
+    if (reduit) return { destroy: liberer };
 
     var items = elements.map(function (el) {
       var v = parseFloat(el.getAttribute("data-bq-parallaxe"));
       var pose = !isNaN(v);
+      if (!pose && isNaN(parseFloat(getComputedStyle(el).getPropertyValue("--bq-parallaxe-vitesse")))) {
+        // Attribut vide et aucune vitesse en CSS : on écrit le défaut.
+        v = 0.2;
+        pose = true;
+      }
+      // La vitesse doit exister en CSS : le débord de la photo dans son cadre en est déduit.
       if (pose) el.style.setProperty("--bq-parallaxe-vitesse", v);
       return { el: el, v: pose ? v : 0.2, pose: pose, force: 1, haut: 0, h: 0, y: 0, visible: false };
     });
 
     function nettoyer() {
+      liberer();
       items.forEach(function (it) {
         it.el.classList.remove("bq-parallaxe");
         it.el.style.translate = "";
@@ -75,9 +126,10 @@
       });
       dessiner();
     }
-    function planifier() {
+    // Rappelée au chargement de chaque photo (une image libre change de hauteur) et sur bq:photos.
+    planifier = function () {
       if (!attente) attente = requestAnimationFrame(mesurer);
-    }
+    };
 
     function boucle() {
       raf = 0;
@@ -104,6 +156,7 @@
     if (ro) ro.observe(document.body);
     window.addEventListener("resize", planifier);
     window.addEventListener("load", planifier);
+    document.addEventListener("bq:photos", planifier);
     document.addEventListener("visibilitychange", lancer);
     mesurer();
 
@@ -116,6 +169,7 @@
         if (ro) ro.disconnect();
         window.removeEventListener("resize", planifier);
         window.removeEventListener("load", planifier);
+        document.removeEventListener("bq:photos", planifier);
         document.removeEventListener("visibilitychange", lancer);
         nettoyer();
       }

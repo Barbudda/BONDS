@@ -3,7 +3,7 @@
   "titre": "Liste à aperçu flottant",
   "categorie": "motion",
   "resume": "Liste de projets ou de prestations dont l'aperçu suit le curseur avec inertie et se pose à côté de la ligne au clavier.",
-  "tags": ["survol", "curseur", "liste", "portfolio", "inertie"],
+  "tags": ["survol", "curseur", "liste", "photo","portfolio", "inertie"],
   "fichiers": ["liste-apercu.css", "liste-apercu.js"],
   "dependances": [],
   "api": "BQ.apercu",
@@ -17,10 +17,12 @@
     { "nom": "--bq-apercu-vignette", "defaut": "72px", "effet": "largeur de la vignette en ligne (tactile, sans JS)" },
     { "nom": "--bq-apercu-marge", "defaut": "var(--e-5)", "effet": "marge verticale d'une ligne" },
     { "nom": "--bq-apercu-retrait", "defaut": "0.45", "effet": "opacité des lignes non survolées" },
-    { "nom": "--bq-apercu-z", "defaut": "40", "effet": "niveau d'empilement de l'aperçu" }
+    { "nom": "--bq-apercu-z", "defaut": "40", "effet": "niveau d'empilement de l'aperçu" },
+    { "nom": "data-bq-point", "defaut": "50% 50%", "effet": "point d'intérêt d'une photo, en vignette et en aperçu" },
+    { "nom": "--bq-photo-teinte", "defaut": "var(--c-surface-2)", "effet": "fond pendant le chargement ou après un échec" }
   ],
   "reduced_motion": "L'aperçu ne suit plus le curseur : il se pose à côté de la ligne survolée ou focalisée, sans transition.",
-  "poids": "2,8 ko CSS + 7,6 ko JS",
+  "poids": "4,1 ko CSS + 12,0 ko JS",
   "compatibilite": "Navigateurs evergreen avec Pointer Events ; vignettes en ligne au tactile et sans JS.",
   "source": "original",
   "licence": "usage libre dans les projets d'Hugo",

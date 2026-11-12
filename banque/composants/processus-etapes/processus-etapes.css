@@ -1,5 +1,6 @@
 /* Étapes d'un processus en frise : verticale en mobile, horizontale au-dessus de 860 px.
-   Numéro produit par un compteur CSS, trait de liaison entre les pastilles. CSS seul. */
+   Numéro produit par un compteur CSS, trait de liaison entre les pastilles. Photo facultative
+   par étape ; le script est facultatif lui aussi (aide photo). */
 .bq-etapes {
   --_texte: var(--c-texte, #1f1b16);
   --_doux: var(--c-texte-doux, #5c5348);
@@ -48,6 +49,35 @@
   font: 500 var(--t-s, 0.875rem) / 1.3 var(--f-texte, system-ui, sans-serif);
 }
 
+/* Photo facultative d'une étape, au-dessus de son titre. Toutes les photos prennent le même
+   format, quelle que soit leur orientation d'origine. */
+.bq-etapes__photo {
+  position: relative; overflow: hidden;
+  margin: 0 0 var(--e-4, 16px);
+  max-width: var(--bq-etapes-photo-max, 26rem);
+  aspect-ratio: var(--bq-etapes-ratio, 4 / 3);
+  background: var(--bq-etapes-teinte, var(--c-surface-2, #e2dac9));
+  border-radius: var(--bq-etapes-rayon, var(--r-s, 3px));
+}
+.bq-etapes__photo > picture { display: contents; }
+.bq-etapes__photo img,
+.bq-etapes__photo video {
+  display: block; width: 100%; height: 100%;
+  object-fit: cover;
+  object-position: var(--bq-etapes-point, 50% 50%);
+  transition: opacity var(--bq-etapes-fondu, var(--d-lent, 520ms)) var(--ease-sortie, cubic-bezier(0.16, 1, 0.3, 1));
+}
+.bq-etapes__photo[data-bq-etat="attente"] img { opacity: 0; }
+.bq-etapes__photo[data-bq-etat="echec"] img,
+.bq-etapes__photo[data-bq-etat="echec"] video { visibility: hidden; }
+.bq-etapes__credit {
+  position: absolute; z-index: 1; right: var(--e-2, 8px); bottom: var(--e-2, 8px);
+  max-width: calc(100% - 16px); padding: 3px 7px;
+  font: 400 11px / 1.4 var(--f-texte, system-ui, sans-serif);
+  color: #f6f2ea; background: rgb(20 18 15 / 0.55);
+  border-radius: var(--r-s, 3px);
+}
+
 /* Étape en cours ou mise en avant : pastille pleine. */
 .bq-etapes__etape--active::before {
   color: var(--c-accent-texte, #fbf7f0); background: var(--c-accent, #b5532c); border-color: var(--c-accent, #b5532c);
@@ -68,3 +98,7 @@
 
 /* Variante : trait en pointillés (étapes dont le délai varie). */
 .bq-etapes--pointilles { --bq-etapes-style: dashed; }
+
+@media (prefers-reduced-motion: reduce) {
+  .bq-etapes__photo img { transition: none; }
+}

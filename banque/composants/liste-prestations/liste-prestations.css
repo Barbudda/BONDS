@@ -1,5 +1,6 @@
 /* Liste de prestations éditoriale : une ligne par prestation, numérotée, séparée par des
-   filets. Pas de cartes. Le numéro vient d'un compteur CSS. CSS seul. */
+   filets. Pas de cartes. Le numéro vient d'un compteur CSS. Photo facultative par ligne ; le
+   script est facultatif lui aussi (aide photo). */
 .bq-prestations {
   --_texte: var(--c-texte, #1f1b16);
   --_doux: var(--c-texte-doux, #5c5348);
@@ -60,6 +61,45 @@
   .bq-prestations__prix { text-align: right; }
 }
 
+/* Photo facultative d'une ligne : vignette au format réservé, au-dessus du nom en mobile, dans
+   sa propre colonne sur grand écran. */
+.bq-prestations__photo {
+  grid-column: 2;
+  position: relative; overflow: hidden;
+  width: var(--bq-prestations-photo, 11rem); max-width: 100%;
+  margin: 0 0 var(--e-2, 8px);
+  aspect-ratio: var(--bq-prestations-ratio, 4 / 3);
+  background: var(--bq-prestations-teinte, var(--c-surface-2, #e2dac9));
+  border-radius: var(--bq-prestations-rayon, var(--r-s, 3px));
+}
+.bq-prestations__photo > picture { display: contents; }
+.bq-prestations__photo img,
+.bq-prestations__photo video {
+  display: block; width: 100%; height: 100%;
+  object-fit: cover;
+  object-position: var(--bq-prestations-point, 50% 50%);
+  transition: opacity var(--bq-prestations-fondu, var(--d-lent, 520ms)) var(--ease-sortie, cubic-bezier(0.16, 1, 0.3, 1));
+}
+.bq-prestations__photo[data-bq-etat="attente"] img { opacity: 0; }
+.bq-prestations__photo[data-bq-etat="echec"] img,
+.bq-prestations__photo[data-bq-etat="echec"] video { visibility: hidden; }
+.bq-prestations__item:has(> .bq-prestations__photo) > .bq-prestations__corps { grid-column: 2; }
+.bq-prestations--sans-numero .bq-prestations__photo,
+.bq-prestations--sans-numero .bq-prestations__item:has(> .bq-prestations__photo) > .bq-prestations__corps { grid-column: 1; }
+@media (min-width: 860px) {
+  .bq-prestations__item:has(> .bq-prestations__photo) {
+    grid-template-columns: var(--bq-prestations-num, 3.5rem) var(--bq-prestations-photo, 11rem) minmax(0, 1fr) auto;
+  }
+  .bq-prestations__photo { margin: 0; }
+  .bq-prestations__item:has(> .bq-prestations__photo) > .bq-prestations__corps { grid-column: 3; }
+  .bq-prestations__item:has(> .bq-prestations__photo) > .bq-prestations__meta { grid-column: 4; }
+  .bq-prestations--sans-numero .bq-prestations__item:has(> .bq-prestations__photo) {
+    grid-template-columns: var(--bq-prestations-photo, 11rem) minmax(0, 1fr) auto;
+  }
+  .bq-prestations--sans-numero .bq-prestations__item:has(> .bq-prestations__photo) > .bq-prestations__corps { grid-column: 2; }
+  .bq-prestations--sans-numero .bq-prestations__item:has(> .bq-prestations__photo) > .bq-prestations__meta { grid-column: 3; }
+}
+
 /* Variante : lignes serrées, pour une grille tarifaire longue. */
 .bq-prestations--dense { --bq-prestations-espace: var(--e-4, 16px); --bq-prestations-taille: var(--t-xl, 1.6rem); }
 /* Variante : sans numéros. */
@@ -72,5 +112,5 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .bq-prestations__nom a { transition: none; }
+  .bq-prestations__nom a, .bq-prestations__photo img { transition: none; }
 }

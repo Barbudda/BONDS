@@ -47,6 +47,36 @@
   </div>
 
   <div class="bloc">
+    <p class="demo-note">.bq-marquee--photos : hauteur fixe, largeurs variables selon chaque photo. Une seule piste dans le HTML, la copie créée par le script est aria-hidden et sans texte alternatif.</p>
+    <div class="bq-marquee bq-marquee--photos" data-bq-marquee data-bq-marquee-vitesse="50" aria-label="La maison en images">
+      <ul class="bq-marquee__piste">
+        <li class="bq-marquee__photo"><img data-demo-photo="paysage" src="../../socle/photos/paysage.svg" width="1800" height="1200" alt="La salle, côté baie vitrée" loading="lazy" decoding="async"></li>
+        <li class="bq-marquee__photo"><img data-demo-photo="portrait" src="../../socle/photos/portrait.svg" width="1200" height="1600" alt="Le chef au passe" loading="lazy" decoding="async"></li>
+        <li class="bq-marquee__photo"><img data-demo-photo="carre" src="../../socle/photos/carre.svg" width="1400" height="1400" alt="Assiette de bar de ligne" loading="lazy" decoding="async"></li>
+        <li class="bq-marquee__photo"><img data-demo-photo="paysage" src="../../socle/photos/paysage.svg" width="1800" height="1200" alt="La terrasse en fin de journée" loading="lazy" decoding="async"></li>
+        <li class="bq-marquee__photo"><img data-demo-photo="detail" src="../../socle/photos/detail.svg" width="1200" height="1500" alt="Fraises gariguettes en cagette" loading="lazy" decoding="async"></li>
+        <li class="bq-marquee__photo"><img data-demo-photo="carre" src="../../socle/photos/carre.svg" width="1400" height="1400" alt="Le pain du matin" loading="lazy" decoding="async"></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="bloc">
+    <p class="demo-note">.bq-marquee__photo--cadre : toutes les photos recadrées au même ratio (--bq-marquee-ratio: 4 / 5), sens droite, bords fondus.</p>
+    <div class="bq-marquee bq-marquee--photos" data-bq-marquee data-bq-marquee-sens="droite" data-bq-marquee-vitesse="35" style="--bq-marquee-hauteur: clamp(120px, 16vw, 200px); --bq-marquee-fondu: 60px">
+      <ul class="bq-marquee__piste">
+        <li class="bq-marquee__photo bq-marquee__photo--cadre"><img data-demo-photo="detail" src="../../socle/photos/detail.svg" width="1200" height="1500" alt="Asperges des Landes" loading="lazy" decoding="async"></li>
+        <li class="bq-marquee__photo bq-marquee__photo--cadre"><img data-demo-photo="paysage" data-bq-point="70% 50%" src="../../socle/photos/paysage.svg" width="1800" height="1200" alt="Le marché du mardi" loading="lazy" decoding="async"></li>
+        <li class="bq-marquee__photo bq-marquee__photo--cadre"><img data-demo-photo="portrait" src="../../socle/photos/portrait.svg" width="1200" height="1600" alt="Carafe et verres sur la table six" loading="lazy" decoding="async"></li>
+        <li class="bq-marquee__photo bq-marquee__photo--cadre"><img data-demo-photo="carre" src="../../socle/photos/carre.svg" width="1400" height="1400" alt="Agneau de lait, jus court" loading="lazy" decoding="async"></li>
+        <li class="bq-marquee__photo bq-marquee__photo--cadre"><img data-demo-photo="detail" src="../../socle/photos/detail.svg" width="1200" height="1500" alt="Le fromage du producteur" loading="lazy" decoding="async"></li>
+        <li class="bq-marquee__photo bq-marquee__photo--cadre"><img data-demo-photo="paysage" data-bq-point="30% 50%" src="../../socle/photos/paysage.svg" width="1800" height="1200" alt="La cuisine avant le service" loading="lazy" decoding="async"></li>
+        <li class="bq-marquee__photo bq-marquee__photo--cadre"><img data-demo-photo="portrait" src="../../socle/photos/portrait.svg" width="1200" height="1600" alt="Le tableau des plats du jour" loading="lazy" decoding="async"></li>
+        <li class="bq-marquee__photo bq-marquee__photo--cadre"><img data-demo-photo="carre" src="../../socle/photos/carre.svg" width="1400" height="1400" alt="Tarte aux fraises" loading="lazy" decoding="async"></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="bloc">
     <p class="demo-note">Une seule piste dans le HTML (le script la duplique), sens droite, liens focalisables (Tab met en pause), bouton de pause.</p>
     <div class="bq-marquee bande" id="bandeau-infos" data-bq-marquee data-bq-marquee-sens="droite" data-bq-marquee-vitesse="45">
       <ul class="bq-marquee__piste">

@@ -20,13 +20,37 @@ l'écran, ou lié à la progression du scroll.
 <link rel="stylesheet" href="image-devoilee.css">
 <script src="image-devoilee.js" defer></script>
 
-<div data-bq-devoile style="aspect-ratio: 4 / 5">
-  <img class="bq-devoile__image" src="…" alt="…" width="800" height="1000">
-</div>
+<figure>
+  <div data-bq-devoile data-bq-point="50% 62%" style="--bq-devoile-ratio: 4 / 5">
+    <img class="bq-devoile__image"
+         src="salle-960.jpg"
+         srcset="salle-640.jpg 640w, salle-960.jpg 960w, salle-1600.jpg 1600w"
+         sizes="(min-width: 900px) 45vw, 100vw"
+         width="1600" height="2000" alt="La salle, tables dressées devant la baie vitrée"
+         loading="lazy" decoding="async">
+  </div>
+  <figcaption>Photo : Prénom Nom</figcaption>
+</figure>
 ```
 
-Le cadre porte `data-bq-devoile` et fixe la taille (ratio ou hauteur). L'image intérieure porte
-`.bq-devoile__image` et remplit le cadre.
+Le cadre porte `data-bq-devoile` et réserve sa place par `--bq-devoile-ratio` (ou une hauteur).
+Le média intérieur porte `.bq-devoile__image` et remplit le cadre en `object-fit: cover` : une
+`<img>`, une `<video muted loop playsinline preload="metadata" poster="…">`, ou un `<picture>`
+(la classe va alors sur le `<picture>`, le cadrage s'applique à l'image dedans).
+
+### Avec vos photos
+
+- **Cadrage** : `data-bq-point="50% 62%"` sur le cadre ou l'image garde le sujet dans le cadre
+  quand le ratio recadre la photo (repli : centre). Le dézoom de départ rogne environ 8 % de chaque
+  bord : ne pas coller le sujet au bord, ou baisser `--bq-devoile-zoom`.
+- **Chargement** : en mode `entree`, le masque attend que la photo soit décodée (`decode()`), même
+  si le cadre est déjà à l'écran. Si elle n'arrive pas en 6 s, ou si elle échoue, le masque s'ouvre
+  sur la teinte d'attente (`--bq-photo-teinte`), jamais sur une icône cassée. En mode `lie`, le
+  masque suit le scroll et la photo fond sur la teinte dès qu'elle est prête.
+- **Poids conseillé** : la plus grande variante à 1600 px de large (150 à 250 ko en AVIF ou WebP),
+  et `sizes` à la largeur réelle du cadre. Garder `loading="lazy"` : le navigateur charge la photo
+  bien avant qu'elle n'atteigne l'écran.
+- **Combien** : deux ou trois par page. Au-delà, l'effet se répète et se remarque.
 
 ## Réglages
 
@@ -40,7 +64,12 @@ Le cadre porte `data-bq-devoile` et fixe la taille (ratio ou hauteur). L'image i
 | `--bq-devoile-zoom` | `0.16` | agrandissement de départ de l'image (`0` = pas de dézoom) |
 | `--bq-devoile-rayon` | `72%` | iris : rayon final (à augmenter si l'origine est excentrée) |
 | `--bq-devoile-origine` | `50% 50%` | iris : centre de l'ouverture |
+| `--bq-devoile-ratio` | `auto` | ratio réservé du cadre (`4 / 5`, `16 / 9`, `1`) |
+| `data-bq-point` (cadre ou image) | `50% 50%` | point d'intérêt de la photo, gardé dans le cadre |
+| `--bq-photo-teinte` | `var(--c-surface-2)` | couleur du cadre pendant le chargement et en cas d'échec |
+| `--bq-devoile-fondu` | `var(--d-moyen)` = 280 ms | mode lie : fondu de la photo arrivée après l'ouverture |
 | `BQ.devoile.init(el, { seuil, marge })` | `0.25`, `0px 0px -8% 0px` | mode entree : part visible et marge qui déclenchent |
+| `BQ.devoile.init(el, { attente })` | `6000` | mode entree : délai maximal (ms) avant d'ouvrir sur la teinte si la photo n'arrive pas ; `0` = attendre sans limite |
 
 ## Variantes
 
@@ -62,7 +91,8 @@ N'anime que `clip-path` et `transform`. En mode `entree` : une transition CSS d�
 IntersectionObserver qui se débranche, aucune boucle. En mode `lie` : position mesurée au
 chargement et à chaque changement de taille, boucle `requestAnimationFrame` uniquement quand le
 cadre est à l'écran, une seule variable CSS écrite et seulement si elle change. Toujours donner
-`width` et `height` à l'image pour éviter un saut de mise en page.
+`width` et `height` à l'image et un ratio au cadre : aucun saut de mise en page. Les positions du
+mode `lie` sont remesurées au chargement de la page et quand les photos changent (`bq:photos`).
 
 ## Avec React / Next.js
 
@@ -77,8 +107,8 @@ export function ImageDevoilee({ src, alt, effet = "rideau" }) {
     return () => r.destroy();
   }, []);
   return (
-    <div ref={ref} data-bq-devoile={effet} style={{ aspectRatio: "4 / 5" }}>
-      <img className="bq-devoile__image" src={src} alt={alt} />
+    <div ref={ref} data-bq-devoile={effet} style={{ "--bq-devoile-ratio": "4 / 5" }}>
+      <img className="bq-devoile__image" src={src} alt={alt} width={1600} height={2000} loading="lazy" decoding="async" />
     </div>
   );
 }

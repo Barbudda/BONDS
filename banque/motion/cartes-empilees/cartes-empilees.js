@@ -1,9 +1,37 @@
 /* Cartes empilées : l'empilement vient du CSS (position: sticky). Ce script réduit légèrement
    chaque carte à mesure que les suivantes viennent la recouvrir, et désactive l'empilement si
    une carte ne tient pas dans l'écran.
+   Photos : dans chaque cadre .bq-empile__photo, data-bq-point devient object-position, la teinte
+   tient la place jusqu'au chargement, une image qui échoue est cachée. La pile est remesurée au
+   chargement de chaque photo et sur bq:photos.
    API : BQ.empile.init(racine?, { reduction }) -> { destroy } */
 (function () {
   var BQ = (window.BQ = window.BQ || {});
+
+  /* Contrat photo d'un cadre. Renvoie de quoi se débrancher. */
+  function photo(cadre, fondu, surCharge) {
+    var img = cadre.querySelector("img");
+    var point = (img && img.getAttribute("data-bq-point")) || cadre.getAttribute("data-bq-point");
+    if (point) cadre.style.setProperty("--bq-empile-point", point);
+    if (!img) return function () {};
+    function ok() {
+      cadre.classList.remove("bq-empile__photo--attente", "bq-empile__photo--echec");
+      surCharge();
+    }
+    function ko() {
+      cadre.classList.remove("bq-empile__photo--attente");
+      cadre.classList.add("bq-empile__photo--echec");
+    }
+    img.addEventListener("load", ok);
+    img.addEventListener("error", ko);
+    if (!img.complete) { if (fondu) cadre.classList.add("bq-empile__photo--attente"); }
+    else if (!img.naturalWidth && img.getAttribute("src")) ko();
+    return function () {
+      img.removeEventListener("load", ok);
+      img.removeEventListener("error", ko);
+      cadre.classList.remove("bq-empile__photo--attente", "bq-empile__photo--echec");
+    };
+  }
 
   function init(racine, options) {
     racine = racine || document;
@@ -11,8 +39,24 @@
     var vide = { destroy: function () {} };
     var piles = Array.prototype.slice.call(racine.querySelectorAll("[data-bq-empile]"));
     if (racine.matches && racine.matches("[data-bq-empile]")) piles.unshift(racine);
-    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return vide;
-    if (!("IntersectionObserver" in window)) return vide;
+    if (!piles.length) return vide;
+
+    var reduit = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    var planifier = function () {};
+    var photos = [];
+    piles.forEach(function (el) {
+      Array.prototype.forEach.call(el.querySelectorAll(".bq-empile__photo"), function (cadre) {
+        if (cadre.hasAttribute("data-bq-empile-suivi")) return;
+        cadre.setAttribute("data-bq-empile-suivi", "");
+        var retirer = photo(cadre, !reduit, function () { planifier(); });
+        photos.push(function () { retirer(); cadre.removeAttribute("data-bq-empile-suivi"); });
+      });
+    });
+    function libererPhotos() { photos.forEach(function (f) { f(); }); photos = []; }
+    var statique = { destroy: libererPhotos };
+
+    if (reduit) return statique;
+    if (!("IntersectionObserver" in window)) return statique;
 
     var items = [];
     piles.forEach(function (el) {
@@ -28,7 +72,7 @@
         seuils: [], echelles: [], plat: false, visible: false
       });
     });
-    if (!items.length) return vide;
+    if (!items.length) return statique;
 
     var raf = 0;
     var attente = 0;
@@ -83,9 +127,9 @@
       });
       dessiner();
     }
-    function planifier() {
+    planifier = function () {
       if (!attente) attente = requestAnimationFrame(mesurer);
-    }
+    };
 
     function boucle() {
       raf = 0;
@@ -112,6 +156,7 @@
     if (ro) ro.observe(document.body);
     window.addEventListener("resize", planifier);
     window.addEventListener("load", planifier);
+    document.addEventListener("bq:photos", planifier);
     document.addEventListener("visibilitychange", lancer);
     mesurer();
 
@@ -124,7 +169,9 @@
         if (ro) ro.disconnect();
         window.removeEventListener("resize", planifier);
         window.removeEventListener("load", planifier);
+        document.removeEventListener("bq:photos", planifier);
         document.removeEventListener("visibilitychange", lancer);
+        libererPhotos();
         items.forEach(function (it) {
           it.el.classList.remove("bq-empile--plat", "bq-empile--mesure");
           it.cartes.forEach(function (c) {

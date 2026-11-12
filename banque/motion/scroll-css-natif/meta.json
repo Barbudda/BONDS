@@ -3,7 +3,7 @@
   "titre": "Scroll CSS natif",
   "categorie": "motion",
   "resume": "Quatre effets liés au scroll en CSS pur : barre de lecture, image qui se déplie, titre qui se resserre, fondu de section. Zéro JS, repli statique.",
-  "tags": ["scroll", "scroll-driven", "css", "sans-js", "barre de lecture", "clip-path"],
+  "tags": ["scroll", "scroll-driven", "css", "sans-js", "barre de lecture", "clip-path", "photo"],
   "fichiers": ["scroll-css-natif.css"],
   "dependances": [],
   "reglages": [
@@ -13,6 +13,9 @@
     { "nom": "--bq-scroll-natif-deplie-haut", "defaut": "12%", "effet": "rognage vertical de départ de l'image" },
     { "nom": "--bq-scroll-natif-deplie-cote", "defaut": "20%", "effet": "rognage latéral de départ" },
     { "nom": "--bq-scroll-natif-deplie-rayon", "defaut": "var(--r-l)", "effet": "arrondi du masque" },
+    { "nom": "--bq-scroll-natif-ratio", "defaut": "auto", "effet": "ratio imposé à la photo qui se déplie" },
+    { "nom": "--bq-scroll-natif-point", "defaut": "50% 50%", "effet": "point d'intérêt de la photo (data-bq-point lu là où attr() typé existe)" },
+    { "nom": "--bq-photo-teinte", "defaut": "var(--c-surface-2)", "effet": "fond de la photo pendant le chargement et en cas d'échec" },
     { "nom": "--bq-scroll-natif-deplie-debut / -fin", "defaut": "entry 10% / cover 45%", "effet": "portion du passage où l'image se déplie" },
     { "nom": "--bq-scroll-natif-resserre-echelle", "defaut": "1.12", "effet": "taille de départ du titre" },
     { "nom": "--bq-scroll-natif-resserre-opacite", "defaut": "0.3", "effet": "opacité de départ du titre" },
@@ -21,7 +24,7 @@
     { "nom": "--bq-scroll-natif-fondu-distance", "defaut": "40px", "effet": "glissement vertical du fondu" }
   ],
   "reduced_motion": "Aucune animation : pas de barre de lecture, image, titre et sections à l'état final.",
-  "poids": "3,9 ko CSS",
+  "poids": "5,5 ko CSS",
   "compatibilite": "Chrome et Edge 115+, Safari 26+. Ailleurs (Firefox par défaut) : repli statique, contenu complet.",
   "source": "original",
   "licence": "usage libre dans les projets d'Hugo",

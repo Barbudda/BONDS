@@ -1,5 +1,5 @@
 /* Hero éditorial : titre très grand à gauche, un seul bouton, image qui déborde à droite et
-   vers le bas. CSS seul. Grille : marge | 12 colonnes | marge ; l'image mord sur la marge. */
+   vers le bas. Le script est facultatif (aide photo). Grille : marge | 12 colonnes | marge ; l'image mord sur la marge. */
 .bq-hero-edito {
   --_fond: var(--c-fond, #f3efe6);
   --_texte: var(--c-texte, #1f1b16);
@@ -61,11 +61,28 @@
 }
 .bq-hero-edito__image {
   display: block; width: 100%; height: auto;
-  aspect-ratio: var(--bq-hero-edito-ratio-mobile, 4 / 3);
+  aspect-ratio: var(--bq-hero-edito-ratio, var(--bq-hero-edito-ratio-mobile, 4 / 3));
   object-fit: cover;
-  background: var(--c-surface-2, #e2dac9);
+  object-position: var(--bq-hero-edito-point, 50% 50%);
+  background: var(--bq-hero-edito-teinte, var(--c-surface-2, #e2dac9));
   border-radius: var(--bq-hero-edito-rayon, 0);
 }
+/* Cadre photo (conseillé) : il réserve le format et porte la teinte d'attente, l'image le
+   remplit. Avec le script, l'image entre en fondu et disparaît proprement si le fichier manque. */
+.bq-hero-edito__cadre {
+  position: relative; display: block; overflow: hidden;
+  aspect-ratio: var(--bq-hero-edito-ratio, var(--bq-hero-edito-ratio-mobile, 4 / 3));
+  background: var(--bq-hero-edito-teinte, var(--c-surface-2, #e2dac9));
+  border-radius: var(--bq-hero-edito-rayon, 0);
+}
+.bq-hero-edito__cadre > picture { display: contents; }
+.bq-hero-edito__cadre .bq-hero-edito__image {
+  position: absolute; inset: 0; width: 100%; height: 100%; min-height: 0;
+  aspect-ratio: auto; background: none; border-radius: 0;
+  transition: opacity var(--bq-hero-edito-fondu, var(--d-lent, 520ms)) var(--ease-sortie, cubic-bezier(0.16, 1, 0.3, 1));
+}
+.bq-hero-edito__cadre[data-bq-etat="attente"] .bq-hero-edito__image { opacity: 0; }
+.bq-hero-edito__cadre[data-bq-etat="echec"] .bq-hero-edito__image { visibility: hidden; }
 .bq-hero-edito__legende {
   padding-right: var(--_marge);
   font: 400 var(--t-xs, 0.75rem) / 1.4 var(--f-texte, system-ui, sans-serif);
@@ -86,10 +103,12 @@
     grid-row: 1 / span 3;
     margin-top: 0;
   }
-  .bq-hero-edito__image {
+  .bq-hero-edito__image,
+  .bq-hero-edito__cadre {
     flex: 1; aspect-ratio: auto; height: 100%;
     min-height: var(--bq-hero-edito-hauteur, min(78svh, 720px));
   }
+  .bq-hero-edito__cadre { height: auto; }
   .bq-hero-edito__legende { padding-right: var(--gouttiere, 24px); }
 
   /* Variante : image à gauche, texte à droite. */
@@ -104,5 +123,5 @@
 .bq-hero-edito--sans-debord { --_debord: 0px; }
 
 @media (prefers-reduced-motion: reduce) {
-  .bq-hero-edito__bouton { transition: none; }
+  .bq-hero-edito__bouton, .bq-hero-edito__cadre .bq-hero-edito__image { transition: none; }
 }

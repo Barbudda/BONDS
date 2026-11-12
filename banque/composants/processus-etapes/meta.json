@@ -2,18 +2,20 @@
   "id": "composants/processus-etapes",
   "titre": "Étapes d'un processus",
   "categorie": "composants",
-  "resume": "Étapes en frise numérotée reliée par un trait : verticale en mobile, horizontale sur grand écran.",
+  "resume": "Étapes en frise numérotée reliée par un trait : verticale en mobile, horizontale sur grand écran. Photo facultative par étape.",
   "tags": [
     "processus",
     "étapes",
     "frise",
     "timeline",
-    "css-seul"
+    "photo"
   ],
   "fichiers": [
-    "processus-etapes.css"
+    "processus-etapes.css",
+    "processus-etapes.js"
   ],
   "dependances": [],
+  "api": "BQ.etapes",
   "reglages": [
     {
       "nom": "--bq-etapes-pastille",
@@ -39,11 +41,26 @@
       "nom": "bq-etapes__etape--active",
       "defaut": "",
       "effet": "pastille pleine en accent"
+    },
+    {
+      "nom": "bq-etapes__photo",
+      "defaut": "",
+      "effet": "photo facultative d'une étape"
+    },
+    {
+      "nom": "--bq-etapes-ratio",
+      "defaut": "4 / 3",
+      "effet": "format réservé des photos"
+    },
+    {
+      "nom": "data-bq-point",
+      "defaut": "50% 50%",
+      "effet": "point d'intérêt d'une photo"
     }
   ],
-  "reduced_motion": "Aucune animation : rien à couper.",
-  "poids": "2,9 ko CSS (non minifié)",
-  "compatibilite": "Navigateurs evergreen. Aucun JS.",
+  "reduced_motion": "Pas de fondu d'arrivée des photos ; rien d'autre ne bouge.",
+  "poids": "4,3 ko CSS + 2,4 ko JS (non minifié)",
+  "compatibilite": "Navigateurs evergreen. Script facultatif (aide photo).",
   "source": "original",
   "licence": "usage libre dans les projets d'Hugo",
   "statut": "non-testé",

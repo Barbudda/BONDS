@@ -29,6 +29,41 @@
   to { transform: translate3d(calc(-100% - var(--bq-marquee-ecart, var(--e-6, 40px))), 0, 0); }
 }
 
+/* Variante bandeau de photos : hauteur fixe, largeurs variables (chaque photo garde ses
+   proportions, sa largeur est réservée par ses attributs width et height avant le chargement).
+   <li class="bq-marquee__photo"><img …></li>. La teinte d'attente est sur le cadre. */
+.bq-marquee--photos { --bq-marquee-ecart: var(--e-3, 12px); }
+.bq-marquee__photo {
+  position: relative;
+  flex: none;
+  height: var(--bq-marquee-hauteur, clamp(140px, 22vw, 260px));
+  margin: 0;
+  overflow: hidden;
+  border-radius: var(--bq-marquee-rayon, var(--r-m, 6px));
+  background: var(--bq-photo-teinte, var(--c-surface-2, #e2dac9));
+}
+.bq-marquee__photo > picture { display: block; height: 100%; }
+.bq-marquee__photo > img,
+.bq-marquee__photo > picture > img,
+.bq-marquee__photo > video {
+  display: block;
+  width: auto;
+  height: 100%;
+  max-width: none;
+  object-fit: cover;
+  object-position: var(--bq-marquee-point, 50% 50%);
+}
+/* Cadre au ratio imposé (toutes les photos à la même largeur) : la photo est recadrée en cover
+   sur son point d'intérêt (data-bq-point). */
+.bq-marquee__photo--cadre { aspect-ratio: var(--bq-marquee-ratio, 4 / 5); }
+.bq-marquee__photo--cadre > img,
+.bq-marquee__photo--cadre > picture > img,
+.bq-marquee__photo--cadre > video { width: 100%; }
+.bq-marquee__photo--cadre > picture { width: 100%; }
+/* Échec : la teinte reste à la place réservée, jamais d'icône cassée. */
+.bq-marquee__photo--echec > img,
+.bq-marquee__photo--echec > picture > img { visibility: hidden; }
+
 /* Pause : au focus toujours, au survol sur les appareils qui survolent, et sur demande. */
 .bq-marquee:focus-within .bq-marquee__piste,
 .bq-marquee--pause .bq-marquee__piste { animation-play-state: paused; }
@@ -58,4 +93,5 @@
     white-space: normal;
   }
   .bq-marquee__piste[aria-hidden="true"] { display: none; }
+  .bq-marquee__photo { max-width: 100%; }
 }

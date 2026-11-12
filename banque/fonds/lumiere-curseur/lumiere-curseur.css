@@ -31,3 +31,54 @@
 [data-bq-lumiere="sombre"] {
   --bq-lumiere-texture: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='280' height='280'%3E%3Cfilter id='g' x='0' y='0' width='100%25' height='100%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.7' numOctaves='3' seed='4' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0.35 0 0 0 -0.13'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23g)'/%3E%3C/svg%3E");
 }
+
+/* ---- Sur une vraie photo : data-bq-lumiere="photo" -------------------------------------------
+   La photo (une <img class="bq-lumiere__photo"> enfant direct) remplit la surface en cover. Une
+   pénombre la recouvre, percée d'un trou qui suit le halo : sous la lampe, la photo retrouve sa
+   vraie lumière, et le halo s'y fond en plus (mix-blend-mode) pour la réchauffer. Sans JS, la
+   lampe reste à sa place de repos. */
+[data-bq-lumiere] > .bq-lumiere__photo,
+[data-bq-lumiere] > picture > .bq-lumiere__photo {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  object-fit: cover;
+  object-position: var(--bq-lumiere-point, 50% 50%);
+}
+[data-bq-lumiere~="photo"] {
+  --bq-lumiere-c: var(--bq-lumiere-couleur, #fff1d6);
+  overflow: hidden;
+}
+[data-bq-lumiere~="photo"]::before {
+  mix-blend-mode: var(--bq-lumiere-fusion, soft-light);
+  opacity: var(--bq-lumiere-intensite, 0.8);
+}
+/* pénombre percée par la lampe, puis voile sous le texte (0 : pas de voile) */
+[data-bq-lumiere~="photo"]::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background:
+    linear-gradient(
+      var(--bq-lumiere-voile-sens, to top),
+      rgb(14 13 12 / var(--bq-lumiere-voile, 0.5)),
+      rgb(14 13 12 / 0) var(--bq-lumiere-voile-fin, 70%)
+    ),
+    radial-gradient(
+      circle calc(var(--bq-lumiere-rayon, 420px) * 1.25) at var(--bq-lumiere-x, 30%) var(--bq-lumiere-y, 25%),
+      rgb(10 10 10 / 0) 0%,
+      rgb(10 10 10 / calc(var(--bq-lumiere-penombre, 0.5) * 0.3)) 35%,
+      rgb(10 10 10 / calc(var(--bq-lumiere-penombre, 0.5) * 0.8)) 72%,
+      rgb(10 10 10 / var(--bq-lumiere-penombre, 0.5)) 100%
+    );
+}
+/* photo introuvable : elle se retire, la surface et son halo restent */
+.bq-lumiere--echec > .bq-lumiere__photo,
+.bq-lumiere--echec > picture > .bq-lumiere__photo { visibility: hidden; }
+.bq-lumiere--echec::after { content: none; }

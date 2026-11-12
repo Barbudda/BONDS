@@ -4,7 +4,9 @@
    2. natif : animation liée au scroll en CSS pur, là où animation-timeline existe ;
    3. .bq-zoom-hero--js : le script écrit --bq-zoom-hero-p (0 à 1), le CSS calcule le reste.
    L'arrondi passe par clip-path (et non border-radius) : il est divisé par l'échelle pour
-   garder la valeur demandée à l'écran. */
+   garder la valeur demandée à l'écran.
+   Contrat photo : le média est une <img>, un <picture> ou une <video> en cover, cadré sur
+   --bq-zoom-hero-point ; le cadre porte la teinte d'attente et un voile sous le titre. */
 
 .bq-zoom-hero { position: relative; }
 
@@ -22,15 +24,45 @@
   position: relative;
   overflow: hidden;
   transform-origin: 50% var(--bq-zoom-hero-ancrage, 50%);
+  background: var(--bq-photo-teinte, var(--c-surface-2, #e2dac9));
 }
 .bq-zoom-hero__media > img,
 .bq-zoom-hero__media > video,
-.bq-zoom-hero__media > svg {
+.bq-zoom-hero__media > svg,
+.bq-zoom-hero__media > picture > img {
   position: absolute;
   inset: 0;
   width: 100%;
   height: 100%;
+  max-width: none;
   object-fit: cover;
+  object-position: var(--bq-zoom-hero-point, 50% 50%);
+  transition: opacity var(--bq-zoom-hero-fondu, var(--d-lent, 520ms)) linear;
+}
+/* Photo pas encore chargée (classe posée par le script) : la teinte, puis un fondu. */
+.bq-zoom-hero__media--attente > img,
+.bq-zoom-hero__media--attente > picture > img { opacity: 0; }
+/* Échec : la teinte reste, jamais d'icône cassée. */
+.bq-zoom-hero__media--echec > img,
+.bq-zoom-hero__media--echec > picture > img { visibility: hidden; }
+/* Vidéo posée sur une photo : elle reste transparente tant qu'elle n'a pas d'image à montrer,
+   la photo (qui est le LCP) tient la place. Une vidéo seule montre son poster. */
+.bq-zoom-hero__media > :is(img, picture) ~ video { opacity: 0; }
+.bq-zoom-hero__media--video > :is(img, picture) ~ video { opacity: 1; }
+
+/* Voile sous le titre, sur toute la hauteur car un grand titre monte haut dans l'image : sur une
+   photo claire il tient 4,5:1 dans le tiers bas (texte courant) et 3:1 jusqu'à mi-hauteur (titre
+   en grand corps). 0 pour l'enlever. */
+.bq-zoom-hero__media::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(to top,
+    rgb(16 14 12 / var(--bq-zoom-hero-voile, 0.66)),
+    rgb(16 14 12 / calc(var(--bq-zoom-hero-voile, 0.66) * 0.82)) 30%,
+    rgb(16 14 12 / calc(var(--bq-zoom-hero-voile, 0.66) * 0.52)) 60%,
+    rgb(16 14 12 / 0));
 }
 
 .bq-zoom-hero__contenu {
@@ -40,6 +72,25 @@
   align-self: end;
   padding: var(--e-7, 64px) var(--gouttiere, 24px);
 }
+
+/* Bouton pause de la vidéo (créé par le script si la vidéo dure plus de 5 s). */
+.bq-zoom-hero__pause {
+  position: absolute;
+  z-index: 2;
+  right: var(--gouttiere, 24px);
+  bottom: var(--e-5, 24px);
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0 var(--e-4, 16px);
+  border: 1px solid rgb(246 242 234 / 0.5);
+  border-radius: var(--r-s, 3px);
+  background: rgb(16 14 12 / 0.6);
+  color: #f6f2ea;
+  font: 500 var(--t-s, 0.875rem) / 1 var(--f-texte, system-ui, sans-serif);
+  cursor: pointer;
+}
+.bq-zoom-hero__pause:hover { background: rgb(16 14 12 / 0.8); }
+.bq-zoom-hero__pause:focus-visible { outline: 2px solid var(--c-focus, #f6f2ea); outline-offset: 2px; }
 
 @media (prefers-reduced-motion: no-preference) {
 
@@ -62,11 +113,13 @@
       animation-timeline: --bq-zoom-hero;
       animation-range: contain 0% contain 100%;
     }
-    .bq-zoom-hero__contenu {
+    .bq-zoom-hero__contenu,
+    .bq-zoom-hero__media::after {
       animation: bq-zoom-hero-contenu linear both;
       animation-timeline: --bq-zoom-hero;
       animation-range: contain 0% contain 18%;
     }
+    .bq-zoom-hero__media::after { animation-name: bq-zoom-hero-voile; }
   }
 
   /* 3. Repli JS */
@@ -92,6 +145,16 @@
     opacity: clamp(0, calc(1 - var(--bq-zoom-hero-p, 0) * 5.5), 1);
     transform: translate3d(0, calc(var(--bq-zoom-hero-p, 0) * -80px), 0);
   }
+  .bq-zoom-hero--js .bq-zoom-hero__media::after {
+    animation: none;
+    opacity: clamp(0, calc(1 - var(--bq-zoom-hero-p, 0) * 5.5), 1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bq-zoom-hero__media > img,
+  .bq-zoom-hero__media > video,
+  .bq-zoom-hero__media > picture > img { transition: none; }
 }
 
 @keyframes bq-zoom-hero-media {
@@ -110,4 +173,8 @@
     opacity: 0;
     transform: translate3d(0, -36px, 0);
   }
+}
+
+@keyframes bq-zoom-hero-voile {
+  to { opacity: 0; }
 }

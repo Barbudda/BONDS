@@ -36,6 +36,64 @@
   scroll-snap-align: start;
 }
 
+/* Carte photo d'un panneau : <figure class="bq-horizontal__carte"> avec un cadre au ratio réservé
+   et une légende. Le cadre porte la teinte d'attente ; la photo le remplit en cover, cadrée sur
+   son point d'intérêt (data-bq-point). */
+.bq-horizontal__carte {
+  display: grid;
+  gap: var(--e-3, 12px);
+  align-content: start;
+  margin: 0;
+}
+.bq-horizontal__photo {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: var(--bq-horizontal-photo-ratio, 4 / 3);
+  border-radius: var(--bq-horizontal-rayon, var(--r-l, 10px));
+  background: var(--bq-photo-teinte, var(--c-surface-2, #e2dac9));
+}
+.bq-horizontal__photo > img,
+.bq-horizontal__photo > video,
+.bq-horizontal__photo > picture > img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  object-fit: cover;
+  object-position: var(--bq-horizontal-point, 50% 50%);
+  transition: opacity var(--d-moyen, 280ms) linear;
+}
+.bq-horizontal__photo > picture { display: block; width: 100%; height: 100%; }
+/* Pas encore chargée (classe posée par le script) : la teinte, puis un fondu court. */
+.bq-horizontal__photo--attente > img,
+.bq-horizontal__photo--attente > picture > img { opacity: 0; }
+/* Échec : la teinte reste, jamais d'icône cassée. */
+.bq-horizontal__photo--echec > img,
+.bq-horizontal__photo--echec > picture > img { visibility: hidden; }
+.bq-horizontal__legende {
+  color: var(--c-texte-doux, #5c5348);
+  font: 400 var(--t-s, 0.875rem) / 1.45 var(--f-texte, system-ui, sans-serif);
+}
+.bq-horizontal__legende > p { margin: 0; max-width: 44ch; }
+.bq-horizontal__legende > :is(strong, h3, h4) {
+  display: block;
+  margin: 0 0 4px;
+  color: var(--c-texte, #1f1b16);
+  font: 500 var(--t-l, 1.25rem) / 1.2 var(--f-titre, Georgia, serif);
+}
+.bq-horizontal__credit {
+  display: block;
+  margin-top: 4px;
+  font-size: var(--t-xs, 0.75rem);
+}
+/* Épinglé, tout doit tenir dans la hauteur de l'écran : la photo ne dépasse pas cette part. */
+.bq-horizontal--epingle .bq-horizontal__photo { max-height: var(--bq-horizontal-photo-haut, 46vh); }
+
+@media (prefers-reduced-motion: reduce) {
+  .bq-horizontal__photo > img,
+  .bq-horizontal__photo > picture > img { transition: none; }
+}
+
 /* La jauge n'a de sens qu'en mode épinglé. */
 .bq-horizontal__jauge { display: none; }
 

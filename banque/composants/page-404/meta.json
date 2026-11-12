@@ -2,12 +2,13 @@
   "id": "composants/page-404",
   "titre": "Page 404",
   "categorie": "composants",
-  "resume": "Page d'erreur utile et humaine : adresse demandée rappelée, retour à l'accueil ou à la page précédente, recherche, pages principales expliquées.",
+  "resume": "Page d'erreur utile et humaine : adresse demandée rappelée, retour à l'accueil ou à la page précédente, recherche, pages principales expliquées. Variante avec une photo du lieu.",
   "tags": [
     "404",
     "erreur",
     "recherche",
-    "navigation"
+    "navigation",
+    "photo"
   ],
   "fichiers": [
     "page-404.css",
@@ -40,10 +41,25 @@
       "nom": "bq-erreur--integree",
       "defaut": "",
       "effet": "sans pleine hauteur"
+    },
+    {
+      "nom": "bq-erreur--photo",
+      "defaut": "",
+      "effet": "variante avec une photo, le code posé dans son angle"
+    },
+    {
+      "nom": "--bq-erreur-ratio",
+      "defaut": "16 / 10 puis 4 / 5",
+      "effet": "format réservé de la photo"
+    },
+    {
+      "nom": "data-bq-point",
+      "defaut": "50% 50%",
+      "effet": "point d'intérêt de la photo"
     }
   ],
-  "reduced_motion": "Aucune animation hors les transitions de survol, coupées.",
-  "poids": "5,0 ko CSS + 2,0 ko JS (non minifié)",
+  "reduced_motion": "Pas de fondu d'arrivée de la photo, transitions de survol coupées.",
+  "poids": "7,5 ko CSS + 4,6 ko JS (non minifié)",
   "compatibilite": "Navigateurs evergreen ; sans JS la page reste complète.",
   "source": "original",
   "licence": "usage libre dans les projets d'Hugo",

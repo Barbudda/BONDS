@@ -20,3 +20,25 @@
 .bq-papier--verge {
   --bq-papier-texture: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='400'%3E%3Cfilter id='p' x='0' y='0' width='100%25' height='100%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.012 0.35' numOctaves='4' seed='5' stitchTiles='stitch'/%3E%3CfeDiffuseLighting lighting-color='%23fff' surfaceScale='1.8' diffuseConstant='1.06'%3E%3CfeDistantLight azimuth='90' elevation='70'/%3E%3C/feDiffuseLighting%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23p)'/%3E%3C/svg%3E");
 }
+
+/* ---- Photo imprimée sur le papier ----------------------------------------------------------
+   bq-papier__photo se pose sur une <img> placée dans un élément .bq-papier : la photo est
+   multipliée sur le papier, ses blancs deviennent la couleur du papier et le relief passe au
+   travers, comme une encre. L'image se recadre seule en cover au ratio demandé. */
+.bq-papier__photo {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-width: 100%;
+  aspect-ratio: var(--bq-papier-ratio, auto);
+  object-fit: cover;
+  object-position: var(--bq-papier-point, var(--bq-photo-point, 50% 50%));
+  mix-blend-mode: multiply;
+  opacity: var(--bq-papier-encrage, 1);
+  filter: var(--bq-papier-filtre, contrast(1.04));
+}
+/* tirage à une encre : niveaux de gris multipliés, le papier donne toute la couleur */
+.bq-papier__photo--encre { filter: var(--bq-papier-filtre, grayscale(1) contrast(1.12)); }
+/* photo sombre : on rouvre les ombres avant d'imprimer, sinon le tirage se bouche */
+.bq-papier__photo--sombre { filter: var(--bq-papier-filtre, brightness(1.3) contrast(0.92)); }
+.bq-papier__photo--encre.bq-papier__photo--sombre { filter: var(--bq-papier-filtre, grayscale(1) brightness(1.3) contrast(0.95)); }

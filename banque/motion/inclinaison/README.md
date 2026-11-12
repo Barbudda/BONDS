@@ -21,13 +21,37 @@ amorti.
 <script src="inclinaison.js" defer></script>
 
 <a class="ma-fiche" href="/planches/fish" data-bq-inclinaison>
-  <img src="fish.jpg" alt="Fish 5'8 en résine teintée">
+  <span class="bq-inclinaison__photo" data-bq-point="50% 45%">
+    <img src="fish-840.jpg"
+         srcset="fish-420.jpg 420w, fish-840.jpg 840w, fish-1260.jpg 1260w"
+         sizes="(min-width: 760px) 420px, 92vw"
+         width="1260" height="900" alt="Fish 5'8 en résine teintée, posé sur les tréteaux"
+         loading="lazy" decoding="async">
+  </span>
   <span>Le fish du matin</span>
 </a>
 ```
 
-L'élément doit avoir son propre fond et son `border-radius` (le reflet l'hérite). Le script y
-ajoute un `<span class="bq-inclinaison__reflet">` décoratif.
+L'élément doit avoir son propre fond, son `border-radius` et `overflow: hidden` (le reflet hérite
+du rayon). Le script y ajoute un `<span class="bq-inclinaison__reflet">` décoratif, par-dessus la
+photo et le texte. Le cadre `.bq-inclinaison__photo` est facultatif : sans lui, la carte s'incline
+de la même façon, mais vous gérez le cadrage vous-même.
+
+### Avec vos photos
+
+- **Ratio réservé** : `--bq-inclinaison-ratio` (4:3 par défaut) sur la carte ou le cadre. La carte
+  ne change pas de taille au chargement, donc l'inclinaison est juste dès le premier survol.
+- **Cadrage** : `data-bq-point="50% 45%"` sur le cadre ou l'image. La perspective rapproche les
+  bords : garder le sujet à distance des bords de la photo.
+- **Reflet selon la photo** : le défaut (`0.16`, fusion normale) convient à une photo moyenne ou
+  claire. Sur une photo sombre et contrastée, `--bq-inclinaison-reflet: 0.3` avec
+  `--bq-inclinaison-fusion: soft-light` donne un reflet qui éclaire sans voiler. Sur un visage,
+  `data-bq-inclinaison-reflet="non"`.
+- **Poids conseillé** : deux fois la largeur affichée (840 px pour une carte de 420 px, 60 à
+  100 ko). Inutile d'aller au-delà pour une carte.
+- **Chargement** : la teinte `--bq-photo-teinte` tient le cadre, la photo arrive en fondu court ;
+  une photo qui échoue laisse la teinte.
+- **Combien** : une carte inclinée par écran.
 
 ## Réglages
 
@@ -39,6 +63,9 @@ ajoute un `<span class="bq-inclinaison__reflet">` décoratif.
 | `data-bq-inclinaison-reflet="non"` | reflet actif | supprime le reflet |
 | `--bq-inclinaison-reflet` | `0.16` | opacité maximale du reflet (0 à 1) |
 | `--bq-inclinaison-fusion` | `normal` | mode de fusion du reflet (`soft-light`, `overlay`) |
+| `--bq-inclinaison-ratio` | `4 / 3` | ratio réservé du cadre `.bq-inclinaison__photo` |
+| `data-bq-point` (cadre photo ou image) | `50% 50%` | point d'intérêt de la photo |
+| `--bq-photo-teinte` | `var(--c-surface-2)` | couleur du cadre pendant le chargement et en cas d'échec |
 
 Les quatre premiers existent en options :
 `BQ.inclinaison.init(el, { max, lissage, perspective, reflet: false })`.

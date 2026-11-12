@@ -2,13 +2,14 @@
   "id": "composants/hero-plein-cadre",
   "titre": "Hero plein cadre",
   "categorie": "composants",
-  "resume": "Vidéo ou image plein écran, texte en bas à gauche sur un voile dont l'opacité garantit le contraste AA, bouton pause accessible.",
+  "resume": "Vraie vidéo avec poster, ou photo seule, en plein écran ; texte en bas à gauche sur un voile qui garantit le contraste AA et s'allège sur une photo sombre ; bouton pause accessible.",
   "tags": [
     "hero",
     "vidéo",
     "plein-écran",
     "scrim",
-    "pause"
+    "pause",
+    "photo"
   ],
   "fichiers": [
     "hero-plein-cadre.css",
@@ -41,11 +42,26 @@
       "nom": "bq-hero-cadre--voile",
       "defaut": "",
       "effet": "voile uniforme sur tout le cadre"
+    },
+    {
+      "nom": "data-bq-point",
+      "defaut": "50% 50%",
+      "effet": "point d'intérêt du film ou de la photo"
+    },
+    {
+      "nom": "--bq-hero-cadre-voile-leger",
+      "defaut": "50%",
+      "effet": "voile quand la photo est mesurée sombre (data-bq-ton)"
+    },
+    {
+      "nom": "--bq-hero-cadre-ratio",
+      "defaut": "auto",
+      "effet": "format imposé au hero"
     }
   ],
-  "reduced_motion": "Le film démarre en pause sur son poster, le bouton propose de le lancer ; animations CSS du média coupées.",
-  "poids": "4,9 ko CSS + 2,7 ko JS (non minifié)",
-  "compatibilite": "Navigateurs evergreen ; sans JS le bouton pause reste caché et la vidéo tourne.",
+  "reduced_motion": "Le film démarre en pause sur son poster, le bouton propose de le lancer ; pas de fondu d'arrivée de la photo.",
+  "poids": "6,4 ko CSS + 8,5 ko JS (non minifié)",
+  "compatibilite": "Navigateurs evergreen ; sans JS le bouton pause reste caché et la vidéo tourne. Voile adapté seulement si la pièce photo est chargée et l'image de même origine.",
   "source": "original",
   "licence": "usage libre dans les projets d'Hugo",
   "statut": "non-testé",

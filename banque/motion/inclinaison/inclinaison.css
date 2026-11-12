@@ -7,6 +7,35 @@
   [data-bq-inclinaison]:hover { will-change: transform; }
 }
 
+/* Carte photo : le cadre .bq-inclinaison__photo réserve son ratio et porte la teinte d'attente ;
+   la photo le remplit en cover, cadrée sur son point d'intérêt (data-bq-point). */
+.bq-inclinaison__photo {
+  position: relative;
+  display: block;
+  margin: 0;
+  overflow: hidden;
+  aspect-ratio: var(--bq-inclinaison-ratio, 4 / 3);
+  background: var(--bq-photo-teinte, var(--c-surface-2, #e2dac9));
+}
+.bq-inclinaison__photo > img,
+.bq-inclinaison__photo > video,
+.bq-inclinaison__photo > picture > img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  object-fit: cover;
+  object-position: var(--bq-inclinaison-point, 50% 50%);
+  transition: opacity var(--d-moyen, 280ms) linear;
+}
+.bq-inclinaison__photo > picture { display: block; width: 100%; height: 100%; }
+/* Pas encore chargée (classe posée par le script) : la teinte, puis un fondu court. */
+.bq-inclinaison__photo--attente > img,
+.bq-inclinaison__photo--attente > picture > img { opacity: 0; }
+/* Échec : la teinte reste, jamais d'icône cassée. */
+.bq-inclinaison__photo--echec > img,
+.bq-inclinaison__photo--echec > picture > img { visibility: hidden; }
+
 /* Reflet : une tache de lumière plus grande que la carte, déplacée en transform. */
 .bq-inclinaison__reflet {
   position: absolute;
@@ -29,4 +58,6 @@
 
 @media (prefers-reduced-motion: reduce) {
   .bq-inclinaison__reflet { display: none; }
+  .bq-inclinaison__photo > img,
+  .bq-inclinaison__photo > picture > img { transition: none; }
 }

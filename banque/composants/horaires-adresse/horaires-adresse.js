@@ -2,6 +2,8 @@
    L'heure est lue dans le fuseau du commerce (data-bq-horaires-fuseau, Europe/Paris par défaut),
    pas dans celui du visiteur. Les plages viennent des attributs, le texte affiché reste celui
    du HTML. Une plage qui finit après minuit s'écrit 19:00-01:00.
+   Photo de façade facultative (.bq-horaires__cadre) : point d'intérêt lu dans data-bq-point,
+   fondu au chargement, teinte gardée si le fichier manque.
    API : BQ.horaires.init(racine?, { fuseau, maintenant }) -> { destroy }
          BQ.horaires.calculer(plages, instant) -> { ouvert, fin } | { ouvert, debut, dansJours } */
 (function () {
@@ -62,7 +64,32 @@
     }
   }
 
+  /* Suit une photo dans son cadre : data-bq-etat="attente|charge|echec" sur le cadre, point
+     d'intérêt lu dans data-bq-point. Renvoie la fonction de nettoyage. */
+  function suivre(cadre, apres) {
+    var media = cadre.querySelector("img, video");
+    if (!media) return null;
+    var video = media.tagName === "VIDEO";
+    var point = media.getAttribute("data-bq-point") || cadre.getAttribute("data-bq-point");
+    if (point) media.style.objectPosition = point;
+    function charge() { cadre.setAttribute("data-bq-etat", "charge"); if (apres) apres(media); }
+    function echec() { cadre.setAttribute("data-bq-etat", "echec"); if (apres) apres(null); }
+    var evt = video ? "loadeddata" : "load";
+    media.addEventListener(evt, charge);
+    media.addEventListener("error", echec);
+    if (video || (media.complete && media.naturalWidth)) charge();
+    else if (media.complete && media.getAttribute("src")) echec();
+    else cadre.setAttribute("data-bq-etat", "attente");
+    return function () {
+      media.removeEventListener(evt, charge);
+      media.removeEventListener("error", echec);
+      cadre.removeAttribute("data-bq-etat");
+      if (point) media.style.objectPosition = "";
+    };
+  }
+
   function monter(bloc, options) {
+    var photos = Array.prototype.map.call(bloc.querySelectorAll(".bq-horaires__cadre"), function (c) { return suivre(c); }).filter(Boolean);
     var fuseau = options.fuseau || bloc.getAttribute("data-bq-horaires-fuseau") || "Europe/Paris";
     var lignes = Array.prototype.slice.call(bloc.querySelectorAll("[data-bq-horaires-jour]"));
     var statut = bloc.querySelector(".bq-horaires__statut");
@@ -111,6 +138,7 @@
     return function () {
       clearInterval(minuteur);
       document.removeEventListener("visibilitychange", auRetour);
+      photos.forEach(function (n) { n(); });
       if (enveloppe.parentNode) enveloppe.parentNode.removeChild(enveloppe);
       lignes.forEach(function (l) { l.classList.remove("bq-horaires__jour--courant"); });
       bloc.classList.remove("bq-horaires--ouvert", "bq-horaires--ferme");

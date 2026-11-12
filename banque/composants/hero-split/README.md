@@ -16,6 +16,7 @@ passe au-dessus et le panneau de texte remonte dessus, décollé d'un bord pour 
 
 ```html
 <link rel="stylesheet" href="hero-split.css">
+<script src="hero-split.js" defer></script>
 
 <section class="bq-hero-split">
   <div class="bq-hero-split__texte">
@@ -25,15 +26,32 @@ passe au-dessus et le panneau de texte remonte dessus, décollé d'un bord pour 
     <a class="bq-hero-split__bouton" href="/reserver">Réserver une table</a>
   </div>
   <figure class="bq-hero-split__media">
-    <img class="bq-hero-split__image" src="salle.avif" alt="Une table dressée près de la fenêtre"
-         width="1200" height="1400" fetchpriority="high">
-    <figcaption class="bq-hero-split__legende">Photo : nom de l'auteur</figcaption>
+    <img class="bq-hero-split__image" src="salle-1280.jpg"
+         srcset="salle-640.jpg 640w, salle-1280.jpg 1280w, salle-1920.jpg 1920w"
+         sizes="(min-width: 820px) 50vw, 100vw"
+         width="1920" height="2240" alt="Une table dressée près de la fenêtre"
+         data-bq-point="50% 60%" fetchpriority="high" decoding="async">
+    <figcaption class="bq-hero-split__legende">Photo : Prénom Nom</figcaption>
   </figure>
 </section>
 ```
 
 Le texte vient en premier dans le code (ordre de lecture et de tabulation), le CSS place le média
-au-dessus en mobile. `__repere` et `__legende` sont facultatifs.
+au-dessus en mobile. `__repere` et `__legende` sont facultatifs. Un `<picture>` (AVIF, recadrage
+mobile par `media`) se met à la place de l'`<img>` : la classe reste sur l'image intérieure.
+
+### Avec vos photos
+
+- **Format.** Sur grand écran le média occupe la moitié de l'écran sur toute la hauteur du hero :
+  un cadre presque carré à vertical. En mobile il passe en `5 / 4` et le panneau de texte en
+  recouvre le bas sur 64 px. Une photo verticale convient aux deux ; une panoramique perd ses bords.
+- **Point d'intérêt.** `data-bq-point="50% 60%"` sur l'image. Sans script :
+  `style="--bq-hero-split-point: 50% 60%"` sur la section. En mobile, éviter un sujet tout en bas :
+  le panneau passe dessus.
+- **Photo claire ou sombre.** Le texte n'est jamais sur la photo, il n'y a pas de voile. La
+  légende a son propre fond opaque : elle se lit sur n'importe quelle photo.
+- **Crédit.** `figcaption.bq-hero-split__legende`, dans un angle de la photo.
+- Le script est facultatif : sans lui la photo s'affiche, cadrée au centre, dans son format réservé. Avec lui, `data-bq-point` est lu, la photo entre en fondu une fois chargée, et un fichier manquant laisse la teinte d'attente au lieu d'une icône cassée.
 
 ## Réglages
 
@@ -45,6 +63,10 @@ au-dessus en mobile. `__repere` et `__legende` sont facultatifs.
 | `--bq-hero-split-chevauchement` | `var(--e-7)` = 64 px | remontée du panneau sur le média en mobile |
 | `--bq-hero-split-ratio-mobile` | `5 / 4` | format du média en mobile |
 | `--bq-hero-split-cadrage` | `50% 50%` | `object-position` de l'image |
+| `data-bq-point` (sur l'image) ou `--bq-hero-split-point` | `50% 50%` | point d'intérêt (même rôle que `-cadrage`, lu par le script) |
+| `--bq-hero-split-ratio` | aucun | même réglage que `-ratio-mobile`, prioritaire s'il est posé |
+| `--bq-hero-split-teinte` | `var(--c-surface-2)` | couleur du média avant l'arrivée de la photo, et si elle manque |
+| `--bq-hero-split-fondu` | `var(--d-lent)` | durée du fondu d'arrivée de la photo |
 | `--bq-hero-split-fond` | `var(--c-fond)` | fond du panneau de texte |
 | `--bq-hero-split-taille` | `var(--t-3xl)` | corps du titre |
 
@@ -57,16 +79,34 @@ au-dessus en mobile. `__repere` et `__legende` sont facultatifs.
 ## Accessibilité et mouvement réduit
 
 Le texte n'est jamais posé sur l'image : le panneau qui chevauche a un fond opaque. Ordre du code
-égal à l'ordre de lecture. Seule transition : le fond du bouton, coupée avec
-`prefers-reduced-motion: reduce`.
+égal à l'ordre de lecture. Transitions : le fond du bouton et le fondu d'arrivée de la photo,
+coupées avec `prefers-reduced-motion: reduce`.
 
 ## Performance
 
-Aucun JS. L'image est l'élément LCP en mobile : `fetchpriority="high"`, `width` et `height`
+Script facultatif de 2,4 ko. L'image est l'élément LCP en mobile : `fetchpriority="high"`, `width` et `height`
 renseignés, et un `sizes="(min-width: 820px) 50vw, 100vw"` si elle a un `srcset`.
 
 ## Avec React / Next.js
 
-Pas de script : copier le balisage en JSX et importer le CSS. Avec `next/image`, utiliser `fill`
+```jsx
+"use client";
+import { useEffect, useRef } from "react";
+
+export function HeroSplit({ children }) {
+  const ref = useRef(null);
+  useEffect(() => {
+    const p = window.BQ.heroSplit.init(ref.current);
+    return () => p.destroy();
+  }, []);
+  return <section ref={ref} className="bq-hero-split">{children}</section>;
+}
+```
+
+Le script ne sert qu'aux photos (point d'intérêt, fondu, échec) ; sans photo, copier le balisage en
+JSX et importer le CSS suffit. Avec `next/image`, garder le cadre et passer `fill` et `sizes` à
+l'image : le cadre réserve le format.
+
+Avec `next/image`, utiliser `fill`
 sur grand écran ne convient pas au mode mobile ; préférer `width` / `height` et
 `className="bq-hero-split__image"`.

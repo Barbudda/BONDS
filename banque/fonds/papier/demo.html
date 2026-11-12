@@ -8,14 +8,22 @@
   <link rel="stylesheet" href="./papier.css">
   <script src="../../socle/demo.js" defer></script>
   <style>
-    .scene { min-height: 92vh; display: grid; align-content: end; gap: var(--e-4); padding: var(--e-8) var(--gouttiere) var(--e-7); }
+    .scene { min-height: 92vh; display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr); align-items: end; gap: var(--e-6); padding: var(--e-8) var(--gouttiere) var(--e-7); }
+    /* Le papier de la démo reste clair sous tous les thèmes : l'encre aussi reste sombre. */
+    .bq-papier { color: #1f1b16; }
+    .bq-papier small, .bq-papier figcaption, .bq-papier dd { color: #5c5348; }
+    .scene > div { display: grid; gap: var(--e-4); }
+    .scene figure, .tirages figure { margin: 0; display: grid; gap: var(--e-2); }
+    .scene figcaption, .tirages figcaption { font: 400 var(--t-xs) / 1.45 var(--f-mono); }
+    .tirages { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--e-6); padding: var(--e-7) var(--gouttiere) var(--e-8); }
+    @media (max-width: 800px) { .scene, .tirages { grid-template-columns: 1fr; } }
     .scene h1 { font: 400 var(--t-hero) / var(--lh-serre) var(--f-titre); letter-spacing: var(--ls-titre); margin: 0; max-width: 11ch; }
     .scene p { margin: 0; max-width: 44ch; font-size: var(--t-l); }
-    .scene small { color: var(--c-texte-doux); font-size: var(--t-s); max-width: 52ch; }
+    .scene small { font-size: var(--t-s); max-width: 52ch; }
     .carte { max-width: 560px; margin: var(--e-7) var(--gouttiere); padding: var(--e-6); border: 1px solid var(--c-trait); }
     .carte h2 { font: 400 var(--t-2xl) / var(--lh-serre) var(--f-titre); margin: 0 0 var(--e-4); }
     .carte dl { margin: 0; display: grid; grid-template-columns: 1fr auto; gap: var(--e-2) var(--e-5); }
-    .carte dt { font-weight: 500; } .carte dd { margin: 0; color: var(--c-texte-doux); }
+    .carte dt { font-weight: 500; } .carte dd { margin: 0; }
     .reglages { position: fixed; right: 16px; bottom: 16px; z-index: 40; width: min(300px, calc(100vw - 32px)); max-height: 72vh; overflow: auto; display: grid; gap: var(--e-3); padding: var(--e-4); background: var(--c-fond); border: 1px solid var(--c-trait); border-radius: var(--r-m); box-shadow: var(--ombre-m); font: 400 var(--t-xs) / 1.3 var(--f-mono); }
     .reglages h2 { font: inherit; font-weight: 500; margin: 0; }
     .reglages label { display: grid; grid-template-columns: 1fr auto; gap: 2px 8px; }
@@ -27,9 +35,30 @@
 </head>
 <body>
   <section class="scene bq-papier" data-demo-cible>
-    <h1>La carte des thés d'automne</h1>
-    <p>Oolongs torréfiés, thés noirs du Yunnan et un sencha de fin de récolte. Chaque thé est servi en gaiwan, avec le temps d'infusion noté sur l'ardoise.</p>
-    <small>Le relief vient d'un filtre SVG éclairé, multiplié sur la couleur de fond. Changez la couleur : le papier suit.</small>
+    <div>
+      <h1>La carte des thés d'automne</h1>
+      <p>Oolongs torréfiés, thés noirs du Yunnan et un sencha de fin de récolte. Chaque thé est servi en gaiwan, avec le temps d'infusion noté sur l'ardoise.</p>
+      <small>Le relief vient d'un filtre SVG éclairé, multiplié sur la couleur de fond. La photo est imprimée dessus : ses blancs prennent la couleur du papier. Bouton « Mes photos » pour essayer avec les vôtres.</small>
+    </div>
+    <figure>
+      <img class="bq-papier__photo" data-demo-photo="portrait" src="../../socle/photos/portrait.svg" width="1200" height="1600" alt="Théière en fonte et bols sur le comptoir" style="--bq-papier-ratio: 4 / 5" decoding="async">
+      <figcaption>Photo : nom de l'auteur</figcaption>
+    </figure>
+  </section>
+
+  <section class="tirages bq-papier bq-papier--toile" style="--bq-papier-couleur: #efe6d2;">
+    <figure>
+      <img class="bq-papier__photo" data-demo-photo="carre" src="../../socle/photos/carre.svg" width="1400" height="1400" alt="Feuilles de thé dans un bol" style="--bq-papier-ratio: 1" loading="lazy" decoding="async">
+      <figcaption>bq-papier__photo : tirage couleur sur toile de lin</figcaption>
+    </figure>
+    <figure>
+      <img class="bq-papier__photo bq-papier__photo--encre" data-demo-photo="carre" src="../../socle/photos/carre.svg" width="1400" height="1400" alt="Le salon vu depuis la rue" style="--bq-papier-ratio: 1" loading="lazy" decoding="async">
+      <figcaption>bq-papier__photo--encre : une seule encre, le papier donne la couleur</figcaption>
+    </figure>
+    <figure>
+      <img class="bq-papier__photo bq-papier__photo--encre bq-papier__photo--sombre" data-demo-photo="detail" src="../../socle/photos/detail.svg" width="1200" height="1500" alt="Gouttes d'eau sur un capot noir" style="--bq-papier-ratio: 1" loading="lazy" decoding="async">
+      <figcaption>bq-papier__photo--sombre : ombres rouvertes pour une photo sombre</figcaption>
+    </figure>
   </section>
 
   <article class="carte bq-papier bq-papier--verge" style="--bq-papier-couleur: #efe6d2; --bq-papier-relief: 85%;">
@@ -46,6 +75,7 @@
     <label><span>Texture</span><select data-regle="classe"><option value="">papier à grain</option><option value="bq-papier--toile">toile de lin</option><option value="bq-papier--verge">papier vergé</option></select></label>
     <label><span>Relief</span><output></output><input type="range" min="0" max="100" step="1" value="70" data-unite="%" data-regle="--bq-papier-relief"></label>
     <label><span>Taille de la tuile</span><output></output><input type="range" min="160" max="900" step="20" value="400" data-unite="px" data-regle="--bq-papier-taille"></label>
+    <label><span>Encrage de la photo</span><output></output><input type="range" min="0.3" max="1" step="0.01" value="1" data-regle="--bq-papier-encrage"></label>
     <label><span>Couleur</span><output></output><input type="color" value="#f3efe6" data-regle="--bq-papier-couleur"></label>
     <pre><code></code></pre>
     <button type="button">Copier</button>

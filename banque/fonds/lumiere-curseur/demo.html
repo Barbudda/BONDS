@@ -13,6 +13,8 @@
     .scene h1 { font: 400 var(--t-hero) / var(--lh-serre) var(--f-titre); letter-spacing: var(--ls-titre); margin: 0; max-width: 11ch; }
     .scene p { margin: 0; max-width: 44ch; font-size: var(--t-l); }
     .scene small { color: var(--c-texte-doux); font-size: var(--t-s); max-width: 52ch; }
+    .photo { color: #f1eee8; }
+    .photo small { color: #d2ccc2; }
     .carrosserie { min-height: 80vh; color: #e9ecee; --bq-lumiere-surface: #17191b; --bq-lumiere-couleur: #5a646c; --bq-lumiere-rayon: 520px; }
     .carrosserie small { color: #9aa3a9; }
     .reglages { position: fixed; right: 16px; bottom: 16px; z-index: 40; width: min(300px, calc(100vw - 32px)); max-height: 72vh; overflow: auto; display: grid; gap: var(--e-3); padding: var(--e-4); background: var(--c-fond); border: 1px solid var(--c-trait); border-radius: var(--r-m); box-shadow: var(--ombre-m); font: 400 var(--t-xs) / 1.3 var(--f-mono); }
@@ -25,9 +27,16 @@
   </style>
 </head>
 <body>
-  <section class="scene" data-bq-lumiere data-demo-cible>
+  <section class="scene photo" data-bq-lumiere="photo" data-demo-cible>
+    <img class="bq-lumiere__photo" data-demo-photo="paysage" src="../../socle/photos/paysage.svg" width="1800" height="1200" alt="Le coupé sous les néons de l'atelier, après polissage" data-bq-point="50% 55%" fetchpriority="high" decoding="async">
     <h1>Rénovation de peinture, sans repeindre</h1>
     <p>Micro-rayures, hologrammes, voile terne : la plupart des défauts partent au polissage. On mesure l'épaisseur du vernis avant de commencer et on vous montre le résultat sous lampe.</p>
+    <small>La photo est dans la pénombre ; elle retrouve sa lumière là où passe la souris. Bouton « Mes photos » dans la barre pour essayer avec les vôtres.</small>
+  </section>
+
+  <section class="scene" data-bq-lumiere>
+    <h1>Sans photo : une surface à grain</h1>
+    <p>Sans image, le halo se pose sur un aplat à grain aux couleurs du thème.</p>
     <small>Déplacez la souris : le halo la suit avec un peu de retard, puis retourne à sa place quand elle sort. Au doigt, il ne bouge pas.</small>
   </section>
 
@@ -37,8 +46,12 @@
     <small>--bq-lumiere-surface: #17191b; --bq-lumiere-couleur: #5a646c;</small>
   </section>
 
-  <aside class="reglages" aria-label="Réglages de la lumière" data-base="section data-bq-lumiere" data-selecteur="[data-bq-lumiere]">
+  <aside class="reglages" aria-label="Réglages de la lumière" data-base="section data-bq-lumiere=&quot;photo&quot;" data-selecteur="[data-bq-lumiere]">
     <h2>Réglages</h2>
+    <label><span>Fusion sur la photo</span><select data-regle="--bq-lumiere-fusion"><option>soft-light</option><option>overlay</option><option>screen</option><option>color-dodge</option></select></label>
+    <label><span>Pénombre autour de la lampe</span><output></output><input type="range" min="0" max="0.9" step="0.02" value="0.5" data-regle="--bq-lumiere-penombre"></label>
+    <label><span>Intensité du halo</span><output></output><input type="range" min="0" max="1" step="0.05" value="0.8" data-regle="--bq-lumiere-intensite"></label>
+    <label><span>Voile sous le texte</span><output></output><input type="range" min="0" max="1" step="0.05" value="0.5" data-regle="--bq-lumiere-voile"></label>
     <label><span>Rayon du halo</span><output></output><input type="range" min="120" max="1000" step="10" value="420" data-unite="px" data-regle="--bq-lumiere-rayon"></label>
     <label><span>Force</span><output></output><input type="range" min="10" max="100" step="5" value="90" data-unite="%" data-regle="--bq-lumiere-force"></label>
     <label><span>Taille du grain</span><output></output><input type="range" min="120" max="700" step="10" value="280" data-unite="px" data-regle="--bq-lumiere-grain"></label>

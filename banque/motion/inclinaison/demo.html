@@ -14,7 +14,8 @@
       display: block; border-radius: var(--r-l); overflow: hidden; text-decoration: none;
       background: var(--c-texte); color: var(--c-fond); box-shadow: var(--ombre-m);
     }
-    .fiche svg { width: 100%; height: auto; }
+    .fiche { --bq-inclinaison-ratio: 7 / 5; }
+    .fiche--portrait { --bq-inclinaison-ratio: 4 / 5; max-width: 300px; }
     .fiche__texte { padding: var(--e-5); display: grid; gap: var(--e-2); }
     .fiche__nom { font: 400 var(--t-xl) / 1.1 var(--f-titre); }
     .fiche__cotes { font: 400 var(--t-s) / 1.4 var(--f-mono); opacity: 0.75; }
@@ -32,14 +33,10 @@
     <p class="demo-note">data-bq-inclinaison : survolez la fiche (6° au plus, reflet discret)</p>
     <div class="duo">
       <a class="fiche" href="#" data-bq-inclinaison>
-        <svg viewBox="0 0 420 300" role="img" aria-label="Planche de surf vue de dessus, posée en diagonale">
-          <rect width="420" height="300" fill="#2c3e46"/>
-          <g transform="rotate(-24 210 150)">
-            <path d="M40 150c40-34 280-40 340 0c-60 40-300 34-340 0z" fill="#efe6d2"/>
-            <path d="M52 150h318" stroke="#b5532c" stroke-width="1.5" stroke-linecap="round"/>
-            <path d="M318 132c14 4 22 10 26 18c-4 8-12 14-26 18z" fill="#b5532c"/>
-          </g>
-        </svg>
+        <span class="bq-inclinaison__photo" data-bq-point="50% 45%">
+          <img data-demo-photo="paysage" src="../../socle/photos/paysage.svg" width="1800" height="1200"
+               alt="Fish en résine teintée posé sur les tréteaux" decoding="async">
+        </span>
         <span class="fiche__texte">
           <span class="fiche__nom">Le fish du matin</span>
           <span class="fiche__cotes">5'8 x 21 x 2 1/2, twin, résine teintée</span>
@@ -48,6 +45,17 @@
       <div>
         <h2>Une fiche qui se laisse regarder sous la lumière</h2>
         <p>À utiliser sur la pièce que l'on veut faire toucher du regard : une planche, une bouteille, une carte de membre. Une par écran.</p>
+        <p class="demo-note" style="margin-top: var(--e-6)">Photo en portrait, reflet en soft-light pour une photo sombre</p>
+        <a class="fiche fiche--portrait" href="#" data-bq-inclinaison style="--bq-inclinaison-reflet: 0.3; --bq-inclinaison-fusion: soft-light">
+          <span class="bq-inclinaison__photo">
+            <img data-demo-photo="portrait" src="../../socle/photos/portrait.svg" width="1200" height="1600"
+                 alt="Le shortboard du jour, debout contre le mur" loading="lazy" decoding="async">
+          </span>
+          <span class="fiche__texte">
+            <span class="fiche__nom">Shortboard 6'0</span>
+            <span class="fiche__cotes">rails fins, trois dérives</span>
+          </span>
+        </a>
       </div>
     </div>
 

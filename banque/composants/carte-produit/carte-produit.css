@@ -32,8 +32,32 @@
   border-radius: var(--bq-produit-rayon, var(--r-s, 3px));
   overflow: hidden;
 }
-.bq-produit__visuel > img,
-.bq-produit__visuel > svg { display: block; width: 100%; height: 100%; object-fit: cover; }
+.bq-produit__visuel > picture { display: contents; }
+.bq-produit__visuel img,
+.bq-produit__visuel > svg {
+  display: block; width: 100%; height: 100%;
+  /* contain pour un produit détouré qu'il ne faut jamais couper. */
+  object-fit: var(--bq-produit-ajustement, cover);
+  object-position: var(--bq-produit-point, 50% 50%);
+}
+.bq-produit__visuel img { transition: opacity var(--bq-produit-fondu, var(--d-moyen, 280ms)) var(--ease-sortie, cubic-bezier(0.16, 1, 0.3, 1)); }
+/* Chargement et échec (posés par le script) : le fond du visuel sert de teinte d'attente. */
+.bq-produit__visuel[data-bq-etat="attente"] img:not(.bq-produit__survol) { opacity: 0; }
+.bq-produit__visuel[data-bq-etat="echec"] img { visibility: hidden; }
+/* Seconde photo, facultative : elle recouvre la première au survol du visuel ou du nom. */
+.bq-produit__visuel .bq-produit__survol { position: absolute; inset: 0; opacity: 0; }
+@media (hover: hover) {
+  .bq-produit__visuel:hover .bq-produit__survol,
+  .bq-produit:has(.bq-produit__nom a:hover) .bq-produit__survol,
+  .bq-produit:has(.bq-produit__nom a:focus-visible) .bq-produit__survol { opacity: 1; }
+}
+.bq-produit__credit {
+  position: absolute; right: var(--e-2, 8px); bottom: var(--e-2, 8px);
+  max-width: calc(100% - 16px); padding: 3px 7px;
+  font: 400 11px / 1.4 var(--f-texte, system-ui, sans-serif);
+  color: #f6f2ea; background: rgb(20 18 15 / 0.55);
+  border-radius: var(--r-s, 3px);
+}
 .bq-produit__etiquette {
   position: absolute; top: var(--e-2, 8px); left: var(--e-2, 8px);
   padding: 4px var(--e-2, 8px);
@@ -98,10 +122,11 @@
 .bq-produit__etat { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 
 /* Variante : produit épuisé. */
-.bq-produit--epuise .bq-produit__visuel > img,
+.bq-produit--epuise .bq-produit__visuel img:not(.bq-produit__survol),
 .bq-produit--epuise .bq-produit__visuel > svg { opacity: 0.55; }
+.bq-produit--epuise .bq-produit__visuel[data-bq-etat="attente"] img { opacity: 0; }
 
 @media (prefers-reduced-motion: reduce) {
-  .bq-produit__pastille, .bq-produit__ajout { transition: none; }
+  .bq-produit__pastille, .bq-produit__ajout, .bq-produit__visuel img { transition: none; }
   .bq-produit__ajout[aria-busy="true"]::before { animation: none; border-right-color: currentColor; border-style: dotted; }
 }

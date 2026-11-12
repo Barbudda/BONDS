@@ -1,5 +1,6 @@
 /* Un seul témoignage, mis en page en grand : guillemet ouvrant en marge, citation en serif,
-   signature décalée derrière un filet. CSS seul. */
+   signature décalée derrière un filet. Portrait facultatif dans la signature ; le script est
+   facultatif lui aussi (aide photo). */
 .bq-temoignage {
   --_texte: var(--c-texte, #1f1b16);
   --_doux: var(--c-texte-doux, #5c5348);
@@ -47,7 +48,39 @@
   .bq-temoignage__signature { grid-column: 8 / span 4; }
 }
 
+/* Portrait facultatif, à gauche de la signature. Le cadre réserve son format et porte la teinte
+   d'attente ; la photo le remplit, recadrée sur son point d'intérêt. */
+.bq-temoignage__signature:has(.bq-temoignage__portrait) {
+  grid-template-columns: auto minmax(0, 1fr); column-gap: var(--e-4, 16px);
+  max-width: 26rem;
+}
+.bq-temoignage__portrait {
+  grid-row: 1 / span 2;
+  position: relative; display: block; overflow: hidden;
+  width: var(--bq-temoignage-portrait, 4.5rem);
+  aspect-ratio: var(--bq-temoignage-ratio, 4 / 5);
+  background: var(--bq-temoignage-teinte, var(--c-surface-2, #e2dac9));
+  border-radius: var(--bq-temoignage-portrait-rayon, var(--r-s, 3px));
+}
+.bq-temoignage__portrait > picture { display: contents; }
+.bq-temoignage__portrait img,
+.bq-temoignage__portrait video {
+  display: block; width: 100%; height: 100%;
+  object-fit: cover;
+  object-position: var(--bq-temoignage-point, 50% 50%);
+  transition: opacity var(--bq-temoignage-fondu, var(--d-lent, 520ms)) var(--ease-sortie, cubic-bezier(0.16, 1, 0.3, 1));
+}
+.bq-temoignage__portrait[data-bq-etat="attente"] img { opacity: 0; }
+.bq-temoignage__portrait[data-bq-etat="echec"] img,
+.bq-temoignage__portrait[data-bq-etat="echec"] video { visibility: hidden; }
+.bq-temoignage__signature:has(.bq-temoignage__portrait) .bq-temoignage__nom { align-self: end; }
+.bq-temoignage__signature:has(.bq-temoignage__portrait) .bq-temoignage__contexte { align-self: start; }
+
 /* Variante : citation plus courte et plus grande. */
 .bq-temoignage--court { --bq-temoignage-taille: var(--t-hero, clamp(3.2rem, 2rem + 6vw, 8rem)); --bq-temoignage-largeur: 16ch; }
 /* Variante : sur fond teinté. */
 .bq-temoignage--teinte { --bq-temoignage-fond: var(--c-accent-doux, #efd9cc); --bq-temoignage-guillemet: var(--c-texte, #1f1b16); --_doux: var(--c-texte, #1f1b16); }
+
+@media (prefers-reduced-motion: reduce) {
+  .bq-temoignage__portrait img { transition: none; }
+}

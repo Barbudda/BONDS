@@ -21,6 +21,33 @@
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='g' x='0' y='0' width='100%25' height='100%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' seed='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 1.5 0 0 0 -0.4'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23g)'/%3E%3C/svg%3E");
 }
 
+/* ---- Sur une vraie photo -------------------------------------------------------------------
+   bq-grain__photo se pose sur l'<img> : elle remplit l'hôte en cover, sous le contenu et sous le
+   grain. --bq-grain-point règle le point d'intérêt, --bq-grain-ratio le ratio réservé de l'hôte.
+   L'image porte la teinte d'attente : elle se voit pendant le chargement. */
+.bq-grain { aspect-ratio: var(--bq-grain-ratio, auto); }
+.bq-grain > .bq-grain__photo,
+.bq-grain > picture > .bq-grain__photo {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  object-fit: cover;
+  object-position: var(--bq-grain-point, var(--bq-photo-point, 50% 50%));
+  background: var(--bq-grain-attente, var(--c-surface-2, #e2dac9));
+}
+
+/* grain de pellicule : bruit gris neutre en fusion overlay. Il éclaircit autant qu'il fonce,
+   donc il tient sur une photo claire comme sur une photo sombre sans changer son exposition. */
+.bq-grain--pellicule::after {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='g' x='0' y='0' width='100%25' height='100%25' color-interpolation-filters='sRGB'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' seed='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 1.9 0 0 -0.45 0 1.9 0 0 -0.45 0 1.9 0 0 -0.45 0 0 0 0 1'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23g)'/%3E%3C/svg%3E");
+  opacity: var(--bq-grain-opacite, 0.5);
+  mix-blend-mode: var(--bq-grain-fusion, overlay);
+}
+
 /* sur <body> : le grain couvre la fenêtre et ne défile pas */
 .bq-grain--page::after { position: fixed; z-index: var(--bq-grain-z, 999); }
 

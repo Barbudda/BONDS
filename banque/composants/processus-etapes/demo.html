@@ -7,6 +7,7 @@
   <link rel="stylesheet" href="../../socle/demo.css">
   <link rel="stylesheet" href="./processus-etapes.css">
   <script src="../../socle/demo.js" defer></script>
+  <script src="./processus-etapes.js" defer></script>
   <style>
     h1, h2.titre { margin: 0 0 var(--e-3); max-width: 18ch; font: 400 var(--t-3xl) / var(--lh-serre) var(--f-titre); letter-spacing: var(--ls-titre); }
     .intro { margin: 0 0 var(--e-7); max-width: 54ch; color: var(--c-texte-doux); }
@@ -20,26 +21,31 @@
 
     <ol class="bq-etapes">
       <li class="bq-etapes__etape">
+        <figure class="bq-etapes__photo"><img data-demo-photo="paysage" src="../../socle/photos/paysage.svg" width="1800" height="1200" alt="Trois planches alignées contre le mur de l'atelier" loading="lazy" decoding="async"></figure>
         <h3 class="bq-etapes__titre">Le relevé</h3>
         <p class="bq-etapes__texte">Votre poids, votre niveau, vos spots, et la planche que vous surfez aujourd'hui.</p>
         <p class="bq-etapes__duree">Une heure à l'atelier</p>
       </li>
       <li class="bq-etapes__etape">
+        <figure class="bq-etapes__photo"><img data-demo-photo="detail" src="../../socle/photos/detail.svg" width="1200" height="1500" alt="Un outline tracé au crayon sur un gabarit" loading="lazy" decoding="async"></figure>
         <h3 class="bq-etapes__titre">Le plan</h3>
         <p class="bq-etapes__texte">Cotes, rocker et outline dessinés et envoyés pour accord avant de toucher à la mousse.</p>
         <p class="bq-etapes__duree">Sous une semaine</p>
       </li>
       <li class="bq-etapes__etape bq-etapes__etape--active">
+        <figure class="bq-etapes__photo"><img data-demo-photo="portrait" src="../../socle/photos/portrait.svg" width="1200" height="1600" alt="Le rabot passe sur le pain de mousse" data-bq-point="50% 35%" loading="lazy" decoding="async"></figure>
         <h3 class="bq-etapes__titre">Le shape</h3>
         <p class="bq-etapes__texte">Le pain est dégrossi au rabot puis fini à la main, rails et concaves compris.</p>
         <p class="bq-etapes__duree">Deux jours</p>
       </li>
       <li class="bq-etapes__etape">
+        <figure class="bq-etapes__photo"><img data-demo-photo="carre" src="../../socle/photos/carre.svg" width="1400" height="1400" alt="La résine tirée à la raclette sur le tissu" loading="lazy" decoding="async"></figure>
         <h3 class="bq-etapes__titre">La stratification</h3>
         <p class="bq-etapes__texte">Tissu, résine, pose des boîtiers, ponçage et polissage.</p>
         <p class="bq-etapes__duree">Deux à trois semaines</p>
       </li>
       <li class="bq-etapes__etape">
+        <figure class="bq-etapes__photo"><img data-demo-photo="paysage" src="../../socle/photos/paysage.svg" width="1800" height="1200" alt="La planche finie, posée sur des tréteaux" data-bq-point="70% 40%" loading="lazy" decoding="async"></figure>
         <h3 class="bq-etapes__titre">La remise</h3>
         <p class="bq-etapes__texte">Vous repartez avec la planche et sa fiche de cotes, pour la prochaine.</p>
         <p class="bq-etapes__duree">Sur rendez-vous</p>
@@ -48,7 +54,7 @@
   </section>
 
   <section class="demo-section">
-    <p class="demo-note">Variantes : bq-etapes--verticale et bq-etapes--pointilles</p>
+    <p class="demo-note">Sans photos. Variantes : bq-etapes--verticale et bq-etapes--pointilles</p>
     <h2 class="titre">Le jour de la sortie</h2>
     <ol class="bq-etapes bq-etapes--verticale bq-etapes--pointilles etroit">
       <li class="bq-etapes__etape">

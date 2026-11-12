@@ -14,7 +14,7 @@
 </head>
 <body>
   <section class="demo-section">
-    <p class="demo-note">data-bq-apercu : survolez une ligne, puis parcourez la liste au clavier (Tab)</p>
+    <p class="demo-note">data-bq-apercu : survolez une ligne, puis parcourez la liste au clavier (Tab). Les grandes photos ne sont chargées qu'au premier survol de la liste.</p>
     <h2>Les prestations de l'atelier, de la remise au propre à la protection longue durée</h2>
 
     <ul class="bq-apercu" data-bq-apercu>
@@ -22,16 +22,8 @@
         <a class="bq-apercu__ligne" href="#">
           <span class="bq-apercu__titre">Lavage à la main</span>
           <span class="bq-apercu__detail">une demi-journée</span>
-          <span class="bq-apercu__visuel" aria-hidden="true">
-            <svg viewBox="0 0 320 400" preserveAspectRatio="xMidYMid slice">
-              <rect width="320" height="400" fill="#1f5f8b"/>
-              <circle cx="90" cy="110" r="34" fill="#cfe0ea"/>
-              <circle cx="150" cy="150" r="22" fill="#e7f0f4"/>
-              <circle cx="210" cy="96" r="14" fill="#cfe0ea"/>
-              <circle cx="232" cy="170" r="30" fill="#e7f0f4"/>
-              <path d="M40 290c40-50 200-50 240 0v110H40z" fill="#1f1b16"/>
-              <path d="M70 290c30-30 150-30 180 0" stroke="#cfe0ea" stroke-width="1.5" stroke-linecap="round" fill="none"/>
-            </svg>
+          <span class="bq-apercu__visuel">
+            <img data-demo-photo="portrait" src="../../socle/photos/portrait.svg" width="1200" height="1600" alt="" loading="lazy" decoding="async">
           </span>
         </a>
       </li>
@@ -39,14 +31,8 @@
         <a class="bq-apercu__ligne" href="#">
           <span class="bq-apercu__titre">Polissage et correction</span>
           <span class="bq-apercu__detail">un à deux jours</span>
-          <span class="bq-apercu__visuel" aria-hidden="true">
-            <svg viewBox="0 0 320 400" preserveAspectRatio="xMidYMid slice">
-              <rect width="320" height="400" fill="#1f1b16"/>
-              <circle cx="160" cy="200" r="104" fill="#3d3027"/>
-              <circle cx="160" cy="200" r="74" fill="#b5532c"/>
-              <circle cx="160" cy="200" r="16" fill="#1f1b16"/>
-              <path d="M96 132a94 94 0 0 1 80-26" stroke="#fbf7f0" stroke-width="1.5" stroke-linecap="round" fill="none"/>
-            </svg>
+          <span class="bq-apercu__visuel">
+            <img data-demo-photo="detail" src="../../socle/photos/detail.svg" width="1200" height="1500" alt="" loading="lazy" decoding="async">
           </span>
         </a>
       </li>
@@ -54,13 +40,8 @@
         <a class="bq-apercu__ligne" href="#">
           <span class="bq-apercu__titre">Traitement céramique</span>
           <span class="bq-apercu__detail">deux jours, véhicule immobilisé</span>
-          <span class="bq-apercu__visuel" aria-hidden="true">
-            <svg viewBox="0 0 320 400" preserveAspectRatio="xMidYMid slice">
-              <rect width="320" height="400" fill="#e2dac9"/>
-              <path d="M0 260c80-70 240-70 320 0v140H0z" fill="#5c5348"/>
-              <path d="M160 70c26 34 40 58 40 80a40 40 0 0 1-80 0c0-22 14-46 40-80z" fill="#1f5f8b"/>
-              <path d="M146 150a16 16 0 0 0 14 16" stroke="#cfe0ea" stroke-width="1.5" stroke-linecap="round" fill="none"/>
-            </svg>
+          <span class="bq-apercu__visuel">
+            <img data-demo-photo="carre" src="../../socle/photos/carre.svg" width="1400" height="1400" alt="" loading="lazy" decoding="async">
           </span>
         </a>
       </li>
@@ -68,13 +49,17 @@
         <a class="bq-apercu__ligne" href="#">
           <span class="bq-apercu__titre">Intérieur cuir et tissus</span>
           <span class="bq-apercu__detail">une journée</span>
-          <span class="bq-apercu__visuel" aria-hidden="true">
-            <svg viewBox="0 0 320 400" preserveAspectRatio="xMidYMid slice">
-              <rect width="320" height="400" fill="#8a5a36"/>
-              <rect x="80" y="60" width="160" height="190" rx="36" fill="#6f4628"/>
-              <rect x="60" y="250" width="200" height="90" rx="22" fill="#6f4628"/>
-              <path d="M120 90v130M160 90v130M200 90v130" stroke="#a9794f" stroke-width="1.5" stroke-linecap="round"/>
-            </svg>
+          <span class="bq-apercu__visuel">
+            <img data-demo-photo="portrait" src="../../socle/photos/portrait.svg" width="1200" height="1600" alt="" loading="lazy" decoding="async">
+          </span>
+        </a>
+      </li>
+      <li>
+        <a class="bq-apercu__ligne" href="#">
+          <span class="bq-apercu__titre">Optiques et jantes</span>
+          <span class="bq-apercu__detail">deux heures</span>
+          <span class="bq-apercu__visuel">
+            <img data-demo-photo="paysage" data-bq-point="30% 60%" src="../../socle/photos/paysage.svg" width="1800" height="1200" alt="" loading="lazy" decoding="async">
           </span>
         </a>
       </li>

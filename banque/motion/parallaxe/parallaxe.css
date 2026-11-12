@@ -23,17 +23,47 @@
   to { translate: 0 calc(var(--bq-parallaxe-vitesse, 0.2) * var(--bq-parallaxe-force, 1) * (50vh + 50%)); }
 }
 
-/* Cadre facultatif : une image plus haute que sa fenêtre, qui glisse derrière elle. */
+/* Cadre photo : une photo plus haute que sa fenêtre, qui glisse derrière elle.
+   Le cadre réserve son ratio et porte la teinte d'attente. `overflow: clip` (et non hidden) pour
+   que le cadre ne devienne pas le conteneur de défilement de la timeline view(). */
 .bq-parallaxe__cadre {
   position: relative;
   overflow: hidden;
+  overflow: clip;
+  aspect-ratio: var(--bq-parallaxe-ratio, 3 / 2);
+  background: var(--bq-photo-teinte, var(--c-surface-2, #e2dac9));
 }
-.bq-parallaxe__cadre > [data-bq-parallaxe],
-.bq-parallaxe__cadre > .bq-parallaxe {
+/* Débord calculé : tant que le cadre est à l'écran, le décalage ne dépasse jamais
+   |vitesse| x (demi-écran + demi-cadre). La photo dépasse d'exactement cette valeur en haut et en
+   bas (plus 1 px d'arrondi) : aucun bord ne peut apparaître, et rien n'est agrandi pour rien.
+   Sans vitesse posée (pas de JS, mouvement réduit) le débord est nul : la photo remplit le cadre.
+   --bq-parallaxe-marge, si elle est définie, remplace le calcul. */
+.bq-parallaxe__cadre > :is([data-bq-parallaxe], .bq-parallaxe),
+.bq-parallaxe__cadre > picture > :is([data-bq-parallaxe], .bq-parallaxe) {
+  --bq-parallaxe-debord: var(--bq-parallaxe-marge, calc(
+    max(var(--bq-parallaxe-vitesse, 0), -1 * var(--bq-parallaxe-vitesse, 0))
+    * var(--bq-parallaxe-force, 1) * (50vh + 50%) + 1px
+  ));
   position: absolute;
   left: 0;
-  top: calc(var(--bq-parallaxe-marge, 12%) * -1);
+  top: calc(var(--bq-parallaxe-debord) * -1);
   width: 100%;
-  height: calc(100% + 2 * var(--bq-parallaxe-marge, 12%));
+  height: calc(100% + 2 * var(--bq-parallaxe-debord));
+  max-width: none;
   object-fit: cover;
+  object-position: var(--bq-parallaxe-point, 50% 50%);
+  transition: opacity var(--bq-parallaxe-fondu, var(--d-moyen, 280ms)) linear;
+}
+/* Photo pas encore chargée : la teinte du cadre, puis un fondu court. */
+.bq-parallaxe--attente { opacity: 0; }
+/* Échec : la teinte reste, jamais d'icône cassée. */
+.bq-parallaxe--echec { visibility: hidden; }
+
+@media (prefers-reduced-motion: reduce) {
+  .bq-parallaxe__cadre > :is([data-bq-parallaxe], .bq-parallaxe),
+  .bq-parallaxe__cadre > picture > :is([data-bq-parallaxe], .bq-parallaxe) {
+    top: 0;
+    height: 100%;
+    transition: none;
+  }
 }

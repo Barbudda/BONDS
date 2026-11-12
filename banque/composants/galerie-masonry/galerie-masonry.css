@@ -12,13 +12,26 @@
 }
 .bq-galerie__lien {
   position: relative; display: block;
-  background: var(--c-surface-2, #e2dac9);
+  /* Teinte d'attente : visible avant l'arrivée de la photo, et si le fichier manque. */
+  background: var(--bq-galerie-teinte, var(--c-surface-2, #e2dac9));
   border-radius: var(--bq-galerie-rayon, var(--r-s, 3px));
   overflow: hidden;
   cursor: zoom-in;
 }
-.bq-galerie__lien > * { display: block; width: 100%; height: auto; transition: opacity var(--d-rapide, 160ms) var(--ease-sortie, cubic-bezier(0.16, 1, 0.3, 1)); }
-.bq-galerie__lien:hover > * { opacity: 0.86; }
+.bq-galerie__lien > picture { display: contents; }
+/* width et height sur l'<img> réservent la place : chaque photo garde son format d'origine. */
+.bq-galerie__lien > *,
+.bq-galerie__lien img { display: block; width: 100%; height: auto; transition: opacity var(--bq-galerie-fondu, var(--d-moyen, 280ms)) var(--ease-sortie, cubic-bezier(0.16, 1, 0.3, 1)); }
+.bq-galerie__lien:hover > *,
+.bq-galerie__lien:hover img { opacity: 0.86; }
+.bq-galerie__lien[data-bq-etat="attente"] img { opacity: 0; }
+.bq-galerie__lien[data-bq-etat="echec"] img { visibility: hidden; }
+/* Variante : toutes les vignettes au même format, recadrées sur leur point d'intérêt. */
+.bq-galerie--recadree .bq-galerie__lien img {
+  aspect-ratio: var(--bq-galerie-ratio, 1);
+  object-fit: cover;
+  object-position: var(--bq-galerie-point, 50% 50%);
+}
 .bq-galerie__lien:focus-visible { outline: 2px solid var(--c-focus, #1f5f8b); outline-offset: 3px; }
 .bq-galerie__legende {
   padding-top: var(--e-2, 8px);
@@ -52,8 +65,17 @@
 .bq-galerie-vue__legende .bq-galerie__credit { margin-top: 2px; font-size: var(--t-s, 0.875rem); }
 .bq-galerie-vue__nav { display: flex; gap: var(--e-2, 8px); flex: none; }
 
-.bq-galerie-vue__scene { display: grid; place-items: center; min-height: 0; padding: var(--e-4, 16px) var(--gouttiere, 24px); margin: 0; }
+.bq-galerie-vue__scene { position: relative; display: grid; place-items: center; min-height: 0; padding: var(--e-4, 16px) var(--gouttiere, 24px); margin: 0; }
 .bq-galerie-vue__scene > * { display: block; max-width: 100%; max-height: 100%; width: auto; height: auto; object-fit: contain; }
+/* La photo occupe toute la scène, entière (jamais recadrée), quelle que soit son orientation. */
+.bq-galerie-vue__scene > img {
+  position: absolute; top: var(--e-4, 16px); left: var(--gouttiere, 24px);
+  width: calc(100% - 2 * var(--gouttiere, 24px)); height: calc(100% - 2 * var(--e-4, 16px));
+  max-width: none; max-height: none;
+  transition: opacity var(--d-moyen, 280ms) var(--ease-sortie, cubic-bezier(0.16, 1, 0.3, 1));
+}
+.bq-galerie-vue__scene[data-bq-etat="attente"] > img { opacity: 0; }
+.bq-galerie-vue__scene[data-bq-etat="echec"] > img { visibility: hidden; }
 /* Vignette clonée (pas d'image en grand format) : on l'agrandit dans la scène. */
 .bq-galerie-vue__scene > svg, .bq-galerie-vue__scene > div { width: 100%; height: 100%; }
 
@@ -79,6 +101,6 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .bq-galerie__lien > *, .bq-galerie-vue__bouton { transition: none; }
+  .bq-galerie__lien > *, .bq-galerie__lien img, .bq-galerie-vue__scene > img, .bq-galerie-vue__bouton { transition: none; }
   .bq-galerie-vue[open] { animation: none; }
 }

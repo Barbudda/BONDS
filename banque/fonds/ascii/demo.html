@@ -15,6 +15,15 @@
     .scene small { color: var(--c-texte-doux); font-size: var(--t-s); max-width: 52ch; }
     .blocs { min-height: 70vh; background: var(--c-texte); color: var(--c-fond); }
     .blocs small { color: var(--c-trait); }
+    /* Sur une photo en caractères, le texte se pose sur un aplat : dans le champ, rien ne tient. */
+    .plaque { display: grid; gap: var(--e-3); max-width: 560px; padding: var(--e-5); background: var(--c-fond); }
+    .plaque h1 { font-size: var(--t-3xl); max-width: 14ch; }
+    .plaque p { font-size: var(--t-m); }
+    .planche { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--e-5); padding: var(--e-7) var(--gouttiere); max-width: var(--largeur-max); margin: 0 auto; }
+    .planche figure { margin: 0; display: grid; gap: var(--e-2); align-content: start; }
+    .planche figcaption { font: 400 var(--t-xs) / 1.45 var(--f-mono); color: var(--c-texte-doux); }
+    .planche .nuit { --bq-ascii-fond: #14110f; }
+    @media (max-width: 800px) { .planche { grid-template-columns: 1fr; } }
     .reglages { position: fixed; right: 16px; bottom: 16px; z-index: 40; width: min(300px, calc(100vw - 32px)); max-height: 72vh; overflow: auto; display: grid; gap: var(--e-3); padding: var(--e-4); background: var(--c-fond); border: 1px solid var(--c-trait); border-radius: var(--r-m); box-shadow: var(--ombre-m); font: 400 var(--t-xs) / 1.3 var(--f-mono); }
     .reglages h2 { font: inherit; font-weight: 500; margin: 0; }
     .reglages label { display: grid; grid-template-columns: 1fr auto; gap: 2px 8px; }
@@ -26,9 +35,41 @@
 </head>
 <body>
   <section class="scene">
-    <div data-bq-ascii data-demo-cible></div>
-    <h1>Sites et outils sur mesure, à Biarritz</h1>
-    <p>Développeur indépendant. Je conçois des sites rapides pour les artisans et les commerces du coin, et les petits outils internes qui leur évitent le tableur.</p>
+    <div data-bq-ascii data-demo-cible>
+      <img data-demo-photo="paysage" src="../../socle/photos/paysage.svg" width="1800" height="1200" alt="La côte vue depuis la dune, en fin de journée" data-bq-point="50% 55%" decoding="async">
+    </div>
+    <div class="plaque">
+      <h1>Sites et outils sur mesure, à Biarritz</h1>
+      <p>Développeur indépendant. Je conçois des sites rapides pour les artisans et les commerces du coin, et les petits outils internes qui leur évitent le tableur.</p>
+      <small>La photo est écrite en caractères : leur densité suit sa luminance. Bouton « Mes photos » dans la barre pour essayer avec les vôtres ; la souris épaissit le champ.</small>
+    </div>
+  </section>
+
+  <div class="planche">
+    <figure>
+      <div data-bq-ascii class="bq-ascii--cadre" style="--bq-ascii-ratio: 4 / 5" data-bq-ascii-couleur="photo" data-bq-ascii-taille="9" data-bq-ascii-curseur="0">
+        <img data-demo-photo="portrait" src="../../socle/photos/portrait.svg" width="1200" height="1600" alt="Planche posée contre le mur de l'atelier" loading="lazy" decoding="async">
+      </div>
+      <figcaption>Couleur : chaque caractère prend la teinte de la photo</figcaption>
+    </figure>
+    <figure>
+      <div data-bq-ascii class="bq-ascii--cadre" style="--bq-ascii-ratio: 4 / 5" data-bq-ascii-rampe=" ░▒▓█" data-bq-ascii-taille="12" data-bq-ascii-ondulation="0" data-bq-ascii-curseur="0">
+        <img data-demo-photo="carre" src="../../socle/photos/carre.svg" width="1400" height="1400" alt="Théière en fonte sur la table" loading="lazy" decoding="async">
+      </div>
+      <figcaption>Rampe en blocs, corps de 12 px, image fixe</figcaption>
+    </figure>
+    <figure>
+      <div data-bq-ascii class="bq-ascii--cadre nuit" style="--bq-ascii-ratio: 4 / 5" data-bq-ascii-trait="#e9e2d4" data-bq-ascii-couleur="photo" data-bq-ascii-taille="8" data-bq-ascii-rampe=" .·:;+x%#@" data-bq-ascii-curseur="0">
+        <img data-demo-photo="detail" src="../../socle/photos/detail.svg" width="1200" height="1500" alt="Gouttes d'eau sur un capot noir" loading="lazy" decoding="async">
+      </div>
+      <figcaption>Fond sombre : les lumières portent les caractères, en couleur</figcaption>
+    </figure>
+  </div>
+
+  <section class="scene">
+    <div data-bq-ascii></div>
+    <h1>Sans photo : le champ de bruit</h1>
+    <p>Sans image dans le conteneur, la densité suit un bruit lent qui dérive, à faible opacité sous le texte.</p>
     <small>Passez la souris sur le fond : les caractères se densifient et prennent l'accent autour du curseur. Au doigt, rien ne bouge.</small>
   </section>
 
@@ -39,15 +80,15 @@
     <small>data-bq-ascii-rampe=" ░▒▓" data-bq-ascii-taille="18"</small>
   </section>
 
-  <aside class="reglages" aria-label="Réglages du champ ASCII" data-base="div data-bq-ascii">
-    <h2>Réglages</h2>
-    <label><span>Corps (px)</span><output></output><input type="range" min="8" max="32" step="1" value="14" data-regle="data-bq-ascii-taille"></label>
-    <label><span>Taille du motif (px)</span><output></output><input type="range" min="60" max="900" step="10" value="260" data-regle="data-bq-ascii-motif"></label>
+  <aside class="reglages" aria-label="Réglages du champ ASCII">
+    <h2>Réglages de la photo</h2>
+    <label><span>Couleur</span><select data-regle="data-bq-ascii-couleur"><option value="theme">encre du thème</option><option value="photo">teintes de la photo</option></select></label>
+    <label><span>Corps (px)</span><output></output><input type="range" min="6" max="24" step="1" value="10" data-regle="data-bq-ascii-taille"></label>
+    <label><span>Contraste</span><output></output><input type="range" min="0.5" max="2.5" step="0.05" value="1.2" data-regle="data-bq-ascii-contraste"></label>
+    <label><span>Ondulation (0 : image fixe)</span><output></output><input type="range" min="0" max="0.5" step="0.01" value="0.12" data-regle="data-bq-ascii-ondulation"></label>
     <label><span>Vitesse</span><output></output><input type="range" min="0" max="5" step="0.1" value="1" data-regle="data-bq-ascii-vitesse"></label>
-    <label><span>Cadence (images par seconde)</span><output></output><input type="range" min="2" max="30" step="1" value="12" data-regle="data-bq-ascii-cadence"></label>
-    <label><span>Contraste (vide à droite)</span><output></output><input type="range" min="0.4" max="4" step="0.1" value="1.6" data-regle="data-bq-ascii-contraste"></label>
-    <label><span>Rayon du curseur (px)</span><output></output><input type="range" min="0" max="500" step="10" value="180" data-regle="data-bq-ascii-curseur"></label>
-    <label><span>Opacité</span><output></output><input type="range" min="0.1" max="1" step="0.05" value="0.45" data-regle="data-bq-ascii-opacite"></label>
+    <label><span>Rayon du curseur (px)</span><output></output><input type="range" min="0" max="500" step="10" value="110" data-regle="data-bq-ascii-curseur"></label>
+    <label><span>Opacité</span><output></output><input type="range" min="0.1" max="1" step="0.05" value="1" data-regle="data-bq-ascii-opacite"></label>
     <pre><code></code></pre>
     <button type="button">Copier</button>
   </aside>
@@ -59,23 +100,15 @@
     var champs = Array.prototype.slice.call(panneau.querySelectorAll("[data-regle]"));
     var code = panneau.querySelector("code");
     function appliquer() {
-      var attrs = [], vars = [];
+      var attrs = [];
       champs.forEach(function (c) {
         var nom = c.getAttribute("data-regle");
-        var v = c.value + (c.getAttribute("data-unite") || "");
         var sortie = c.parentNode.querySelector("output");
-        if (sortie) sortie.textContent = v;
-        if (nom.indexOf("--") === 0) {
-          cible.style.setProperty(nom, v);
-          vars.push("  " + nom + ": " + v + ";");
-        } else {
-          cible.setAttribute(nom, v);
-          attrs.push(nom + '="' + v + '"');
-        }
+        if (sortie) sortie.textContent = c.value;
+        cible.setAttribute(nom, c.value);
+        attrs.push(nom + '="' + c.value + '"');
       });
-      var texte = "<" + panneau.getAttribute("data-base") + (attrs.length ? "\n  " + attrs.join("\n  ") : "") + "></div>";
-      if (vars.length) texte += "\n\n" + panneau.getAttribute("data-selecteur") + " {\n" + vars.join("\n") + "\n}";
-      code.textContent = texte;
+      code.textContent = "<div data-bq-ascii\n  " + attrs.join("\n  ") + ">\n  <img src=\"photo.jpg\" alt=\"…\"\n    width=\"1800\" height=\"1200\"\n    data-bq-point=\"50% 55%\">\n</div>";
     }
     panneau.addEventListener("input", appliquer);
     appliquer();
@@ -90,7 +123,9 @@
     // Changement de thème dans la barre : toucher un attribut suffit, la pièce relit ses couleurs.
     document.addEventListener("change", function (e) {
       if (e.target.closest && e.target.closest(".demo-barre")) {
-        setTimeout(function () { cible.setAttribute("data-demo-theme", Date.now()); }, 600);
+        setTimeout(function () {
+          document.querySelectorAll("[data-bq-ascii]").forEach(function (el) { el.setAttribute("data-demo-theme", Date.now()); });
+        }, 600);
       }
     });
   })();

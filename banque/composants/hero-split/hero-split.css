@@ -1,5 +1,5 @@
 /* Hero split : moitié texte, moitié média bord à bord. En mobile le média passe au-dessus et
-   le panneau de texte remonte dessus. CSS seul. */
+   le panneau de texte remonte dessus. Le script est facultatif (aide photo). */
 .bq-hero-split {
   --_fond: var(--bq-hero-split-fond, var(--c-fond, #f3efe6));
   --_texte: var(--c-texte, #1f1b16);
@@ -13,14 +13,21 @@
   color: var(--_texte);
 }
 
-.bq-hero-split__media { position: relative; margin: 0; order: -1; }
+/* Le média est son propre cadre : il porte la teinte d'attente, l'image le remplit. */
+.bq-hero-split__media {
+  position: relative; margin: 0; order: -1; overflow: hidden;
+  background: var(--bq-hero-split-teinte, var(--c-surface-2, #e2dac9));
+}
+.bq-hero-split__media > picture { display: contents; }
 .bq-hero-split__image {
   display: block; width: 100%; height: 100%;
-  aspect-ratio: var(--bq-hero-split-ratio-mobile, 5 / 4);
+  aspect-ratio: var(--bq-hero-split-ratio, var(--bq-hero-split-ratio-mobile, 5 / 4));
   object-fit: cover;
-  object-position: var(--bq-hero-split-cadrage, 50% 50%);
-  background: var(--c-surface-2, #e2dac9);
+  object-position: var(--bq-hero-split-point, var(--bq-hero-split-cadrage, 50% 50%));
+  transition: opacity var(--bq-hero-split-fondu, var(--d-lent, 520ms)) var(--ease-sortie, cubic-bezier(0.16, 1, 0.3, 1));
 }
+.bq-hero-split__media[data-bq-etat="attente"] .bq-hero-split__image { opacity: 0; }
+.bq-hero-split__media[data-bq-etat="echec"] .bq-hero-split__image { visibility: hidden; }
 .bq-hero-split__legende {
   position: absolute; top: 0; right: 0;
   padding: var(--e-1, 4px) var(--e-2, 8px);
@@ -90,5 +97,5 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .bq-hero-split__bouton { transition: none; }
+  .bq-hero-split__bouton, .bq-hero-split__image { transition: none; }
 }

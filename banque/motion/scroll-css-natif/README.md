@@ -23,10 +23,36 @@ final.
 
 <div class="bq-scroll-natif--lecture" aria-hidden="true"></div>
 
-<img class="bq-scroll-natif--deplie" src="…" alt="…">
+<figure>
+  <img class="bq-scroll-natif--deplie"
+       style="--bq-scroll-natif-ratio: 16 / 9; --bq-scroll-natif-point: 50% 60%" data-bq-point="50% 60%"
+       src="table-six-1280.jpg"
+       srcset="table-six-640.jpg 640w, table-six-1280.jpg 1280w, table-six-1920.jpg 1920w"
+       sizes="(min-width: 800px) 760px, 100vw"
+       width="1920" height="1280" alt="La table six dressée, deux assiettes et une carafe"
+       loading="lazy" decoding="async">
+  <figcaption>La table six. Photo : Prénom Nom</figcaption>
+</figure>
 <h2 class="bq-scroll-natif--resserre">Mardi, on goûte tout cru</h2>
 <section class="bq-scroll-natif--fondu">…</section>
 ```
+
+### Avec vos photos
+
+- **La classe va sur l'`<img>`** (ou la `<video>`, ou un `<picture>` : l'image dedans est alors
+  cadrée). Pas de cadre à ajouter, pas de script.
+- **Place réservée** : `width` et `height` sur l'image suffisent. Pour imposer un autre ratio que
+  celui du fichier, `--bq-scroll-natif-ratio: 16 / 9` : la photo est recadrée en cover.
+- **Cadrage** : sans JS, `data-bq-point` n'est lu que là où `attr()` typé existe (Chrome et Edge
+  133+). Pour tous les navigateurs, poser aussi `--bq-scroll-natif-point: 50% 60%` (les deux
+  peuvent cohabiter, comme ci-dessus).
+- **Chargement** : le fond de l'image porte `--bq-photo-teinte`. Si la photo n'est pas encore là
+  quand elle entre à l'écran, le masque se déplie sur la teinte et la photo s'y pose ; avec
+  `loading="lazy"` elle est en pratique demandée bien avant. Une photo qui échoue est recouverte
+  par la teinte (Chrome, Edge, Firefox ; Safari garde son icône).
+- **Poids conseillé** : largeur de la colonne en 2x (1280 à 1920 px, 120 à 250 ko en AVIF ou WebP).
+- **Combien** : deux ou trois photos par article. Le rognage de départ cache 20 % de chaque côté :
+  ne pas mettre le sujet au bord.
 
 Chaque classe est indépendante : ne copier que les blocs utiles (la règle dans `@supports` et son
 `@keyframes`). Le titre qui se resserre part légèrement plus grand que sa place : mettre
@@ -42,6 +68,9 @@ Chaque classe est indépendante : ne copier que les blocs utiles (la règle dans
 | `--bq-scroll-natif-deplie-haut` | `12%` | rognage vertical de départ de l'image |
 | `--bq-scroll-natif-deplie-cote` | `20%` | rognage latéral de départ |
 | `--bq-scroll-natif-deplie-rayon` | `var(--r-l)` | arrondi du masque |
+| `--bq-scroll-natif-ratio` | `auto` (celui du fichier) | ratio imposé à la photo qui se déplie |
+| `--bq-scroll-natif-point` | `50% 50%` | point d'intérêt de la photo (`data-bq-point` est lu aussi, là où `attr()` typé existe) |
+| `--bq-photo-teinte` | `var(--c-surface-2)` | fond de la photo pendant le chargement et en cas d'échec |
 | `--bq-scroll-natif-deplie-debut` / `-fin` | `entry 10%` / `cover 45%` | portion du passage à l'écran où l'image se déplie |
 | `--bq-scroll-natif-resserre-echelle` | `1.12` | taille de départ du titre |
 | `--bq-scroll-natif-resserre-opacite` | `0.3` | opacité de départ du titre |

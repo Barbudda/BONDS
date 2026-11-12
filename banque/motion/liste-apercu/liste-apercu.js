@@ -1,5 +1,9 @@
 /* Liste à aperçu : au survol d'une ligne, un aperçu flottant suit le curseur avec inertie et
    change de contenu ; au clavier, il se pose à côté de la ligne qui a le focus.
+   Photos : une photo par ligne (.bq-apercu__visuel). Les grandes versions de l'aperçu ne sont
+   demandées qu'au premier survol (ou focus) de la liste, à la largeur de l'aperçu (sizes), puis
+   décodées. La bascule d'une ligne à l'autre attend que la photo visée soit décodée : l'ancienne
+   reste affichée entre-temps, il n'y a ni flash ni cadre vide.
    API : BQ.apercu.init(racine?, { inertie, decalage, rotation }) -> { destroy } */
 (function () {
   var BQ = (window.BQ = window.BQ || {});
@@ -10,6 +14,28 @@
     return isNaN(v) ? repli : v;
   }
   function choisir(a, b) { return a != null ? a : b; }
+  function imageDe(el) { return el && (el.tagName === "IMG" ? el : el.querySelector("img")); }
+
+  /* Vignettes des lignes (tous les modes) : point d'intérêt et échec propre. */
+  function habiller(liste) {
+    var imgs = Array.prototype.slice.call(liste.querySelectorAll(".bq-apercu__visuel img"));
+    function ok(e) { e.target.classList.remove("bq-apercu--echec"); }
+    function ko(e) { e.target.classList.add("bq-apercu--echec"); }
+    imgs.forEach(function (img) {
+      var point = img.getAttribute("data-bq-point");
+      if (point) img.style.objectPosition = point;
+      img.addEventListener("load", ok);
+      img.addEventListener("error", ko);
+      if (img.complete && !img.naturalWidth && img.getAttribute("src")) img.classList.add("bq-apercu--echec");
+    });
+    return function () {
+      imgs.forEach(function (img) {
+        img.removeEventListener("load", ok);
+        img.removeEventListener("error", ko);
+        img.classList.remove("bq-apercu--echec");
+      });
+    };
+  }
 
   function monter(liste, options, reduit) {
     var lignes = Array.prototype.slice.call(liste.querySelectorAll(".bq-apercu__ligne"));
@@ -25,18 +51,74 @@
     var cadre = document.createElement("div");
     cadre.className = "bq-apercu__cadre";
     flottant.appendChild(cadre);
+    // Une vue par ligne, vide au départ : les photos n'y sont copiées qu'au premier survol.
     var vues = lignes.map(function (ligne) {
-      var vue = document.createElement("div");
-      vue.className = "bq-apercu__vue";
-      var visuel = ligne.querySelector(".bq-apercu__visuel");
-      if (visuel) {
-        Array.prototype.forEach.call(visuel.childNodes, function (n) { vue.appendChild(n.cloneNode(true)); });
-      }
-      cadre.appendChild(vue);
-      return vue;
+      var el = document.createElement("div");
+      el.className = "bq-apercu__vue";
+      cadre.appendChild(el);
+      return { el: el, visuel: ligne.querySelector(".bq-apercu__visuel"), img: null, origine: null, pret: false, jeton: 0 };
     });
     document.body.appendChild(flottant);
     liste.classList.add("bq-apercu--pret");
+    var charge = false;
+    var voulu = -1;
+
+    /* Une vue est prête quand sa photo est chargée et décodée (ou a échoué : la teinte reste). */
+    function attendre(vue) {
+      var img = vue.img;
+      if (!img) { vue.pret = true; return; }
+      vue.pret = false;
+      var jeton = ++vue.jeton;
+      function fini(echec) {
+        if (jeton !== vue.jeton) return;
+        vue.el.classList.toggle("bq-apercu__vue--echec", !!echec);
+        vue.pret = true;
+        if (vues[voulu] === vue) basculer();
+      }
+      if (img.decode) img.decode().then(function () { fini(false); }, function () { fini(!(img.complete && img.naturalWidth)); });
+      else if (img.complete) fini(!img.naturalWidth);
+      else {
+        img.addEventListener("load", function () { fini(false); }, { once: true });
+        img.addEventListener("error", function () { fini(true); }, { once: true });
+      }
+    }
+
+    /* Premier survol ou focus de la liste : on copie les visuels dans l'aperçu, à sa taille. */
+    function charger() {
+      if (charge) return;
+      charge = true;
+      mesurer();
+      vues.forEach(function (vue) {
+        if (vue.visuel) {
+          Array.prototype.forEach.call(vue.visuel.childNodes, function (n) { vue.el.appendChild(n.cloneNode(true)); });
+        }
+        var img = imageDe(vue.el);
+        vue.img = img;
+        vue.origine = imageDe(vue.visuel);
+        if (img) {
+          img.classList.remove("bq-apercu--echec");
+          if (img.hasAttribute("srcset")) img.sizes = larg + "px";
+          Array.prototype.forEach.call(vue.el.querySelectorAll("source[srcset]"), function (s) { s.sizes = larg + "px"; });
+          img.decoding = "async";
+          img.loading = "eager";
+        }
+        attendre(vue);
+      });
+    }
+
+    /* Les photos des lignes ont changé (bq:photos) : les copies suivent. */
+    function resynchroniser() {
+      if (!charge) return;
+      vues.forEach(function (vue) {
+        var o = vue.origine;
+        if (!o || !vue.img) return;
+        var src = o.getAttribute("src"), srcset = o.getAttribute("srcset");
+        if (vue.img.getAttribute("src") === src && vue.img.getAttribute("srcset") === srcset) return;
+        if (srcset) vue.img.setAttribute("srcset", srcset); else vue.img.removeAttribute("srcset");
+        if (src) vue.img.setAttribute("src", src);
+        attendre(vue);
+      });
+    }
 
     var x = 0, y = 0, tx = 0, ty = 0;
     var larg = 0, haut = 0;
@@ -77,11 +159,17 @@
       raf = requestAnimationFrame(boucle);
     }
 
+    // On vise la ligne i ; la bascule n'a lieu que si sa photo est décodée, sinon à son arrivée.
     function activer(i) {
-      if (i === actif) return;
-      if (actif > -1) vues[actif].classList.remove("bq-apercu__vue--active");
-      actif = i;
-      if (actif > -1) vues[actif].classList.add("bq-apercu__vue--active");
+      voulu = i;
+      charger();
+      basculer();
+    }
+    function basculer() {
+      if (voulu === actif || voulu < 0 || !vues[voulu].pret) return;
+      if (actif > -1) vues[actif].el.classList.remove("bq-apercu__vue--active");
+      actif = voulu;
+      vues[actif].el.classList.add("bq-apercu__vue--active");
     }
 
     function montrer() {
@@ -159,7 +247,10 @@
     function surFocusPerdu() { if (mode === "pose") cacher(); }
     function surScroll() { if (visible && mode === "pose" && lignePosee) poser(lignePosee); }
     function surResize() { if (visible) mesurer(); }
+    function surEntree(e) { if (e.pointerType !== "touch") charger(); }
 
+    liste.addEventListener("pointerenter", surEntree);
+    document.addEventListener("bq:photos", resynchroniser);
     liste.addEventListener("pointerover", surSurvol, { passive: true });
     liste.addEventListener("pointermove", surMouvement, { passive: true });
     liste.addEventListener("pointerleave", surSortie);
@@ -169,6 +260,9 @@
     window.addEventListener("resize", surResize);
 
     return function demonter() {
+      liste.removeEventListener("pointerenter", surEntree);
+      document.removeEventListener("bq:photos", resynchroniser);
+      vues.forEach(function (vue) { vue.jeton++; });
       liste.removeEventListener("pointerover", surSurvol, { passive: true });
       liste.removeEventListener("pointermove", surMouvement, { passive: true });
       liste.removeEventListener("pointerleave", surSortie);
@@ -188,18 +282,21 @@
     options = options || {};
     var listes = Array.prototype.slice.call(racine.querySelectorAll("[data-bq-apercu]"));
     if (racine.matches && racine.matches("[data-bq-apercu]")) listes.unshift(racine);
-    if (!listes.length || !window.matchMedia || !window.PointerEvent) return VIDE;
-    // Au tactile, les vignettes restent dans les lignes.
-    if (!window.matchMedia("(hover: hover) and (pointer: fine)").matches) return VIDE;
-    var reduit = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-
-    var demontages = listes.map(function (l) { return monter(l, options, reduit); }).filter(Boolean);
-    return {
+    if (!listes.length) return VIDE;
+    var demontages = listes.map(habiller);
+    var retour = {
       destroy: function () {
         demontages.forEach(function (d) { d(); });
         demontages = [];
       }
     };
+    if (!window.matchMedia || !window.PointerEvent) return retour;
+    // Au tactile, les vignettes restent dans les lignes.
+    if (!window.matchMedia("(hover: hover) and (pointer: fine)").matches) return retour;
+    var reduit = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+    demontages = demontages.concat(listes.map(function (l) { return monter(l, options, reduit); }).filter(Boolean));
+    return retour;
   }
 
   BQ.apercu = { init: init };

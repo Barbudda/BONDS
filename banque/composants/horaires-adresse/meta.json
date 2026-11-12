@@ -2,14 +2,15 @@
   "id": "composants/horaires-adresse",
   "titre": "Horaires et adresse",
   "categorie": "composants",
-  "resume": "Bloc pratique : horaires de la semaine avec le jour courant mis en avant, statut « ouvert, ferme à » calculé, adresse, itinéraire, plan en SVG sans iframe.",
+  "resume": "Bloc pratique : horaires de la semaine avec le jour courant mis en avant, statut « ouvert, ferme à » calculé, adresse, itinéraire, plan en SVG sans iframe, photo de façade facultative.",
   "tags": [
     "horaires",
     "adresse",
     "plan",
     "svg",
     "ouvert-maintenant",
-    "pratique"
+    "pratique",
+    "photo"
   ],
   "fichiers": [
     "horaires-adresse.css",
@@ -42,10 +43,25 @@
       "nom": "bq-horaires--plan-gauche",
       "defaut": "",
       "effet": "plan à gauche"
+    },
+    {
+      "nom": "bq-horaires__facade",
+      "defaut": "",
+      "effet": "photo de façade facultative, au-dessus du plan"
+    },
+    {
+      "nom": "--bq-horaires-facade-ratio",
+      "defaut": "3 / 2",
+      "effet": "format réservé de la façade"
+    },
+    {
+      "nom": "data-bq-point",
+      "defaut": "50% 50%",
+      "effet": "point d'intérêt de la façade"
     }
   ],
-  "reduced_motion": "Aucune animation hors la transition du lien d'itinéraire, coupée.",
-  "poids": "5,1 ko CSS + 6,2 ko JS (non minifié)",
+  "reduced_motion": "Pas de fondu d'arrivée de la façade, transition du lien d'itinéraire coupée.",
+  "poids": "6,9 ko CSS + 7,7 ko JS (non minifié)",
   "compatibilite": "Navigateurs evergreen (Intl avec fuseau) ; sans JS les horaires restent lisibles, sans statut.",
   "source": "original",
   "licence": "usage libre dans les projets d'Hugo",

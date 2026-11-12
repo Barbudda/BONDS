@@ -2,7 +2,9 @@
    un peu d'inertie. La boucle ne tourne que pendant que le halo se déplace. Rien ne se passe au
    tactile ni en mouvement réduit : le CSS garde le halo à sa place de repos.
    API : BQ.lumiere.init(racine?, { inertie, reposX, reposY }) -> { destroy }
-   Attributs : data-bq-lumiere-inertie, data-bq-lumiere-repos-x, data-bq-lumiere-repos-y. */
+   Attributs : data-bq-lumiere-inertie, data-bq-lumiere-repos-x, data-bq-lumiere-repos-y.
+   Sur photo (data-bq-lumiere="photo" et une <img class="bq-lumiere__photo">) : le script reprend
+   data-bq-point pour le cadrage et retire la photo si elle ne charge pas. Aucun pixel n'est lu. */
 (function () {
   var BQ = (window.BQ = window.BQ || {});
   var ATTR = "data-bq-lumiere";
@@ -19,9 +21,33 @@
     var ancien = vivants.get(el);
     if (ancien) ancien.destroy();
 
+    // Photo sous le halo : cadrage par data-bq-point, retrait propre si elle ne charge pas.
+    var media = el.querySelector(".bq-lumiere__photo");
+    function surErreur() { el.classList.add("bq-lumiere--echec"); }
+    function surCharge() { el.classList.remove("bq-lumiere--echec"); }
+    if (media) {
+      var point = media.getAttribute("data-bq-point") || el.getAttribute("data-bq-point");
+      if (point) el.style.setProperty("--bq-lumiere-point", point);
+      media.addEventListener("error", surErreur);
+      media.addEventListener("load", surCharge);
+      if (media.complete && !media.naturalWidth && media.getAttribute("src")) surErreur();
+    }
+    function lacherMedia() {
+      if (!media) return;
+      media.removeEventListener("error", surErreur);
+      media.removeEventListener("load", surCharge);
+      el.classList.remove("bq-lumiere--echec");
+      el.style.removeProperty("--bq-lumiere-point");
+    }
+
     var souris = window.matchMedia("(hover: hover) and (pointer: fine)").matches;
     var reduit = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    if (!souris || reduit) return RIEN;
+    if (!souris || reduit) {
+      if (!media) return RIEN;
+      var fixe = { destroy: function () { lacherMedia(); vivants.delete(el); } };
+      vivants.set(el, fixe);
+      return fixe;
+    }
 
     var raf = 0, cadre = null, aMesurer = true, pret = false, dedans = false;
     var px = 0, py = 0, cx = 0, cy = 0;
@@ -69,6 +95,7 @@
         el.removeEventListener("pointerleave", surSortie);
         el.style.removeProperty("--bq-lumiere-x");
         el.style.removeProperty("--bq-lumiere-y");
+        lacherMedia();
         vivants.delete(el);
       }
     };

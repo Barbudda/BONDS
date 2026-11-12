@@ -1,5 +1,6 @@
 /* Bloc pratique : statut d'ouverture, horaires de la semaine (jour courant mis en avant par
-   le script), adresse, lien d'itinéraire, et un plan dessiné en SVG (pas d'iframe). */
+   le script), adresse, lien d'itinéraire, un plan dessiné en SVG (pas d'iframe) et, en option,
+   une photo de la façade. */
 .bq-horaires {
   --_texte: var(--c-texte, #1f1b16);
   --_doux: var(--c-texte-doux, #5c5348);
@@ -80,13 +81,43 @@
 .bq-horaires__carte-repere-centre { fill: var(--c-accent-texte, #fbf7f0); }
 .bq-horaires__plan figcaption { font-size: var(--t-xs, 0.75rem); color: var(--_doux); }
 
+/* Photo de façade, facultative : on reconnaît le lieu en arrivant. Le cadre réserve son format
+   et porte la teinte d'attente. */
+.bq-horaires__facade { margin: 0; display: grid; gap: var(--e-2, 8px); align-content: start; }
+.bq-horaires__cadre {
+  position: relative; display: block; overflow: hidden;
+  aspect-ratio: var(--bq-horaires-facade-ratio, 3 / 2);
+  background: var(--bq-horaires-teinte, var(--c-surface-2, #e2dac9));
+  border-radius: var(--bq-horaires-rayon, var(--r-s, 3px));
+}
+.bq-horaires__cadre > picture { display: contents; }
+.bq-horaires__cadre img,
+.bq-horaires__cadre video {
+  display: block; width: 100%; height: 100%;
+  object-fit: cover;
+  object-position: var(--bq-horaires-point, 50% 50%);
+  transition: opacity var(--bq-horaires-fondu, var(--d-lent, 520ms)) var(--ease-sortie, cubic-bezier(0.16, 1, 0.3, 1));
+}
+.bq-horaires__cadre[data-bq-etat="attente"] img { opacity: 0; }
+.bq-horaires__cadre[data-bq-etat="echec"] img,
+.bq-horaires__cadre[data-bq-etat="echec"] video { visibility: hidden; }
+.bq-horaires__facade figcaption { font-size: var(--t-xs, 0.75rem); color: var(--_doux); }
+
 @media (min-width: 860px) {
   .bq-horaires { grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); column-gap: var(--e-7, 64px); align-items: start; }
+  /* Avec la façade : informations à gauche sur toute la hauteur, façade puis plan à droite. */
+  .bq-horaires:has(> .bq-horaires__facade) > .bq-horaires__infos { grid-column: 1; grid-row: 1; }
+  .bq-horaires:has(> .bq-horaires__facade):has(> .bq-horaires__plan) > .bq-horaires__infos { grid-row: 1 / span 2; }
+  .bq-horaires:has(> .bq-horaires__facade) > .bq-horaires__facade,
+  .bq-horaires:has(> .bq-horaires__facade) > .bq-horaires__plan { grid-column: 2; }
+  .bq-horaires--plan-gauche:has(> .bq-horaires__facade) > .bq-horaires__infos { grid-column: 2; }
+  .bq-horaires--plan-gauche:has(> .bq-horaires__facade) > .bq-horaires__facade,
+  .bq-horaires--plan-gauche:has(> .bq-horaires__facade) > .bq-horaires__plan { grid-column: 1; }
   /* Variante : plan à gauche. */
   .bq-horaires--plan-gauche .bq-horaires__plan { order: -1; }
   .bq-horaires--plan-gauche { grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .bq-horaires__itineraire { transition: none; }
+  .bq-horaires__itineraire, .bq-horaires__cadre img { transition: none; }
 }

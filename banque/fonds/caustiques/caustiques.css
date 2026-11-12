@@ -20,3 +20,38 @@
   max-width: none;
   display: block;
 }
+
+/* ---- Sur une vraie photo -------------------------------------------------------------------
+   Une <img> (ou <video>) dans le conteneur remplit le cadre en cover ; le canvas se fond dessus
+   (mix-blend-mode posé par le script). Sans JS ou sans WebGL, la photo reste seule. */
+[data-bq-caustiques] > img,
+[data-bq-caustiques] > picture > img,
+[data-bq-caustiques] > video {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  object-fit: cover;
+  object-position: 50% 50%;
+}
+/* --bq-caustiques-masque limite le filet à une zone de la photo (l'eau, par exemple) */
+.bq-caustiques--photo > .bq-caustiques__toile {
+  -webkit-mask-image: var(--bq-caustiques-masque, none);
+  mask-image: var(--bq-caustiques-masque, none);
+}
+/* photo introuvable : elle se retire, les caustiques reprennent leurs couleurs de thème */
+.bq-caustiques--echec > img,
+.bq-caustiques--echec > picture > img { visibility: hidden; }
+/* voile sous le texte posé sur la photo. 0 : pas de voile */
+.bq-caustiques--photo::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    var(--bq-caustiques-voile-sens, to top),
+    rgb(12 20 24 / var(--bq-caustiques-voile, 0.6)),
+    rgb(12 20 24 / 0) var(--bq-caustiques-voile-fin, 75%)
+  );
+}

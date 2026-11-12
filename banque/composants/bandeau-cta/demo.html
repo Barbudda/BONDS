@@ -7,6 +7,9 @@
   <link rel="stylesheet" href="../../socle/demo.css">
   <link rel="stylesheet" href="./bandeau-cta.css">
   <script src="../../socle/demo.js" defer></script>
+  <!-- Facultatif : la pièce « photo » fournit la mesure du ton, le voile s'allège sur une photo sombre. -->
+  <script src="../photo/photo.js" defer></script>
+  <script src="./bandeau-cta.js" defer></script>
 </head>
 <body>
   <div class="demo-espace">Fin de page : le bandeau vient juste avant le pied de page.</div>
@@ -19,6 +22,23 @@
         <dt>Réponse</dt><dd>Sous deux jours ouvrés, par écrit</dd>
         <dt>Zone</dt><dd>Atelier à Anglet, convoyage possible de Bayonne à Hendaye</dd>
         <dt>Par téléphone</dt><dd><a href="tel:+33500000000">05 00 00 00 00</a>, du mardi au samedi</dd>
+      </dl>
+    </div>
+  </section>
+
+  <div class="demo-espace">Variante : bq-cta--photo, une photo de fond sous un voile. Essayez « Mes photos » avec une photo claire, puis une sombre.</div>
+
+  <section class="bq-cta bq-cta--photo" aria-labelledby="cta-4">
+    <figure class="bq-cta__fond">
+      <img data-demo-photo="paysage" src="../../socle/photos/paysage.svg" width="1800" height="1200" alt="" data-bq-point="50% 60%" loading="lazy" decoding="async">
+      <figcaption class="bq-cta__credit">Photo : crédit à renseigner</figcaption>
+    </figure>
+    <h2 class="bq-cta__phrase" id="cta-4">Passez voir l'atelier avant de <em>commander</em></h2>
+    <div class="bq-cta__action">
+      <a class="bq-cta__bouton" href="#visite">Prendre rendez-vous à l'atelier</a>
+      <dl class="bq-cta__pratique">
+        <dt>Visites</dt><dd>Le vendredi après-midi, sur rendez-vous</dd>
+        <dt>Adresse</dt><dd>Zone artisanale, à dix minutes de la plage</dd>
       </dl>
     </div>
   </section>

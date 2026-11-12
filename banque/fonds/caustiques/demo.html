@@ -13,6 +13,8 @@
     .scene h1 { font: 400 var(--t-hero) / var(--lh-serre) var(--f-titre); letter-spacing: var(--ls-titre); margin: 0; max-width: 11ch; }
     .scene p { margin: 0; max-width: 44ch; font-size: var(--t-l); }
     .scene small { color: var(--c-texte-doux); font-size: var(--t-s); max-width: 52ch; }
+    .photo { color: #f3f6f4; }
+    .photo small { color: #d5e0dc; }
     .lagon { color: #eaf3f1; min-height: 70vh; }
     .lagon small { color: #b9d2ce; }
     .reglages { position: fixed; right: 16px; bottom: 16px; z-index: 40; width: min(300px, calc(100vw - 32px)); max-height: 72vh; overflow: auto; display: grid; gap: var(--e-3); padding: var(--e-4); background: var(--c-fond); border: 1px solid var(--c-trait); border-radius: var(--r-m); box-shadow: var(--ombre-m); font: 400 var(--t-xs) / 1.3 var(--f-mono); }
@@ -25,11 +27,20 @@
   </style>
 </head>
 <body>
-  <section class="scene">
-    <div data-bq-caustiques data-demo-cible></div>
+  <section class="scene photo">
+    <div data-bq-caustiques data-demo-cible>
+      <img data-demo-photo="paysage" src="../../socle/photos/paysage.svg" width="1800" height="1200" alt="Le voilier au mouillage, vu depuis l'annexe" data-bq-point="50% 55%" fetchpriority="high" decoding="async">
+    </div>
     <h1>Sorties en voilier, baie de Quiberon</h1>
     <p>Demi-journée ou journée complète à bord d'un sloop de dix mètres, avec skipper. Départ de Port Haliguen, mouillage à Houat quand le vent le permet.</p>
-    <small>Les couleurs viennent du thème : fond sur --c-surface-2, lumière sur --c-fond, une pointe d'accent dans les creux.</small>
+    <small>Le filet de lumière se pose sur une vraie photo, en fusion. Bouton « Mes photos » dans la barre pour essayer avec les vôtres.</small>
+  </section>
+
+  <section class="scene">
+    <div data-bq-caustiques></div>
+    <h1>Sans photo : les couleurs du thème</h1>
+    <p>Sans image dans le conteneur, le shader peint tout le fond : eau, filet de lumière et creux.</p>
+    <small>Fond sur --c-surface-2, lumière sur --c-fond, une pointe d'accent dans les creux.</small>
   </section>
 
   <section class="scene lagon">
@@ -39,8 +50,11 @@
     <small>data-bq-caustiques-fond, -lumiere, -teinte</small>
   </section>
 
-  <aside class="reglages" aria-label="Réglages des caustiques" data-base="div data-bq-caustiques">
+  <aside class="reglages" aria-label="Réglages des caustiques" data-base="div data-bq-caustiques" data-selecteur="[data-bq-caustiques]">
     <h2>Réglages</h2>
+    <label><span>Fusion sur la photo</span><select data-regle="data-bq-caustiques-fusion"><option value="screen">screen (lumière ajoutée)</option><option value="soft-light">soft-light (doux)</option><option value="overlay">overlay (contrasté)</option></select></label>
+    <label><span>Opacité du filet</span><output></output><input type="range" min="0" max="1" step="0.05" value="0.45" data-regle="data-bq-caustiques-opacite"></label>
+    <label><span>Voile sous le texte</span><output></output><input type="range" min="0" max="1" step="0.05" value="0.6" data-regle="--bq-caustiques-voile"></label>
     <label><span>Vitesse</span><output></output><input type="range" min="0" max="3" step="0.05" value="1" data-regle="data-bq-caustiques-vitesse"></label>
     <label><span>Taille du motif (px)</span><output></output><input type="range" min="80" max="900" step="10" value="320" data-regle="data-bq-caustiques-taille"></label>
     <label><span>Intensité</span><output></output><input type="range" min="0" max="1.5" step="0.05" value="0.6" data-regle="data-bq-caustiques-intensite"></label>
@@ -72,7 +86,7 @@
           attrs.push(nom + '="' + v + '"');
         }
       });
-      var texte = "<" + panneau.getAttribute("data-base") + (attrs.length ? "\n  " + attrs.join("\n  ") : "") + "></div>";
+      var texte = "<" + panneau.getAttribute("data-base") + (attrs.length ? "\n  " + attrs.join("\n  ") : "") + ">\n  <img src=\"photo.jpg\" alt=\"…\"\n    width=\"1800\" height=\"1200\"\n    data-bq-point=\"50% 55%\">\n</div>";
       if (vars.length) texte += "\n\n" + panneau.getAttribute("data-selecteur") + " {\n" + vars.join("\n") + "\n}";
       code.textContent = texte;
     }

@@ -38,6 +38,16 @@ html.bq-prechargeur-actif .bq-prechargeur {
     transform calc(var(--bq-prechargeur-duree, 900ms) * 0.6) var(--ease-entree, cubic-bezier(0.7, 0, 0.84, 0)),
     opacity calc(var(--bq-prechargeur-duree, 900ms) * 0.4) ease;
 }
+/* Détail facultatif : nombre de photos décodées sur le nombre attendu (« 3 / 7 »). */
+.bq-prechargeur__detail {
+  position: absolute;
+  right: var(--gouttiere, 24px);
+  bottom: var(--gouttiere, 24px);
+  font: 500 var(--t-s, 0.875rem) / 1.2 var(--f-mono, ui-monospace, monospace);
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.06em;
+  opacity: 0.7;
+}
 .bq-prechargeur__barre {
   position: absolute;
   left: 0;
@@ -55,6 +65,9 @@ html.bq-prechargeur-actif .bq-prechargeur--sort { transform: translate3d(0, -100
   transform: translate3d(0, -40%, 0);
   opacity: 0;
 }
+
+/* Photo comptée qui a échoué : cachée, le fond de son cadre reste (pas d'icône cassée). */
+.bq-prechargeur--echec { visibility: hidden; }
 
 @media (prefers-reduced-motion: reduce) {
   html.bq-prechargeur-actif { overflow: visible; }

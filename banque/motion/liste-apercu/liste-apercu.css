@@ -37,15 +37,37 @@
   aspect-ratio: var(--bq-apercu-ratio, 4 / 5);
   border-radius: var(--r-s, 3px);
   overflow: hidden;
+  background: var(--bq-photo-teinte, var(--c-surface-2, #e2dac9));
 }
+/* La photo (img, picture, video) remplit la vignette et l'aperçu, cadrée sur data-bq-point. */
 .bq-apercu__visuel > *,
-.bq-apercu__vue > * {
+.bq-apercu__vue > *,
+:is(.bq-apercu__visuel, .bq-apercu__vue) > picture > img {
   display: block;
   width: 100%;
   height: 100%;
   object-fit: cover;
+  object-position: var(--bq-apercu-point, 50% 50%);
 }
+/* Échec de chargement : la teinte reste, pas d'icône cassée. */
+.bq-apercu--echec,
+.bq-apercu__vue--echec img { visibility: hidden; }
 .bq-apercu--pret .bq-apercu__visuel { display: none; }
+
+/* Écran étroit : le détail passe sous le titre, la vignette reste à droite sur les deux lignes.
+   Sans cela un détail un peu long chevauche le titre et pousse la photo hors de l'écran. */
+@media (max-width: 560px) {
+  .bq-apercu__ligne {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    column-gap: var(--e-4, 16px);
+    row-gap: 4px;
+    align-items: center;
+  }
+  .bq-apercu__titre { grid-column: 1; font-size: var(--t-xl, 1.5rem); }
+  .bq-apercu__detail { grid-column: 1; grid-row: 2; }
+  .bq-apercu__visuel { grid-column: 2; grid-row: 1 / span 2; }
+}
 
 /* Les autres lignes s'effacent un peu : on voit laquelle est décrite par l'aperçu. */
 @media (hover: hover) {
@@ -68,7 +90,7 @@
   inset: 0;
   overflow: hidden;
   border-radius: var(--bq-apercu-rayon, var(--r-m, 6px));
-  background: var(--c-surface-2, #e2dac9);
+  background: var(--bq-photo-teinte, var(--c-surface-2, #e2dac9));
   box-shadow: var(--ombre-m, 0 6px 24px -8px rgb(31 27 22 / 0.18));
   opacity: 0;
   transform: scale(0.92);
@@ -80,18 +102,25 @@
   opacity: 1;
   transform: none;
 }
+/* Bascule sans flash : la photo qui sort reste opaque sous celle qui entre pendant tout le fondu
+   (sa transition n'est qu'un délai), puis disparaît d'un coup. On ne voit jamais le fond entre
+   deux photos. */
 .bq-apercu__vue {
   position: absolute;
   inset: 0;
   opacity: 0;
   transform: scale(1.06);
   transition:
-    opacity var(--d-moyen, 280ms) ease,
-    transform var(--d-lent, 520ms) var(--ease-sortie, cubic-bezier(0.16, 1, 0.3, 1));
+    opacity 0s linear var(--d-moyen, 280ms),
+    transform 0s linear var(--d-moyen, 280ms);
 }
 .bq-apercu__vue--active {
+  z-index: 1;
   opacity: 1;
   transform: none;
+  transition:
+    opacity var(--d-moyen, 280ms) ease,
+    transform var(--d-lent, 520ms) var(--ease-sortie, cubic-bezier(0.16, 1, 0.3, 1));
 }
 
 @media (prefers-reduced-motion: reduce) {

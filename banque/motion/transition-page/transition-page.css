@@ -76,10 +76,58 @@ html[data-bq-transition-type="rideau"][data-bq-transition-sens="arriere"]::view-
    <img class="bq-transition-partage" style="--bq-transition-nom: fiche-table"> */
 .bq-transition-partage { view-transition-name: var(--bq-transition-nom, none); }
 
+/* Photo partagée : la vignette de la liste devient la photo du hero de la page suivante.
+   Le cadre réserve son ratio (différent sur chaque page si besoin), porte la teinte d'attente et
+   recadre la photo en cover sur son point d'intérêt. C'est le cadre qui porte le nom partagé :
+   <figure class="bq-transition__photo bq-transition-partage" style="--bq-transition-nom: fiche-first-30"> */
+.bq-transition__photo {
+  position: relative;
+  display: block;
+  margin: 0;
+  overflow: hidden;
+  aspect-ratio: var(--bq-transition-ratio, 4 / 3);
+  border-radius: var(--bq-transition-rayon, var(--r-m, 6px));
+  background: var(--bq-photo-teinte, var(--c-surface-2, #e2dac9));
+}
+.bq-transition__photo > img,
+.bq-transition__photo > video,
+.bq-transition__photo > picture > img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  object-fit: cover;
+  object-position: var(--bq-transition-point, 50% 50%);
+  transition: opacity var(--d-moyen, 280ms) linear;
+}
+.bq-transition__photo > picture { display: block; width: 100%; height: 100%; }
+/* Pas encore chargée (classe posée par le script) : la teinte, puis un fondu court. */
+.bq-transition__photo--attente > img,
+.bq-transition__photo--attente > picture > img { opacity: 0; }
+/* Échec : la teinte reste, jamais d'icône cassée. */
+.bq-transition__photo--echec > img,
+.bq-transition__photo--echec > picture > img { visibility: hidden; }
+
+/* Pendant le voyage, la vignette et le hero n'ont pas le même ratio : chaque capture remplit le
+   cadre en cover (au lieu d'être étirée) et le groupe garde ses coins arrondis. */
+.bq-transition__photo.bq-transition-partage { view-transition-class: bq-transition-photo; }
+::view-transition-group(.bq-transition-photo) {
+  overflow: clip;
+  border-radius: var(--bq-transition-rayon, var(--r-m, 6px));
+}
+::view-transition-old(.bq-transition-photo),
+::view-transition-new(.bq-transition-photo) {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
 @media (prefers-reduced-motion: reduce) {
   ::view-transition-group(*),
   ::view-transition-old(*),
   ::view-transition-new(*) {
     animation: none !important;
   }
+  .bq-transition__photo > img,
+  .bq-transition__photo > picture > img { transition: none; }
 }

@@ -1,6 +1,9 @@
 /* Caustiques : lumière d'eau en shader WebGL, un triangle plein cadre.
    API : BQ.caustiques.init(racine?, { vitesse, taille, intensite, finesse, profondeur, echelle,
    dpr, instant, fond, lumiere, teinte }) -> { destroy }
+   Sur photo : si le conteneur contient une <img> (ou une <video>), le filet de lumière se pose
+   par-dessus en mix-blend-mode. Options en plus : { fusion: "screen"|"soft-light"|"overlay",
+   opacite }, cadrage par data-bq-point. Rien ne lit les pixels : aucune contrainte CORS.
    Les mêmes réglages existent en attributs data-bq-caustiques-<nom> et sont relus à chaud. */
 (function () {
   var BQ = (window.BQ = window.BQ || {});
@@ -79,6 +82,34 @@
       gl = toile.getContext("webgl", { alpha: false, antialias: false, depth: false, stencil: false, powerPreference: "low-power" });
     } catch (e) {}
 
+    // Variante « sur photo » : le média reste un vrai élément du DOM, le canvas se fond dessus.
+    var media = el.querySelector("img, video"), echec = false;
+    function classe(nom, oui) {
+      if (el.classList.contains(nom) !== oui) el.classList.toggle(nom, oui);
+    }
+    function cadrer() {
+      if (!media) return;
+      var point = media.getAttribute("data-bq-point") || el.getAttribute("data-bq-point") || "";
+      if (media.style.objectPosition !== point && (point || media.style.objectPosition)) media.style.objectPosition = point;
+      classe("bq-caustiques--photo", !echec);
+      classe("bq-caustiques--echec", echec);
+    }
+    function surErreur() { echec = true; cadrer(); if (gl && relire) { relire(); tailler(); } }
+    function surCharge() { if (!echec) return; echec = false; cadrer(); if (gl && relire) { relire(); tailler(); } }
+    if (media) {
+      cadrer();
+      media.addEventListener("error", surErreur);
+      media.addEventListener(media.tagName === "VIDEO" ? "loadeddata" : "load", surCharge);
+      if (media.tagName === "IMG" && media.complete && !media.naturalWidth && media.getAttribute("src")) { echec = true; cadrer(); }
+    }
+    function lacherMedia() {
+      if (!media) return;
+      media.removeEventListener("error", surErreur);
+      media.removeEventListener(media.tagName === "VIDEO" ? "loadeddata" : "load", surCharge);
+      media.style.objectPosition = "";
+      el.classList.remove("bq-caustiques--photo", "bq-caustiques--echec");
+    }
+
     var u = {};
     function compiler() {
       function shader(type, source) {
@@ -113,7 +144,7 @@
     if (!gl) {
       // WebGL indisponible : le fond CSS statique du conteneur reste seul.
       el.classList.add("bq-caustiques--repli");
-      var repli = { destroy: function () { el.classList.remove("bq-caustiques--repli"); vivants.delete(el); } };
+      var repli = { destroy: function () { el.classList.remove("bq-caustiques--repli"); lacherMedia(); vivants.delete(el); } };
       vivants.set(el, repli);
       return repli;
     }
@@ -136,9 +167,25 @@
       o.echelle = Math.min(1, Math.max(0.1, nombre(el, options, "echelle", 1)));
       o.dpr = nombre(el, options, "dpr", 1.5);
       o.instant = nombre(el, options, "instant", 8);
-      o.fond = couleur(el, sonde, options, "fond", "var(--bq-caustiques-fond, var(--c-surface-2, #e2dac9))");
-      o.lumiere = couleur(el, sonde, options, "lumiere", "var(--bq-caustiques-lumiere, var(--c-fond, #f3efe6))");
-      o.teinte = couleur(el, sonde, options, "teinte", "var(--bq-caustiques-teinte, var(--c-accent, #b5532c))");
+      cadrer();
+      if (media && !echec) {
+        // Sur photo, le fond du shader est la couleur neutre de la fusion : noir pour screen
+        // (seule la lumière s'ajoute), gris moyen pour soft-light et overlay (les creux foncent
+        // un peu la photo, le filet l'éclaire).
+        var fusion = el.getAttribute(ATTR + "-fusion") || options.fusion || "screen";
+        var additif = fusion === "screen" || fusion === "lighten" || fusion === "plus-lighter" || fusion === "color-dodge";
+        o.fond = additif ? [0, 0, 0] : [0.5, 0.5, 0.5];
+        o.teinte = additif ? [0, 0, 0] : [0.2, 0.2, 0.2];
+        o.lumiere = couleur(el, sonde, options, "lumiere", "var(--bq-caustiques-lumiere, #fff4dc)");
+        toile.style.mixBlendMode = fusion;
+        toile.style.opacity = Math.min(1, Math.max(0, nombre(el, options, "opacite", 0.45)));
+      } else {
+        o.fond = couleur(el, sonde, options, "fond", "var(--bq-caustiques-fond, var(--c-surface-2, #e2dac9))");
+        o.lumiere = couleur(el, sonde, options, "lumiere", "var(--bq-caustiques-lumiere, var(--c-fond, #f3efe6))");
+        o.teinte = couleur(el, sonde, options, "teinte", "var(--bq-caustiques-teinte, var(--c-accent, #b5532c))");
+        toile.style.mixBlendMode = "";
+        toile.style.opacity = "";
+      }
     }
 
     function dessiner() {
@@ -185,6 +232,7 @@
       if (visible) demarrer(); else arreter();
     });
     var mo = new MutationObserver(function () { relire(); tailler(); });
+    if (media) mo.observe(media, { attributes: true, attributeFilter: ["data-bq-point"] });
     function surVisibilite() { if (document.hidden) arreter(); else demarrer(); }
     function surMouvement() { arreter(); dessiner(); demarrer(); }
     function surPerte(e) { e.preventDefault(); perdu = true; arreter(); }
@@ -215,6 +263,7 @@
         if (perte) perte.loseContext();
         toile.remove();
         sonde.remove();
+        lacherMedia();
         vivants.delete(el);
       }
     };

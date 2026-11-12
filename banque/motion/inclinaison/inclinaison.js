@@ -1,5 +1,8 @@
 /* Inclinaison : la carte penche de quelques degrés vers le curseur, un reflet suit, et tout
    revient à plat en douceur à la sortie. Boucle rAF par carte, arrêtée dès le repos.
+   Photos : dans un cadre .bq-inclinaison__photo, data-bq-point devient object-position, la teinte
+   tient la place jusqu'au chargement, une image qui échoue est cachée (aussi au tactile et en
+   mouvement réduit, où la carte reste à plat).
    API : BQ.inclinaison.init(racine?, { max, lissage, perspective, reflet }) -> { destroy } */
 (function () {
   var BQ = (window.BQ = window.BQ || {});
@@ -11,6 +14,37 @@
   }
   function choisir(a, b) { return a != null ? a : b; }
   function borner(v, min, max) { return Math.max(min, Math.min(max, v)); }
+
+  /* Contrat photo des cadres d'une carte. Renvoie de quoi se débrancher. */
+  function habiller(el, fondu) {
+    var cadres = Array.prototype.slice.call(el.querySelectorAll(".bq-inclinaison__photo"));
+    if (el.classList.contains("bq-inclinaison__photo")) cadres.unshift(el);
+    var defaire = [];
+    cadres.forEach(function (cadre) {
+      if (cadre.hasAttribute("data-bq-inclinaison-suivi")) return;
+      var img = cadre.querySelector("img");
+      var point = (img && img.getAttribute("data-bq-point")) || cadre.getAttribute("data-bq-point");
+      if (point) cadre.style.setProperty("--bq-inclinaison-point", point);
+      if (!img) return;
+      cadre.setAttribute("data-bq-inclinaison-suivi", "");
+      function ok() { cadre.classList.remove("bq-inclinaison__photo--attente", "bq-inclinaison__photo--echec"); }
+      function ko() {
+        cadre.classList.remove("bq-inclinaison__photo--attente");
+        cadre.classList.add("bq-inclinaison__photo--echec");
+      }
+      img.addEventListener("load", ok);
+      img.addEventListener("error", ko);
+      if (!img.complete) { if (fondu) cadre.classList.add("bq-inclinaison__photo--attente"); }
+      else if (!img.naturalWidth && img.getAttribute("src")) ko();
+      defaire.push(function () {
+        img.removeEventListener("load", ok);
+        img.removeEventListener("error", ko);
+        cadre.classList.remove("bq-inclinaison__photo--attente", "bq-inclinaison__photo--echec");
+        cadre.removeAttribute("data-bq-inclinaison-suivi");
+      });
+    });
+    return function () { defaire.forEach(function (f) { f(); }); };
+  }
 
   function monter(el, options) {
     // 6 degrés par défaut ; au-delà de 12 l'effet devient un gadget, on plafonne.
@@ -118,17 +152,21 @@
     options = options || {};
     var els = Array.prototype.slice.call(racine.querySelectorAll("[data-bq-inclinaison]"));
     if (racine.matches && racine.matches("[data-bq-inclinaison]")) els.unshift(racine);
-    if (!els.length || !window.matchMedia || !window.PointerEvent) return VIDE;
-    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return VIDE;
-    if (!window.matchMedia("(hover: hover) and (pointer: fine)").matches) return VIDE;
-
-    var demontages = els.map(function (el) { return monter(el, options); });
-    return {
+    if (!els.length) return VIDE;
+    var reduit = !!window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    var demontages = els.map(function (el) { return habiller(el, !reduit); });
+    var retour = {
       destroy: function () {
         demontages.forEach(function (d) { d(); });
         demontages = [];
       }
     };
+    if (!window.matchMedia || !window.PointerEvent) return retour;
+    if (reduit) return retour;
+    if (!window.matchMedia("(hover: hover) and (pointer: fine)").matches) return retour;
+
+    demontages = demontages.concat(els.map(function (el) { return monter(el, options); }));
+    return retour;
   }
 
   BQ.inclinaison = { init: init };

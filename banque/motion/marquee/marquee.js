@@ -2,7 +2,10 @@
    - la duplication de la piste si le HTML n'en contient qu'une (copie aria-hidden, hors tabulation) ;
    - une vitesse en px/s, constante quelle que soit la longueur du contenu ;
    - la variante liée au scroll (data-bq-marquee-scroll) ;
-   - un bouton de pause (data-bq-marquee-bouton="id du bandeau").
+   - un bouton de pause (data-bq-marquee-bouton="id du bandeau") ;
+   - pour un bandeau de photos (.bq-marquee--photos) : copie décorative (alt vide), photos de la
+     copie tenues identiques à celles de la piste (sinon le raccord saute), chargement de toutes
+     les photos dès que le bandeau approche de l'écran, point d'intérêt et échec propre.
    API : BQ.marquee.init(racine?, { vitesse, scroll }) -> { destroy } */
 (function () {
   var BQ = (window.BQ = window.BQ || {});
@@ -30,6 +33,60 @@
       if (p.getAttribute("aria-hidden") !== "true") return;
       Array.prototype.forEach.call(p.querySelectorAll(FOCUSABLES), function (f) { f.setAttribute("tabindex", "-1"); });
     });
+
+    /* ---- Photos ---- */
+    var imgsPiste = Array.prototype.slice.call(pistes[0].querySelectorAll("img"));
+    var ioPhotos = null;
+    function cadreDe(img) { return img.closest ? img.closest(".bq-marquee__photo") : null; }
+    // La copie montre exactement les mêmes fichiers que la piste, sans texte alternatif.
+    function synchroniser() {
+      for (var p = 1; p < pistes.length; p++) {
+        var imgs = pistes[p].querySelectorAll("img");
+        if (imgs.length !== imgsPiste.length) continue;
+        for (var i = 0; i < imgs.length; i++) {
+          var o = imgsPiste[i], c = imgs[i];
+          var src = o.getAttribute("src"), srcset = o.getAttribute("srcset");
+          if (c.getAttribute("srcset") !== srcset) { if (srcset) c.setAttribute("srcset", srcset); else c.removeAttribute("srcset"); }
+          if (src && c.getAttribute("src") !== src) c.setAttribute("src", src);
+          if (pistes[p].getAttribute("aria-hidden") === "true") c.alt = "";
+        }
+      }
+    }
+    function surImage(e) {
+      var img = e.target;
+      if (!img || img.tagName !== "IMG") return;
+      var cadre = cadreDe(img);
+      if (cadre) cadre.classList.toggle("bq-marquee__photo--echec", e.type === "error");
+      if (e.type === "load" && !reduit) mesurer();
+    }
+    function toutCharger() {
+      Array.prototype.forEach.call(el.querySelectorAll("img[loading=lazy]"), function (img) { img.loading = "eager"; });
+    }
+    if (imgsPiste.length) {
+      Array.prototype.forEach.call(el.querySelectorAll("img"), function (img) {
+        var cadre = cadreDe(img);
+        var point = img.getAttribute("data-bq-point") || (cadre && cadre.getAttribute("data-bq-point"));
+        if (point) img.style.objectPosition = point;
+        if (cadre && img.complete && !img.naturalWidth && img.getAttribute("src")) cadre.classList.add("bq-marquee__photo--echec");
+      });
+      synchroniser();
+      // load et error ne remontent pas : on les prend en phase de capture sur le bandeau.
+      el.addEventListener("load", surImage, true);
+      el.addEventListener("error", surImage, true);
+      document.addEventListener("bq:photos", synchroniser);
+      if (reduit) {
+        // À l'arrêt, les photos restent en chargement différé ordinaire.
+      } else if ("IntersectionObserver" in window) {
+        ioPhotos = new IntersectionObserver(function (entrees) {
+          if (!entrees.some(function (e) { return e.isIntersecting; })) return;
+          ioPhotos.disconnect();
+          toutCharger();
+        }, { rootMargin: "100% 0px 100% 0px" });
+        ioPhotos.observe(el);
+      } else {
+        toutCharger();
+      }
+    }
 
     var vitesse = nombre(el, "data-bq-marquee-vitesse", options.vitesse != null ? options.vitesse : 60);
     var lie = el.hasAttribute("data-bq-marquee-scroll") || options.scroll != null;
@@ -121,6 +178,10 @@
     return function demonter() {
       if (ro) ro.disconnect();
       if (io) io.disconnect();
+      if (ioPhotos) ioPhotos.disconnect();
+      el.removeEventListener("load", surImage, true);
+      el.removeEventListener("error", surImage, true);
+      document.removeEventListener("bq:photos", synchroniser);
       if (raf) cancelAnimationFrame(raf);
       raf = 0;
       el.removeEventListener("pointerenter", surEntree);

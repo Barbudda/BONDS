@@ -1,5 +1,6 @@
 /* Page 404 : dit ce qui s'est passé, puis donne trois sorties (accueil, recherche, pages
-   principales). Le grand « 404 » est décoratif, le vrai titre est une phrase. */
+   principales). Le grand « 404 » est décoratif, le vrai titre est une phrase. Variante avec
+   une photo, sur laquelle le code vient se poser. */
 .bq-erreur {
   --_texte: var(--c-texte, #1f1b16);
   --_doux: var(--c-texte-doux, #5c5348);
@@ -86,9 +87,65 @@
   .bq-erreur__sorties { grid-template-columns: minmax(0, 4fr) minmax(0, 7fr); column-gap: var(--e-8, 104px); }
 }
 
+/* Variante : avec une photo. En mobile elle ouvre la page, sur grand écran elle tient la
+   colonne de droite. Le code d'erreur se pose dans son angle bas gauche, sur un voile. */
+.bq-erreur__photo {
+  position: relative; margin: 0; overflow: hidden;
+  aspect-ratio: var(--bq-erreur-ratio, var(--_ratio, 16 / 10));
+  max-height: var(--bq-erreur-photo-max, 62svh);
+  width: 100%;
+  background: var(--bq-erreur-teinte, var(--c-surface-2, #e2dac9));
+  border-radius: var(--bq-erreur-rayon, var(--r-s, 3px));
+}
+.bq-erreur__photo > picture { display: contents; }
+.bq-erreur__photo img,
+.bq-erreur__photo video {
+  display: block; width: 100%; height: 100%;
+  object-fit: cover;
+  object-position: var(--bq-erreur-point, 50% 50%);
+  transition: opacity var(--bq-erreur-fondu, var(--d-lent, 520ms)) var(--ease-sortie, cubic-bezier(0.16, 1, 0.3, 1));
+}
+.bq-erreur__photo[data-bq-etat="attente"] img { opacity: 0; }
+.bq-erreur__photo[data-bq-etat="echec"] img,
+.bq-erreur__photo[data-bq-etat="echec"] video { visibility: hidden; }
+/* Voile bas, sous le code : dense par défaut (photo inconnue ou claire), allégé si le script
+   a mesuré une photo sombre à cet endroit. */
+.bq-erreur__photo::after {
+  content: ""; position: absolute; inset: 40% 0 0 0;
+  background: linear-gradient(to top, rgb(16 14 12 / var(--bq-erreur-voile, var(--_dose, 0.66))), rgb(16 14 12 / 0));
+  pointer-events: none;
+}
+.bq-erreur--photo[data-bq-ton="sombre"] { --_dose: 0.25; }
+.bq-erreur__credit {
+  position: absolute; z-index: 1; right: var(--e-2, 8px); bottom: var(--e-2, 8px);
+  max-width: calc(100% - 16px); padding: 3px 7px;
+  font: 400 11px / 1.4 var(--f-texte, system-ui, sans-serif);
+  color: #f6f2ea; background: rgb(20 18 15 / 0.55);
+  border-radius: var(--r-s, 3px);
+}
+.bq-erreur--photo { grid-template-areas: "photo" "message" "sorties"; }
+.bq-erreur--photo .bq-erreur__photo { grid-area: photo; }
+.bq-erreur--photo .bq-erreur__message { grid-area: message; }
+.bq-erreur--photo .bq-erreur__sorties { grid-area: sorties; }
+.bq-erreur--photo .bq-erreur__code {
+  position: relative; right: auto; top: auto; z-index: 1;
+  grid-area: photo; align-self: end; justify-self: start;
+  padding: 0 0 0.06em 0.1em;
+  font-size: var(--bq-erreur-taille-code, clamp(5rem, 20vw, 11rem));
+  color: var(--bq-erreur-encre-code, #f6f2ea);
+}
+@media (min-width: 860px) {
+  .bq-erreur--photo {
+    --_ratio: 4 / 5;
+    grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); column-gap: var(--e-7, 64px);
+    grid-template-areas: "message photo" "sorties sorties";
+    align-items: end;
+  }
+}
+
 /* Variante : bloc intégré à une page qui a déjà en-tête et pied (pas de pleine hauteur). */
 .bq-erreur--integree { --bq-erreur-hauteur: 0px; }
 
 @media (prefers-reduced-motion: reduce) {
-  .bq-erreur__bouton, .bq-erreur__liens strong { transition: none; }
+  .bq-erreur__bouton, .bq-erreur__liens strong, .bq-erreur__photo img { transition: none; }
 }

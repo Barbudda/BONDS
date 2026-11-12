@@ -12,6 +12,16 @@
     .scene h1 { font: 400 var(--t-hero) / var(--lh-serre) var(--f-titre); letter-spacing: var(--ls-titre); margin: 0; max-width: 11ch; }
     .scene p { margin: 0; max-width: 44ch; font-size: var(--t-l); }
     .scene small { color: var(--c-texte-doux); font-size: var(--t-s); max-width: 52ch; }
+    .photo { position: relative; color: #f6f2ea; }
+    .photo small { color: #e4dccd; }
+    .photo .voile { position: absolute; inset: 0; z-index: -1; background: linear-gradient(to top, rgb(16 14 12 / 0.72), rgb(16 14 12 / 0.1) 75%); }
+    .planche { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--e-5); padding: var(--e-7) var(--gouttiere); max-width: var(--largeur-max); margin: 0 auto; }
+    .planche > div { display: grid; gap: var(--e-2); align-content: start; }
+    .planche figure { margin: 0; --bq-grain-ratio: 4 / 5; }
+    .planche figure:not(.bq-grain) { position: relative; isolation: isolate; aspect-ratio: 4 / 5; }
+    .planche figure:not(.bq-grain) img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+    .planche p { margin: 0; font: 400 var(--t-xs) / 1.45 var(--f-mono); color: var(--c-texte-doux); }
+    @media (max-width: 800px) { .planche { grid-template-columns: 1fr; } }
     .nuit { background: #1d1a17; color: #efe9dd; padding: var(--e-8) var(--gouttiere); }
     .nuit h2 { font: 400 var(--t-3xl) / var(--lh-serre) var(--f-titre); letter-spacing: var(--ls-titre); margin: 0 0 var(--e-4); max-width: 16ch; }
     .nuit p { margin: 0; max-width: 46ch; color: #c9c0b1; }
@@ -25,10 +35,39 @@
   </style>
 </head>
 <body>
-  <section class="scene bq-grain" data-demo-cible>
+  <section class="scene photo bq-grain bq-grain--pellicule" data-demo-cible>
+    <img class="bq-grain__photo" data-demo-photo="paysage" src="../../socle/photos/paysage.svg" width="1800" height="1200" alt="La côte vue depuis la dune, en fin de journée" style="--bq-grain-point: 50% 55%" fetchpriority="high" decoding="async">
+    <div class="voile"></div>
     <h1>Argentique, bords de mer</h1>
     <p>Séries tirées à l'agrandisseur, du Cap Ferret à Douarnenez. Les planches-contact sont visibles à l'atelier sur rendez-vous.</p>
-    <small>Le grain couvre toute la section, texte compris. Réglez-le jusqu'à ce qu'on le sente sans le voir.</small>
+    <small>Le grain est posé sur une vraie photo, texte compris. Bouton « Mes photos » dans la barre pour essayer avec les vôtres, puis réglez-le jusqu'à ce qu'on le sente sans le voir.</small>
+  </section>
+
+  <div class="planche">
+    <div>
+      <figure>
+        <img data-demo-photo="portrait" src="../../socle/photos/portrait.svg" width="1200" height="1600" alt="Planche posée contre le mur de l'atelier" loading="lazy" decoding="async">
+      </figure>
+      <p>Sans grain : la photo telle qu'elle sort de l'appareil</p>
+    </div>
+    <div>
+      <figure class="bq-grain bq-grain--pellicule">
+        <img class="bq-grain__photo" data-demo-photo="portrait" src="../../socle/photos/portrait.svg" width="1200" height="1600" alt="Planche posée contre le mur de l'atelier" loading="lazy" decoding="async">
+      </figure>
+      <p>bq-grain--pellicule : bruit neutre en overlay, opacité 0.5, pour toute photo</p>
+    </div>
+    <div>
+      <figure class="bq-grain bq-grain--clair bq-grain--anime" style="--bq-grain-opacite: 0.3; --bq-grain-fusion: screen;">
+        <img class="bq-grain__photo" data-demo-photo="detail" src="../../socle/photos/detail.svg" width="1200" height="1500" alt="Gouttes d'eau sur un capot noir" loading="lazy" decoding="async">
+      </figure>
+      <p>bq-grain--clair en screen, opacité 0.3, animé : pour une photo sombre</p>
+    </div>
+  </div>
+
+  <section class="scene bq-grain">
+    <h1>Sans photo : un aplat</h1>
+    <p>La même classe sur une surface unie casse son aspect trop lisse et masque le banding d'un dégradé.</p>
+    <small>Grains sombres, opacité 0.22, fusion normale.</small>
   </section>
 
   <section class="nuit bq-grain bq-grain--clair bq-grain--anime">
@@ -38,11 +77,12 @@
 
   <aside class="reglages" aria-label="Réglages du grain" data-base="section" data-classe="bq-grain" data-selecteur=".bq-grain">
     <h2>Réglages</h2>
-    <label><span>Opacité</span><output></output><input type="range" min="0" max="0.6" step="0.01" value="0.22" data-regle="--bq-grain-opacite"></label>
+    <label><span>Opacité</span><output></output><input type="range" min="0" max="1" step="0.01" value="0.5" data-regle="--bq-grain-opacite"></label>
     <label><span>Taille de la tuile</span><output></output><input type="range" min="120" max="700" step="10" value="300" data-unite="px" data-regle="--bq-grain-taille"></label>
     <label><span>Cadence (si animé)</span><output></output><input type="range" min="0.3" max="2" step="0.1" value="0.8" data-unite="s" data-regle="--bq-grain-cadence"></label>
+    <label><span>Grain</span><select data-regle="classe"><option value="bq-grain--pellicule" selected>pellicule (neutre)</option><option value="">sombre</option><option value="bq-grain--clair">clair</option></select></label>
     <label><span>Mouvement</span><select data-regle="classe"><option value="">fixe</option><option value="bq-grain--anime">animé</option></select></label>
-    <label><span>Fusion</span><select data-regle="--bq-grain-fusion"><option>normal</option><option>multiply</option><option>overlay</option><option>soft-light</option></select></label>
+    <label><span>Fusion</span><select data-regle="--bq-grain-fusion"><option>overlay</option><option>soft-light</option><option>multiply</option><option>screen</option><option>normal</option></select></label>
     <pre><code></code></pre>
     <button type="button">Copier</button>
   </aside>

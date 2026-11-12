@@ -25,15 +25,41 @@ l'aperçu se pose à côté de la ligne qui a le focus.
     <a class="bq-apercu__ligne" href="/prestations/lavage">
       <span class="bq-apercu__titre">Lavage à la main</span>
       <span class="bq-apercu__detail">une demi-journée</span>
-      <span class="bq-apercu__visuel" aria-hidden="true"><img src="lavage.jpg" alt=""></span>
+      <span class="bq-apercu__visuel">
+        <img src="lavage-160.jpg"
+             srcset="lavage-160.jpg 160w, lavage-400.jpg 400w, lavage-720.jpg 720w"
+             sizes="72px"
+             width="720" height="900" alt="" data-bq-point="40% 55%"
+             loading="lazy" decoding="async">
+      </span>
     </a>
   </li>
   …
 </ul>
 ```
 
-Le contenu de `.bq-apercu__visuel` (image, SVG, vidéo muette) est copié dans l'aperçu. Une ligne
-sans visuel affiche un aperçu vide de la couleur `--c-surface-2`.
+Une photo par ligne, dans `.bq-apercu__visuel` (`<img>`, `<picture>` ou vidéo muette). Elle sert
+deux fois : en vignette dans la ligne (tactile, sans JS) et en grand dans l'aperçu flottant. Le
+titre de la ligne dit déjà de quoi il s'agit : `alt=""`. Une ligne sans visuel affiche un aperçu
+vide de la couleur `--bq-photo-teinte`.
+
+### Avec vos photos
+
+- **Tailles** : trois largeurs suffisent, 160 px (vignette de 72 px en 2x), 400 et 720 px (aperçu
+  de 200 à 340 px, en 1x et 2x). Le `sizes="72px"` du balisage vaut pour la vignette ; le script
+  pose lui-même `sizes` à la largeur de l'aperçu sur ses copies. Compter 30 à 60 ko pour le 720.
+- **Préchargement** : rien n'est chargé pour l'aperçu tant que la souris n'est pas entrée dans la
+  liste (ou qu'une ligne n'a pas le focus). À ce moment, toutes les photos de la liste sont
+  demandées et décodées en tâche de fond. Garder `loading="lazy"` sur les vignettes : sur
+  ordinateur elles sont masquées par le script, et celles qui sont sous le premier écran ne sont
+  alors jamais téléchargées.
+- **Bascule sans flash** : en passant d'une ligne à l'autre, la photo précédente reste affichée
+  tant que la suivante n'est pas décodée, puis la nouvelle fond par-dessus. On ne voit jamais le
+  fond de l'aperçu entre deux photos, ni une photo à moitié chargée.
+- **Cadrage** : toutes les photos sont recadrées au même ratio (`--bq-apercu-ratio`, 4:5 par
+  défaut). `data-bq-point="40% 55%"` sur l'image garde le sujet, en vignette comme en aperçu.
+- **Combien** : une par ligne, une douzaine de lignes au plus. Une photo qui échoue laisse la
+  teinte, sans icône cassée.
 
 ## Réglages
 
@@ -49,9 +75,11 @@ sans visuel affiche un aperçu vide de la couleur `--c-surface-2`.
 | `--bq-apercu-marge` | `var(--e-5)` | marge verticale d'une ligne |
 | `--bq-apercu-retrait` | `0.45` | opacité des lignes non survolées |
 | `--bq-apercu-z` | `40` | niveau d'empilement de l'aperçu |
+| `data-bq-point` (sur une image) | `50% 50%` | point d'intérêt gardé dans la vignette et dans l'aperçu |
+| `--bq-photo-teinte` | `var(--c-surface-2)` | fond de la vignette et de l'aperçu pendant le chargement ou après un échec |
 
 Les trois premiers existent aussi en options : `BQ.apercu.init(el, { inertie, decalage, rotation })`.
-`--bq-apercu-largeur`, `--bq-apercu-ratio`, `--bq-apercu-rayon` et `--bq-apercu-z` se posent sur
+`--bq-apercu-largeur`, `--bq-apercu-ratio`, `--bq-apercu-rayon`, `--bq-photo-teinte` et `--bq-apercu-z` se posent sur
 `:root` (l'aperçu est créé dans `<body>`, hors de la liste).
 
 ## Variantes
@@ -71,7 +99,9 @@ survolée, sans transition. Au tactile et sans JS, chaque ligne garde sa vignett
 
 La boucle `requestAnimationFrame` n'écrit qu'un `transform` et s'arrête quand l'aperçu a rejoint
 le curseur ou qu'il est masqué. Les dimensions de l'aperçu sont lues à l'entrée dans la liste, pas
-pendant le suivi. Trois écouteurs délégués sur la liste, aucun par ligne.
+pendant le suivi. Écouteurs délégués sur la liste, aucun par ligne. Les photos de l'aperçu sont
+demandées au premier survol, à la bonne largeur, et décodées avant d'être montrées. Si les photos
+des lignes changent, émettre `bq:photos` sur `document` : les copies suivent.
 
 ## Avec React / Next.js
 
@@ -91,7 +121,9 @@ export function ListeApercu({ lignes }) {
         <li key={l.href}>
           <a className="bq-apercu__ligne" href={l.href}>
             <span className="bq-apercu__titre">{l.titre}</span>
-            <span className="bq-apercu__visuel" aria-hidden="true"><img src={l.image} alt="" /></span>
+            <span className="bq-apercu__visuel">
+              <img src={l.image} srcSet={l.srcSet} sizes="72px" width={720} height={900} alt="" loading="lazy" decoding="async" />
+            </span>
           </a>
         </li>
       ))}

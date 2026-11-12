@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lumière au curseur</title>
+  <link rel="stylesheet" href="../../socle/demo.css">
+  <link rel="stylesheet" href="./lumiere-curseur.css">
+  <script src="../../socle/demo.js" defer></script>
+  <script src="./lumiere-curseur.js" defer></script>
+  <style>
+    .scene { min-height: 92vh; display: grid; align-content: end; gap: var(--e-4); padding: var(--e-8) var(--gouttiere) var(--e-7); }
+    .scene h1 { font: 400 var(--t-hero) / var(--lh-serre) var(--f-titre); letter-spacing: var(--ls-titre); margin: 0; max-width: 11ch; }
+    .scene p { margin: 0; max-width: 44ch; font-size: var(--t-l); }
+    .scene small { color: var(--c-texte-doux); font-size: var(--t-s); max-width: 52ch; }
+    .carrosserie { min-height: 80vh; color: #e9ecee; --bq-lumiere-surface: #17191b; --bq-lumiere-couleur: #5a646c; --bq-lumiere-rayon: 520px; }
+    .carrosserie small { color: #9aa3a9; }
+    .reglages { position: fixed; right: 16px; bottom: 16px; z-index: 40; width: min(300px, calc(100vw - 32px)); max-height: 72vh; overflow: auto; display: grid; gap: var(--e-3); padding: var(--e-4); background: var(--c-fond); border: 1px solid var(--c-trait); border-radius: var(--r-m); box-shadow: var(--ombre-m); font: 400 var(--t-xs) / 1.3 var(--f-mono); }
+    .reglages h2 { font: inherit; font-weight: 500; margin: 0; }
+    .reglages label { display: grid; grid-template-columns: 1fr auto; gap: 2px 8px; }
+    .reglages input, .reglages select { grid-column: 1 / -1; width: 100%; font: inherit; accent-color: var(--c-accent); }
+    .reglages pre { margin: 0; padding: var(--e-3); background: var(--c-surface); border-radius: var(--r-s); white-space: pre-wrap; word-break: break-word; }
+    .reglages button { font: inherit; padding: 6px 10px; background: var(--c-texte); color: var(--c-fond); border: 0; border-radius: var(--r-s); cursor: pointer; }
+    @media (max-width: 800px) { .reglages { position: static; width: auto; max-height: none; margin: var(--e-4); } }
+  </style>
+</head>
+<body>
+  <section class="scene" data-bq-lumiere data-demo-cible>
+    <h1>Rénovation de peinture, sans repeindre</h1>
+    <p>Micro-rayures, hologrammes, voile terne : la plupart des défauts partent au polissage. On mesure l'épaisseur du vernis avant de commencer et on vous montre le résultat sous lampe.</p>
+    <small>Déplacez la souris : le halo la suit avec un peu de retard, puis retourne à sa place quand elle sort. Au doigt, il ne bouge pas.</small>
+  </section>
+
+  <section class="scene carrosserie" data-bq-lumiere="sombre" data-bq-lumiere-inertie="0.07" data-bq-lumiere-repos-x="70" data-bq-lumiere-repos-y="35">
+    <h1>Surface sombre</h1>
+    <p>La même pièce avec data-bq-lumiere="sombre" : grain clair, halo gris acier, inertie plus lente. Une lampe d'inspection promenée sur un capot noir.</p>
+    <small>--bq-lumiere-surface: #17191b; --bq-lumiere-couleur: #5a646c;</small>
+  </section>
+
+  <aside class="reglages" aria-label="Réglages de la lumière" data-base="section data-bq-lumiere" data-selecteur="[data-bq-lumiere]">
+    <h2>Réglages</h2>
+    <label><span>Rayon du halo</span><output></output><input type="range" min="120" max="1000" step="10" value="420" data-unite="px" data-regle="--bq-lumiere-rayon"></label>
+    <label><span>Force</span><output></output><input type="range" min="10" max="100" step="5" value="90" data-unite="%" data-regle="--bq-lumiere-force"></label>
+    <label><span>Taille du grain</span><output></output><input type="range" min="120" max="700" step="10" value="280" data-unite="px" data-regle="--bq-lumiere-grain"></label>
+    <label><span>Inertie (suivi vif à droite)</span><output></output><input type="range" min="0.02" max="1" step="0.01" value="0.12" data-regle="data-bq-lumiere-inertie"></label>
+    <label><span>Repos, horizontal (%)</span><output></output><input type="range" min="0" max="100" step="5" value="30" data-regle="data-bq-lumiere-repos-x"></label>
+    <label><span>Repos, vertical (%)</span><output></output><input type="range" min="0" max="100" step="5" value="25" data-regle="data-bq-lumiere-repos-y"></label>
+    <pre><code></code></pre>
+    <button type="button">Copier</button>
+  </aside>
+
+  <script>
+  (function () {
+    var cible = document.querySelector("[data-demo-cible]");
+    var panneau = document.querySelector(".reglages");
+    var champs = Array.prototype.slice.call(panneau.querySelectorAll("[data-regle]"));
+    var code = panneau.querySelector("code");
+    function appliquer() {
+      var attrs = [], vars = [];
+      champs.forEach(function (c) {
+        var nom = c.getAttribute("data-regle");
+        var v = c.value + (c.getAttribute("data-unite") || "");
+        var sortie = c.parentNode.querySelector("output");
+        if (sortie) sortie.textContent = v;
+        if (nom.indexOf("--") === 0) {
+          cible.style.setProperty(nom, v);
+          vars.push("  " + nom + ": " + v + ";");
+        } else {
+          cible.setAttribute(nom, v);
+          attrs.push(nom + '="' + v + '"');
+        }
+      });
+      var texte = "<" + panneau.getAttribute("data-base") + (attrs.length ? "\n  " + attrs.join("\n  ") : "") + ">";
+      if (vars.length) texte += "\n\n" + panneau.getAttribute("data-selecteur") + " {\n" + vars.join("\n") + "\n}";
+      code.textContent = texte;
+    }
+    panneau.addEventListener("input", appliquer);
+    appliquer();
+    panneau.querySelector("button").addEventListener("click", function () {
+      var plage = document.createRange();
+      plage.selectNodeContents(code);
+      var sel = window.getSelection();
+      sel.removeAllRanges();
+      sel.addRange(plage);
+      try { document.execCommand("copy"); this.textContent = "Copié"; } catch (e) {}
+    });
+  })();
+  </script>
+</body>
+</html>

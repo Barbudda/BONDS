@@ -1,0 +1,23 @@
+{
+  "id": "fonds/papier",
+  "titre": "Papier et toile",
+  "categorie": "fonds",
+  "resume": "Relief de papier à grain, de toile de lin ou de papier vergé en CSS/SVG pur, teinté par variable.",
+  "tags": ["papier", "toile", "texture", "svg", "css-pur", "relief"],
+  "fichiers": ["papier.css"],
+  "dependances": [],
+  "reglages": [
+    { "nom": "--bq-papier-couleur", "defaut": "var(--c-fond)", "effet": "teinte du papier" },
+    { "nom": "--bq-papier-relief", "defaut": "70%", "effet": "force du relief" },
+    { "nom": "--bq-papier-taille", "defaut": "400px", "effet": "côté de la tuile, donc grosseur des fibres" },
+    { "nom": "--bq-papier-texture", "defaut": "papier à grain", "effet": "url() d'une autre texture en niveaux de gris" },
+    { "nom": "classes bq-papier--toile | --verge", "defaut": "aucune", "effet": "trame de lin, fibres horizontales" }
+  ],
+  "reduced_motion": "Pièce statique : aucun mouvement à réduire.",
+  "poids": "2,6 ko CSS",
+  "compatibilite": "Navigateurs evergreen (color-mix et background-blend-mode requis) ; aucun JS.",
+  "source": "original",
+  "licence": "usage libre dans les projets d'Hugo",
+  "statut": "non-testé",
+  "cree": "2026-11-12"
+}

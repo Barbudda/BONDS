@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rayures et motifs</title>
+  <link rel="stylesheet" href="../../socle/demo.css">
+  <link rel="stylesheet" href="./rayures-motifs.css">
+  <script src="../../socle/demo.js" defer></script>
+  <style>
+    .scene { min-height: 80vh; display: grid; align-content: end; gap: var(--e-4); padding: var(--e-8) var(--gouttiere) var(--e-7); }
+    .scene h1 { font: 400 var(--t-hero) / var(--lh-serre) var(--f-titre); letter-spacing: var(--ls-titre); margin: 0; max-width: 11ch; }
+    .scene p { margin: 0; max-width: 44ch; font-size: var(--t-l); }
+    .scene small { color: var(--c-texte-doux); font-size: var(--t-s); max-width: 52ch; }
+    .planche { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1px; background: var(--c-trait); border-block: 1px solid var(--c-trait); }
+    .planche > div { min-height: 220px; display: grid; align-content: end; padding: var(--e-4); font: 400 var(--t-xs) / 1.3 var(--f-mono); }
+    .planche span { justify-self: start; background: var(--c-fond); padding: 2px 6px; }
+    .reglages { position: fixed; right: 16px; bottom: 16px; z-index: 40; width: min(300px, calc(100vw - 32px)); max-height: 72vh; overflow: auto; display: grid; gap: var(--e-3); padding: var(--e-4); background: var(--c-fond); border: 1px solid var(--c-trait); border-radius: var(--r-m); box-shadow: var(--ombre-m); font: 400 var(--t-xs) / 1.3 var(--f-mono); }
+    .reglages h2 { font: inherit; font-weight: 500; margin: 0; }
+    .reglages label { display: grid; grid-template-columns: 1fr auto; gap: 2px 8px; }
+    .reglages input, .reglages select { grid-column: 1 / -1; width: 100%; font: inherit; accent-color: var(--c-accent); }
+    .reglages pre { margin: 0; padding: var(--e-3); background: var(--c-surface); border-radius: var(--r-s); white-space: pre-wrap; word-break: break-word; }
+    .reglages button { font: inherit; padding: 6px 10px; background: var(--c-texte); color: var(--c-fond); border: 0; border-radius: var(--r-s); cursor: pointer; }
+    @media (max-width: 800px) { .reglages { position: static; width: auto; max-height: none; margin: var(--e-4); } }
+  </style>
+</head>
+<body>
+  <section class="scene bq-motif" data-demo-cible>
+    <h1>Plans, coupes et détails</h1>
+    <p>Agence d'architecture à Bayonne. Réhabilitation de maisons de ville, extensions en bois, suivi de chantier du permis à la remise des clés.</p>
+    <small>Le motif reste une matière de fond : trait proche de la couleur du papier, pas serré. Montez l'épaisseur et il prend le dessus sur le texte.</small>
+  </section>
+
+  <div class="planche">
+    <div class="bq-motif bq-motif--lignes"><span>bq-motif--lignes</span></div>
+    <div class="bq-motif bq-motif--quadrillage"><span>bq-motif--quadrillage</span></div>
+    <div class="bq-motif bq-motif--chevrons" style="--bq-motif-trait: var(--c-surface-2);"><span>bq-motif--chevrons</span></div>
+    <div class="bq-motif bq-motif--vagues" style="--bq-motif-trait: var(--c-accent);"><span>bq-motif--vagues</span></div>
+    <div class="bq-motif bq-motif--damier" style="--bq-motif-trait: var(--c-accent-doux); --bq-motif-pas: 22px;"><span>bq-motif--damier</span></div>
+  </div>
+
+  <aside class="reglages" aria-label="Réglages du motif" data-base="section" data-classe="bq-motif" data-selecteur=".bq-motif">
+    <h2>Réglages</h2>
+    <label><span>Motif</span><select data-regle="classe"><option value="bq-motif--quadrillage">quadrillage</option><option value="bq-motif--lignes">lignes</option><option value="bq-motif--chevrons">chevrons</option><option value="bq-motif--vagues">vagues</option><option value="bq-motif--damier">damier toile</option></select></label>
+    <label><span>Pas</span><output></output><input type="range" min="6" max="64" step="1" value="16" data-unite="px" data-regle="--bq-motif-pas"></label>
+    <label><span>Épaisseur (lignes, quadrillage)</span><output></output><input type="range" min="0.5" max="6" step="0.5" value="1" data-unite="px" data-regle="--bq-motif-epaisseur"></label>
+    <label><span>Angle (lignes)</span><output></output><input type="range" min="0" max="180" step="5" value="135" data-unite="deg" data-regle="--bq-motif-angle"></label>
+    <label><span>Trait</span><output></output><input type="color" value="#d3cab8" data-regle="--bq-motif-trait"></label>
+    <pre><code></code></pre>
+    <button type="button">Copier</button>
+  </aside>
+
+  <script>
+  (function () {
+    var cible = document.querySelector("[data-demo-cible]");
+    var panneau = document.querySelector(".reglages");
+    var champs = Array.prototype.slice.call(panneau.querySelectorAll("[data-regle]"));
+    var code = panneau.querySelector("code");
+    function appliquer() {
+      var attrs = [], vars = [], classe = panneau.getAttribute("data-classe") || "";
+      champs.forEach(function (c) {
+        var nom = c.getAttribute("data-regle");
+        var v = c.value + (c.getAttribute("data-unite") || "");
+        var sortie = c.parentNode.querySelector("output");
+        if (sortie) sortie.textContent = v;
+        if (nom === "classe") {
+          Array.prototype.forEach.call(c.options, function (o) { if (o.value) cible.classList.remove(o.value); });
+          if (c.value) { cible.classList.add(c.value); classe += " " + c.value; }
+        } else if (nom.indexOf("--") === 0) {
+          cible.style.setProperty(nom, v);
+          vars.push("  " + nom + ": " + v + ";");
+        } else {
+          cible.setAttribute(nom, v);
+          attrs.push(nom + '="' + v + '"');
+        }
+      });
+      var texte = "<" + panneau.getAttribute("data-base") + (classe ? ' class="' + classe + '"' : "") +
+        (attrs.length ? "\n  " + attrs.join("\n  ") : "") + ">";
+      if (vars.length) texte += "\n\n" + panneau.getAttribute("data-selecteur") + " {\n" + vars.join("\n") + "\n}";
+      code.textContent = texte;
+    }
+    panneau.addEventListener("input", appliquer);
+    appliquer();
+    panneau.querySelector("button").addEventListener("click", function () {
+      var plage = document.createRange();
+      plage.selectNodeContents(code);
+      var sel = window.getSelection();
+      sel.removeAllRanges();
+      sel.addRange(plage);
+      try { document.execCommand("copy"); this.textContent = "Copié"; } catch (e) {}
+    });
+  })();
+  </script>
+</body>
+</html>

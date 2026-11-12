@@ -1,0 +1,28 @@
+/* Ondes océan : le conteneur se glisse sous le contenu de son parent, qui doit porter
+   position: relative et isolation: isolate. Le canvas est transparent : la couleur de fond est
+   celle du parent, ou --bq-ondes-fond. */
+[data-bq-ondes] {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  pointer-events: none;
+  background-color: var(--bq-ondes-fond, transparent);
+}
+
+/* Repli sans JS : tant que le conteneur est vide, des lignes d'horizon fixes. */
+[data-bq-ondes]:empty {
+  background-image: repeating-linear-gradient(
+    color-mix(in srgb, var(--bq-ondes-trait, var(--c-texte, #1f1b16)) 14%, transparent) 0 1px,
+    transparent 1px 34px
+  );
+}
+
+.bq-ondes__toile {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  display: block;
+}

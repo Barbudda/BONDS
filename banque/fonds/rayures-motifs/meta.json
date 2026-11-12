@@ -1,0 +1,24 @@
+{
+  "id": "fonds/rayures-motifs",
+  "titre": "Rayures et motifs",
+  "categorie": "fonds",
+  "resume": "Lignes, quadrillage d'architecte, chevrons, vagues et damier toile en CSS pur, réglables en pas, épaisseur, angle et couleur.",
+  "tags": ["motif", "rayures", "quadrillage", "chevrons", "vagues", "vichy", "css-pur"],
+  "fichiers": ["rayures-motifs.css"],
+  "dependances": [],
+  "reglages": [
+    { "nom": "classes bq-motif--lignes | --quadrillage | --chevrons | --vagues | --damier", "defaut": "aucune", "effet": "choix du motif" },
+    { "nom": "--bq-motif-trait", "defaut": "var(--c-trait)", "effet": "couleur du motif" },
+    { "nom": "--bq-motif-fond", "defaut": "var(--c-fond)", "effet": "couleur de fond" },
+    { "nom": "--bq-motif-pas", "defaut": "16px", "effet": "écart, côté de case ou hauteur de vague" },
+    { "nom": "--bq-motif-epaisseur", "defaut": "1px", "effet": "épaisseur du trait (lignes, quadrillage)" },
+    { "nom": "--bq-motif-angle", "defaut": "135deg", "effet": "orientation des lignes" }
+  ],
+  "reduced_motion": "Pièce statique : aucun mouvement à réduire.",
+  "poids": "3,4 ko CSS",
+  "compatibilite": "Navigateurs evergreen (color-mix et mask requis) ; aucun JS.",
+  "source": "original",
+  "licence": "usage libre dans les projets d'Hugo",
+  "statut": "non-testé",
+  "cree": "2026-11-12"
+}

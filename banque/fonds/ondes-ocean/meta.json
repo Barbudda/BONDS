@@ -1,0 +1,29 @@
+{
+  "id": "fonds/ondes-ocean",
+  "titre": "Ondes océan",
+  "categorie": "fonds",
+  "resume": "Houle stylisée en lignes fines (canvas 2D), vue de haut ou de profil, pour un site de surf ou de nautisme.",
+  "tags": ["canvas", "houle", "vagues", "lignes", "surf", "océan"],
+  "fichiers": ["ondes-ocean.css", "ondes-ocean.js"],
+  "dependances": [],
+  "api": "BQ.ondes",
+  "reglages": [
+    { "nom": "data-bq-ondes=\"haut|profil\"", "defaut": "haut", "effet": "point de vue" },
+    { "nom": "data-bq-ondes-lignes", "defaut": "22 (haut), 5 (profil)", "effet": "nombre de lignes" },
+    { "nom": "data-bq-ondes-amplitude", "defaut": "1", "effet": "hauteur des ondulations" },
+    { "nom": "data-bq-ondes-longueur", "defaut": "520", "effet": "longueur d'onde en px" },
+    { "nom": "data-bq-ondes-vitesse", "defaut": "1", "effet": "vitesse du mouvement" },
+    { "nom": "data-bq-ondes-epaisseur", "defaut": "1", "effet": "épaisseur du trait en px" },
+    { "nom": "data-bq-ondes-opacite", "defaut": "0.3", "effet": "opacité maximale du trait" },
+    { "nom": "data-bq-ondes-dpr", "defaut": "1.5", "effet": "plafond de densité de pixels" },
+    { "nom": "data-bq-ondes-trait | --bq-ondes-trait", "defaut": "var(--c-texte)", "effet": "couleur des lignes" },
+    { "nom": "--bq-ondes-fond", "defaut": "transparent", "effet": "couleur de fond" }
+  ],
+  "reduced_motion": "Une seule image figée est dessinée, la boucle ne tourne pas.",
+  "poids": "0,8 ko CSS + 7,2 ko JS",
+  "compatibilite": "Navigateurs evergreen ; sans JS, lignes d'horizon fixes en CSS.",
+  "source": "original",
+  "licence": "usage libre dans les projets d'Hugo",
+  "statut": "non-testé",
+  "cree": "2026-11-12"
+}

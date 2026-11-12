@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Champ ASCII</title>
+  <link rel="stylesheet" href="../../socle/demo.css">
+  <link rel="stylesheet" href="./ascii.css">
+  <script src="../../socle/demo.js" defer></script>
+  <script src="./ascii.js" defer></script>
+  <style>
+    .scene { position: relative; isolation: isolate; overflow: hidden; min-height: 92vh; display: grid; align-content: end; gap: var(--e-4); padding: var(--e-8) var(--gouttiere) var(--e-7); }
+    .scene h1 { font: 400 var(--t-hero) / var(--lh-serre) var(--f-titre); letter-spacing: var(--ls-titre); margin: 0; max-width: 11ch; }
+    .scene p { margin: 0; max-width: 44ch; font-size: var(--t-l); }
+    .scene small { color: var(--c-texte-doux); font-size: var(--t-s); max-width: 52ch; }
+    .blocs { min-height: 70vh; background: var(--c-texte); color: var(--c-fond); }
+    .blocs small { color: var(--c-trait); }
+    .reglages { position: fixed; right: 16px; bottom: 16px; z-index: 40; width: min(300px, calc(100vw - 32px)); max-height: 72vh; overflow: auto; display: grid; gap: var(--e-3); padding: var(--e-4); background: var(--c-fond); border: 1px solid var(--c-trait); border-radius: var(--r-m); box-shadow: var(--ombre-m); font: 400 var(--t-xs) / 1.3 var(--f-mono); }
+    .reglages h2 { font: inherit; font-weight: 500; margin: 0; }
+    .reglages label { display: grid; grid-template-columns: 1fr auto; gap: 2px 8px; }
+    .reglages input, .reglages select { grid-column: 1 / -1; width: 100%; font: inherit; accent-color: var(--c-accent); }
+    .reglages pre { margin: 0; padding: var(--e-3); background: var(--c-surface); border-radius: var(--r-s); white-space: pre-wrap; word-break: break-word; }
+    .reglages button { font: inherit; padding: 6px 10px; background: var(--c-texte); color: var(--c-fond); border: 0; border-radius: var(--r-s); cursor: pointer; }
+    @media (max-width: 800px) { .reglages { position: static; width: auto; max-height: none; margin: var(--e-4); } }
+  </style>
+</head>
+<body>
+  <section class="scene">
+    <div data-bq-ascii data-demo-cible></div>
+    <h1>Sites et outils sur mesure, à Biarritz</h1>
+    <p>Développeur indépendant. Je conçois des sites rapides pour les artisans et les commerces du coin, et les petits outils internes qui leur évitent le tableur.</p>
+    <small>Passez la souris sur le fond : les caractères se densifient et prennent l'accent autour du curseur. Au doigt, rien ne bouge.</small>
+  </section>
+
+  <section class="scene blocs">
+    <div data-bq-ascii data-bq-ascii-rampe=" ░▒▓" data-bq-ascii-trait="var(--c-texte-doux)" data-bq-ascii-taille="18" data-bq-ascii-motif="380" data-bq-ascii-cadence="8"></div>
+    <h1>Rampe en blocs</h1>
+    <p>Quatre caractères de trame, corps de 18 px, huit images par seconde.</p>
+    <small>data-bq-ascii-rampe=" ░▒▓" data-bq-ascii-taille="18"</small>
+  </section>
+
+  <aside class="reglages" aria-label="Réglages du champ ASCII" data-base="div data-bq-ascii">
+    <h2>Réglages</h2>
+    <label><span>Corps (px)</span><output></output><input type="range" min="8" max="32" step="1" value="14" data-regle="data-bq-ascii-taille"></label>
+    <label><span>Taille du motif (px)</span><output></output><input type="range" min="60" max="900" step="10" value="260" data-regle="data-bq-ascii-motif"></label>
+    <label><span>Vitesse</span><output></output><input type="range" min="0" max="5" step="0.1" value="1" data-regle="data-bq-ascii-vitesse"></label>
+    <label><span>Cadence (images par seconde)</span><output></output><input type="range" min="2" max="30" step="1" value="12" data-regle="data-bq-ascii-cadence"></label>
+    <label><span>Contraste (vide à droite)</span><output></output><input type="range" min="0.4" max="4" step="0.1" value="1.6" data-regle="data-bq-ascii-contraste"></label>
+    <label><span>Rayon du curseur (px)</span><output></output><input type="range" min="0" max="500" step="10" value="180" data-regle="data-bq-ascii-curseur"></label>
+    <label><span>Opacité</span><output></output><input type="range" min="0.1" max="1" step="0.05" value="0.45" data-regle="data-bq-ascii-opacite"></label>
+    <pre><code></code></pre>
+    <button type="button">Copier</button>
+  </aside>
+
+  <script>
+  (function () {
+    var cible = document.querySelector("[data-demo-cible]");
+    var panneau = document.querySelector(".reglages");
+    var champs = Array.prototype.slice.call(panneau.querySelectorAll("[data-regle]"));
+    var code = panneau.querySelector("code");
+    function appliquer() {
+      var attrs = [], vars = [];
+      champs.forEach(function (c) {
+        var nom = c.getAttribute("data-regle");
+        var v = c.value + (c.getAttribute("data-unite") || "");
+        var sortie = c.parentNode.querySelector("output");
+        if (sortie) sortie.textContent = v;
+        if (nom.indexOf("--") === 0) {
+          cible.style.setProperty(nom, v);
+          vars.push("  " + nom + ": " + v + ";");
+        } else {
+          cible.setAttribute(nom, v);
+          attrs.push(nom + '="' + v + '"');
+        }
+      });
+      var texte = "<" + panneau.getAttribute("data-base") + (attrs.length ? "\n  " + attrs.join("\n  ") : "") + "></div>";
+      if (vars.length) texte += "\n\n" + panneau.getAttribute("data-selecteur") + " {\n" + vars.join("\n") + "\n}";
+      code.textContent = texte;
+    }
+    panneau.addEventListener("input", appliquer);
+    appliquer();
+    panneau.querySelector("button").addEventListener("click", function () {
+      var plage = document.createRange();
+      plage.selectNodeContents(code);
+      var sel = window.getSelection();
+      sel.removeAllRanges();
+      sel.addRange(plage);
+      try { document.execCommand("copy"); this.textContent = "Copié"; } catch (e) {}
+    });
+    // Changement de thème dans la barre : toucher un attribut suffit, la pièce relit ses couleurs.
+    document.addEventListener("change", function (e) {
+      if (e.target.closest && e.target.closest(".demo-barre")) {
+        setTimeout(function () { cible.setAttribute("data-demo-theme", Date.now()); }, 600);
+      }
+    });
+  })();
+  </script>
+</body>
+</html>

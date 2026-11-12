@@ -1,0 +1,29 @@
+{
+  "id": "fonds/courbes-niveau",
+  "titre": "Courbes de niveau",
+  "categorie": "fonds",
+  "resume": "Lignes topographiques qui se déforment lentement (marching squares sur bruit simplex, canvas 2D).",
+  "tags": ["canvas", "topographie", "simplex", "marching-squares", "lignes", "carte"],
+  "fichiers": ["courbes-niveau.css", "courbes-niveau.js"],
+  "dependances": [],
+  "api": "BQ.niveaux",
+  "reglages": [
+    { "nom": "data-bq-niveaux-niveaux", "defaut": "10", "effet": "nombre de courbes" },
+    { "nom": "data-bq-niveaux-taille", "defaut": "460", "effet": "taille des collines en px" },
+    { "nom": "data-bq-niveaux-maille", "defaut": "14", "effet": "pas de la grille de calcul en px" },
+    { "nom": "data-bq-niveaux-vitesse", "defaut": "1", "effet": "vitesse de la déformation" },
+    { "nom": "data-bq-niveaux-epaisseur", "defaut": "1", "effet": "épaisseur du trait en px" },
+    { "nom": "data-bq-niveaux-maitresse", "defaut": "5", "effet": "une courbe épaisse toutes les n" },
+    { "nom": "data-bq-niveaux-opacite", "defaut": "1", "effet": "opacité du tracé" },
+    { "nom": "data-bq-niveaux-graine", "defaut": "7", "effet": "change le relief" },
+    { "nom": "data-bq-niveaux-trait | --bq-niveaux-trait", "defaut": "var(--c-trait)", "effet": "couleur des courbes" },
+    { "nom": "--bq-niveaux-fond", "defaut": "transparent", "effet": "couleur de fond" }
+  ],
+  "reduced_motion": "Une seule image figée est dessinée, la boucle ne tourne pas.",
+  "poids": "0,8 ko CSS + 9,7 ko JS",
+  "compatibilite": "Navigateurs evergreen ; sans JS, cercles concentriques fixes en CSS.",
+  "source": "original",
+  "licence": "usage libre dans les projets d'Hugo",
+  "statut": "non-testé",
+  "cree": "2026-11-12"
+}

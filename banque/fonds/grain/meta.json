@@ -1,0 +1,24 @@
+{
+  "id": "fonds/grain",
+  "titre": "Grain photographique",
+  "categorie": "fonds",
+  "resume": "Grain de pellicule en surimpression, en CSS pur (SVG feTurbulence en data-URI), fixe ou animé.",
+  "tags": ["grain", "bruit", "texture", "svg", "css-pur", "pellicule"],
+  "fichiers": ["grain.css"],
+  "dependances": [],
+  "reglages": [
+    { "nom": "--bq-grain-opacite", "defaut": "0.22", "effet": "intensité du grain" },
+    { "nom": "--bq-grain-taille", "defaut": "300px", "effet": "côté de la tuile, donc grosseur du grain" },
+    { "nom": "--bq-grain-fusion", "defaut": "normal", "effet": "mode de fusion (multiply, overlay, soft-light)" },
+    { "nom": "--bq-grain-cadence", "defaut": "0.8s", "effet": "durée d'un cycle de sauts (variante animée)" },
+    { "nom": "--bq-grain-z", "defaut": "1", "effet": "-1 pour grainer le fond seulement" },
+    { "nom": "classes bq-grain--clair | --anime | --page", "defaut": "aucune", "effet": "grains blancs, saut en steps, grain fixe sur la fenêtre" }
+  ],
+  "reduced_motion": "La variante animée reste fixe ; le grain statique est conservé.",
+  "poids": "2,4 ko CSS",
+  "compatibilite": "Navigateurs evergreen ; aucun JS.",
+  "source": "original",
+  "licence": "usage libre dans les projets d'Hugo",
+  "statut": "non-testé",
+  "cree": "2026-11-12"
+}

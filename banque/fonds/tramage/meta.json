@@ -1,0 +1,29 @@
+{
+  "id": "fonds/tramage",
+  "titre": "Tramage",
+  "categorie": "fonds",
+  "resume": "Dégradé, soleil ou houle rendus en deux couleurs par une trame de Bayer ordonnée, aspect risographie.",
+  "tags": ["webgl", "shader", "dithering", "bayer", "risographie", "deux-couleurs"],
+  "fichiers": ["tramage.css", "tramage.js"],
+  "dependances": [],
+  "api": "BQ.tramage",
+  "reglages": [
+    { "nom": "data-bq-tramage=\"degrade|soleil|houle\"", "defaut": "degrade", "effet": "forme tramée" },
+    { "nom": "data-bq-tramage-point", "defaut": "3", "effet": "côté d'un point de trame en px" },
+    { "nom": "data-bq-tramage-angle", "defaut": "270", "effet": "direction du dégradé en degrés" },
+    { "nom": "data-bq-tramage-contraste", "defaut": "1", "effet": "raideur du passage papier vers encre" },
+    { "nom": "data-bq-tramage-biais", "defaut": "-0.3", "effet": "quantité d'encre" },
+    { "nom": "data-bq-tramage-relief", "defaut": "0.35", "effet": "part de bruit" },
+    { "nom": "data-bq-tramage-vitesse", "defaut": "1", "effet": "vitesse de l'évolution" },
+    { "nom": "data-bq-tramage-x | -y | -rayon", "defaut": "0.7 | 0.6 | 0.3", "effet": "position et taille du soleil" },
+    { "nom": "data-bq-tramage-papier | --bq-tramage-papier", "defaut": "var(--c-fond)", "effet": "couleur sans encre" },
+    { "nom": "data-bq-tramage-encre | --bq-tramage-encre", "defaut": "var(--c-accent)", "effet": "couleur de l'encre" }
+  ],
+  "reduced_motion": "Une seule image figée est rendue, la boucle ne tourne pas.",
+  "poids": "0,9 ko CSS + 10,2 ko JS",
+  "compatibilite": "Navigateurs evergreen avec WebGL 1 ; sans WebGL ou sans JS, hachures CSS statiques aux mêmes couleurs.",
+  "source": "original",
+  "licence": "usage libre dans les projets d'Hugo",
+  "statut": "non-testé",
+  "cree": "2026-11-12"
+}

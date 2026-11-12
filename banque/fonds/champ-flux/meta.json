@@ -1,0 +1,30 @@
+{
+  "id": "fonds/champ-flux",
+  "titre": "Champ de flux",
+  "categorie": "fonds",
+  "resume": "Particules qui suivent un champ de bruit et laissent des traces qui s'estompent ; densité adaptée à la surface, réduite sur mobile.",
+  "tags": ["canvas", "particules", "flow-field", "simplex", "traces", "génératif"],
+  "fichiers": ["champ-flux.css", "champ-flux.js"],
+  "dependances": [],
+  "api": "BQ.flux",
+  "reglages": [
+    { "nom": "data-bq-flux-densite", "defaut": "6", "effet": "particules pour 10 000 px²" },
+    { "nom": "data-bq-flux-max", "defaut": "1400", "effet": "plafond du nombre de particules" },
+    { "nom": "data-bq-flux-vitesse", "defaut": "1", "effet": "vitesse des particules" },
+    { "nom": "data-bq-flux-taille", "defaut": "380", "effet": "taille des tourbillons en px" },
+    { "nom": "data-bq-flux-estompe", "defaut": "0.03", "effet": "longueur des traces" },
+    { "nom": "data-bq-flux-epaisseur", "defaut": "1", "effet": "épaisseur du trait en px" },
+    { "nom": "data-bq-flux-opacite", "defaut": "0.5", "effet": "opacité du trait" },
+    { "nom": "data-bq-flux-accent", "defaut": "0.12", "effet": "part des particules en couleur d'accent" },
+    { "nom": "data-bq-flux-evolution", "defaut": "1", "effet": "vitesse de changement du champ" },
+    { "nom": "data-bq-flux-trait | --bq-flux-trait", "defaut": "var(--c-texte-doux)", "effet": "couleur des traces" },
+    { "nom": "data-bq-flux-couleur-accent | --bq-flux-accent", "defaut": "var(--c-accent)", "effet": "couleur des traces d'accent" }
+  ],
+  "reduced_motion": "Le champ est dessiné une fois en lignes de courant immobiles.",
+  "poids": "0,5 ko CSS + 10,4 ko JS",
+  "compatibilite": "Navigateurs evergreen ; sans JS, la couleur de fond seule.",
+  "source": "original",
+  "licence": "usage libre dans les projets d'Hugo",
+  "statut": "non-testé",
+  "cree": "2026-11-12"
+}

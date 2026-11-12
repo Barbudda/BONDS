@@ -1,0 +1,20 @@
+/* ASCII : le conteneur se glisse sous le contenu de son parent, qui doit porter
+   position: relative et isolation: isolate. Le canvas est transparent : la couleur de fond est
+   celle du parent, ou --bq-ascii-fond. Sans JS, il ne reste que cette couleur. */
+[data-bq-ascii] {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  pointer-events: none;
+  background-color: var(--bq-ascii-fond, transparent);
+}
+
+.bq-ascii__toile {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  display: block;
+}

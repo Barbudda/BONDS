@@ -1,0 +1,28 @@
+{
+  "id": "fonds/fumee",
+  "titre": "Fumée",
+  "categorie": "fonds",
+  "resume": "Volutes très lentes en shader (bruit fractal déformé), monochrome teinté, pour un hero calme.",
+  "tags": ["webgl", "shader", "fumée", "fbm", "domain-warping", "hero", "thé"],
+  "fichiers": ["fumee.css", "fumee.js"],
+  "dependances": [],
+  "api": "BQ.fumee",
+  "reglages": [
+    { "nom": "data-bq-fumee-vitesse", "defaut": "1", "effet": "vitesse générale" },
+    { "nom": "data-bq-fumee-taille", "defaut": "520", "effet": "taille des volutes en px" },
+    { "nom": "data-bq-fumee-intensite", "defaut": "1", "effet": "présence de la teinte" },
+    { "nom": "data-bq-fumee-torsion", "defaut": "2.6", "effet": "force de la déformation" },
+    { "nom": "data-bq-fumee-montee", "defaut": "1", "effet": "dérive verticale" },
+    { "nom": "data-bq-fumee-echelle", "defaut": "0.5", "effet": "résolution interne" },
+    { "nom": "data-bq-fumee-dpr", "defaut": "1.5", "effet": "plafond de densité de pixels" },
+    { "nom": "data-bq-fumee-fond | --bq-fumee-fond", "defaut": "var(--c-fond)", "effet": "couleur de fond" },
+    { "nom": "data-bq-fumee-teinte | --bq-fumee-teinte", "defaut": "var(--c-trait)", "effet": "couleur de la fumée" }
+  ],
+  "reduced_motion": "Une seule image figée est rendue, la boucle ne tourne pas.",
+  "poids": "0,7 ko CSS + 9,3 ko JS",
+  "compatibilite": "Navigateurs evergreen avec WebGL 1 ; sans WebGL ou sans JS, nappes CSS statiques dans la même teinte.",
+  "source": "original",
+  "licence": "usage libre dans les projets d'Hugo",
+  "statut": "non-testé",
+  "cree": "2026-11-12"
+}

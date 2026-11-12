@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Papier et toile</title>
+  <link rel="stylesheet" href="../../socle/demo.css">
+  <link rel="stylesheet" href="./papier.css">
+  <script src="../../socle/demo.js" defer></script>
+  <style>
+    .scene { min-height: 92vh; display: grid; align-content: end; gap: var(--e-4); padding: var(--e-8) var(--gouttiere) var(--e-7); }
+    .scene h1 { font: 400 var(--t-hero) / var(--lh-serre) var(--f-titre); letter-spacing: var(--ls-titre); margin: 0; max-width: 11ch; }
+    .scene p { margin: 0; max-width: 44ch; font-size: var(--t-l); }
+    .scene small { color: var(--c-texte-doux); font-size: var(--t-s); max-width: 52ch; }
+    .carte { max-width: 560px; margin: var(--e-7) var(--gouttiere); padding: var(--e-6); border: 1px solid var(--c-trait); }
+    .carte h2 { font: 400 var(--t-2xl) / var(--lh-serre) var(--f-titre); margin: 0 0 var(--e-4); }
+    .carte dl { margin: 0; display: grid; grid-template-columns: 1fr auto; gap: var(--e-2) var(--e-5); }
+    .carte dt { font-weight: 500; } .carte dd { margin: 0; color: var(--c-texte-doux); }
+    .reglages { position: fixed; right: 16px; bottom: 16px; z-index: 40; width: min(300px, calc(100vw - 32px)); max-height: 72vh; overflow: auto; display: grid; gap: var(--e-3); padding: var(--e-4); background: var(--c-fond); border: 1px solid var(--c-trait); border-radius: var(--r-m); box-shadow: var(--ombre-m); font: 400 var(--t-xs) / 1.3 var(--f-mono); }
+    .reglages h2 { font: inherit; font-weight: 500; margin: 0; }
+    .reglages label { display: grid; grid-template-columns: 1fr auto; gap: 2px 8px; }
+    .reglages input, .reglages select { grid-column: 1 / -1; width: 100%; font: inherit; accent-color: var(--c-accent); }
+    .reglages pre { margin: 0; padding: var(--e-3); background: var(--c-surface); border-radius: var(--r-s); white-space: pre-wrap; word-break: break-word; }
+    .reglages button { font: inherit; padding: 6px 10px; background: var(--c-texte); color: var(--c-fond); border: 0; border-radius: var(--r-s); cursor: pointer; }
+    @media (max-width: 800px) { .reglages { position: static; width: auto; max-height: none; margin: var(--e-4); } }
+  </style>
+</head>
+<body>
+  <section class="scene bq-papier" data-demo-cible>
+    <h1>La carte des thés d'automne</h1>
+    <p>Oolongs torréfiés, thés noirs du Yunnan et un sencha de fin de récolte. Chaque thé est servi en gaiwan, avec le temps d'infusion noté sur l'ardoise.</p>
+    <small>Le relief vient d'un filtre SVG éclairé, multiplié sur la couleur de fond. Changez la couleur : le papier suit.</small>
+  </section>
+
+  <article class="carte bq-papier bq-papier--verge" style="--bq-papier-couleur: #efe6d2; --bq-papier-relief: 85%;">
+    <h2>À la théière</h2>
+    <dl>
+      <dt>Da Hong Pao</dt><dd>oolong de roche, torréfié</dd>
+      <dt>Dian Hong</dt><dd>thé noir, notes de cacao</dd>
+      <dt>Sencha d'Uji</dt><dd>vert, vif, court en bouche</dd>
+    </dl>
+  </article>
+
+  <aside class="reglages" aria-label="Réglages du papier" data-base="section" data-classe="bq-papier" data-selecteur=".bq-papier">
+    <h2>Réglages</h2>
+    <label><span>Texture</span><select data-regle="classe"><option value="">papier à grain</option><option value="bq-papier--toile">toile de lin</option><option value="bq-papier--verge">papier vergé</option></select></label>
+    <label><span>Relief</span><output></output><input type="range" min="0" max="100" step="1" value="70" data-unite="%" data-regle="--bq-papier-relief"></label>
+    <label><span>Taille de la tuile</span><output></output><input type="range" min="160" max="900" step="20" value="400" data-unite="px" data-regle="--bq-papier-taille"></label>
+    <label><span>Couleur</span><output></output><input type="color" value="#f3efe6" data-regle="--bq-papier-couleur"></label>
+    <pre><code></code></pre>
+    <button type="button">Copier</button>
+  </aside>
+
+  <script>
+  (function () {
+    var cible = document.querySelector("[data-demo-cible]");
+    var panneau = document.querySelector(".reglages");
+    var champs = Array.prototype.slice.call(panneau.querySelectorAll("[data-regle]"));
+    var code = panneau.querySelector("code");
+    function appliquer() {
+      var attrs = [], vars = [], classe = panneau.getAttribute("data-classe") || "";
+      champs.forEach(function (c) {
+        var nom = c.getAttribute("data-regle");
+        var v = c.value + (c.getAttribute("data-unite") || "");
+        var sortie = c.parentNode.querySelector("output");
+        if (sortie) sortie.textContent = v;
+        if (nom === "classe") {
+          Array.prototype.forEach.call(c.options, function (o) { if (o.value) cible.classList.remove(o.value); });
+          if (c.value) { cible.classList.add(c.value); classe += " " + c.value; }
+        } else if (nom.indexOf("--") === 0) {
+          cible.style.setProperty(nom, v);
+          vars.push("  " + nom + ": " + v + ";");
+        } else {
+          cible.setAttribute(nom, v);
+          attrs.push(nom + '="' + v + '"');
+        }
+      });
+      var texte = "<" + panneau.getAttribute("data-base") + (classe ? ' class="' + classe + '"' : "") +
+        (attrs.length ? "\n  " + attrs.join("\n  ") : "") + ">";
+      if (vars.length) texte += "\n\n" + panneau.getAttribute("data-selecteur") + " {\n" + vars.join("\n") + "\n}";
+      code.textContent = texte;
+    }
+    panneau.addEventListener("input", appliquer);
+    appliquer();
+    panneau.querySelector("button").addEventListener("click", function () {
+      var plage = document.createRange();
+      plage.selectNodeContents(code);
+      var sel = window.getSelection();
+      sel.removeAllRanges();
+      sel.addRange(plage);
+      try { document.execCommand("copy"); this.textContent = "Copié"; } catch (e) {}
+    });
+  })();
+  </script>
+</body>
+</html>

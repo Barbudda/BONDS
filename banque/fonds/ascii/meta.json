@@ -1,0 +1,30 @@
+{
+  "id": "fonds/ascii",
+  "titre": "Champ ASCII",
+  "categorie": "fonds",
+  "resume": "Grille de caractères dont la densité suit un bruit lent et la position du curseur, en canvas 2D, police mono du thème.",
+  "tags": ["canvas", "ascii", "typographie", "mono", "curseur", "simplex"],
+  "fichiers": ["ascii.css", "ascii.js"],
+  "dependances": [],
+  "api": "BQ.ascii",
+  "reglages": [
+    { "nom": "data-bq-ascii-taille", "defaut": "14", "effet": "corps des caractères en px" },
+    { "nom": "data-bq-ascii-motif", "defaut": "260", "effet": "taille des plages de densité en px" },
+    { "nom": "data-bq-ascii-vitesse", "defaut": "1", "effet": "vitesse de la dérive" },
+    { "nom": "data-bq-ascii-cadence", "defaut": "12", "effet": "images par seconde" },
+    { "nom": "data-bq-ascii-contraste", "defaut": "1.6", "effet": "part de vide entre les plages" },
+    { "nom": "data-bq-ascii-curseur", "defaut": "180", "effet": "rayon d'influence de la souris en px (0 : coupé)" },
+    { "nom": "data-bq-ascii-opacite", "defaut": "0.45", "effet": "opacité du champ" },
+    { "nom": "data-bq-ascii-rampe", "defaut": " .:-=+*#%", "effet": "caractères du plus vide au plus plein" },
+    { "nom": "data-bq-ascii-police | --bq-ascii-police", "defaut": "var(--f-mono)", "effet": "police de la grille" },
+    { "nom": "data-bq-ascii-trait | --bq-ascii-trait", "defaut": "var(--c-texte-doux)", "effet": "couleur des caractères" },
+    { "nom": "data-bq-ascii-accent | --bq-ascii-accent", "defaut": "var(--c-accent)", "effet": "couleur autour du curseur" }
+  ],
+  "reduced_motion": "Une seule image figée est dessinée, le curseur n'a plus d'effet.",
+  "poids": "0,5 ko CSS + 10,8 ko JS",
+  "compatibilite": "Navigateurs evergreen ; pas de réaction au tactile ; sans JS, la couleur de fond seule.",
+  "source": "original",
+  "licence": "usage libre dans les projets d'Hugo",
+  "statut": "non-testé",
+  "cree": "2026-11-12"
+}

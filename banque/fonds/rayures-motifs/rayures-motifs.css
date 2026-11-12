@@ -1,0 +1,66 @@
+/* Motifs CSS purs : lignes, quadrillage d'architecte, chevrons, vagues, damier toile.
+   Tout passe par des background multiples (et un masque SVG pour les vagues). Aucune image. */
+.bq-motif {
+  --bq-motif-t: var(--bq-motif-trait, var(--c-trait, #d3cab8));
+  --bq-motif-p: var(--bq-motif-pas, 16px);
+  --bq-motif-e: var(--bq-motif-epaisseur, 1px);
+  background-color: var(--bq-motif-fond, var(--c-fond, #f3efe6));
+}
+
+/* lignes parallèles, angle libre */
+.bq-motif--lignes {
+  background-image: repeating-linear-gradient(
+    var(--bq-motif-angle, 135deg),
+    var(--bq-motif-t) 0 var(--bq-motif-e),
+    transparent calc(var(--bq-motif-e) + 0.5px) var(--bq-motif-p)
+  );
+}
+
+/* quadrillage fin : une ligne forte toutes les cinq cases, comme un papier millimétré */
+.bq-motif--quadrillage {
+  --bq-motif-leger: color-mix(in srgb, var(--bq-motif-t) 45%, transparent);
+  background-image:
+    linear-gradient(var(--bq-motif-t) var(--bq-motif-e), transparent var(--bq-motif-e)),
+    linear-gradient(90deg, var(--bq-motif-t) var(--bq-motif-e), transparent var(--bq-motif-e)),
+    linear-gradient(var(--bq-motif-leger) var(--bq-motif-e), transparent var(--bq-motif-e)),
+    linear-gradient(90deg, var(--bq-motif-leger) var(--bq-motif-e), transparent var(--bq-motif-e));
+  background-size:
+    calc(var(--bq-motif-p) * 5) calc(var(--bq-motif-p) * 5),
+    calc(var(--bq-motif-p) * 5) calc(var(--bq-motif-p) * 5),
+    var(--bq-motif-p) var(--bq-motif-p),
+    var(--bq-motif-p) var(--bq-motif-p);
+}
+
+/* chevrons : bandes en zigzag, quatre triangles par tuile */
+.bq-motif--chevrons {
+  background-image:
+    linear-gradient(135deg, var(--bq-motif-t) 25%, transparent 25%),
+    linear-gradient(225deg, var(--bq-motif-t) 25%, transparent 25%),
+    linear-gradient(315deg, var(--bq-motif-t) 25%, transparent 25%),
+    linear-gradient(45deg, var(--bq-motif-t) 25%, transparent 25%);
+  background-position: calc(var(--bq-motif-p) * -1) 0, calc(var(--bq-motif-p) * -1) 0, 0 0, 0 0;
+  background-size: calc(var(--bq-motif-p) * 2) calc(var(--bq-motif-p) * 2);
+}
+
+/* damier toile (vichy) : deux séries de bandes translucides qui se croisent */
+.bq-motif--damier {
+  --bq-motif-leger: color-mix(in srgb, var(--bq-motif-t) 50%, transparent);
+  background-image:
+    linear-gradient(90deg, var(--bq-motif-leger) 50%, transparent 50%),
+    linear-gradient(var(--bq-motif-leger) 50%, transparent 50%);
+  background-size: calc(var(--bq-motif-p) * 2) calc(var(--bq-motif-p) * 2);
+}
+
+/* vagues : la couleur du trait remplit un pseudo-élément, découpé par un masque SVG */
+.bq-motif--vagues { position: relative; isolation: isolate; }
+.bq-motif--vagues::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  border-radius: inherit;
+  background-color: var(--bq-motif-t);
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 80 20' preserveAspectRatio='none'%3E%3Cpath d='M0 10Q20 -2 40 10T80 10' fill='none' stroke='%23000' stroke-width='1.2' vector-effect='non-scaling-stroke'/%3E%3C/svg%3E") 0 0 / calc(var(--bq-motif-p) * 4) var(--bq-motif-p) repeat;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 80 20' preserveAspectRatio='none'%3E%3Cpath d='M0 10Q20 -2 40 10T80 10' fill='none' stroke='%23000' stroke-width='1.2' vector-effect='non-scaling-stroke'/%3E%3C/svg%3E") 0 0 / calc(var(--bq-motif-p) * 4) var(--bq-motif-p) repeat;
+}

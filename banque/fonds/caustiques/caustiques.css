@@ -1,0 +1,22 @@
+/* Caustiques : le conteneur se glisse sous le contenu de son parent, qui doit porter
+   position: relative et isolation: isolate. Le fond ci-dessous est le repli statique : il reste
+   seul sans JS ou sans WebGL, sinon le canvas opaque le recouvre. */
+[data-bq-caustiques] {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  pointer-events: none;
+  background:
+    radial-gradient(90% 70% at 28% 22%, var(--bq-caustiques-lumiere, var(--c-fond, #f3efe6)), transparent 70%),
+    var(--bq-caustiques-fond, var(--c-surface-2, #e2dac9));
+}
+
+.bq-caustiques__toile {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  display: block;
+}

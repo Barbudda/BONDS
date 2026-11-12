@@ -1,0 +1,25 @@
+/* Tramage : le conteneur se glisse sous le contenu de son parent, qui doit porter
+   position: relative et isolation: isolate. Le fond ci-dessous est le repli statique (sans JS
+   ou sans WebGL) : une trame de hachures fines dans l'encre, plus dense vers le bas. */
+[data-bq-tramage] {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  pointer-events: none;
+  background:
+    linear-gradient(var(--bq-tramage-papier, var(--c-fond, #f3efe6)), transparent 85%),
+    repeating-linear-gradient(45deg, var(--bq-tramage-encre, var(--c-accent, #b5532c)) 0 1.5px, transparent 1.5px 6px),
+    var(--bq-tramage-papier, var(--c-fond, #f3efe6));
+}
+
+/* un pixel de canvas = un point de trame : pas de lissage à l'agrandissement */
+.bq-tramage__toile {
+  position: absolute;
+  top: 0;
+  left: 0;
+  max-width: none;
+  display: block;
+  image-rendering: crisp-edges;
+  image-rendering: pixelated;
+}

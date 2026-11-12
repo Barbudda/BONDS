@@ -1,0 +1,84 @@
+/* Galerie en colonnes CSS (aucun calcul JS de mise en page) et sa visionneuse.
+   La visionneuse est un <dialog> créé par le script et ajouté à <body> : ses variables
+   sont donc redéclarées sur .bq-galerie-vue. */
+.bq-galerie {
+  columns: var(--bq-galerie-colonnes, 3) var(--bq-galerie-largeur, 240px);
+  column-gap: var(--bq-galerie-gouttiere, var(--e-4, 16px));
+  margin: 0; padding: 0;
+}
+.bq-galerie__item {
+  break-inside: avoid;
+  margin: 0 0 var(--bq-galerie-gouttiere, var(--e-4, 16px));
+}
+.bq-galerie__lien {
+  position: relative; display: block;
+  background: var(--c-surface-2, #e2dac9);
+  border-radius: var(--bq-galerie-rayon, var(--r-s, 3px));
+  overflow: hidden;
+  cursor: zoom-in;
+}
+.bq-galerie__lien > * { display: block; width: 100%; height: auto; transition: opacity var(--d-rapide, 160ms) var(--ease-sortie, cubic-bezier(0.16, 1, 0.3, 1)); }
+.bq-galerie__lien:hover > * { opacity: 0.86; }
+.bq-galerie__lien:focus-visible { outline: 2px solid var(--c-focus, #1f5f8b); outline-offset: 3px; }
+.bq-galerie__legende {
+  padding-top: var(--e-2, 8px);
+  font: 400 var(--t-s, 0.875rem) / 1.4 var(--f-texte, system-ui, sans-serif);
+  color: var(--c-texte, #1f1b16);
+}
+.bq-galerie__credit { display: block; font-size: var(--t-xs, 0.75rem); color: var(--c-texte-doux, #5c5348); }
+
+/* Visionneuse */
+.bq-galerie-vue {
+  --_fond: var(--bq-galerie-vue-fond, var(--c-fond, #f3efe6));
+  --_texte: var(--c-texte, #1f1b16);
+  --_doux: var(--c-texte-doux, #5c5348);
+  --_trait: var(--c-trait, #d3cab8);
+
+  width: 100vw; height: 100dvh; max-width: none; max-height: none;
+  margin: 0; padding: 0; border: 0;
+  color: var(--_texte); background: var(--_fond);
+  font: 400 var(--t-s, 0.875rem) / 1.4 var(--f-texte, system-ui, sans-serif);
+}
+.bq-galerie-vue::backdrop { background: var(--_fond); }
+.bq-galerie-vue[open] { display: grid; grid-template-rows: auto minmax(0, 1fr) auto; animation: bq-galerie-entree var(--d-moyen, 280ms) var(--ease-sortie, cubic-bezier(0.16, 1, 0.3, 1)); }
+@keyframes bq-galerie-entree { from { opacity: 0; transform: translate3d(0, 10px, 0); } }
+
+.bq-galerie-vue__barre,
+.bq-galerie-vue__pied { display: flex; align-items: center; gap: var(--e-4, 16px); padding: var(--e-2, 8px) var(--gouttiere, 24px); }
+.bq-galerie-vue__barre { justify-content: space-between; border-bottom: 1px solid var(--_trait); }
+.bq-galerie-vue__compteur { font-variant-numeric: tabular-nums; color: var(--_doux); }
+.bq-galerie-vue__pied { align-items: flex-start; justify-content: space-between; border-top: 1px solid var(--_trait); padding-block: var(--e-3, 12px); }
+.bq-galerie-vue__legende { margin: 0; max-width: 60ch; font-size: var(--t-m, 1rem); }
+.bq-galerie-vue__legende .bq-galerie__credit { margin-top: 2px; font-size: var(--t-s, 0.875rem); }
+.bq-galerie-vue__nav { display: flex; gap: var(--e-2, 8px); flex: none; }
+
+.bq-galerie-vue__scene { display: grid; place-items: center; min-height: 0; padding: var(--e-4, 16px) var(--gouttiere, 24px); margin: 0; }
+.bq-galerie-vue__scene > * { display: block; max-width: 100%; max-height: 100%; width: auto; height: auto; object-fit: contain; }
+/* Vignette clonée (pas d'image en grand format) : on l'agrandit dans la scène. */
+.bq-galerie-vue__scene > svg, .bq-galerie-vue__scene > div { width: 100%; height: 100%; }
+
+.bq-galerie-vue__bouton {
+  display: inline-flex; align-items: center; justify-content: center; gap: var(--e-2, 8px);
+  min-width: 44px; min-height: 44px; padding: 0 var(--e-3, 12px);
+  font: 500 var(--t-s, 0.875rem) / 1 var(--f-texte, system-ui, sans-serif);
+  color: var(--_texte); background: transparent;
+  border: 1px solid var(--_trait); border-radius: var(--r-s, 3px);
+  cursor: pointer;
+  transition: background-color var(--d-rapide, 160ms) var(--ease-sortie, cubic-bezier(0.16, 1, 0.3, 1)), border-color var(--d-rapide, 160ms) var(--ease-sortie, cubic-bezier(0.16, 1, 0.3, 1));
+}
+.bq-galerie-vue__bouton:hover { background: var(--c-surface, #ebe5d8); border-color: var(--_texte); }
+.bq-galerie-vue__bouton:focus-visible { outline: 2px solid var(--c-focus, #1f5f8b); outline-offset: 2px; }
+.bq-galerie-vue__bouton svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+.bq-galerie-vue__bouton[disabled] { color: var(--_doux); cursor: default; border-color: var(--_trait); background: transparent; }
+
+@media (max-width: 560px) {
+  .bq-galerie { --bq-galerie-largeur: 140px; }
+  .bq-galerie-vue__pied { flex-direction: column; }
+  .bq-galerie-vue__nav { align-self: stretch; }
+  .bq-galerie-vue__nav .bq-galerie-vue__bouton { flex: 1; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bq-galerie__lien > *, .bq-galerie-vue__bouton { transition: none; }
+  .bq-galerie-vue[open] { animation: none; }
+}

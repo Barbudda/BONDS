@@ -1,0 +1,54 @@
+{
+  "id": "composants/formulaire-contact",
+  "titre": "Formulaire de contact",
+  "categorie": "composants",
+  "resume": "Formulaire court dont tous les états sont dessinés : focus, erreur en ligne, validation au blur, envoi en cours, succès, échec réseau. Champ piège, envoi configurable.",
+  "tags": [
+    "formulaire",
+    "contact",
+    "validation",
+    "erreurs",
+    "honeypot",
+    "états"
+  ],
+  "fichiers": [
+    "formulaire-contact.css",
+    "formulaire-contact.js"
+  ],
+  "dependances": [],
+  "api": "BQ.formulaire",
+  "reglages": [
+    {
+      "nom": "data-bq-erreur-requis",
+      "defaut": "Ce champ est à remplir.",
+      "effet": "message d'un champ obligatoire vide"
+    },
+    {
+      "nom": "data-bq-formulaire-simule=\"succes|echec\"",
+      "defaut": "absent",
+      "effet": "simule l'issue sans rien envoyer"
+    },
+    {
+      "nom": "data-bq-formulaire-echec",
+      "defaut": "message générique",
+      "effet": "texte de l'alerte d'échec"
+    },
+    {
+      "nom": "--bq-formulaire-erreur",
+      "defaut": "var(--c-texte)",
+      "effet": "couleur des erreurs"
+    },
+    {
+      "nom": "--bq-formulaire-champ",
+      "defaut": "var(--c-surface)",
+      "effet": "fond des champs"
+    }
+  ],
+  "reduced_motion": "Pas de transition ; l'anneau d'attente du bouton ne tourne plus.",
+  "poids": "5,9 ko CSS + 8,3 ko JS (non minifié)",
+  "compatibilite": "Navigateurs evergreen ; sans JS le formulaire s'envoie vers action avec la validation native.",
+  "source": "original",
+  "licence": "usage libre dans les projets d'Hugo",
+  "statut": "non-testé",
+  "cree": "2026-11-12"
+}

@@ -1,0 +1,59 @@
+{
+  "id": "composants/carte-produit",
+  "titre": "Carte produit",
+  "categorie": "composants",
+  "resume": "Carte de boutique : visuel au format réservé, nom, matière, prix, couleurs en pastilles (boutons radio), bouton d'ajout avec états, grille responsive.",
+  "tags": [
+    "boutique",
+    "produit",
+    "carte",
+    "pastilles",
+    "panier",
+    "grille"
+  ],
+  "fichiers": [
+    "carte-produit.css",
+    "carte-produit.js"
+  ],
+  "dependances": [],
+  "api": "BQ.produit",
+  "reglages": [
+    {
+      "nom": "--bq-produit-min",
+      "defaut": "240px",
+      "effet": "largeur minimale d'une carte"
+    },
+    {
+      "nom": "--bq-produit-ratio",
+      "defaut": "4 / 5",
+      "effet": "format réservé du visuel"
+    },
+    {
+      "nom": "--bq-produit-teinte",
+      "defaut": "var(--c-surface-2)",
+      "effet": "couleur d'une pastille"
+    },
+    {
+      "nom": "data-bq-produit-image",
+      "defaut": "aucun",
+      "effet": "image affichée pour cette couleur"
+    },
+    {
+      "nom": "bq-produit-grille--serree",
+      "defaut": "",
+      "effet": "deux colonnes dès 375 px"
+    },
+    {
+      "nom": "bq-produit--epuise",
+      "defaut": "",
+      "effet": "produit indisponible"
+    }
+  ],
+  "reduced_motion": "Pas de transition ; l'anneau d'attente du bouton est fixe.",
+  "poids": "6,0 ko CSS + 4,8 ko JS (non minifié)",
+  "compatibilite": "Navigateurs evergreen ; sans JS les couleurs se choisissent mais l'ajout au panier n'est pas géré.",
+  "source": "original",
+  "licence": "usage libre dans les projets d'Hugo",
+  "statut": "non-testé",
+  "cree": "2026-11-12"
+}

@@ -1,0 +1,50 @@
+{
+  "id": "composants/hero-split",
+  "titre": "Hero split",
+  "categorie": "composants",
+  "resume": "Moitié texte, moitié média bord à bord ; en mobile le panneau de texte remonte sur le média. Variante inversée.",
+  "tags": [
+    "hero",
+    "split",
+    "image",
+    "css-seul"
+  ],
+  "fichiers": [
+    "hero-split.css"
+  ],
+  "dependances": [],
+  "reglages": [
+    {
+      "nom": "--bq-hero-split-part-media",
+      "defaut": "1fr",
+      "effet": "largeur relative de la moitié média"
+    },
+    {
+      "nom": "--bq-hero-split-chevauchement",
+      "defaut": "64px",
+      "effet": "remontée du panneau sur le média en mobile"
+    },
+    {
+      "nom": "--bq-hero-split-hauteur",
+      "defaut": "min(88svh, 800px)",
+      "effet": "hauteur minimale sur grand écran"
+    },
+    {
+      "nom": "--bq-hero-split-fond",
+      "defaut": "var(--c-fond)",
+      "effet": "fond du panneau de texte"
+    },
+    {
+      "nom": "bq-hero-split--inverse",
+      "defaut": "",
+      "effet": "média à gauche"
+    }
+  ],
+  "reduced_motion": "Aucune animation hors la transition de survol du bouton, coupée.",
+  "poids": "4,0 ko CSS (non minifié)",
+  "compatibilite": "Navigateurs evergreen. Aucun JS.",
+  "source": "original",
+  "licence": "usage libre dans les projets d'Hugo",
+  "statut": "non-testé",
+  "cree": "2026-11-12"
+}

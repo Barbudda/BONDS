@@ -1,0 +1,98 @@
+/* Hero plein cadre : média plein écran, texte en bas à gauche sur un voile calculé.
+   Le voile est porté par le bloc de texte lui-même : quelle que soit la longueur du texte, il
+   reste entièrement dans la zone d'opacité pleine. À 72 %, le couple --c-fond sur --c-texte
+   garde un contraste d'au moins 4,5:1 même sur une image blanche (calcul dans le README). */
+.bq-hero-cadre {
+  --_encre: var(--bq-hero-cadre-encre, var(--c-fond, #f3efe6));
+  --_voile: color-mix(in srgb, var(--bq-hero-cadre-teinte, var(--c-texte, #1f1b16)) var(--bq-hero-cadre-scrim, 72%), transparent);
+  --_fondu: var(--bq-hero-cadre-fondu, var(--e-8, 104px));
+  --_marge: max(var(--gouttiere, 24px), calc((100% - var(--largeur-max, 1240px)) / 2));
+
+  position: relative;
+  display: grid;
+  align-items: end;
+  min-height: var(--bq-hero-cadre-hauteur, min(100svh, 920px));
+  overflow: hidden;
+  background: var(--c-surface-2, #e2dac9);
+  color: var(--_encre);
+}
+
+.bq-hero-cadre__media { position: absolute; inset: 0; }
+.bq-hero-cadre__video,
+.bq-hero-cadre__image {
+  display: block; width: 100%; height: 100%;
+  object-fit: cover;
+  object-position: var(--bq-hero-cadre-cadrage, 50% 50%);
+}
+
+.bq-hero-cadre__contenu {
+  position: relative;
+  display: grid; gap: var(--e-4, 16px); justify-items: start;
+  padding: calc(var(--_fondu) + var(--e-4, 16px)) var(--_marge) var(--e-7, 64px);
+  background: linear-gradient(to top, var(--_voile) calc(100% - var(--_fondu)), transparent);
+}
+.bq-hero-cadre__contenu > * { margin: 0; }
+.bq-hero-cadre__titre {
+  max-width: 16ch;
+  font: 400 var(--bq-hero-cadre-taille, var(--t-3xl, clamp(2.6rem, 1.9rem + 3.2vw, 4.6rem))) / var(--lh-serre, 1.05) var(--f-titre, Georgia, serif);
+  letter-spacing: var(--ls-titre, -0.02em);
+  text-wrap: balance;
+}
+.bq-hero-cadre__chapeau {
+  max-width: 46ch;
+  font: 400 var(--t-l, 1.2rem) / var(--lh-texte, 1.55) var(--f-texte, system-ui, sans-serif);
+}
+.bq-hero-cadre__bouton {
+  display: inline-flex; align-items: center;
+  min-height: 48px; margin-top: var(--e-2, 8px); padding: 0 var(--e-5, 24px);
+  font: 500 var(--t-m, 1rem) / 1 var(--f-texte, system-ui, sans-serif);
+  color: var(--c-accent-texte, #fbf7f0); background: var(--c-accent, #b5532c);
+  border-radius: var(--r-s, 3px);
+  text-decoration: none;
+  transition: background-color var(--d-rapide, 160ms) var(--ease-sortie, cubic-bezier(0.16, 1, 0.3, 1));
+}
+.bq-hero-cadre__bouton:hover { background: color-mix(in srgb, var(--c-accent, #b5532c) 84%, var(--c-texte, #1f1b16)); }
+
+/* Bouton pause : dans la zone voilée, en bas à droite. Caché tant que le JS n'a pas tourné. */
+.bq-hero-cadre__pause {
+  position: absolute; right: var(--_marge); bottom: var(--e-5, 24px);
+  display: inline-flex; align-items: center; gap: var(--e-2, 8px);
+  min-height: 44px; padding: 0 var(--e-3, 12px);
+  font: 500 var(--t-s, 0.875rem) / 1 var(--f-texte, system-ui, sans-serif);
+  color: var(--_encre); background: transparent;
+  border: 1px solid currentColor; border-radius: var(--r-s, 3px);
+  cursor: pointer;
+  transition: background-color var(--d-rapide, 160ms) var(--ease-sortie, cubic-bezier(0.16, 1, 0.3, 1)), color var(--d-rapide, 160ms) var(--ease-sortie, cubic-bezier(0.16, 1, 0.3, 1));
+}
+.bq-hero-cadre__pause[hidden] { display: none; }
+.bq-hero-cadre__pause:hover { background: var(--_encre); color: var(--bq-hero-cadre-teinte, var(--c-texte, #1f1b16)); }
+.bq-hero-cadre__pause svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+.bq-hero-cadre__pause-lecture { display: none; }
+.bq-hero-cadre--pause .bq-hero-cadre__pause-lecture { display: block; }
+.bq-hero-cadre--pause .bq-hero-cadre__pause-arret { display: none; }
+
+.bq-hero-cadre__bouton:focus-visible,
+.bq-hero-cadre__pause:focus-visible { outline: 2px solid var(--_encre); outline-offset: 3px; }
+
+/* En pause : toute animation CSS du média s'arrête aussi (fond animé, ken burns). */
+.bq-hero-cadre--pause .bq-hero-cadre__media,
+.bq-hero-cadre--pause .bq-hero-cadre__media * { animation-play-state: paused !important; }
+
+/* Variante : hauteur réduite. */
+.bq-hero-cadre--court { --bq-hero-cadre-hauteur: min(70svh, 640px); }
+
+/* Variante : voile uniforme sur tout le cadre plutôt qu'une bande basse. */
+.bq-hero-cadre--voile .bq-hero-cadre__media::after { content: ""; position: absolute; inset: 0; background: var(--_voile); }
+.bq-hero-cadre--voile .bq-hero-cadre__contenu { background: none; }
+
+@media (max-width: 560px) {
+  .bq-hero-cadre__contenu { padding-bottom: calc(var(--e-5, 24px) + 44px + var(--e-5, 24px)); }
+  .bq-hero-cadre__pause { right: auto; left: var(--_marge); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bq-hero-cadre__bouton, .bq-hero-cadre__pause { transition: none; }
+  /* Sans JS, une vidéo en autoplay ne peut pas être arrêtée d'ici : le script la met en pause.
+     Les animations CSS du média, elles, sont coupées. */
+  .bq-hero-cadre__media, .bq-hero-cadre__media * { animation: none !important; }
+}

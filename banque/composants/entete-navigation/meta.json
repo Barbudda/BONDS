@@ -1,0 +1,53 @@
+{
+  "id": "composants/entete-navigation",
+  "titre": "En-tête de navigation",
+  "categorie": "composants",
+  "resume": "En-tête fixe qui se cache en descendant et revient en remontant, transparent sur le hero puis opaque, lien actif, menu mobile simple, lien d'évitement.",
+  "tags": [
+    "navigation",
+    "en-tête",
+    "menu-mobile",
+    "scroll",
+    "skip-link"
+  ],
+  "fichiers": [
+    "entete-navigation.css",
+    "entete-navigation.js"
+  ],
+  "dependances": [],
+  "api": "BQ.entete",
+  "reglages": [
+    {
+      "nom": "data-bq-entete-hero",
+      "defaut": "aucun",
+      "effet": "sélecteur du hero sous lequel la barre est transparente"
+    },
+    {
+      "nom": "data-bq-entete-seuil",
+      "defaut": "8",
+      "effet": "pixels de défilement ignorés"
+    },
+    {
+      "nom": "--bq-entete-hauteur",
+      "defaut": "68px",
+      "effet": "hauteur minimale de la barre"
+    },
+    {
+      "nom": "--bq-entete-encre-hero",
+      "defaut": "var(--c-texte)",
+      "effet": "couleur du texte en état transparent"
+    },
+    {
+      "nom": "bq-entete--hero-sombre",
+      "defaut": "",
+      "effet": "texte clair sur un hero foncé"
+    }
+  ],
+  "reduced_motion": "Mêmes états (caché, opaque, panneau) sans aucune transition.",
+  "poids": "6,2 ko CSS + 5,4 ko JS (non minifié)",
+  "compatibilite": "Navigateurs evergreen ; sans JS la barre est opaque et les liens restent visibles.",
+  "source": "original",
+  "licence": "usage libre dans les projets d'Hugo",
+  "statut": "non-testé",
+  "cree": "2026-11-12"
+}

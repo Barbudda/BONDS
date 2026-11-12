@@ -1,0 +1,56 @@
+{
+  "id": "composants/boutons",
+  "titre": "Boutons",
+  "categorie": "composants",
+  "resume": "Système de boutons : primaire, secondaire, fantôme, lien, icône, trois tailles, états chargement et désactivé. Aucune mise à l'échelle au survol.",
+  "tags": [
+    "boutons",
+    "système",
+    "états",
+    "chargement",
+    "css-seul"
+  ],
+  "fichiers": [
+    "boutons.css"
+  ],
+  "dependances": [],
+  "reglages": [
+    {
+      "nom": "--bq-bouton-hauteur",
+      "defaut": "48px",
+      "effet": "hauteur du bouton normal"
+    },
+    {
+      "nom": "--bq-bouton-marge",
+      "defaut": "24px",
+      "effet": "marge intérieure gauche et droite"
+    },
+    {
+      "nom": "--bq-bouton-rayon",
+      "defaut": "var(--r-s)",
+      "effet": "rayon"
+    },
+    {
+      "nom": "bq-bouton--secondaire|fantome|lien|icone",
+      "defaut": "",
+      "effet": "style"
+    },
+    {
+      "nom": "bq-bouton--petit|grand|large",
+      "defaut": "",
+      "effet": "taille"
+    },
+    {
+      "nom": "aria-busy=\"true\"",
+      "defaut": "",
+      "effet": "état chargement"
+    }
+  ],
+  "reduced_motion": "Transitions coupées ; l'anneau de chargement devient un cercle pointillé fixe.",
+  "poids": "4,9 ko CSS (non minifié)",
+  "compatibilite": "Navigateurs evergreen. Aucun JS.",
+  "source": "original",
+  "licence": "usage libre dans les projets d'Hugo",
+  "statut": "non-testé",
+  "cree": "2026-11-12"
+}

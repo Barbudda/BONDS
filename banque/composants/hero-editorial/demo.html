@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hero éditorial</title>
+  <link rel="stylesheet" href="../../socle/demo.css">
+  <link rel="stylesheet" href="./hero-editorial.css">
+  <script src="../../socle/demo.js" defer></script>
+  <style>
+    .d-fond { fill: var(--c-surface-2); }
+    .d-mur { fill: var(--c-accent-doux); }
+    .d-planche { fill: var(--c-fond); stroke: var(--c-texte); stroke-width: 1.5; }
+    .d-latte { fill: none; stroke: var(--c-texte); stroke-width: 1; opacity: 0.45; }
+    .d-accent { fill: var(--c-accent); }
+    .d-sol { fill: var(--c-texte); opacity: 0.14; }
+    .suite { background: var(--c-surface); padding: calc(var(--e-7) + var(--e-7)) var(--gouttiere) var(--e-8); }
+    .suite p { max-width: 52ch; margin: 0 auto 0 max(0px, calc((100% - var(--largeur-max)) / 2)); color: var(--c-texte-doux); }
+  </style>
+</head>
+<body>
+  <section class="bq-hero-edito">
+    <p class="bq-hero-edito__repere">Atelier Rabot, shape à la main à Guéthary</p>
+    <h1 class="bq-hero-edito__titre">Une planche taillée pour <em>vos</em> vagues</h1>
+    <div class="bq-hero-edito__suite">
+      <p class="bq-hero-edito__chapeau">Nous partons de votre gabarit, de vos spots et de la planche que vous surfez aujourd'hui. Le pain de mousse est raboté, stratifié et poncé dans le même atelier, à dix minutes de Parlementia.</p>
+      <a class="bq-hero-edito__bouton" href="#commande">Commander un shape</a>
+    </div>
+    <figure class="bq-hero-edito__media">
+      <svg class="bq-hero-edito__image" viewBox="0 0 400 560" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Trois planches brutes posées contre le mur de l'atelier">
+        <rect class="d-fond" width="400" height="560"/>
+        <rect class="d-mur" width="400" height="430"/>
+        <rect class="d-sol" y="430" width="400" height="130"/>
+        <path class="d-planche" d="M110 470 C78 360 82 170 112 70 C142 170 146 360 110 470Z"/>
+        <path class="d-latte" d="M111 80V462"/>
+        <path class="d-planche" d="M205 480 C160 380 168 150 206 40 C246 150 252 380 205 480Z"/>
+        <path class="d-latte" d="M206 52V470"/>
+        <path class="d-planche" d="M300 474 C268 390 270 210 301 120 C332 210 336 390 300 474Z"/>
+        <path class="d-latte" d="M301 130V466"/>
+        <rect class="d-accent" x="196" y="250" width="20" height="5"/>
+      </svg>
+      <figcaption class="bq-hero-edito__legende">Pains bruts avant stratification. Illustration de démonstration.</figcaption>
+    </figure>
+  </section>
+
+  <section class="suite">
+    <p class="demo-note">La section suivante laisse de la place en haut : l'image du hero la recouvre de la valeur de --bq-hero-edito-debord.</p>
+  </section>
+
+  <section class="bq-hero-edito bq-hero-edito--media-gauche bq-hero-edito--sans-debord" style="--bq-hero-edito-taille: var(--t-3xl)">
+    <p class="bq-hero-edito__repere">Variante : bq-hero-edito--media-gauche et --sans-debord</p>
+    <h2 class="bq-hero-edito__titre">Réparations de dings sous dix jours</h2>
+    <div class="bq-hero-edito__suite">
+      <p class="bq-hero-edito__chapeau">Déposez la planche à l'atelier, on vous dit tout de suite si elle peut retourner à l'eau ce week-end.</p>
+      <a class="bq-hero-edito__bouton" href="#reparation">Déposer une planche</a>
+    </div>
+    <figure class="bq-hero-edito__media">
+      <svg class="bq-hero-edito__image" viewBox="0 0 400 560" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Une planche posée à plat sur des tréteaux">
+        <rect class="d-mur" width="400" height="560"/>
+        <rect class="d-sol" y="400" width="400" height="160"/>
+        <path class="d-planche" d="M30 300 C120 268 280 268 372 300 C280 330 120 330 30 300Z"/>
+        <path class="d-latte" d="M40 300H362M120 318V420M280 318V420"/>
+        <circle class="d-accent" cx="250" cy="296" r="6"/>
+      </svg>
+      <figcaption class="bq-hero-edito__legende">Illustration de démonstration.</figcaption>
+    </figure>
+  </section>
+</body>
+</html>

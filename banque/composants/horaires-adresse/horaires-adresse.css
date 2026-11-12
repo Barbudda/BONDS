@@ -1,0 +1,92 @@
+/* Bloc pratique : statut d'ouverture, horaires de la semaine (jour courant mis en avant par
+   le script), adresse, lien d'itinéraire, et un plan dessiné en SVG (pas d'iframe). */
+.bq-horaires {
+  --_texte: var(--c-texte, #1f1b16);
+  --_doux: var(--c-texte-doux, #5c5348);
+  --_trait: var(--c-trait, #d3cab8);
+  --_accent: var(--c-accent, #b5532c);
+  --_marge: max(var(--gouttiere, 24px), calc((100% - var(--largeur-max, 1240px)) / 2));
+
+  display: grid; gap: var(--e-6, 40px);
+  padding: var(--bq-horaires-espace, var(--e-7, 64px)) var(--_marge);
+  color: var(--_texte);
+  font: 400 var(--t-m, 1rem) / var(--lh-texte, 1.55) var(--f-texte, system-ui, sans-serif);
+}
+.bq-horaires__infos { display: grid; gap: var(--e-5, 24px); align-content: start; }
+.bq-horaires__infos > * { margin: 0; }
+.bq-horaires__titre {
+  font: 400 var(--t-2xl, clamp(1.9rem, 1.5rem + 1.8vw, 3rem)) / 1.1 var(--f-titre, Georgia, serif);
+  letter-spacing: var(--ls-titre, -0.02em);
+}
+
+/* Statut : voyant plein si ouvert, creux si fermé (pas seulement une couleur). */
+.bq-horaires__statut { display: inline-flex; align-items: center; gap: var(--e-2, 8px); font-weight: 500; }
+.bq-horaires__statut[hidden] { display: none; }
+.bq-horaires__voyant { flex: none; width: 10px; height: 10px; border: 1.5px solid var(--_texte); border-radius: 50%; }
+.bq-horaires--ouvert .bq-horaires__voyant { background: var(--_accent); border-color: var(--_accent); }
+
+/* Semaine */
+.bq-horaires__semaine { display: grid; max-width: 30rem; border-bottom: 1px solid var(--_trait); }
+.bq-horaires__jour {
+  display: grid; grid-template-columns: minmax(7rem, 2fr) minmax(0, 3fr); gap: var(--e-4, 16px);
+  padding: var(--e-2, 8px) 0;
+  border-top: 1px solid var(--_trait);
+  color: var(--_doux);
+}
+.bq-horaires__jour dt, .bq-horaires__jour dd { margin: 0; }
+.bq-horaires__jour dd { font-variant-numeric: tabular-nums; }
+.bq-horaires__jour--courant { color: var(--_texte); font-weight: 500; border-top-color: var(--_texte); }
+.bq-horaires__jour--courant + .bq-horaires__jour { border-top-color: var(--_texte); }
+.bq-horaires__auj {
+  display: inline-block; margin-left: 2px; padding: 1px 6px;
+  font: 500 var(--t-xs, 0.75rem) / 1.4 var(--f-texte, system-ui, sans-serif);
+  color: var(--_texte); background: var(--c-accent-doux, #efd9cc);
+  border-radius: var(--r-s, 3px);
+  vertical-align: 0.1em;
+}
+.bq-horaires__note { font-size: var(--t-s, 0.875rem); color: var(--_doux); max-width: 30rem; }
+
+.bq-horaires__adresse { font-style: normal; }
+.bq-horaires__adresse a { color: inherit; text-underline-offset: 0.25em; }
+.bq-horaires__itineraire {
+  justify-self: start;
+  display: inline-flex; align-items: center; gap: var(--e-2, 8px);
+  min-height: 48px; padding: 0 var(--e-5, 24px);
+  font-weight: 500; color: var(--_texte); text-decoration: none;
+  border: 1px solid var(--_texte); border-radius: var(--r-s, 3px);
+  transition: background-color var(--d-rapide, 160ms) var(--ease-sortie, cubic-bezier(0.16, 1, 0.3, 1)), color var(--d-rapide, 160ms) var(--ease-sortie, cubic-bezier(0.16, 1, 0.3, 1));
+}
+.bq-horaires__itineraire:hover { background: var(--_texte); color: var(--c-fond, #f3efe6); }
+.bq-horaires__itineraire svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+.bq-horaires a:focus-visible { outline: 2px solid var(--c-focus, #1f5f8b); outline-offset: 3px; border-radius: var(--r-s, 3px); }
+
+/* Plan */
+.bq-horaires__plan { margin: 0; display: grid; gap: var(--e-2, 8px); align-content: start; }
+.bq-horaires__carte {
+  display: block; width: 100%; height: auto;
+  aspect-ratio: var(--bq-horaires-ratio, 4 / 3);
+  background: var(--c-surface, #ebe5d8);
+  border: 1px solid var(--_trait); border-radius: var(--bq-horaires-rayon, var(--r-s, 3px));
+}
+.bq-horaires__carte-eau { fill: var(--c-accent-doux, #efd9cc); }
+.bq-horaires__carte-vert { fill: var(--c-surface-2, #e2dac9); }
+.bq-horaires__carte-bati { fill: var(--c-trait, #d3cab8); }
+.bq-horaires__carte-route { fill: none; stroke: var(--c-fond, #f3efe6); stroke-width: 9; stroke-linecap: round; stroke-linejoin: round; }
+.bq-horaires__carte-route--petite { stroke-width: 4.5; }
+.bq-horaires__carte-trajet { fill: none; stroke: var(--_texte); stroke-width: 1.5; stroke-dasharray: 2 6; stroke-linecap: round; }
+.bq-horaires__carte-nom { font: 500 11px / 1 var(--f-texte, system-ui, sans-serif); fill: var(--_doux); }
+.bq-horaires__carte-nom--lieu { font-size: 13px; fill: var(--_texte); }
+.bq-horaires__carte-repere { fill: var(--_accent); stroke: var(--c-fond, #f3efe6); stroke-width: 2; }
+.bq-horaires__carte-repere-centre { fill: var(--c-accent-texte, #fbf7f0); }
+.bq-horaires__plan figcaption { font-size: var(--t-xs, 0.75rem); color: var(--_doux); }
+
+@media (min-width: 860px) {
+  .bq-horaires { grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); column-gap: var(--e-7, 64px); align-items: start; }
+  /* Variante : plan à gauche. */
+  .bq-horaires--plan-gauche .bq-horaires__plan { order: -1; }
+  .bq-horaires--plan-gauche { grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bq-horaires__itineraire { transition: none; }
+}

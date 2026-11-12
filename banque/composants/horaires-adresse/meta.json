@@ -1,0 +1,54 @@
+{
+  "id": "composants/horaires-adresse",
+  "titre": "Horaires et adresse",
+  "categorie": "composants",
+  "resume": "Bloc pratique : horaires de la semaine avec le jour courant mis en avant, statut « ouvert, ferme à » calculé, adresse, itinéraire, plan en SVG sans iframe.",
+  "tags": [
+    "horaires",
+    "adresse",
+    "plan",
+    "svg",
+    "ouvert-maintenant",
+    "pratique"
+  ],
+  "fichiers": [
+    "horaires-adresse.css",
+    "horaires-adresse.js"
+  ],
+  "dependances": [],
+  "api": "BQ.horaires",
+  "reglages": [
+    {
+      "nom": "data-bq-horaires-fuseau",
+      "defaut": "Europe/Paris",
+      "effet": "fuseau horaire du commerce"
+    },
+    {
+      "nom": "data-bq-horaires-plages",
+      "defaut": "vide = fermé",
+      "effet": "plages du jour, ex. 12:00-14:00,19:30-22:00"
+    },
+    {
+      "nom": "data-bq-horaires-jour",
+      "defaut": "",
+      "effet": "1 = lundi à 7 = dimanche"
+    },
+    {
+      "nom": "--bq-horaires-ratio",
+      "defaut": "4 / 3",
+      "effet": "format du plan"
+    },
+    {
+      "nom": "bq-horaires--plan-gauche",
+      "defaut": "",
+      "effet": "plan à gauche"
+    }
+  ],
+  "reduced_motion": "Aucune animation hors la transition du lien d'itinéraire, coupée.",
+  "poids": "5,1 ko CSS + 6,2 ko JS (non minifié)",
+  "compatibilite": "Navigateurs evergreen (Intl avec fuseau) ; sans JS les horaires restent lisibles, sans statut.",
+  "source": "original",
+  "licence": "usage libre dans les projets d'Hugo",
+  "statut": "non-testé",
+  "cree": "2026-11-12"
+}

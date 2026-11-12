@@ -1,0 +1,107 @@
+/* Carte produit de boutique : visuel au format réservé, nom, matière, prix, pastilles de
+   couleur (de vrais boutons radio), bouton d'ajout avec états. Pas de cadre ni d'ombre : la
+   carte est tenue par son visuel. */
+.bq-produit-grille {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, var(--bq-produit-min, 240px)), 1fr));
+  gap: var(--e-7, 64px) var(--e-5, 24px);
+  margin: 0; padding: 0; list-style: none;
+}
+/* Variante : deux colonnes dès 375 px. */
+.bq-produit-grille--serree { --bq-produit-min: 150px; gap: var(--e-6, 40px) var(--e-4, 16px); }
+
+.bq-produit {
+  --_texte: var(--c-texte, #1f1b16);
+  --_doux: var(--c-texte-doux, #5c5348);
+  --_tr: var(--d-rapide, 160ms) var(--ease-sortie, cubic-bezier(0.16, 1, 0.3, 1));
+
+  position: relative;
+  display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: var(--e-1, 4px) var(--e-4, 16px);
+  align-content: start;
+  height: 100%;
+  color: var(--_texte);
+  font: 400 var(--t-m, 1rem) / 1.4 var(--f-texte, system-ui, sans-serif);
+}
+.bq-produit > * { grid-column: 1 / -1; margin: 0; }
+
+.bq-produit__visuel {
+  position: relative;
+  aspect-ratio: var(--bq-produit-ratio, 4 / 5);
+  margin-bottom: var(--e-3, 12px);
+  background: var(--bq-produit-fond, var(--c-surface, #ebe5d8));
+  border-radius: var(--bq-produit-rayon, var(--r-s, 3px));
+  overflow: hidden;
+}
+.bq-produit__visuel > img,
+.bq-produit__visuel > svg { display: block; width: 100%; height: 100%; object-fit: cover; }
+.bq-produit__etiquette {
+  position: absolute; top: var(--e-2, 8px); left: var(--e-2, 8px);
+  padding: 4px var(--e-2, 8px);
+  font: 500 var(--t-xs, 0.75rem) / 1.2 var(--f-texte, system-ui, sans-serif);
+  color: var(--_texte); background: var(--c-fond, #f3efe6);
+  border-radius: var(--r-s, 3px);
+}
+
+.bq-produit > .bq-produit__nom { grid-column: 1; font: 500 var(--t-l, 1.2rem) / 1.2 var(--f-titre, Georgia, serif); }
+.bq-produit__nom a { color: inherit; text-decoration: none; }
+/* Toute la zone du visuel et du nom mène à la fiche, sans envelopper la carte dans un lien. */
+.bq-produit__nom a::after { content: ""; position: absolute; inset: 0 0 auto 0; aspect-ratio: var(--bq-produit-ratio, 4 / 5); }
+.bq-produit__nom a:hover { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.2em; }
+.bq-produit__nom a:focus-visible { outline: none; }
+.bq-produit__nom a:focus-visible::after { outline: 2px solid var(--c-focus, #1f5f8b); outline-offset: 2px; border-radius: var(--bq-produit-rayon, var(--r-s, 3px)); }
+.bq-produit > .bq-produit__prix { grid-column: 2; grid-row: 2; font-weight: 500; font-variant-numeric: tabular-nums; white-space: nowrap; padding-top: 0.15em; }
+.bq-produit__matiere { font-size: var(--t-s, 0.875rem); color: var(--_doux); }
+
+/* Couleurs */
+.bq-produit__couleurs { min-width: 0; margin-top: var(--e-3, 12px); padding: 0; border: 0; }
+.bq-produit__couleurs legend { padding: 0; margin-bottom: var(--e-2, 8px); font-size: var(--t-s, 0.875rem); color: var(--_doux); }
+.bq-produit__couleur-choisie { color: var(--_texte); font-weight: 500; }
+.bq-produit__pastilles { display: flex; flex-wrap: wrap; gap: var(--e-1, 4px); margin-left: -6px; }
+.bq-produit__couleur { position: relative; display: grid; place-items: center; width: 36px; height: 36px; cursor: pointer; }
+.bq-produit__couleur input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
+.bq-produit__pastille {
+  width: 22px; height: 22px;
+  background: var(--bq-produit-teinte, var(--c-surface-2, #e2dac9));
+  /* Le contour garantit qu'une teinte proche du fond reste visible. */
+  border: 1px solid color-mix(in srgb, var(--_texte) 45%, transparent);
+  border-radius: 50%;
+  transition: box-shadow var(--_tr);
+}
+.bq-produit__couleur input:checked + .bq-produit__pastille { box-shadow: 0 0 0 2px var(--c-fond, #f3efe6), 0 0 0 3.5px var(--_texte); }
+.bq-produit__couleur input:focus-visible + .bq-produit__pastille { outline: 2px solid var(--c-focus, #1f5f8b); outline-offset: 5px; }
+.bq-produit__couleur-nom { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+/* Ajout au panier */
+.bq-produit__ajout {
+  justify-self: start;
+  display: inline-flex; align-items: center; gap: var(--e-2, 8px);
+  min-height: 44px; margin-top: var(--e-3, 12px); padding: 0 var(--e-4, 16px);
+  font: 500 var(--t-s, 0.875rem) / 1 var(--f-texte, system-ui, sans-serif);
+  color: var(--_texte); background: transparent;
+  border: 1px solid var(--_texte); border-radius: var(--r-s, 3px);
+  cursor: pointer;
+  transition: background-color var(--_tr), color var(--_tr), border-color var(--_tr);
+}
+.bq-produit__ajout:hover { background: var(--_texte); color: var(--c-fond, #f3efe6); }
+.bq-produit__ajout:focus-visible { outline: 2px solid var(--c-focus, #1f5f8b); outline-offset: 3px; }
+.bq-produit__ajout[aria-busy="true"] { cursor: progress; }
+.bq-produit__ajout[aria-busy="true"]::before {
+  content: ""; width: 0.9em; height: 0.9em;
+  border: 1.5px solid currentColor; border-right-color: transparent; border-radius: 50%;
+  animation: bq-produit-tour 700ms linear infinite;
+}
+@keyframes bq-produit-tour { to { transform: rotate(1turn); } }
+/* Ajouté : fond accent pendant deux secondes, libellé changé par le script. */
+.bq-produit--ajoute .bq-produit__ajout,
+.bq-produit--ajoute .bq-produit__ajout:hover { color: var(--c-accent-texte, #fbf7f0); background: var(--c-accent, #b5532c); border-color: var(--c-accent, #b5532c); }
+.bq-produit__ajout:disabled { color: var(--_doux); background: var(--c-surface-2, #e2dac9); border-color: transparent; cursor: not-allowed; }
+.bq-produit__etat { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+/* Variante : produit épuisé. */
+.bq-produit--epuise .bq-produit__visuel > img,
+.bq-produit--epuise .bq-produit__visuel > svg { opacity: 0.55; }
+
+@media (prefers-reduced-motion: reduce) {
+  .bq-produit__pastille, .bq-produit__ajout { transition: none; }
+  .bq-produit__ajout[aria-busy="true"]::before { animation: none; border-right-color: currentColor; border-style: dotted; }
+}

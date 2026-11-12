@@ -1,0 +1,51 @@
+{
+  "id": "composants/liste-prestations",
+  "titre": "Liste de prestations",
+  "categorie": "composants",
+  "resume": "Prestations en liste éditoriale numérotée, séparées par des filets, avec durée et prix « à partir de ». Pas de cartes.",
+  "tags": [
+    "prestations",
+    "tarifs",
+    "liste",
+    "éditorial",
+    "css-seul"
+  ],
+  "fichiers": [
+    "liste-prestations.css"
+  ],
+  "dependances": [],
+  "reglages": [
+    {
+      "nom": "--bq-prestations-taille",
+      "defaut": "var(--t-2xl)",
+      "effet": "corps du nom"
+    },
+    {
+      "nom": "--bq-prestations-espace",
+      "defaut": "24px",
+      "effet": "marge haute et basse d'une ligne"
+    },
+    {
+      "nom": "--bq-prestations-depart",
+      "defaut": "0",
+      "effet": "numéro précédant le premier"
+    },
+    {
+      "nom": "bq-prestations--dense",
+      "defaut": "",
+      "effet": "lignes serrées"
+    },
+    {
+      "nom": "bq-prestations--sans-numero",
+      "defaut": "",
+      "effet": "retire les numéros"
+    }
+  ],
+  "reduced_motion": "Aucune animation hors le soulignement du lien au survol, coupé.",
+  "poids": "3,5 ko CSS (non minifié)",
+  "compatibilite": "Navigateurs evergreen. Aucun JS.",
+  "source": "original",
+  "licence": "usage libre dans les projets d'Hugo",
+  "statut": "non-testé",
+  "cree": "2026-11-12"
+}

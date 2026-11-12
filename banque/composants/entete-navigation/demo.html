@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>En-tête de navigation</title>
+  <link rel="stylesheet" href="../../socle/demo.css">
+  <link rel="stylesheet" href="./entete-navigation.css">
+  <script src="../../socle/demo.js" defer></script>
+  <script src="./entete-navigation.js" defer></script>
+  <style>
+    /* La barre des démos occupe le haut de l'écran : l'en-tête se cale dessous. */
+    html:not(.demo-integre) .bq-entete { --bq-entete-haut: 37px; }
+    .hero { min-height: 82svh; display: grid; align-content: end; padding: var(--e-9) var(--gouttiere) var(--e-7); background: var(--c-accent-doux); }
+    .hero h1 { margin: 0 0 var(--e-4); max-width: 14ch; font: 400 var(--t-hero) / var(--lh-serre) var(--f-titre); letter-spacing: var(--ls-titre); }
+    .hero p { margin: 0; max-width: 46ch; font-size: var(--t-l); }
+    .bloc { padding: var(--e-8) var(--gouttiere); border-top: 1px solid var(--c-trait); min-height: 70svh; }
+    .bloc h2 { margin: 0 0 var(--e-4); font: 400 var(--t-2xl) / 1.1 var(--f-titre); }
+    .bloc p { margin: 0; max-width: 56ch; color: var(--c-texte-doux); }
+  </style>
+</head>
+<body>
+  <a class="bq-entete__evitement" href="#contenu">Aller au contenu</a>
+  <header class="bq-entete" data-bq-entete data-bq-entete-hero="#hero">
+    <a class="bq-entete__marque" href="#hero">Cap Figuier Voile</a>
+    <button class="bq-entete__bascule" type="button" aria-expanded="false" aria-controls="menu-principal" hidden>
+      <span class="bq-entete__bascule-traits" aria-hidden="true"></span>
+      <span class="bq-entete__bascule-texte">Menu</span>
+    </button>
+    <nav class="bq-entete__nav" id="menu-principal" aria-label="Navigation principale">
+      <ul class="bq-entete__liste">
+        <li><a href="#flotte" aria-current="page">La flotte</a></li>
+        <li><a href="#tarifs">Tarifs et saisons</a></li>
+        <li><a href="#skipper">Sortir avec un skipper</a></li>
+        <li><a href="#ponton">Le ponton</a></li>
+      </ul>
+      <a class="bq-entete__action" href="#reserver">Réserver une sortie</a>
+    </nav>
+  </header>
+
+  <main id="contenu" tabindex="-1">
+    <section class="hero" id="hero">
+      <h1>Des voiliers prêts à partir</h1>
+      <p>Descendez dans la page : l'en-tête se cache. Remontez d'un cran : il revient, opaque une fois le hero passé. Sous 860 px, les liens passent dans un panneau.</p>
+    </section>
+    <section class="bloc" id="flotte"><h2>La flotte</h2><p>Six voiliers de 6 à 11 mètres, révisés chaque hiver au chantier de Ciboure.</p></section>
+    <section class="bloc" id="tarifs"><h2>Tarifs et saisons</h2><p>Les prix changent au 1er juillet et au 1er septembre. La caution se règle au ponton.</p></section>
+    <section class="bloc" id="skipper"><h2>Sortir avec un skipper</h2><p>Pour une première sortie ou une journée sans souci de manœuvre.</p></section>
+    <section class="bloc" id="ponton"><h2>Le ponton</h2><p>Ponton C du port de Socoa, parking de la digue à cinq minutes à pied.</p></section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,76 @@
+/* Bandeau d'appel à l'action de fin de page : une grande phrase à gauche, le bouton et les
+   informations pratiques calés en bas à droite. CSS seul. */
+.bq-cta {
+  --_fond: var(--bq-cta-fond, var(--c-surface, #ebe5d8));
+  --_texte: var(--c-texte, #1f1b16);
+  --_doux: var(--c-texte-doux, #5c5348);
+  --_trait: var(--c-trait, #d3cab8);
+  --_bouton-fond: var(--c-accent, #b5532c);
+  --_bouton-texte: var(--c-accent-texte, #fbf7f0);
+  --_bouton-survol: color-mix(in srgb, var(--c-accent, #b5532c) 84%, var(--c-texte, #1f1b16));
+  --_marge: max(var(--gouttiere, 24px), calc((100% - var(--largeur-max, 1240px)) / 2));
+
+  display: grid; gap: var(--e-6, 40px);
+  padding: var(--bq-cta-espace, var(--e-8, 104px)) var(--_marge);
+  background: var(--_fond);
+  color: var(--_texte);
+}
+.bq-cta__phrase {
+  margin: 0; max-width: 18ch;
+  font: 400 var(--bq-cta-taille, var(--t-3xl, clamp(2.6rem, 1.9rem + 3.2vw, 4.6rem))) / var(--lh-serre, 1.05) var(--f-titre, Georgia, serif);
+  letter-spacing: var(--ls-titre, -0.02em);
+  text-wrap: balance;
+}
+.bq-cta__phrase em { font-style: italic; }
+.bq-cta__action { display: grid; gap: var(--e-5, 24px); justify-items: start; align-content: end; }
+.bq-cta__bouton {
+  display: inline-flex; align-items: center;
+  min-height: 52px; padding: 0 var(--e-5, 24px);
+  font: 500 var(--t-m, 1rem) / 1 var(--f-texte, system-ui, sans-serif);
+  color: var(--_bouton-texte); background: var(--_bouton-fond);
+  border-radius: var(--r-s, 3px);
+  text-decoration: none;
+  transition: background-color var(--d-rapide, 160ms) var(--ease-sortie, cubic-bezier(0.16, 1, 0.3, 1));
+}
+.bq-cta__bouton:hover { background: var(--_bouton-survol); }
+.bq-cta__bouton:focus-visible,
+.bq-cta__pratique a:focus-visible { outline: 2px solid var(--bq-cta-focus, var(--c-focus, #1f5f8b)); outline-offset: 3px; }
+
+.bq-cta__pratique {
+  display: grid; grid-template-columns: auto 1fr; gap: var(--e-2, 8px) var(--e-5, 24px);
+  width: 100%; max-width: 30rem; margin: 0; padding-top: var(--e-4, 16px);
+  border-top: 1px solid var(--_trait);
+  font: 400 var(--t-s, 0.875rem) / 1.45 var(--f-texte, system-ui, sans-serif);
+}
+.bq-cta__pratique dt { color: var(--_doux); }
+.bq-cta__pratique dd { margin: 0; }
+.bq-cta__pratique a { color: inherit; text-underline-offset: 0.25em; }
+
+@media (min-width: 860px) {
+  .bq-cta { grid-template-columns: minmax(0, 7fr) minmax(0, 4fr); column-gap: var(--e-7, 64px); align-items: end; }
+}
+
+/* Variante : bandeau en accent, bouton inversé. */
+.bq-cta--accent {
+  --_fond: var(--c-accent, #b5532c);
+  --_texte: var(--c-accent-texte, #fbf7f0);
+  --_doux: var(--c-accent-texte, #fbf7f0);
+  --_trait: color-mix(in srgb, var(--c-accent-texte, #fbf7f0) 40%, var(--c-accent, #b5532c));
+  --_bouton-fond: var(--c-accent-texte, #fbf7f0);
+  --_bouton-texte: var(--c-texte, #1f1b16);
+  --_bouton-survol: color-mix(in srgb, var(--c-accent-texte, #fbf7f0) 86%, var(--c-texte, #1f1b16));
+  --bq-cta-focus: var(--c-accent-texte, #fbf7f0);
+}
+/* Variante : fond foncé. */
+.bq-cta--inverse {
+  --_fond: var(--c-texte, #1f1b16);
+  --_texte: var(--c-fond, #f3efe6);
+  --_doux: color-mix(in srgb, var(--c-fond, #f3efe6) 76%, var(--c-texte, #1f1b16));
+  --_trait: color-mix(in srgb, var(--c-fond, #f3efe6) 24%, var(--c-texte, #1f1b16));
+  --_bouton-survol: color-mix(in srgb, var(--c-accent, #b5532c) 84%, var(--c-fond, #f3efe6));
+  --bq-cta-focus: var(--c-fond, #f3efe6);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bq-cta__bouton { transition: none; }
+}

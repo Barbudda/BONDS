@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Horaires et adresse</title>
+  <link rel="stylesheet" href="../../socle/demo.css">
+  <link rel="stylesheet" href="./horaires-adresse.css">
+  <script src="../../socle/demo.js" defer></script>
+  <script src="./horaires-adresse.js" defer></script>
+</head>
+<body>
+  <section class="bq-horaires" data-bq-horaires data-bq-horaires-fuseau="Europe/Paris" aria-labelledby="pratique-titre">
+    <div class="bq-horaires__infos">
+      <h2 class="bq-horaires__titre" id="pratique-titre">Venir à l'auberge</h2>
+
+      <p class="bq-horaires__statut" hidden>
+        <span class="bq-horaires__voyant" aria-hidden="true"></span>
+        <span class="bq-horaires__statut-texte"></span>
+      </p>
+
+      <dl class="bq-horaires__semaine">
+        <div class="bq-horaires__jour" data-bq-horaires-jour="1" data-bq-horaires-plages=""><dt>Lundi</dt><dd>Fermé</dd></div>
+        <div class="bq-horaires__jour" data-bq-horaires-jour="2" data-bq-horaires-plages=""><dt>Mardi</dt><dd>Fermé</dd></div>
+        <div class="bq-horaires__jour" data-bq-horaires-jour="3" data-bq-horaires-plages="12:00-14:00,19:30-21:30"><dt>Mercredi</dt><dd>12 h à 14 h, 19 h 30 à 21 h 30</dd></div>
+        <div class="bq-horaires__jour" data-bq-horaires-jour="4" data-bq-horaires-plages="12:00-14:00,19:30-21:30"><dt>Jeudi</dt><dd>12 h à 14 h, 19 h 30 à 21 h 30</dd></div>
+        <div class="bq-horaires__jour" data-bq-horaires-jour="5" data-bq-horaires-plages="12:00-14:00,19:30-22:00"><dt>Vendredi</dt><dd>12 h à 14 h, 19 h 30 à 22 h</dd></div>
+        <div class="bq-horaires__jour" data-bq-horaires-jour="6" data-bq-horaires-plages="12:00-14:00,19:30-22:00"><dt>Samedi</dt><dd>12 h à 14 h, 19 h 30 à 22 h</dd></div>
+        <div class="bq-horaires__jour" data-bq-horaires-jour="7" data-bq-horaires-plages="12:30-15:00"><dt>Dimanche</dt><dd>12 h 30, service unique</dd></div>
+      </dl>
+      <p class="bq-horaires__note">Les heures indiquées sont celles de prise de commande. Fermeture annuelle en janvier.</p>
+
+      <address class="bq-horaires__adresse">
+        Auberge du Lavoir<br>
+        12, chemin du Lavoir, 64310 Sare<br>
+        <a href="tel:+33500000000">05 00 00 00 00</a>
+      </address>
+
+      <a class="bq-horaires__itineraire" href="https://www.openstreetmap.org/directions?to=43.3128%2C-1.5802">
+        <svg viewBox="0 0 18 18" aria-hidden="true"><path d="M9 16s5-4.6 5-8.5a5 5 0 0 0-10 0C4 11.4 9 16 9 16z"/><circle cx="9" cy="7.5" r="1.8"/></svg>
+        Ouvrir l'itinéraire
+      </a>
+    </div>
+
+    <figure class="bq-horaires__plan">
+      <svg class="bq-horaires__carte" viewBox="0 0 480 360" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Plan schématique : l'auberge est au bout du chemin du Lavoir, à 300 mètres de la place du village, après le pont sur le ruisseau">
+        <path class="bq-horaires__carte-vert" d="M0 0h190c-10 60-70 90-110 150S20 250 0 270z"/>
+        <path class="bq-horaires__carte-vert" d="M330 360c20-60 80-70 150-90v90z"/>
+        <path class="bq-horaires__carte-eau" d="M250 0c-6 50 30 80 20 130s-60 80-50 130 40 70 36 100h-26c0-30-36-50-40-98s44-84 50-130-26-82-18-132z"/>
+        <g class="bq-horaires__carte-bati">
+          <rect x="300" y="86" width="34" height="24"/><rect x="342" y="80" width="26" height="30"/><rect x="304" y="134" width="44" height="22"/>
+          <rect x="372" y="128" width="30" height="34"/><rect x="330" y="176" width="28" height="24"/><rect x="390" y="182" width="36" height="22"/>
+          <rect x="104" y="214" width="30" height="22"/>
+        </g>
+        <path class="bq-horaires__carte-route" d="M480 120H300c-30 0-50 10-66 30"/>
+        <path class="bq-horaires__carte-route" d="M360 0v360"/>
+        <path class="bq-horaires__carte-route bq-horaires__carte-route--petite" d="M234 150c-30 30-70 40-104 66"/>
+        <path class="bq-horaires__carte-route bq-horaires__carte-route--petite" d="M300 220h180"/>
+        <path class="bq-horaires__carte-trajet" d="M360 120H300c-30 0-50 10-66 30-30 30-66 38-100 62"/>
+        <text class="bq-horaires__carte-nom" x="372" y="62">Place du village</text>
+        <text class="bq-horaires__carte-nom" x="150" y="150" transform="rotate(-30 150 150)">Chemin du Lavoir</text>
+        <text class="bq-horaires__carte-nom" x="268" y="300">Ruisseau</text>
+        <circle class="bq-horaires__carte-repere" cx="126" cy="214" r="11"/>
+        <circle class="bq-horaires__carte-repere-centre" cx="126" cy="214" r="3.5"/>
+        <text class="bq-horaires__carte-nom bq-horaires__carte-nom--lieu" x="60" y="262">Auberge du Lavoir</text>
+      </svg>
+      <figcaption>Plan schématique de démonstration, sans échelle. Stationnement sur la place, puis cinq minutes à pied.</figcaption>
+    </figure>
+  </section>
+</body>
+</html>

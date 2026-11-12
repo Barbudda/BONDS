@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Boutons</title>
+  <link rel="stylesheet" href="../../socle/demo.css">
+  <link rel="stylesheet" href="./boutons.css">
+  <script src="../../socle/demo.js" defer></script>
+  <style>
+    h1 { margin: 0 0 var(--e-6); max-width: 16ch; font: 400 var(--t-3xl) / var(--lh-serre) var(--f-titre); letter-spacing: var(--ls-titre); }
+    .planche { display: grid; gap: var(--e-5); margin: 0; }
+    .planche > div { display: grid; gap: var(--e-3); padding-top: var(--e-4); border-top: 1px solid var(--c-trait); }
+    @media (min-width: 760px) { .planche > div { grid-template-columns: 11rem minmax(0, 1fr); align-items: center; } }
+    .planche dt { font: 400 var(--t-s) / 1.4 var(--f-mono); color: var(--c-texte-doux); }
+    .planche dd { margin: 0; }
+    .etroit { max-width: 22rem; }
+  </style>
+</head>
+<body>
+  <section class="demo-section">
+    <h1>Un bouton par intention</h1>
+
+    <dl class="planche">
+      <div>
+        <dt>bq-bouton</dt>
+        <dd class="bq-bouton-groupe">
+          <a class="bq-bouton" href="#reserver">Réserver une sortie</a>
+          <button class="bq-bouton" type="button">
+            <svg viewBox="0 0 18 18" aria-hidden="true"><path d="M3 9h12M10 4l5 5-5 5"/></svg>
+            Voir la flotte
+          </button>
+        </dd>
+      </div>
+      <div>
+        <dt>--secondaire</dt>
+        <dd class="bq-bouton-groupe">
+          <a class="bq-bouton bq-bouton--secondaire" href="#tarifs">Consulter les tarifs</a>
+          <button class="bq-bouton bq-bouton--secondaire" type="button">
+            <svg viewBox="0 0 18 18" aria-hidden="true"><path d="M9 3v9M5 8l4 4 4-4M3 15h12"/></svg>
+            Télécharger la fiche du bateau
+          </button>
+        </dd>
+      </div>
+      <div>
+        <dt>--fantome</dt>
+        <dd class="bq-bouton-groupe">
+          <button class="bq-bouton bq-bouton--fantome" type="button">Annuler</button>
+          <button class="bq-bouton bq-bouton--fantome" type="button">Modifier les dates</button>
+        </dd>
+      </div>
+      <div>
+        <dt>--lien</dt>
+        <dd class="bq-bouton-groupe">
+          <a class="bq-bouton bq-bouton--lien" href="#conditions">Lire les conditions de location</a>
+        </dd>
+      </div>
+      <div>
+        <dt>--icone</dt>
+        <dd class="bq-bouton-groupe">
+          <button class="bq-bouton bq-bouton--icone bq-bouton--secondaire" type="button" aria-label="Photo précédente">
+            <svg viewBox="0 0 18 18" aria-hidden="true"><path d="M11 4L6 9l5 5"/></svg>
+          </button>
+          <button class="bq-bouton bq-bouton--icone bq-bouton--secondaire" type="button" aria-label="Photo suivante">
+            <svg viewBox="0 0 18 18" aria-hidden="true"><path d="M7 4l5 5-5 5"/></svg>
+          </button>
+          <button class="bq-bouton bq-bouton--icone bq-bouton--fantome" type="button" aria-label="Fermer">
+            <svg viewBox="0 0 18 18" aria-hidden="true"><path d="M4.5 4.5l9 9M13.5 4.5l-9 9"/></svg>
+          </button>
+          <button class="bq-bouton bq-bouton--icone" type="button" aria-label="Appeler le ponton">
+            <svg viewBox="0 0 18 18" aria-hidden="true"><path d="M4 3h3l1.5 4-2 1.2a8 8 0 0 0 3.3 3.3L11 9.5l4 1.5v3a1.5 1.5 0 0 1-1.6 1.5A12 12 0 0 1 2.5 4.6 1.5 1.5 0 0 1 4 3z"/></svg>
+          </button>
+        </dd>
+      </div>
+      <div>
+        <dt>--petit, défaut, --grand</dt>
+        <dd class="bq-bouton-groupe">
+          <button class="bq-bouton bq-bouton--petit" type="button">Ajouter un équipier</button>
+          <button class="bq-bouton" type="button">Ajouter un équipier</button>
+          <button class="bq-bouton bq-bouton--grand" type="button">Ajouter un équipier</button>
+        </dd>
+      </div>
+      <div>
+        <dt>aria-busy="true"</dt>
+        <dd class="bq-bouton-groupe">
+          <button class="bq-bouton" type="button" data-demo-charge>Confirmer la réservation</button>
+          <button class="bq-bouton bq-bouton--secondaire" type="button" aria-busy="true" aria-disabled="true">Vérification des dates…</button>
+          <button class="bq-bouton bq-bouton--icone bq-bouton--secondaire" type="button" aria-busy="true" aria-disabled="true" aria-label="Chargement des photos">
+            <svg viewBox="0 0 18 18" aria-hidden="true"><path d="M7 4l5 5-5 5"/></svg>
+          </button>
+        </dd>
+      </div>
+      <div>
+        <dt>disabled</dt>
+        <dd class="bq-bouton-groupe">
+          <button class="bq-bouton" type="button" disabled>Complet ce jour-là</button>
+          <button class="bq-bouton bq-bouton--secondaire" type="button" disabled>Complet ce jour-là</button>
+          <button class="bq-bouton bq-bouton--fantome" type="button" disabled>Complet ce jour-là</button>
+        </dd>
+      </div>
+      <div>
+        <dt>--large</dt>
+        <dd class="etroit"><a class="bq-bouton bq-bouton--large" href="#reserver">Réserver le voilier de 9 mètres</a></dd>
+      </div>
+    </dl>
+  </section>
+
+  <script>
+    // Propre à la démo : simule deux secondes de chargement au clic.
+    document.querySelector("[data-demo-charge]").addEventListener("click", function (e) {
+      var b = e.currentTarget;
+      if (b.getAttribute("aria-busy") === "true") return;
+      var texte = b.textContent;
+      b.setAttribute("aria-busy", "true");
+      b.setAttribute("aria-disabled", "true");
+      b.textContent = "Confirmation en cours…";
+      setTimeout(function () {
+        b.removeAttribute("aria-busy");
+        b.removeAttribute("aria-disabled");
+        b.textContent = texte;
+      }, 2000);
+    });
+  </script>
+</body>
+</html>

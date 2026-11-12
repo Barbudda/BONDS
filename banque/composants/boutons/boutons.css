@@ -1,0 +1,100 @@
+/* Système de boutons : primaire (défaut), secondaire, fantôme, lien, icône ; trois tailles ;
+   états survol, appui, focus, chargement, désactivé. Aucune mise à l'échelle au survol :
+   seuls le fond, le bord et la couleur changent. CSS seul. */
+.bq-bouton {
+  --_accent: var(--c-accent, #b5532c);
+  --_accent-texte: var(--c-accent-texte, #fbf7f0);
+  --_texte: var(--c-texte, #1f1b16);
+  --_fond-b: var(--_accent);
+  --_encre-b: var(--_accent-texte);
+  --_bord-b: transparent;
+  --_fond-survol: color-mix(in srgb, var(--_accent) 84%, var(--_texte));
+  --_fond-appui: color-mix(in srgb, var(--_accent) 70%, var(--_texte));
+  --_hauteur: var(--bq-bouton-hauteur, 48px);
+  --_tr: var(--d-rapide, 160ms) var(--ease-sortie, cubic-bezier(0.16, 1, 0.3, 1));
+
+  position: relative;
+  display: inline-flex; align-items: center; justify-content: center; gap: var(--e-2, 8px);
+  min-height: var(--_hauteur); padding: 0 var(--bq-bouton-marge, var(--e-5, 24px));
+  font: var(--bq-bouton-graisse, 500) var(--t-m, 1rem) / 1.1 var(--f-texte, system-ui, sans-serif);
+  color: var(--_encre-b); background: var(--_fond-b);
+  border: 1px solid var(--_bord-b); border-radius: var(--bq-bouton-rayon, var(--r-s, 3px));
+  text-decoration: none; text-align: center;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  transition: background-color var(--_tr), border-color var(--_tr), color var(--_tr);
+}
+.bq-bouton:hover { background: var(--_fond-survol); }
+.bq-bouton:active { background: var(--_fond-appui); }
+.bq-bouton:focus-visible { outline: 2px solid var(--c-focus, #1f5f8b); outline-offset: 3px; }
+
+.bq-bouton__icone,
+.bq-bouton > svg {
+  flex: none; width: 1.125em; height: 1.125em;
+  fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round;
+}
+
+/* Secondaire : contour */
+.bq-bouton--secondaire {
+  --_fond-b: transparent; --_encre-b: var(--_texte); --_bord-b: var(--_texte);
+  --_fond-survol: var(--_texte); --_fond-appui: color-mix(in srgb, var(--_texte) 84%, var(--c-fond, #f3efe6));
+}
+.bq-bouton--secondaire:hover, .bq-bouton--secondaire:active { color: var(--c-fond, #f3efe6); }
+
+/* Fantôme : ni fond ni bord au repos */
+.bq-bouton--fantome {
+  --_fond-b: transparent; --_encre-b: var(--_texte);
+  --_fond-survol: var(--c-surface, #ebe5d8); --_fond-appui: var(--c-surface-2, #e2dac9);
+}
+
+/* Lien : un lien qui garde la zone de clic d'un bouton */
+.bq-bouton--lien {
+  --_fond-b: transparent; --_encre-b: var(--_texte); --_fond-survol: transparent; --_fond-appui: transparent;
+  padding-inline: 0;
+  text-decoration: underline; text-decoration-thickness: 1.5px; text-underline-offset: 0.3em;
+  text-decoration-color: var(--_accent);
+  transition: text-decoration-color var(--_tr);
+}
+.bq-bouton--lien:hover { text-decoration-color: currentColor; }
+.bq-bouton--lien:active { color: var(--c-texte-doux, #5c5348); }
+
+/* Icône seule : carré, libellé dans aria-label */
+.bq-bouton--icone { width: var(--_hauteur); padding: 0; }
+
+/* Tailles */
+.bq-bouton--petit { --_hauteur: var(--bq-bouton-hauteur-petit, 36px); --bq-bouton-marge: var(--e-4, 16px); font-size: var(--t-s, 0.875rem); }
+.bq-bouton--grand { --_hauteur: var(--bq-bouton-hauteur-grand, 60px); --bq-bouton-marge: var(--e-6, 40px); font-size: var(--t-l, 1.2rem); }
+.bq-bouton--large { display: flex; width: 100%; }
+
+/* Désactivé : attribut disabled, ou aria-disabled="true" pour garder le focus */
+.bq-bouton:disabled,
+.bq-bouton[aria-disabled="true"]:not([aria-busy="true"]) {
+  color: var(--c-texte-doux, #5c5348);
+  background: var(--c-surface-2, #e2dac9);
+  border-color: transparent;
+  cursor: not-allowed;
+  text-decoration: none;
+}
+.bq-bouton--fantome:disabled, .bq-bouton--fantome[aria-disabled="true"]:not([aria-busy="true"]),
+.bq-bouton--lien:disabled, .bq-bouton--lien[aria-disabled="true"]:not([aria-busy="true"]) { background: transparent; }
+.bq-bouton--secondaire:disabled, .bq-bouton--secondaire[aria-disabled="true"]:not([aria-busy="true"]) { background: transparent; border-color: var(--c-trait, #d3cab8); }
+
+/* Chargement : aria-busy="true". Le libellé reste (largeur stable), un anneau s'ajoute devant.
+   Sur un bouton icône, l'anneau remplace l'icône. */
+.bq-bouton[aria-busy="true"] { cursor: progress; }
+.bq-bouton[aria-busy="true"]::before {
+  content: ""; flex: none; width: 1em; height: 1em;
+  border: 2px solid currentColor; border-right-color: transparent; border-radius: 50%;
+  animation: bq-bouton-tour 700ms linear infinite;
+}
+.bq-bouton[aria-busy="true"] > svg,
+.bq-bouton[aria-busy="true"] > .bq-bouton__icone { display: none; }
+@keyframes bq-bouton-tour { to { transform: rotate(1turn); } }
+
+/* Groupe : boutons côte à côte, qui passent à la ligne proprement */
+.bq-bouton-groupe { display: flex; flex-wrap: wrap; align-items: center; gap: var(--e-3, 12px) var(--e-4, 16px); }
+
+@media (prefers-reduced-motion: reduce) {
+  .bq-bouton { transition: none; }
+  .bq-bouton[aria-busy="true"]::before { animation: none; border-right-color: currentColor; border-style: dotted; }
+}

@@ -1,0 +1,52 @@
+{
+  "id": "composants/page-404",
+  "titre": "Page 404",
+  "categorie": "composants",
+  "resume": "Page d'erreur utile et humaine : adresse demandée rappelée, retour à l'accueil ou à la page précédente, recherche, pages principales expliquées.",
+  "tags": [
+    "404",
+    "erreur",
+    "recherche",
+    "navigation"
+  ],
+  "fichiers": [
+    "page-404.css",
+    "page-404.js"
+  ],
+  "dependances": [],
+  "api": "BQ.erreur",
+  "reglages": [
+    {
+      "nom": "data-bq-erreur-chemin",
+      "defaut": "",
+      "effet": "élément dont le texte devient le chemin demandé"
+    },
+    {
+      "nom": "data-bq-erreur-retour",
+      "defaut": "",
+      "effet": "bouton montré s'il y a une page du site où revenir"
+    },
+    {
+      "nom": "--bq-erreur-hauteur",
+      "defaut": "100svh",
+      "effet": "hauteur minimale"
+    },
+    {
+      "nom": "--bq-erreur-taille-code",
+      "defaut": "clamp(9rem, 34vw, 30rem)",
+      "effet": "corps du grand 404"
+    },
+    {
+      "nom": "bq-erreur--integree",
+      "defaut": "",
+      "effet": "sans pleine hauteur"
+    }
+  ],
+  "reduced_motion": "Aucune animation hors les transitions de survol, coupées.",
+  "poids": "5,0 ko CSS + 2,0 ko JS (non minifié)",
+  "compatibilite": "Navigateurs evergreen ; sans JS la page reste complète.",
+  "source": "original",
+  "licence": "usage libre dans les projets d'Hugo",
+  "statut": "non-testé",
+  "cree": "2026-11-12"
+}

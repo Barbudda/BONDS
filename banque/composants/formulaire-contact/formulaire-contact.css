@@ -1,0 +1,122 @@
+/* Formulaire de contact : tous les états sont dessinés (repos, focus, erreur, envoi en cours,
+   succès, échec). L'erreur ne repose pas que sur la couleur : bord épaissi, fond teinté,
+   pastille « ! » et message. */
+.bq-formulaire {
+  --_texte: var(--c-texte, #1f1b16);
+  --_doux: var(--c-texte-doux, #5c5348);
+  --_champ: var(--bq-formulaire-champ, var(--c-surface, #ebe5d8));
+  /* Bord à 3:1 au moins sur le fond : --c-trait seul est trop pâle pour un champ. */
+  --_bord: var(--bq-formulaire-bord, color-mix(in srgb, var(--c-texte, #1f1b16) 55%, var(--c-fond, #f3efe6)));
+  --_erreur: var(--bq-formulaire-erreur, var(--c-texte, #1f1b16));
+  --_erreur-fond: var(--bq-formulaire-erreur-fond, var(--c-accent-doux, #efd9cc));
+  --_tr: var(--d-rapide, 160ms) var(--ease-sortie, cubic-bezier(0.16, 1, 0.3, 1));
+
+  display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--e-5, 24px);
+  max-width: var(--bq-formulaire-largeur, 44rem);
+  color: var(--_texte);
+  font: 400 var(--t-m, 1rem) / var(--lh-texte, 1.55) var(--f-texte, system-ui, sans-serif);
+}
+.bq-formulaire > * { margin: 0; }
+.bq-formulaire__consigne, .bq-formulaire__mention { font-size: var(--t-s, 0.875rem); color: var(--_doux); }
+.bq-formulaire__mention a { color: var(--_texte); text-underline-offset: 0.25em; }
+
+.bq-formulaire__champ { display: grid; gap: var(--e-2, 8px); align-content: start; }
+.bq-formulaire__label { font-weight: 500; }
+.bq-formulaire__facultatif { font-weight: 400; color: var(--_doux); }
+.bq-formulaire__aide { margin: 0; font-size: var(--t-s, 0.875rem); color: var(--_doux); }
+
+.bq-formulaire__saisie {
+  width: 100%; min-height: 48px; padding: var(--e-3, 12px) var(--e-3, 12px);
+  font: inherit; color: var(--_texte);
+  background: var(--_champ);
+  border: 1px solid var(--_bord); border-radius: var(--r-s, 3px);
+  transition: border-color var(--_tr), background-color var(--_tr), box-shadow var(--_tr);
+}
+textarea.bq-formulaire__saisie { min-height: 9.5rem; resize: vertical; line-height: var(--lh-texte, 1.55); }
+.bq-formulaire__saisie::placeholder { color: var(--_doux); opacity: 1; }
+.bq-formulaire__saisie:hover { border-color: var(--_texte); }
+.bq-formulaire__saisie:focus-visible {
+  border-color: var(--_texte);
+  outline: 2px solid var(--c-focus, #1f5f8b); outline-offset: 2px;
+}
+.bq-formulaire__saisie[readonly] { color: var(--_doux); }
+
+/* Erreur */
+.bq-formulaire__saisie[aria-invalid="true"] {
+  border-color: var(--_erreur);
+  box-shadow: inset 0 0 0 1px var(--_erreur);
+  background: var(--_erreur-fond);
+}
+.bq-formulaire__erreur {
+  display: flex; align-items: flex-start; gap: var(--e-2, 8px);
+  margin: 0;
+  font-size: var(--t-s, 0.875rem); font-weight: 500; color: var(--_erreur);
+}
+.bq-formulaire__erreur[hidden] { display: none; }
+.bq-formulaire__erreur::before {
+  content: "!"; flex: none;
+  display: grid; place-items: center;
+  width: 1.25em; height: 1.25em; margin-top: 0.12em;
+  font: 700 0.8em / 1 var(--f-texte, system-ui, sans-serif);
+  color: var(--c-fond, #f3efe6); background: var(--_erreur);
+  border-radius: 50%;
+}
+
+/* Champ piège : hors écran, pas en display:none (certains robots l'ignorent alors). */
+.bq-formulaire__piege { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+
+/* Bouton d'envoi */
+.bq-formulaire__envoi {
+  justify-self: start;
+  display: inline-flex; align-items: center; gap: var(--e-3, 12px);
+  min-height: 52px; padding: 0 var(--e-5, 24px);
+  font: 500 var(--t-m, 1rem) / 1 var(--f-texte, system-ui, sans-serif);
+  color: var(--c-accent-texte, #fbf7f0); background: var(--c-accent, #b5532c);
+  border: 0; border-radius: var(--r-s, 3px);
+  cursor: pointer;
+  transition: background-color var(--_tr);
+}
+.bq-formulaire__envoi:hover { background: color-mix(in srgb, var(--c-accent, #b5532c) 84%, var(--_texte)); }
+.bq-formulaire__envoi:focus-visible { outline: 2px solid var(--c-focus, #1f5f8b); outline-offset: 3px; }
+.bq-formulaire__envoi[aria-disabled="true"] { cursor: progress; background: color-mix(in srgb, var(--c-accent, #b5532c) 84%, var(--_texte)); }
+/* Envoi en cours : anneau qui tourne devant le libellé. */
+.bq-formulaire--envoi .bq-formulaire__envoi::before {
+  content: ""; width: 1em; height: 1em;
+  border: 2px solid currentColor; border-right-color: transparent; border-radius: 50%;
+  animation: bq-formulaire-tour 700ms linear infinite;
+}
+@keyframes bq-formulaire-tour { to { transform: rotate(1turn); } }
+
+/* Échec d'envoi */
+.bq-formulaire__alerte {
+  padding: var(--e-4, 16px);
+  font-weight: 500;
+  background: var(--_erreur-fond);
+  border: 1px solid var(--_erreur); border-radius: var(--r-s, 3px);
+}
+.bq-formulaire__alerte[hidden] { display: none; }
+
+/* Succès : le formulaire laisse place au message. */
+.bq-formulaire__succes {
+  display: grid; gap: var(--e-3, 12px);
+  padding: var(--e-6, 40px) 0 var(--e-5, 24px);
+  border-top: 1px solid var(--_texte);
+}
+.bq-formulaire__succes[hidden] { display: none; }
+.bq-formulaire__succes > * { margin: 0; }
+.bq-formulaire__succes-titre { font: 400 var(--t-2xl, clamp(1.9rem, 1.5rem + 1.8vw, 3rem)) / 1.1 var(--f-titre, Georgia, serif); letter-spacing: var(--ls-titre, -0.02em); }
+.bq-formulaire__succes p { max-width: 48ch; color: var(--_doux); }
+.bq-formulaire--succes > :not(.bq-formulaire__succes) { display: none; }
+.bq-formulaire__alerte:focus-visible, .bq-formulaire__succes:focus-visible { outline: 2px solid var(--c-focus, #1f5f8b); outline-offset: 4px; }
+
+@media (min-width: 640px) {
+  .bq-formulaire { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--e-5, 24px); }
+  .bq-formulaire > * { grid-column: 1 / -1; }
+  .bq-formulaire > .bq-formulaire__champ--demi { grid-column: auto; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bq-formulaire__saisie, .bq-formulaire__envoi { transition: none; }
+  /* Pas de rotation : l'anneau devient un cercle pointillé fixe, le libellé dit déjà « Envoi en cours ». */
+  .bq-formulaire--envoi .bq-formulaire__envoi::before { animation: none; border-right-color: currentColor; border-style: dotted; }
+}

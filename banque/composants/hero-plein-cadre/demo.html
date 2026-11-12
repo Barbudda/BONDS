@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hero plein cadre</title>
+  <link rel="stylesheet" href="../../socle/demo.css">
+  <link rel="stylesheet" href="./hero-plein-cadre.css">
+  <script src="../../socle/demo.js" defer></script>
+  <script src="./hero-plein-cadre.js" defer></script>
+  <style>
+    /* Fond de démonstration qui remplace la vidéo : ciel clair, mer, houle qui glisse.
+       Volontairement très clair en haut pour montrer que le voile tient le contraste. */
+    .film { position: absolute; inset: 0; overflow: hidden; background: linear-gradient(to bottom, var(--c-fond) 0%, var(--c-accent-doux) 46%, color-mix(in srgb, var(--c-texte) 38%, var(--c-accent-doux)) 46.2%, color-mix(in srgb, var(--c-texte) 62%, var(--c-accent-doux)) 100%); }
+    .film .houle { position: absolute; left: 0; bottom: 0; width: 200%; max-width: none; height: 54%; animation: houle 26s linear infinite; }
+    .film .voilier { position: absolute; left: 62%; top: 24%; width: clamp(70px, 9vw, 130px); height: auto; animation: tangage 7s var(--ease-entree-sortie) infinite alternate; transform-origin: 50% 100%; }
+    .f-houle { fill: none; stroke: var(--c-fond); stroke-width: 1.2; opacity: 0.32; }
+    .f-coque { fill: var(--c-texte); }
+    .f-voile { fill: var(--c-fond); stroke: var(--c-texte); stroke-width: 1.5; stroke-linejoin: round; }
+    @keyframes houle { to { transform: translate3d(-50%, 0, 0); } }
+    @keyframes tangage { from { transform: rotate(-2.5deg); } to { transform: rotate(2.5deg); } }
+    @media (prefers-reduced-motion: reduce) { .film .houle, .film .voilier { animation: none; } }
+  </style>
+</head>
+<body>
+  <section class="bq-hero-cadre" data-bq-hero-cadre>
+    <div class="bq-hero-cadre__media">
+      <!-- En production : <video class="bq-hero-cadre__video" autoplay muted loop playsinline poster="…"> -->
+      <div class="film" role="img" aria-label="Un voilier au près devant la côte, mer formée">
+        <svg class="voilier" viewBox="0 0 100 130" aria-hidden="true">
+          <path class="f-voile" d="M52 6 L52 100 L12 100 Z"/>
+          <path class="f-voile" d="M58 26 L58 100 L90 100 Z"/>
+          <path class="f-coque" d="M4 106 H96 L84 124 H18 Z"/>
+        </svg>
+        <svg class="houle" viewBox="0 0 1600 300" preserveAspectRatio="none" aria-hidden="true">
+          <path class="f-houle" d="M0 40 Q100 20 200 40 T400 40 T600 40 T800 40 T1000 40 T1200 40 T1400 40 T1600 40"/>
+          <path class="f-houle" d="M0 110 Q100 82 200 110 T400 110 T600 110 T800 110 T1000 110 T1200 110 T1400 110 T1600 110"/>
+          <path class="f-houle" d="M0 200 Q100 164 200 200 T400 200 T600 200 T800 200 T1000 200 T1200 200 T1400 200 T1600 200"/>
+        </svg>
+      </div>
+    </div>
+    <div class="bq-hero-cadre__contenu">
+      <h1 class="bq-hero-cadre__titre">Larguez les amarres depuis Socoa</h1>
+      <p class="bq-hero-cadre__chapeau">Voiliers de 6 à 11 mètres à louer à la journée ou à la semaine, avec ou sans skipper. Prise en main au ponton avant chaque départ.</p>
+      <a class="bq-hero-cadre__bouton" href="#flotte">Voir la flotte et les disponibilités</a>
+    </div>
+    <button class="bq-hero-cadre__pause" type="button" hidden>
+      <svg class="bq-hero-cadre__pause-arret" viewBox="0 0 16 16" aria-hidden="true"><path d="M5.5 3.5v9M10.5 3.5v9"/></svg>
+      <svg class="bq-hero-cadre__pause-lecture" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.5l7 4.5-7 4.5z"/></svg>
+      <span class="bq-hero-cadre__pause-texte">Mettre le film en pause</span>
+    </button>
+  </section>
+
+  <section class="demo-section">
+    <p class="demo-note">Variantes : bq-hero-cadre--court et bq-hero-cadre--voile (voile uniforme sur tout le cadre).</p>
+  </section>
+
+  <section class="bq-hero-cadre bq-hero-cadre--court bq-hero-cadre--voile" style="--bq-hero-cadre-scrim: 72%">
+    <div class="bq-hero-cadre__media">
+      <div class="film" role="img" aria-label="Mer formée sous un ciel clair"></div>
+    </div>
+    <div class="bq-hero-cadre__contenu">
+      <h2 class="bq-hero-cadre__titre">Permis côtier en quatre samedis</h2>
+      <p class="bq-hero-cadre__chapeau">Théorie le matin à la capitainerie, pratique l'après-midi dans la baie.</p>
+      <a class="bq-hero-cadre__bouton" href="#permis">Lire le programme du permis</a>
+    </div>
+  </section>
+</body>
+</html>

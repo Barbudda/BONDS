@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Carte produit</title>
+  <link rel="stylesheet" href="../../socle/demo.css">
+  <link rel="stylesheet" href="./carte-produit.css">
+  <script src="../../socle/demo.js" defer></script>
+  <script src="./carte-produit.js" defer></script>
+  <style>
+    h1 { margin: 0 0 var(--e-3); max-width: 16ch; font: 400 var(--t-3xl) / var(--lh-serre) var(--f-titre); letter-spacing: var(--ls-titre); }
+    .intro { margin: 0 0 var(--e-6); max-width: 54ch; color: var(--c-texte-doux); }
+    /* Dessins de démonstration : la pièce prend la teinte de la pastille choisie. */
+    .p-objet { fill: var(--bq-produit-teinte-active, var(--c-surface-2)); stroke: var(--c-texte); stroke-width: 1.5; stroke-linejoin: round; transition: fill var(--d-moyen) var(--ease-sortie); }
+    .p-trait { fill: none; stroke: var(--c-texte); stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+    .p-ombre { fill: var(--c-texte); opacity: 0.12; }
+    .p-clair { fill: var(--c-fond); stroke: var(--c-texte); stroke-width: 1.5; }
+    @media (prefers-reduced-motion: reduce) { .p-objet { transition: none; } }
+  </style>
+</head>
+<body>
+  <section class="demo-section">
+    <h1>Autour de la théière</h1>
+    <p class="intro">Produits et prix de démonstration. Le bouton simule une seconde d'attente : aucun panier n'est branché.</p>
+
+    <ul class="bq-produit-grille">
+      <li>
+        <article class="bq-produit" data-bq-produit="theiere-fonte">
+          <div class="bq-produit__visuel">
+            <svg viewBox="0 0 240 300" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Théière ronde en fonte, anse haute">
+              <ellipse class="p-ombre" cx="120" cy="232" rx="78" ry="10"/>
+              <path class="p-trait" d="M78 150C70 90 170 90 162 150"/>
+              <path class="p-objet" d="M62 170c0-28 26-44 58-44s58 16 58 44-26 58-58 58-58-30-58-58z"/>
+              <path class="p-objet" d="M178 160l30-14 4 10-30 22z"/>
+              <path class="p-objet" d="M100 126h40l-6-12h-28z"/>
+            </svg>
+            <span class="bq-produit__etiquette">Nouveau</span>
+          </div>
+          <h3 class="bq-produit__nom"><a href="#theiere-fonte">Théière en fonte, 60 cl</a></h3>
+          <p class="bq-produit__prix">68 €</p>
+          <p class="bq-produit__matiere">Fonte émaillée à l'intérieur, filtre inox</p>
+          <fieldset class="bq-produit__couleurs">
+            <legend>Couleur : <span class="bq-produit__couleur-choisie">Noir de fumée</span></legend>
+            <div class="bq-produit__pastilles">
+              <label class="bq-produit__couleur"><input type="radio" name="couleur-theiere" value="noir" checked><span class="bq-produit__pastille" style="--bq-produit-teinte: #2b2a28"></span><span class="bq-produit__couleur-nom">Noir de fumée</span></label>
+              <label class="bq-produit__couleur"><input type="radio" name="couleur-theiere" value="vert"><span class="bq-produit__pastille" style="--bq-produit-teinte: #55624a"></span><span class="bq-produit__couleur-nom">Vert mousse</span></label>
+              <label class="bq-produit__couleur"><input type="radio" name="couleur-theiere" value="rouille"><span class="bq-produit__pastille" style="--bq-produit-teinte: #9a4a2c"></span><span class="bq-produit__couleur-nom">Rouille</span></label>
+            </div>
+          </fieldset>
+          <button class="bq-produit__ajout" type="button">Ajouter au panier</button>
+          <p class="bq-produit__etat" role="status"></p>
+        </article>
+      </li>
+
+      <li>
+        <article class="bq-produit" data-bq-produit="bol-matcha">
+          <div class="bq-produit__visuel">
+            <svg viewBox="0 0 240 300" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Bol à matcha évasé, posé sur son pied">
+              <ellipse class="p-ombre" cx="120" cy="226" rx="70" ry="9"/>
+              <path class="p-objet" d="M48 140h144c0 50-30 80-72 80s-72-30-72-80z"/>
+              <ellipse class="p-clair" cx="120" cy="140" rx="72" ry="14"/>
+              <path class="p-trait" d="M100 220h40"/>
+            </svg>
+          </div>
+          <h3 class="bq-produit__nom"><a href="#bol-matcha">Bol à matcha</a></h3>
+          <p class="bq-produit__prix">34 €</p>
+          <p class="bq-produit__matiere">Grès tourné à la main, émail mat</p>
+          <fieldset class="bq-produit__couleurs">
+            <legend>Couleur : <span class="bq-produit__couleur-choisie">Sable</span></legend>
+            <div class="bq-produit__pastilles">
+              <label class="bq-produit__couleur"><input type="radio" name="couleur-bol" value="sable" checked><span class="bq-produit__pastille" style="--bq-produit-teinte: #d9c9a8"></span><span class="bq-produit__couleur-nom">Sable</span></label>
+              <label class="bq-produit__couleur"><input type="radio" name="couleur-bol" value="celadon"><span class="bq-produit__pastille" style="--bq-produit-teinte: #a9bfae"></span><span class="bq-produit__couleur-nom">Céladon</span></label>
+              <label class="bq-produit__couleur"><input type="radio" name="couleur-bol" value="encre"><span class="bq-produit__pastille" style="--bq-produit-teinte: #34383f"></span><span class="bq-produit__couleur-nom">Encre</span></label>
+              <label class="bq-produit__couleur"><input type="radio" name="couleur-bol" value="blanc"><span class="bq-produit__pastille" style="--bq-produit-teinte: #f4f1ea"></span><span class="bq-produit__couleur-nom">Blanc cassé</span></label>
+            </div>
+          </fieldset>
+          <button class="bq-produit__ajout" type="button">Ajouter au panier</button>
+          <p class="bq-produit__etat" role="status"></p>
+        </article>
+      </li>
+
+      <li>
+        <article class="bq-produit" data-bq-produit="sencha-printemps">
+          <div class="bq-produit__visuel">
+            <svg viewBox="0 0 240 300" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Boîte à thé cylindrique avec son étiquette">
+              <ellipse class="p-ombre" cx="120" cy="238" rx="62" ry="8"/>
+              <path class="p-objet" d="M68 96h104v130a52 12 0 0 1-104 0z"/>
+              <ellipse class="p-objet" cx="120" cy="96" rx="52" ry="12"/>
+              <rect class="p-clair" x="86" y="136" width="68" height="52"/>
+              <path class="p-trait" d="M98 154h44M98 168h28"/>
+            </svg>
+          </div>
+          <h3 class="bq-produit__nom"><a href="#sencha">Sencha de printemps</a></h3>
+          <p class="bq-produit__prix">19 €</p>
+          <p class="bq-produit__matiere">Thé vert du Japon, boîte de 100 g</p>
+          <button class="bq-produit__ajout" type="button">Ajouter au panier</button>
+          <p class="bq-produit__etat" role="status"></p>
+        </article>
+      </li>
+
+      <li>
+        <article class="bq-produit bq-produit--epuise" data-bq-produit="fouet-bambou">
+          <div class="bq-produit__visuel">
+            <svg viewBox="0 0 240 300" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Fouet à matcha en bambou">
+              <ellipse class="p-ombre" cx="120" cy="240" rx="50" ry="7"/>
+              <path class="p-objet" d="M104 70h32v70h-32z"/>
+              <path class="p-trait" d="M104 140c-30 30-30 70-14 96M112 140c-14 34-14 66-6 98M120 140v100M128 140c14 34 14 66 6 98M136 140c30 30 30 70 14 96"/>
+            </svg>
+            <span class="bq-produit__etiquette">Épuisé</span>
+          </div>
+          <h3 class="bq-produit__nom"><a href="#fouet">Fouet à matcha</a></h3>
+          <p class="bq-produit__prix">22 €</p>
+          <p class="bq-produit__matiere">Bambou fendu, quatre-vingts brins</p>
+          <button class="bq-produit__ajout" type="button" disabled>De retour bientôt</button>
+          <p class="bq-produit__etat" role="status"></p>
+        </article>
+      </li>
+    </ul>
+  </section>
+
+  <script>
+    // Propre à la démo : une seconde d'attente pour voir l'état « en cours ».
+    window.addEventListener("load", function () {
+      window.BQ.produit.ajouter = function () { return new Promise(function (ok) { setTimeout(ok, 1000); }); };
+    });
+  </script>
+</body>
+</html>

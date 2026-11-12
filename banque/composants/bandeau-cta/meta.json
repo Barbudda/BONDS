@@ -1,0 +1,50 @@
+{
+  "id": "composants/bandeau-cta",
+  "titre": "Bandeau d'appel à l'action",
+  "categorie": "composants",
+  "resume": "Appel à l'action de fin de page : grande phrase, un bouton, et les informations pratiques (délai de réponse, zone, téléphone).",
+  "tags": [
+    "cta",
+    "bandeau",
+    "fin-de-page",
+    "css-seul"
+  ],
+  "fichiers": [
+    "bandeau-cta.css"
+  ],
+  "dependances": [],
+  "reglages": [
+    {
+      "nom": "--bq-cta-fond",
+      "defaut": "var(--c-surface)",
+      "effet": "fond du bandeau"
+    },
+    {
+      "nom": "--bq-cta-taille",
+      "defaut": "var(--t-3xl)",
+      "effet": "corps de la phrase"
+    },
+    {
+      "nom": "--bq-cta-espace",
+      "defaut": "104px",
+      "effet": "marge intérieure haute et basse"
+    },
+    {
+      "nom": "bq-cta--accent",
+      "defaut": "",
+      "effet": "fond accent, bouton clair"
+    },
+    {
+      "nom": "bq-cta--inverse",
+      "defaut": "",
+      "effet": "fond foncé"
+    }
+  ],
+  "reduced_motion": "Aucune animation hors la transition de survol du bouton, coupée.",
+  "poids": "3,4 ko CSS (non minifié)",
+  "compatibilite": "Navigateurs evergreen. Aucun JS.",
+  "source": "original",
+  "licence": "usage libre dans les projets d'Hugo",
+  "statut": "non-testé",
+  "cree": "2026-11-12"
+}

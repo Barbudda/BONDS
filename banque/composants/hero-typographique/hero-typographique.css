@@ -1,0 +1,92 @@
+/* Hero typographique : pas d'image, la composition fait le travail. Trois lignes de corps
+   très différents (petite en grotesque, géante en serif, italique décalée), un filet de tête
+   et un bas de page en deux colonnes inégales. CSS seul. */
+.bq-hero-typo {
+  --_texte: var(--c-texte, #1f1b16);
+  --_doux: var(--c-texte-doux, #5c5348);
+  --_trait: var(--bq-hero-typo-filet, var(--c-texte, #1f1b16));
+  --_marge: max(var(--gouttiere, 24px), calc((100% - var(--largeur-max, 1240px)) / 2));
+
+  display: grid;
+  gap: var(--e-6, 40px);
+  padding: var(--e-5, 24px) var(--_marge) var(--e-7, 64px);
+  background: var(--bq-hero-typo-fond, var(--c-fond, #f3efe6));
+  color: var(--_texte);
+  overflow: hidden;
+}
+.bq-hero-typo > *, .bq-hero-typo__bas > * { margin: 0; }
+
+/* Filet de tête : rubrique à gauche, information pratique à droite. */
+.bq-hero-typo__tete {
+  display: flex; flex-wrap: wrap; justify-content: space-between; gap: var(--e-2, 8px) var(--e-5, 24px);
+  padding-top: var(--e-3, 12px);
+  border-top: 1px solid var(--_trait);
+  font: 500 var(--t-s, 0.875rem) / 1.4 var(--f-texte, system-ui, sans-serif);
+}
+.bq-hero-typo__tete > * { margin: 0; }
+.bq-hero-typo__tete > :last-child { color: var(--_doux); }
+
+.bq-hero-typo__titre { display: grid; font-weight: 400; }
+.bq-hero-typo__ligne { display: block; }
+.bq-hero-typo__ligne--petite {
+  font: 500 var(--t-xl, clamp(1.4rem, 1.2rem + 0.9vw, 1.9rem)) / 1.2 var(--f-texte, system-ui, sans-serif);
+  max-width: 22ch;
+}
+.bq-hero-typo__ligne--geante {
+  /* 21vw : un mot de huit lettres tient dans 375 px. Au-delà, baisser le réglage. */
+  font: var(--bq-hero-typo-graisse, 400) var(--bq-hero-typo-geante, clamp(4.5rem, 21vw, 19rem)) / 0.86 var(--f-titre, Georgia, serif);
+  letter-spacing: -0.04em;
+  margin: 0.06em 0 0 -0.04em;
+  white-space: nowrap;
+}
+.bq-hero-typo__ligne--italique {
+  justify-self: start;
+  margin-left: var(--bq-hero-typo-retrait, clamp(24px, 28%, 420px));
+  margin-top: 0.1em;
+  font: italic 400 var(--t-3xl, clamp(2.6rem, 1.9rem + 3.2vw, 4.6rem)) / var(--lh-serre, 1.05) var(--f-titre, Georgia, serif);
+  letter-spacing: var(--ls-titre, -0.02em);
+}
+
+.bq-hero-typo__bas {
+  display: grid; gap: var(--e-5, 24px);
+  padding-top: var(--e-5, 24px);
+  border-top: 1px solid var(--c-trait, #d3cab8);
+}
+.bq-hero-typo__chapeau {
+  max-width: 46ch;
+  font: 400 var(--t-l, 1.2rem) / var(--lh-texte, 1.55) var(--f-texte, system-ui, sans-serif);
+}
+.bq-hero-typo__note {
+  max-width: 34ch;
+  font: 400 var(--t-s, 0.875rem) / var(--lh-texte, 1.55) var(--f-texte, system-ui, sans-serif);
+  color: var(--_doux);
+}
+.bq-hero-typo__action { display: grid; gap: var(--e-4, 16px); justify-items: start; align-content: start; }
+.bq-hero-typo__action > * { margin: 0; }
+.bq-hero-typo__bouton {
+  display: inline-flex; align-items: center;
+  min-height: 48px; padding: 0 var(--e-5, 24px);
+  font: 500 var(--t-m, 1rem) / 1 var(--f-texte, system-ui, sans-serif);
+  color: var(--c-accent-texte, #fbf7f0); background: var(--c-accent, #b5532c);
+  border-radius: var(--r-s, 3px);
+  text-decoration: none;
+  transition: background-color var(--d-rapide, 160ms) var(--ease-sortie, cubic-bezier(0.16, 1, 0.3, 1));
+}
+.bq-hero-typo__bouton:hover { background: color-mix(in srgb, var(--c-accent, #b5532c) 84%, var(--_texte)); }
+.bq-hero-typo__bouton:focus-visible { outline: 2px solid var(--c-focus, #1f5f8b); outline-offset: 3px; }
+
+@media (min-width: 820px) {
+  .bq-hero-typo { gap: var(--e-7, 64px); padding-bottom: var(--e-8, 104px); }
+  .bq-hero-typo__bas { grid-template-columns: minmax(0, 7fr) minmax(0, 4fr); column-gap: var(--e-8, 104px); align-items: start; }
+}
+
+/* Variante : la ligne géante prend l'accent (grand corps, contraste 3:1 suffisant). */
+.bq-hero-typo--accent .bq-hero-typo__ligne--geante { color: var(--c-accent, #b5532c); }
+/* Variante : composition calée à droite, ligne italique ramenée à gauche. */
+.bq-hero-typo--droite .bq-hero-typo__ligne--petite,
+.bq-hero-typo--droite .bq-hero-typo__ligne--geante { justify-self: end; text-align: right; margin-inline: 0 -0.04em; }
+.bq-hero-typo--droite .bq-hero-typo__ligne--italique { margin-left: 0; }
+
+@media (prefers-reduced-motion: reduce) {
+  .bq-hero-typo__bouton { transition: none; }
+}

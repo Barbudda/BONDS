@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hero split</title>
+  <link rel="stylesheet" href="../../socle/demo.css">
+  <link rel="stylesheet" href="./hero-split.css">
+  <script src="../../socle/demo.js" defer></script>
+  <style>
+    .d-mur { fill: var(--c-accent-doux); }
+    .d-ombre { fill: var(--c-surface-2); }
+    .d-nappe { fill: var(--c-fond); stroke: var(--c-texte); stroke-width: 1.5; }
+    .d-trait { fill: none; stroke: var(--c-texte); stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+    .d-plein { fill: var(--c-texte); }
+    .d-accent { fill: var(--c-accent); }
+  </style>
+</head>
+<body>
+  <section class="bq-hero-split">
+    <div class="bq-hero-split__texte">
+      <p class="bq-hero-split__repere">Auberge du Lavoir, Sare</p>
+      <h1 class="bq-hero-split__titre">La carte change quand le <em>marché</em> change</h1>
+      <p class="bq-hero-split__chapeau">Cinq plats, pas plus, écrits le mardi matin au retour des halles. Le porc vient d'une ferme des Aldudes, les légumes du maraîcher du village.</p>
+      <a class="bq-hero-split__bouton" href="#reserver">Réserver une table</a>
+    </div>
+    <figure class="bq-hero-split__media">
+      <svg class="bq-hero-split__image" viewBox="0 0 600 700" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Une table dressée près de la fenêtre, une cocotte au centre">
+        <rect class="d-mur" width="600" height="700"/>
+        <rect class="d-ombre" x="360" y="60" width="180" height="260"/>
+        <path class="d-trait" d="M360 60h180v260h-180zM450 60v260M360 190h180"/>
+        <path class="d-nappe" d="M40 470 H560 L600 700 H0 Z"/>
+        <ellipse class="d-plein" cx="300" cy="500" rx="92" ry="20"/>
+        <path class="d-plein" d="M214 440 h172 v52 a86 18 0 0 1 -172 0 z"/>
+        <path class="d-trait" d="M196 452h18M386 452h18M270 428h60"/>
+        <ellipse class="d-trait" cx="120" cy="560" rx="58" ry="14"/>
+        <ellipse class="d-trait" cx="480" cy="560" rx="58" ry="14"/>
+        <circle class="d-accent" cx="480" cy="556" r="9"/>
+      </svg>
+      <figcaption class="bq-hero-split__legende">Illustration de démonstration</figcaption>
+    </figure>
+  </section>
+
+  <section class="demo-section">
+    <p class="demo-note">Variante : bq-hero-split--inverse, avec --bq-hero-split-part-media: 1.35fr et un fond de panneau en --c-surface.</p>
+  </section>
+
+  <section class="bq-hero-split bq-hero-split--inverse" style="--bq-hero-split-part-media: 1.35fr; --bq-hero-split-fond: var(--c-surface); --bq-hero-split-hauteur: 560px">
+    <div class="bq-hero-split__texte">
+      <h2 class="bq-hero-split__titre">Le dimanche, on mange à la grande table</h2>
+      <p class="bq-hero-split__chapeau">Un seul service à 12 h 30, un plat à partager posé au milieu, et le dessert de la maison.</p>
+      <a class="bq-hero-split__bouton" href="#dimanche">Voir le menu du dimanche</a>
+    </div>
+    <figure class="bq-hero-split__media">
+      <svg class="bq-hero-split__image" viewBox="0 0 600 500" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Une longue table vue de dessus, huit assiettes">
+        <rect class="d-ombre" width="600" height="500"/>
+        <rect class="d-nappe" x="60" y="170" width="480" height="160"/>
+        <g class="d-trait"><circle cx="130" cy="210" r="24"/><circle cx="240" cy="210" r="24"/><circle cx="360" cy="210" r="24"/><circle cx="470" cy="210" r="24"/><circle cx="130" cy="290" r="24"/><circle cx="240" cy="290" r="24"/><circle cx="360" cy="290" r="24"/><circle cx="470" cy="290" r="24"/></g>
+        <ellipse class="d-accent" cx="300" cy="250" rx="34" ry="16"/>
+      </svg>
+    </figure>
+  </section>
+</body>
+</html>

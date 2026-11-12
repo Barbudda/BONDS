@@ -1,0 +1,76 @@
+/* Liste de prestations éditoriale : une ligne par prestation, numérotée, séparée par des
+   filets. Pas de cartes. Le numéro vient d'un compteur CSS. CSS seul. */
+.bq-prestations {
+  --_texte: var(--c-texte, #1f1b16);
+  --_doux: var(--c-texte-doux, #5c5348);
+  --_trait: var(--c-trait, #d3cab8);
+
+  counter-reset: bq-prestations var(--bq-prestations-depart, 0);
+  margin: 0; padding: 0; list-style: none;
+  color: var(--_texte);
+  font: 400 var(--t-m, 1rem) / var(--lh-texte, 1.55) var(--f-texte, system-ui, sans-serif);
+  border-bottom: 1px solid var(--_trait);
+}
+.bq-prestations__item {
+  counter-increment: bq-prestations;
+  display: grid; grid-template-columns: var(--bq-prestations-num, 2.5rem) minmax(0, 1fr);
+  gap: var(--e-2, 8px) var(--e-4, 16px);
+  padding: var(--bq-prestations-espace, var(--e-5, 24px)) 0;
+  border-top: 1px solid var(--_trait);
+}
+.bq-prestations__item::before {
+  content: counter(bq-prestations, decimal-leading-zero);
+  padding-top: 0.45em;
+  font: 400 var(--t-s, 0.875rem) / 1 var(--f-mono, ui-monospace, monospace);
+  font-variant-numeric: tabular-nums;
+  color: var(--_doux);
+}
+.bq-prestations__corps { min-width: 0; }
+.bq-prestations__nom {
+  margin: 0;
+  font: 400 var(--bq-prestations-taille, var(--t-2xl, clamp(1.9rem, 1.5rem + 1.8vw, 3rem))) / 1.1 var(--f-titre, Georgia, serif);
+  letter-spacing: var(--ls-titre, -0.02em);
+}
+.bq-prestations__nom a { color: inherit; text-decoration: underline transparent; text-decoration-thickness: 1.5px; text-underline-offset: 0.18em; transition: text-decoration-color var(--d-rapide, 160ms) var(--ease-sortie, cubic-bezier(0.16, 1, 0.3, 1)); }
+.bq-prestations__nom a:hover { text-decoration-color: var(--c-accent, #b5532c); }
+.bq-prestations__nom a:focus-visible { outline: 2px solid var(--c-focus, #1f5f8b); outline-offset: 3px; border-radius: var(--r-s, 3px); }
+.bq-prestations__detail { margin: var(--e-2, 8px) 0 0; max-width: 52ch; color: var(--_doux); }
+
+.bq-prestations__meta {
+  grid-column: 2;
+  display: flex; flex-wrap: wrap; gap: var(--e-2, 8px) var(--e-6, 40px);
+  margin: var(--e-2, 8px) 0 0;
+}
+.bq-prestations__meta > div { display: grid; gap: 2px; }
+.bq-prestations__meta dt { font-size: var(--t-s, 0.875rem); color: var(--_doux); }
+.bq-prestations__meta dd { margin: 0; font-weight: 500; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.bq-prestations__prix dd { font: 500 var(--t-l, 1.2rem) / 1.2 var(--f-texte, system-ui, sans-serif); }
+
+@media (min-width: 860px) {
+  .bq-prestations__item {
+    grid-template-columns: var(--bq-prestations-num, 3.5rem) minmax(0, 1fr) auto;
+    column-gap: var(--e-6, 40px);
+    align-items: start;
+  }
+  .bq-prestations__meta {
+    grid-column: 3;
+    display: grid; grid-template-columns: 8.5rem 9.5rem; gap: var(--e-5, 24px);
+    margin: 0; padding-top: 0.5em;
+  }
+  .bq-prestations__prix { text-align: right; }
+}
+
+/* Variante : lignes serrées, pour une grille tarifaire longue. */
+.bq-prestations--dense { --bq-prestations-espace: var(--e-4, 16px); --bq-prestations-taille: var(--t-xl, 1.6rem); }
+/* Variante : sans numéros. */
+.bq-prestations--sans-numero .bq-prestations__item { grid-template-columns: minmax(0, 1fr); }
+.bq-prestations--sans-numero .bq-prestations__item::before { content: none; }
+.bq-prestations--sans-numero .bq-prestations__meta { grid-column: 1; }
+@media (min-width: 860px) {
+  .bq-prestations--sans-numero .bq-prestations__item { grid-template-columns: minmax(0, 1fr) auto; }
+  .bq-prestations--sans-numero .bq-prestations__meta { grid-column: 2; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bq-prestations__nom a { transition: none; }
+}

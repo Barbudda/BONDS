@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Liste de prestations</title>
+  <link rel="stylesheet" href="../../socle/demo.css">
+  <link rel="stylesheet" href="./liste-prestations.css">
+  <script src="../../socle/demo.js" defer></script>
+  <style>
+    h1, h2.titre { margin: 0 0 var(--e-3); max-width: 16ch; font: 400 var(--t-3xl) / var(--lh-serre) var(--f-titre); letter-spacing: var(--ls-titre); }
+    .intro { margin: 0 0 var(--e-6); max-width: 54ch; color: var(--c-texte-doux); }
+  </style>
+</head>
+<body>
+  <section class="demo-section">
+    <h1>Ce que l'atelier fait sur une carrosserie</h1>
+    <p class="intro">Tarifs de démonstration pour une citadine. Le prix exact est donné après avoir vu la voiture, il dépend du gabarit et de l'état du vernis.</p>
+
+    <ol class="bq-prestations">
+      <li class="bq-prestations__item">
+        <div class="bq-prestations__corps">
+          <h3 class="bq-prestations__nom"><a href="#lavage">Lavage manuel et décontamination</a></h3>
+          <p class="bq-prestations__detail">Prélavage, deux seaux, gomme d'argile sur toute la carrosserie, séchage à l'air filtré. La base de tout le reste.</p>
+        </div>
+        <dl class="bq-prestations__meta">
+          <div><dt>Durée</dt><dd>Une demi-journée</dd></div>
+          <div class="bq-prestations__prix"><dt>À partir de</dt><dd>90 €</dd></div>
+        </dl>
+      </li>
+      <li class="bq-prestations__item">
+        <div class="bq-prestations__corps">
+          <h3 class="bq-prestations__nom"><a href="#polissage">Polissage en une passe</a></h3>
+          <p class="bq-prestations__detail">Retire le voile terne et les micro-rayures de lavage. Convient à une peinture récente ou bien entretenue.</p>
+        </div>
+        <dl class="bq-prestations__meta">
+          <div><dt>Durée</dt><dd>1 jour</dd></div>
+          <div class="bq-prestations__prix"><dt>À partir de</dt><dd>280 €</dd></div>
+        </dl>
+      </li>
+      <li class="bq-prestations__item">
+        <div class="bq-prestations__corps">
+          <h3 class="bq-prestations__nom"><a href="#correction">Correction de vernis en plusieurs passes</a></h3>
+          <p class="bq-prestations__detail">Pour les rayures marquées et les hologrammes. Mesure d'épaisseur avant de commencer, panneau par panneau.</p>
+        </div>
+        <dl class="bq-prestations__meta">
+          <div><dt>Durée</dt><dd>2 à 3 jours</dd></div>
+          <div class="bq-prestations__prix"><dt>À partir de</dt><dd>590 €</dd></div>
+        </dl>
+      </li>
+      <li class="bq-prestations__item">
+        <div class="bq-prestations__corps">
+          <h3 class="bq-prestations__nom"><a href="#ceramique">Protection céramique</a></h3>
+          <p class="bq-prestations__detail">Posée après polissage, en cabine fermée. La voiture reste au sec douze heures avant de repartir.</p>
+        </div>
+        <dl class="bq-prestations__meta">
+          <div><dt>Durée</dt><dd>1 jour de plus</dd></div>
+          <div class="bq-prestations__prix"><dt>À partir de</dt><dd>350 €</dd></div>
+        </dl>
+      </li>
+      <li class="bq-prestations__item">
+        <div class="bq-prestations__corps">
+          <h3 class="bq-prestations__nom"><a href="#interieur">Intérieur complet</a></h3>
+          <p class="bq-prestations__detail">Aspiration, injection-extraction des tissus, nettoyage et nourrissage des cuirs, plastiques sans brillant ajouté.</p>
+        </div>
+        <dl class="bq-prestations__meta">
+          <div><dt>Durée</dt><dd>Une demi-journée</dd></div>
+          <div class="bq-prestations__prix"><dt>À partir de</dt><dd>140 €</dd></div>
+        </dl>
+      </li>
+    </ol>
+  </section>
+
+  <section class="demo-section">
+    <p class="demo-note">Variantes : bq-prestations--dense et bq-prestations--sans-numero</p>
+    <h2 class="titre">Location à la journée</h2>
+    <ul class="bq-prestations bq-prestations--dense bq-prestations--sans-numero">
+      <li class="bq-prestations__item">
+        <div class="bq-prestations__corps">
+          <h3 class="bq-prestations__nom">Voilier de 6 mètres</h3>
+          <p class="bq-prestations__detail">Quatre personnes, idéal pour la baie.</p>
+        </div>
+        <dl class="bq-prestations__meta">
+          <div><dt>Durée</dt><dd>9 h à 18 h</dd></div>
+          <div class="bq-prestations__prix"><dt>À partir de</dt><dd>160 €</dd></div>
+        </dl>
+      </li>
+      <li class="bq-prestations__item">
+        <div class="bq-prestations__corps">
+          <h3 class="bq-prestations__nom">Voilier de 9 mètres</h3>
+          <p class="bq-prestations__detail">Six personnes, couchettes et réchaud pour une nuit au mouillage.</p>
+        </div>
+        <dl class="bq-prestations__meta">
+          <div><dt>Durée</dt><dd>9 h à 18 h</dd></div>
+          <div class="bq-prestations__prix"><dt>À partir de</dt><dd>290 €</dd></div>
+        </dl>
+      </li>
+    </ul>
+  </section>
+</body>
+</html>

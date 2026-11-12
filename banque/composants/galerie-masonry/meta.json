@@ -1,0 +1,54 @@
+{
+  "id": "composants/galerie-masonry",
+  "titre": "Galerie masonry",
+  "categorie": "composants",
+  "resume": "Galerie en colonnes CSS avec légendes et crédits, et visionneuse accessible au clavier (flèches, Échap, focus retenu puis rendu).",
+  "tags": [
+    "galerie",
+    "masonry",
+    "lightbox",
+    "visionneuse",
+    "dialog",
+    "clavier"
+  ],
+  "fichiers": [
+    "galerie-masonry.css",
+    "galerie-masonry.js"
+  ],
+  "dependances": [],
+  "api": "BQ.galerie",
+  "reglages": [
+    {
+      "nom": "--bq-galerie-colonnes",
+      "defaut": "3",
+      "effet": "nombre maximal de colonnes"
+    },
+    {
+      "nom": "--bq-galerie-largeur",
+      "defaut": "240px",
+      "effet": "largeur minimale d'une colonne"
+    },
+    {
+      "nom": "--bq-galerie-gouttiere",
+      "defaut": "16px",
+      "effet": "écart entre images"
+    },
+    {
+      "nom": "data-bq-galerie-boucle=\"non\"",
+      "defaut": "boucle active",
+      "effet": "arrête la navigation aux extrémités"
+    },
+    {
+      "nom": "data-bq-galerie-titre",
+      "defaut": "Visionneuse de la galerie",
+      "effet": "nom annoncé de la visionneuse"
+    }
+  ],
+  "reduced_motion": "La visionneuse s'ouvre sans animation, pas de transition sur les vignettes.",
+  "poids": "4,7 ko CSS + 6,1 ko JS (non minifié)",
+  "compatibilite": "Navigateurs evergreen (<dialog>) ; sans JS chaque vignette est un lien vers la grande image.",
+  "source": "original",
+  "licence": "usage libre dans les projets d'Hugo",
+  "statut": "non-testé",
+  "cree": "2026-11-12"
+}

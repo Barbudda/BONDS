@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Formulaire de contact</title>
+  <link rel="stylesheet" href="../../socle/demo.css">
+  <link rel="stylesheet" href="./formulaire-contact.css">
+  <script src="../../socle/demo.js" defer></script>
+  <script src="./formulaire-contact.js" defer></script>
+  <style>
+    h1 { margin: 0 0 var(--e-3); max-width: 16ch; font: 400 var(--t-3xl) / var(--lh-serre) var(--f-titre); letter-spacing: var(--ls-titre); }
+    .intro { margin: 0 0 var(--e-6); max-width: 54ch; color: var(--c-texte-doux); }
+    .reglage { display: flex; flex-wrap: wrap; align-items: center; gap: var(--e-3); margin: 0 0 var(--e-6); padding: var(--e-3) 0; border-block: 1px dashed var(--c-trait); }
+    .reglage select { font: inherit; color: var(--c-texte); background: var(--c-surface); border: 1px solid var(--c-trait); border-radius: var(--r-s); padding: 4px 6px; }
+  </style>
+</head>
+<body>
+  <section class="demo-section">
+    <h1>Parlez-nous de votre voiture</h1>
+    <p class="intro">Modèle, année, ce qui vous gêne sur la carrosserie : plus c'est précis, plus le devis l'est. Nous répondons par écrit.</p>
+
+    <p class="reglage demo-note">
+      <label for="demo-issue">Démonstration, rien n'est envoyé. Issue simulée :</label>
+      <select id="demo-issue">
+        <option value="succes">envoi réussi</option>
+        <option value="echec">échec réseau</option>
+      </select>
+    </p>
+
+    <form class="bq-formulaire" data-bq-formulaire data-bq-formulaire-simule="succes" action="" method="post">
+      <p class="bq-formulaire__consigne">Tous les champs sont à remplir, sauf le téléphone.</p>
+
+      <div class="bq-formulaire__champ bq-formulaire__champ--demi">
+        <label class="bq-formulaire__label" for="c-nom">Nom</label>
+        <input class="bq-formulaire__saisie" id="c-nom" name="nom" type="text" autocomplete="name" required
+               data-bq-erreur-requis="Indiquez votre nom, pour savoir à qui répondre.">
+        <p class="bq-formulaire__erreur" hidden></p>
+      </div>
+
+      <div class="bq-formulaire__champ bq-formulaire__champ--demi">
+        <label class="bq-formulaire__label" for="c-email">Adresse e-mail</label>
+        <input class="bq-formulaire__saisie" id="c-email" name="email" type="email" autocomplete="email" inputmode="email" required
+               data-bq-erreur-requis="Indiquez une adresse e-mail : le devis y sera envoyé.">
+        <p class="bq-formulaire__erreur" hidden></p>
+      </div>
+
+      <div class="bq-formulaire__champ bq-formulaire__champ--demi">
+        <label class="bq-formulaire__label" for="c-tel">Téléphone <span class="bq-formulaire__facultatif">(facultatif)</span></label>
+        <input class="bq-formulaire__saisie" id="c-tel" name="telephone" type="tel" autocomplete="tel" inputmode="tel" aria-describedby="c-tel-aide">
+        <p class="bq-formulaire__aide" id="c-tel-aide">Seulement si vous préférez être rappelé.</p>
+        <p class="bq-formulaire__erreur" hidden></p>
+      </div>
+
+      <div class="bq-formulaire__champ">
+        <label class="bq-formulaire__label" for="c-message">Votre voiture et votre demande</label>
+        <textarea class="bq-formulaire__saisie" id="c-message" name="message" required minlength="20" aria-describedby="c-message-aide"
+                  data-bq-erreur-requis="Décrivez la voiture et ce que vous attendez de l'atelier."></textarea>
+        <p class="bq-formulaire__aide" id="c-message-aide">Par exemple : break gris de 2019, rayures de lavage et capot terni.</p>
+        <p class="bq-formulaire__erreur" hidden></p>
+      </div>
+
+      <div class="bq-formulaire__piege" aria-hidden="true">
+        <label for="c-site">Laissez ce champ vide</label>
+        <input id="c-site" name="site_web" type="text" tabindex="-1" autocomplete="off">
+      </div>
+
+      <p class="bq-formulaire__mention">Ces informations servent uniquement à vous répondre. Détail dans la <a href="#confidentialite">politique de confidentialité</a>.</p>
+
+      <button class="bq-formulaire__envoi" type="submit"><span class="bq-formulaire__envoi-texte">Envoyer la demande de devis</span></button>
+
+      <p class="bq-formulaire__alerte" role="alert" hidden></p>
+
+      <div class="bq-formulaire__succes" role="status" tabindex="-1" hidden>
+        <h2 class="bq-formulaire__succes-titre">Demande bien reçue</h2>
+        <p>Nous la lisons à l'atelier et vous répondons par e-mail sous deux jours ouvrés. Si c'est urgent, appelez le 05 00 00 00 00.</p>
+        <p><button class="bq-formulaire__envoi" type="button" data-bq-formulaire-recommencer>Écrire un autre message</button></p>
+      </div>
+    </form>
+  </section>
+
+  <script>
+    // Propre à la démo : choisir l'issue simulée.
+    document.getElementById("demo-issue").addEventListener("change", function (e) {
+      document.querySelector("[data-bq-formulaire]").setAttribute("data-bq-formulaire-simule", e.target.value);
+    });
+  </script>
+</body>
+</html>

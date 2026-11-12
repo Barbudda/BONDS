@@ -1,0 +1,53 @@
+{
+  "id": "composants/hero-plein-cadre",
+  "titre": "Hero plein cadre",
+  "categorie": "composants",
+  "resume": "Vidéo ou image plein écran, texte en bas à gauche sur un voile dont l'opacité garantit le contraste AA, bouton pause accessible.",
+  "tags": [
+    "hero",
+    "vidéo",
+    "plein-écran",
+    "scrim",
+    "pause"
+  ],
+  "fichiers": [
+    "hero-plein-cadre.css",
+    "hero-plein-cadre.js"
+  ],
+  "dependances": [],
+  "api": "BQ.heroCadre",
+  "reglages": [
+    {
+      "nom": "--bq-hero-cadre-scrim",
+      "defaut": "72%",
+      "effet": "opacité du voile sous le texte"
+    },
+    {
+      "nom": "--bq-hero-cadre-hauteur",
+      "defaut": "min(100svh, 920px)",
+      "effet": "hauteur minimale"
+    },
+    {
+      "nom": "--bq-hero-cadre-cadrage",
+      "defaut": "50% 50%",
+      "effet": "object-position du média"
+    },
+    {
+      "nom": "bq-hero-cadre--court",
+      "defaut": "",
+      "effet": "70 % de la hauteur d'écran"
+    },
+    {
+      "nom": "bq-hero-cadre--voile",
+      "defaut": "",
+      "effet": "voile uniforme sur tout le cadre"
+    }
+  ],
+  "reduced_motion": "Le film démarre en pause sur son poster, le bouton propose de le lancer ; animations CSS du média coupées.",
+  "poids": "4,9 ko CSS + 2,7 ko JS (non minifié)",
+  "compatibilite": "Navigateurs evergreen ; sans JS le bouton pause reste caché et la vidéo tourne.",
+  "source": "original",
+  "licence": "usage libre dans les projets d'Hugo",
+  "statut": "non-testé",
+  "cree": "2026-11-12"
+}

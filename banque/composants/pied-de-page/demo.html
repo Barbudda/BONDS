@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pied de page</title>
+  <link rel="stylesheet" href="../../socle/demo.css">
+  <link rel="stylesheet" href="./pied-de-page.css">
+  <script src="../../socle/demo.js" defer></script>
+</head>
+<body>
+  <div class="demo-espace">Le pied de page est en dessous. Coordonnées de démonstration, à remplacer.</div>
+
+  <footer class="bq-pied">
+    <div class="bq-pied__haut">
+      <div class="bq-pied__lieu">
+        <address class="bq-pied__adresse">
+          <strong>Auberge du Lavoir</strong>
+          12, chemin du Lavoir<br>
+          64310 Sare<br>
+          <a href="tel:+33500000000">05 00 00 00 00</a><br>
+          <a href="mailto:bonjour@auberge-du-lavoir.example">bonjour@auberge-du-lavoir.example</a>
+        </address>
+        <div>
+          <h2 class="bq-pied__titre">Horaires</h2>
+          <dl class="bq-pied__horaires">
+            <dt>Mercredi à samedi</dt><dd>12 h à 14 h, 19 h 30 à 21 h 30</dd>
+            <dt>Dimanche</dt><dd>12 h 30, service unique</dd>
+            <dt>Lundi et mardi</dt><dd>Fermé</dd>
+          </dl>
+        </div>
+      </div>
+      <div class="bq-pied__colonnes">
+        <nav aria-labelledby="pied-table">
+          <h2 class="bq-pied__titre" id="pied-table">La table</h2>
+          <ul class="bq-pied__liens">
+            <li><a href="#carte">La carte de la semaine</a></li>
+            <li><a href="#dimanche">Le menu du dimanche</a></li>
+            <li><a href="#cave">La cave</a></li>
+            <li><a href="#reserver">Réserver</a></li>
+          </ul>
+        </nav>
+        <nav aria-labelledby="pied-maison">
+          <h2 class="bq-pied__titre" id="pied-maison">La maison</h2>
+          <ul class="bq-pied__liens">
+            <li><a href="#histoire">Le lavoir et son histoire</a></li>
+            <li><a href="#producteurs">Nos producteurs</a></li>
+            <li><a href="#groupes">Groupes et repas de famille</a></li>
+          </ul>
+        </nav>
+        <nav aria-labelledby="pied-venir">
+          <h2 class="bq-pied__titre" id="pied-venir">Venir</h2>
+          <ul class="bq-pied__liens">
+            <li><a href="#acces">Accès et stationnement</a></li>
+            <li><a href="#itineraire">Itinéraire</a></li>
+            <li><a href="#bons">Bons cadeaux</a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+    <p class="bq-pied__signature" aria-hidden="true">Le Lavoir</p>
+    <div class="bq-pied__bas">
+      <p class="bq-pied__droits">© 2026 Auberge du Lavoir</p>
+      <ul>
+        <li><a href="#mentions">Mentions légales</a></li>
+        <li><a href="#confidentialite">Confidentialité</a></li>
+        <li><a href="#allergenes">Allergènes</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <div class="demo-espace">Variante : bq-pied--inverse, deux colonnes de liens</div>
+
+  <footer class="bq-pied bq-pied--inverse" style="--bq-pied-colonnes: 2">
+    <div class="bq-pied__haut">
+      <div class="bq-pied__lieu">
+        <address class="bq-pied__adresse">
+          <strong>Atelier Rabot</strong>
+          Zone artisanale, lot 4<br>
+          64210 Guéthary<br>
+          <a href="tel:+33500000000">05 00 00 00 00</a>
+        </address>
+        <div>
+          <h2 class="bq-pied__titre">Ouverture de l'atelier</h2>
+          <dl class="bq-pied__horaires">
+            <dt>Mardi à vendredi</dt><dd>9 h à 18 h</dd>
+            <dt>Samedi</dt><dd>Sur rendez-vous</dd>
+          </dl>
+        </div>
+      </div>
+      <div class="bq-pied__colonnes">
+        <nav aria-labelledby="pied2-planches">
+          <h2 class="bq-pied__titre" id="pied2-planches">Planches</h2>
+          <ul class="bq-pied__liens">
+            <li><a href="#shape">Shape sur mesure</a></li>
+            <li><a href="#stock">Planches en stock</a></li>
+            <li><a href="#reparation">Réparations</a></li>
+          </ul>
+        </nav>
+        <nav aria-labelledby="pied2-atelier">
+          <h2 class="bq-pied__titre" id="pied2-atelier">Atelier</h2>
+          <ul class="bq-pied__liens">
+            <li><a href="#methode">La méthode</a></li>
+            <li><a href="#delais">Délais en cours</a></li>
+            <li><a href="#contact">Écrire à l'atelier</a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+    <p class="bq-pied__signature" aria-hidden="true">Rabot</p>
+    <div class="bq-pied__bas">
+      <p class="bq-pied__droits">© 2026 Atelier Rabot</p>
+      <ul>
+        <li><a href="#mentions">Mentions légales</a></li>
+        <li><a href="#cgv">Conditions de vente</a></li>
+        <li><a href="#confidentialite">Confidentialité</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

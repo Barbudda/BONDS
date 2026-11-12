@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Page 404</title>
+  <link rel="stylesheet" href="../../socle/demo.css">
+  <link rel="stylesheet" href="./page-404.css">
+  <script src="../../socle/demo.js" defer></script>
+  <script src="./page-404.js" defer></script>
+</head>
+<body>
+  <main class="bq-erreur" data-bq-erreur>
+    <p class="bq-erreur__code" aria-hidden="true">404</p>
+
+    <div class="bq-erreur__message">
+      <p class="bq-erreur__repere">Erreur 404</p>
+      <h1 class="bq-erreur__titre">Cette page a largué les amarres</h1>
+      <p class="bq-erreur__texte">L'adresse <span class="bq-erreur__chemin" data-bq-erreur-chemin>/flotte/first-21</span> ne mène nulle part. Le bateau a peut-être quitté la flotte, ou le lien contenait une faute de frappe.</p>
+      <div class="bq-erreur__actions">
+        <a class="bq-erreur__bouton" href="#accueil">Revenir à l'accueil</a>
+        <button class="bq-erreur__bouton bq-erreur__bouton--second" type="button" data-bq-erreur-retour hidden>Retourner à la page précédente</button>
+      </div>
+    </div>
+
+    <div class="bq-erreur__sorties">
+      <div>
+        <h2 class="bq-erreur__sous-titre" id="erreur-recherche">Chercher sur le site</h2>
+        <form class="bq-erreur__recherche" role="search" aria-labelledby="erreur-recherche" action="#recherche" method="get">
+          <input class="bq-erreur__champ" type="search" name="q" aria-label="Votre recherche" placeholder="Un bateau, un tarif, une date">
+          <button class="bq-erreur__bouton bq-erreur__bouton--second" type="submit">Chercher</button>
+        </form>
+      </div>
+      <nav aria-labelledby="erreur-liens">
+        <h2 class="bq-erreur__sous-titre" id="erreur-liens">Les pages les plus demandées</h2>
+        <ul class="bq-erreur__liens">
+          <li><a href="#flotte"><strong>La flotte</strong><span>Six voiliers de 6 à 11 mètres</span></a></li>
+          <li><a href="#tarifs"><strong>Tarifs et saisons</strong><span>Journée, week-end, semaine</span></a></li>
+          <li><a href="#reserver"><strong>Réserver une sortie</strong><span>Disponibilités à jour</span></a></li>
+          <li><a href="#contact"><strong>Appeler le ponton</strong><span>05 00 00 00 00, tous les jours en saison</span></a></li>
+        </ul>
+      </nav>
+    </div>
+  </main>
+</body>
+</html>

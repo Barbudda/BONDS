@@ -1,0 +1,82 @@
+/* Pied de page : coordonnées et horaires à gauche, colonnes de liens à droite, grand
+   mot-signature coupé par le bas, puis la ligne des mentions. CSS seul. */
+.bq-pied {
+  --_fond: var(--bq-pied-fond, var(--c-surface, #ebe5d8));
+  --_texte: var(--c-texte, #1f1b16);
+  --_doux: var(--c-texte-doux, #5c5348);
+  --_trait: var(--c-trait, #d3cab8);
+  --_marge: max(var(--gouttiere, 24px), calc((100% - var(--largeur-max, 1240px)) / 2));
+
+  padding: var(--e-7, 64px) var(--_marge) 0;
+  background: var(--_fond);
+  color: var(--_texte);
+  font: 400 var(--t-s, 0.875rem) / var(--lh-texte, 1.55) var(--f-texte, system-ui, sans-serif);
+  overflow: hidden;
+}
+.bq-pied a { color: inherit; text-decoration: underline transparent; text-decoration-thickness: 1px; text-underline-offset: 0.3em; transition: text-decoration-color var(--d-rapide, 160ms) var(--ease-sortie, cubic-bezier(0.16, 1, 0.3, 1)); }
+.bq-pied a:hover { text-decoration-color: currentColor; }
+.bq-pied a:focus-visible { outline: 2px solid var(--c-focus, #1f5f8b); outline-offset: 3px; border-radius: var(--r-s, 3px); }
+
+.bq-pied__haut { display: grid; gap: var(--e-6, 40px); }
+.bq-pied__lieu { display: grid; gap: var(--e-5, 24px); align-content: start; }
+.bq-pied__adresse { font-style: normal; font-size: var(--t-m, 1rem); }
+.bq-pied__adresse strong { display: block; margin-bottom: var(--e-2, 8px); font: 500 var(--t-xl, 1.6rem) / 1.15 var(--f-titre, Georgia, serif); letter-spacing: var(--ls-titre, -0.02em); }
+.bq-pied__adresse a { display: inline-block; padding-block: 4px; text-decoration-color: var(--_trait); }
+
+.bq-pied__titre {
+  margin: 0 0 var(--e-3, 12px);
+  font: 500 var(--t-s, 0.875rem) / 1.3 var(--f-texte, system-ui, sans-serif);
+  color: var(--_doux);
+}
+.bq-pied__horaires { display: grid; grid-template-columns: auto 1fr; gap: var(--e-1, 4px) var(--e-5, 24px); margin: 0; max-width: 26rem; }
+.bq-pied__horaires dt { color: var(--_doux); }
+.bq-pied__horaires dd { margin: 0; font-variant-numeric: tabular-nums; }
+
+.bq-pied__colonnes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--e-6, 40px) var(--e-5, 24px); }
+.bq-pied__liens { margin: 0; padding: 0; list-style: none; }
+.bq-pied__liens a { display: inline-flex; align-items: center; min-height: 32px; font-size: var(--t-m, 1rem); }
+
+/* Mot-signature : décoratif, coupé à la base par le bord de la section. */
+.bq-pied__signature {
+  margin: var(--e-7, 64px) 0 0 -0.05em;
+  font: var(--bq-pied-graisse, 400) var(--bq-pied-taille, clamp(4rem, 19vw, 20rem)) / 0.8 var(--f-titre, Georgia, serif);
+  letter-spacing: -0.04em;
+  white-space: nowrap;
+  color: var(--bq-pied-encre-signature, var(--_texte));
+  margin-bottom: -0.12em;
+  user-select: none;
+}
+
+.bq-pied__bas {
+  position: relative;
+  display: flex; flex-wrap: wrap; gap: var(--e-2, 8px) var(--e-5, 24px);
+  margin-inline: calc(-1 * var(--_marge)); padding: var(--e-4, 16px) var(--_marge);
+  background: var(--_fond);
+  border-top: 1px solid var(--_trait);
+  color: var(--_doux);
+}
+.bq-pied__bas > * { margin: 0; }
+.bq-pied__bas ul { display: flex; flex-wrap: wrap; gap: var(--e-1, 4px) var(--e-5, 24px); margin: 0; padding: 0; list-style: none; }
+.bq-pied__bas a { display: inline-block; padding-block: 4px; }
+.bq-pied__droits { margin-right: auto; }
+
+@media (min-width: 860px) {
+  .bq-pied { padding-top: var(--e-8, 104px); }
+  .bq-pied__haut { grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); column-gap: var(--e-8, 104px); }
+  .bq-pied__colonnes { grid-template-columns: repeat(var(--bq-pied-colonnes, 3), minmax(0, 1fr)); }
+}
+
+/* Variante : fond foncé. Le texte secondaire est recalculé pour rester en AA. */
+.bq-pied--inverse {
+  --_fond: var(--c-texte, #1f1b16);
+  --_texte: var(--c-fond, #f3efe6);
+  --_doux: color-mix(in srgb, var(--c-fond, #f3efe6) 76%, var(--c-texte, #1f1b16));
+  --_trait: color-mix(in srgb, var(--c-fond, #f3efe6) 24%, var(--c-texte, #1f1b16));
+}
+.bq-pied--inverse a:focus-visible { outline-color: var(--c-fond, #f3efe6); }
+/* Variante : signature en accent. */
+.bq-pied--signature-accent { --bq-pied-encre-signature: var(--c-accent, #b5532c); }
+
+@media (prefers-reduced-motion: reduce) {
+  .bq-pied a { transition: none; }
+}

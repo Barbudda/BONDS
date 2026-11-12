@@ -1,0 +1,53 @@
+/* Un seul témoignage, mis en page en grand : guillemet ouvrant en marge, citation en serif,
+   signature décalée derrière un filet. CSS seul. */
+.bq-temoignage {
+  --_texte: var(--c-texte, #1f1b16);
+  --_doux: var(--c-texte-doux, #5c5348);
+  --_marge: max(var(--gouttiere, 24px), calc((100% - var(--largeur-max, 1240px)) / 2));
+
+  display: grid; gap: var(--e-6, 40px);
+  margin: 0;
+  padding: var(--bq-temoignage-espace, var(--e-8, 104px)) var(--_marge);
+  background: var(--bq-temoignage-fond, transparent);
+  color: var(--_texte);
+}
+.bq-temoignage__citation {
+  position: relative;
+  margin: 0; padding-top: 0.55em;
+  max-width: var(--bq-temoignage-largeur, 24ch);
+  font: 400 var(--bq-temoignage-taille, var(--t-3xl, clamp(2.6rem, 1.9rem + 3.2vw, 4.6rem))) / 1.12 var(--f-titre, Georgia, serif);
+  letter-spacing: var(--ls-titre, -0.02em);
+  text-wrap: pretty;
+  quotes: "«\00a0" "\00a0»";
+}
+/* Guillemet ouvrant : décoratif, grand, en accent (grand corps, contraste 3:1 suffisant). */
+.bq-temoignage__citation::before {
+  content: "«";
+  position: absolute; left: -0.06em; top: -0.42em;
+  font-size: 1.9em; line-height: 1;
+  color: var(--bq-temoignage-guillemet, var(--c-accent, #b5532c));
+}
+.bq-temoignage__citation p { margin: 0; }
+.bq-temoignage__citation p + p { margin-top: 0.5em; }
+.bq-temoignage__citation em { font-style: italic; }
+
+.bq-temoignage__signature {
+  display: grid; gap: 2px;
+  padding-top: var(--e-4, 16px);
+  max-width: 22rem;
+  border-top: 1px solid var(--_texte);
+  font: 400 var(--t-m, 1rem) / 1.4 var(--f-texte, system-ui, sans-serif);
+}
+.bq-temoignage__nom { font-weight: 500; }
+.bq-temoignage__contexte { color: var(--_doux); font-size: var(--t-s, 0.875rem); }
+
+@media (min-width: 860px) {
+  .bq-temoignage { grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--e-5, 24px); row-gap: var(--e-7, 64px); }
+  .bq-temoignage__citation { grid-column: 2 / span 9; }
+  .bq-temoignage__signature { grid-column: 8 / span 4; }
+}
+
+/* Variante : citation plus courte et plus grande. */
+.bq-temoignage--court { --bq-temoignage-taille: var(--t-hero, clamp(3.2rem, 2rem + 6vw, 8rem)); --bq-temoignage-largeur: 16ch; }
+/* Variante : sur fond teinté. */
+.bq-temoignage--teinte { --bq-temoignage-fond: var(--c-accent-doux, #efd9cc); --bq-temoignage-guillemet: var(--c-texte, #1f1b16); --_doux: var(--c-texte, #1f1b16); }

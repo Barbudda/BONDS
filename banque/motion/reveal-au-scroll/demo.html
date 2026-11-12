@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Révélation au scroll</title>
+  <link rel="stylesheet" href="../../socle/demo.css">
+  <link rel="stylesheet" href="./reveal-au-scroll.css">
+  <script src="../../socle/demo.js" defer></script>
+  <script src="./reveal-au-scroll.js" defer></script>
+  <style>
+    .grille { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: var(--e-5); }
+    .carte { background: var(--c-surface); border: 1px solid var(--c-trait); border-radius: var(--r-m); padding: var(--e-5); }
+    .carte h3 { font: 500 var(--t-l) / 1.2 var(--f-titre); margin: 0 0 var(--e-2); }
+    .carte p { margin: 0; color: var(--c-texte-doux); }
+    h2 { font: 400 var(--t-3xl) / var(--lh-serre) var(--f-titre); letter-spacing: var(--ls-titre); margin: 0 0 var(--e-6); max-width: 16ch; }
+    .planche { aspect-ratio: 16 / 7; background: linear-gradient(160deg, var(--c-surface-2), var(--c-accent-doux)); border-radius: var(--r-l); }
+  </style>
+</head>
+<body>
+  <div class="demo-espace">Descendez</div>
+
+  <section class="demo-section">
+    <div data-bq-reveal>
+      <p class="demo-note">data-bq-reveal (monte)</p>
+      <h2>Trois étapes pour une planche qui vous ressemble</h2>
+    </div>
+    <div class="grille" data-bq-reveal data-bq-reveal-decalage="90ms">
+      <article class="carte"><h3>Le relevé</h3><p>Votre poids, vos spots, la planche que vous avez aujourd'hui.</p></article>
+      <article class="carte"><h3>Le pain</h3><p>On choisit la mousse et le stringer avant de toucher au rabot.</p></article>
+      <article class="carte"><h3>Le shape</h3><p>Rails, rocker, concaves : tout se règle à la main, à l'atelier.</p></article>
+      <article class="carte"><h3>La strat</h3><p>Tissu, résine, ponçage. Comptez trois semaines.</p></article>
+    </div>
+  </section>
+
+  <section class="demo-section">
+    <p class="demo-note">data-bq-reveal="masque"</p>
+    <div class="planche" data-bq-reveal="masque"></div>
+  </section>
+
+  <section class="demo-section">
+    <div data-bq-reveal="fondu">
+      <p class="demo-note">data-bq-reveal="fondu"</p>
+      <h2>Fondu simple, sans déplacement</h2>
+    </div>
+  </section>
+  <div class="demo-espace"></div>
+</body>
+</html>

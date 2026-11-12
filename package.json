@@ -16,7 +16,8 @@
     "import-second": "node scripts/import-second.mjs",
     "install-skill": "node scripts/install-skill.mjs",
     "inventaire": "node scripts/inventaire.mjs",
-    "test-audit": "node scripts/test-audit.mjs"
+    "test-audit": "node scripts/test-audit.mjs",
+    "banque": "node scripts/banque.mjs"
   },
   "dependencies": {
     "fast-xml-parser": "^5.2.5",

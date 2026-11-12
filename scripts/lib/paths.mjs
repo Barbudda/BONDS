@@ -32,6 +32,11 @@ export const P = {
   annexeSkills: join(BONDS_HOME, "annexe", "skills"),
   annexeAgents: join(BONDS_HOME, "annexe", "agents"),
 
+  /** Banque de design, motion et fonds (pièces à copier dans les sites) : banque/CONVENTIONS.md. */
+  banque: join(BONDS_HOME, "banque"),
+  banqueRegistreJs: join(BONDS_HOME, "banque", "registre.js"),
+  banqueRegistreJson: join(BONDS_HOME, "banque", "registre.json"),
+
   veille: join(BONDS_HOME, "veille"),
   veilleSources: join(BONDS_HOME, "veille", "sources"),
   veilleCandidats: join(BONDS_HOME, "veille", "candidats"),

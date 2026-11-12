@@ -1,0 +1,43 @@
+/* Révélation au scroll. L'état caché n'existe que si le JS a tourné (classe .bq-reveal-pret
+   posée sur <html>) : sans JS, tout reste visible. */
+.bq-reveal-pret [data-bq-reveal] > *,
+.bq-reveal-pret [data-bq-reveal].bq-reveal--seul {
+  transition:
+    opacity var(--bq-reveal-duree, var(--d-tres-lent, 900ms)) var(--ease-sortie, cubic-bezier(0.16, 1, 0.3, 1)),
+    transform var(--bq-reveal-duree, var(--d-tres-lent, 900ms)) var(--ease-sortie, cubic-bezier(0.16, 1, 0.3, 1)),
+    clip-path var(--bq-reveal-duree, var(--d-tres-lent, 900ms)) var(--ease-sortie, cubic-bezier(0.16, 1, 0.3, 1));
+  transition-delay: calc(var(--bq-reveal-i, 0) * var(--bq-reveal-decalage, 70ms));
+}
+
+/* monte (défaut) */
+.bq-reveal-pret [data-bq-reveal]:not(.bq-reveal--vu) > *,
+.bq-reveal-pret [data-bq-reveal].bq-reveal--seul:not(.bq-reveal--vu) {
+  opacity: 0;
+  transform: translate3d(0, var(--bq-reveal-distance, 28px), 0);
+}
+
+/* fondu */
+.bq-reveal-pret [data-bq-reveal="fondu"]:not(.bq-reveal--vu) > *,
+.bq-reveal-pret [data-bq-reveal="fondu"].bq-reveal--seul:not(.bq-reveal--vu) {
+  transform: none;
+}
+
+/* masque : le contenu se découvre de bas en haut */
+.bq-reveal-pret [data-bq-reveal="masque"] > *,
+.bq-reveal-pret [data-bq-reveal="masque"].bq-reveal--seul { clip-path: inset(0 0 0 0); }
+.bq-reveal-pret [data-bq-reveal="masque"]:not(.bq-reveal--vu) > *,
+.bq-reveal-pret [data-bq-reveal="masque"].bq-reveal--seul:not(.bq-reveal--vu) {
+  opacity: 1;
+  transform: translate3d(0, 12px, 0);
+  clip-path: inset(100% 0 0 0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bq-reveal-pret [data-bq-reveal] > *,
+  .bq-reveal-pret [data-bq-reveal].bq-reveal--seul {
+    transition: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+    clip-path: none !important;
+  }
+}

@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "genere_le": "2026-11-11T17:22:31.781Z",
-  "bondsCommit": "53b6a22d9478f8f5af0510da917b3606b2f4a064",
+  "genere_le": "2026-11-12T12:54:12.989Z",
+  "bondsCommit": "46b3bbd7df96bd398d39d5db8281a46d79386119",
   "compte": {
-    "core": 303,
+    "core": 304,
     "annexe": 811
   },
   "assets": [
@@ -3314,6 +3314,43 @@
       "importe_le": "2026-09-09",
       "derniere_verif": null,
       "note": ""
+    },
+    {
+      "id": "skill:banque-design",
+      "type": "skill",
+      "tier": "core",
+      "name": "banque-design",
+      "path": "core/skills/banque-design",
+      "description": "Pioche dans la banque de BONDS (dossier banque/ avec thèmes de tokens, motion, composants, fonds procéduraux, médias générés) au lieu de réécrire un hero, un reveal au scroll, un menu, un grain ou une transition. Chaque pièce est un dossier vanilla à copier, réglable par variables CSS et attributs data-bq-*. À utiliser dès qu'un site a besoin d'une animation, d'une section, d'un fond, d'une palette ou d'une courbe d'easing, et avant d'écrire du CSS ou du JS d'animation à la main.",
+      "hash": "374f58e5a0c6a07477cb153fa77c3e5630545e61",
+      "tools": [],
+      "source": "local:BONDS",
+      "sourceType": "local",
+      "licence": null,
+      "langue": "fr",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [
+        "design",
+        "motion",
+        "animation",
+        "composants",
+        "tokens",
+        "fonds",
+        "banque",
+        "anti-ia"
+      ],
+      "categories": [
+        "vitrine-premium",
+        "saas-webapp",
+        "landing-conversion",
+        "app-premium"
+      ],
+      "resume_fr": "Mode d'emploi de la banque de BONDS : trouver une pièce (thème, motion, composant, fond, média) dans le registre, la copier dans le projet, la régler par variables et attributs, la brancher sur le DESIGN.md, et faire remonter les correctifs.",
+      "importe_le": "2026-11-12",
+      "derniere_verif": "2026-11-12",
+      "note": "Rédigé pour BONDS le 2026-11-12 avec la banque elle-même (ADR 0002). Passe vérifié quand une pièce de la banque aura été intégrée dans un vrai site par ce skill."
     },
     {
       "id": "skill:banques-references",

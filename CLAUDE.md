@@ -20,6 +20,10 @@
 - **Chemins** : toujours via `scripts/lib/paths.mjs` (`BONDS_HOME` surchargeable). Pas de chemin absolu
   Desktop codé en dur ailleurs.
 
+- **Banque** (`banque/`, ADR 0002) : pièces de design et de motion à copier dans les sites, hors manifeste.
+  Contrat dans `banque/CONVENTIONS.md`. Après ajout ou modification d'une pièce : `npm run banque` (registre généré,
+  jamais à la main). Médias : recettes dans `banque/media/recettes.json`, rangement par `npm run banque-media`.
+
 ## Contraintes machine (héritées de Second, toujours vraies)
 
 - Windows 11 + OneDrive : pas de dépendance native (node-gyp casse), pas de symlink ; `npx` uniquement

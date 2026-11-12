@@ -1,0 +1,15 @@
+{
+  "source": "local:BONDS",
+  "sourceType": "local",
+  "licence": null,
+  "langue": "fr",
+  "statut": "non-testé",
+  "runtime": "markdown",
+  "plateformes": [],
+  "tags": ["design", "motion", "animation", "composants", "tokens", "fonds", "banque", "anti-ia"],
+  "categories": ["vitrine-premium", "saas-webapp", "landing-conversion", "app-premium"],
+  "resume_fr": "Mode d'emploi de la banque de BONDS : trouver une pièce (thème, motion, composant, fond, média) dans le registre, la copier dans le projet, la régler par variables et attributs, la brancher sur le DESIGN.md, et faire remonter les correctifs.",
+  "importe_le": "2026-11-12",
+  "derniere_verif": "2026-11-12",
+  "note": "Rédigé pour BONDS le 2026-11-12 avec la banque elle-même (ADR 0002). Passe vérifié quand une pièce de la banque aura été intégrée dans un vrai site par ce skill."
+}

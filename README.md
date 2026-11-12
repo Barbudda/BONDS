@@ -17,6 +17,7 @@ npm run import-second            # reprise réelle du hub
 npm run manifest                 # régénère bonds.manifest.json (jamais à la main)
 npm run doctor                   # santé : manifeste, secrets, Windows, tâche planifiée
 npm run install-skill            # installe /bonds dans ~/.claude/skills (visible partout)
+npm run banque                   # valide la banque et régénère sa galerie (banque/index.html)
 ```
 
 Dans n'importe quel projet, dans une session Claude Code :
@@ -34,6 +35,7 @@ Dans n'importe quel projet, dans une session Claude Code :
 | Dossier | Rôle |
 |---|---|
 | `core/` | Les assets **injectables** : skills, agents, catalogue MCP, DESIGN.md de référence, templates `CLAUDE.md`, loadouts par catégorie |
+| `banque/` | Les pièces de **design, motion et fonds** à copier dans les sites (thèmes, animations, composants, fonds procéduraux, médias générés) ; galerie `banque/index.html`, contrat `banque/CONVENTIONS.md` |
 | `annexe/` | Tout le reste, consultable, **jamais injecté sans demande explicite** |
 | `veille/` | Collecteurs Node (sans IA), file de candidats, état des curseurs, refus |
 | `scripts/` | Import depuis Second, génération du manifeste, equip, audit, doctor |

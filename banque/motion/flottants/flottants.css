@@ -1,0 +1,75 @@
+/* Flottants. Le script pose --bq-flottant-p (0 = à sa place, 1 = sorti du champ), la direction
+   --bq-flottant-x / -y et la profondeur --bq-flottant-d sur chaque objet. Le pointeur vient de
+   --bq-sx / --bq-sy quand une scène épinglée les fournit (sinon 0).
+   Sans JS : les objets restent à leur place et flottent doucement. */
+.bq-flottants {
+  position: absolute;
+  inset: 0;
+  z-index: var(--bq-flottants-z, auto);
+  pointer-events: none;
+}
+
+.bq-flottants__objet {
+  position: absolute;
+  margin: 0;
+  aspect-ratio: var(--bq-flottant-ratio, auto);
+  transform:
+    translate3d(
+      calc(var(--bq-flottant-x, 0) * var(--bq-flottant-p, 0) * var(--bq-flottants-fuite-x, 70vw)
+        + var(--bq-sx, 0) * var(--bq-flottant-d, 1) * var(--bq-flottants-pointeur-x, -24vw)),
+      calc(var(--bq-flottant-y, 0) * var(--bq-flottant-p, 0) * var(--bq-flottants-fuite-y, 60vh)
+        + var(--bq-sy, 0) * var(--bq-flottant-d, 1) * var(--bq-flottants-pointeur-y, -16vh)),
+      0)
+    scale(calc(1 + var(--bq-flottant-p, 0) * var(--bq-flottant-p, 0) * var(--bq-flottant-d, 1) * var(--bq-flottants-grossissement, 1.6)));
+}
+.bq-flottants--pret .bq-flottants__objet {
+  will-change: transform, filter;
+  filter: blur(calc(var(--bq-flottant-p, 0) * var(--bq-flottant-p, 0) * var(--bq-flottant-d, 1) * var(--bq-flottants-flou, 5px)));
+}
+
+/* Le flottement sur place. */
+.bq-flottants__bob {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  animation: bq-flottants-bob var(--bq-flottant-duree, 7s) var(--bq-flottants-courbe, cubic-bezier(0.37, 0, 0.63, 1)) var(--bq-flottant-delai, 0s) infinite alternate;
+}
+.bq-flottants--repos .bq-flottants__bob { animation-play-state: paused; }
+@keyframes bq-flottants-bob {
+  from { transform: translate3d(0, -1.2%, 0) rotate(-1.2deg); }
+  to   { transform: translate3d(0, 1.6%, 0) rotate(1.4deg); }
+}
+
+.bq-flottants__bob > img,
+.bq-flottants__bob > picture > img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* Recadrage dans une planche de sprites (posé par le script d'après data-bq-sprite). */
+.bq-flottants__objet--sprite .bq-flottants__bob { overflow: hidden; }
+.bq-flottants__objet--sprite .bq-flottants__bob > img {
+  position: absolute;
+  max-width: none;
+}
+
+/* Variante : une vraie photo non détourée, cadrée comme un tirage. */
+.bq-flottants__objet--photo { aspect-ratio: var(--bq-flottant-ratio, 1); }
+.bq-flottants__objet--photo .bq-flottants__bob {
+  overflow: hidden;
+  border-radius: var(--bq-flottants-rayon, var(--r-m, 6px));
+  background: var(--bq-photo-teinte, var(--c-surface-2, #e2dac9));
+  box-shadow: var(--bq-flottants-ombre, 0 18px 40px -18px rgb(20 18 15 / 0.45));
+}
+.bq-flottants__objet--photo .bq-flottants__bob > img,
+.bq-flottants__objet--photo .bq-flottants__bob > picture > img {
+  height: 100%;
+  object-fit: cover;
+  object-position: var(--bq-photo-point, 50% 50%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bq-flottants__objet { transform: none !important; filter: none !important; visibility: visible !important; }
+  .bq-flottants__bob { animation: none; }
+}

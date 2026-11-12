@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sections superposées</title>
+  <link rel="stylesheet" href="../../socle/demo.css">
+  <link rel="stylesheet" href="./sections-superposees.css">
+  <link rel="stylesheet" href="../../motion/scene-epinglee/scene-epinglee.css">
+  <script src="./sections-superposees.js" defer></script>
+  <script src="../../motion/scene-epinglee/scene-epinglee.js" defer></script>
+  <script src="../../socle/demo.js" defer></script>
+  <style>
+    .bq-superposees__panneau h2 { font: 400 var(--t-3xl) / var(--lh-serre) var(--f-titre); letter-spacing: var(--ls-titre); margin: 0 0 var(--e-5); max-width: 16ch; }
+    .bq-superposees__panneau p { margin: 0; max-width: 56ch; color: var(--c-texte-doux); }
+    .bq-superposees__panneau .demo-note { margin-bottom: var(--e-4); }
+    .duo { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: var(--e-6); align-items: center; }
+    .cadre { margin: 0; aspect-ratio: 4 / 3; overflow: hidden; border-radius: var(--r-l); background: var(--c-surface-2); }
+    .cadre img { width: 100%; height: 100%; object-fit: cover; }
+    .liste { list-style: none; margin: var(--e-5) 0 0; padding: 0; }
+    .liste li { display: flex; justify-content: space-between; gap: var(--e-4); padding: 14px 0; border-top: 1px solid var(--c-trait); }
+    .liste li span { color: var(--c-texte-doux); }
+    .bouton { display: inline-block; margin-top: var(--e-5); padding: 12px 20px; border-radius: var(--r-m); background: var(--c-accent); color: var(--c-accent-texte); text-decoration: none; font-weight: 500; }
+    .titre-demo { padding: var(--e-8) var(--gouttiere) var(--e-7); max-width: var(--largeur-max); margin: 0 auto; }
+    .titre-demo h1 { font: 400 var(--t-2xl) / var(--lh-serre) var(--f-titre); margin: 0 0 var(--e-3); max-width: 24ch; }
+    .titre-demo p { margin: 0; color: var(--c-texte-doux); max-width: 60ch; }
+    .plein { min-height: 100vh; display: grid; align-content: center; }
+
+    /* Petite scène épinglée pour la variante « sur scène » (colle de démo). */
+    .rade { background: #10202a; color: #eef0ea; }
+    .rade .vue { position: relative; margin: 0; aspect-ratio: 16 / 9; overflow: hidden; }
+    .rade .vue img { width: 100%; height: 100%; object-fit: cover; }
+    .rade .mot { padding: var(--e-7) var(--gouttiere); }
+    .rade .mot h2 { font: 400 var(--t-hero) / var(--lh-serre) var(--f-titre); letter-spacing: var(--ls-titre); margin: 0; max-width: 12ch; }
+    .bq-scene--pret .vue { position: absolute; inset: -4%; aspect-ratio: auto; transform: scale(calc(1 + var(--bq-scene-p, 0) * 0.08)); }
+    .bq-scene--pret .vue::after { content: ""; position: absolute; inset: 0; background: rgb(12 22 28 / 0.45); }
+    .bq-scene--pret .mot { position: absolute; inset: 0; display: grid; place-items: center; text-align: center; padding: 0 var(--gouttiere); }
+  </style>
+</head>
+<body>
+  <div class="titre-demo">
+    <p class="demo-note">bq-superposees bq-superposees--alterne : CSS seul</p>
+    <h1>Chaque section remonte sur la précédente, un panneau sur deux passe en sombre</h1>
+    <p>Dans un panneau sombre, les variables du contrat sont inversées : textes, traits et surfaces suivent sans réglage.</p>
+  </div>
+
+  <div class="bq-superposees bq-superposees--alterne">
+    <section class="bq-superposees__panneau">
+      <div class="bq-superposees__contenu duo">
+        <div>
+          <h2>Un intérieur remis à neuf, sans produit qui brille</h2>
+          <p>Aspiration, vapeur, shampoing des tissus et soin des cuirs. On rend la voiture propre et mate, comme à sa sortie d'usine.</p>
+        </div>
+        <figure class="cadre"><img data-demo-photo="paysage" src="../../socle/photos/paysage.svg" width="1800" height="1200" alt="Habitacle nettoyé, sièges et tapis remis en état" loading="lazy" decoding="async"></figure>
+      </div>
+    </section>
+    <section class="bq-superposees__panneau">
+      <div class="bq-superposees__contenu duo">
+        <figure class="cadre"><img data-demo-photo="detail" src="../../socle/photos/detail.svg" width="1200" height="1500" alt="Gouttes d'eau sur un capot noir après la protection" loading="lazy" decoding="async"></figure>
+        <div>
+          <p class="demo-note">Panneau pair : sombre</p>
+          <h2>Les prestations</h2>
+          <ul class="liste">
+            <li>Nettoyage intérieur complet <span>une demi-journée</span></li>
+            <li>Lavage extérieur à la main <span>deux heures</span></li>
+            <li>Polissage et protection <span>sur devis</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    <section class="bq-superposees__panneau">
+      <div class="bq-superposees__contenu">
+        <h2>On se déplace chez vous</h2>
+        <p>Il suffit d'une prise et d'un point d'eau. Le reste du matériel arrive dans la camionnette.</p>
+        <a class="bouton" href="#">Demander un créneau</a>
+      </div>
+    </section>
+    <section class="bq-superposees__panneau">
+      <div class="bq-superposees__contenu">
+        <p class="demo-note">Dernier panneau : sombre lui aussi</p>
+        <h2>Du mardi au samedi, sur rendez-vous</h2>
+        <p>Réponse dans la journée par téléphone ou par message.</p>
+      </div>
+    </section>
+  </div>
+
+  <div class="titre-demo">
+    <p class="demo-note">data-bq-superposees="colle" : script facultatif</p>
+    <h1>Variante collée : le panneau s'arrête, le suivant passe dessus</h1>
+    <p>Le panneau recouvert recule légèrement et s'estompe (--bq-superposees-couvert).</p>
+  </div>
+
+  <div class="bq-superposees bq-superposees--alterne bq-superposees--bord-droit" data-bq-superposees="colle">
+    <section class="bq-superposees__panneau plein">
+      <div class="bq-superposees__contenu duo">
+        <div>
+          <h2>Le midi, une ardoise courte</h2>
+          <p>Trois entrées, trois plats, deux desserts. Elle change selon l'arrivage du matin.</p>
+        </div>
+        <figure class="cadre"><img data-demo-photo="carre" src="../../socle/photos/carre.svg" width="1400" height="1400" alt="La table dressée près de la fenêtre" loading="lazy" decoding="async"></figure>
+      </div>
+    </section>
+    <section class="bq-superposees__panneau plein">
+      <div class="bq-superposees__contenu duo">
+        <figure class="cadre"><img data-demo-photo="portrait" src="../../socle/photos/portrait.svg" width="1200" height="1600" alt="Le passe de la cuisine pendant le service" loading="lazy" decoding="async"></figure>
+        <div>
+          <h2>Le soir, le menu en cinq temps</h2>
+          <p>Servi pour toute la table, avec ou sans accord. Prévoir deux heures.</p>
+        </div>
+      </div>
+    </section>
+    <section class="bq-superposees__panneau plein">
+      <div class="bq-superposees__contenu">
+        <h2>Réserver une table</h2>
+        <p>Par téléphone à partir de dix heures, ou en ligne jusqu'à la veille.</p>
+        <a class="bouton" href="#">Réserver</a>
+      </div>
+    </section>
+  </div>
+
+  <section class="bq-scene rade" data-bq-scene data-bq-scene-hauteur="260">
+    <div class="bq-scene__cadre">
+      <figure class="vue"><img data-demo-photo="paysage" src="../../socle/photos/paysage.svg" width="1800" height="1200" alt="La rade vue du large, en fin de journée" loading="lazy" decoding="async"></figure>
+      <div class="mot"><h2>Une scène épinglée, puis un panneau qui la recouvre</h2></div>
+    </div>
+  </section>
+  <section class="bq-superposees__panneau bq-superposees__panneau--sur-scene">
+    <div class="bq-superposees__contenu">
+      <p class="demo-note">bq-superposees__panneau--sur-scene : remontée de 30vh, coins de 22px, ombre vers le haut</p>
+      <h2>Le panneau glisse sur la fin de la scène</h2>
+      <p>Posé juste après la section épinglée, il monte par-dessus pendant que la scène est encore collée à l'écran. Réglage : --bq-superposees-remontee.</p>
+    </div>
+  </section>
+  <div class="demo-espace"></div>
+</body>
+</html>

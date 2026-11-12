@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+  <!-- Planche de sprites de démonstration : 4 objets détourés dans des cases de 400 px.
+       À remplacer par un PNG ou un WebP transparent du projet. -->
+  <!-- Case 0 0 : feuille de thé -->
+  <g transform="translate(200 200) rotate(-28)">
+    <path d="M-170 0 C -90 -78 70 -84 172 0 C 70 84 -90 78 -170 0 Z" fill="#4c5d3d"/>
+    <path d="M-170 0 C -90 -78 70 -84 172 0 C 60 -30 -70 -28 -170 0 Z" fill="#5f7349"/>
+    <path d="M-160 0 H 160" stroke="#2f3b27" stroke-width="5" stroke-linecap="round" fill="none"/>
+    <g stroke="#2f3b27" stroke-width="3" stroke-linecap="round" fill="none" opacity=".7">
+      <path d="M-90 0 l 34 -34"/><path d="M-30 0 l 38 -40"/><path d="M40 0 l 34 -36"/>
+      <path d="M-90 0 l 34 34"/><path d="M-30 0 l 38 40"/><path d="M40 0 l 34 36"/>
+    </g>
+  </g>
+  <!-- Case 400 0 : bourgeon et deux feuilles -->
+  <g transform="translate(600 210)">
+    <path d="M0 150 C -10 60 -6 10 0 -30" stroke="#3a4a2f" stroke-width="9" stroke-linecap="round" fill="none"/>
+    <path d="M-2 60 C -70 50 -140 -10 -150 -90 C -70 -80 -10 -20 -2 60 Z" fill="#566b42"/>
+    <path d="M2 30 C 70 20 140 -40 150 -120 C 70 -110 10 -50 2 30 Z" fill="#6a8052"/>
+    <path d="M0 -20 C -26 -70 -16 -130 6 -160 C 30 -120 28 -64 0 -20 Z" fill="#8a9f6a"/>
+  </g>
+  <!-- Case 0 400 : galet -->
+  <g transform="translate(200 600)">
+    <path d="M-150 10 C -150 -70 -70 -110 20 -104 C 110 -98 160 -50 152 20 C 144 86 60 112 -30 108 C -110 104 -150 70 -150 10 Z" fill="#8f8b82"/>
+    <path d="M-120 -10 C -110 -62 -50 -88 20 -84 C 80 -80 120 -56 130 -20 C 70 -50 -40 -56 -120 -10 Z" fill="#a9a59b"/>
+    <path d="M-60 60 C -10 76 60 72 104 44" stroke="#6f6b63" stroke-width="5" stroke-linecap="round" fill="none"/>
+  </g>
+  <!-- Case 400 400 : bol de thé vu de dessus -->
+  <g transform="translate(600 600)">
+    <circle r="150" fill="#e9e1d2"/>
+    <circle r="150" fill="none" stroke="#cfc5b2" stroke-width="6"/>
+    <circle r="122" fill="#8a5a2b"/>
+    <path d="M-80 -50 C -40 -90 40 -92 84 -48" stroke="#b98a55" stroke-width="8" stroke-linecap="round" fill="none" opacity=".7"/>
+    <path d="M-20 20 C 10 0 44 6 60 30 C 30 44 0 42 -20 20 Z" fill="#4c5d3d"/>
+  </g>
+</svg>

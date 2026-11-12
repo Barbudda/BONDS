@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Scène épinglée : composition de pièces</title>
+  <link rel="stylesheet" href="../../socle/demo.css">
+  <link rel="stylesheet" href="./scene-epinglee.css">
+  <link rel="stylesheet" href="../flottants/flottants.css">
+  <link rel="stylesheet" href="../mots-nets/mots-nets.css">
+  <link rel="stylesheet" href="../lecture-progressive/lecture-progressive.css">
+  <link rel="stylesheet" href="../../fonds/brume/brume.css">
+  <script src="./scene-epinglee.js" defer></script>
+  <script src="../flottants/flottants.js" defer></script>
+  <script src="../mots-nets/mots-nets.js" defer></script>
+  <script src="../lecture-progressive/lecture-progressive.js" defer></script>
+  <script src="../../fonds/brume/brume.js" defer></script>
+  <script src="../../socle/demo.js" defer></script>
+  <style>
+    /* Colle de page : la mise en place des calques. Aucune animation écrite ici, sauf le titre. */
+    .maison { background: #e9e3d4; color: #1f1b16; }
+    .maison h1, .maison h2 { font-family: var(--f-titre); font-weight: 400; letter-spacing: var(--ls-titre); line-height: var(--lh-serre); margin: 0; }
+    .maison p { margin: 0; }
+    .calque { padding: var(--e-7) var(--gouttiere); display: grid; gap: var(--e-4); position: relative; }
+    .fond { position: relative; aspect-ratio: 16 / 9; overflow: hidden; margin: 0; }
+    .fond img { width: 100%; height: 100%; object-fit: cover; }
+    .maison h1 { font-size: var(--t-hero); max-width: 11ch; }
+    .maison .grand { font-size: var(--t-3xl); max-width: 17ch; }
+    .maison .courant { font: 400 var(--t-xl) / 1.4 var(--f-texte); max-width: 32ch; --bq-mots-nets-halo: 0 0 24px rgb(240 236 226 / 0.9); }
+    .maison .lecture { font: 400 var(--t-xl) / 1.45 var(--f-texte); max-width: 30em; }
+
+    .bq-scene--pret .fond {
+      position: absolute; inset: -9% -3% -3%; aspect-ratio: auto;
+      transform: translate3d(calc(var(--bq-sx, 0) * -18px), calc(var(--bq-sy, 0) * -12px), 0) scale(calc(1.02 + var(--bq-scene-p, 0) * 0.08));
+    }
+    .bq-scene--pret .fond::after { content: ""; position: absolute; inset: 0; background: rgb(236 231 219 / calc(0.5 + var(--bq-scene-p, 0) * 0.32)); }
+    .bq-scene--pret .calque { position: absolute; inset: 0; padding: 0 var(--gouttiere); align-content: center; }
+    .bq-scene--pret .centre { justify-items: center; text-align: center; }
+    .bq-scene--pret .droite { justify-items: end; }
+    .bq-scene--pret .fin { opacity: var(--bq-k, 1); }
+    .bq-scene--pret .brume-calque { --bq-brume-couleur: #f6f3ec; --bq-brume-couleur-2: #dcd7ca; --bq-brume-largeur: 70vw; --bq-brume-hauteur: 76vh; --bq-brume-y: 10vh; }
+    .bq-scene:not(.bq-scene--pret) .brume-calque, .bq-scene:not(.bq-scene--pret) .feuilles { display: none; }
+    .feuilles { --bq-flottants-z: 2; }
+    .apres { min-height: 60vh; display: grid; align-content: center; gap: var(--e-4); }
+    .apres h2 { font: 400 var(--t-2xl) / var(--lh-serre) var(--f-titre); margin: 0; max-width: 22ch; }
+    .apres p { margin: 0; max-width: 60ch; color: var(--c-texte-doux); }
+    .apres code { font: 400 var(--t-s) / 1.5 var(--f-mono); }
+    @media (max-width: 700px) { .feuilles .bq-flottants__objet { scale: 1.6; } }
+  </style>
+</head>
+<body>
+  <section class="bq-scene maison" data-bq-scene data-bq-scene-hauteur="620" id="scene">
+    <div class="bq-scene__cadre">
+      <figure class="fond">
+        <img data-demo-photo="paysage" src="../../socle/photos/paysage.svg" width="1800" height="1200" alt="Les jardins de thé en terrasses, au lever du jour" decoding="async">
+      </figure>
+
+      <!-- Titre : effet prêt de la scène (data-bq-scene-effet), sortie seulement -->
+      <div class="calque centre" data-bq-scene-sortie="0.03 0.13" data-bq-scene-effet="monte flou echelle parallaxe">
+        <h1>La maison de thé du quai</h1>
+        <p>Descendez : cinq pièces de la banque suivent la même horloge.</p>
+      </div>
+
+      <!-- flottants : pilotés par la scène, le pointeur leur arrive par --bq-sx / --bq-sy.
+           data-bq-scene-garde : visibles avant leur plage (la scène cache sinon tout enfant à 0) -->
+      <div class="bq-flottants feuilles" data-bq-flottants data-bq-flottants-planche="800 800" data-bq-scene="0.02 0.24" data-bq-scene-piece data-bq-scene-garde aria-hidden="true">
+        <div class="bq-flottants__objet" style="left: 5%; top: 16%; width: 17vw" data-bq-sprite="0 0 400 400" data-bq-flottant-dir="-1 -0.4" data-bq-flottant-profondeur="1.2">
+          <div class="bq-flottants__bob"><img src="../flottants/planche-demo.svg" alt=""></div>
+        </div>
+        <div class="bq-flottants__objet" style="right: 6%; top: 12%; width: 14vw" data-bq-sprite="400 0 400 400" data-bq-flottant-dir="1 -0.5" data-bq-flottant-profondeur="0.8" data-bq-flottant-duree="8">
+          <div class="bq-flottants__bob"><img src="../flottants/planche-demo.svg" alt=""></div>
+        </div>
+        <div class="bq-flottants__objet" style="left: 9%; bottom: 8%; width: 21vw" data-bq-sprite="400 400 400 400" data-bq-flottant-dir="-0.9 0.6" data-bq-flottant-profondeur="1.4" data-bq-flottant-duree="6">
+          <div class="bq-flottants__bob"><img src="../flottants/planche-demo.svg" alt=""></div>
+        </div>
+        <div class="bq-flottants__objet" style="right: 8%; bottom: 12%; width: 16vw" data-bq-sprite="0 400 400 400" data-bq-flottant-dir="1 0.4" data-bq-flottant-profondeur="1" data-bq-flottant-duree="9">
+          <div class="bq-flottants__bob"><img src="../flottants/planche-demo.svg" alt=""></div>
+        </div>
+      </div>
+
+      <!-- mots-nets « net » : entrée et sortie données par la scène -->
+      <div class="calque centre">
+        <h2 class="grand" data-bq-mots-nets="net" data-bq-scene="0.16 0.27" data-bq-scene-sortie="0.34 0.42" data-bq-scene-piece>Vingt jardins, goûtés un par un.</h2>
+      </div>
+
+      <!-- brume : aucune ligne de JS, elle lit --bq-k que la scène pose sur elle -->
+      <div class="brume-calque" data-bq-brume data-bq-scene="0.38 0.47" data-bq-scene-sortie="0.66 0.74" data-bq-scene-courbe="ease" style="--bq-brume-opacite: calc(1 - var(--bq-sortie, 0))"></div>
+
+      <!-- mots-nets « ecrit » -->
+      <div class="calque droite">
+        <p class="courant" data-bq-mots-nets="ecrit" data-bq-scene="0.45 0.55" data-bq-scene-sortie="0.63 0.68" data-bq-scene-piece>Les feuilles arrivent entières, en petits lots. Nous notons pour chacune la température de l'eau et le temps d'infusion.</p>
+      </div>
+
+      <!-- lecture-progressive -->
+      <div class="calque centre fin" data-bq-scene="0.72 0.77">
+        <p class="lecture" data-bq-lecture data-bq-scene="0.75 0.96" data-bq-scene-piece data-bq-scene-garde>Dégustation au comptoir tous les jours, ateliers le samedi matin, et un thé offert à qui vient avec sa tasse.</p>
+      </div>
+
+      <div class="bq-scene__barre"></div>
+    </div>
+  </section>
+
+  <section class="demo-section apres">
+    <p class="demo-note">Ce que charge cette page</p>
+    <h2>scene-epinglee pilote flottants, mots-nets, brume et lecture-progressive</h2>
+    <p>Chaque pièce garde son fichier et son balisage. La scène retrouve leur pilote par <code>el.bqPilote</code> et leur passe sa progression ; le pointeur et les plages voyagent par variables CSS.</p>
+  </section>
+</body>
+</html>

@@ -1,0 +1,91 @@
+{
+  "id": "motion/flottants",
+  "titre": "Flottants",
+  "categorie": "motion",
+  "resume": "Des objets détourés flottent sur place puis passent devant la caméra en grossissant et en se floutant, selon une progression. Recadrage dans une planche de sprites facultatif.",
+  "tags": [
+    "objets",
+    "détourés",
+    "sprites",
+    "profondeur",
+    "flou",
+    "scroll",
+    "pilote",
+    "hero"
+  ],
+  "fichiers": [
+    "flottants.css",
+    "flottants.js"
+  ],
+  "dependances": [],
+  "api": "BQ.flottants",
+  "reglages": [
+    {
+      "nom": "data-bq-flottant-dir=\"x y\"",
+      "defaut": "-1 ou 1, -0.3",
+      "effet": "direction de fuite de l'objet"
+    },
+    {
+      "nom": "data-bq-flottant-profondeur",
+      "defaut": "1",
+      "effet": "proximité : grossit, floute et suit le pointeur davantage"
+    },
+    {
+      "nom": "data-bq-flottant-duree",
+      "defaut": "7",
+      "effet": "durée d'un demi-cycle de flottement (s)"
+    },
+    {
+      "nom": "data-bq-flottant-plage=\"de a\"",
+      "defaut": "0 1",
+      "effet": "part de la progression pendant laquelle l'objet part"
+    },
+    {
+      "nom": "data-bq-sprite=\"x y l h\"",
+      "defaut": "aucun",
+      "effet": "case de l'objet dans la planche (px)"
+    },
+    {
+      "nom": "data-bq-flottants-planche=\"L H\"",
+      "defaut": "taille réelle de l'image",
+      "effet": "taille de la planche (px)"
+    },
+    {
+      "nom": "data-bq-flottants-course",
+      "defaut": "0.8",
+      "effet": "seule : part de la hauteur de la racine à défiler pour aller de 0 à 1"
+    },
+    {
+      "nom": "--bq-flottants-fuite-x / -y",
+      "defaut": "70vw / 60vh",
+      "effet": "distance de fuite"
+    },
+    {
+      "nom": "--bq-flottants-grossissement",
+      "defaut": "1.6",
+      "effet": "agrandissement en fin de course"
+    },
+    {
+      "nom": "--bq-flottants-flou",
+      "defaut": "5px",
+      "effet": "flou en fin de course"
+    },
+    {
+      "nom": "--bq-flottants-pointeur-x / -y",
+      "defaut": "-24vw / -16vh",
+      "effet": "amplitude du suivi du pointeur (multipliée par --bq-sx, de -0,5 à 0,5)"
+    },
+    {
+      "nom": "data-bq-pilote=\"externe\"",
+      "defaut": "absent",
+      "effet": "attend progres(p)"
+    }
+  ],
+  "reduced_motion": "Objets posés à leur place, nets et immobiles.",
+  "poids": "3,0 ko CSS + 6,9 ko JS",
+  "compatibilite": "Navigateurs evergreen ; sans JS les objets flottent sur place (le recadrage de sprite demande le script).",
+  "source": "mécanique tirée d'un prompt fourni par Hugo, réécrite pour la banque",
+  "licence": "usage libre dans les projets d'Hugo",
+  "statut": "non-testé",
+  "cree": "2026-11-12"
+}

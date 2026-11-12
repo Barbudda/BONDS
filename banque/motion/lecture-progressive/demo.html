@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lecture progressive</title>
+  <link rel="stylesheet" href="../../socle/demo.css">
+  <link rel="stylesheet" href="./lecture-progressive.css">
+  <script src="./lecture-progressive.js" defer></script>
+  <script src="../../socle/demo.js" defer></script>
+  <style>
+    .bloc { display: grid; justify-items: center; gap: var(--e-6); text-align: center; }
+    .bloc h2 { font: 400 var(--t-hero) / var(--lh-serre) var(--f-titre); letter-spacing: var(--ls-titre); margin: 0; }
+    .lecture { font: 400 clamp(1.15rem, 2.2vw, 1.7rem) / 1.5 var(--f-texte); margin: 0; max-width: 34em; }
+    .lecture strong { font-weight: 600; }
+    .sombre { background: #16242b; color: #ece6da; max-width: none; padding-block: var(--e-9); }
+    .sombre .demo-note { color: #9fb0b3; }
+    .sombre .lecture { --bq-lecture-couleur: #f0c9a0; --bq-lecture-eteint: 0.28; }
+    .gauche { justify-items: start; text-align: left; }
+    .curseur { display: grid; gap: var(--e-2); width: min(420px, 100%); font: 400 var(--t-xs) / 1.3 var(--f-mono); }
+    .curseur input { width: 100%; accent-color: var(--c-accent); }
+  </style>
+</head>
+<body>
+  <div class="demo-espace">Descendez</div>
+
+  <section class="demo-section bloc">
+    <p class="demo-note">data-bq-lecture : caractère par caractère, du haut du texte à 80 % de l'écran jusqu'à son bas à 20 %</p>
+    <h2>L'atelier</h2>
+    <p class="lecture" data-bq-lecture>Nous entretenons les voiliers de la baie depuis l'ancien hangar à sel, au bout du quai. Carénage, gréement, accastillage, voilerie : tout se fait sur place, <strong>à la main</strong>, et le bateau repart à l'eau avec la marée suivante quand le temps le permet.</p>
+  </section>
+
+  <section class="demo-section bloc sombre">
+    <p class="demo-note">data-bq-lecture="mot" : mot par mot, couleur d'allumage réglée par --bq-lecture-couleur</p>
+    <p class="lecture" data-bq-lecture="mot" data-bq-lecture-debut="0.75" data-bq-lecture-fin="0.35">Un hivernage commence par une visite du bord, carnet en main. On note ce qui a travaillé pendant la saison, ce qui peut attendre un an de plus et ce qui ne le peut pas.</p>
+  </section>
+
+  <section class="demo-section bloc gauche">
+    <p class="demo-note">data-bq-pilote="externe" : le curseur appelle progres(p)</p>
+    <p class="lecture" id="pilotee" data-bq-lecture data-bq-pilote="externe">Mise à l'eau sur rendez-vous, du lundi au samedi, selon les coefficients.</p>
+    <div class="curseur">
+      <label for="p">progres(p)</label>
+      <input id="p" type="range" min="0" max="1" step="0.001" value="0.4">
+    </div>
+  </section>
+  <div class="demo-espace"></div>
+
+  <script>
+    window.addEventListener("DOMContentLoaded", function () {
+      var el = document.getElementById("pilotee"), p = document.getElementById("p");
+      function appliquer() { if (el.bqPilote) el.bqPilote.progres(+p.value); }
+      p.addEventListener("input", appliquer);
+      appliquer();
+    });
+  </script>
+</body>
+</html>

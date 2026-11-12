@@ -1,0 +1,66 @@
+/* Scène épinglée. Sans JS (ou en mouvement réduit) : aucun épinglage, les calques s'empilent
+   dans l'ordre du document. L'épinglage n'existe que sous .bq-scene--pret, posée par le script.
+   Le script écrit : --bq-scene-p, --bq-sx, --bq-sy sur la racine ; --bq-k, --bq-sortie sur
+   chaque enfant marqué. Tout le reste est du CSS de page qui lit ces variables. */
+.bq-scene { position: relative; }
+.bq-scene--pret { height: var(--bq-scene-hauteur, 640vh); }
+.bq-scene--pret > .bq-scene__cadre {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  height: 100svh;
+  overflow: hidden;
+  isolation: isolate;
+}
+
+/* Calque : couvre la scène, laisse passer les clics sauf sur ses enfants. */
+.bq-scene--pret .bq-scene__calque {
+  position: absolute;
+  inset: 0;
+  z-index: var(--bq-scene-z, auto);
+  pointer-events: none;
+}
+.bq-scene--pret .bq-scene__calque > * { pointer-events: auto; }
+
+/* Barre de progression facultative. */
+.bq-scene__barre { display: none; }
+.bq-scene--pret .bq-scene__barre {
+  display: block;
+  position: absolute;
+  left: 50%;
+  bottom: var(--bq-scene-barre-bas, 28px);
+  z-index: var(--bq-scene-barre-z, 3);
+  width: var(--bq-scene-barre-largeur, 120px);
+  height: 2px;
+  margin-left: calc(var(--bq-scene-barre-largeur, 120px) / -2);
+  background: var(--bq-scene-barre-fond, rgb(127 127 127 / 0.35));
+  pointer-events: none;
+}
+.bq-scene--pret .bq-scene__barre::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: var(--bq-scene-barre-couleur, var(--c-accent, #b5532c));
+  transform-origin: 0 50%;
+  transform: scaleX(var(--bq-scene-p, 0));
+}
+
+/* Effets prêts, combinables : data-bq-scene-effet="fondu monte flou echelle parallaxe".
+   Ils lisent --bq-k (entrée), --bq-sortie, --bq-sx, --bq-sy. Rien n'empêche d'écrire les siens. */
+.bq-scene--pret [data-bq-scene-effet] {
+  will-change: transform, opacity;
+  opacity: calc(var(--bq-scene-fondu-k, 1) * (1 - var(--bq-sortie, 0)));
+  transform:
+    translate3d(
+      calc(var(--bq-sx, 0) * var(--bq-scene-pointeur-x, 0px)),
+      calc((1 - var(--bq-k, 1)) * var(--bq-scene-montee, 0px) - var(--bq-sortie, 0) * var(--bq-scene-envol, 0px) + var(--bq-sy, 0) * var(--bq-scene-pointeur-y, 0px)),
+      0)
+    scale(calc(1 + (1 - var(--bq-k, 1)) * var(--bq-scene-echelle, 0) + var(--bq-sortie, 0) * var(--bq-scene-echelle-sortie, 0)));
+}
+:where(.bq-scene--pret) [data-bq-scene-effet~="fondu"] { --bq-scene-fondu-k: var(--bq-k, 1); }
+:where(.bq-scene--pret) [data-bq-scene-effet~="monte"] { --bq-scene-montee: 30px; --bq-scene-envol: 60px; }
+:where(.bq-scene--pret) [data-bq-scene-effet~="echelle"] { --bq-scene-echelle: -0.08; --bq-scene-echelle-sortie: 0.12; }
+:where(.bq-scene--pret) [data-bq-scene-effet~="parallaxe"] { --bq-scene-pointeur-x: -18px; --bq-scene-pointeur-y: -12px; }
+:where(.bq-scene--pret) [data-bq-scene-effet~="flou"] {
+  filter: blur(calc((1 - var(--bq-k, 1)) * var(--bq-scene-flou, 12px) + var(--bq-sortie, 0) * var(--bq-scene-flou-sortie, 14px)));
+}

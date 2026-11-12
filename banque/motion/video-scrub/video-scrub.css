@@ -1,0 +1,80 @@
+/* Vidéo pilotée par la progression. Sans JS, ou en mouvement réduit : un simple cadre au ratio
+   réservé qui montre le poster de la vidéo (ou l'image plate). L'épinglage et le canvas
+   n'existent que sous .bq-video-scrub--pret, posée par le script. */
+.bq-video-scrub { position: relative; }
+.bq-video-scrub__cadre {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  aspect-ratio: var(--bq-video-scrub-ratio, 16 / 9);
+  background: var(--bq-photo-teinte, var(--c-surface-2, #e2dac9));
+}
+.bq-video-scrub__camera { position: absolute; inset: 0; }
+.bq-video-scrub__camera > video,
+.bq-video-scrub__camera > canvas,
+.bq-video-scrub__camera > img,
+.bq-video-scrub__camera > picture,
+.bq-video-scrub__camera > picture > img {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+}
+.bq-video-scrub__camera > video,
+.bq-video-scrub__camera > img,
+.bq-video-scrub__camera > picture > img {
+  object-fit: cover;
+  object-position: var(--bq-photo-point, 50% 50%);
+}
+.bq-video-scrub__camera > video { pointer-events: none; }
+
+/* Voile sous le texte posé sur la vidéo : 0 par défaut, à monter dès qu'il y a du texte. */
+.bq-video-scrub__cadre::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  background: linear-gradient(to top, rgb(16 14 12 / var(--bq-video-scrub-voile, 0)), rgb(16 14 12 / calc(var(--bq-video-scrub-voile, 0) * 0.25)) 70%);
+}
+.bq-video-scrub__contenu {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+}
+
+/* Script chargé : section haute, cadre collé à l'écran. */
+.bq-video-scrub--pret { height: var(--bq-video-scrub-hauteur, 300vh); }
+.bq-video-scrub--pret > .bq-video-scrub__cadre {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  height: 100svh;
+  aspect-ratio: auto;
+}
+/* Pilotée de l'extérieur (calque d'une scène épinglée) : elle remplit son parent. */
+.bq-video-scrub--calque { position: absolute; inset: 0; height: auto; }
+.bq-video-scrub--calque > .bq-video-scrub__cadre { position: absolute; inset: 0; height: auto; }
+
+/* La « caméra » déborde un peu du cadre pour pouvoir bouger : léger recul au début, pointeur. */
+.bq-video-scrub--pret .bq-video-scrub__camera {
+  inset: var(--bq-video-scrub-debord, -9% -3% -3%);
+  will-change: transform;
+  transform:
+    translate3d(
+      calc(var(--bq-sx, 0) * var(--bq-video-scrub-pointeur-x, -18px)),
+      calc(var(--bq-sy, 0) * var(--bq-video-scrub-pointeur-y, -12px) + (1 - var(--bq-video-scrub-p, 0)) * var(--bq-video-scrub-descente, 6vh)),
+      0)
+    scale(calc(1 + (1 - var(--bq-video-scrub-p, 0)) * var(--bq-video-scrub-recul, 0.02)));
+}
+
+/* Dès qu'une image est dessinée dans le canvas, la vidéo n'a plus à se montrer. */
+.bq-video-scrub--toile .bq-video-scrub__camera > video { opacity: 0; }
+/* Repli « direct » : c'est la vidéo elle-même qu'on cale, le canvas ne sert pas. */
+.bq-video-scrub--direct .bq-video-scrub__toile { display: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  .bq-video-scrub__camera { transform: none !important; }
+}

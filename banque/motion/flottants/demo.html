@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Flottants</title>
+  <link rel="stylesheet" href="../../socle/demo.css">
+  <link rel="stylesheet" href="./flottants.css">
+  <script src="./flottants.js" defer></script>
+  <script src="../../socle/demo.js" defer></script>
+  <style>
+    .hero { position: relative; overflow: hidden; min-height: 100vh; display: grid; place-items: center; padding: var(--e-8) var(--gouttiere); background: #e8e2d3; }
+    .hero__texte { position: relative; z-index: 1; text-align: center; display: grid; gap: var(--e-4); justify-items: center; }
+    .hero h1 { font: 400 var(--t-hero) / var(--lh-serre) var(--f-titre); letter-spacing: var(--ls-titre); margin: 0; max-width: 11ch; }
+    .hero p { margin: 0; max-width: 40ch; font-size: var(--t-l); color: var(--c-texte-doux); }
+    /* Deux plans : derrière le titre et devant. */
+    .plan-arriere { --bq-flottants-z: 0; }
+    .plan-avant { --bq-flottants-z: 2; }
+    .suite { min-height: 80vh; display: grid; align-content: center; gap: var(--e-4); }
+    .suite h2 { font: 400 var(--t-3xl) / var(--lh-serre) var(--f-titre); letter-spacing: var(--ls-titre); margin: 0; max-width: 16ch; }
+    .suite p { margin: 0; max-width: 52ch; color: var(--c-texte-doux); }
+    .tirages { position: relative; overflow: hidden; min-height: 100vh; display: grid; place-items: center; background: #1d2625; color: #ece6da; padding: var(--e-8) var(--gouttiere); }
+    .tirages h2 { position: relative; z-index: 1; font: 400 var(--t-3xl) / var(--lh-serre) var(--f-titre); letter-spacing: var(--ls-titre); margin: 0; max-width: 14ch; text-align: center; }
+    .curseur { position: absolute; z-index: 3; left: 50%; bottom: var(--e-6); transform: translateX(-50%); display: grid; gap: var(--e-2); width: min(360px, 80vw); font: 400 var(--t-xs) / 1.3 var(--f-mono); }
+    .curseur input { width: 100%; accent-color: #e0a36a; }
+    @media (max-width: 700px) { .bq-flottants__objet { scale: 1.5; } }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <!-- Plan arrière : objets lointains, peu de profondeur -->
+    <div class="bq-flottants plan-arriere" data-bq-flottants data-bq-flottants-planche="800 800" aria-hidden="true">
+      <div class="bq-flottants__objet" style="left: 6%; top: 14%; width: 15vw" data-bq-sprite="0 0 400 400" data-bq-flottant-dir="-0.7 -0.5" data-bq-flottant-profondeur="0.5" data-bq-flottant-duree="9">
+        <div class="bq-flottants__bob"><img src="./planche-demo.svg" alt=""></div>
+      </div>
+      <div class="bq-flottants__objet" style="right: 8%; top: 10%; width: 13vw" data-bq-sprite="400 0 400 400" data-bq-flottant-dir="0.8 -0.6" data-bq-flottant-profondeur="0.6" data-bq-flottant-duree="8">
+        <div class="bq-flottants__bob"><img src="./planche-demo.svg" alt=""></div>
+      </div>
+    </div>
+
+    <div class="hero__texte">
+      <h1>Thés d'origine, feuilles entières</h1>
+      <p>Une vingtaine de jardins choisis en Chine, à Taïwan et au Japon. Descendez : les objets passent devant vous.</p>
+    </div>
+
+    <!-- Plan avant : objets proches, ils grossissent et se floutent davantage -->
+    <div class="bq-flottants plan-avant" data-bq-flottants data-bq-flottants-planche="800 800" aria-hidden="true">
+      <div class="bq-flottants__objet" style="left: 4%; bottom: 6%; width: 24vw" data-bq-sprite="400 400 400 400" data-bq-flottant-dir="-1 0.5" data-bq-flottant-profondeur="1.3">
+        <div class="bq-flottants__bob"><img src="./planche-demo.svg" alt=""></div>
+      </div>
+      <div class="bq-flottants__objet" style="right: 3%; bottom: 10%; width: 20vw" data-bq-sprite="0 400 400 400" data-bq-flottant-dir="1 0.35" data-bq-flottant-profondeur="1.1" data-bq-flottant-duree="6">
+        <div class="bq-flottants__bob"><img src="./planche-demo.svg" alt=""></div>
+      </div>
+      <div class="bq-flottants__objet" style="left: 30%; top: 5%; width: 10vw" data-bq-sprite="0 0 400 400" data-bq-flottant-dir="-0.2 -1" data-bq-flottant-profondeur="0.9" data-bq-flottant-duree="5.5">
+        <div class="bq-flottants__bob"><img src="./planche-demo.svg" alt=""></div>
+      </div>
+    </div>
+  </header>
+
+  <section class="demo-section suite">
+    <p class="demo-note">Seule, la pièce suit la sortie de sa racine par le haut de l'écran (data-bq-flottants-course="0.8")</p>
+    <h2>Chaque objet a sa direction et sa profondeur</h2>
+    <p>data-bq-flottant-dir="x y" donne la direction de fuite, data-bq-flottant-profondeur dit s'il passe loin ou tout près, data-bq-sprite="x y l h" le découpe dans une planche. Le flottement sur place est une animation CSS, mise en pause hors écran.</p>
+  </section>
+
+  <section class="tirages">
+    <!-- Vraies photos non détourées (variante --photo) + pilotage externe par le curseur -->
+    <div class="bq-flottants" id="pilotes" data-bq-flottants data-bq-pilote="externe" style="--bq-flottants-z: 2">
+      <figure class="bq-flottants__objet bq-flottants__objet--photo" style="left: 7%; top: 16%; width: 20vw; --bq-flottant-ratio: 4 / 5" data-bq-flottant-dir="-1 -0.3" data-bq-flottant-profondeur="1">
+        <div class="bq-flottants__bob"><img data-demo-photo="portrait" src="../../socle/photos/portrait.svg" width="1200" height="1600" alt="Planche posée contre le mur de l'atelier" decoding="async"></div>
+      </figure>
+      <figure class="bq-flottants__objet bq-flottants__objet--photo" style="right: 6%; top: 12%; width: 22vw" data-bq-flottant-dir="1 -0.4" data-bq-flottant-profondeur="1.2" data-bq-flottant-duree="8">
+        <div class="bq-flottants__bob"><img data-demo-photo="carre" src="../../socle/photos/carre.svg" width="1400" height="1400" alt="Théière en fonte sur la table" decoding="async"></div>
+      </figure>
+      <figure class="bq-flottants__objet bq-flottants__objet--photo" style="right: 16%; bottom: 8%; width: 17vw; --bq-flottant-ratio: 3 / 2" data-bq-flottant-dir="0.6 1" data-bq-flottant-profondeur="0.8" data-bq-flottant-plage="0.2 1" data-bq-flottant-duree="6">
+        <div class="bq-flottants__bob"><img data-demo-photo="paysage" src="../../socle/photos/paysage.svg" width="1800" height="1200" alt="Vue de la côte au coucher du soleil" decoding="async"></div>
+      </figure>
+    </div>
+    <h2>Des tirages qui s'écartent quand on avance</h2>
+    <div class="curseur">
+      <label for="p">data-bq-pilote="externe" : progres(p)</label>
+      <input id="p" type="range" min="0" max="1" step="0.001" value="0">
+    </div>
+  </section>
+
+  <script>
+    window.addEventListener("DOMContentLoaded", function () {
+      var el = document.getElementById("pilotes"), p = document.getElementById("p");
+      p.addEventListener("input", function () { if (el.bqPilote) el.bqPilote.progres(+p.value); });
+    });
+  </script>
+</body>
+</html>

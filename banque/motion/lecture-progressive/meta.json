@@ -1,0 +1,59 @@
+{
+  "id": "motion/lecture-progressive",
+  "titre": "Lecture progressive",
+  "categorie": "motion",
+  "resume": "Le texte s'allume caractère par caractère (ou mot par mot) à mesure que le paragraphe traverse l'écran : un caractère fantôme réserve la place, un caractère vif s'allume par-dessus.",
+  "tags": [
+    "texte",
+    "caractères",
+    "scroll",
+    "opacité",
+    "à propos",
+    "pilote"
+  ],
+  "fichiers": [
+    "lecture-progressive.css",
+    "lecture-progressive.js"
+  ],
+  "dependances": [],
+  "api": "BQ.lecture",
+  "reglages": [
+    {
+      "nom": "data-bq-lecture=\"mot\"",
+      "defaut": "caractère",
+      "effet": "unité qui s'allume"
+    },
+    {
+      "nom": "data-bq-lecture-debut",
+      "defaut": "0.8",
+      "effet": "hauteur d'écran où le haut du texte lance la lecture"
+    },
+    {
+      "nom": "data-bq-lecture-fin",
+      "defaut": "0.2",
+      "effet": "hauteur d'écran où le bas du texte la termine"
+    },
+    {
+      "nom": "--bq-lecture-eteint",
+      "defaut": "0.2",
+      "effet": "opacité du texte pas encore lu"
+    },
+    {
+      "nom": "--bq-lecture-couleur",
+      "defaut": "inherit",
+      "effet": "couleur du texte allumé"
+    },
+    {
+      "nom": "data-bq-pilote=\"externe\"",
+      "defaut": "absent",
+      "effet": "attend progres(p)"
+    }
+  ],
+  "reduced_motion": "Texte non découpé, entièrement allumé.",
+  "poids": "1,0 ko CSS + 6,0 ko JS",
+  "compatibilite": "Navigateurs evergreen ; sans JS le texte reste entier et lisible.",
+  "source": "mécanique tirée d'un prompt fourni par Hugo, réécrite pour la banque",
+  "licence": "usage libre dans les projets d'Hugo",
+  "statut": "non-testé",
+  "cree": "2026-11-12"
+}

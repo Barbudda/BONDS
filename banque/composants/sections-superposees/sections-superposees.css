@@ -1,0 +1,81 @@
+/* Sections superposées : chaque panneau remonte sur le précédent (marge négative), avec des
+   coins supérieurs arrondis et une ombre douce vers le haut. CSS seul pour la base ; le script
+   facultatif ajoute la variante « colle » (le panneau s'arrête pendant que le suivant le recouvre). */
+.bq-superposees {
+  position: relative;
+  /* Les deux tons du thème, relevés ici pour pouvoir les inverser dans un panneau sombre. */
+  --bq-superposees-clair: var(--c-fond, #f3efe6);
+  --bq-superposees-encre: var(--c-texte, #1f1b16);
+}
+
+.bq-superposees__panneau {
+  position: relative;
+  z-index: var(--bq-superposees-z, 1);
+  margin-top: calc(-1 * var(--bq-superposees-remontee, 48px));
+  padding: var(--bq-superposees-marge, clamp(56px, 9vw, 128px)) var(--gouttiere, 24px)
+    calc(var(--bq-superposees-marge, clamp(56px, 9vw, 128px)) + var(--bq-superposees-remontee, 48px));
+  border-radius: var(--bq-superposees-rayon, clamp(28px, 4vw, 56px)) var(--bq-superposees-rayon, clamp(28px, 4vw, 56px)) 0 0;
+  background: var(--c-fond, #f3efe6);
+  color: var(--c-texte, #1f1b16);
+  box-shadow: var(--bq-superposees-ombre, 0 -34px 60px -28px rgb(20 18 15 / 0.26));
+}
+.bq-superposees > .bq-superposees__panneau:first-child { margin-top: 0; }
+.bq-superposees > .bq-superposees__panneau:last-child { padding-bottom: var(--bq-superposees-marge, clamp(56px, 9vw, 128px)); }
+/* Premier panneau à angles droits quand il ouvre la page. */
+.bq-superposees--bord-droit > .bq-superposees__panneau:first-child { border-radius: 0; box-shadow: none; }
+
+.bq-superposees__contenu {
+  width: 100%;
+  min-width: 0;
+  max-width: var(--largeur-max, 1240px);
+  margin-inline: auto;
+}
+
+/* Panneau sombre : le contrat de variables est inversé à l'intérieur, donc toute pièce de la
+   banque posée dedans s'adapte sans réglage. */
+.bq-superposees__panneau--sombre,
+.bq-superposees--alterne > .bq-superposees__panneau:nth-child(even) {
+  --c-fond: var(--bq-superposees-sombre, var(--bq-superposees-encre, #1f1b16));
+  --c-texte: var(--bq-superposees-sombre-texte, var(--bq-superposees-clair, #f3efe6));
+  --c-texte-doux: color-mix(in srgb, var(--c-texte) 70%, var(--c-fond));
+  --c-trait: color-mix(in srgb, var(--c-texte) 20%, var(--c-fond));
+  --c-surface: color-mix(in srgb, var(--c-texte) 7%, var(--c-fond));
+  --c-surface-2: color-mix(in srgb, var(--c-texte) 13%, var(--c-fond));
+  --c-focus: var(--c-texte);
+}
+/* Dans une alternance, forcer un panneau pair à rester clair. */
+.bq-superposees--alterne > .bq-superposees__panneau--clair:nth-child(even) {
+  --c-fond: var(--bq-superposees-clair, #f3efe6);
+  --c-texte: var(--bq-superposees-encre, #1f1b16);
+  --c-texte-doux: color-mix(in srgb, var(--c-texte) 72%, var(--c-fond));
+  --c-trait: color-mix(in srgb, var(--c-texte) 16%, var(--c-fond));
+  --c-surface: color-mix(in srgb, var(--c-texte) 5%, var(--c-fond));
+  --c-surface-2: color-mix(in srgb, var(--c-texte) 10%, var(--c-fond));
+}
+
+/* Variante : panneau qui glisse par-dessus la fin d'une scène épinglée (ou d'un hero collé).
+   S'utilise seul, juste après la section à recouvrir. */
+.bq-superposees__panneau--sur-scene {
+  --bq-superposees-remontee: 30vh;
+  --bq-superposees-rayon: 22px;
+  z-index: var(--bq-superposees-z, 5);
+  padding-bottom: var(--bq-superposees-marge, clamp(56px, 9vw, 128px));
+  box-shadow: var(--bq-superposees-ombre, 0 -40px 60px -30px rgb(20 18 15 / 0.45));
+}
+
+/* Variante « colle » (script) : le panneau s'arrête quand son bas touche le bas de l'écran,
+   le suivant passe dessus. --bq-superposees-haut et --bq-superposees-couvert sont posés par le script. */
+.bq-superposees--colle > .bq-superposees__panneau {
+  position: sticky;
+  top: var(--bq-superposees-haut, 0px);
+}
+.bq-superposees--colle > .bq-superposees__panneau > .bq-superposees__contenu {
+  transform-origin: 50% 100%;
+  transform: scale(calc(1 - var(--bq-superposees-couvert, 0) * var(--bq-superposees-recul, 0.04)));
+  opacity: calc(1 - var(--bq-superposees-couvert, 0) * var(--bq-superposees-estompe, 0.45));
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bq-superposees--colle > .bq-superposees__panneau { position: relative; top: auto; }
+  .bq-superposees--colle > .bq-superposees__panneau > .bq-superposees__contenu { transform: none; opacity: 1; }
+}

@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Scène épinglée</title>
+  <link rel="stylesheet" href="../../socle/demo.css">
+  <link rel="stylesheet" href="./scene-epinglee.css">
+  <link rel="stylesheet" href="../mots-nets/mots-nets.css">
+  <script src="./scene-epinglee.js" defer></script>
+  <script src="../mots-nets/mots-nets.js" defer></script>
+  <script src="../../socle/demo.js" defer></script>
+  <style>
+    /* Tout ce qui suit est du CSS de page : la scène ne fournit que les variables. */
+    .atelier { background: #14110e; color: #f4eee3; }
+    .atelier h1, .atelier h2 { font-family: var(--f-titre); font-weight: 400; letter-spacing: var(--ls-titre); line-height: var(--lh-serre); margin: 0; }
+    .atelier p { margin: 0; }
+    .atelier .demo-note { color: #cfc6b6; }
+    .temps { padding: var(--e-7) var(--gouttiere); display: grid; gap: var(--e-4); }
+
+    /* Photo de fond : une vraie balise img, hors scène elle garde un ratio simple. */
+    .camera { position: relative; aspect-ratio: 16 / 9; overflow: hidden; background: #2a2520; }
+    .camera img { width: 100%; height: 100%; object-fit: cover; }
+
+    /* Mise en scène : seulement quand le script a épinglé la section. */
+    .bq-scene--pret .camera {
+      position: absolute; inset: -9% -3% -3%; aspect-ratio: auto;
+      /* Parallaxe du pointeur + léger zoom sur toute la scène (--bq-scene-p). */
+      transform: translate3d(calc(var(--bq-sx, 0) * -18px), calc(var(--bq-sy, 0) * -12px), 0) scale(calc(1.02 + var(--bq-scene-p, 0) * 0.1));
+      will-change: transform;
+    }
+    .bq-scene--pret .camera::after { content: ""; position: absolute; inset: 0; background: rgb(16 13 10 / calc(0.38 + var(--bq-scene-p, 0) * 0.26)); }
+    .bq-scene--pret .temps { position: absolute; inset: 0; padding: 0 var(--gouttiere); align-content: center; }
+
+    /* Temps 1 : le titre est là d'emblée et sort (montée, flou, échelle) : sortie seulement. */
+    .titre h1 { font-size: var(--t-hero); max-width: 12ch; }
+    .titre__bloc { display: grid; gap: var(--e-4); }
+    .bq-scene--pret .titre { justify-items: center; text-align: center; }
+    .bq-scene--pret .titre__bloc {
+      display: grid; gap: var(--e-4); justify-items: center;
+      opacity: calc(1 - var(--bq-sortie, 0));
+      filter: blur(calc(var(--bq-sortie, 0) * 14px));
+      transform: translate3d(calc(var(--bq-sx, 0) * -10px), calc(var(--bq-sortie, 0) * -80px + var(--bq-sy, 0) * -6px), 0) scale(calc(1 + var(--bq-sortie, 0) * 0.12));
+    }
+
+    /* Temps 2 : une pièce pilotée (mots-nets) + une légende en fondu simple. */
+    .phrase h2 { font-size: var(--t-3xl); max-width: 16ch; }
+    .bq-scene--pret .phrase__legende { opacity: calc(min(1, max(0, var(--bq-k, 1) * 2 - 0.6)) * (1 - var(--bq-sortie, 0))); transform: translate3d(0, calc(var(--bq-sortie, 0) * -50px), 0); }
+
+    /* Temps 3 : carte qui monte, grandit et s'incline vers le pointeur. */
+    .fiche { max-width: 420px; padding: var(--e-6); background: #f3ede1; color: #1f1b16; border-radius: var(--r-l); display: grid; gap: var(--e-3); }
+    .fiche h2 { font-size: var(--t-xl); }
+    .fiche dl { display: grid; grid-template-columns: auto 1fr; gap: 6px var(--e-4); margin: 0; font-size: var(--t-s); }
+    .fiche dt { color: #5c5348; }
+    .fiche dd { margin: 0; text-align: right; }
+    .bq-scene--pret .carte { justify-items: end; perspective: 1000px; }
+    .bq-scene--pret .fiche {
+      opacity: calc(var(--bq-k, 1) * (1 - var(--bq-sortie, 0)));
+      transform:
+        translate3d(calc(var(--bq-sx, 0) * -14px), calc((1 - var(--bq-k, 1)) * 60px + var(--bq-sy, 0) * -10px - var(--bq-sortie, 0) * 40px), 0)
+        rotateY(calc(var(--bq-sx, 0) * 8deg)) rotateX(calc(var(--bq-sy, 0) * -8deg))
+        scale(calc(0.94 + var(--bq-k, 1) * 0.06));
+      box-shadow: 0 30px 60px -30px rgb(0 0 0 / 0.6);
+    }
+
+    /* Temps 4 : une liste dont chaque ligne a sa propre plage. */
+    .etapes h2 { font-size: var(--t-2xl); max-width: 18ch; }
+    .etapes ol { list-style: none; margin: 0; padding: 0; max-width: 560px; }
+    .etapes li { display: grid; grid-template-columns: 34px 1fr; gap: var(--e-3); padding: 14px 0; border-top: 1px solid rgb(244 238 227 / 0.28); }
+    .etapes li span { font: 400 var(--t-xs) / 1.9 var(--f-mono); color: #d9a878; }
+    .bq-scene--pret .etapes li { opacity: var(--bq-k, 1); transform: translate3d(calc((1 - var(--bq-k, 1)) * 40px), 0, 0); }
+    .bq-scene--pret .etapes h2 { opacity: var(--bq-k, 1); filter: blur(calc((1 - var(--bq-k, 1)) * 8px)); transform: translate3d(0, calc((1 - var(--bq-k, 1)) * 30px), 0); }
+
+    .releve { position: absolute; right: var(--gouttiere); bottom: 22px; z-index: 3; font: 400 11px / 1 var(--f-mono); color: #cfc6b6; }
+    .bq-scene:not(.bq-scene--pret) .releve { display: none; }
+    .apres { min-height: 70vh; display: grid; align-content: center; gap: var(--e-4); }
+    .apres h2 { font: 400 var(--t-3xl) / var(--lh-serre) var(--f-titre); letter-spacing: var(--ls-titre); margin: 0; max-width: 18ch; }
+    .apres p { margin: 0; max-width: 56ch; color: var(--c-texte-doux); }
+    @media (max-width: 820px) { .bq-scene--pret .carte { justify-items: stretch; align-content: end; padding-bottom: 80px; } }
+  </style>
+</head>
+<body>
+  <section class="bq-scene atelier" data-bq-scene data-bq-scene-hauteur="640" id="scene">
+    <div class="bq-scene__cadre">
+      <figure class="camera" style="margin: 0">
+        <img data-demo-photo="paysage" src="../../socle/photos/paysage.svg" width="1800" height="1200" alt="La plage au petit matin, vue depuis la porte de l'atelier" decoding="async">
+      </figure>
+
+      <!-- Temps 1 : pas de plage d'entrée, seulement une sortie -->
+      <div class="temps titre" data-bq-scene-sortie="0.02 0.12">
+        <div class="titre__bloc">
+          <p class="demo-note">data-bq-scene-sortie="0.02 0.12"</p>
+          <h1>Une planche, taillée pour vos vagues</h1>
+          <p>Descendez : la section reste épinglée et tout suit la même progression.</p>
+        </div>
+      </div>
+
+      <!-- Temps 2 : une pièce pilotable reçoit progres(k, sortie) -->
+      <div class="temps phrase">
+        <h2 data-bq-scene="0.16 0.27" data-bq-scene-sortie="0.34 0.42" data-bq-scene-piece data-bq-mots-nets="net">Chaque planche commence par une conversation.</h2>
+        <p class="demo-note phrase__legende" data-bq-scene="0.16 0.27" data-bq-scene-sortie="0.34 0.42">data-bq-scene-piece : la scène appelle le pilote de mots-nets</p>
+      </div>
+
+      <!-- Temps 3 : --bq-k, --bq-sortie et le pointeur dans une même transformation -->
+      <div class="temps carte" data-bq-scene="0.45 0.56" data-bq-scene-sortie="0.63 0.69" data-bq-scene-courbe="ease">
+        <article class="fiche">
+          <p class="demo-note" style="color: #5c5348">data-bq-scene="0.45 0.56" data-bq-scene-courbe="ease"</p>
+          <h2>Le relevé, avant le rabot</h2>
+          <p>On note ce que vous surfez aujourd'hui, et ce que vous aimeriez réussir demain.</p>
+          <dl>
+            <dt>Gabarit</dt><dd>taille, poids, niveau</dd>
+            <dt>Spots</dt><dd>beach break, reef, pointe</dd>
+            <dt>Planche actuelle</dt><dd>ce qui marche, ce qui manque</dd>
+          </dl>
+        </article>
+      </div>
+
+      <!-- Temps 4 : chaque ligne a sa plage, décalée -->
+      <div class="temps etapes">
+        <h2 data-bq-scene="0.72 0.82">Puis quatre semaines d'atelier</h2>
+        <ol>
+          <li data-bq-scene="0.76 0.82" data-bq-scene-courbe="ease"><span>01</span>Le pain de mousse et la latte, choisis ensemble</li>
+          <li data-bq-scene="0.785 0.845" data-bq-scene-courbe="ease"><span>02</span>Le shape : rails, rocker, concaves</li>
+          <li data-bq-scene="0.81 0.87" data-bq-scene-courbe="ease"><span>03</span>La stratification et le ponçage</li>
+          <li data-bq-scene="0.835 0.895" data-bq-scene-courbe="ease"><span>04</span>La remise en main propre, wax comprise</li>
+        </ol>
+      </div>
+
+      <div class="bq-scene__barre"></div>
+      <output class="releve" id="releve" aria-hidden="true"></output>
+    </div>
+  </section>
+
+  <section class="demo-section apres">
+    <p class="demo-note">Fin de la scène : la page reprend son cours</p>
+    <h2>Une horloge, autant de calques qu'on veut</h2>
+    <p>La scène n'anime rien elle-même. Elle écrit --bq-k, --bq-sortie, --bq-sx et --bq-sy sur ses enfants, appelle le pilote des pièces marquées data-bq-scene-piece, et émet l'évènement bq:scene.</p>
+  </section>
+
+  <script>
+    // Lecture de l'évènement bq:scene (la colle d'un site fait la même chose).
+    document.getElementById("scene").addEventListener("bq:scene", function (e) {
+      document.getElementById("releve").textContent = "p " + e.detail.p.toFixed(3);
+    });
+  </script>
+</body>
+</html>

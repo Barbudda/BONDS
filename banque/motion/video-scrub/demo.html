@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vidéo pilotée par le scroll</title>
+  <link rel="stylesheet" href="../../socle/demo.css">
+  <link rel="stylesheet" href="./video-scrub.css">
+  <script src="./video-scrub.js" defer></script>
+  <script src="../../socle/demo.js" defer></script>
+  <style>
+    .film { --bq-video-scrub-hauteur: 360vh; --bq-video-scrub-voile: 0.6; color: #f6f1e7; }
+    .film__texte { position: absolute; left: var(--gouttiere); right: var(--gouttiere); bottom: var(--e-7); display: grid; gap: var(--e-3); }
+    .film h1 { font: 400 var(--t-hero) / var(--lh-serre) var(--f-titre); letter-spacing: var(--ls-titre); margin: 0; max-width: 12ch; }
+    .film p { margin: 0; max-width: 48ch; font-size: var(--t-l); }
+    .film .etat { font: 400 var(--t-xs) / 1.4 var(--f-mono); opacity: 0.85; }
+    .suite { min-height: 70vh; display: grid; align-content: center; gap: var(--e-4); }
+    .suite h2 { font: 400 var(--t-3xl) / var(--lh-serre) var(--f-titre); letter-spacing: var(--ls-titre); margin: 0; max-width: 18ch; }
+    .suite p { margin: 0; max-width: 56ch; color: var(--c-texte-doux); }
+  </style>
+</head>
+<body>
+  <section class="bq-video-scrub film" data-bq-video-scrub id="film">
+    <div class="bq-video-scrub__cadre">
+      <div class="bq-video-scrub__camera">
+        <video data-demo-photo="paysage" muted playsinline preload="metadata" poster="../../socle/photos/paysage.svg" aria-label="Travelling le long de la côte, du large vers la plage"></video>
+        <img class="bq-video-scrub__plate" id="plate" src="../../socle/photos/paysage.svg" width="1800" height="1200" alt="" decoding="async">
+      </div>
+      <div class="bq-video-scrub__contenu">
+        <div class="film__texte">
+          <h1>La côte, du large à la plage</h1>
+          <p>Descendez : la vidéo avance avec le scroll, image par image, et recule quand vous remontez.</p>
+          <p class="etat" id="etat" role="status">Préparation de la vidéo de test</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="demo-section suite">
+    <p class="demo-note">Essayez « Mes photos » avec une vidéo du projet, ou avec une photo : la démo en tire un travelling</p>
+    <h2>Une vraie balise video, un cache d'images, un canvas</h2>
+    <p>La vidéo est lue une fois hors champ, chaque image est gardée en mémoire, puis le canvas dessine celle que demande la progression. L'image plate haute définition, facultative, se fond dans la première image de la vidéo : aucun saut au départ.</p>
+  </section>
+
+  <script>
+    /* Colle de démo uniquement : tant qu'aucune vidéo n'est fournie, on en fabrique une courte
+       (canvas animé + MediaRecorder). Un vrai site donne simplement un src à la balise video. */
+    window.addEventListener("DOMContentLoaded", function () {
+      var film = document.getElementById("film"), video = film.querySelector("video"), plate = document.getElementById("plate"), etat = document.getElementById("etat");
+      var posterOrigine = video.getAttribute("poster"), plateOrigine = plate.getAttribute("src");
+      var tour = 0, urls = [];
+      function dire(t) { etat.textContent = t; }
+
+      // Le visuel de remplacement du socle, redessiné en calques pour un travelling avec parallaxe.
+      var CALQUES = [
+        ["M0 560 C 300 520 520 600 820 560 S 1400 520 1800 570 V 1200 H 0 Z", "#7d8b86", 60],
+        ["M0 700 C 360 660 640 740 960 700 S 1500 660 1800 710 V 1200 H 0 Z", "#5f6e6b", 130],
+        ["M0 860 C 420 820 760 900 1100 860 S 1580 830 1800 870 V 1200 H 0 Z", "#43514f", 230],
+        ["M0 1010 C 480 980 860 1050 1240 1015 S 1640 990 1800 1020 V 1200 H 0 Z", "#2f3a39", 360]
+      ];
+      function peindreDecor(x, L, H, k) {
+        var e = Math.max(L / 1800, H / 1200) * (1.3 + 0.12 * k);
+        x.setTransform(1, 0, 0, 1, 0, 0);
+        x.fillStyle = "#d9cbb3"; x.fillRect(0, 0, L, H);
+        x.setTransform(e, 0, 0, e, (L - 1800 * e) / 2, (H - 1200 * e) / 2 - 40 * e * k);
+        x.fillStyle = "#c9b79a"; x.fillRect(-400, -400, 2600, 960);
+        x.fillStyle = "#ead8c0"; x.beginPath(); x.arc(1260 - 30 * k, 470 - 70 * k, 150, 0, 6.2832); x.fill();
+        CALQUES.forEach(function (c) {
+          x.save();
+          x.translate(180 - c[2] * k, 0);
+          x.fillStyle = c[1];
+          x.fill(new Path2D(c[0]));
+          x.restore();
+        });
+        x.setTransform(1, 0, 0, 1, 0, 0);
+      }
+      function peindrePhoto(x, L, H, k, img) {
+        var e = Math.max(L / img.naturalWidth, H / img.naturalHeight) * (1.08 + 0.22 * k);
+        var l = img.naturalWidth * e, h = img.naturalHeight * e;
+        x.setTransform(1, 0, 0, 1, 0, 0);
+        x.drawImage(img, (L - l) * (0.2 + 0.6 * k), (H - h) * 0.5, l, h);
+      }
+
+      function fabriquer() {
+        var moi = ++tour;
+        if (video.getAttribute("src")) return; // une vraie vidéo est là
+        var c = document.createElement("canvas");
+        c.width = 1280; c.height = 720;
+        var x = c.getContext("2d");
+        var type = ["video/webm;codecs=vp9", "video/webm;codecs=vp8", "video/webm", "video/mp4"].filter(function (t) {
+          return window.MediaRecorder && MediaRecorder.isTypeSupported(t);
+        })[0];
+        if (!c.captureStream || !type) { dire("Ce navigateur ne sait pas fabriquer la vidéo de test : choisissez une vidéo avec « Mes photos »."); return; }
+
+        var poster = video.getAttribute("poster");
+        var perso = poster && poster !== posterOrigine;
+        function lancer(img) {
+          if (moi !== tour) return;
+          var peindre = img ? function (k) { peindrePhoto(x, 1280, 720, k, img); } : function (k) { peindreDecor(x, 1280, 720, k); };
+          peindre(0);
+          // L'image plate reprend exactement la première image : la passation ne saute pas.
+          try { plate.src = c.toDataURL("image/jpeg", 0.92); plate.hidden = false; } catch (e) { plate.hidden = true; }
+          var flux, enr, bouts = [];
+          try { flux = c.captureStream(30); enr = new MediaRecorder(flux, { mimeType: type, videoBitsPerSecond: 8000000 }); }
+          catch (e) { dire("Vidéo de test impossible ici : choisissez une vidéo avec « Mes photos »."); return; }
+          enr.ondataavailable = function (e) { if (e.data && e.data.size) bouts.push(e.data); };
+          enr.onstop = function () {
+            flux.getTracks().forEach(function (t) { t.stop(); });
+            if (moi !== tour) return;
+            var url = URL.createObjectURL(new Blob(bouts, { type: type.split(";")[0] }));
+            urls.push(url);
+            dire("Mise en cache des images");
+            video.src = url;
+            video.load();
+          };
+          var DUREE = 3000, t0 = 0;
+          dire("Fabrication d'une vidéo de test de 3 secondes");
+          enr.start();
+          requestAnimationFrame(function image(t) {
+            if (moi !== tour) { try { enr.stop(); } catch (e) {} return; }
+            if (!t0) t0 = t;
+            var k = Math.min(1, (t - t0) / DUREE);
+            peindre(k);
+            if (k < 1) requestAnimationFrame(image); else setTimeout(function () { try { enr.stop(); } catch (e) {} }, 120);
+          });
+        }
+        if (perso) {
+          var img = new Image();
+          img.onload = function () { lancer(img); };
+          img.onerror = function () { lancer(null); };
+          img.src = poster;
+        } else lancer(null);
+      }
+
+      film.addEventListener("bq:video-scrub:cache", function (e) { dire("Mise en cache : " + e.detail.faites + " images sur " + e.detail.total); });
+      film.addEventListener("bq:video-scrub:pret", function (e) {
+        dire(e.detail.mode === "cache" ? e.detail.images + " images en cache, pilotées par le scroll" : "Calage direct de la vidéo (cache d'images indisponible ici)");
+      });
+      // « Mes photos » : une vidéo choisie remplace la vidéo de test ; une photo devient un travelling.
+      document.addEventListener("bq:photos", function () {
+        if (video.getAttribute("src") && !/^blob:/.test(video.getAttribute("src"))) return;
+        if (video.hasAttribute("data-demo-photo-perso") && video.getAttribute("src")) { plate.hidden = true; dire("Mise en cache des images"); return; }
+        video.removeAttribute("src");
+        if (!video.hasAttribute("data-demo-photo-perso")) { video.setAttribute("poster", posterOrigine); plate.src = plateOrigine; }
+        setTimeout(fabriquer, 0);
+      });
+      if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) { dire("Mouvement réduit : image fixe."); return; }
+      fabriquer();
+    });
+  </script>
+</body>
+</html>

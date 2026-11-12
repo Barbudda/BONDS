@@ -1,0 +1,85 @@
+{
+  "id": "motion/video-scrub",
+  "titre": "Vidéo pilotée par le scroll",
+  "categorie": "motion",
+  "resume": "Une vraie balise video avance et recule avec la progression : elle est lue une fois, ses images sont mises en cache, un canvas dessine celle qu'on demande. Image plate HD facultative avec passation sans saut.",
+  "tags": [
+    "vidéo",
+    "scroll",
+    "scrub",
+    "canvas",
+    "cache d'images",
+    "pilote",
+    "épinglé"
+  ],
+  "fichiers": [
+    "video-scrub.css",
+    "video-scrub.js"
+  ],
+  "dependances": [],
+  "api": "BQ.videoScrub",
+  "reglages": [
+    {
+      "nom": "--bq-video-scrub-hauteur",
+      "defaut": "300vh",
+      "effet": "hauteur de la section quand la pièce marche seule"
+    },
+    {
+      "nom": "data-bq-video-scrub-fps",
+      "defaut": "24",
+      "effet": "images mises en cache par seconde de vidéo"
+    },
+    {
+      "nom": "data-bq-video-scrub-largeur",
+      "defaut": "1600",
+      "effet": "largeur des images en cache (px)"
+    },
+    {
+      "nom": "data-bq-video-scrub-max",
+      "defaut": "360",
+      "effet": "plafond d'images en cache"
+    },
+    {
+      "nom": "data-bq-video-scrub-courbe=\"ease|lineaire\"",
+      "defaut": "ease",
+      "effet": "courbe entre progression et temps de la vidéo"
+    },
+    {
+      "nom": "data-bq-video-scrub-mode=\"direct\"",
+      "defaut": "cache",
+      "effet": "cale la vidéo elle-même, sans cache ni canvas"
+    },
+    {
+      "nom": "data-bq-video-scrub-passation=\"de a\"",
+      "defaut": "automatique",
+      "effet": "plage où l'image plate se fond dans l'image 0"
+    },
+    {
+      "nom": "data-bq-point",
+      "defaut": "50% 50%",
+      "effet": "point d'intérêt gardé au recadrage"
+    },
+    {
+      "nom": "--bq-video-scrub-voile",
+      "defaut": "0",
+      "effet": "opacité du voile sous le texte"
+    },
+    {
+      "nom": "--bq-video-scrub-debord",
+      "defaut": "-9% -3% -3%",
+      "effet": "débord de la caméra hors du cadre"
+    },
+    {
+      "nom": "data-bq-pilote=\"externe\"",
+      "defaut": "absent",
+      "effet": "remplit son parent et attend progres(p)"
+    }
+  ],
+  "reduced_motion": "Image fixe : le poster de la vidéo (ou l'image plate), aucun épinglage, aucune lecture.",
+  "poids": "3,0 ko CSS + 18,3 ko JS",
+  "compatibilite": "Navigateurs evergreen ; requestVideoFrameCallback si présent, sinon pas à pas ; repli sur le calage direct si le canvas est interdit de lecture (vidéo d'une autre origine sans CORS).",
+  "source": "mécanique tirée d'un prompt fourni par Hugo, réécrite pour la banque",
+  "licence": "usage libre dans les projets d'Hugo",
+  "statut": "non-testé",
+  "cree": "2026-11-12"
+}

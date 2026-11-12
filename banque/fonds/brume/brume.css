@@ -1,0 +1,96 @@
+/* Brume : un banc de brouillard en trois couches, sans WebGL ni fichier image.
+   - une nappe en dégradé radial, floue ;
+   - deux couches de bruit SVG (feTurbulence) utilisées comme masques : la couleur vient donc
+     du CSS (thème ou variable), pas du SVG ;
+   - le tout masqué en ellipse, avec une dérive lente.
+   Entrée : --bq-brume-k (0 = hors champ, 1 = en place). À défaut elle lit --bq-k d'une scène
+   épinglée, puis vaut 1 : sans JS le banc est simplement là. */
+.bq-brume {
+  position: absolute;
+  left: var(--bq-brume-x, -8vw);
+  top: var(--bq-brume-y, -6vh);
+  width: var(--bq-brume-largeur, 56vw);
+  height: var(--bq-brume-hauteur, 60vh);
+  z-index: var(--bq-brume-z, auto);
+  pointer-events: none;
+  --bq-brume-entree: var(--bq-brume-k, var(--bq-k, 1));
+  opacity: calc(var(--bq-brume-entree) * var(--bq-brume-opacite, 1));
+  transform: translate3d(
+    calc((var(--bq-brume-entree) - 1) * var(--bq-brume-glisse-x, 18vw) + var(--bq-sx, 0) * var(--bq-brume-pointeur-x, -10vw)),
+    calc((var(--bq-brume-entree) - 1) * var(--bq-brume-glisse-y, 0vh) + var(--bq-sy, 0) * var(--bq-brume-pointeur-y, -6px)),
+    0);
+  -webkit-mask-image: var(--bq-brume-masque, radial-gradient(ellipse 46% 46% at 46% 46%, #000 44%, rgb(0 0 0 / 0.7) 64%, transparent 100%));
+  mask-image: var(--bq-brume-masque, radial-gradient(ellipse 46% 46% at 46% 46%, #000 44%, rgb(0 0 0 / 0.7) 64%, transparent 100%));
+}
+/* Côté d'entrée : gauche par défaut. */
+.bq-brume[data-bq-brume-cote="droite"] { --bq-brume-glisse-x: -18vw; }
+.bq-brume[data-bq-brume-cote="haut"] { --bq-brume-glisse-x: 0vw; --bq-brume-glisse-y: 14vh; }
+.bq-brume[data-bq-brume-cote="bas"] { --bq-brume-glisse-x: 0vw; --bq-brume-glisse-y: -14vh; }
+
+/* Seule (script chargé, pas de pilote) : le banc glisse en place quand il arrive à l'écran. */
+.bq-brume--attente { --bq-brume-k: 0; }
+.bq-brume--seule {
+  transition:
+    opacity var(--bq-brume-duree, 1800ms) var(--ease-sortie, cubic-bezier(0.16, 1, 0.3, 1)),
+    transform var(--bq-brume-duree, 1800ms) var(--ease-sortie, cubic-bezier(0.16, 1, 0.3, 1));
+}
+
+.bq-brume__nappe,
+.bq-brume__voile {
+  position: absolute;
+  display: block;
+}
+
+/* Nappe : la masse du banc. */
+.bq-brume__nappe {
+  inset: 0;
+  background: radial-gradient(ellipse 60% 55% at 45% 50%, var(--bq-brume-couleur-2, var(--c-surface-2, #d9dcd8)) 0%, transparent 72%);
+  opacity: var(--bq-brume-nappe, 0.8);
+  filter: blur(10px);
+}
+
+/* Voiles : la couleur est un aplat, le bruit sert de masque. */
+.bq-brume__voile {
+  inset: -20%;
+  background: var(--bq-brume-couleur, var(--c-fond, #eef0ec));
+  -webkit-mask-size: 100% 100%;
+  mask-size: 100% 100%;
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  will-change: transform;
+}
+.bq-brume__voile--1 {
+  background: var(--bq-brume-couleur-2, var(--c-surface-2, #d9dcd8));
+  opacity: 0.55;
+  filter: blur(14px);
+  -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='900' height='700' viewBox='0 0 900 700' preserveAspectRatio='none'%3E%3Cfilter id='b' x='0' y='0' width='100%25' height='100%25' color-interpolation-filters='sRGB'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.006 0.014' numOctaves='3' seed='7'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 1.4 0 0 0 -0.7'/%3E%3C/filter%3E%3Crect width='900' height='700' filter='url(%23b)'/%3E%3C/svg%3E");
+  mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='900' height='700' viewBox='0 0 900 700' preserveAspectRatio='none'%3E%3Cfilter id='b' x='0' y='0' width='100%25' height='100%25' color-interpolation-filters='sRGB'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.006 0.014' numOctaves='3' seed='7'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 1.4 0 0 0 -0.7'/%3E%3C/filter%3E%3Crect width='900' height='700' filter='url(%23b)'/%3E%3C/svg%3E");
+  animation: bq-brume-derive-1 var(--bq-brume-derive-1, 26s) var(--bq-brume-courbe, cubic-bezier(0.37, 0, 0.63, 1)) infinite alternate;
+}
+.bq-brume__voile--2 {
+  opacity: 0.9;
+  filter: blur(8px);
+  -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='900' height='700' viewBox='0 0 900 700' preserveAspectRatio='none'%3E%3Cfilter id='b' x='0' y='0' width='100%25' height='100%25' color-interpolation-filters='sRGB'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.004 0.009' numOctaves='4' seed='19'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 1.6 0 0 0 -0.55'/%3E%3C/filter%3E%3Crect width='900' height='700' filter='url(%23b)'/%3E%3C/svg%3E");
+  mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='900' height='700' viewBox='0 0 900 700' preserveAspectRatio='none'%3E%3Cfilter id='b' x='0' y='0' width='100%25' height='100%25' color-interpolation-filters='sRGB'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.004 0.009' numOctaves='4' seed='19'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 1.6 0 0 0 -0.55'/%3E%3C/filter%3E%3Crect width='900' height='700' filter='url(%23b)'/%3E%3C/svg%3E");
+  animation: bq-brume-derive-2 var(--bq-brume-derive-2, 19s) var(--bq-brume-courbe, cubic-bezier(0.37, 0, 0.63, 1)) infinite alternate;
+}
+@keyframes bq-brume-derive-1 { to { transform: translate3d(6%, 3%, 0) scale(1.08); } }
+@keyframes bq-brume-derive-2 { to { transform: translate3d(-7%, -2%, 0) scale(1.12); } }
+
+/* Hors écran ou onglet caché : la dérive s'arrête (classe posée par le script). */
+.bq-brume--repos .bq-brume__voile { animation-play-state: paused; }
+
+/* Variante : nappe pleine largeur au pied d'une section. */
+.bq-brume--bandeau {
+  --bq-brume-x: -10vw;
+  --bq-brume-y: auto;
+  --bq-brume-largeur: 120vw;
+  --bq-brume-hauteur: 46vh;
+  --bq-brume-masque: linear-gradient(to top, #000 30%, transparent 100%);
+  bottom: -8vh;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bq-brume { --bq-brume-k: 1 !important; transition: none; transform: none; }
+  .bq-brume__voile { animation: none; }
+}

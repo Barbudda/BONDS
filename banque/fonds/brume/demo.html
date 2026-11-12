@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Brume</title>
+  <link rel="stylesheet" href="../../socle/demo.css">
+  <link rel="stylesheet" href="./brume.css">
+  <script src="./brume.js" defer></script>
+  <script src="../../socle/demo.js" defer></script>
+  <style>
+    .scene { position: relative; isolation: isolate; overflow: hidden; min-height: 96vh; display: grid; align-content: end; gap: var(--e-4); padding: var(--e-8) var(--gouttiere) var(--e-7); }
+    .scene > img { position: absolute; inset: 0; z-index: -2; width: 100%; height: 100%; object-fit: cover; }
+    .scene__texte { position: relative; z-index: 2; display: grid; gap: var(--e-3); }
+    .scene h1, .scene h2 { font: 400 var(--t-hero) / var(--lh-serre) var(--f-titre); letter-spacing: var(--ls-titre); margin: 0; max-width: 12ch; }
+    .scene h2 { font-size: var(--t-3xl); }
+    .scene p { margin: 0; max-width: 46ch; font-size: var(--t-l); }
+    .port { color: #f4efe6; }
+    .port::after { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(to top, rgb(18 24 26 / 0.72), rgb(18 24 26 / 0.12) 60%); }
+    .port .bq-brume { --bq-brume-z: 1; --bq-brume-y: 8vh; --bq-brume-couleur: #eef1ee; --bq-brume-couleur-2: #cfd6d3; }
+    .nuit { background: #141b1e; color: #e7e2d8; }
+    .nuit .demo-note { color: #9aa8aa; }
+    .clair { background: var(--c-fond); min-height: 80vh; }
+    .clair .bq-brume { --bq-brume-couleur: var(--c-surface-2); --bq-brume-couleur-2: var(--c-trait); }
+    .curseur { position: relative; z-index: 2; display: grid; gap: var(--e-2); width: min(360px, 100%); font: 400 var(--t-xs) / 1.3 var(--f-mono); }
+    .curseur input { width: 100%; accent-color: #d8a06a; }
+  </style>
+</head>
+<body>
+  <section class="scene port">
+    <img data-demo-photo="paysage" src="../../socle/photos/paysage.svg" width="1800" height="1200" alt="La baie au petit matin, vue depuis la digue" decoding="async">
+    <div data-bq-brume></div>
+    <div class="scene__texte">
+      <h1>Sorties en mer au lever du jour</h1>
+      <p>Départ du ponton à six heures, retour avant la renverse. Le banc de brume glisse depuis la gauche quand la section arrive à l'écran, puis dérive lentement.</p>
+      <p class="demo-note" style="color: inherit; opacity: .8">div data-bq-brume : couleurs prises dans --bq-brume-couleur et --bq-brume-couleur-2</p>
+    </div>
+  </section>
+
+  <section class="scene nuit">
+    <div data-bq-brume data-bq-brume-cote="droite" data-bq-brume-couleur="#3d4b50" data-bq-brume-couleur-2="#28343a" style="--bq-brume-x: 40vw; --bq-brume-y: 6vh; --bq-brume-largeur: 70vw; --bq-brume-hauteur: 70vh"></div>
+    <div class="scene__texte">
+      <p class="demo-note">data-bq-brume-cote="droite" data-bq-brume-couleur="#3d4b50" data-bq-brume-couleur-2="#28343a"</p>
+      <h2>Version sombre, entrée par la droite</h2>
+      <p>Sur fond presque noir, deux gris bleutés suffisent. Position et taille du banc se règlent par variables.</p>
+    </div>
+  </section>
+
+  <section class="scene clair">
+    <div class="bq-brume bq-brume--bandeau" id="pilotee" data-bq-brume data-bq-brume-cote="bas" data-bq-pilote="externe"></div>
+    <div class="scene__texte">
+      <p class="demo-note">bq-brume--bandeau + data-bq-pilote="externe" : le curseur appelle progres(k)</p>
+      <h2>Nappe au pied d'une section, aux couleurs du thème</h2>
+      <div class="curseur">
+        <label for="k">progres(k)</label>
+        <input id="k" type="range" min="0" max="1" step="0.001" value="0.6">
+      </div>
+    </div>
+  </section>
+
+  <script>
+    window.addEventListener("DOMContentLoaded", function () {
+      var el = document.getElementById("pilotee"), k = document.getElementById("k");
+      function appliquer() { if (el.bqPilote) el.bqPilote.progres(+k.value); }
+      k.addEventListener("input", appliquer);
+      appliquer();
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mots nets</title>
+  <link rel="stylesheet" href="../../socle/demo.css">
+  <link rel="stylesheet" href="./mots-nets.css">
+  <script src="./mots-nets.js" defer></script>
+  <script src="../../socle/demo.js" defer></script>
+  <style>
+    .bloc { min-height: 90vh; display: grid; align-content: center; gap: var(--e-5); }
+    .phrase { font: 400 var(--t-3xl) / var(--lh-serre) var(--f-titre); letter-spacing: var(--ls-titre); margin: 0; max-width: 18ch; }
+    .phrase em { font-style: italic; color: var(--c-accent); }
+    .texte { font: 400 var(--t-xl) / 1.4 var(--f-texte); margin: 0; max-width: 34ch; }
+    .sombre { background: #1f2a2b; color: #efe9dd; max-width: none; }
+    .sombre > * { max-width: var(--largeur-max); margin-inline: auto; width: 100%; }
+    .sombre .demo-note { color: #a9b3b0; }
+    .curseur { display: grid; gap: var(--e-2); max-width: 420px; font: 400 var(--t-xs) / 1.3 var(--f-mono); }
+    .curseur input { width: 100%; accent-color: var(--c-accent); }
+  </style>
+</head>
+<body>
+  <div class="demo-espace">Descendez</div>
+
+  <section class="demo-section bloc">
+    <p class="demo-note">data-bq-mots-nets="net" : chaque mot monte en sortant du flou, au fil de la traversée de l'écran</p>
+    <h2 class="phrase" data-bq-mots-nets="net">Le thé se choisit comme un vin, <em>par le jardin</em> et par la saison.</h2>
+  </section>
+
+  <section class="demo-section bloc sombre">
+    <p class="demo-note">data-bq-mots-nets="ecrit" : le paragraphe s'écrit mot par mot, de pâle à net</p>
+    <p class="texte" data-bq-mots-nets="ecrit">Nous goûtons chaque récolte avant de l'acheter. Les feuilles arrivent entières, en petits lots, et nous notons pour chacune la température de l'eau, le temps d'infusion et le nombre de passages qu'elle supporte.</p>
+  </section>
+
+  <section class="demo-section bloc">
+    <p class="demo-note">data-bq-mots-nets-sortie : les mots repartent vers le haut quand le texte quitte l'écran</p>
+    <h2 class="phrase" data-bq-mots-nets="net" data-bq-mots-nets-sortie>Dégustation au comptoir, tous les jours.</h2>
+  </section>
+
+  <section class="demo-section bloc">
+    <p class="demo-note">data-bq-pilote="externe" : rien ne bouge tant qu'on n'appelle pas progres(p, sortie)</p>
+    <h2 class="phrase" id="pilotee" data-bq-mots-nets="net" data-bq-pilote="externe">Ateliers gong fu cha le samedi matin.</h2>
+    <div class="curseur">
+      <label for="p">progres(p)</label>
+      <input id="p" type="range" min="0" max="1" step="0.001" value="0.35">
+      <label for="s">sortie</label>
+      <input id="s" type="range" min="0" max="1" step="0.001" value="0">
+    </div>
+  </section>
+  <div class="demo-espace"></div>
+
+  <script>
+    window.addEventListener("DOMContentLoaded", function () {
+      var el = document.getElementById("pilotee"), p = document.getElementById("p"), s = document.getElementById("s");
+      function appliquer() { if (el.bqPilote) el.bqPilote.progres(+p.value, +s.value); }
+      p.addEventListener("input", appliquer);
+      s.addEventListener("input", appliquer);
+      appliquer();
+    });
+  </script>
+</body>
+</html>

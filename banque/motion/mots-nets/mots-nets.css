@@ -1,0 +1,31 @@
+/* Mots nets. Sans JS, ou en mouvement réduit, le texte n'est pas découpé : il s'affiche tel quel.
+   Le script écrit transform, opacity et filter sur chaque mot ; ce fichier ne pose que la
+   structure et le halo de lisibilité. */
+
+/* Texte d'origine, gardé pour les lecteurs d'écran seulement. */
+.bq-mots-nets__lu {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+
+.bq-mots-nets__mot {
+  display: inline-block;
+  will-change: transform, opacity, filter;
+  /* Halo facultatif pour lire sur une photo : --bq-mots-nets-halo: 0 0 24px rgb(255 255 255 / .8) */
+  text-shadow: var(--bq-mots-nets-halo, none);
+}
+
+/* Avant la première image du script, rien ne doit clignoter. */
+.bq-mots-nets--net .bq-mots-nets__mot { opacity: 0; }
+.bq-mots-nets--ecrit .bq-mots-nets__mot { opacity: var(--bq-mots-nets-pale, 0.15); }
+
+@media (prefers-reduced-motion: reduce) {
+  .bq-mots-nets__mot { opacity: 1 !important; transform: none !important; filter: none !important; }
+}

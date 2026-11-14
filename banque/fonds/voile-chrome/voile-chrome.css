@@ -1,0 +1,27 @@
+/* Voile chrome : le conteneur se glisse sous le contenu de son parent, qui doit porter
+   position: relative et isolation: isolate. Le dégradé ci-dessous est le repli statique : il reste
+   seul sans JS, ou si ni WebGL ni canvas ne répondent. Dès que le canvas est prêt, le conteneur
+   devient transparent : avec data-bq-voile-fond="transparent", la page se voit derrière. */
+[data-bq-voile-chrome] {
+  position: absolute;
+  inset: 0;
+  z-index: var(--bq-voile-z, -1);
+  overflow: hidden;
+  pointer-events: none;
+}
+[data-bq-voile-chrome]:not(.bq-voile-chrome--pret) {
+  --bq-voile-t: var(--bq-voile-teinte, #e6e8ec);
+  --bq-voile-s: color-mix(in oklab, var(--bq-voile-t) 38%, #15171b);
+  background:
+    linear-gradient(156deg, transparent 24%, var(--bq-voile-s) 26%, var(--bq-voile-t) 33%, #fff 37%, var(--bq-voile-s) 44%, var(--bq-voile-t) 52%, var(--bq-voile-s) 59%, #fff 64%, var(--bq-voile-t) 69%, var(--bq-voile-s) 74%, transparent 76%),
+    var(--bq-voile-fond, var(--c-fond, #dfe1e6));
+}
+
+.bq-voile-chrome__toile {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+}

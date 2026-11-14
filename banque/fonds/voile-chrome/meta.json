@@ -1,0 +1,134 @@
+{
+  "id": "fonds/voile-chrome",
+  "titre": "Voile chrome",
+  "categorie": "fonds",
+  "resume": "Un voile de métal poli qui se plie et se déplie comme une soie lourde, reflets de studio qui glissent le long des plis. Shader WebGL réglable : teinte, fond, position, taille, plis, vitesse, contraste.",
+  "tags": [
+    "chrome",
+    "métal",
+    "voile",
+    "drapé",
+    "plis",
+    "reflets",
+    "webgl",
+    "shader",
+    "abstrait",
+    "réglable"
+  ],
+  "fichiers": [
+    "voile-chrome.css",
+    "voile-chrome.js"
+  ],
+  "dependances": [],
+  "api": "BQ.voileChrome",
+  "reglages": [
+    {
+      "nom": "data-bq-voile-teinte ou --bq-voile-teinte",
+      "defaut": "#e6e8ec (argent)",
+      "effet": "teinte du métal : n'importe quelle couleur CSS"
+    },
+    {
+      "nom": "data-bq-voile-fond ou --bq-voile-fond",
+      "defaut": "--c-fond",
+      "effet": "couleur de fond ; transparent pose le voile sur la page"
+    },
+    {
+      "nom": "data-bq-voile-ambiance ou --bq-voile-ambiance",
+      "defaut": "le fond",
+      "effet": "couleur que le métal reflète autour des lumières (utile sur fond transparent)"
+    },
+    {
+      "nom": "data-bq-voile-x / -y",
+      "defaut": "0 / 0",
+      "effet": "position du voile, en fraction du cadre (0,5 : bord droit ou bas)"
+    },
+    {
+      "nom": "data-bq-voile-echelle",
+      "defaut": "1",
+      "effet": "taille du voile ; au-delà de 3 il couvre tout le cadre"
+    },
+    {
+      "nom": "data-bq-voile-rotation",
+      "defaut": "-24",
+      "effet": "inclinaison du voile, en degrés"
+    },
+    {
+      "nom": "data-bq-voile-largeur",
+      "defaut": "1",
+      "effet": "largeur de la bande, sans changer la taille des plis en long"
+    },
+    {
+      "nom": "data-bq-voile-plis",
+      "defaut": "4",
+      "effet": "nombre de plis en travers, de 1 à 16"
+    },
+    {
+      "nom": "data-bq-voile-amplitude",
+      "defaut": "1",
+      "effet": "profondeur des plis ; 0 : tôle plane"
+    },
+    {
+      "nom": "data-bq-voile-contraste",
+      "defaut": "1",
+      "effet": "contraste des reflets (0,5 satiné, 1,6 chrome dur)"
+    },
+    {
+      "nom": "data-bq-voile-irisation",
+      "defaut": "0",
+      "effet": "voile holographique sur les reflets, de 0 à 1"
+    },
+    {
+      "nom": "data-bq-voile-ombre",
+      "defaut": "0.22",
+      "effet": "ombre portée sous le voile"
+    },
+    {
+      "nom": "data-bq-voile-vitesse",
+      "defaut": "1",
+      "effet": "vitesse du mouvement ; 0 fige"
+    },
+    {
+      "nom": "data-bq-voile-suivi",
+      "defaut": "0",
+      "effet": "de 0 à 1 : les reflets glissent avec le pointeur"
+    },
+    {
+      "nom": "data-bq-voile-instant",
+      "defaut": "14",
+      "effet": "instant affiché au départ et en mouvement réduit"
+    },
+    {
+      "nom": "data-bq-voile-course",
+      "defaut": "6",
+      "effet": "secondes de mouvement parcourues quand progres va de 0 à 1"
+    },
+    {
+      "nom": "data-bq-voile-qualite / -dpr",
+      "defaut": "1 / 1.5",
+      "effet": "échelle de rendu (0,5 : deux fois moins de pixels par côté) et densité d'écran maximale"
+    },
+    {
+      "nom": "data-bq-voile-rendu",
+      "defaut": "auto",
+      "effet": "2d force le canvas 2D, css le dégradé seul"
+    },
+    {
+      "nom": "data-bq-pilote=\"externe\"",
+      "defaut": "absent",
+      "effet": "coupe la boucle : seul progres(p) fait avancer le voile"
+    },
+    {
+      "nom": "--bq-voile-z",
+      "defaut": "-1",
+      "effet": "empilement"
+    }
+  ],
+  "reduced_motion": "Une seule image fixe (l'instant data-bq-voile-instant), aucune boucle, pas de suivi du pointeur.",
+  "poids": "1,1 ko CSS + 18,7 ko JS",
+  "compatibilite": "Navigateurs evergreen. WebGL 1 ; sans WebGL, canvas 2D simplifié ; sans canvas ni JS, dégradé CSS (color-mix).",
+  "media_proche": "media/abstraits-animes/chrome-plis-anime.mp4",
+  "source": "original",
+  "licence": "usage libre dans les projets d'Hugo",
+  "statut": "non-testé",
+  "cree": "2026-11-14"
+}

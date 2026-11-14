@@ -1,0 +1,129 @@
+{
+  "id": "fonds/metal-liquide",
+  "titre": "Métal liquide",
+  "categorie": "fonds",
+  "resume": "Une goutte de métal liquide qui se déforme lentement, en raymarching d'un champ de distance (noyau et lobes fondus), reflets de studio. Réglable : couleur, taille, position, lobes, viscosité, vitesse, suivi du pointeur.",
+  "tags": [
+    "métal liquide",
+    "goutte",
+    "chrome",
+    "mercure",
+    "raymarching",
+    "sdf",
+    "webgl",
+    "shader",
+    "abstrait",
+    "réglable"
+  ],
+  "fichiers": [
+    "metal-liquide.css",
+    "metal-liquide.js"
+  ],
+  "dependances": [],
+  "api": "BQ.metalLiquide",
+  "reglages": [
+    {
+      "nom": "data-bq-metal-couleur ou --bq-metal-couleur",
+      "defaut": "#e6e8ec (argent)",
+      "effet": "couleur du métal : n'importe quelle couleur CSS"
+    },
+    {
+      "nom": "data-bq-metal-fond ou --bq-metal-fond",
+      "defaut": "--c-fond",
+      "effet": "couleur de fond ; transparent pose la goutte sur la page"
+    },
+    {
+      "nom": "data-bq-metal-ambiance ou --bq-metal-ambiance",
+      "defaut": "le fond",
+      "effet": "couleur que le métal reflète autour des lumières (utile sur fond transparent)"
+    },
+    {
+      "nom": "data-bq-metal-x / -y",
+      "defaut": "0 / -0.04",
+      "effet": "position de la goutte, en fraction du cadre (0,5 : bord droit ou bas)"
+    },
+    {
+      "nom": "data-bq-metal-taille",
+      "defaut": "1",
+      "effet": "taille de la goutte"
+    },
+    {
+      "nom": "data-bq-metal-lobes",
+      "defaut": "4",
+      "effet": "nombre de lobes en orbite, de 0 (sphère) à 6"
+    },
+    {
+      "nom": "data-bq-metal-viscosite",
+      "defaut": "0.55",
+      "effet": "fusion entre les lobes : bas, des billes qui se touchent ; haut, une seule masse molle"
+    },
+    {
+      "nom": "data-bq-metal-ondes",
+      "defaut": "1",
+      "effet": "houle fine à la surface ; 0 : surface lisse"
+    },
+    {
+      "nom": "data-bq-metal-contraste",
+      "defaut": "1",
+      "effet": "contraste des reflets"
+    },
+    {
+      "nom": "data-bq-metal-irisation",
+      "defaut": "0",
+      "effet": "voile holographique sur les reflets, de 0 à 1"
+    },
+    {
+      "nom": "data-bq-metal-ombre",
+      "defaut": "0.3",
+      "effet": "ombre au sol"
+    },
+    {
+      "nom": "data-bq-metal-vitesse",
+      "defaut": "1",
+      "effet": "vitesse de la déformation ; 0 fige"
+    },
+    {
+      "nom": "data-bq-metal-suivi",
+      "defaut": "0",
+      "effet": "de 0 à 1 : un lobe s'étire doucement vers le pointeur"
+    },
+    {
+      "nom": "data-bq-metal-instant",
+      "defaut": "5",
+      "effet": "instant affiché au départ et en mouvement réduit"
+    },
+    {
+      "nom": "data-bq-metal-course",
+      "defaut": "6",
+      "effet": "secondes de mouvement parcourues quand progres va de 0 à 1"
+    },
+    {
+      "nom": "data-bq-metal-qualite / -dpr",
+      "defaut": "1 / 1.5",
+      "effet": "échelle de rendu et densité d'écran maximale"
+    },
+    {
+      "nom": "data-bq-metal-rendu",
+      "defaut": "auto",
+      "effet": "2d force le canvas 2D, css le dégradé seul"
+    },
+    {
+      "nom": "data-bq-pilote=\"externe\"",
+      "defaut": "absent",
+      "effet": "coupe la boucle : seul progres(p) fait avancer la goutte"
+    },
+    {
+      "nom": "--bq-metal-z",
+      "defaut": "-1",
+      "effet": "empilement"
+    }
+  ],
+  "reduced_motion": "Une seule image fixe (l'instant data-bq-metal-instant), aucune boucle, pas de suivi du pointeur.",
+  "poids": "1,1 ko CSS + 18,5 ko JS",
+  "compatibilite": "Navigateurs evergreen. WebGL 1 ; sans WebGL, canvas 2D simplifié ; sans canvas ni JS, dégradé CSS (color-mix).",
+  "media_proche": "media/boucles-reves/metal-liquide.mp4",
+  "source": "original",
+  "licence": "usage libre dans les projets d'Hugo",
+  "statut": "non-testé",
+  "cree": "2026-11-14"
+}

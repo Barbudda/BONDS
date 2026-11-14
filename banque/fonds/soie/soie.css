@@ -1,0 +1,36 @@
+/* Soie : le conteneur se glisse sous le contenu de son parent, qui doit porter
+   position: relative et isolation: isolate. Le dégradé ci-dessous est le repli statique : il reste
+   seul sans JS, ou si ni WebGL ni canvas ne répondent ; sinon le canvas opaque le recouvre. */
+[data-bq-soie] {
+  --bq-soie-f: var(--bq-soie-fond, var(--c-fond, #f3efe6));
+  --bq-soie-1: var(--bq-soie-couleur-1, var(--c-accent-doux, #efd9cc));
+  --bq-soie-2: var(--bq-soie-couleur-2, var(--c-accent, #b5532c));
+  --bq-soie-3: var(--bq-soie-irise, color-mix(in oklab, var(--c-focus, #1f5f8b) 55%, var(--c-fond, #f3efe6)));
+  position: absolute;
+  inset: 0;
+  z-index: var(--bq-soie-z, -1);
+  overflow: hidden;
+  pointer-events: none;
+  background:
+    linear-gradient(172deg, transparent 20%, var(--bq-soie-1) 27%, var(--bq-soie-2) 33%, var(--bq-soie-3) 36%, var(--bq-soie-1) 41%, transparent 47%),
+    linear-gradient(164deg, transparent 52%, var(--bq-soie-1) 58%, var(--bq-soie-3) 62%, var(--bq-soie-2) 66%, var(--bq-soie-1) 71%, transparent 77%),
+    var(--bq-soie-f);
+}
+
+.bq-soie__toile {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+}
+
+/* Voile dans la couleur du fond, pour calmer les rubans sous un texte. 0 : pas de voile. */
+[data-bq-soie]::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: var(--bq-soie-f);
+  opacity: var(--bq-soie-voile, 0);
+}

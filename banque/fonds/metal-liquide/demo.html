@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Métal liquide</title>
+  <link rel="stylesheet" href="../../socle/demo.css">
+  <link rel="stylesheet" href="../../motion/scene-epinglee/scene-epinglee.css">
+  <link rel="stylesheet" href="./metal-liquide.css">
+  <script src="../../socle/demo.js" defer></script>
+  <script src="./metal-liquide.js" defer></script>
+  <script src="../../motion/scene-epinglee/scene-epinglee.js" defer></script>
+  <style>
+    .scene { position: relative; isolation: isolate; overflow: hidden; min-height: 100vh; min-height: 100svh; display: grid; align-content: end; gap: var(--e-4); padding: var(--e-8) var(--gouttiere) var(--e-7); }
+    .scene h1, .scene h2 { font: 400 var(--t-2xl) / var(--lh-serre) var(--f-titre); letter-spacing: var(--ls-titre); margin: 0; max-width: 16ch; text-wrap: balance; }
+    .scene h2 { font-size: var(--t-xl); max-width: 20ch; }
+    .scene p { margin: 0; max-width: 44ch; font-size: var(--t-m); }
+    .scene small { color: var(--c-texte-doux); font-size: var(--t-s); max-width: 54ch; }
+    /* Le texte tient sur une plaque opaque : le fond passe derrière sans gêner la lecture. */
+    .scene__plaque { display: grid; gap: var(--e-3); justify-self: start; max-width: min(100%, 430px); padding: var(--e-4); border-radius: var(--r-l); background: var(--c-fond); border: 1px solid var(--c-trait); }
+    .defile { display: grid; align-content: end; padding: var(--e-8) var(--gouttiere) var(--e-7); }
+    .reglages { position: fixed; right: 16px; bottom: 16px; z-index: 40; width: min(310px, calc(100vw - 32px)); max-height: 78vh; overflow: auto; display: grid; gap: var(--e-2); padding: var(--e-4); background: var(--c-fond); color: var(--c-texte); border: 1px solid var(--c-trait); border-radius: var(--r-m); box-shadow: var(--ombre-m); font: 400 var(--t-xs) / 1.3 var(--f-mono); }
+    .reglages h2 { font: inherit; font-weight: 500; margin: 0; }
+    .reglages label { display: grid; grid-template-columns: 1fr auto; gap: 2px 8px; }
+    .reglages input[type="range"], .reglages input[type="color"] { grid-column: 1 / -1; width: 100%; font: inherit; accent-color: var(--c-accent); }
+    .reglages input[type="color"] { height: 28px; padding: 0; border: 1px solid var(--c-trait); border-radius: var(--r-s); background: none; }
+    .reglages .coche { display: flex; gap: 8px; align-items: center; }
+    .reglages__recettes { display: flex; flex-wrap: wrap; gap: 6px; }
+    .reglages pre { margin: 0; padding: var(--e-3); background: var(--c-surface); border-radius: var(--r-s); white-space: pre-wrap; word-break: break-word; }
+    .reglages button { font: inherit; padding: 6px 10px; background: var(--c-surface); color: var(--c-texte); border: 1px solid var(--c-trait); border-radius: var(--r-s); cursor: pointer; }
+    .reglages button.copier { background: var(--c-texte); color: var(--c-fond); border-color: var(--c-texte); }
+    .reglages button:focus-visible, .reglages input:focus-visible { outline: 2px solid var(--c-focus); outline-offset: 2px; }
+    @media (max-width: 800px) { .reglages { position: static; width: auto; max-height: none; margin: var(--e-4); } }
+  </style>
+</head>
+<body>
+  <section class="scene">
+    <div data-bq-metal-liquide data-demo-cible></div>
+    <div class="scene__plaque">
+      <h1>Étain coulé à la main, de la louche au moule</h1>
+      <p>Une fonderie d'art de table : l'étain fond à 232 degrés, se verse en un geste dans un moule de bronze, puis se tourne et se brunit à l'agate.</p>
+      <small>La goutte est calculée, pas filmée : réglez couleur, taille, position, lobes et viscosité dans le panneau, puis copiez le balisage. Le suivi du pointeur l'étire vers la souris.</small>
+    </div>
+  </section>
+
+  <aside class="reglages" aria-label="Réglages" data-racine="data-bq-metal-liquide" data-pref="data-bq-metal-">
+    <h2>Réglages, en direct</h2>
+    <div class="reglages__recettes" role="group" aria-label="Recettes de couleurs">
+      <button type="button" data-recette='{"couleur":"#e6e8ec","fond":"#c9cdd2","irisation":"0"}'>Argent</button>
+      <button type="button" data-recette='{"couleur":"#f3c56e","fond":"#e9dfcc","irisation":"0"}'>Or</button>
+      <button type="button" data-recette='{"couleur":"#e89c7d","fond":"#e6d8cf","irisation":"0"}'>Cuivre</button>
+      <button type="button" data-recette='{"couleur":"#a9b7dc","fond":"#0b0d12","irisation":"0"}'>Nuit</button>
+      <button type="button" data-recette='{"couleur":"#f4ebe6","fond":"#efe9e2","irisation":"0.7"}'>Nacre</button>
+    </div>
+    <label><span>Couleur du métal</span><output></output><input type="color" value="#e6e8ec" data-regle="couleur"></label>
+    <label><span>Fond</span><output></output><input type="color" value="#c9cdd2" data-regle="fond"></label>
+    <label class="coche"><input type="checkbox" data-transparent> <span>Fond transparent (posé sur la page)</span></label>
+    <label><span>Position x</span><output></output><input type="range" min="-0.6" max="0.6" step="0.01" value="0" data-regle="x"></label>
+    <label><span>Position y</span><output></output><input type="range" min="-0.6" max="0.6" step="0.01" value="-0.04" data-regle="y"></label>
+    <label><span>Taille</span><output></output><input type="range" min="0.3" max="3" step="0.05" value="1" data-regle="taille"></label>
+    <label><span>Nombre de lobes</span><output></output><input type="range" min="0" max="6" step="1" value="4" data-regle="lobes"></label>
+    <label><span>Viscosité</span><output></output><input type="range" min="0.1" max="1.2" step="0.05" value="0.55" data-regle="viscosite"></label>
+    <label><span>Houle de surface</span><output></output><input type="range" min="0" max="3" step="0.05" value="1" data-regle="ondes"></label>
+    <label><span>Vitesse</span><output></output><input type="range" min="0" max="4" step="0.05" value="1" data-regle="vitesse"></label>
+    <label><span>Contraste des reflets</span><output></output><input type="range" min="0.3" max="2" step="0.05" value="1" data-regle="contraste"></label>
+    <label><span>Irisation</span><output></output><input type="range" min="0" max="1" step="0.05" value="0" data-regle="irisation"></label>
+    <label><span>Ombre au sol</span><output></output><input type="range" min="0" max="0.8" step="0.02" value="0.3" data-regle="ombre"></label>
+    <label><span>Suivi du pointeur</span><output></output><input type="range" min="0" max="1" step="0.05" value="0" data-regle="suivi"></label>
+    <pre><code></code></pre>
+    <button type="button" class="copier">Copier le balisage</button>
+  </aside>
+
+  <section class="bq-scene" data-bq-scene data-bq-scene-hauteur="320">
+    <div class="bq-scene__cadre defile">
+      <div data-bq-metal-liquide data-bq-scene="0 1" data-bq-scene-piece data-bq-scene-garde data-bq-metal-course="12" data-demo-miroir></div>
+      <div class="scene__plaque">
+        <h2>La même goutte, menée par le scroll</h2>
+        <p>Dans une scène épinglée, la pièce ne tourne plus seule : la progression de la scène choisit l'instant affiché. Remontez la page, la goutte reprend sa forme.</p>
+        <small>data-bq-scene-piece sur la pièce, data-bq-metal-course="12" pour douze secondes de mouvement sur la hauteur de la scène.</small>
+      </div>
+    </div>
+  </section>
+
+  <script>
+  (function () {
+    var cible = document.querySelector("[data-demo-cible]");
+    var miroir = document.querySelector("[data-demo-miroir]");
+    var panneau = document.querySelector(".reglages");
+    var PREF = panneau.getAttribute("data-pref"), racine = panneau.getAttribute("data-racine");
+    var champs = Array.prototype.slice.call(panneau.querySelectorAll("[data-regle]"));
+    var transparent = panneau.querySelector("[data-transparent]");
+    var code = panneau.querySelector("code");
+    // Seuls les réglages qui s'écartent du défaut sont écrits : le balisage copié reste court.
+    function appliquer() {
+      var attrs = [];
+      champs.forEach(function (c) {
+        var cle = c.getAttribute("data-regle"), nom = PREF + cle, v = null;
+        var sortie = c.parentNode.querySelector("output");
+        if (sortie) sortie.textContent = c.value;
+        if (c.type === "range") { if (c.value !== c.defaultValue) v = c.value; }
+        else if (c.hasAttribute("data-touche")) v = c.value;
+        if (cle === "fond" && transparent.checked) v = "transparent";
+        [cible, miroir].forEach(function (el) {
+          if (el === miroir && (cle === "vitesse" || cle === "suivi")) return;
+          if (v === null) el.removeAttribute(nom);
+          else if (el.getAttribute(nom) !== v) el.setAttribute(nom, v);
+        });
+        if (v !== null) attrs.push(nom + '="' + v + '"');
+      });
+      code.textContent = "<div " + racine + (attrs.length ? "\n  " + attrs.join("\n  ") : "") + "></div>";
+    }
+    panneau.addEventListener("input", function (e) {
+      if (e.target.type === "color") e.target.setAttribute("data-touche", "");
+      appliquer();
+    });
+    panneau.addEventListener("click", function (e) {
+      var b = e.target.closest("button");
+      if (!b) return;
+      if (b.hasAttribute("data-recette")) {
+        var r = JSON.parse(b.getAttribute("data-recette"));
+        champs.forEach(function (c) {
+          var cle = c.getAttribute("data-regle");
+          if (!(cle in r)) return;
+          c.value = r[cle];
+          if (c.type === "color") c.setAttribute("data-touche", "");
+        });
+        transparent.checked = false;
+        appliquer();
+      } else if (b.classList.contains("copier")) {
+        var plage = document.createRange();
+        plage.selectNodeContents(code);
+        var sel = window.getSelection();
+        sel.removeAllRanges();
+        sel.addRange(plage);
+        try { document.execCommand("copy"); b.textContent = "Copié"; } catch (err) {}
+      }
+    });
+    appliquer();
+    // Changement de thème dans la barre : toucher un attribut suffit, la pièce relit ses couleurs.
+    document.addEventListener("change", function (e) {
+      if (e.target.closest && e.target.closest(".demo-barre")) {
+        setTimeout(function () {
+          document.querySelectorAll("[" + racine + "]").forEach(function (el) { el.setAttribute("data-demo-theme", Date.now()); });
+        }, 600);
+      }
+    });
+  })();
+  </script>
+</body>
+</html>

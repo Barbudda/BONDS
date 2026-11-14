@@ -1,0 +1,27 @@
+/* Métal liquide : le conteneur se glisse sous le contenu de son parent, qui doit porter
+   position: relative et isolation: isolate. Le dégradé ci-dessous est le repli statique : il reste
+   seul sans JS, ou si ni WebGL ni canvas ne répondent. Dès que le canvas est prêt, le conteneur
+   devient transparent : avec data-bq-metal-fond="transparent", la page se voit derrière. */
+[data-bq-metal-liquide] {
+  position: absolute;
+  inset: 0;
+  z-index: var(--bq-metal-z, -1);
+  overflow: hidden;
+  pointer-events: none;
+}
+[data-bq-metal-liquide]:not(.bq-metal-liquide--pret) {
+  --bq-metal-c: var(--bq-metal-couleur, #e6e8ec);
+  --bq-metal-s: color-mix(in oklab, var(--bq-metal-c) 30%, #15171b);
+  background:
+    radial-gradient(closest-side circle at 50% 50%, #fff 0, var(--bq-metal-c) 14%, var(--bq-metal-s) 40%, var(--bq-metal-c) 49%, transparent 50%) 44% 40% / 62vmin 62vmin no-repeat,
+    var(--bq-metal-fond, var(--c-fond, #c9cdd2));
+}
+
+.bq-metal-liquide__toile {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+}

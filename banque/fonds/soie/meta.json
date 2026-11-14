@@ -1,0 +1,81 @@
+{
+  "id": "fonds/soie",
+  "titre": "Soie",
+  "categorie": "fonds",
+  "resume": "Rubans de soie irisés qui ondulent, se vrillent et montrent leur envers, en shader WebGL aux couleurs du thème. Repli canvas 2D, puis dégradé CSS.",
+  "tags": [
+    "soie",
+    "rubans",
+    "irisé",
+    "abstrait",
+    "webgl",
+    "shader",
+    "canvas",
+    "onirique"
+  ],
+  "fichiers": [
+    "soie.css",
+    "soie.js"
+  ],
+  "dependances": [],
+  "api": "BQ.soie",
+  "reglages": [
+    {
+      "nom": "data-bq-soie-densite",
+      "defaut": "5",
+      "effet": "nombre de rubans, de 1 à 8"
+    },
+    {
+      "nom": "data-bq-soie-vitesse",
+      "defaut": "1",
+      "effet": "vitesse de l'ondulation ; 0 fige"
+    },
+    {
+      "nom": "data-bq-soie-largeur / -amplitude / -torsion",
+      "defaut": "1 / 1 / 1",
+      "effet": "largeur des rubans, hauteur des ondes, fréquence des vrilles"
+    },
+    {
+      "nom": "data-bq-soie-angle",
+      "defaut": "-12",
+      "effet": "inclinaison des rubans, en degrés"
+    },
+    {
+      "nom": "data-bq-soie-echelle / -dpr",
+      "defaut": "1 / 1.5",
+      "effet": "échelle de rendu et densité d'écran maximale"
+    },
+    {
+      "nom": "data-bq-soie-instant",
+      "defaut": "14",
+      "effet": "instant affiché au départ et en mouvement réduit"
+    },
+    {
+      "nom": "data-bq-soie-rendu=\"auto|2d|css\"",
+      "defaut": "auto",
+      "effet": "force le repli canvas 2D ou le dégradé CSS"
+    },
+    {
+      "nom": "--bq-soie-fond / -couleur-1 / -couleur-2 / -irise",
+      "defaut": "--c-fond / --c-accent-doux / --c-accent / --c-focus mêlé au fond",
+      "effet": "couleurs du fond et des rubans (ou attributs data-bq-soie-fond, -couleur-1, -couleur-2, -irise)"
+    },
+    {
+      "nom": "--bq-soie-voile",
+      "defaut": "0",
+      "effet": "voile dans la couleur du fond, pour poser du texte"
+    },
+    {
+      "nom": "--bq-soie-z",
+      "defaut": "-1",
+      "effet": "empilement"
+    }
+  ],
+  "reduced_motion": "Une seule image fixe (l'instant data-bq-soie-instant), aucune boucle.",
+  "poids": "1,4 ko CSS + 15,6 ko JS",
+  "compatibilite": "Navigateurs evergreen. WebGL 1 ; sans WebGL, canvas 2D ; sans canvas ni JS, dégradé CSS (color-mix pour le reflet par défaut).",
+  "source": "original",
+  "licence": "usage libre dans les projets d'Hugo",
+  "statut": "non-testé",
+  "cree": "2026-11-13"
+}

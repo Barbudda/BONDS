@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Soie</title>
+  <link rel="stylesheet" href="../../socle/demo.css">
+  <link rel="stylesheet" href="./soie.css">
+  <script src="../../socle/demo.js" defer></script>
+  <script src="./soie.js" defer></script>
+  <style>
+    .scene { position: relative; isolation: isolate; overflow: hidden; min-height: 92vh; display: grid; align-content: end; gap: var(--e-4); padding: var(--e-8) var(--gouttiere) var(--e-7); }
+    .scene h1, .scene h2 { font: 400 var(--t-hero) / var(--lh-serre) var(--f-titre); letter-spacing: var(--ls-titre); margin: 0; max-width: 12ch; text-wrap: balance; }
+    .scene h2 { font-size: var(--t-3xl); max-width: 16ch; }
+    .scene p { margin: 0; max-width: 44ch; font-size: var(--t-l); }
+    .scene small { color: var(--c-texte-doux); font-size: var(--t-s); max-width: 54ch; }
+    /* Le texte tient sur une plaque : les rubans passent derrière sans gêner la lecture. */
+    .scene__plaque { display: grid; gap: var(--e-4); justify-self: start; max-width: min(100%, 640px); padding: var(--e-5); border-radius: var(--r-l); background: color-mix(in srgb, var(--c-fond) 88%, transparent); }
+    .nuit { color: #ece6d8; min-height: 74vh; }
+    .nuit .scene__plaque { background: rgb(11 12 14 / 0.82); }
+    .nuit small { color: #b4ae9f; }
+    .calme { min-height: 64vh; }
+    .reglages { position: fixed; right: 16px; bottom: 16px; z-index: 40; width: min(300px, calc(100vw - 32px)); max-height: 72vh; overflow: auto; display: grid; gap: var(--e-3); padding: var(--e-4); background: var(--c-fond); border: 1px solid var(--c-trait); border-radius: var(--r-m); box-shadow: var(--ombre-m); font: 400 var(--t-xs) / 1.3 var(--f-mono); }
+    .reglages h2 { font: inherit; font-weight: 500; margin: 0; }
+    .reglages label { display: grid; grid-template-columns: 1fr auto; gap: 2px 8px; }
+    .reglages input, .reglages select { grid-column: 1 / -1; width: 100%; font: inherit; accent-color: var(--c-accent); }
+    .reglages pre { margin: 0; padding: var(--e-3); background: var(--c-surface); border-radius: var(--r-s); white-space: pre-wrap; word-break: break-word; }
+    .reglages button { font: inherit; padding: 6px 10px; background: var(--c-texte); color: var(--c-fond); border: 0; border-radius: var(--r-s); cursor: pointer; }
+    @media (max-width: 800px) { .reglages { position: static; width: auto; max-height: none; margin: var(--e-4); } }
+  </style>
+</head>
+<body>
+  <section class="scene">
+    <div data-bq-soie data-demo-cible></div>
+    <div class="scene__plaque">
+      <h1>Foulards de soie peints à la main</h1>
+      <p>Un atelier de teinture sur soie, à l'étage d'une ancienne filature. Chaque carré est tendu sur cadre, peint, fixé à la vapeur, puis roulotté à l'aiguille.</p>
+      <small>Les rubans prennent les couleurs du thème : accent doux, accent, et un reflet tiré de la couleur de focus. Changez de thème dans la barre pour voir.</small>
+    </div>
+  </section>
+
+  <section class="scene nuit">
+    <div data-bq-soie data-bq-soie-fond="#0b0c0e" data-bq-soie-couleur-1="#1b2a5c" data-bq-soie-couleur-2="#2e5fd6" data-bq-soie-irise="#b9a6e8" data-bq-soie-densite="3" data-bq-soie-largeur="1.8" data-bq-soie-vitesse="0.6"></div>
+    <div class="scene__plaque">
+      <h2>Version nuit, trois rubans larges</h2>
+      <p>Les quatre couleurs passées en attributs, moins de rubans, plus larges et plus lents.</p>
+      <small>data-bq-soie-fond, -couleur-1, -couleur-2, -irise, -densite, -largeur, -vitesse</small>
+    </div>
+  </section>
+
+  <section class="scene calme">
+    <div data-bq-soie data-bq-soie-rendu="2d" data-bq-soie-densite="4" style="--bq-soie-voile: 0.35"></div>
+    <div class="scene__plaque">
+      <h2>Repli canvas 2D, sous un voile</h2>
+      <p>Le même dessin sans WebGL : bandes pleines et filet de reflet. Ici il est forcé par data-bq-soie-rendu="2d", et calmé par --bq-soie-voile.</p>
+      <small>Sans JS, ou si aucun canvas ne répond, il reste un dégradé CSS aux mêmes couleurs.</small>
+    </div>
+  </section>
+
+  <aside class="reglages" aria-label="Réglages de la soie" data-base="div data-bq-soie" data-selecteur="[data-bq-soie]">
+    <h2>Réglages</h2>
+    <label><span>Densité (rubans)</span><output></output><input type="range" min="1" max="8" step="1" value="5" data-regle="data-bq-soie-densite"></label>
+    <label><span>Vitesse</span><output></output><input type="range" min="0" max="3" step="0.05" value="1" data-regle="data-bq-soie-vitesse"></label>
+    <label><span>Largeur des rubans</span><output></output><input type="range" min="0.3" max="3" step="0.05" value="1" data-regle="data-bq-soie-largeur"></label>
+    <label><span>Amplitude des ondes</span><output></output><input type="range" min="0" max="3" step="0.05" value="1" data-regle="data-bq-soie-amplitude"></label>
+    <label><span>Torsion</span><output></output><input type="range" min="0" max="3" step="0.05" value="1" data-regle="data-bq-soie-torsion"></label>
+    <label><span>Angle (degrés)</span><output></output><input type="range" min="-90" max="90" step="1" value="-12" data-regle="data-bq-soie-angle"></label>
+    <label><span>Voile</span><output></output><input type="range" min="0" max="0.9" step="0.05" value="0" data-regle="--bq-soie-voile"></label>
+    <label><span>Échelle de rendu</span><output></output><input type="range" min="0.25" max="1" step="0.05" value="1" data-regle="data-bq-soie-echelle"></label>
+    <pre><code></code></pre>
+    <button type="button">Copier</button>
+  </aside>
+
+  <script>
+  (function () {
+    var cible = document.querySelector("[data-demo-cible]");
+    var panneau = document.querySelector(".reglages");
+    var champs = Array.prototype.slice.call(panneau.querySelectorAll("[data-regle]"));
+    var code = panneau.querySelector("code");
+    function appliquer() {
+      var attrs = [], vars = [];
+      champs.forEach(function (c) {
+        var nom = c.getAttribute("data-regle");
+        var v = c.value;
+        var sortie = c.parentNode.querySelector("output");
+        if (sortie) sortie.textContent = v;
+        if (nom.indexOf("--") === 0) {
+          cible.style.setProperty(nom, v);
+          vars.push("  " + nom + ": " + v + ";");
+        } else {
+          cible.setAttribute(nom, v);
+          attrs.push(nom + '="' + v + '"');
+        }
+      });
+      var texte = "<" + panneau.getAttribute("data-base") + (attrs.length ? "\n  " + attrs.join("\n  ") : "") + "></div>";
+      if (vars.length) texte += "\n\n" + panneau.getAttribute("data-selecteur") + " {\n" + vars.join("\n") + "\n}";
+      code.textContent = texte;
+    }
+    panneau.addEventListener("input", appliquer);
+    appliquer();
+    panneau.querySelector("button").addEventListener("click", function () {
+      var plage = document.createRange();
+      plage.selectNodeContents(code);
+      var sel = window.getSelection();
+      sel.removeAllRanges();
+      sel.addRange(plage);
+      try { document.execCommand("copy"); this.textContent = "Copié"; } catch (e) {}
+    });
+    // Changement de thème dans la barre : toucher un attribut suffit, la pièce relit ses couleurs.
+    document.addEventListener("change", function (e) {
+      if (e.target.closest && e.target.closest(".demo-barre")) {
+        setTimeout(function () {
+          document.querySelectorAll("[data-bq-soie]").forEach(function (el) { el.setAttribute("data-demo-theme", Date.now()); });
+        }, 600);
+      }
+    });
+  })();
+  </script>
+</body>
+</html>

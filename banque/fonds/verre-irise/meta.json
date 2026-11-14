@@ -1,0 +1,128 @@
+{
+  "id": "fonds/verre-irise",
+  "titre": "Verre irisé",
+  "categorie": "fonds",
+  "resume": "Nappes de verre nacré qui ondulent et se chevauchent, tranches irisées par une interférence en couche mince approximée. Shader WebGL réglable : teinte, irisation, nombre de nappes, direction, vitesse, position.",
+  "tags": [
+    "verre",
+    "nacre",
+    "irisé",
+    "couche mince",
+    "nappes",
+    "webgl",
+    "shader",
+    "abstrait",
+    "réglable"
+  ],
+  "fichiers": [
+    "verre-irise.css",
+    "verre-irise.js"
+  ],
+  "dependances": [],
+  "api": "BQ.verreIrise",
+  "reglages": [
+    {
+      "nom": "data-bq-verre-teinte ou --bq-verre-teinte",
+      "defaut": "#ffffff",
+      "effet": "teinte de base du verre : n'importe quelle couleur CSS"
+    },
+    {
+      "nom": "data-bq-verre-fond ou --bq-verre-fond",
+      "defaut": "--c-fond",
+      "effet": "couleur de fond ; transparent pose les nappes sur la page"
+    },
+    {
+      "nom": "data-bq-verre-irisation",
+      "defaut": "1",
+      "effet": "force de l'irisation, de 0 (verre dépoli neutre) à 2"
+    },
+    {
+      "nom": "data-bq-verre-epaisseur",
+      "defaut": "1.6",
+      "effet": "épaisseur du film : plus elle monte, plus les teintes défilent vite sur la surface"
+    },
+    {
+      "nom": "data-bq-verre-nappes",
+      "defaut": "4",
+      "effet": "nombre de nappes, de 1 à 6"
+    },
+    {
+      "nom": "data-bq-verre-direction",
+      "defaut": "-14",
+      "effet": "orientation de l'ensemble, en degrés"
+    },
+    {
+      "nom": "data-bq-verre-x / -y",
+      "defaut": "0 / 0",
+      "effet": "position de l'ensemble, en fraction du cadre (0,5 : bord droit ou bas)"
+    },
+    {
+      "nom": "data-bq-verre-echelle",
+      "defaut": "1",
+      "effet": "taille de l'ensemble"
+    },
+    {
+      "nom": "data-bq-verre-amplitude",
+      "defaut": "1",
+      "effet": "cintrage des nappes ; 0 : feuilles droites"
+    },
+    {
+      "nom": "data-bq-verre-opacite",
+      "defaut": "0.4",
+      "effet": "densité du verre (0 : il ne reste que les tranches)"
+    },
+    {
+      "nom": "data-bq-verre-ombre",
+      "defaut": "0.03",
+      "effet": "ombre portée de chaque nappe"
+    },
+    {
+      "nom": "data-bq-verre-vitesse",
+      "defaut": "1",
+      "effet": "vitesse du mouvement ; 0 fige"
+    },
+    {
+      "nom": "data-bq-verre-suivi",
+      "defaut": "0",
+      "effet": "de 0 à 1 : les nappes glissent en parallaxe avec le pointeur"
+    },
+    {
+      "nom": "data-bq-verre-instant",
+      "defaut": "9",
+      "effet": "instant affiché au départ et en mouvement réduit"
+    },
+    {
+      "nom": "data-bq-verre-course",
+      "defaut": "6",
+      "effet": "secondes de mouvement parcourues quand progres va de 0 à 1"
+    },
+    {
+      "nom": "data-bq-verre-qualite / -dpr",
+      "defaut": "1 / 1.5",
+      "effet": "échelle de rendu et densité d'écran maximale"
+    },
+    {
+      "nom": "data-bq-verre-rendu",
+      "defaut": "auto",
+      "effet": "2d force le canvas 2D, css le dégradé seul"
+    },
+    {
+      "nom": "data-bq-pilote=\"externe\"",
+      "defaut": "absent",
+      "effet": "coupe la boucle : seul progres(p) fait avancer les nappes"
+    },
+    {
+      "nom": "--bq-verre-z",
+      "defaut": "-1",
+      "effet": "empilement"
+    }
+  ],
+  "reduced_motion": "Une seule image fixe (l'instant data-bq-verre-instant), aucune boucle, pas de suivi du pointeur.",
+  "poids": "1,1 ko CSS + 19,2 ko JS",
+  "compatibilite": "Navigateurs evergreen. WebGL 1 ; sans WebGL, canvas 2D simplifié ; sans canvas ni JS, dégradé CSS (color-mix).",
+  "media_proche": "media/abstraits-animes/verre-irise-anime.mp4",
+  "source": "original",
+  "licence": "usage libre dans les projets d'Hugo",
+  "statut": "non-testé",
+  "cree": "2026-11-14"
+}

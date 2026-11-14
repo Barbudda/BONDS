@@ -1,0 +1,27 @@
+/* Verre irisé : le conteneur se glisse sous le contenu de son parent, qui doit porter
+   position: relative et isolation: isolate. Le dégradé ci-dessous est le repli statique : il reste
+   seul sans JS, ou si ni WebGL ni canvas ne répondent. Dès que le canvas est prêt, le conteneur
+   devient transparent : avec data-bq-verre-fond="transparent", la page se voit derrière. */
+[data-bq-verre-irise] {
+  position: absolute;
+  inset: 0;
+  z-index: var(--bq-verre-z, -1);
+  overflow: hidden;
+  pointer-events: none;
+}
+[data-bq-verre-irise]:not(.bq-verre-irise--pret) {
+  --bq-verre-t: color-mix(in srgb, var(--bq-verre-teinte, #fff) 55%, transparent);
+  background:
+    linear-gradient(168deg, transparent 30%, #cfe6e0 30.4%, var(--bq-verre-t) 32%, var(--bq-verre-t) 52%, #e3d3ee 53.6%, transparent 54%),
+    linear-gradient(152deg, transparent 44%, #e9d6dc 44.4%, var(--bq-verre-t) 46%, var(--bq-verre-t) 68%, #cfdcf0 69.6%, transparent 70%),
+    var(--bq-verre-fond, var(--c-fond, #f3efe6));
+}
+
+.bq-verre-irise__toile {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+}

@@ -1,0 +1,82 @@
+<svg viewBox="0 0 2688 1520" xmlns="http://www.w3.org/2000/svg" width="2688" height="1520">
+  <title>Five golden constellations and a crescent moon</title>
+  <rect width="2688" height="1520" fill="#10192F" />
+  <g id="clouds-back" fill="#617FCA">
+    <path d="M0 956C153 877 337 951 411 1104C530 1060 649 1118 692 1228C801 1207 896 1266 929 1343C1128 1250 1309 1308 1420 1404C1481 1379 1527 1382 1572 1392C1603 1277 1732 1203 1859 1237C1911 1127 2056 1074 2194 1129C2285 952 2492 889 2688 988V1520H0Z" />
+  </g>
+  <g id="clouds-front" fill="#93B5F5">
+    <path d="M0 1206C163 1119 385 1176 469 1342C601 1298 724 1364 784 1455C943 1266 1237 1235 1420 1404C1524 1363 1639 1387 1705 1483C1763 1433 1836 1415 1916 1432C1984 1311 2143 1270 2261 1326C2347 1180 2523 1122 2688 1175V1520H0Z" />
+  </g>
+  <g id="constellation-lines" fill="none" stroke="#FFDA69" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+    <path id="hourglass-lines" d="M394 212H668L593 417L657 626H378L455 417ZM455 417H593" />
+    <path id="dipper-lines" d="M989 240L1153 241L1300 330L1412 414L1671 415L1617 572H1416L1412 414" />
+    <path id="diamond-lines" d="M768 815L902 953L768 1091L634 954Z" />
+    <path id="square-lines" d="M1288 833H1591V1128H1288Z" />
+    <path id="zigzag-lines" d="M1889 682L2004 836L2134 721L2268 837L2377 682" />
+  </g>
+  <g id="constellation-stars" fill="#FFDA69">
+    <g id="hourglass-stars">
+      <circle cx="394" cy="212" r="25" />
+      <circle cx="668" cy="212" r="25" />
+      <circle cx="455" cy="417" r="25" />
+      <circle cx="525" cy="417" r="25" />
+      <circle cx="593" cy="417" r="25" />
+      <circle cx="378" cy="626" r="25" />
+      <circle cx="657" cy="626" r="25" />
+    </g>
+    <g id="dipper-stars">
+      <circle cx="989" cy="240" r="25" />
+      <circle cx="1153" cy="241" r="25" />
+      <circle cx="1300" cy="330" r="25" />
+      <circle cx="1412" cy="414" r="25" />
+      <circle cx="1671" cy="415" r="25" />
+      <circle cx="1617" cy="572" r="25" />
+      <circle cx="1416" cy="572" r="25" />
+    </g>
+    <g id="diamond-stars">
+      <circle cx="768" cy="815" r="25" />
+      <circle cx="902" cy="953" r="25" />
+      <circle cx="768" cy="1091" r="25" />
+      <circle cx="634" cy="954" r="25" />
+    </g>
+    <g id="square-stars">
+      <circle cx="1288" cy="833" r="25" />
+      <circle cx="1591" cy="833" r="25" />
+      <circle cx="1591" cy="1128" r="25" />
+      <circle cx="1288" cy="1128" r="25" />
+    </g>
+    <g id="zigzag-stars">
+      <circle cx="1889" cy="682" r="24" />
+      <circle cx="2004" cy="836" r="24" />
+      <circle cx="2134" cy="721" r="24" />
+      <circle cx="2268" cy="837" r="24" />
+      <circle cx="2377" cy="682" r="24" />
+    </g>
+  </g>
+  <path id="crescent-moon" d="M2180 95C2301 69 2435 171 2433 310C2432 431 2333 530 2213 530C2156 530 2110 512 2071 480C2173 490 2263 421 2287 325C2310 231 2267 143 2180 95Z" fill="#FFDA69" />
+  <g id="small-stars" fill="#FFDA69">
+    <circle cx="196" cy="131" r="10" />
+    <circle cx="789" cy="105" r="10" />
+    <circle cx="1243" cy="105" r="10" />
+    <circle cx="1800" cy="142" r="10" />
+    <circle cx="2541" cy="119" r="10" />
+    <circle cx="107" cy="371" r="10" />
+    <circle cx="245" cy="492" r="10" />
+    <circle cx="855" cy="433" r="10" />
+    <circle cx="1576" cy="269" r="10" />
+    <circle cx="2038" cy="285" r="10" />
+    <circle cx="1884" cy="485" r="10" />
+    <circle cx="2572" cy="507" r="10" />
+    <circle cx="1122" cy="568" r="10" />
+    <circle cx="134" cy="729" r="10" />
+    <circle cx="530" cy="789" r="10" />
+    <circle cx="984" cy="706" r="10" />
+    <circle cx="1770" cy="781" r="10" />
+    <circle cx="2524" cy="809" r="10" />
+    <circle cx="369" cy="885" r="10" />
+    <circle cx="1122" cy="1032" r="10" />
+    <circle cx="1916" cy="998" r="10" />
+    <circle cx="972" cy="1202" r="10" />
+    <circle cx="1449" cy="1276" r="10" />
+  </g>
+</svg>

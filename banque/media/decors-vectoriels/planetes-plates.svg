@@ -1,0 +1,79 @@
+<svg viewBox="0 0 2048 2048" xmlns="http://www.w3.org/2000/svg" width="2048" height="2048">
+  <title>Six planets and moons</title>
+  <desc>Six individually editable flat celestial bodies arranged in two rows of three.</desc>
+  <defs>
+    <clipPath id="earth-boundary"><circle cx="350" cy="650" r="265" /></clipPath>
+    <clipPath id="saturn-boundary"><circle cx="1024" cy="650" r="255" /></clipPath>
+    <clipPath id="striped-boundary"><circle cx="350" cy="1395" r="280" /></clipPath>
+    <clipPath id="mars-boundary"><circle cx="1024" cy="1395" r="280" /></clipPath>
+    <clipPath id="blue-boundary"><circle cx="1698" cy="1395" r="280" /></clipPath>
+  </defs>
+
+  <g id="earth">
+    <circle cx="350" cy="650" r="265" fill="#0868d9" />
+    <g clip-path="url(#earth-boundary)" fill="#ffd365">
+      <path id="earth-northwest-land" d="M75 385H285C280 404 352 399 344 441C339 470 295 473 282 501C270 527 280 548 244 556C218 559 205 573 217 592C228 610 254 604 269 625C289 652 322 648 347 666C393 701 384 747 345 782C318 805 305 814 293 848C283 882 255 883 245 861C228 824 258 791 241 756C227 726 210 712 232 681C254 645 221 634 199 626C154 615 175 578 152 566C126 552 119 593 89 581Z" />
+      <path id="earth-east-land" d="M575 454C566 503 549 519 509 526C470 532 440 551 426 583C407 629 433 655 468 660C513 665 537 685 540 728C544 769 563 782 599 760L635 658L624 512Z" />
+      <path id="earth-south-land" d="M329 924C329 890 349 864 380 859C413 854 443 877 457 911L452 941Z" />
+    </g>
+    <g fill="#f5f3ec">
+      <path id="earth-cloud-north" d="M367 529C341 530 327 513 333 494C338 477 355 470 376 472C389 426 447 424 466 466C493 459 515 475 515 494C515 514 499 524 480 524Z" />
+      <path id="earth-cloud-west" d="M144 735C118 735 110 713 123 696C131 686 144 682 159 686C171 647 219 646 237 684C261 679 278 694 274 712C271 729 259 732 243 732Z" />
+      <path id="earth-cloud-south" d="M418 834C397 834 385 819 392 802C398 787 414 781 432 785C447 744 493 746 509 783C532 780 550 793 546 812C544 829 528 832 510 832Z" />
+    </g>
+  </g>
+
+  <g id="ringed-planet">
+    <path id="ring-back" fill="#6545a0" fill-rule="evenodd" d="M1379 462C1410 517 1274 647 1076 754C878 861 692 902 661 847C630 792 766 662 964 555C1162 448 1348 407 1379 462ZM1299 506C1281 477 1138 518 985 600C832 682 719 785 739 812C758 841 901 799 1054 717C1207 635 1318 535 1299 506Z" />
+    <circle cx="1024" cy="650" r="255" fill="#ffd365" />
+    <g clip-path="url(#saturn-boundary)" fill="#f76b27">
+      <path id="saturn-upper-band" d="M749 551C902 588 1133 477 1214 384L1285 466C1164 592 940 674 757 643Z" />
+      <path id="saturn-lower-band" d="M749 732C943 803 1177 718 1304 601L1308 705C1155 853 923 908 776 841Z" />
+      <path id="saturn-bottom-cap" d="M850 885C1017 915 1180 853 1298 757L1258 937H864Z" />
+    </g>
+    <path id="ring-front" fill="#6545a0" d="M1379 462C1410 517 1274 647 1076 754C878 861 692 902 661 847C640 809 698 738 772 673L779 731C748 765 728 797 739 812C758 841 901 799 1054 717C1207 635 1318 535 1299 506C1290 492 1261 491 1232 496L1197 457C1291 429 1360 429 1379 462Z" />
+  </g>
+
+  <g id="cratered-moon">
+    <circle cx="1698" cy="650" r="265" fill="#f5f3ec" />
+    <g fill="#6545a0">
+      <ellipse id="moon-crater-large-upper" cx="1600" cy="535" rx="80" ry="77" transform="rotate(-25 1600 535)" />
+      <ellipse id="moon-crater-top" cx="1799" cy="467" rx="31" ry="32" />
+      <ellipse id="moon-crater-east" cx="1873" cy="611" rx="41" ry="42" />
+      <ellipse id="moon-crater-west" cx="1521" cy="715" rx="42" ry="42" />
+      <ellipse id="moon-crater-large-lower" cx="1753" cy="780" rx="88" ry="78" transform="rotate(-34 1753 780)" />
+      <circle id="moon-crater-small-east" cx="1897" cy="721" r="19" />
+      <circle id="moon-crater-south" cx="1595" cy="837" r="26" />
+    </g>
+  </g>
+
+  <g id="warm-striped-planet">
+    <circle cx="350" cy="1395" r="280" fill="#f76b27" />
+    <g clip-path="url(#striped-boundary)">
+      <path id="warm-stripe-top" fill="#ffd365" d="M54 1212C232 1275 355 1107 584 1175L622 1250C394 1186 235 1352 64 1299Z" />
+      <path id="warm-stripe-middle" fill="#ffd365" d="M54 1397C247 1473 376 1300 645 1413L647 1487C414 1375 269 1559 61 1471Z" />
+      <path id="warm-stripe-bottom" fill="#ffd365" d="M68 1545C243 1606 408 1444 620 1533L600 1604C403 1519 257 1692 98 1619Z" />
+    </g>
+  </g>
+
+  <g id="rocky-orange-planet">
+    <circle cx="1024" cy="1395" r="280" fill="#f76b27" />
+    <g clip-path="url(#mars-boundary)" fill="#6545a0">
+      <path id="mars-northwest-region" d="M737 1154C817 1193 903 1174 951 1165C1003 1155 1053 1173 1036 1208C1025 1233 987 1232 967 1265C946 1298 958 1325 917 1344C874 1365 858 1318 824 1326C795 1332 781 1362 743 1368Z" />
+      <path id="mars-southeast-region" d="M1314 1363C1269 1337 1228 1338 1206 1361C1188 1380 1205 1417 1174 1425C1137 1434 1128 1392 1078 1404C1024 1416 1010 1452 1003 1488C996 1528 947 1524 923 1558C892 1603 929 1633 970 1633C1027 1634 1037 1584 1078 1567C1129 1545 1153 1594 1206 1595C1257 1596 1288 1550 1314 1514Z" />
+      <ellipse id="mars-crater-one" cx="819" cy="1419" rx="29" ry="20" />
+      <ellipse id="mars-crater-two" cx="880" cy="1465" rx="18" ry="13" />
+      <ellipse id="mars-crater-three" cx="1133" cy="1286" rx="31" ry="21" transform="rotate(-16 1133 1286)" />
+      <ellipse id="mars-crater-four" cx="1197" cy="1220" rx="24" ry="16" transform="rotate(-20 1197 1220)" />
+    </g>
+  </g>
+
+  <g id="blue-striped-planet">
+    <circle cx="1698" cy="1395" r="280" fill="#0868d9" />
+    <g clip-path="url(#blue-boundary)" fill="#f5f3ec">
+      <path id="blue-stripe-top" d="M1410 1218C1537 1272 1633 1214 1734 1164C1833 1115 1908 1130 1970 1160L1984 1214C1885 1172 1806 1190 1717 1249C1620 1315 1520 1345 1411 1288Z" />
+      <path id="blue-stripe-middle" d="M1403 1420C1528 1506 1623 1435 1734 1366C1833 1305 1934 1296 2000 1315L2000 1417C1893 1391 1812 1421 1717 1486C1607 1562 1520 1585 1408 1517Z" />
+      <path id="blue-stripe-bottom" d="M1478 1643C1577 1673 1662 1603 1757 1552C1845 1505 1925 1493 1991 1529L1971 1611C1882 1568 1808 1603 1718 1651C1636 1694 1549 1722 1494 1690Z" />
+    </g>
+  </g>
+</svg>

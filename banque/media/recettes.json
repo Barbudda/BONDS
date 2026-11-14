@@ -13,7 +13,8 @@
     "abstrait": "Abstract 3D render, soft studio lighting, gentle shadows, refined restrained palette, very clean composition with generous empty space, no text, no logo, no watermark.",
     "texture": "Seamless tileable texture, flat even light, edges tile seamlessly, no text, no logo, no watermark.",
     "cinemagraphe": "Cinemagraph: the camera stays perfectly still and the framing stays identical to the start image; only the natural elements move, gently and continuously. No cuts, no text, no logo, no people. Made to loop as a website background: first and last frames visually close.",
-    "anime-abstrait": "Keep the exact look, colours, lighting and composition of the start image; slow, elegant, continuous motion, no cuts, no text, no logo. Made to loop as a website background: first and last frames visually close."
+    "anime-abstrait": "Keep the exact look, colours, lighting and composition of the start image; slow, elegant, continuous motion, no cuts, no text, no logo. Made to loop as a website background: first and last frames visually close.",
+    "vecteur": "Flat vector illustration, clean closed shapes, 3 to 5 flat colours, no gradients, no textures, no text, no logo, generous margins, each distinct element drawn as its own shape so colours can be changed one by one."
   },
   "packs": [
     {
@@ -1767,6 +1768,82 @@
           "id": "maison-falaise-anime",
           "source": "architecture-surreelle/maison-falaise.png",
           "prompt": "Fog rolls slowly past the cliff and the glass house, the sea moves far below."
+        }
+      ]
+    },
+    {
+      "id": "decors-vectoriels",
+      "titre": "Décors vectoriels",
+      "style": "vecteur",
+      "defaut": {
+        "type": "image",
+        "model": "gpt_image_2_6",
+        "params": {
+          "quality": "medium",
+          "resolution": "2k",
+          "output_format": "svg",
+          "aspect_ratio": "16:9"
+        }
+      },
+      "usage": "Décors SVG à recolorer avec les variables de la palette (fill: var(--bq-...)) et à animer en code : plans séparés pour motion/parallaxe, formes à faire flotter avec motion/flottants. Nettoyer avec SVGOMG avant production et vérifier qu'aucun script n'est présent.",
+      "recettes": [
+        {
+          "id": "montagnes-plans",
+          "prompt": "Five layered mountain ranges seen from the front, each range a separate flat silhouette from light to dark, a round sun behind, landscape panorama for a parallax hero."
+        },
+        {
+          "id": "ile-flottante-plate",
+          "prompt": "A floating island with a few round trees and a small waterfall, rocks hanging underneath, a couple of flat clouds around it."
+        },
+        {
+          "id": "nuages-plats",
+          "prompt": "A set of eight separate flat cloud shapes of different sizes arranged on a grid, soft rounded outlines.",
+          "params": {
+            "quality": "medium",
+            "resolution": "2k",
+            "output_format": "svg",
+            "aspect_ratio": "1:1"
+          }
+        },
+        {
+          "id": "planetes-plates",
+          "prompt": "A set of six separate flat planets and moons, one with rings, one with craters, one striped, arranged on a grid.",
+          "params": {
+            "quality": "medium",
+            "resolution": "2k",
+            "output_format": "svg",
+            "aspect_ratio": "1:1"
+          }
+        },
+        {
+          "id": "feuillages-cadre",
+          "prompt": "Lush botanical leaves and fronds framing the left and right edges of the image, empty centre for text."
+        },
+        {
+          "id": "formes-organiques",
+          "prompt": "A set of nine separate soft organic blob shapes and pebbles, Memphis-inspired, arranged on a grid.",
+          "params": {
+            "quality": "medium",
+            "resolution": "2k",
+            "output_format": "svg",
+            "aspect_ratio": "1:1"
+          }
+        },
+        {
+          "id": "arches-soleil",
+          "prompt": "Minimal architecture of pastel arches and stairs under a big round sun, Mediterranean calm."
+        },
+        {
+          "id": "vagues-plans",
+          "prompt": "Four stacked layers of stylised ocean waves from horizon to foreground, each layer a separate shape, a small moon above."
+        },
+        {
+          "id": "constellations",
+          "prompt": "A night sky with five line-drawn constellations, small star dots and a crescent moon, thin even strokes."
+        },
+        {
+          "id": "jardin-zen",
+          "prompt": "A zen garden seen from the side: raked sand lines, three stones, a small bonsai, a round paper lantern."
         }
       ]
     }

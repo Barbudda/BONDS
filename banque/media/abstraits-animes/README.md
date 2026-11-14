@@ -23,6 +23,7 @@ Chaque média se régénère ou se décline depuis sa recette : `npm run banque-
 |---|---|---|
 | `chrome-plis-anime.mp4` | seedance_2_0 | The chrome sheets slowly fold and unfold like heavy silk in a soft breeze, reflections sliding along the folds. |
 | `verre-irise-anime.mp4` | seedance_2_0 | The iridescent glass sheets gently undulate and slide over each other, rainbow edges shimmering. |
+| `fluide-holographique-anime.mp4` | seedance_2_0 | The holographic liquid ribbon keeps flowing and twisting slowly through space, reflections travelling along it. |
 | `fleur-verre-anime.mp4` | seedance_2_0 | The glass flower slowly opens its petals on a deep black background, light refracting through the glass. |
 | `meduse-verre-anime.mp4` | seedance_2_0 | The glass jellyfish pulses slowly and drifts upward on a deep black background, tentacles trailing, inner glow breathing. |
 

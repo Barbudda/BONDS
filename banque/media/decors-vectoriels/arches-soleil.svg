@@ -1,0 +1,46 @@
+<svg viewBox="0 0 2688 1520" xmlns="http://www.w3.org/2000/svg" width="2688" height="1520">
+  <title>Pastel Mediterranean arches and stairs</title>
+  <g id="background">
+    <rect width="2688" height="1520" fill="#83AEC7" />
+  </g>
+  <g id="sun">
+    <circle cx="2177" cy="389" r="299" fill="#F6CF60" />
+  </g>
+  <g id="architecture">
+    <path id="rear-wall" d="M790 408 1120 497Q1198 516 1198 585V838H1857C1986 838 2085 933 2085 1064V1520H790Z" fill="#F9ECD5" />
+    <path id="small-arched-opening" d="M932 838V661C932 618 962 583 1001 583S1071 618 1071 661V838Z" fill="#83AEC7" />
+    <path id="lower-arched-opening" d="M1482 1520V1175C1482 1050 1580 948 1702 948S1921 1050 1921 1175V1520Z" fill="#83AEC7" />
+    <path id="tall-facade" d="M0 96 313 40C522-6 697 63 796 217C835 278 855 350 859 430V1020H0Z" fill="#F9ECD5" />
+    <path id="tall-arched-opening" d="M242 970V536C242 384 350 257 483 257S725 384 725 536V970Z" fill="#EE8C78" />
+  </g>
+  <g id="stairs" fill="#EE8C78">
+    <path id="step-01" d="M600 968H1015V1057H600Z" />
+    <path id="step-02" d="M706 1057H1135V1154H706Z" />
+    <path id="step-03" d="M798 1154H1260V1257H798Z" />
+    <path id="step-04" d="M887 1257H1390V1359H887Z" />
+    <path id="step-05" d="M976 1359H1542V1451H976Z" />
+    <path id="step-06" d="M1037 1451H1692V1520H1037Z" />
+  </g>
+  <g id="stair-edges" fill="#F9ECD5">
+    <path id="edge-02" d="M706 1047H1015L1135 1057H706Z" />
+    <path id="edge-03" d="M798 1143H1135L1260 1154H798Z" />
+    <path id="edge-04" d="M887 1244H1260L1390 1257H887Z" />
+    <path id="edge-05" d="M976 1347H1390L1542 1359H976Z" />
+    <path id="edge-06" d="M1037 1440H1542L1692 1451H1037Z" />
+  </g>
+  <g id="foreground">
+    <path id="curved-parapet" d="M0 917C217 908 432 912 595 959C776 1011 856 1103 966 1256L1035 1357C1055 1387 1067 1416 1067 1452V1520H0Z" fill="#F9ECD5" />
+  </g>
+  <g id="olive-branch" fill="#50764E">
+    <path id="main-stem" d="M0 1488V1410C42 1308 104 1223 155 1137C190 1077 215 1020 237 955L252 960C230 1040 202 1103 166 1161C97 1274 38 1370 0 1488Z" />
+    <path id="upper-left-leaf" d="M184 1088C136 1020 104 970 102 889C100 845 107 801 117 782Q121 773 130 783C203 854 232 962 184 1088Z" />
+    <path id="upper-right-leaf" d="M221 1039C230 925 296 839 388 799Q403 792 401 807C398 913 340 976 255 1021Z" />
+    <path id="left-leaf" d="M100 1229C44 1170 17 1115 16 1042C16 1013 20 985 26 962Q29 951 40 960C117 1018 150 1135 100 1229Z" />
+    <path id="middle-right-leaf" d="M160 1167C247 1079 322 1001 499 1031Q512 1033 504 1044C434 1139 374 1159 286 1157C222 1154 195 1151 160 1167Z" />
+    <path id="lower-stem" d="M0 1520V1503C93 1413 179 1378 296 1366C357 1359 405 1356 458 1358L462 1374C396 1373 347 1375 297 1384C174 1406 94 1439 24 1520Z" />
+    <path id="lower-left-leaf" d="M82 1483C104 1376 146 1271 270 1213Q282 1207 282 1221C279 1345 205 1416 82 1483Z" />
+    <path id="upright-leaf" d="M313 1375C349 1354 341 1308 380 1259C416 1211 466 1178 515 1158Q527 1153 526 1166C516 1267 446 1338 365 1364Z" />
+    <path id="right-leaf" d="M434 1366C491 1343 525 1293 592 1273C649 1254 701 1255 751 1265Q763 1267 755 1278C710 1347 648 1384 572 1389C524 1391 483 1374 434 1379Z" />
+    <path id="bottom-leaf" d="M244 1408C372 1379 464 1415 540 1520H390C324 1497 296 1433 244 1408Z" />
+  </g>
+</svg>

@@ -1,0 +1,59 @@
+/* Méduse au scroll. Sans JS, ou en mouvement réduit : l'objet posé au milieu de son cadre, le
+   texte par-dessus. L'épinglage, la descente et la traîne n'existent que sous .bq-meduse--pret,
+   posée par le script. */
+.bq-meduse { position: relative; }
+.bq-meduse__cadre {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  display: grid;
+  place-items: center;
+  min-height: var(--bq-meduse-hauteur-statique, 80vh);
+}
+.bq-meduse__cadre > * { grid-area: 1 / 1; }
+.bq-meduse__objet {
+  display: block;
+  width: var(--bq-meduse-taille, clamp(140px, 24vw, 340px));
+  height: auto;
+  max-width: none;
+}
+.bq-meduse__contenu {
+  position: relative;
+  z-index: calc(var(--bq-meduse-z, 1) + 1);
+  width: 100%;
+}
+
+/* Script chargé : section haute, cadre collé à l'écran. */
+.bq-meduse--pret { height: var(--bq-meduse-hauteur, 300vh); }
+.bq-meduse--pret > .bq-meduse__cadre {
+  position: sticky;
+  top: 0;
+  display: block;
+  height: 100vh;
+  height: 100svh;
+  min-height: 0;
+}
+/* Pilotée de l'extérieur (calque d'une scène épinglée) : elle remplit son parent. */
+.bq-meduse--calque { position: absolute; inset: 0; height: auto; pointer-events: none; }
+.bq-meduse--calque > .bq-meduse__cadre { position: absolute; inset: 0; height: auto; }
+
+.bq-meduse--pret .bq-meduse__objet {
+  position: absolute;
+  left: 0;
+  top: 0;
+  z-index: var(--bq-meduse-z, 1);
+  transform-origin: 50% 28%;
+  will-change: transform;
+  filter: var(--bq-meduse-halo, drop-shadow(0 0 22px color-mix(in srgb, var(--bq-meduse-lueur, var(--c-accent, #b5532c)) 40%, transparent)));
+}
+.bq-meduse__toile {
+  position: absolute;
+  inset: 0;
+  z-index: var(--bq-meduse-z, 1);
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  pointer-events: none;
+}
+.bq-meduse--pret .bq-meduse__contenu { position: absolute; inset: 0; }

@@ -1,0 +1,81 @@
+/* Révélé à l'encre. Deux images dans le même cadre : celle du dessous se voit, celle du dessus
+   est découverte. Sans JS : fondu au survol. En mouvement réduit : fondu au survol et au bouton.
+   Avec le script : la seconde image est dessinée dans un canvas, à travers les taches d'encre. */
+.bq-encre {
+  position: relative;
+  margin: 0;
+}
+.bq-encre__cadre {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: var(--bq-encre-ratio, 3 / 2);
+  border-radius: var(--bq-encre-rayon, 0);
+  background: var(--bq-photo-teinte, var(--c-surface-2, #e2dac9));
+  touch-action: pan-y;
+}
+.bq-encre__cadre > img,
+.bq-encre__cadre > picture > img {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  object-fit: cover;
+  object-position: var(--bq-photo-point, 50% 50%);
+}
+
+.bq-encre__dessus {
+  opacity: 0;
+  transition: opacity var(--d-lent, 520ms) var(--ease-sortie, cubic-bezier(0.16, 1, 0.3, 1));
+}
+.bq-encre:not(.bq-encre--pret) .bq-encre__cadre:hover .bq-encre__dessus,
+.bq-encre--ouvert:not(.bq-encre--pret) .bq-encre__dessus {
+  opacity: 1;
+}
+/* Script actif : le canvas montre la seconde image, la balise reste là pour les lecteurs d'écran. */
+.bq-encre--pret .bq-encre__dessus { opacity: 0; transition: none; }
+
+.bq-encre__toile {
+  position: absolute;
+  inset: 0;
+  z-index: var(--bq-encre-z, 1);
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  pointer-events: none;
+}
+
+/* Le bouton qui bascule l'image entière (clavier, lecteur d'écran, ou simple préférence). */
+.bq-encre__bascule {
+  position: absolute;
+  left: var(--bq-encre-bouton-x, var(--e-3, 12px));
+  bottom: var(--bq-encre-bouton-y, var(--e-3, 12px));
+  z-index: calc(var(--bq-encre-z, 1) + 1);
+  padding: 8px 12px;
+  font: 500 var(--t-xs, 0.75rem) / 1.2 var(--f-mono, ui-monospace, monospace);
+  letter-spacing: 0.02em;
+  color: var(--c-texte, #1f1b16);
+  background: var(--c-fond, #f3efe6);
+  border: 1px solid var(--c-trait, #d3cab8);
+  border-radius: var(--r-s, 3px);
+  cursor: pointer;
+  transition: background-color var(--d-rapide, 160ms), color var(--d-rapide, 160ms);
+}
+.bq-encre__bascule:hover { background: var(--c-surface-2, #e2dac9); }
+.bq-encre__bascule[aria-pressed="true"] {
+  color: var(--c-fond, #f3efe6);
+  background: var(--c-texte, #1f1b16);
+  border-color: var(--c-texte, #1f1b16);
+}
+.bq-encre__bascule:focus-visible {
+  outline: 2px solid var(--c-focus, #1f5f8b);
+  outline-offset: 3px;
+}
+
+.bq-encre > figcaption {
+  padding-top: var(--e-2, 8px);
+  font: 400 var(--t-xs, 0.75rem) / 1.4 var(--f-mono, ui-monospace, monospace);
+  color: var(--c-texte-doux, #5c5348);
+}

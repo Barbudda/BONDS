@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Révélé à l'encre</title>
+  <link rel="stylesheet" href="../../socle/demo.css">
+  <link rel="stylesheet" href="./revele-encre.css">
+  <script src="./revele-encre.js" defer></script>
+  <script src="../../socle/demo.js" defer></script>
+  <style>
+    .entree { padding: var(--e-8) var(--gouttiere) var(--e-6); max-width: var(--largeur-max); margin: 0 auto; display: grid; gap: var(--e-4); }
+    .entree h1 { font: 400 var(--t-hero) / var(--lh-serre) var(--f-titre); letter-spacing: var(--ls-titre); margin: 0; max-width: 14ch; text-wrap: balance; }
+    .entree p { margin: 0; max-width: 54ch; font-size: var(--t-l); }
+    .toile { padding: 0 var(--gouttiere) var(--e-8); max-width: var(--largeur-max); margin: 0 auto; }
+    /* Démo : la même image sert deux fois. Celle du dessous est jaunie par un filtre CSS (le
+       vernis), celle du dessus est intacte. Sur un vrai site, ce sont deux photos différentes. */
+    .toile .bq-encre__cadre > img:first-child { filter: sepia(0.75) saturate(0.7) brightness(0.74) contrast(0.92); }
+    .rang { padding: var(--e-8) var(--gouttiere) var(--e-9); max-width: var(--largeur-max); margin: 0 auto; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--e-7); align-items: center; }
+    .rang__texte { display: grid; gap: var(--e-3); }
+    .rang h2 { font: 400 var(--t-2xl) / var(--lh-serre) var(--f-titre); letter-spacing: var(--ls-titre); margin: 0; }
+    .rang p { margin: 0; color: var(--c-texte-doux); max-width: 48ch; }
+    .rang .bq-encre { --bq-encre-ratio: 4 / 5; width: min(100%, 460px); justify-self: center; }
+    .fin { min-height: 50vh; }
+    @media (max-width: 800px) { .rang { grid-template-columns: 1fr; gap: var(--e-5); } }
+  </style>
+</head>
+<body>
+  <section class="entree">
+    <h1>Sous le vernis, les couleurs d'origine</h1>
+    <p>Un atelier de restauration de tableaux. Passez le pointeur sur la toile : l'encre s'étale, se rejoint, puis sèche, et laisse voir l'état après nettoyage. Au clavier, le bouton montre la toile entière.</p>
+  </section>
+
+  <section class="toile">
+    <figure class="bq-encre" data-bq-encre data-bq-encre-libelle="Voir après nettoyage">
+      <div class="bq-encre__cadre">
+        <img data-demo-photo="paysage" src="../../socle/photos/paysage.svg" width="1800" height="1200" alt="Paysage de collines avant nettoyage, sous un vernis jauni" decoding="async">
+        <img class="bq-encre__dessus" data-demo-photo="paysage" src="../../socle/photos/paysage.svg" width="1800" height="1200" alt="Le même paysage après nettoyage, couleurs retrouvées" decoding="async">
+      </div>
+      <figcaption>Avant et après nettoyage. Visuels de démonstration.</figcaption>
+    </figure>
+  </section>
+
+  <section class="rang">
+    <div class="rang__texte">
+      <p class="demo-note">data-bq-encre-mode="scroll" data-bq-encre-origine="50% 70%"</p>
+      <h2>Au scroll, comme sur mobile</h2>
+      <p>Sans souris, il n'y a pas de survol : la tache part d'un point et gagne tout le cadre pendant que l'image traverse l'écran. Ce mode est choisi tout seul au tactile ; il est forcé ici pour le montrer. Un appui pose aussi une tache.</p>
+    </div>
+    <figure class="bq-encre" data-bq-encre data-bq-encre-mode="scroll" data-bq-encre-origine="50% 70%" data-bq-encre-libelle="Voir l'objet fini">
+      <div class="bq-encre__cadre">
+        <img data-demo-photo="portrait" src="../../socle/photos/portrait.svg" width="1200" height="1600" alt="Une planche posée contre un mur clair" loading="lazy" decoding="async">
+        <img class="bq-encre__dessus" data-demo-photo="detail" src="../../socle/photos/detail.svg" width="1200" height="1200" alt="Détail de la même pièce, vue de près" loading="lazy" decoding="async">
+      </div>
+    </figure>
+  </section>
+
+  <section class="demo-section fin">
+    <p class="demo-note">Réglages : data-bq-encre-taille (rayon d'une tache, 130 px), data-bq-encre-duree (durée de vie d'une tache, 2600 ms), --bq-encre-couleur (liseré d'encre, couleur du texte par défaut).</p>
+  </section>
+
+  <script>
+    // Colle de démo : changement de thème dans la barre, la pièce relit la couleur de son encre.
+    document.addEventListener("change", function (e) {
+      if (e.target.closest && e.target.closest(".demo-barre")) {
+        setTimeout(function () {
+          document.querySelectorAll("[data-bq-encre]").forEach(function (el) { el.setAttribute("data-demo-theme", Date.now()); });
+        }, 600);
+      }
+    });
+  </script>
+</body>
+</html>

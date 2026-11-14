@@ -1,0 +1,48 @@
+/* Particules d'image. Sans JS, ou en mouvement réduit : une image dans son cadre, rien d'autre.
+   Le canvas et le fondu final n'existent que sous .bq-particules--pret, posée par le script.
+   Le canvas déborde du cadre (le nuage a besoin de place) : il ne capte aucun clic. */
+.bq-particules {
+  position: relative;
+  margin: 0;
+  aspect-ratio: var(--bq-particules-ratio, 3 / 2);
+  background: var(--bq-photo-teinte, var(--c-surface-2, #e2dac9));
+}
+.bq-particules > img,
+.bq-particules > picture > img {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  object-fit: cover;
+  object-position: var(--bq-photo-point, 50% 50%);
+  border-radius: var(--bq-particules-rayon, 0);
+}
+
+/* Script chargé et image décodée : le cadre devient transparent, les points portent l'image. */
+.bq-particules--charge { background: none; }
+.bq-particules--pret > img,
+.bq-particules--pret > picture > img { opacity: 0; }
+
+.bq-particules__toile {
+  position: absolute;
+  left: calc(-1 * var(--bq-particules-marge-x, 0px));
+  top: calc(-1 * var(--bq-particules-marge-y, 0px));
+  z-index: var(--bq-particules-z, 1);
+  display: block;
+  width: calc(100% + 2 * var(--bq-particules-marge-x, 0px));
+  height: calc(100% + 2 * var(--bq-particules-marge-y, 0px));
+  max-width: none;
+  pointer-events: none;
+}
+
+/* Légende et crédit, sous le cadre. */
+.bq-particules > figcaption {
+  position: absolute;
+  left: 0;
+  top: 100%;
+  padding-top: var(--e-2, 8px);
+  font: 400 var(--t-xs, 0.75rem) / 1.4 var(--f-mono, ui-monospace, monospace);
+  color: var(--c-texte-doux, #5c5348);
+}

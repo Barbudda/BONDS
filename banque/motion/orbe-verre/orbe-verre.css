@@ -1,0 +1,86 @@
+/* Orbe de verre. Sans JS : l'image dans son cadre, sans bille. Le script ajoute soit un petit
+   canvas WebGL (.bq-orbe__toile), soit la bille CSS de repli (.bq-orbe__bille), et les déplace
+   par transform. Ni l'un ni l'autre ne capte de clic. */
+.bq-orbe {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  margin: 0;
+  aspect-ratio: var(--bq-orbe-ratio, 16 / 9);
+  background: var(--bq-photo-teinte, var(--c-surface-2, #e2dac9));
+}
+.bq-orbe > img,
+.bq-orbe > picture > img {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  object-fit: cover;
+  object-position: var(--bq-photo-point, 50% 50%);
+}
+
+/* Texte posé sur l'image : au-dessus de la bille, avec un voile réglable dessous. */
+.bq-orbe__contenu {
+  position: absolute;
+  inset: 0;
+  z-index: calc(var(--bq-orbe-z, 1) + 1);
+}
+.bq-orbe::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(to top, rgb(16 14 12 / var(--bq-orbe-voile, 0)), rgb(16 14 12 / calc(var(--bq-orbe-voile, 0) * 0.2)) 65%);
+}
+
+.bq-orbe__toile,
+.bq-orbe__bille {
+  position: absolute;
+  left: 0;
+  top: 0;
+  z-index: var(--bq-orbe-z, 1);
+  display: block;
+  max-width: none;
+  pointer-events: none;
+  will-change: transform;
+}
+.bq-orbe__toile {
+  width: var(--bq-orbe-cote, 0px);
+  height: var(--bq-orbe-cote, 0px);
+}
+
+/* Repli sans WebGL : un cercle qui reprend ce qu'il y a derrière (backdrop-filter), ou une copie
+   grossie de l'image quand il y en a une, sous deux dégradés (reflet, bord). */
+.bq-orbe__bille {
+  width: var(--bq-orbe-diametre, 0px);
+  height: var(--bq-orbe-diametre, 0px);
+  overflow: hidden;
+  border-radius: 50%;
+  -webkit-backdrop-filter: blur(1.5px) saturate(1.25) brightness(1.06);
+  backdrop-filter: blur(1.5px) saturate(1.25) brightness(1.06);
+  box-shadow:
+    0 calc(var(--bq-orbe-diametre, 0px) * 0.09) calc(var(--bq-orbe-diametre, 0px) * 0.16) calc(var(--bq-orbe-diametre, 0px) * -0.06) rgb(0 0 0 / 0.42);
+}
+.bq-orbe__bille::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  background:
+    radial-gradient(circle at 31% 25%, rgb(255 255 255 / 0.9) 0, rgb(255 255 255 / 0.3) 5%, rgb(255 255 255 / 0) 15%),
+    radial-gradient(circle at 66% 80%, rgb(255 255 255 / 0.22) 0, rgb(255 255 255 / 0) 34%),
+    radial-gradient(circle at 50% 50%, rgb(255 255 255 / 0) 60%, rgb(255 255 255 / 0.2) 86%, rgb(18 18 22 / 0.34) 100%);
+  box-shadow: inset 0 0 0 1px rgb(255 255 255 / 0.2);
+}
+.bq-orbe__loupe {
+  position: absolute;
+  left: 0;
+  top: 0;
+  display: block;
+  max-width: none;
+  object-fit: cover;
+  object-position: var(--bq-photo-point, 50% 50%);
+  will-change: transform;
+}

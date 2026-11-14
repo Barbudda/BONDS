@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Orbe de verre</title>
+  <link rel="stylesheet" href="../../socle/demo.css">
+  <link rel="stylesheet" href="./orbe-verre.css">
+  <script src="./orbe-verre.js" defer></script>
+  <script src="../../socle/demo.js" defer></script>
+  <style>
+    .vitrine { --bq-orbe-ratio: auto; --bq-orbe-voile: 0.62; min-height: 88vh; color: #f6f1e7; }
+    .vitrine__texte { position: absolute; left: var(--gouttiere); right: var(--gouttiere); bottom: var(--e-7); display: grid; gap: var(--e-3); pointer-events: none; }
+    .vitrine h1 { font: 400 var(--t-hero) / var(--lh-serre) var(--f-titre); letter-spacing: var(--ls-titre); margin: 0; max-width: 12ch; text-wrap: balance; }
+    .vitrine p { margin: 0; max-width: 46ch; font-size: var(--t-l); }
+    .vitrine .etat { font: 400 var(--t-xs) / 1.4 var(--f-mono); opacity: 0.88; }
+    .rang { padding: var(--e-9) var(--gouttiere); max-width: var(--largeur-max); margin: 0 auto; display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: var(--e-7); align-items: center; }
+    .rang--inverse { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); }
+    .rang__texte { display: grid; gap: var(--e-3); }
+    .rang h2 { font: 400 var(--t-2xl) / var(--lh-serre) var(--f-titre); letter-spacing: var(--ls-titre); margin: 0; }
+    .rang p { margin: 0; color: var(--c-texte-doux); max-width: 50ch; }
+    .rang .bq-orbe { --bq-orbe-ratio: 4 / 3; border-radius: var(--r-m); }
+    .rang label { display: grid; gap: var(--e-2); font: 400 var(--t-xs) / 1.3 var(--f-mono); color: var(--c-texte); max-width: 320px; }
+    .rang input[type="range"] { width: 100%; accent-color: var(--c-accent); }
+    @media (max-width: 800px) {
+      .rang, .rang--inverse { grid-template-columns: 1fr; gap: var(--e-5); padding-block: var(--e-8); }
+      .rang--inverse .bq-orbe { order: 2; }
+      .vitrine { min-height: 78vh; }
+    }
+  </style>
+</head>
+<body>
+  <section class="bq-orbe vitrine" data-bq-orbe data-bq-orbe-position="66% 40%" data-bq-point="50% 60%" id="vitrine">
+    <img data-demo-photo="paysage" src="../../socle/photos/paysage.svg" width="1800" height="1200" alt="Collines en aplats dégradés sous un soleil pâle" decoding="async">
+    <div class="bq-orbe__contenu">
+      <div class="vitrine__texte">
+        <h1>Le verre soufflé, pièce par pièce</h1>
+        <p>Une verrerie d'art au bord de l'estuaire. Promenez le pointeur sur l'image : la bille le suit et grossit ce qu'elle survole.</p>
+        <p class="etat" id="etat" role="status">Préparation de la bille</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="rang">
+    <div class="rang__texte">
+      <p class="demo-note">data-bq-pilote="externe", puis progres(p)</p>
+      <h2>Un trajet piloté</h2>
+      <p>Ici la bille ne suit pas le pointeur : elle va d'un point de départ à un point d'arrivée selon une progression. Dans une scène épinglée, c'est le scroll qui la donne ; dans cette démo, le curseur ci-dessous.</p>
+      <label>Progression<input type="range" id="trajet" min="0" max="1" step="0.001" value="0.35" aria-label="Progression du trajet de la bille"></label>
+    </div>
+    <figure class="bq-orbe" data-bq-orbe data-bq-pilote="externe" data-bq-orbe-depart="20% 28%" data-bq-orbe-arrivee="78% 70%" data-bq-orbe-rayon="0.2" data-bq-orbe-grossi="2.2" id="pilotee">
+      <img data-demo-photo="paysage" src="../../socle/photos/paysage.svg" width="1800" height="1200" alt="Les mêmes collines, cadrées plus serré" loading="lazy" decoding="async">
+    </figure>
+  </section>
+
+  <section class="rang rang--inverse">
+    <figure class="bq-orbe" data-bq-orbe data-bq-orbe-rendu="css" data-bq-orbe-rayon="0.26">
+      <img data-demo-photo="detail" src="../../socle/photos/detail.svg" width="1200" height="1200" alt="Détail d'une pièce de l'atelier" loading="lazy" decoding="async">
+    </figure>
+    <div class="rang__texte">
+      <p class="demo-note">data-bq-orbe-rendu="css"</p>
+      <h2>Le repli sans WebGL</h2>
+      <p>Un cercle en CSS : une copie grossie de l'image, un reflet et un bord en dégradés. C'est ce que voit un navigateur sans WebGL, ou une image que le navigateur refuse de donner au shader. Pas de réfraction, pas de chromatisme, mais la même loupe et le même mouvement.</p>
+    </div>
+  </section>
+
+  <script>
+    /* Colle de démo uniquement. En double-clic (file://), un navigateur refuse de donner une image
+       locale à WebGL : la pièce passerait d'office au repli CSS. Pour montrer le shader même là,
+       la démo redessine le visuel du socle dans un canvas et le donne aux images en data-URI.
+       Sur un vrai site (http), rien de tout ça. */
+    window.addEventListener("DOMContentLoaded", function () {
+      var etat = document.getElementById("etat");
+      var CALQUES = [
+        ["M0 560 C 300 520 520 600 820 560 S 1400 520 1800 570 V 1200 H 0 Z", "#7d8b86"],
+        ["M0 700 C 360 660 640 740 960 700 S 1500 660 1800 710 V 1200 H 0 Z", "#5f6e6b"],
+        ["M0 860 C 420 820 760 900 1100 860 S 1580 830 1800 870 V 1200 H 0 Z", "#43514f"],
+        ["M0 1010 C 480 980 860 1050 1240 1015 S 1640 990 1800 1020 V 1200 H 0 Z", "#2f3a39"]
+      ];
+      function decor() {
+        var c = document.createElement("canvas");
+        c.width = 1800; c.height = 1200;
+        var x = c.getContext("2d");
+        x.fillStyle = "#d9cbb3"; x.fillRect(0, 0, 1800, 1200);
+        x.fillStyle = "#c9b79a"; x.fillRect(0, 0, 1800, 562);
+        x.fillStyle = "#ead8c0"; x.beginPath(); x.arc(1260, 470, 150, 0, 6.2832); x.fill();
+        CALQUES.forEach(function (k) { x.fillStyle = k[1]; x.fill(new Path2D(k[0])); });
+        x.strokeStyle = "rgb(234 216 192 / 0.55)"; x.lineWidth = 3; x.lineCap = "round";
+        [[1150, 640, 220], [1190, 672, 140], [1220, 704, 80], [360, 800, 180], [410, 832, 90]].forEach(function (l) { x.beginPath(); x.moveTo(l[0], l[1]); x.lineTo(l[0] + l[2], l[1]); x.stroke(); });
+        return c.toDataURL("image/png");
+      }
+      function redessiner() {
+        if (location.protocol !== "file:") return;
+        var url = null;
+        document.querySelectorAll('img[data-demo-photo="paysage"]').forEach(function (img) {
+          if (img.hasAttribute("data-demo-photo-perso")) return;
+          try { img.src = url || (url = decor()); } catch (e) {}
+        });
+      }
+      redessiner();
+      document.addEventListener("bq:photos", redessiner);
+
+      var vitrine = document.getElementById("vitrine"), pilotee = document.getElementById("pilotee"), trajet = document.getElementById("trajet");
+      function dire() {
+        var gl = !!vitrine.querySelector(".bq-orbe__toile");
+        etat.textContent = window.matchMedia("(prefers-reduced-motion: reduce)").matches
+          ? "Mouvement réduit : la bille reste posée."
+          : gl ? "Rendu WebGL : réfraction, reflet et chromatisme" : "Rendu de repli en CSS";
+      }
+      setTimeout(dire, 400);
+      vitrine.querySelector("img").addEventListener("load", function () { setTimeout(dire, 50); });
+      function piloter() { if (pilotee.bqPilote) pilotee.bqPilote.progres(parseFloat(trajet.value)); }
+      trajet.addEventListener("input", piloter);
+      piloter();
+    });
+  </script>
+</body>
+</html>

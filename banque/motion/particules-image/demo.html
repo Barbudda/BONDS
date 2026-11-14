@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Particules d'image</title>
+  <link rel="stylesheet" href="../../socle/demo.css">
+  <link rel="stylesheet" href="./particules-image.css">
+  <script src="./particules-image.js" defer></script>
+  <script src="../../socle/demo.js" defer></script>
+  <style>
+    .intro { min-height: 78vh; display: grid; align-content: end; gap: var(--e-4); padding: var(--e-8) var(--gouttiere) var(--e-7); max-width: var(--largeur-max); margin: 0 auto; }
+    .intro h1 { font: 400 var(--t-hero) / var(--lh-serre) var(--f-titre); letter-spacing: var(--ls-titre); margin: 0; max-width: 13ch; text-wrap: balance; }
+    .intro p { margin: 0; max-width: 50ch; font-size: var(--t-l); }
+    .planche { padding: var(--e-9) var(--gouttiere); max-width: var(--largeur-max); margin: 0 auto; display: grid; gap: var(--e-7); }
+    .planche__texte { display: grid; gap: var(--e-3); max-width: 56ch; }
+    .planche h2 { font: 400 var(--t-2xl) / var(--lh-serre) var(--f-titre); letter-spacing: var(--ls-titre); margin: 0; }
+    .planche p { margin: 0; color: var(--c-texte-doux); }
+    .planche .bq-particules { width: min(100%, 940px); justify-self: center; }
+    .planche--trame { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: center; }
+    .planche--trame .bq-particules { --bq-particules-ratio: 4 / 5; width: min(100%, 440px); }
+    .etat { font: 400 var(--t-xs) / 1.4 var(--f-mono); color: var(--c-texte-doux); }
+    .fin { min-height: 80vh; }
+    .reglages { position: fixed; right: 16px; bottom: 16px; z-index: 40; width: min(280px, calc(100vw - 32px)); display: grid; gap: var(--e-3); padding: var(--e-4); background: var(--c-fond); border: 1px solid var(--c-trait); border-radius: var(--r-m); box-shadow: var(--ombre-m); font: 400 var(--t-xs) / 1.3 var(--f-mono); }
+    .reglages h2 { font: inherit; font-weight: 500; margin: 0; }
+    .reglages label { display: grid; grid-template-columns: 1fr auto; gap: 2px 8px; }
+    .reglages input, .reglages select { grid-column: 1 / -1; width: 100%; font: inherit; accent-color: var(--c-accent); }
+    @media (max-width: 800px) {
+      .planche--trame { grid-template-columns: 1fr; }
+      .reglages { position: static; width: auto; margin: var(--e-4); }
+    }
+  </style>
+</head>
+<body>
+  <section class="intro">
+    <h1>L'estampe se forme point par point</h1>
+    <p>Un atelier de gravure et de tirage d'art. Descendez : la planche du jour sort d'un nuage de points, se pose, puis se défait en quittant l'écran.</p>
+    <p class="etat" id="etat" role="status">Préparation des points</p>
+  </section>
+
+  <section class="planche">
+    <figure class="bq-particules" data-bq-particules data-demo-cible>
+      <img data-demo-photo="paysage" src="../../socle/photos/paysage.svg" width="1800" height="1200" alt="Collines en aplats dégradés sous un soleil pâle" decoding="async">
+    </figure>
+    <div class="planche__texte">
+      <p class="demo-note">Couleurs lues dans l'image, un point tous les 6 px environ</p>
+      <h2>Les couleurs viennent de l'image</h2>
+      <p>La photo est une vraie balise img : elle est réduite à une case par point, chaque point prend la couleur de sa case. En fin de course, l'image nette reprend la main par un fondu.</p>
+    </div>
+  </section>
+
+  <section class="planche planche--trame">
+    <div class="planche__texte">
+      <p class="demo-note">data-bq-particules-couleur="theme"</p>
+      <h2>Ou une trame à l'encre du thème</h2>
+      <p>Les points prennent la couleur du texte et grossissent avec la densité de l'image, comme une trame d'imprimeur. Ici le fondu final est coupé : la trame reste. Changez de thème dans la barre pour changer d'encre.</p>
+    </div>
+    <figure class="bq-particules" data-bq-particules data-bq-particules-couleur="theme" data-bq-particules-fondu="non" data-bq-particules-taille="1.05" data-bq-particules-densite="0.8" data-bq-particules-dispersion="0.7">
+      <img data-demo-photo="portrait" src="../../socle/photos/portrait.svg" width="1200" height="1500" alt="Une planche posée contre un mur clair" loading="lazy" decoding="async">
+    </figure>
+  </section>
+
+  <section class="demo-section fin">
+    <p class="demo-note">Remontez : les points repartent dans l'autre sens. « Mes photos » dans la barre essaie la pièce avec vos images.</p>
+  </section>
+
+  <aside class="reglages" aria-label="Réglages des particules">
+    <h2>Réglages de la première planche</h2>
+    <label><span>Densité</span><output></output><input type="range" min="0.4" max="2" step="0.1" value="1" data-regle="data-bq-particules-densite"></label>
+    <label><span>Taille des points</span><output></output><input type="range" min="0.3" max="1.2" step="0.02" value="0.72" data-regle="data-bq-particules-taille"></label>
+    <label><span>Dispersion</span><output></output><input type="range" min="0.2" max="2" step="0.05" value="1" data-regle="data-bq-particules-dispersion"></label>
+    <label><span>Couleur</span><select data-regle="data-bq-particules-couleur"><option value="image">de l'image</option><option value="theme">du thème</option></select></label>
+    <label><span>Forme</span><select data-regle="data-bq-particules-forme"><option value="rond">ronds</option><option value="carre">carrés</option></select></label>
+  </aside>
+
+  <script>
+    /* Colle de démo uniquement. Un navigateur interdit de lire les pixels d'une image locale
+       quand la page est ouverte en double-clic (file://) : la pièce passe alors en carreaux.
+       Pour montrer le rendu en points même là, la démo redessine le visuel du socle dans un
+       canvas et le donne à l'image en data-URI. Sur un vrai site (http), rien de tout ça. */
+    window.addEventListener("DOMContentLoaded", function () {
+      var etat = document.getElementById("etat");
+      var CALQUES = [
+        ["M0 560 C 300 520 520 600 820 560 S 1400 520 1800 570 V 1200 H 0 Z", "#7d8b86"],
+        ["M0 700 C 360 660 640 740 960 700 S 1500 660 1800 710 V 1200 H 0 Z", "#5f6e6b"],
+        ["M0 860 C 420 820 760 900 1100 860 S 1580 830 1800 870 V 1200 H 0 Z", "#43514f"],
+        ["M0 1010 C 480 980 860 1050 1240 1015 S 1640 990 1800 1020 V 1200 H 0 Z", "#2f3a39"]
+      ];
+      function decor(portrait) {
+        var c = document.createElement("canvas");
+        c.width = portrait ? 960 : 1440; c.height = portrait ? 1200 : 960;
+        var x = c.getContext("2d"), e = c.height / 1200;
+        x.fillStyle = "#d9cbb3"; x.fillRect(0, 0, c.width, c.height);
+        x.setTransform(e, 0, 0, e, portrait ? -760 * e : 0, 0);
+        x.fillStyle = "#c9b79a"; x.fillRect(0, 0, 1800, 560);
+        x.fillStyle = "#ead8c0"; x.beginPath(); x.arc(1260, 470, 150, 0, 6.2832); x.fill();
+        CALQUES.forEach(function (k) { x.fillStyle = k[1]; x.fill(new Path2D(k[0])); });
+        return c.toDataURL("image/png");
+      }
+      function redessiner() {
+        if (location.protocol !== "file:") return;
+        document.querySelectorAll("img[data-demo-photo]").forEach(function (img) {
+          if (img.hasAttribute("data-demo-photo-perso")) return;
+          var portrait = img.getAttribute("data-demo-photo") === "portrait";
+          try { img.src = decor(portrait); if (portrait) img.alt = "Collines en aplats, recadrées en hauteur"; } catch (e) {}
+        });
+      }
+      redessiner();
+      document.addEventListener("bq:photos", redessiner);
+
+      document.querySelector("[data-demo-cible]").addEventListener("bq:particules:pret", function (e) {
+        etat.textContent = e.detail.points + " points, rendu « " + e.detail.mode + " »";
+      });
+      // La pièce s'est initialisée avant cette colle : on lui fait redire son état.
+      document.querySelector("[data-demo-cible]").setAttribute("data-demo-theme", "0");
+      if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) etat.textContent = "Mouvement réduit : l'image est affichée directement.";
+
+      var cible = document.querySelector("[data-demo-cible]");
+      var panneau = document.querySelector(".reglages");
+      function appliquer(e) {
+        panneau.querySelectorAll("[data-regle]").forEach(function (c) {
+          var sortie = c.parentNode.querySelector("output");
+          if (sortie) sortie.textContent = c.value;
+          if (e) cible.setAttribute(c.getAttribute("data-regle"), c.value);
+        });
+      }
+      panneau.addEventListener("input", appliquer);
+      appliquer();
+      // Changement de thème dans la barre : toucher un attribut suffit, la pièce relit l'encre.
+      document.addEventListener("change", function (e) {
+        if (e.target.closest && e.target.closest(".demo-barre")) {
+          setTimeout(function () {
+            document.querySelectorAll("[data-bq-particules]").forEach(function (el) { el.setAttribute("data-demo-theme", Date.now()); });
+          }, 600);
+        }
+      });
+    });
+  </script>
+</body>
+</html>

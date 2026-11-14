@@ -1,0 +1,96 @@
+{
+  "id": "motion/particules-image",
+  "titre": "Particules d'image",
+  "categorie": "motion",
+  "resume": "Une vraie image est échantillonnée et devient des milliers de points : un nuage dispersé se rassemble pour la former, puis se défait en sortie. Couleurs de l'image ou encre du thème, pilotable par progres(p).",
+  "tags": [
+    "particules",
+    "image",
+    "canvas",
+    "scroll",
+    "points",
+    "trame",
+    "pilote",
+    "mondes créatifs"
+  ],
+  "fichiers": [
+    "particules-image.css",
+    "particules-image.js"
+  ],
+  "dependances": [],
+  "api": "BQ.particules",
+  "reglages": [
+    {
+      "nom": "data-bq-particules-densite",
+      "defaut": "1",
+      "effet": "1 = un point tous les 6 px ; 2 = deux fois plus serré"
+    },
+    {
+      "nom": "data-bq-particules-taille",
+      "defaut": "0.72",
+      "effet": "diamètre d'un point, en part du pas de la grille"
+    },
+    {
+      "nom": "data-bq-particules-dispersion",
+      "defaut": "1",
+      "effet": "étendue du nuage de départ"
+    },
+    {
+      "nom": "data-bq-particules-couleur=\"image|theme|<couleur>\"",
+      "defaut": "image",
+      "effet": "couleurs de l'image, encre du thème ou couleur CSS"
+    },
+    {
+      "nom": "data-bq-particules-forme=\"rond|carre\"",
+      "defaut": "rond",
+      "effet": "forme des points"
+    },
+    {
+      "nom": "data-bq-particules-max",
+      "defaut": "16000 (bureau), 6000 (mobile)",
+      "effet": "plafond de points"
+    },
+    {
+      "nom": "data-bq-particules-fondu=\"de a|non\"",
+      "defaut": "0.88 1",
+      "effet": "plage où l'image nette reprend la main"
+    },
+    {
+      "nom": "data-bq-particules-plage",
+      "defaut": "0.1 0.42 0.66 0.95",
+      "effet": "seule : formation puis dispersion sur la traversée de l'écran"
+    },
+    {
+      "nom": "data-bq-particules-debord",
+      "defaut": "0.3",
+      "effet": "marge du canvas autour du cadre"
+    },
+    {
+      "nom": "data-bq-particules-flottement",
+      "defaut": "1",
+      "effet": "dérive lente du nuage ; 0 pour l'arrêter"
+    },
+    {
+      "nom": "--bq-particules-ratio",
+      "defaut": "3 / 2",
+      "effet": "ratio du cadre"
+    },
+    {
+      "nom": "data-bq-point",
+      "defaut": "50% 50%",
+      "effet": "point d'intérêt du recadrage"
+    },
+    {
+      "nom": "data-bq-pilote=\"externe\"",
+      "defaut": "absent",
+      "effet": "attend progres(p, sortie)"
+    }
+  ],
+  "reduced_motion": "L'image finale est affichée directement, sans canvas ni animation.",
+  "poids": "1,6 ko CSS + 18,1 ko JS",
+  "compatibilite": "Navigateurs evergreen (canvas 2D). Image d'une autre origine sans CORS, ou page en file:// : rendu en carreaux (mosaïque) au lieu des points. Sans JS : l'image seule.",
+  "source": "original",
+  "licence": "usage libre dans les projets d'Hugo",
+  "statut": "non-testé",
+  "cree": "2026-11-13"
+}

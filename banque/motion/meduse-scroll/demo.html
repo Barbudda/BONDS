@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Méduse au scroll</title>
+  <link rel="stylesheet" href="../../socle/demo.css">
+  <link rel="stylesheet" href="./meduse-scroll.css">
+  <script src="./meduse-scroll.js" defer></script>
+  <script src="../../socle/demo.js" defer></script>
+  <style>
+    .accueil { padding: var(--e-8) var(--gouttiere) var(--e-7); max-width: var(--largeur-max); margin: 0 auto; display: grid; gap: var(--e-4); }
+    .accueil h1 { font: 400 var(--t-hero) / var(--lh-serre) var(--f-titre); letter-spacing: var(--ls-titre); margin: 0; max-width: 13ch; text-wrap: balance; }
+    .accueil p { margin: 0; max-width: 52ch; font-size: var(--t-l); }
+    /* Le bassin est sombre par nature, quel que soit le thème : c'est lui qui fait voir la lueur. */
+    .bassin { --bq-meduse-hauteur: 340vh; --bq-meduse-lueur: #9db8ff; --bq-meduse-taille: clamp(200px, 30vw, 430px); color: #ece6d8; }
+    .bassin .bq-meduse__cadre { background: linear-gradient(180deg, #101a2c 0%, #0b1220 55%, #070b14 100%); }
+    .bassin__texte { position: absolute; left: var(--gouttiere); bottom: var(--e-7); max-width: min(34ch, 42vw); display: grid; gap: var(--e-3); }
+    .bassin h2 { font: 400 var(--t-2xl) / var(--lh-serre) var(--f-titre); letter-spacing: var(--ls-titre); margin: 0; }
+    .bassin p { margin: 0; color: #b9c0cf; }
+    .bassin .fiche { position: absolute; right: var(--gouttiere); top: var(--e-8); margin: 0; display: grid; gap: var(--e-2); font: 400 var(--t-xs) / 1.4 var(--f-mono); color: #b9c0cf; text-align: right; }
+    .bassin .fiche dt { color: #ece6d8; }
+    .bassin .fiche dd { margin: 0 0 var(--e-2); }
+    .suite { min-height: 70vh; display: grid; align-content: center; gap: var(--e-4); }
+    .suite h2 { font: 400 var(--t-2xl) / var(--lh-serre) var(--f-titre); letter-spacing: var(--ls-titre); margin: 0; max-width: 20ch; }
+    .suite p { margin: 0; max-width: 56ch; color: var(--c-texte-doux); }
+    @media (max-width: 700px) {
+      .bassin__texte { max-width: none; right: var(--gouttiere); bottom: var(--e-6); }
+      .bassin .fiche { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <section class="accueil">
+    <h1>Le bassin des méduses, à la tombée du jour</h1>
+    <p>Un aquarium de bord de mer. Descendez : la méduse traverse le bassin au rythme du scroll, pulse, ondule, et laisse une traîne de plancton lumineux.</p>
+  </section>
+
+  <section class="bq-meduse bassin" data-bq-meduse data-bq-meduse-depart="56% 16%" data-bq-meduse-arrivee="60% 80%">
+    <div class="bq-meduse__cadre">
+      <img class="bq-meduse__objet" id="objet" src="../../media/objets-surreels/meduse-verre.png" width="2048" height="2048" alt="Une méduse translucide, cloche claire et longs filaments">
+      <div class="bq-meduse__contenu">
+        <dl class="fiche">
+          <dt>Bassin 4</dt><dd>eau de mer, 16 °C</dd>
+          <dt>Lumière</dt><dd>éteinte à 19 h</dd>
+        </dl>
+        <div class="bassin__texte">
+          <h2>Elle ne nage pas, elle bat</h2>
+          <p>La cloche se resserre puis se relâche : chaque battement la pousse de quelques centimètres. Arrêtez de défiler, elle continue de battre sur place.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="demo-section suite">
+    <p class="demo-note">data-bq-meduse-depart, -arrivee, -ondulation, -pulsation, -rythme, -particules ; --bq-meduse-taille, --bq-meduse-lueur</p>
+    <h2>Une image détourée, rien d'autre</h2>
+    <p>L'objet est une vraie balise img : un PNG transparent du projet (ici une image générée du pack objets-surreels, avec une méduse dessinée en secours). La descente suit la progression de la section épinglée ; la pulsation et la traîne tournent dans le temps et s'arrêtent hors écran.</p>
+  </section>
+  <script>
+    // Colle de démo : si le PNG du pack objets-surreels manque, la méduse dessinée du dossier prend sa place.
+    (function () {
+      var objet = document.getElementById("objet");
+      function secours() { if (!/meduse\.svg$/.test(objet.getAttribute("src"))) { objet.width = 600; objet.height = 900; objet.src = "./meduse.svg"; } }
+      objet.addEventListener("error", secours);
+      if (objet.complete && !objet.naturalWidth) secours();
+    })();
+  </script>
+</body>
+</html>

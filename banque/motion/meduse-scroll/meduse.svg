@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 900" width="600" height="900">
+  <!-- Méduse de démonstration, dessinée pour la pièce. À remplacer par un PNG détouré du projet. -->
+  <defs>
+    <radialGradient id="cloche" cx="42%" cy="30%" r="75%">
+      <stop offset="0" stop-color="#f4f8ff" stop-opacity=".95"/>
+      <stop offset=".38" stop-color="#b9cdf6" stop-opacity=".78"/>
+      <stop offset=".78" stop-color="#5f83d8" stop-opacity=".62"/>
+      <stop offset="1" stop-color="#2e4fa8" stop-opacity=".7"/>
+    </radialGradient>
+    <linearGradient id="voile" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#cfdcfb" stop-opacity=".8"/>
+      <stop offset="1" stop-color="#7f9fe6" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="fil" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#dfe8ff" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#9db8ff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <g fill="none" stroke="url(#fil)" stroke-linecap="round">
+    <path d="M176 318 C 150 430 204 520 168 640 S 190 800 160 880" stroke-width="5"/>
+    <path d="M232 330 C 250 450 200 540 236 660 S 214 790 240 860" stroke-width="4"/>
+    <path d="M368 330 C 350 450 400 540 364 660 S 386 790 360 860" stroke-width="4"/>
+    <path d="M424 318 C 450 430 396 520 432 640 S 410 800 440 880" stroke-width="5"/>
+    <path d="M300 336 C 290 470 312 560 298 700 S 306 820 300 890" stroke-width="3"/>
+  </g>
+  <g fill="url(#voile)">
+    <path d="M214 322 C 196 420 262 470 244 560 C 236 610 268 640 262 700 C 300 640 282 590 296 540 C 312 470 268 420 286 328 Z"/>
+    <path d="M314 328 C 332 420 288 470 304 540 C 318 590 300 640 338 700 C 332 640 364 610 356 560 C 338 470 404 420 386 322 Z"/>
+  </g>
+  <path d="M96 300 C 96 150 190 60 300 60 C 410 60 504 150 504 300 C 504 322 484 334 462 322 C 440 310 420 310 398 324 C 376 338 356 338 334 324 C 312 310 288 310 266 324 C 244 338 224 338 202 324 C 180 310 160 310 138 322 C 116 334 96 322 96 300 Z" fill="url(#cloche)"/>
+  <path d="M150 262 C 156 170 220 104 300 100" fill="none" stroke="#ffffff" stroke-opacity=".7" stroke-width="7" stroke-linecap="round"/>
+  <g fill="none" stroke="#eef3ff" stroke-opacity=".34" stroke-width="3" stroke-linecap="round">
+    <path d="M300 76 V 300"/>
+    <path d="M300 76 C 240 130 214 210 212 306"/>
+    <path d="M300 76 C 360 130 386 210 388 306"/>
+    <path d="M300 76 C 190 120 138 200 128 300"/>
+    <path d="M300 76 C 410 120 462 200 472 300"/>
+  </g>
+  <ellipse cx="300" cy="232" rx="78" ry="46" fill="#f6f9ff" fill-opacity=".3"/>
+</svg>

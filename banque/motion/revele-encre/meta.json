@@ -1,0 +1,82 @@
+{
+  "id": "motion/revele-encre",
+  "titre": "Révélé à l'encre",
+  "categorie": "motion",
+  "resume": "Deux images superposées : le pointeur laisse une traînée de taches d'encre organiques qui grandissent, fusionnent et sèchent, et découvrent la seconde image. Au tactile la tache gagne le cadre au scroll ; un bouton bascule l'image entière.",
+  "tags": [
+    "encre",
+    "masque",
+    "survol",
+    "avant-après",
+    "canvas",
+    "traînée",
+    "tactile",
+    "pilote",
+    "mondes créatifs"
+  ],
+  "fichiers": [
+    "revele-encre.css",
+    "revele-encre.js"
+  ],
+  "dependances": [],
+  "api": "BQ.encre",
+  "reglages": [
+    {
+      "nom": "data-bq-encre-taille",
+      "defaut": "130",
+      "effet": "rayon d'une tache, en px"
+    },
+    {
+      "nom": "data-bq-encre-duree",
+      "defaut": "2600",
+      "effet": "durée de vie d'une tache, en ms"
+    },
+    {
+      "nom": "data-bq-encre-mode=\"auto|survol|scroll\"",
+      "defaut": "auto",
+      "effet": "survol à la souris, scroll au tactile"
+    },
+    {
+      "nom": "data-bq-encre-origine",
+      "defaut": "50% 55%",
+      "effet": "départ de la grande tache (scroll, bouton, pilote)"
+    },
+    {
+      "nom": "data-bq-encre-lisere=\"oui|non\"",
+      "defaut": "oui",
+      "effet": "liseré d'encre au bord des taches"
+    },
+    {
+      "nom": "data-bq-encre-libelle",
+      "defaut": "Voir l'autre image",
+      "effet": "texte du bouton créé par le script"
+    },
+    {
+      "nom": "--bq-encre-couleur",
+      "defaut": "--c-texte",
+      "effet": "couleur du liseré"
+    },
+    {
+      "nom": "--bq-encre-ratio",
+      "defaut": "3 / 2",
+      "effet": "ratio du cadre"
+    },
+    {
+      "nom": "--bq-encre-rayon",
+      "defaut": "0",
+      "effet": "arrondi du cadre"
+    },
+    {
+      "nom": "data-bq-pilote=\"externe\"",
+      "defaut": "absent",
+      "effet": "progres(p) fait grandir la grande tache"
+    }
+  ],
+  "reduced_motion": "Pas de canvas : fondu simple entre les deux images, au survol et au bouton.",
+  "poids": "2,6 ko CSS + 19,2 ko JS",
+  "compatibilite": "Navigateurs evergreen (canvas 2D) ; marche en file:// et avec des images d'une autre origine (elles sont dessinées, jamais lues). Sans JS : fondu au survol.",
+  "source": "original",
+  "licence": "usage libre dans les projets d'Hugo",
+  "statut": "non-testé",
+  "cree": "2026-11-13"
+}

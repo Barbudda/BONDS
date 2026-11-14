@@ -1,0 +1,112 @@
+{
+  "id": "motion/orbe-verre",
+  "titre": "Orbe de verre",
+  "categorie": "motion",
+  "resume": "Une bille de verre en WebGL qui réfracte et grossit l'image placée derrière, avec reflet, bord clair et léger chromatisme. Elle suit le pointeur ou un trajet piloté par progres(p). Repli en cercle CSS.",
+  "tags": [
+    "verre",
+    "bille",
+    "réfraction",
+    "loupe",
+    "webgl",
+    "shader",
+    "pointeur",
+    "pilote",
+    "mondes créatifs"
+  ],
+  "fichiers": [
+    "orbe-verre.css",
+    "orbe-verre.js"
+  ],
+  "dependances": [],
+  "api": "BQ.orbe",
+  "reglages": [
+    {
+      "nom": "data-bq-orbe-rayon",
+      "defaut": "0.24",
+      "effet": "rayon, en part du petit côté du cadre"
+    },
+    {
+      "nom": "data-bq-orbe-grossi",
+      "defaut": "1.7",
+      "effet": "grossissement au centre"
+    },
+    {
+      "nom": "data-bq-orbe-indice",
+      "defaut": "1.5",
+      "effet": "indice de réfraction"
+    },
+    {
+      "nom": "data-bq-orbe-chroma",
+      "defaut": "0.03",
+      "effet": "chromatisme ; 0 pour l'enlever"
+    },
+    {
+      "nom": "data-bq-orbe-reflet",
+      "defaut": "1",
+      "effet": "intensité du reflet"
+    },
+    {
+      "nom": "data-bq-orbe-ombre",
+      "defaut": "1",
+      "effet": "ombre portée"
+    },
+    {
+      "nom": "data-bq-orbe-suivi",
+      "defaut": "0.08",
+      "effet": "vitesse de rattrapage du pointeur"
+    },
+    {
+      "nom": "data-bq-orbe-flottement",
+      "defaut": "1",
+      "effet": "flottement permanent ; 0 pour une bille posée"
+    },
+    {
+      "nom": "data-bq-orbe-position",
+      "defaut": "50% 50%",
+      "effet": "position de repos"
+    },
+    {
+      "nom": "data-bq-orbe-depart / -arrivee",
+      "defaut": "22% 30% / 76% 66%",
+      "effet": "trajet piloté"
+    },
+    {
+      "nom": "data-bq-orbe-mode=\"auto|pointeur|trajet\"",
+      "defaut": "auto",
+      "effet": "pointeur à la souris, trajet si pilotée ou au tactile"
+    },
+    {
+      "nom": "data-bq-orbe-rendu=\"auto|css\"",
+      "defaut": "auto",
+      "effet": "css force le repli"
+    },
+    {
+      "nom": "data-bq-orbe-image",
+      "defaut": "absent",
+      "effet": "image de fond sans enfant img"
+    },
+    {
+      "nom": "--bq-orbe-ratio",
+      "defaut": "16 / 9",
+      "effet": "ratio du cadre"
+    },
+    {
+      "nom": "--bq-orbe-voile",
+      "defaut": "0",
+      "effet": "voile sous le texte posé sur l'image"
+    },
+    {
+      "nom": "data-bq-pilote=\"externe\"",
+      "defaut": "absent",
+      "effet": "attend progres(p)"
+    }
+  ],
+  "reduced_motion": "La bille est dessinée une fois à sa position de repos et ne bouge plus.",
+  "poids": "2,6 ko CSS + 20,0 ko JS",
+  "compatibilite": "WebGL 1. Sans WebGL, image d'une autre origine sans CORS ou page en file:// : repli en cercle CSS (copie grossie de l'image, backdrop-filter, dégradés). Sans JS : l'image seule.",
+  "source": "original",
+  "licence": "usage libre dans les projets d'Hugo",
+  "statut": "non-testé",
+  "cree": "2026-11-13"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "gabarits/monde-en-couches",
+  "titre": "Monde en couches (décor en parallaxe épinglé)",
+  "categorie": "gabarits",
+  "resume": "Page complète : une scène épinglée empile huit couches de décor (ciel, montagnes, brume, îles, oiseaux, feuillage) qui avancent chacune à sa vitesse, et trois textes qui entrent et sortent entre elles. Chaque couche absente se replie seule.",
+  "tags": ["gabarit", "onirique", "parallaxe", "couches", "scène épinglée", "scroll", "décor", "pastel"],
+  "fichiers": ["gabarit.css", "gabarit.js"],
+  "assemble": [
+    "tokens/aube-pastel",
+    "composants/entete-navigation",
+    "composants/photo",
+    "motion/scene-epinglee",
+    "composants/boutons",
+    "composants/bandeau-cta",
+    "composants/pied-de-page"
+  ],
+  "dependances": ["Médias de banque/media : plans-decor, iles-flottantes ; facultatifs : ciels, montagnes et feuillage de plans-decor"],
+  "reglages": [
+    { "nom": "data-bq-scene-hauteur (sur .monde)", "defaut": "520", "effet": "longueur du trajet en vh" },
+    { "nom": "--z (sur une couche)", "defaut": "0 à 9", "effet": "rang de la couche dans la pile" },
+    { "nom": "--dx / --dy / --zoom (sur une couche)", "defaut": "0% / 0% / 0", "effet": "déplacement et agrandissement de la couche à la fin du trajet" },
+    { "nom": "--px (sur une couche)", "defaut": "0px", "effet": "suivi du pointeur" },
+    { "nom": "--bq-scene-z (sur un texte)", "defaut": "6, 6, 10", "effet": "rang du texte entre les couches" },
+    { "nom": "data-gabarit-media=\"chemin\"", "defaut": "ciel, montagnes, feuillage", "effet": "média facultatif essayé au chargement, repli propre s'il manque" },
+    { "nom": "--monde-ciel / --monde-monts-loin / --monde-monts-proches", "defaut": "dégradé d'aube, teintes du thème", "effet": "ciel et silhouettes de secours" }
+  ],
+  "reduced_motion": "Pas d'épinglage : le décor devient un tableau fixe, couches à leur place de départ, puis les trois textes se lisent dessous.",
+  "poids": "7,2 ko CSS + 1,6 ko JS de colle, plus les pièces assemblées et les médias",
+  "compatibilite": "Navigateurs evergreen (:has() et sin() en CSS : Chrome 111, Firefox 121, Safari 15.4) ; sans JS la page reste lisible.",
+  "source": "original",
+  "licence": "usage libre dans les projets d'Hugo ; médias générés, voir leur fiche",
+  "statut": "non-testé",
+  "cree": "2026-11-13"
+}

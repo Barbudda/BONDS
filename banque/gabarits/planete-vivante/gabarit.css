@@ -1,0 +1,242 @@
+/* Gabarit « planète vivante » : mise en page et colle seulement.
+   Les pièces animent (flottants, scene-epinglee, video-scrub, carte-indicateur) ; ce fichier place
+   les plans, règle les replis des médias absents et lit --bq-k pour le pivot de secours.
+   Tout ce qui dépend de l'épinglage vit sous .bq-scene--pret. */
+
+.planete-sur {
+  margin: 0;
+  font: 500 var(--t-xs) / 1.3 var(--f-mono);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--c-texte-doux);
+}
+
+/* Image détourée (PNG transparent) dans composants/photo : jamais coupée, pas de teinte derrière.
+   Si le fichier manque, la pièce cache l'image : il ne reste rien, donc rien de cassé. */
+.planete-detoure {
+  --bq-photo-teinte: transparent;
+  --bq-photo-ajustement: contain;
+  --bq-photo-ratio: 1;
+  overflow: visible;
+}
+
+/* ---- 1. Hero ------------------------------------------------------------------------------ */
+.planete-hero {
+  /* Ciel de secours : la teinte d'attente du cadre photo est un dégradé, pas un aplat. */
+  --planete-ciel:
+    radial-gradient(60% 34% at 22% 88%, rgb(255 255 255 / 0.9), transparent 70%),
+    radial-gradient(52% 30% at 74% 80%, rgb(255 255 255 / 0.75), transparent 72%),
+    radial-gradient(40% 22% at 58% 30%, rgb(255 255 255 / 0.5), transparent 70%),
+    linear-gradient(180deg, #a9c3d8 0%, #cfdde6 46%, #e9eeee 78%, var(--c-fond) 100%);
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  display: grid;
+  align-content: center;
+  min-height: 100vh;
+  min-height: 100svh;
+  padding: calc(var(--bq-entete-hauteur, 68px) + var(--e-7)) var(--gouttiere) var(--e-8);
+  color: var(--c-texte);
+}
+.planete-hero__ciel {
+  --bq-photo-teinte: var(--planete-ciel);
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+}
+/* Le bas du ciel se fond dans la page : la section suivante commence sans couture. */
+.planete-hero::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 0 0;
+  height: 22%;
+  z-index: 3;
+  pointer-events: none;
+  background: linear-gradient(to top, var(--c-fond), transparent);
+}
+.planete-hero__loin { --bq-flottants-z: 0; --bq-flottants-flou: 3px; }
+.planete-hero__proche { --bq-flottants-z: 2; }
+.planete-hero__texte {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  gap: var(--e-4);
+  justify-items: start;
+  max-width: var(--largeur-max);
+  width: 100%;
+  margin-inline: auto;
+}
+.planete-hero h1 {
+  margin: 0;
+  max-width: 11ch;
+  font: 500 var(--t-hero) / var(--lh-serre) var(--f-titre);
+  letter-spacing: var(--ls-titre);
+  text-wrap: balance;
+}
+.planete-hero__chapo { margin: 0; max-width: 38ch; font-size: var(--t-l); }
+/* Lisibilité sur un ciel photographié : halo dans la couleur du fond. */
+.planete-hero__texte > :not(.bq-bouton) { text-shadow: 0 0 24px color-mix(in srgb, var(--c-fond) 92%, transparent), 0 0 6px color-mix(in srgb, var(--c-fond) 70%, transparent); }
+.planete-hero .planete-sur { color: var(--c-texte); }
+
+/* Les îles : place et taille. Les lointaines sont petites et floues, la proche est nette. */
+.planete-ile--a { left: 5%; top: 17%; width: clamp(110px, 15vw, 240px); }
+.planete-ile--b { left: 47%; top: 12%; width: clamp(80px, 10vw, 170px); }
+.planete-ile--c { right: 2%; bottom: 2%; width: clamp(300px, 43vw, 700px); }
+.planete-ile--a .bq-photo { filter: blur(2.5px); opacity: 0.92; }
+.planete-ile--b .bq-photo { filter: blur(1.5px); opacity: 0.95; }
+.planete-ile--c .bq-photo { filter: drop-shadow(0 30px 34px rgb(26 32 29 / 0.2)); }
+
+/* ---- 2. Spécimen --------------------------------------------------------------------------- */
+.planete-specimen { background: var(--c-fond); color: var(--c-texte); }
+.planete-specimen h2 {
+  margin: 0;
+  max-width: 14ch;
+  font: 500 var(--t-2xl) / var(--lh-serre) var(--f-titre);
+  letter-spacing: var(--ls-titre);
+  text-wrap: balance;
+}
+.planete-specimen__texte { display: grid; gap: var(--e-3); }
+.planete-specimen__texte p:last-child { margin: 0; max-width: 34ch; color: var(--c-texte-doux); }
+
+/* cadre-reperes en calque : pas de photo à lui. Son fond est celui de la page, ce qui permet à la
+   vidéo sur fond blanc de s'y fondre en « multiply » (la pièce isole son contenu). */
+.planete-specimen .planete-vitrine {
+  --bq-reperes-trait: var(--c-texte);
+  --bq-reperes-texte: var(--c-texte);
+  --bq-reperes-plaque: color-mix(in srgb, var(--c-fond) 82%, transparent);
+  --bq-reperes-retrait: 0px;
+  --bq-reperes-coin: 26px;
+  aspect-ratio: 1;
+  overflow: visible;
+  background: var(--c-fond);
+}
+.planete-vitrine .bq-reperes__groupe { --bq-reperes-x: 61%; --bq-reperes-y: 46%; opacity: var(--bq-k, 1); }
+.planete-vitrine .bq-reperes__coord { left: 12px; bottom: 12px; }
+.planete-vitrine__socle { position: absolute; inset: 7%; }
+.planete-vitrine__pivot { position: absolute; inset: 0; }
+
+/* La vidéo de rotation : cachée tant qu'elle n'a pas chargé (gabarit.js pose --film). */
+.planete-vitrine__film {
+  --bq-photo-teinte: transparent;
+  --bq-video-scrub-debord: 0px;
+  --bq-video-scrub-descente: 0px;
+  --bq-video-scrub-recul: 0;
+  --bq-video-scrub-pointeur-x: 0px;
+  --bq-video-scrub-pointeur-y: 0px;
+  visibility: hidden;
+  mix-blend-mode: var(--planete-fusion, multiply);
+}
+.bq-scene:not(.bq-scene--pret) .planete-vitrine__film { display: none; }
+.planete-vitrine__socle--film .planete-vitrine__film { visibility: visible; }
+.planete-vitrine__socle--film .planete-vitrine__pivot { visibility: hidden; }
+
+.planete-carte { --bq-indicateur-largeur: 264px; --bq-indicateur-marge: var(--e-4); --bq-indicateur-z: 2; }
+
+/* Sans épinglage (pas de JS, mouvement réduit) : texte, spécimen, cartes, de haut en bas. */
+.bq-scene:not(.bq-scene--pret).planete-specimen { display: block; padding: var(--e-8) var(--gouttiere); }
+.bq-scene:not(.bq-scene--pret) > .bq-scene__cadre { display: grid; gap: var(--e-6); max-width: var(--largeur-max); margin-inline: auto; }
+.bq-scene:not(.bq-scene--pret) .planete-vitrine { width: min(100%, 520px); justify-self: center; }
+.bq-scene:not(.bq-scene--pret) .planete-cartes { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: var(--e-4); align-items: start; }
+
+/* Épinglée : le spécimen au centre, le texte en haut à gauche, les cartes autour. */
+.bq-scene--pret .planete-specimen__texte {
+  position: absolute;
+  z-index: 2;
+  left: var(--gouttiere);
+  top: calc(var(--bq-entete-hauteur, 68px) + 5vh);
+  width: min(30ch, 27vw);
+}
+.bq-scene--pret .planete-vitrine {
+  position: absolute;
+  inset: calc(var(--bq-entete-hauteur, 68px) * 0.5) 0 0;
+  margin: auto;
+  width: min(44vw, 72vh);
+  height: min(44vw, 72vh);
+}
+/* Repli : l'île PNG pivote sur son axe pendant que la scène avance, et flotte un peu. */
+.bq-scene--pret .planete-vitrine__pivot {
+  will-change: transform;
+  transform:
+    perspective(1200px)
+    translate3d(0, calc(sin(var(--bq-k, 0) * 6.2832) * -1.5%), 0)
+    rotateY(calc((var(--bq-k, 0) - 0.5) * 64deg))
+    rotateZ(calc((var(--bq-k, 0) - 0.5) * -5deg))
+    scale(calc(0.94 + var(--bq-k, 0) * 0.1));
+}
+.bq-scene--pret .planete-vitrine__pivot > img { filter: drop-shadow(0 28px 30px rgb(26 32 29 / 0.18)); }
+.bq-scene--pret .planete-cartes { position: absolute; inset: 0; pointer-events: none; }
+.bq-scene--pret .planete-carte { position: absolute; pointer-events: auto; }
+.bq-scene--pret .planete-carte--a { left: var(--gouttiere); bottom: 8vh; }
+.bq-scene--pret .planete-carte--b { right: var(--gouttiere); top: calc(var(--bq-entete-hauteur, 68px) + 5vh); }
+.bq-scene--pret .planete-carte--c { right: var(--gouttiere); bottom: 8vh; }
+
+/* ---- 3. Plongée ---------------------------------------------------------------------------- */
+.planete-plongee {
+  --bq-video-scrub-hauteur: 260vh;
+  --bq-photo-teinte: linear-gradient(180deg, #a9c3d8, #e9eeee);
+}
+.planete-plongee__contenu {
+  display: grid;
+  align-content: end;
+  justify-items: start;
+  gap: var(--e-3);
+  padding: var(--e-7) var(--gouttiere);
+}
+/* Le texte tient sur une plaque aux couleurs du thème : lisible quelle que soit l'image. */
+.planete-plongee__contenu > * { margin: 0; }
+.planete-plongee__contenu {
+  --plaque: color-mix(in srgb, var(--c-fond) 90%, transparent);
+}
+.planete-plongee__contenu > * {
+  max-width: min(100%, 34rem);
+  padding: var(--e-2) var(--e-4);
+  background: var(--plaque);
+  color: var(--c-texte);
+}
+.planete-plongee__contenu > :first-child { padding-top: var(--e-4); border-radius: var(--r-m) var(--r-m) 0 0; }
+.planete-plongee__contenu > :last-child { padding-bottom: var(--e-4); border-radius: 0 0 var(--r-m) var(--r-m); }
+.planete-plongee__contenu { gap: 0; }
+.planete-plongee h2 { font: 500 var(--t-2xl) / var(--lh-serre) var(--f-titre); letter-spacing: var(--ls-titre); text-wrap: balance; width: 100%; }
+.planete-plongee__contenu > p { width: 100%; }
+.planete-plongee__contenu > p:last-child { color: var(--c-texte-doux); }
+/* Sans épinglage : l'image au ratio réservé, puis le texte dessous (rien n'est coupé sur mobile). */
+.planete-plongee:not(.bq-video-scrub--pret) .bq-video-scrub__cadre { aspect-ratio: auto; background: none; overflow: visible; }
+.planete-plongee:not(.bq-video-scrub--pret) .bq-video-scrub__camera { position: relative; aspect-ratio: 16 / 9; background: var(--bq-photo-teinte); }
+.planete-plongee:not(.bq-video-scrub--pret) .bq-video-scrub__contenu { position: static; padding-block: var(--e-5) var(--e-7); }
+
+/* ---- Petits écrans ------------------------------------------------------------------------- */
+@media (max-width: 820px) {
+  .planete-hero { align-content: start; padding-bottom: 46vh; }
+  .planete-ile--a { left: -5%; top: auto; bottom: 30%; width: 30vw; }
+  .planete-ile--b { left: auto; right: 6%; top: auto; bottom: 37%; width: 20vw; }
+  .planete-ile--c { right: -9%; bottom: 1%; width: min(84vw, 46vh); }
+
+  .bq-scene--pret .planete-specimen__texte { right: var(--gouttiere); top: calc(var(--bq-entete-hauteur, 68px) + 2vh); width: auto; }
+  .bq-scene--pret .planete-specimen__texte p:last-child { font-size: var(--t-s); }
+  .bq-scene--pret .planete-vitrine { inset: 13vh 0 0; width: min(74vw, 36vh); height: min(74vw, 36vh); }
+  .planete-vitrine .bq-reperes__coord { display: none; }
+  .planete-vitrine .bq-reperes__etiquette { display: none; }
+  /* Deux cartes côte à côte en bas, réduites à l'essentiel ; la troisième attend le bureau. */
+  .bq-scene--pret .planete-carte {
+    --bq-indicateur-marge: var(--e-3);
+    --bq-indicateur-taille: 1.7rem;
+    width: calc(50% - var(--gouttiere) - 4px);
+    top: auto;
+    bottom: 5vh;
+    gap: var(--e-1);
+  }
+  .bq-scene--pret .planete-carte--b { right: var(--gouttiere); }
+  .bq-scene--pret .planete-carte--c { display: none; }
+  .bq-scene--pret .planete-carte .bq-indicateur__graphe,
+  .bq-scene--pret .planete-carte .bq-indicateur__pied,
+  .bq-scene--pret .planete-carte .bq-indicateur__ecart { display: none; }
+  .bq-scene--pret .planete-carte .bq-indicateur__titre { letter-spacing: 0.06em; }
+}
+@media (max-height: 700px) and (min-width: 821px) {
+  .bq-scene--pret .planete-carte .bq-indicateur__pied,
+  .bq-scene--pret .planete-carte .bq-indicateur__ecart { display: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .planete-vitrine__film { display: none; }
+}

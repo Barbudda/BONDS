@@ -1,0 +1,205 @@
+/* Gabarit « atelier cosmique » : mise en page et colle seulement.
+   Les pièces animent (soie, scene-epinglee, mots-nets, particules-image, orbe-verre,
+   meduse-scroll, revele-encre) ; ce fichier place les blocs et règle les replis.
+   Pensé pour un thème sombre (tokens/specimen-noir). Tout ce qui dépend de l'épinglage vit
+   sous .bq-scene--pret : sans JS ou en mouvement réduit, les blocs s'empilent simplement. */
+
+.cosmos-sur {
+  margin: 0;
+  font: 500 var(--t-xs) / 1.3 var(--f-mono);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--c-texte-doux);
+}
+
+/* ---- 1. Ouverture ------------------------------------------------------------------------- */
+.cosmos-hero {
+  --bq-grain-z: 0;
+  --bq-grain-opacite: 0.16;
+  --bq-grain-fusion: screen;
+  overflow: hidden;
+  display: grid;
+  align-content: end;
+  min-height: 100vh;
+  min-height: 100svh;
+  padding: calc(var(--bq-entete-hauteur, 68px) + var(--e-8)) var(--gouttiere) var(--e-8);
+  color: var(--c-texte);
+}
+.cosmos-hero [data-bq-soie] { --bq-soie-voile: 0.3; }
+/* La boucle vidéo, quand elle existe, vient se fondre sur la soie. */
+.cosmos-hero__film {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  object-fit: cover;
+  opacity: 0;
+  transition: opacity var(--d-tres-lent) var(--ease-sortie);
+}
+.cosmos-hero--film .cosmos-hero__film { opacity: 0.82; }
+/* Voile sous le texte : il tient 4,5:1 sur les rubans les plus clairs. */
+.cosmos-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background:
+    linear-gradient(to top, var(--c-fond) 0%, color-mix(in srgb, var(--c-fond) 78%, transparent) 34%, transparent 72%),
+    linear-gradient(to right, color-mix(in srgb, var(--c-fond) 55%, transparent), transparent 60%);
+}
+.cosmos-hero__texte {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  gap: var(--e-4);
+  justify-items: start;
+  max-width: 62rem;
+}
+.cosmos-hero h1 {
+  margin: 0;
+  max-width: 15ch;
+  font: 300 var(--t-hero) / var(--lh-serre) var(--f-titre);
+  letter-spacing: var(--ls-titre);
+  text-wrap: balance;
+}
+.cosmos-hero__chapo { margin: 0 0 var(--e-3); max-width: 50ch; font-size: var(--t-l); color: var(--c-texte); }
+.cosmos-hero__pause {
+  position: absolute;
+  right: var(--gouttiere);
+  bottom: var(--e-6);
+  z-index: 1;
+  padding: 8px 12px;
+  font: 500 var(--t-xs) / 1.2 var(--f-mono);
+  color: var(--c-texte);
+  background: color-mix(in srgb, var(--c-fond) 80%, transparent);
+  border: 1px solid var(--c-trait);
+  border-radius: var(--r-s);
+  cursor: pointer;
+}
+.cosmos-hero__pause:hover { background: var(--c-surface-2); }
+
+/* ---- 2. Éclipse (scène épinglée) ---------------------------------------------------------- */
+.cosmos-eclipse .bq-scene__cadre {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  align-items: center;
+  gap: var(--e-7);
+  padding: calc(var(--bq-entete-hauteur, 68px) + var(--e-6)) var(--gouttiere) var(--e-8);
+  background: var(--c-fond);
+}
+.cosmos-eclipse__image {
+  --bq-particules-ratio: 16 / 10;
+  --bq-photo-teinte: var(--c-surface);
+  grid-column: 2;
+  grid-row: 1;
+  width: 100%;
+}
+.cosmos-eclipse__texte { grid-column: 1; grid-row: 1; position: relative; z-index: 2; display: grid; gap: var(--e-4); }
+.cosmos-eclipse h2 {
+  margin: 0;
+  font: 400 var(--t-2xl) / 1.12 var(--f-titre);
+  letter-spacing: var(--ls-titre);
+  text-wrap: balance;
+}
+.cosmos-eclipse h2 em { font-style: normal; color: var(--c-focus); }
+.cosmos-eclipse__note { margin: 0; max-width: 42ch; color: var(--c-texte-doux); }
+
+/* ---- 3. Carte du ciel (orbe) -------------------------------------------------------------- */
+.cosmos-carte { border-block: 1px solid var(--c-trait); }
+.cosmos-carte__orbe {
+  --bq-orbe-ratio: auto;
+  --bq-orbe-voile: 0.78;
+  --bq-photo-teinte: var(--c-surface);
+  min-height: 92vh;
+  min-height: 92svh;
+}
+.cosmos-carte__texte {
+  position: absolute;
+  left: var(--gouttiere);
+  right: var(--gouttiere);
+  bottom: var(--e-7);
+  display: grid;
+  gap: var(--e-3);
+  max-width: 40rem;
+  pointer-events: none;
+  color: #ece6d8;
+}
+.cosmos-carte__texte .cosmos-sur { color: #b9c0cf; }
+.cosmos-carte h2 { margin: 0; font: 400 var(--t-3xl) / var(--lh-serre) var(--f-titre); letter-spacing: var(--ls-titre); text-wrap: balance; }
+.cosmos-carte p { margin: 0; max-width: 46ch; }
+
+/* ---- 4. Bassin (scène épinglée, méduse en calque) ----------------------------------------- */
+.cosmos-bassin {
+  --bq-meduse-lueur: var(--c-focus);
+  --bq-meduse-taille: clamp(210px, 30vw, 440px);
+  --bq-meduse-hauteur-statique: 52vh;
+}
+.cosmos-bassin .bq-scene__cadre {
+  background: linear-gradient(180deg, var(--c-fond) 0%, #0a1122 28%, #070c18 72%, var(--c-fond) 100%);
+}
+.cosmos-bassin__etapes {
+  position: relative;
+  z-index: 3;
+  display: grid;
+  gap: var(--e-7);
+  padding: var(--e-8) var(--gouttiere);
+}
+.cosmos-etape { display: grid; gap: var(--e-3); max-width: 32ch; }
+.cosmos-etape h2, .cosmos-etape h3 { margin: 0; font: 400 var(--t-2xl) / 1.1 var(--f-titre); letter-spacing: var(--ls-titre); text-wrap: balance; }
+.cosmos-etape p { margin: 0; color: var(--c-texte-doux); }
+.cosmos-etape p.cosmos-sur { color: var(--c-focus); }
+/* Épinglé : les trois étapes occupent la même case, la scène les fait entrer et sortir. */
+.bq-scene--pret .cosmos-bassin__etapes {
+  position: absolute;
+  inset: 0;
+  align-content: center;
+  padding-block: 0;
+  pointer-events: none;
+}
+.bq-scene--pret .cosmos-etape { grid-area: 1 / 1; }
+.bq-scene--pret .cosmos-etape--droite { justify-self: end; }
+
+/* ---- 5. Du croquis au rendu (encre) ------------------------------------------------------- */
+.cosmos-rendu {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  align-items: center;
+  gap: var(--e-7);
+  max-width: var(--largeur-max);
+  margin: 0 auto;
+  padding: var(--e-9) var(--gouttiere);
+}
+.cosmos-rendu__texte { display: grid; gap: var(--e-4); }
+.cosmos-rendu h2 { margin: 0; font: 400 var(--t-3xl) / var(--lh-serre) var(--f-titre); letter-spacing: var(--ls-titre); text-wrap: balance; }
+.cosmos-rendu__texte p:not(.cosmos-sur) { margin: 0; max-width: 46ch; color: var(--c-texte-doux); }
+.cosmos-rendu__image {
+  --bq-encre-ratio: 5 / 4;
+  --bq-encre-rayon: var(--r-l);
+  --bq-encre-couleur: var(--c-focus);
+  --bq-photo-teinte: var(--c-surface);
+}
+
+/* ---- Petits écrans ------------------------------------------------------------------------ */
+@media (max-width: 860px) {
+  .cosmos-eclipse .bq-scene__cadre { grid-template-columns: 1fr; align-content: center; gap: var(--e-5); padding-bottom: var(--e-7); }
+  .cosmos-eclipse__image, .cosmos-eclipse__texte { grid-column: 1; grid-row: auto; }
+  .cosmos-carte__orbe { min-height: 78vh; min-height: 78svh; }
+  .cosmos-carte h2, .cosmos-rendu h2 { font-size: var(--t-2xl); }
+  .cosmos-rendu { grid-template-columns: 1fr; gap: var(--e-5); padding-block: var(--e-8); }
+  /* Les étapes passent en bas de l'écran, sur un voile : la méduse traverse au-dessus. */
+  .bq-scene--pret .cosmos-bassin__etapes {
+    align-content: end;
+    padding-bottom: var(--e-8);
+    background: linear-gradient(to top, color-mix(in srgb, var(--c-fond) 92%, transparent) 0%, color-mix(in srgb, var(--c-fond) 70%, transparent) 30%, transparent 52%);
+  }
+  .bq-scene--pret .cosmos-etape--droite { justify-self: start; }
+  .cosmos-etape h2, .cosmos-etape h3 { font-size: var(--t-xl); }
+  .cosmos-hero__pause { bottom: var(--e-4); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cosmos-hero__film { display: none; }
+}

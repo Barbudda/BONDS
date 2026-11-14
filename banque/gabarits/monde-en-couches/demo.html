@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gabarit : monde en couches (décor en parallaxe épinglé)</title>
+  <link rel="stylesheet" href="../../socle/demo.css">
+  <!-- Thème du gabarit (le sélecteur de la barre des démos peut en poser un autre par-dessus) -->
+  <link rel="stylesheet" href="../../tokens/aube-pastel/tokens.css">
+  <!-- Pièces de la banque, chargées depuis leur dossier (aucune copie) -->
+  <link rel="stylesheet" href="../../composants/entete-navigation/entete-navigation.css">
+  <link rel="stylesheet" href="../../composants/photo/photo.css">
+  <link rel="stylesheet" href="../../motion/scene-epinglee/scene-epinglee.css">
+  <link rel="stylesheet" href="../../composants/boutons/boutons.css">
+  <link rel="stylesheet" href="../../composants/bandeau-cta/bandeau-cta.css">
+  <link rel="stylesheet" href="../../composants/pied-de-page/pied-de-page.css">
+  <link rel="stylesheet" href="./gabarit.css">
+  <script src="../../composants/entete-navigation/entete-navigation.js" defer></script>
+  <script src="../../composants/photo/photo.js" defer></script>
+  <script src="../../motion/scene-epinglee/scene-epinglee.js" defer></script>
+  <script src="../../socle/demo.js" defer></script>
+  <script src="./gabarit.js" defer></script>
+</head>
+<body>
+  <!-- composants/entete-navigation : transparent tant que la scène passe dessous -->
+  <a class="bq-entete__evitement" href="#contenu">Aller au contenu</a>
+  <header class="bq-entete" data-bq-entete data-bq-entete-hero="#monde">
+    <a class="bq-entete__marque" href="#monde">Maison de l'Aube</a>
+    <button class="bq-entete__bascule" type="button" aria-expanded="false" aria-controls="menu-principal" hidden>
+      <span class="bq-entete__bascule-traits" aria-hidden="true"></span>
+      <span class="bq-entete__bascule-texte">Menu</span>
+    </button>
+    <nav class="bq-entete__nav" id="menu-principal" aria-label="Navigation principale">
+      <ul class="bq-entete__liste">
+        <li><a href="#monde">La vallée</a></li>
+        <li><a href="#sejour">Le séjour</a></li>
+      </ul>
+      <a class="bq-entete__action" href="#sejour">Réserver une nuit</a>
+    </nav>
+  </header>
+
+  <main id="contenu" tabindex="-1">
+    <!-- motion/scene-epinglee : l'horloge. Chaque couche lit --bq-scene-p (avancée) et --bq-sx /
+         --bq-sy (pointeur) ; chaque texte a sa plage d'entrée et de sortie. -->
+    <section class="bq-scene monde" data-bq-scene data-bq-scene-hauteur="520" id="monde" aria-label="La vallée au lever du jour, en huit couches de décor">
+      <div class="bq-scene__cadre">
+
+        <!-- Le décor : huit couches, de la plus lointaine à la plus proche. Chacune est un cadre
+             composants/photo ; --dx / --dy / --zoom disent de combien elle bouge quand on avance,
+             --px de combien elle suit le pointeur. Un fichier absent laisse sa teinte d'attente
+             (ciel en dégradé, montagnes en silhouette) ou rien du tout (feuillage). -->
+        <div class="monde__decor" aria-hidden="true">
+          <figure class="bq-photo monde-couche monde-couche--ciel" data-bq-photo data-bq-photo-ton="non" style="--z: 0; --dy: 3%; --zoom: 0.04; --px: 4px">
+            <img data-gabarit-media="../../media/ciels/ciel-aube-pastel.png" width="2752" height="1536" alt="" decoding="async">
+          </figure>
+          <figure class="bq-photo monde-couche monde-couche--monts monde-couche--monts-loin" data-bq-photo data-bq-photo-ton="non" data-bq-point="50% 100%" style="--z: 1; --dy: -2%; --zoom: 0.07; --px: -8px">
+            <img data-gabarit-media="../../media/plans-decor/montagnes-loin.png" width="2688" height="1520" alt="" decoding="async">
+          </figure>
+          <figure class="bq-photo monde-couche monde-couche--brume" data-bq-photo data-bq-photo-ton="non" style="--z: 3; --dx: -7%; --dy: 4%; --zoom: 0.12; --px: -14px">
+            <img src="../../media/plans-decor/brume-bande.png" width="2688" height="1520" alt="" decoding="async">
+          </figure>
+          <figure class="bq-photo monde-couche monde-ile monde-ile--loin" data-bq-photo data-bq-photo-ton="non" style="--z: 4; --dx: 30%; --dy: -40%; --zoom: 0.5; --px: -22px">
+            <img src="../../media/iles-flottantes/ile-temple.png" width="2048" height="2048" alt="" decoding="async">
+          </figure>
+          <figure class="bq-photo monde-couche monde-couche--monts monde-couche--monts-proches" data-bq-photo data-bq-photo-ton="non" data-bq-point="50% 100%" style="--z: 5; --dy: 14%; --zoom: 0.2; --px: -30px">
+            <img data-gabarit-media="../../media/plans-decor/montagnes-proches.png" width="2688" height="1520" alt="" decoding="async">
+          </figure>
+          <figure class="bq-photo monde-couche monde-ile monde-ile--proche" data-bq-photo data-bq-photo-ton="non" style="--z: 7; --dx: 64%; --dy: -12%; --zoom: 0.9; --px: -44px">
+            <img src="../../media/iles-flottantes/ile-mousse-cascade.png" width="2048" height="2048" alt="" decoding="async">
+          </figure>
+          <figure class="bq-photo monde-couche monde-couche--oiseaux" data-bq-photo data-bq-photo-ton="non" style="--z: 8; --dx: 16%; --dy: -14%; --zoom: 0.25; --px: -56px">
+            <img src="../../media/plans-decor/oiseaux-vol.png" width="2688" height="1520" alt="" decoding="async">
+          </figure>
+          <figure class="bq-photo monde-couche monde-couche--feuillage" data-bq-photo data-bq-photo-ton="non" data-bq-point="50% 100%" style="--z: 9; --dy: 46%; --zoom: 0.6; --px: -80px">
+            <img data-gabarit-media="../../media/plans-decor/feuillage-cadre-bas.png" width="2688" height="1520" alt="" decoding="async">
+          </figure>
+        </div>
+
+        <!-- Les textes passent entre les couches : --bq-scene-z les range dans la pile du décor -->
+        <div class="bq-scene__calque monde-texte monde-texte--titre" style="--bq-scene-z: 6" data-bq-scene-sortie="0.1 0.22" data-bq-scene-effet="fondu monte flou parallaxe">
+          <p class="monde-sur">Maison d'hôtes en altitude, démonstration</p>
+          <h1>Le matin se lève <em>par couches</em></h1>
+          <p class="monde-chapo">Descendez doucement : la vallée s'ouvre plan après plan, comme depuis la terrasse.</p>
+        </div>
+
+        <div class="bq-scene__calque monde-texte monde-texte--milieu" style="--bq-scene-z: 6" data-bq-scene="0.32 0.44" data-bq-scene-sortie="0.56 0.68" data-bq-scene-effet="fondu monte flou">
+          <h2>D'abord les crêtes, puis la brume, puis les îles</h2>
+        </div>
+
+        <div class="bq-scene__calque monde-texte monde-texte--fin" style="--bq-scene-z: 10" data-bq-scene="0.76 0.9" data-bq-scene-effet="fondu monte flou">
+          <h2>Quatre chambres, toutes face à l'est</h2>
+          <p>On ouvre les volets avant le jour. Le café monte sur un plateau, et personne ne parle pendant le premier quart d'heure.</p>
+          <a class="bq-bouton" href="#sejour">Voir les chambres et les dates</a>
+        </div>
+
+        <div class="bq-scene__barre"></div>
+      </div>
+    </section>
+
+    <!-- composants/bandeau-cta -->
+    <section class="bq-cta" id="sejour" aria-labelledby="cta-titre">
+      <h2 class="bq-cta__phrase" id="cta-titre">Venez pour une nuit, restez pour <em>l'heure rose</em></h2>
+      <div class="bq-cta__action">
+        <a class="bq-bouton" href="#sejour">Demander les dates libres</a>
+        <dl class="bq-cta__pratique">
+          <dt>Chambres</dt><dd>Quatre, de deux à trois personnes</dd>
+          <dt>Petit déjeuner</dt><dd>Servi en terrasse quand le temps le permet</dd>
+          <dt>Saison</dt><dd>Du printemps aux premières gelées</dd>
+        </dl>
+      </div>
+    </section>
+  </main>
+
+  <!-- composants/pied-de-page -->
+  <footer class="bq-pied" style="--bq-pied-colonnes: 2">
+    <div class="bq-pied__haut">
+      <div class="bq-pied__lieu">
+        <address class="bq-pied__adresse">
+          <strong>Maison de l'Aube</strong>
+          Chemin des Crêtes<br>
+          00000 Ville-en-Montagne<br>
+          <a href="tel:+33000000000">00 00 00 00 00</a><br>
+          <a href="mailto:bonjour@exemple.fr">bonjour@exemple.fr</a>
+        </address>
+        <div>
+          <h2 class="bq-pied__titre">Accueil</h2>
+          <dl class="bq-pied__horaires">
+            <dt>Arrivées</dt><dd>De 16 h à 19 h</dd>
+            <dt>Départs</dt><dd>Avant 11 h</dd>
+          </dl>
+        </div>
+      </div>
+      <div class="bq-pied__colonnes">
+        <nav aria-labelledby="pied-maison">
+          <h2 class="bq-pied__titre" id="pied-maison">La maison</h2>
+          <ul class="bq-pied__liens">
+            <li><a href="#monde">La vallée au lever du jour</a></li>
+            <li><a href="#sejour">Les chambres</a></li>
+          </ul>
+        </nav>
+        <nav aria-labelledby="pied-pratique">
+          <h2 class="bq-pied__titre" id="pied-pratique">Pratique</h2>
+          <ul class="bq-pied__liens">
+            <li><a href="#sejour">Dates libres</a></li>
+            <li><a href="#sejour">Venir sans voiture</a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+    <p class="bq-pied__signature" aria-hidden="true">L'Aube</p>
+    <div class="bq-pied__bas">
+      <p class="bq-pied__droits">Maison fictive, coordonnées factices, images générées</p>
+      <ul>
+        <li><a href="#monde">Mentions légales</a></li>
+        <li><a href="#monde">Confidentialité</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

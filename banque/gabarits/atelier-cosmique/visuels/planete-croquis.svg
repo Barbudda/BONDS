@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 1200" width="1500" height="1200">
+  <!-- Visuel du gabarit atelier-cosmique : le croquis de la planète (image du dessous de revele-encre). -->
+  <rect width="1500" height="1200" fill="#101218"/>
+  <g fill="none" stroke="#2b3550" stroke-width="1.5">
+    <path d="M0 600 H1500 M750 0 V1200"/>
+    <path d="M150 0 V1200 M450 0 V1200 M1050 0 V1200 M1350 0 V1200 M0 300 H1500 M0 900 H1500" opacity="0.6"/>
+    <circle cx="750" cy="600" r="612" stroke-dasharray="6 12"/>
+  </g>
+  <g transform="rotate(-18 750 600)" fill="none" stroke="#ece6d8" stroke-linecap="round">
+    <g stroke-width="2.5" opacity="0.85">
+    <ellipse cx="750" cy="600" rx="375" ry="90"/>
+    <ellipse cx="750" cy="600" rx="438" ry="105"/>
+    <ellipse cx="750" cy="600" rx="488" ry="118"/>
+    <ellipse cx="750" cy="600" rx="550" ry="132"/>
+    </g>
+    <circle cx="750" cy="600" r="250" fill="#101218" stroke-width="4"/>
+    <g stroke-width="1.5" opacity="0.5">
+    <ellipse cx="750" cy="600" rx="75" ry="250"/>
+    <ellipse cx="750" cy="600" rx="155" ry="250"/>
+    <ellipse cx="750" cy="600" rx="215" ry="250"/>
+    <path d="M571 425 Q750 439 929 425"/>
+    <path d="M519 505 Q750 534 981 505"/>
+    <path d="M500 600 Q750 646 1000 600"/>
+    <path d="M519 695 Q750 724 981 695"/>
+    <path d="M571 775 Q750 789 929 775"/>
+    </g>
+    <path d="M375 600 A375 90 0 0 0 1125 600" stroke-width="2.5" opacity="0.85"/>
+    <path d="M200 600 A550 132 0 0 0 1300 600" stroke-width="2.5" opacity="0.85"/>
+  </g>
+  <g fill="none" stroke="#9db8ff" stroke-width="2" stroke-linecap="round" opacity="0.8">
+    <path d="M600 410 l-70 -70 h-150"/>
+    <path d="M1180 760 l80 60 h130"/>
+    <circle cx="600" cy="410" r="7" fill="#9db8ff"/>
+    <circle cx="1180" cy="760" r="7" fill="#9db8ff"/>
+  </g>
+</svg>

@@ -1,0 +1,37 @@
+{
+  "id": "gabarits/planete-vivante",
+  "titre": "Planète vivante (îles, spécimen, plongée)",
+  "categorie": "gabarits",
+  "resume": "Page complète : hero d'îles détourées qui flottent à trois profondeurs sur un ciel, scène épinglée où un spécimen tourne au scroll entouré de cartes de données, puis plongée dans les nuages. Chaque média absent se replie seul.",
+  "tags": ["gabarit", "onirique", "îles flottantes", "spécimen", "scène épinglée", "vidéo", "données", "nature"],
+  "fichiers": ["gabarit.css", "gabarit.js"],
+  "assemble": [
+    "tokens/ciel-vivant",
+    "composants/entete-navigation",
+    "composants/photo",
+    "motion/flottants",
+    "composants/boutons",
+    "motion/scene-epinglee",
+    "composants/cadre-reperes",
+    "motion/video-scrub",
+    "composants/carte-indicateur",
+    "composants/bandeau-cta",
+    "composants/pied-de-page"
+  ],
+  "dependances": ["Médias de banque/media : iles-flottantes, objets-surreels, scenes-scroll ; facultatifs : ciels, rotations"],
+  "reglages": [
+    { "nom": "--planete-ciel", "defaut": "dégradé bleu-gris vers --c-fond", "effet": "ciel de secours tant que ciels/ciel-cumulus-clair.png manque" },
+    { "nom": "data-gabarit-media=\"chemin\"", "defaut": "ciel et vidéo de rotation", "effet": "média facultatif essayé au chargement, repli propre s'il manque" },
+    { "nom": "data-bq-scene-hauteur (sur .planete-specimen)", "defaut": "360", "effet": "longueur de la scène du spécimen en vh" },
+    { "nom": "data-bq-scene=\"de a\"", "defaut": "voir README", "effet": "plages de la rotation, des cartes et du viseur" },
+    { "nom": "--planete-fusion", "defaut": "multiply", "effet": "fusion de la vidéo de rotation (fond blanc) avec la page ; screen pour un fond noir" },
+    { "nom": "--bq-video-scrub-hauteur (sur .planete-plongee)", "defaut": "260vh", "effet": "longueur de la plongée" }
+  ],
+  "reduced_motion": "Pas d'épinglage ni de vidéo de rotation : îles posées, spécimen PNG immobile suivi des trois cartes dans leur état final, plongée en image fixe avec son texte dessous.",
+  "poids": "11 ko CSS + 2,2 ko JS de colle, plus les pièces assemblées et les médias",
+  "compatibilite": "Navigateurs evergreen (sin() en CSS pour le pivot de secours : Chrome 111, Firefox 108, Safari 15.4) ; sans JS la page reste lisible. En file://, la vidéo est calée en direct (pas de cache d'images).",
+  "source": "original",
+  "licence": "usage libre dans les projets d'Hugo ; médias générés, voir leur fiche",
+  "statut": "non-testé",
+  "cree": "2026-11-13"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "gabarits/atelier-cosmique",
+  "titre": "Atelier cosmique (studio créatif sombre)",
+  "categorie": "gabarits",
+  "resume": "Page complète de studio créatif sombre : rubans de soie en ouverture, éclipse qui se forme en particules dans une scène épinglée, carte du ciel explorée par une bille de verre, méduse qui traverse une seconde scène, croquis révélé à l'encre. Marche sans média généré, les médias d'espace absents se replient seuls.",
+  "tags": ["gabarit", "studio", "sombre", "cosmos", "particules", "verre", "encre", "méduse", "scène épinglée", "mondes créatifs"],
+  "fichiers": ["gabarit.css", "gabarit.js"],
+  "assemble": [
+    "tokens/specimen-noir",
+    "composants/entete-navigation",
+    "fonds/soie",
+    "fonds/grain",
+    "composants/boutons",
+    "motion/scene-epinglee",
+    "motion/particules-image",
+    "motion/mots-nets",
+    "motion/orbe-verre",
+    "motion/meduse-scroll",
+    "motion/revele-encre",
+    "composants/bandeau-cta",
+    "composants/pied-de-page"
+  ],
+  "dependances": ["Visuels du dossier visuels/ (dessinés pour le gabarit) ; média de banque/media : objets-surreels ; facultatifs : espace, boucles-abstraites"],
+  "reglages": [
+    { "nom": "data-bq-scene-hauteur (sur .cosmos-eclipse)", "defaut": "420", "effet": "longueur de la scène de l'éclipse, en vh" },
+    { "nom": "data-bq-scene-hauteur (sur .cosmos-bassin)", "defaut": "380", "effet": "longueur de la scène du bassin, en vh" },
+    { "nom": "data-bq-scene=\"de a\"", "defaut": "voir README", "effet": "plages des particules, de la phrase, de la méduse et des étapes" },
+    { "nom": "data-gabarit-media=\"chemin\"", "defaut": "boucle du hero, éclipse, fond de la bille", "effet": "média facultatif essayé au chargement ; le visuel de secours reste s'il manque" },
+    { "nom": "--bq-soie-voile (sur le hero)", "defaut": "0.3", "effet": "calme les rubans sous le titre" },
+    { "nom": "--bq-meduse-taille (sur .cosmos-bassin)", "defaut": "clamp(210px, 30vw, 440px)", "effet": "taille de la méduse" },
+    { "nom": "--bq-orbe-voile (sur .cosmos-carte__orbe)", "defaut": "0.78", "effet": "voile sous le texte de la carte" }
+  ],
+  "reduced_motion": "Aucun épinglage : éclipse en image fixe, phrase écrite, bille posée et immobile, méduse posée dans un cadre court, croquis et rendu en fondu, soie figée, boucle vidéo non téléchargée.",
+  "poids": "7 ko CSS + 4 ko JS de colle, plus les pièces assemblées et les visuels",
+  "compatibilite": "Navigateurs evergreen ; sans JS la page reste lisible. En file://, particules-image passe en carreaux et orbe-verre en bille CSS (lecture des pixels interdite) ; en http, points et shader.",
+  "source": "original",
+  "licence": "usage libre dans les projets d'Hugo ; média généré (méduse), voir sa fiche",
+  "statut": "non-testé",
+  "cree": "2026-11-13"
+}

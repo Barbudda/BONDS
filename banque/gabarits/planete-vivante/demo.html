@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gabarit : planète vivante (îles, spécimen, plongée)</title>
+  <link rel="stylesheet" href="../../socle/demo.css">
+  <!-- Thème du gabarit (le sélecteur de la barre des démos peut en poser un autre par-dessus) -->
+  <link rel="stylesheet" href="../../tokens/ciel-vivant/tokens.css">
+  <!-- Pièces de la banque, chargées depuis leur dossier (aucune copie) -->
+  <link rel="stylesheet" href="../../composants/entete-navigation/entete-navigation.css">
+  <link rel="stylesheet" href="../../composants/photo/photo.css">
+  <link rel="stylesheet" href="../../motion/flottants/flottants.css">
+  <link rel="stylesheet" href="../../motion/scene-epinglee/scene-epinglee.css">
+  <link rel="stylesheet" href="../../motion/video-scrub/video-scrub.css">
+  <link rel="stylesheet" href="../../composants/cadre-reperes/cadre-reperes.css">
+  <link rel="stylesheet" href="../../composants/carte-indicateur/carte-indicateur.css">
+  <link rel="stylesheet" href="../../composants/boutons/boutons.css">
+  <link rel="stylesheet" href="../../composants/bandeau-cta/bandeau-cta.css">
+  <link rel="stylesheet" href="../../composants/pied-de-page/pied-de-page.css">
+  <link rel="stylesheet" href="./gabarit.css">
+  <script src="../../composants/entete-navigation/entete-navigation.js" defer></script>
+  <script src="../../composants/photo/photo.js" defer></script>
+  <script src="../../motion/flottants/flottants.js" defer></script>
+  <script src="../../motion/scene-epinglee/scene-epinglee.js" defer></script>
+  <script src="../../motion/video-scrub/video-scrub.js" defer></script>
+  <script src="../../composants/carte-indicateur/carte-indicateur.js" defer></script>
+  <script src="../../socle/demo.js" defer></script>
+  <script src="./gabarit.js" defer></script>
+</head>
+<body>
+  <!-- composants/entete-navigation : transparent tant que le hero passe dessous -->
+  <a class="bq-entete__evitement" href="#contenu">Aller au contenu</a>
+  <header class="bq-entete" data-bq-entete data-bq-entete-hero="#ciel">
+    <a class="bq-entete__marque" href="#ciel">Jardin des Hauts</a>
+    <button class="bq-entete__bascule" type="button" aria-expanded="false" aria-controls="menu-principal" hidden>
+      <span class="bq-entete__bascule-traits" aria-hidden="true"></span>
+      <span class="bq-entete__bascule-texte">Menu</span>
+    </button>
+    <nav class="bq-entete__nav" id="menu-principal" aria-label="Navigation principale">
+      <ul class="bq-entete__liste">
+        <li><a href="#ciel">Les îles</a></li>
+        <li><a href="#specimen">Le spécimen</a></li>
+        <li><a href="#plongee">La plongée</a></li>
+      </ul>
+      <a class="bq-entete__action" href="#visite">Réserver une visite</a>
+    </nav>
+  </header>
+
+  <main id="contenu" tabindex="-1">
+    <!-- 1. HERO : un ciel, des îles détourées à trois profondeurs, un titre entre deux plans -->
+    <section class="planete-hero" id="ciel" aria-labelledby="titre-hero">
+      <!-- composants/photo : le ciel. Tant que le fichier manque, la teinte d'attente est un
+           dégradé de ciel. data-gabarit-media : gabarit.js pose le src (voir README). -->
+      <figure class="bq-photo planete-hero__ciel" data-bq-photo data-bq-photo-ton="non" data-bq-point="50% 40%">
+        <img data-gabarit-media="../../media/ciels/ciel-cumulus-clair.png" width="2752" height="1536" alt="" decoding="async">
+      </figure>
+
+      <!-- motion/flottants, plan lointain : petites îles, floutées, derrière le titre -->
+      <div class="bq-flottants planete-hero__loin" data-bq-flottants aria-hidden="true">
+        <div class="bq-flottants__objet planete-ile planete-ile--a" data-bq-flottant-dir="-0.5 -0.5" data-bq-flottant-profondeur="0.3" data-bq-flottant-duree="11">
+          <div class="bq-flottants__bob">
+            <figure class="bq-photo planete-detoure" data-bq-photo data-bq-photo-ton="non"><img src="../../media/iles-flottantes/ile-temple.png" width="2048" height="2048" alt="" decoding="async"></figure>
+          </div>
+        </div>
+        <div class="bq-flottants__objet planete-ile planete-ile--b" data-bq-flottant-dir="0.6 -0.4" data-bq-flottant-profondeur="0.4" data-bq-flottant-duree="9">
+          <div class="bq-flottants__bob">
+            <figure class="bq-photo planete-detoure" data-bq-photo data-bq-photo-ton="non"><img src="../../media/objets-surreels/bonsai-rocher.png" width="2048" height="2048" alt="" decoding="async"></figure>
+          </div>
+        </div>
+      </div>
+
+      <div class="planete-hero__texte">
+        <p class="planete-sur">Exposition en plein ciel, démonstration</p>
+        <h1 id="titre-hero">Des îles qui tiennent toutes seules</h1>
+        <p class="planete-hero__chapo">Roches, mousses, cascades : le Jardin des Hauts suspend des fragments de paysage et vous laisse tourner autour.</p>
+        <a class="bq-bouton" href="#specimen">Voir le spécimen du mois</a>
+      </div>
+
+      <!-- motion/flottants, plan proche : la grande île, nette, devant le titre -->
+      <div class="bq-flottants planete-hero__proche" data-bq-flottants aria-hidden="true">
+        <div class="bq-flottants__objet planete-ile planete-ile--c" data-bq-flottant-dir="0.7 0.5" data-bq-flottant-profondeur="1.2" data-bq-flottant-duree="7">
+          <div class="bq-flottants__bob">
+            <figure class="bq-photo planete-detoure" data-bq-photo data-bq-photo-ton="non"><img src="../../media/iles-flottantes/ile-mousse-cascade.png" width="2048" height="2048" alt="" fetchpriority="high" decoding="async"></figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. SPÉCIMEN : motion/scene-epinglee donne l'heure, le spécimen tourne, les cartes entrent -->
+    <section class="bq-scene planete-specimen" data-bq-scene data-bq-scene-hauteur="360" id="specimen" aria-labelledby="titre-specimen">
+      <div class="bq-scene__cadre">
+
+        <div class="planete-specimen__texte" data-bq-scene-sortie="0.86 0.97" data-bq-scene-effet="fondu monte">
+          <p class="planete-sur">Spécimen 04, île à mousses</p>
+          <h2 id="titre-specimen">Tournez autour, elle ne cache rien</h2>
+          <p>Un bloc de granit, trois mousses, une fougère et un filet d'eau. Descendez : l'île fait un tour complet.</p>
+        </div>
+
+        <!-- composants/cadre-reperes en calque : les coins et le viseur de la vitrine -->
+        <div class="bq-reperes bq-reperes--sombre planete-vitrine" data-bq-scene-effet="parallaxe">
+          <span class="bq-reperes__cadre" aria-hidden="true"></span>
+
+          <!-- Le spécimen : la vidéo de rotation si elle existe, sinon l'île PNG qui pivote -->
+          <div class="planete-vitrine__socle">
+            <!-- motion/video-scrub pilotée par la scène. Fond blanc : fondue en « multiply ». -->
+            <div class="bq-video-scrub planete-vitrine__film" data-bq-video-scrub data-bq-video-scrub-courbe="lineaire" data-bq-scene="0.06 0.94" data-bq-scene-piece data-bq-scene-garde>
+              <div class="bq-video-scrub__cadre">
+                <div class="bq-video-scrub__camera">
+                  <video data-gabarit-media="../../media/rotations/rotation-ile-mousse.mp4" muted playsinline preload="none" aria-label="L'île à mousses fait un tour complet sur elle-même"></video>
+                </div>
+              </div>
+            </div>
+            <!-- Repli : composants/photo, pivot en CSS piloté par --bq-k -->
+            <figure class="bq-photo planete-detoure planete-vitrine__pivot" data-bq-photo data-bq-photo-ton="non" data-bq-scene="0.06 0.94" data-bq-scene-garde>
+              <img src="../../media/iles-flottantes/ile-mousse-cascade.png" width="2048" height="2048" alt="Île flottante couverte de mousse, une cascade tombe de son bord" decoding="async">
+            </figure>
+          </div>
+
+          <span class="bq-reperes__groupe" data-bq-scene="0.2 0.3">
+            <span class="bq-reperes__viseur" aria-hidden="true"></span>
+            <span class="bq-reperes__etiquette">Source, face nord</span>
+          </span>
+          <p class="bq-reperes__coord"><span>Vitrine 04</span><span>Tour complet au défilement</span></p>
+        </div>
+
+        <!-- composants/carte-indicateur : trois relevés, conduits par la scène -->
+        <div class="planete-cartes">
+          <article class="bq-indicateur planete-carte planete-carte--a" data-bq-indicateur data-bq-indicateur-valeurs="12 19 27 38" data-bq-pilote="externe" data-bq-scene="0.14 0.36" data-bq-scene-piece>
+            <header class="bq-indicateur__tete">
+              <p class="bq-indicateur__titre">Mousses relevées</p>
+              <p class="bq-indicateur__note">Valeur d'exemple</p>
+            </header>
+            <p class="bq-indicateur__chiffre"><span class="bq-indicateur__nombre">38</span><span class="bq-indicateur__unite">espèces</span></p>
+            <p class="bq-indicateur__ecart">Inventaire repris chaque saison</p>
+            <p class="bq-indicateur__pied" aria-hidden="true"><span>Hiver</span><span>Print.</span><span>Été</span><span>Aut.</span></p>
+          </article>
+          <article class="bq-indicateur planete-carte planete-carte--b" data-bq-indicateur data-bq-indicateur-valeurs="4,2 5,1 6,0 6,5" data-bq-pilote="externe" data-bq-scene="0.36 0.58" data-bq-scene-piece>
+            <header class="bq-indicateur__tete">
+              <p class="bq-indicateur__titre">Eau rendue par nuit</p>
+              <p class="bq-indicateur__note">Valeur d'exemple</p>
+            </header>
+            <p class="bq-indicateur__chiffre"><span class="bq-indicateur__nombre">6,5</span><span class="bq-indicateur__unite">litres</span></p>
+            <p class="bq-indicateur__ecart">Le granit la garde, puis la rend</p>
+          </article>
+          <article class="bq-indicateur planete-carte planete-carte--c" data-bq-indicateur data-bq-pilote="externe" data-bq-scene="0.58 0.8" data-bq-scene-piece>
+            <header class="bq-indicateur__tete">
+              <p class="bq-indicateur__titre">Masse du bloc</p>
+              <p class="bq-indicateur__note">Valeur d'exemple</p>
+            </header>
+            <p class="bq-indicateur__chiffre"><span class="bq-indicateur__nombre">1 240</span><span class="bq-indicateur__unite">kg</span></p>
+            <p class="bq-indicateur__ecart">Pesé à sec, avant plantation</p>
+          </article>
+        </div>
+
+        <div class="bq-scene__barre"></div>
+      </div>
+    </section>
+
+    <!-- 3. PLONGÉE : motion/video-scrub seule, un plan continu qui traverse les nuages -->
+    <section class="bq-video-scrub planete-plongee" data-bq-video-scrub data-bq-video-scrub-largeur="1280" id="plongee" aria-labelledby="titre-plongee">
+      <div class="bq-video-scrub__cadre">
+        <div class="bq-video-scrub__camera">
+          <video src="../../media/scenes-scroll/plongee-nuages.mp4" muted playsinline preload="metadata" aria-label="La caméra descend à travers une mer de nuages"></video>
+        </div>
+        <div class="bq-video-scrub__contenu planete-plongee__contenu">
+          <p class="planete-sur">Sous la couche</p>
+          <h2 id="titre-plongee">Puis on passe sous les nuages</h2>
+          <p>La visite se termine par la descente : douze minutes de passerelle dans le blanc, avant de retrouver la vallée.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- composants/bandeau-cta -->
+    <section class="bq-cta" id="visite" aria-labelledby="cta-titre">
+      <h2 class="bq-cta__phrase" id="cta-titre">Venez un matin de brume, c'est là que les îles <em>flottent</em> le mieux</h2>
+      <div class="bq-cta__action">
+        <a class="bq-cta__bouton" href="#visite">Réserver une visite guidée</a>
+        <dl class="bq-cta__pratique">
+          <dt>Durée</dt><dd>Une heure et demie, descente comprise</dd>
+          <dt>Groupes</dt><dd>Douze personnes au plus par départ</dd>
+          <dt>Saison</dt><dd>D'avril aux premières neiges</dd>
+        </dl>
+      </div>
+    </section>
+  </main>
+
+  <!-- composants/pied-de-page -->
+  <footer class="bq-pied" style="--bq-pied-colonnes: 2">
+    <div class="bq-pied__haut">
+      <div class="bq-pied__lieu">
+        <address class="bq-pied__adresse">
+          <strong>Jardin des Hauts</strong>
+          Route du Col<br>
+          00000 Ville-en-Montagne<br>
+          <a href="tel:+33000000000">00 00 00 00 00</a><br>
+          <a href="mailto:bonjour@exemple.fr">bonjour@exemple.fr</a>
+        </address>
+        <div>
+          <h2 class="bq-pied__titre">Horaires</h2>
+          <dl class="bq-pied__horaires">
+            <dt>Mercredi à dimanche</dt><dd>Départs à 9 h et 14 h</dd>
+            <dt>Lundi et mardi</dt><dd>Fermé, entretien des îles</dd>
+          </dl>
+        </div>
+      </div>
+      <div class="bq-pied__colonnes">
+        <nav aria-labelledby="pied-jardin">
+          <h2 class="bq-pied__titre" id="pied-jardin">Le jardin</h2>
+          <ul class="bq-pied__liens">
+            <li><a href="#ciel">Les îles</a></li>
+            <li><a href="#specimen">Le spécimen du mois</a></li>
+          </ul>
+        </nav>
+        <nav aria-labelledby="pied-pratique">
+          <h2 class="bq-pied__titre" id="pied-pratique">Pratique</h2>
+          <ul class="bq-pied__liens">
+            <li><a href="#plongee">La descente</a></li>
+            <li><a href="#visite">Réserver</a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+    <p class="bq-pied__signature" aria-hidden="true">Les Hauts</p>
+    <div class="bq-pied__bas">
+      <p class="bq-pied__droits">Lieu fictif, coordonnées factices, images générées</p>
+      <ul>
+        <li><a href="#ciel">Mentions légales</a></li>
+        <li><a href="#ciel">Confidentialité</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

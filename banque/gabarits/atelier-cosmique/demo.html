@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gabarit : atelier cosmique (studio créatif sombre)</title>
+  <link rel="stylesheet" href="../../socle/demo.css">
+  <!-- Thème du gabarit (le sélecteur de la barre des démos peut en poser un autre par-dessus) -->
+  <link rel="stylesheet" href="../../tokens/specimen-noir/tokens.css">
+  <!-- Pièces de la banque, chargées depuis leur dossier (aucune copie) -->
+  <link rel="stylesheet" href="../../composants/entete-navigation/entete-navigation.css">
+  <link rel="stylesheet" href="../../composants/boutons/boutons.css">
+  <link rel="stylesheet" href="../../fonds/soie/soie.css">
+  <link rel="stylesheet" href="../../fonds/grain/grain.css">
+  <link rel="stylesheet" href="../../motion/scene-epinglee/scene-epinglee.css">
+  <link rel="stylesheet" href="../../motion/mots-nets/mots-nets.css">
+  <link rel="stylesheet" href="../../motion/particules-image/particules-image.css">
+  <link rel="stylesheet" href="../../motion/orbe-verre/orbe-verre.css">
+  <link rel="stylesheet" href="../../motion/meduse-scroll/meduse-scroll.css">
+  <link rel="stylesheet" href="../../motion/revele-encre/revele-encre.css">
+  <link rel="stylesheet" href="../../composants/bandeau-cta/bandeau-cta.css">
+  <link rel="stylesheet" href="../../composants/pied-de-page/pied-de-page.css">
+  <link rel="stylesheet" href="./gabarit.css">
+  <script src="../../composants/entete-navigation/entete-navigation.js" defer></script>
+  <script src="../../fonds/soie/soie.js" defer></script>
+  <script src="../../motion/scene-epinglee/scene-epinglee.js" defer></script>
+  <script src="../../motion/mots-nets/mots-nets.js" defer></script>
+  <script src="../../motion/particules-image/particules-image.js" defer></script>
+  <script src="../../motion/orbe-verre/orbe-verre.js" defer></script>
+  <script src="../../motion/meduse-scroll/meduse-scroll.js" defer></script>
+  <script src="../../motion/revele-encre/revele-encre.js" defer></script>
+  <script src="../../socle/demo.js" defer></script>
+  <script src="./gabarit.js" defer></script>
+</head>
+<body>
+  <!-- composants/entete-navigation : transparent tant que le hero passe dessous -->
+  <a class="bq-entete__evitement" href="#contenu">Aller au contenu</a>
+  <header class="bq-entete" data-bq-entete data-bq-entete-hero="#ouverture">
+    <a class="bq-entete__marque" href="#ouverture">Atelier Périhélie</a>
+    <button class="bq-entete__bascule" type="button" aria-expanded="false" aria-controls="menu-principal" hidden>
+      <span class="bq-entete__bascule-traits" aria-hidden="true"></span>
+      <span class="bq-entete__bascule-texte">Menu</span>
+    </button>
+    <nav class="bq-entete__nav" id="menu-principal" aria-label="Navigation principale">
+      <ul class="bq-entete__liste">
+        <li><a href="#eclipse">L'éclipse</a></li>
+        <li><a href="#carte">La carte</a></li>
+        <li><a href="#bassin">Le bassin</a></li>
+        <li><a href="#rendu">Le rendu</a></li>
+      </ul>
+      <a class="bq-entete__action" href="#contact">Écrire à l'atelier</a>
+    </nav>
+  </header>
+
+  <main id="contenu" tabindex="-1">
+    <!-- 1. OUVERTURE : fonds/soie aux couleurs du thème, fonds/grain par-dessus, une boucle vidéo si elle existe -->
+    <section class="cosmos-hero bq-grain bq-grain--clair" id="ouverture" aria-labelledby="titre-hero">
+      <div data-bq-soie data-bq-soie-densite="4" data-bq-soie-largeur="1.5" data-bq-soie-vitesse="0.55" data-bq-soie-angle="-18"></div>
+      <!-- Boucle facultative : gabarit.js essaie le fichier, la soie reste seule s'il manque -->
+      <video class="cosmos-hero__film" data-gabarit-media="../../media/boucles-abstraites/nebuleuse-derive.mp4" muted loop playsinline preload="none" tabindex="-1" aria-hidden="true"></video>
+      <div class="cosmos-hero__texte">
+        <p class="cosmos-sur">Studio d'images et de mouvement, démonstration</p>
+        <h1 id="titre-hero">Nous fabriquons des ciels pour les salles obscures</h1>
+        <p class="cosmos-hero__chapo">Dômes de planétarium, scénographies de musée, fonds de scène : l'atelier dessine, anime et règle la lumière jusqu'au dernier projecteur.</p>
+        <a class="bq-bouton" href="#eclipse">Voir trois projets</a>
+      </div>
+      <button class="cosmos-hero__pause" type="button" aria-pressed="false" hidden>Mettre le fond en pause</button>
+    </section>
+
+    <!-- 2. ÉCLIPSE : motion/scene-epinglee donne l'heure, motion/particules-image forme l'image,
+         motion/mots-nets écrit la phrase -->
+    <section class="bq-scene cosmos-eclipse" data-bq-scene data-bq-scene-hauteur="420" id="eclipse" aria-labelledby="titre-eclipse">
+      <div class="bq-scene__cadre">
+        <figure class="bq-particules cosmos-eclipse__image" data-bq-particules data-bq-particules-dispersion="1.15" data-bq-particules-taille="0.8" data-bq-scene="0.03 0.44" data-bq-scene-sortie="0.82 0.97" data-bq-scene-piece data-bq-scene-garde>
+          <img src="./visuels/eclipse.svg" data-gabarit-media="../../media/espace/eclipse-anneau.png" width="1600" height="1000" alt="Éclipse annulaire : un anneau de lumière autour d'un disque noir, sur un champ d'étoiles" decoding="async">
+        </figure>
+        <div class="cosmos-eclipse__texte">
+          <p class="cosmos-sur">Projet 01, dôme de planétarium</p>
+          <h2 id="titre-eclipse" data-bq-mots-nets="net" data-bq-scene="0.4 0.58" data-bq-scene-sortie="0.8 0.92" data-bq-scene-piece>Une éclipse rejouée <em>point par point</em> pour une salle qui retient son souffle.</h2>
+          <p class="cosmos-eclipse__note" data-bq-scene="0.56 0.66" data-bq-scene-sortie="0.8 0.92" data-bq-scene-effet="fondu monte">Le film part d'un nuage d'étoiles, se resserre en anneau, puis laisse le noir revenir. Aucun raccord visible entre les projecteurs.</p>
+        </div>
+        <div class="bq-scene__barre"></div>
+      </div>
+    </section>
+
+    <!-- 3. CARTE : motion/orbe-verre, la bille suit le pointeur sur la carte du ciel -->
+    <section class="cosmos-carte" id="carte" aria-labelledby="titre-carte">
+      <figure class="bq-orbe cosmos-carte__orbe" data-bq-orbe data-bq-orbe-position="70% 42%" data-bq-orbe-rayon="0.23" data-bq-orbe-grossi="2">
+        <img src="./visuels/carte-ciel.svg" data-gabarit-media="../../media/espace/nebuleuse-rose.png" width="2000" height="1250" alt="Carte du ciel : constellations tracées sur un champ d'étoiles" loading="lazy" decoding="async">
+        <div class="bq-orbe__contenu">
+          <div class="cosmos-carte__texte">
+            <p class="cosmos-sur">Projet 02, salle des cartes d'un musée</p>
+            <h2 id="titre-carte">Une carte du ciel qu'on explore à la loupe</h2>
+            <p>Les visiteurs promènent une bille de verre sur la table : chaque constellation grossit, se déforme un peu, puis reprend sa place.</p>
+          </div>
+        </div>
+      </figure>
+    </section>
+
+    <!-- 4. BASSIN : seconde scène épinglée, motion/meduse-scroll en calque piloté, trois étapes -->
+    <section class="bq-scene cosmos-bassin" data-bq-scene data-bq-scene-hauteur="380" id="bassin" aria-labelledby="titre-bassin">
+      <div class="bq-scene__cadre">
+        <div class="bq-meduse cosmos-bassin__meduse" data-bq-meduse data-bq-meduse-depart="60% -24%" data-bq-meduse-arrivee="56% 122%" data-bq-meduse-ondulation="0.07" data-bq-scene="0 1" data-bq-scene-piece data-bq-scene-garde>
+          <div class="bq-meduse__cadre">
+            <img class="bq-meduse__objet" src="../../media/objets-surreels/meduse-verre.png" width="2048" height="2048" alt="">
+          </div>
+        </div>
+        <div class="cosmos-bassin__etapes">
+          <article class="cosmos-etape" data-bq-scene-sortie="0.24 0.32" data-bq-scene-effet="fondu monte">
+            <p class="cosmos-sur">Projet 03, aquarium de nuit</p>
+            <h2 id="titre-bassin">Une méduse de lumière traverse la salle</h2>
+            <p>Elle descend le long du grand mur d'images pendant que le public avance. Descendez avec elle.</p>
+          </article>
+          <article class="cosmos-etape cosmos-etape--droite" data-bq-scene="0.36 0.46" data-bq-scene-sortie="0.58 0.66" data-bq-scene-effet="fondu monte">
+            <p class="cosmos-sur">Le battement</p>
+            <h3>Elle bat, même quand personne ne bouge</h3>
+            <p>La pulsation vit dans le temps, la descente suit le pas des visiteurs : les deux ne se gênent jamais.</p>
+          </article>
+          <article class="cosmos-etape" data-bq-scene="0.7 0.8" data-bq-scene-effet="fondu monte">
+            <p class="cosmos-sur">La traîne</p>
+            <h3>Le plancton reste en arrière, puis remonte</h3>
+            <p>Chaque grain de lumière naît sous la cloche, dérive quelques secondes et s'éteint.</p>
+          </article>
+        </div>
+        <div class="bq-scene__barre"></div>
+      </div>
+    </section>
+
+    <!-- 5. RENDU : motion/revele-encre, du croquis au rendu -->
+    <section class="cosmos-rendu" id="rendu" aria-labelledby="titre-rendu">
+      <div class="cosmos-rendu__texte">
+        <p class="cosmos-sur">Méthode</p>
+        <h2 id="titre-rendu">Du croquis au rendu, sans rien cacher</h2>
+        <p>Chaque image commence au trait, sur fond sombre, avec ses lignes de construction. Passez le pointeur sur le croquis : l'encre découvre le rendu final. Au clavier, le bouton montre l'image entière.</p>
+      </div>
+      <figure class="bq-encre cosmos-rendu__image" data-bq-encre data-bq-encre-libelle="Voir le rendu" data-bq-encre-origine="50% 50%">
+        <div class="bq-encre__cadre">
+          <img src="./visuels/planete-croquis.svg" width="1500" height="1200" alt="Croquis au trait d'une planète à anneaux, avec ses lignes de construction" loading="lazy" decoding="async">
+          <img class="bq-encre__dessus" src="./visuels/planete-rendu.svg" width="1500" height="1200" alt="La même planète rendue : globe bleu, anneaux clairs, une lune" loading="lazy" decoding="async">
+        </div>
+        <figcaption>Planète à anneaux, étude pour un fond de scène. Visuels dessinés pour la démonstration.</figcaption>
+      </figure>
+    </section>
+
+    <!-- composants/bandeau-cta -->
+    <section class="bq-cta" id="contact" aria-labelledby="cta-titre">
+      <h2 class="bq-cta__phrase" id="cta-titre">Vous avez une salle noire et une idée de <em>ciel</em> : parlons-en</h2>
+      <div class="bq-cta__action">
+        <a class="bq-cta__bouton" href="#contact">Écrire à l'atelier</a>
+        <dl class="bq-cta__pratique">
+          <dt>Formats</dt><dd>Dôme, mur d'images, fond de scène</dd>
+          <dt>Livraison</dt><dd>Fichiers calés salle par salle</dd>
+          <dt>Réponse</dt><dd>Sous quelques jours ouvrés</dd>
+        </dl>
+      </div>
+    </section>
+  </main>
+
+  <!-- composants/pied-de-page -->
+  <footer class="bq-pied" style="--bq-pied-colonnes: 2">
+    <div class="bq-pied__haut">
+      <div class="bq-pied__lieu">
+        <address class="bq-pied__adresse">
+          <strong>Atelier Périhélie</strong>
+          Quai des Verriers<br>
+          00000 Ville-sur-Fleuve<br>
+          <a href="tel:+33000000000">00 00 00 00 00</a><br>
+          <a href="mailto:bonjour@exemple.fr">bonjour@exemple.fr</a>
+        </address>
+        <div>
+          <h2 class="bq-pied__titre">Visites</h2>
+          <dl class="bq-pied__horaires">
+            <dt>Lundi à vendredi</dt><dd>Sur rendez-vous</dd>
+            <dt>Samedi</dt><dd>Projection d'essai, salle noire</dd>
+          </dl>
+        </div>
+      </div>
+      <div class="bq-pied__colonnes">
+        <nav aria-labelledby="pied-projets">
+          <h2 class="bq-pied__titre" id="pied-projets">Projets</h2>
+          <ul class="bq-pied__liens">
+            <li><a href="#eclipse">L'éclipse</a></li>
+            <li><a href="#carte">La carte du ciel</a></li>
+            <li><a href="#bassin">Le bassin</a></li>
+          </ul>
+        </nav>
+        <nav aria-labelledby="pied-atelier">
+          <h2 class="bq-pied__titre" id="pied-atelier">L'atelier</h2>
+          <ul class="bq-pied__liens">
+            <li><a href="#rendu">La méthode</a></li>
+            <li><a href="#contact">Écrire</a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+    <p class="bq-pied__signature" aria-hidden="true">Périhélie</p>
+    <div class="bq-pied__bas">
+      <p class="bq-pied__droits">Studio fictif, coordonnées factices, visuels de démonstration</p>
+      <ul>
+        <li><a href="#ouverture">Mentions légales</a></li>
+        <li><a href="#ouverture">Confidentialité</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

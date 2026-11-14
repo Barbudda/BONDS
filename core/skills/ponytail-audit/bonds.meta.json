@@ -1,0 +1,22 @@
+{
+  "source": "https://github.com/DietrichGebert/ponytail",
+  "sourceType": "github",
+  "licence": "MIT",
+  "langue": "en",
+  "statut": "non-testé",
+  "runtime": "markdown",
+  "plateformes": [],
+  "tags": [
+    "simplicité",
+    "revue",
+    "yagni"
+  ],
+  "categories": [
+    "vitrine-premium",
+    "app-premium"
+  ],
+  "resume_fr": "Audit complet d’un dépôt : bugs, failles, tenue en charge, tests manquants, lenteurs et code à supprimer, classés et expliqués simplement.",
+  "importe_le": "2026-11-14",
+  "derniere_verif": null,
+  "note": "version 5.3.3 ; skills seulement, sans les hooks Node du plugin (barre d’état, tableau CSV, webhook). Demande d’Hugo du 2026-11-14 : à utiliser dans tous les projets."
+}

@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "genere_le": "2026-11-14T01:00:20.574Z",
-  "bondsCommit": "ae20461db8771d7d5e3f89d2352fe6ef9fc16f85",
+  "genere_le": "2026-11-14T15:55:32.497Z",
+  "bondsCommit": "10f73dab80d3b4014b5f7defc46ae27818d706fd",
   "compte": {
-    "core": 304,
+    "core": 310,
     "annexe": 811
   },
   "assets": [
@@ -6202,6 +6202,189 @@
       "importe_le": "2026-11-04",
       "derniere_verif": null,
       "note": "Tourne dans la session principale car un sous-agent ne peut pas en lancer d’autres. CONTRAT.md est le contrat commun lu par chaque sous-agent."
+    },
+    {
+      "id": "skill:ponytail",
+      "type": "skill",
+      "tier": "core",
+      "name": "ponytail",
+      "path": "core/skills/ponytail",
+      "description": "Lazy senior dev mode: the smallest change that fully solves the task, and a reply a busy human understands in one read. Use on any coding task (writing, fixing, refactoring, reviewing, choosing dependencies) and when the user says \"ponytail\", \"be lazy\", \"simplest solution\", \"yagni\", or complains about over-engineering or bloat. Levels: lite, full (default), ultra.",
+      "hash": "fd66456163cb2e5bc2004ff8f52de851e4e1c90a",
+      "tools": [],
+      "source": "https://github.com/DietrichGebert/ponytail",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [
+        "simplicité",
+        "revue",
+        "yagni"
+      ],
+      "categories": [
+        "vitrine-premium",
+        "app-premium"
+      ],
+      "resume_fr": "Mode « senior paresseux » : la plus petite modification qui résout tout, stdlib d’abord, pas d’abstraction non demandée, une ligne de fin sur ce qui a été sauté et les risques.",
+      "importe_le": "2026-11-14",
+      "derniere_verif": null,
+      "note": "version 5.3.3 ; skills seulement, sans les hooks Node du plugin (barre d’état, tableau CSV, webhook). Demande d’Hugo du 2026-11-14 : à utiliser dans tous les projets.",
+      "frontmatter": {
+        "argument-hint": "[lite|full|ultra|off]"
+      }
+    },
+    {
+      "id": "skill:ponytail-audit",
+      "type": "skill",
+      "tier": "core",
+      "name": "ponytail-audit",
+      "path": "core/skills/ponytail-audit",
+      "description": "Quality audit of a whole repo: bugs, security holes, what breaks under real load, risky code without tests, slow paths, and what to delete, merge or split. Ranked, each finding explained in plain English. One-shot report, changes nothing. Use for \"audit this codebase\", \"review the whole repo\", \"find bloat\", \"what can I delete\", /ponytail-audit.",
+      "hash": "580ae673a78aeff7cbe4b89c9c831a415597f535",
+      "tools": [],
+      "source": "https://github.com/DietrichGebert/ponytail",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [
+        "simplicité",
+        "revue",
+        "yagni"
+      ],
+      "categories": [
+        "vitrine-premium",
+        "app-premium"
+      ],
+      "resume_fr": "Audit complet d’un dépôt : bugs, failles, tenue en charge, tests manquants, lenteurs et code à supprimer, classés et expliqués simplement.",
+      "importe_le": "2026-11-14",
+      "derniere_verif": null,
+      "note": "version 5.3.3 ; skills seulement, sans les hooks Node du plugin (barre d’état, tableau CSV, webhook). Demande d’Hugo du 2026-11-14 : à utiliser dans tous les projets."
+    },
+    {
+      "id": "skill:ponytail-debt",
+      "type": "skill",
+      "tier": "core",
+      "name": "ponytail-debt",
+      "path": "core/skills/ponytail-debt",
+      "description": "List every `shortcut:` comment (and older `ponytail:` ones) as a debt ledger. One-shot report, changes nothing. Use for \"ponytail debt\", \"what did ponytail defer\", \"list the shortcuts\", /ponytail-debt.",
+      "hash": "d3dc6979948079e7b86f4ae58e2852d5c738f19c",
+      "tools": [],
+      "source": "https://github.com/DietrichGebert/ponytail",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [
+        "simplicité",
+        "revue",
+        "yagni"
+      ],
+      "categories": [
+        "vitrine-premium",
+        "app-premium"
+      ],
+      "resume_fr": "Registre des raccourcis assumés : collecte les commentaires shortcut: avec leur plafond et leur déclencheur de mise à niveau.",
+      "importe_le": "2026-11-14",
+      "derniere_verif": null,
+      "note": "version 5.3.3 ; skills seulement, sans les hooks Node du plugin (barre d’état, tableau CSV, webhook). Demande d’Hugo du 2026-11-14 : à utiliser dans tous les projets."
+    },
+    {
+      "id": "skill:ponytail-gain",
+      "type": "skill",
+      "tier": "core",
+      "name": "ponytail-gain",
+      "path": "core/skills/ponytail-gain",
+      "description": "Show ponytail's measured savings (code, cost, speed) from the benchmark. One-shot display. Use for /ponytail-gain, \"what does ponytail save\", \"ponytail impact\".",
+      "hash": "7c2d8e1beb6935cb804ea7e0cf7589f21859f994",
+      "tools": [],
+      "source": "https://github.com/DietrichGebert/ponytail",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [
+        "simplicité",
+        "revue",
+        "yagni"
+      ],
+      "categories": [
+        "vitrine-premium",
+        "app-premium"
+      ],
+      "resume_fr": "Affiche le tableau des gains mesurés par le benchmark ponytail (code, coût, temps) ; chiffres de l’éditeur, pas du projet.",
+      "importe_le": "2026-11-14",
+      "derniere_verif": null,
+      "note": "version 5.3.3 ; skills seulement, sans les hooks Node du plugin (barre d’état, tableau CSV, webhook). Demande d’Hugo du 2026-11-14 : à utiliser dans tous les projets."
+    },
+    {
+      "id": "skill:ponytail-help",
+      "type": "skill",
+      "tier": "core",
+      "name": "ponytail-help",
+      "path": "core/skills/ponytail-help",
+      "description": "Quick reference for ponytail levels, skills and commands. One-shot display. Use for /ponytail-help, \"ponytail help\", \"how do I use ponytail\".",
+      "hash": "7ad8a0d2a62c2548774b325099275774abf12088",
+      "tools": [],
+      "source": "https://github.com/DietrichGebert/ponytail",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [
+        "simplicité",
+        "revue",
+        "yagni"
+      ],
+      "categories": [
+        "vitrine-premium",
+        "app-premium"
+      ],
+      "resume_fr": "Aide-mémoire des niveaux (lite, full, ultra) et des commandes ponytail.",
+      "importe_le": "2026-11-14",
+      "derniere_verif": null,
+      "note": "version 5.3.3 ; skills seulement, sans les hooks Node du plugin (barre d’état, tableau CSV, webhook). Demande d’Hugo du 2026-11-14 : à utiliser dans tous les projets."
+    },
+    {
+      "id": "skill:ponytail-review",
+      "type": "skill",
+      "tier": "core",
+      "name": "ponytail-review",
+      "path": "core/skills/ponytail-review",
+      "description": "Quality review of a change: is the logic right, is it safe, does it hold under real load, is risky code tested, is it fast enough, and is every line needed. Reads the connected code, not only the diff. Each finding is explained in plain English. Use for \"review this\", \"code review\", \"review the last commit\", \"review my PR\", \"is this over-engineered\", /ponytail-review.",
+      "hash": "63e37d7c85306336637c9e7e87898f1d10bad818",
+      "tools": [],
+      "source": "https://github.com/DietrichGebert/ponytail",
+      "sourceType": "github",
+      "licence": "MIT",
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [
+        "simplicité",
+        "revue",
+        "yagni"
+      ],
+      "categories": [
+        "vitrine-premium",
+        "app-premium"
+      ],
+      "resume_fr": "Revue d’un diff par ordre d’importance (juste, sûr, tient la charge, testé, rapide, sobre), chaque constat avec cas concret, correctif minimal et conséquence.",
+      "importe_le": "2026-11-14",
+      "derniere_verif": null,
+      "note": "version 5.3.3 ; skills seulement, sans les hooks Node du plugin (barre d’état, tableau CSV, webhook). Demande d’Hugo du 2026-11-14 : à utiliser dans tous les projets."
     },
     {
       "id": "skill:portfolio-de-recrutement",

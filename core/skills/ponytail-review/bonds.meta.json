@@ -1,0 +1,22 @@
+{
+  "source": "https://github.com/DietrichGebert/ponytail",
+  "sourceType": "github",
+  "licence": "MIT",
+  "langue": "en",
+  "statut": "non-testé",
+  "runtime": "markdown",
+  "plateformes": [],
+  "tags": [
+    "simplicité",
+    "revue",
+    "yagni"
+  ],
+  "categories": [
+    "vitrine-premium",
+    "app-premium"
+  ],
+  "resume_fr": "Revue d’un diff par ordre d’importance (juste, sûr, tient la charge, testé, rapide, sobre), chaque constat avec cas concret, correctif minimal et conséquence.",
+  "importe_le": "2026-11-14",
+  "derniere_verif": null,
+  "note": "version 5.3.3 ; skills seulement, sans les hooks Node du plugin (barre d’état, tableau CSV, webhook). Demande d’Hugo du 2026-11-14 : à utiliser dans tous les projets."
+}

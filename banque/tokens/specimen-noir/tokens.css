@@ -1,0 +1,65 @@
+/* Thème « spécimen noir » : vitrine de muséum. Fond quasi noir (ni noir pur, ni violet),
+   texte ivoire, un seul accent bleu cobalt, mono pour les données.
+   Polices : Red Hat Display (titres), Red Hat Text (texte), Red Hat Mono (données, légendes).
+   Thème sombre d'origine : pas de variante claire. */
+@import url("https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@300..900&family=Red+Hat+Text:wght@300..700&family=Red+Hat+Mono:wght@400;500&display=swap");
+
+:root {
+  color-scheme: dark;
+
+  /* Couleurs */
+  --c-fond: #0b0c0e;
+  --c-surface: #14161a;
+  --c-surface-2: #1e2127;
+  --c-texte: #ece6d8;
+  --c-texte-doux: #a49e91;
+  --c-trait: #2b2f37;
+  --c-accent: #2e5fd6;
+  --c-accent-texte: #f6f1e6;
+  --c-accent-doux: #141f3f;
+  --c-focus: #9db8ff;
+
+  /* Typographie */
+  --f-titre: "Red Hat Display", system-ui, sans-serif;
+  --f-texte: "Red Hat Text", system-ui, sans-serif;
+  --f-mono: "Red Hat Mono", ui-monospace, monospace;
+  --t-xs: 0.75rem;
+  --t-s: 0.875rem;
+  --t-m: 1rem;
+  --t-l: clamp(1.125rem, 1rem + 0.4vw, 1.3rem);
+  --t-xl: clamp(1.4rem, 1.2rem + 0.9vw, 1.9rem);
+  --t-2xl: clamp(1.9rem, 1.5rem + 1.8vw, 3rem);
+  --t-3xl: clamp(2.6rem, 1.9rem + 3.2vw, 4.6rem);
+  --t-hero: clamp(3.2rem, 2rem + 6vw, 8rem);
+  --lh-serre: 1.04;
+  --lh-texte: 1.55;
+  --ls-titre: -0.025em;
+
+  /* Espace et forme */
+  --e-1: 4px;
+  --e-2: 8px;
+  --e-3: 12px;
+  --e-4: 16px;
+  --e-5: 24px;
+  --e-6: 40px;
+  --e-7: 64px;
+  --e-8: 104px;
+  --e-9: 160px;
+  --r-s: 2px;
+  --r-m: 3px;
+  --r-l: 8px;
+  --ombre-s: 0 1px 2px rgb(0 0 0 / 0.5);
+  --ombre-m: 0 18px 44px -18px rgb(0 0 0 / 0.75);
+  --largeur-max: 1240px;
+  --gouttiere: clamp(16px, 4vw, 48px);
+
+  /* Mouvement */
+  --ease-sortie: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-entree: cubic-bezier(0.7, 0, 0.84, 0);
+  --ease-entree-sortie: cubic-bezier(0.65, 0, 0.35, 1);
+  --ease-ressort: linear(0, 0.18 7%, 0.66 18%, 0.94 28%, 1.05 37%, 1.06 45%, 1.02 58%, 0.995 72%, 1);
+  --d-rapide: 160ms;
+  --d-moyen: 280ms;
+  --d-lent: 520ms;
+  --d-tres-lent: 900ms;
+}

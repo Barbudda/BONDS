@@ -1,0 +1,75 @@
+{
+  "id": "tokens/specimen-noir",
+  "titre": "Spécimen noir",
+  "categorie": "tokens",
+  "resume": "Vitrine de muséum : fond quasi noir, texte ivoire, un accent bleu cobalt, mono pour les données. Pour un objet ou un spécimen présenté seul, entouré de mesures.",
+  "tags": [
+    "thème",
+    "sombre",
+    "muséum",
+    "données",
+    "mono",
+    "cobalt"
+  ],
+  "fichiers": [
+    "tokens.css",
+    "tokens.json"
+  ],
+  "dependances": [
+    "Google Fonts : Red Hat Display, Red Hat Text, Red Hat Mono"
+  ],
+  "polices": [
+    "Red Hat Display",
+    "Red Hat Text",
+    "Red Hat Mono"
+  ],
+  "reglages": [
+    {
+      "nom": "--c-accent",
+      "defaut": "#2e5fd6",
+      "effet": "l'unique accent ; à changer avec --c-accent-texte et --c-accent-doux"
+    },
+    {
+      "nom": "--c-fond",
+      "defaut": "#0b0c0e",
+      "effet": "fond de page"
+    },
+    {
+      "nom": "--f-titre",
+      "defaut": "Red Hat Display",
+      "effet": "police des titres"
+    },
+    {
+      "nom": "--f-texte",
+      "defaut": "Red Hat Text",
+      "effet": "police du texte"
+    },
+    {
+      "nom": "--f-mono",
+      "defaut": "Red Hat Mono",
+      "effet": "police des données et des légendes"
+    },
+    {
+      "nom": "--r-l",
+      "defaut": "8px",
+      "effet": "rayon des cartes"
+    },
+    {
+      "nom": "--t-hero",
+      "defaut": "clamp(3.2rem, 2rem + 6vw, 8rem)",
+      "effet": "taille du plus grand titre"
+    }
+  ],
+  "contrastes": {
+    "texte-doux sur fond": "7,34:1",
+    "accent-texte sur accent": "5,01:1",
+    "accent en texte sur fond": "3,47:1"
+  },
+  "reduced_motion": "Le thème ne déclenche aucune animation. Dans la planche, les pastilles changent de place sans transition.",
+  "poids": "2,0 ko CSS + 1,9 ko JSON",
+  "compatibilite": "Navigateurs evergreen ; --ease-ressort utilise linear() (Chrome 113, Firefox 112, Safari 17.2).",
+  "source": "original",
+  "licence": "usage libre dans les projets d'Hugo",
+  "statut": "non-testé",
+  "cree": "2026-11-13"
+}

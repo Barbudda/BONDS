@@ -1,0 +1,75 @@
+{
+  "id": "tokens/ciel-vivant",
+  "titre": "Ciel vivant",
+  "categorie": "tokens",
+  "resume": "Blanc nuage et gris perle, accent vert mousse, grotesque large. Pour des îles et des spécimens détourés posés sur un ciel clair, avec des cartes de données autour.",
+  "tags": [
+    "thème",
+    "clair",
+    "ciel",
+    "nature",
+    "grotesque",
+    "large"
+  ],
+  "fichiers": [
+    "tokens.css",
+    "tokens.json"
+  ],
+  "dependances": [
+    "Google Fonts : Unbounded, Onest, Azeret Mono"
+  ],
+  "polices": [
+    "Unbounded",
+    "Onest",
+    "Azeret Mono"
+  ],
+  "reglages": [
+    {
+      "nom": "--c-accent",
+      "defaut": "#4c6a2a",
+      "effet": "l'unique accent ; à changer avec --c-accent-texte et --c-accent-doux"
+    },
+    {
+      "nom": "--c-fond",
+      "defaut": "#f3f5f3",
+      "effet": "fond de page"
+    },
+    {
+      "nom": "--f-titre",
+      "defaut": "Unbounded",
+      "effet": "police des titres"
+    },
+    {
+      "nom": "--f-texte",
+      "defaut": "Onest",
+      "effet": "police du texte"
+    },
+    {
+      "nom": "--f-mono",
+      "defaut": "Azeret Mono",
+      "effet": "police des données et des légendes"
+    },
+    {
+      "nom": "--r-l",
+      "defaut": "22px",
+      "effet": "rayon des cartes"
+    },
+    {
+      "nom": "--t-hero",
+      "defaut": "clamp(2.3rem, 1.3rem + 4.6vw, 6.2rem)",
+      "effet": "taille du plus grand titre"
+    }
+  ],
+  "contrastes": {
+    "texte-doux sur fond": "6,26:1",
+    "accent-texte sur accent": "5,81:1",
+    "accent en texte sur fond": "5,63:1"
+  },
+  "reduced_motion": "Le thème ne déclenche aucune animation. Dans la planche, les pastilles changent de place sans transition.",
+  "poids": "2,0 ko CSS + 1,9 ko JSON",
+  "compatibilite": "Navigateurs evergreen ; --ease-ressort utilise linear() (Chrome 113, Firefox 112, Safari 17.2).",
+  "source": "original",
+  "licence": "usage libre dans les projets d'Hugo",
+  "statut": "non-testé",
+  "cree": "2026-11-13"
+}

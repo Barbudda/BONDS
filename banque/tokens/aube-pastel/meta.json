@@ -1,0 +1,75 @@
+{
+  "id": "tokens/aube-pastel",
+  "titre": "Aube pastel",
+  "categorie": "tokens",
+  "resume": "Clair et poudré : fond rose d'aube, surfaces pêche et lilas, encre prune, accent rose ancien, serif éditoriale. Pour les mondes oniriques, le bien-être, l'édition.",
+  "tags": [
+    "thème",
+    "clair",
+    "pastel",
+    "onirique",
+    "éditorial",
+    "serif"
+  ],
+  "fichiers": [
+    "tokens.css",
+    "tokens.json"
+  ],
+  "dependances": [
+    "Google Fonts : Bodoni Moda, Hanken Grotesk, Spline Sans Mono"
+  ],
+  "polices": [
+    "Bodoni Moda",
+    "Hanken Grotesk",
+    "Spline Sans Mono"
+  ],
+  "reglages": [
+    {
+      "nom": "--c-accent",
+      "defaut": "#9a4764",
+      "effet": "l'unique accent ; à changer avec --c-accent-texte et --c-accent-doux"
+    },
+    {
+      "nom": "--c-fond",
+      "defaut": "#f6eee9",
+      "effet": "fond de page"
+    },
+    {
+      "nom": "--f-titre",
+      "defaut": "Bodoni Moda",
+      "effet": "police des titres"
+    },
+    {
+      "nom": "--f-texte",
+      "defaut": "Hanken Grotesk",
+      "effet": "police du texte"
+    },
+    {
+      "nom": "--f-mono",
+      "defaut": "Spline Sans Mono",
+      "effet": "police des données et des légendes"
+    },
+    {
+      "nom": "--r-l",
+      "defaut": "20px",
+      "effet": "rayon des cartes"
+    },
+    {
+      "nom": "--t-hero",
+      "defaut": "clamp(3.2rem, 2rem + 6vw, 8rem)",
+      "effet": "taille du plus grand titre"
+    }
+  ],
+  "contrastes": {
+    "texte-doux sur fond": "5,98:1",
+    "accent-texte sur accent": "5,64:1",
+    "accent en texte sur fond": "5,30:1"
+  },
+  "reduced_motion": "Le thème ne déclenche aucune animation. Dans la planche, les pastilles changent de place sans transition.",
+  "poids": "2,0 ko CSS + 2,0 ko JSON",
+  "compatibilite": "Navigateurs evergreen ; --ease-ressort utilise linear() (Chrome 113, Firefox 112, Safari 17.2).",
+  "source": "original",
+  "licence": "usage libre dans les projets d'Hugo",
+  "statut": "non-testé",
+  "cree": "2026-11-13"
+}

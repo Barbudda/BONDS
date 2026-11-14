@@ -1,0 +1,33 @@
+{
+  "id": "media/espace",
+  "titre": "Espace et cosmos",
+  "categorie": "media",
+  "resume": "Heros de sites tech, science, musique, événements nocturnes. Préférer le fond noir pour poser du texte clair ; recadrer en object-position sur l'astre.",
+  "tags": [
+    "généré",
+    "higgsfield",
+    "image",
+    "espace"
+  ],
+  "fichiers": [
+    "nebuleuse-rose.png",
+    "planete-jardin.png",
+    "eclipse-anneau.png",
+    "lune-surface.png",
+    "galaxie-spirale.png",
+    "anneaux-planete.png"
+  ],
+  "dependances": [],
+  "vignette": "nebuleuse-rose.png",
+  "reglages": [
+    {
+      "nom": "recettes.json → packs.espace",
+      "defaut": "nano_banana_pro",
+      "effet": "modèle, paramètres et prompts pour régénérer ou décliner"
+    }
+  ],
+  "source": "généré avec Higgsfield (recettes dans banque/media/recettes.json)",
+  "licence": "à vérifier selon les conditions Higgsfield du compte au moment de la génération ; créditer « image générée » si publié",
+  "statut": "non-testé",
+  "cree": "2026-11-14"
+}

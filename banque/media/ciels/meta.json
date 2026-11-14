@@ -1,0 +1,33 @@
+{
+  "id": "media/ciels",
+  "titre": "Ciels de fond",
+  "categorie": "media",
+  "resume": "Le fond derrière les îles et spécimens détourés : ciel en cover, objets PNG en couches par-dessus (motion/flottants, motion/parallaxe). Un ciel clair et nuageux donne l'effet « planète vivante », un ciel nocturne l'effet galerie.",
+  "tags": [
+    "généré",
+    "higgsfield",
+    "image",
+    "ciels"
+  ],
+  "fichiers": [
+    "ciel-cumulus-clair.png",
+    "ciel-bleu-cumulus.png",
+    "ciel-aube-pastel.png",
+    "ciel-orage.png",
+    "ciel-nuit-voie-lactee.png",
+    "ciel-au-dessus-nuages.png"
+  ],
+  "dependances": [],
+  "vignette": "ciel-cumulus-clair.png",
+  "reglages": [
+    {
+      "nom": "recettes.json → packs.ciels",
+      "defaut": "nano_banana_pro",
+      "effet": "modèle, paramètres et prompts pour régénérer ou décliner"
+    }
+  ],
+  "source": "généré avec Higgsfield (recettes dans banque/media/recettes.json)",
+  "licence": "à vérifier selon les conditions Higgsfield du compte au moment de la génération ; créditer « image générée » si publié",
+  "statut": "non-testé",
+  "cree": "2026-11-13"
+}

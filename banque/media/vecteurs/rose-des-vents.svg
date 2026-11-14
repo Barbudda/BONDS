@@ -1,0 +1,21 @@
+<svg viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg" width="1024" height="1024">
+  <title>Nautical compass rose</title>
+  <rect width="1024" height="1024" fill="#ffffff" />
+  <g id="compass" stroke="#153b52" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <g id="rings" fill="none">
+      <circle cx="512" cy="512" r="412" />
+      <circle cx="512" cy="512" r="394" />
+      <circle cx="512" cy="512" r="302" />
+      <circle cx="512" cy="512" r="288" />
+      <path d="M234 234 278 278 M746 278 790 234 M746 746 790 790 M234 790 278 746" />
+    </g>
+    <g id="intercardinal-points" fill="#ffffff">
+      <path d="M316 316 512 434 708 316 590 512 708 708 512 590 316 708 434 512Z" />
+      <path d="M316 316 708 708 M708 316 316 708" fill="none" />
+    </g>
+    <g id="cardinal-points" fill="#ffffff">
+      <path d="M512 16 578 442 1008 512 578 582 512 1008 446 582 16 512 446 442Z" />
+      <path d="M512 16V1008 M16 512H1008 M446 442 512 512 578 442 M446 582 512 512 578 582" fill="none" />
+    </g>
+  </g>
+</svg>

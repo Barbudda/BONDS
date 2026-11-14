@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Boucles oniriques et abstraites</title>
+  <link rel="stylesheet" href="../../socle/demo.css">
+  <script src="../../socle/demo.js" defer></script>
+  <style>
+    .planche { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: var(--e-5); padding: var(--e-6) var(--gouttiere); }
+    figure { margin: 0; }
+    figure img, figure video { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: var(--r-m); background: var(--c-surface); }
+    figcaption { font-size: var(--t-xs); color: var(--c-texte-doux); margin-top: var(--e-2); line-height: 1.45; }
+    figcaption code { color: var(--c-texte); font-family: var(--f-mono); }
+  </style>
+</head>
+<body>
+  <main class="planche">
+    <figure><video src="nuages-derive.mp4" muted loop playsinline preload="metadata" onmouseenter="this.play()" onmouseleave="this.pause()"></video><figcaption><code>nuages-derive</code> Soft clouds drifting slowly across a pastel sky, static camera.</figcaption></figure>
+    <figure><video src="rubans-soie.mp4" muted loop playsinline preload="metadata" onmouseenter="this.play()" onmouseleave="this.pause()"></video><figcaption><code>rubans-soie</code> Abstract flowing silk ribbons slowly folding in space, iridescent pale tones on a light background.</figcaption></figure>
+    <figure><video src="metal-liquide.mp4" muted loop playsinline preload="metadata" onmouseenter="this.play()" onmouseleave="this.pause()"></video><figcaption><code>metal-liquide</code> A chrome liquid blob slowly morphing in a soft grey studio, gentle reflections.</figcaption></figure>
+    <figure><video src="aurore.mp4" muted loop playsinline preload="metadata" onmouseenter="this.play()" onmouseleave="this.pause()"></video><figcaption><code>aurore</code> Aurora borealis rippling slowly over a dark mountain ridge, static camera, stars.</figcaption></figure>
+    <figure><video src="encre-eau.mp4" muted loop playsinline preload="metadata" onmouseenter="this.play()" onmouseleave="this.pause()"></video><figcaption><code>encre-eau</code> Clouds of dark ink slowly blooming in clear water against a white background.</figcaption></figure>
+    <figure><video src="cristal-tournant.mp4" muted loop playsinline preload="metadata" onmouseenter="this.play()" onmouseleave="this.pause()"></video><figcaption><code>cristal-tournant</code> A faceted clear crystal slowly rotating on a dark background, rainbow light refractions.</figcaption></figure>
+    <figure><video src="poussiere-lumiere.mp4" muted loop playsinline preload="metadata" onmouseenter="this.play()" onmouseleave="this.pause()"></video><figcaption><code>poussiere-lumiere</code> Dust particles floating slowly in a single beam of warm light in a dark room.</figcaption></figure>
+    <figure><video src="cascade-nuages.mp4" muted loop playsinline preload="metadata" onmouseenter="this.play()" onmouseleave="this.pause()"></video><figcaption><code>cascade-nuages</code> A waterfall pouring off a cliff edge into a sea of clouds, slow motion, static camera.</figcaption></figure>
+  </main>
+</body>
+</html>

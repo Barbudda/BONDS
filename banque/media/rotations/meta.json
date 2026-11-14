@@ -1,0 +1,32 @@
+{
+  "id": "media/rotations",
+  "titre": "Rotations pour le scroll",
+  "categorie": "media",
+  "resume": "Un spécimen qui fait un tour sur lui-même pendant que la page défile (motion/video-scrub). Fond uni : poser la vidéo en mix-blend-mode ou sur la même couleur que la section. Encoder avec une image clé par frame.",
+  "tags": [
+    "généré",
+    "higgsfield",
+    "video",
+    "rotations"
+  ],
+  "fichiers": [
+    "rotation-ile-mousse.mp4",
+    "rotation-cristaux-noir.mp4",
+    "rotation-fleurs-noir.mp4",
+    "rotation-glace.mp4",
+    "rotation-sphere-chrome.mp4",
+    "rotation-ile-ciel.mp4"
+  ],
+  "dependances": [],
+  "reglages": [
+    {
+      "nom": "recettes.json → packs.rotations",
+      "defaut": "seedance_2_0",
+      "effet": "modèle, paramètres et prompts pour régénérer ou décliner"
+    }
+  ],
+  "source": "généré avec Higgsfield (recettes dans banque/media/recettes.json)",
+  "licence": "à vérifier selon les conditions Higgsfield du compte au moment de la génération ; créditer « image générée » si publié",
+  "statut": "non-testé",
+  "cree": "2026-11-13"
+}

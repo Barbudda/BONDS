@@ -1,0 +1,41 @@
+{
+  "id": "media/mondes",
+  "titre": "Mondes oniriques",
+  "categorie": "media",
+  "resume": "Heros et sections plein cadre de sites créatifs, en object-fit: cover sous un voile (composants/photo). Laisser respirer : un monde par écran, texte posé dans la zone calme.",
+  "tags": [
+    "généré",
+    "higgsfield",
+    "image",
+    "mondes"
+  ],
+  "fichiers": [
+    "lac-brume-barque.png",
+    "montagnes-pastel-soleil.png",
+    "mer-de-nuages-nuit.png",
+    "vallee-fleurs.png",
+    "pavillon-mer.png",
+    "escalier-nuages.png",
+    "lune-dunes.png",
+    "serre-foret-neige.png",
+    "archipel-flottant.png",
+    "bibliotheque-ciel.png",
+    "foret-lumiere.png",
+    "porte-desert.png",
+    "jardin-brume.png",
+    "grotte-cristal.png"
+  ],
+  "dependances": [],
+  "vignette": "lac-brume-barque.png",
+  "reglages": [
+    {
+      "nom": "recettes.json → packs.mondes",
+      "defaut": "nano_banana_pro",
+      "effet": "modèle, paramètres et prompts pour régénérer ou décliner"
+    }
+  ],
+  "source": "généré avec Higgsfield (recettes dans banque/media/recettes.json)",
+  "licence": "à vérifier selon les conditions Higgsfield du compte au moment de la génération ; créditer « image générée » si publié",
+  "statut": "non-testé",
+  "cree": "2026-11-13"
+}

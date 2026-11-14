@@ -1,0 +1,34 @@
+{
+  "id": "media/boucles-reves",
+  "titre": "Boucles oniriques et abstraites",
+  "categorie": "media",
+  "resume": "Fonds de hero vivants pour sites créatifs, en <video autoplay muted loop playsinline> sous un voile, avec bouton pause (composants/hero-plein-cadre).",
+  "tags": [
+    "généré",
+    "higgsfield",
+    "video",
+    "boucles-reves"
+  ],
+  "fichiers": [
+    "nuages-derive.mp4",
+    "rubans-soie.mp4",
+    "metal-liquide.mp4",
+    "aurore.mp4",
+    "encre-eau.mp4",
+    "cristal-tournant.mp4",
+    "poussiere-lumiere.mp4",
+    "cascade-nuages.mp4"
+  ],
+  "dependances": [],
+  "reglages": [
+    {
+      "nom": "recettes.json → packs.boucles-reves",
+      "defaut": "seedance_2_0",
+      "effet": "modèle, paramètres et prompts pour régénérer ou décliner"
+    }
+  ],
+  "source": "généré avec Higgsfield (recettes dans banque/media/recettes.json)",
+  "licence": "à vérifier selon les conditions Higgsfield du compte au moment de la génération ; créditer « image générée » si publié",
+  "statut": "non-testé",
+  "cree": "2026-11-13"
+}

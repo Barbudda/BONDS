@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Boucles abstraites et cosmiques</title>
+  <link rel="stylesheet" href="../../socle/demo.css">
+  <script src="../../socle/demo.js" defer></script>
+  <style>
+    .planche { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: var(--e-5); padding: var(--e-6) var(--gouttiere); }
+    figure { margin: 0; }
+    figure img, figure video { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: var(--r-m); background: var(--c-surface); }
+    figcaption { font-size: var(--t-xs); color: var(--c-texte-doux); margin-top: var(--e-2); line-height: 1.45; }
+    figcaption code { color: var(--c-texte); font-family: var(--f-mono); }
+  </style>
+</head>
+<body>
+  <main class="planche">
+    <figure><video src="fumee-couleur.mp4" muted loop playsinline preload="metadata" onmouseenter="this.play()" onmouseleave="this.pause()"></video><figcaption><code>fumee-couleur</code> Slow coloured smoke plumes in teal and coral swirling on a black background.</figcaption></figure>
+    <figure><video src="meduses-lumineuses.mp4" muted loop playsinline preload="metadata" onmouseenter="this.play()" onmouseleave="this.pause()"></video><figcaption><code>meduses-lumineuses</code> Glowing translucent jellyfish drifting slowly in dark blue water.</figcaption></figure>
+    <figure><video src="verre-irise-ondule.mp4" muted loop playsinline preload="metadata" onmouseenter="this.play()" onmouseleave="this.pause()"></video><figcaption><code>verre-irise-ondule</code> Iridescent glass surface slowly rippling, pearl white with rainbow edges.</figcaption></figure>
+    <figure><video src="nebuleuse-derive.mp4" muted loop playsinline preload="metadata" onmouseenter="this.play()" onmouseleave="this.pause()"></video><figcaption><code>nebuleuse-derive</code> Slow drift through a pink and violet nebula with twinkling stars.</figcaption></figure>
+    <figure><video src="particules-or.mp4" muted loop playsinline preload="metadata" onmouseenter="this.play()" onmouseleave="this.pause()"></video><figcaption><code>particules-or</code> Fine golden particles floating and swirling slowly on a deep black background.</figcaption></figure>
+  </main>
+</body>
+</html>

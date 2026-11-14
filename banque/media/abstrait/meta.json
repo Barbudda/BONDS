@@ -1,0 +1,35 @@
+{
+  "id": "media/abstrait",
+  "titre": "Abstraits de matière",
+  "categorie": "media",
+  "resume": "Heros et visuels de section pour studios, tech créative, mode, produits premium. Poser le texte dans l'espace vide ; fonctionne aussi en fond flouté sous du verre dépoli.",
+  "tags": [
+    "généré",
+    "higgsfield",
+    "image",
+    "abstrait"
+  ],
+  "fichiers": [
+    "verre-irise.png",
+    "chrome-plis.png",
+    "prisme-lumiere.png",
+    "formes-gelatine.png",
+    "dunes-abstraites.png",
+    "perles-flottantes.png",
+    "fluide-holographique.png",
+    "arche-pastel.png"
+  ],
+  "dependances": [],
+  "vignette": "verre-irise.png",
+  "reglages": [
+    {
+      "nom": "recettes.json → packs.abstrait",
+      "defaut": "nano_banana_pro",
+      "effet": "modèle, paramètres et prompts pour régénérer ou décliner"
+    }
+  ],
+  "source": "généré avec Higgsfield (recettes dans banque/media/recettes.json)",
+  "licence": "à vérifier selon les conditions Higgsfield du compte au moment de la génération ; créditer « image générée » si publié",
+  "statut": "non-testé",
+  "cree": "2026-11-14"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "media/mondes-illustres",
+  "titre": "Mondes illustrés",
+  "categorie": "media",
+  "resume": "Direction artistique peinte pour marques douces, édition, enfance, culture. Se marie avec fonds/papier et fonds/grain.",
+  "tags": [
+    "généré",
+    "higgsfield",
+    "image",
+    "mondes-illustres"
+  ],
+  "fichiers": [
+    "collines-village.png",
+    "ile-illustree.png",
+    "lac-lanternes.png",
+    "caravane-dunes.png",
+    "foret-kelp.png",
+    "chemin-automne.png"
+  ],
+  "dependances": [],
+  "vignette": "collines-village.png",
+  "reglages": [
+    {
+      "nom": "recettes.json → packs.mondes-illustres",
+      "defaut": "nano_banana_pro",
+      "effet": "modèle, paramètres et prompts pour régénérer ou décliner"
+    }
+  ],
+  "source": "généré avec Higgsfield (recettes dans banque/media/recettes.json)",
+  "licence": "à vérifier selon les conditions Higgsfield du compte au moment de la génération ; créditer « image générée » si publié",
+  "statut": "non-testé",
+  "cree": "2026-11-13"
+}

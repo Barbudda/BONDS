@@ -1,0 +1,28 @@
+{
+  "id": "media/boucles-longues",
+  "titre": "Boucles longues (30 s)",
+  "categorie": "media",
+  "resume": "Fonds très calmes où une boucle de 8 s se verrait. 480p : à poser sous du grain (fonds/grain) ou flouté.",
+  "tags": [
+    "généré",
+    "higgsfield",
+    "video",
+    "boucles-longues"
+  ],
+  "fichiers": [
+    "houle-horizon-30.mp4",
+    "flamme-bougie-30.mp4"
+  ],
+  "dependances": [],
+  "reglages": [
+    {
+      "nom": "recettes.json → packs.boucles-longues",
+      "defaut": "seedance_2_5",
+      "effet": "modèle, paramètres et prompts pour régénérer ou décliner"
+    }
+  ],
+  "source": "généré avec Higgsfield (recettes dans banque/media/recettes.json)",
+  "licence": "à vérifier selon les conditions Higgsfield du compte au moment de la génération ; créditer « image générée » si publié",
+  "statut": "non-testé",
+  "cree": "2026-11-13"
+}

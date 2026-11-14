@@ -1,0 +1,31 @@
+{
+  "id": "media/boucles-abstraites",
+  "titre": "Boucles abstraites et cosmiques",
+  "categorie": "media",
+  "resume": "Fonds de hero animés pour sites créatifs, musique, tech : sous un voile, avec bouton pause.",
+  "tags": [
+    "généré",
+    "higgsfield",
+    "video",
+    "boucles-abstraites"
+  ],
+  "fichiers": [
+    "fumee-couleur.mp4",
+    "meduses-lumineuses.mp4",
+    "verre-irise-ondule.mp4",
+    "nebuleuse-derive.mp4",
+    "particules-or.mp4"
+  ],
+  "dependances": [],
+  "reglages": [
+    {
+      "nom": "recettes.json → packs.boucles-abstraites",
+      "defaut": "seedance_2_0",
+      "effet": "modèle, paramètres et prompts pour régénérer ou décliner"
+    }
+  ],
+  "source": "généré avec Higgsfield (recettes dans banque/media/recettes.json)",
+  "licence": "à vérifier selon les conditions Higgsfield du compte au moment de la génération ; créditer « image générée » si publié",
+  "statut": "non-testé",
+  "cree": "2026-11-14"
+}

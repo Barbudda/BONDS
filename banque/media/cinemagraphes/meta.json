@@ -1,0 +1,28 @@
+{
+  "id": "media/cinemagraphes",
+  "titre": "Cinémagraphes",
+  "categorie": "media",
+  "resume": "Les mondes rangés, animés à partir de l'image d'origine : le cadre ne bouge pas, seuls l'eau, la brume, la lumière ou les étoiles vivent. Le poster de la vidéo est l'image source : aucun saut au chargement.",
+  "tags": [
+    "généré",
+    "higgsfield",
+    "video",
+    "cinemagraphes"
+  ],
+  "fichiers": [
+    "archipel-anime.mp4",
+    "lac-brume-anime.mp4"
+  ],
+  "dependances": [],
+  "reglages": [
+    {
+      "nom": "recettes.json → packs.cinemagraphes",
+      "defaut": "seedance_2_0",
+      "effet": "modèle, paramètres et prompts pour régénérer ou décliner"
+    }
+  ],
+  "source": "généré avec Higgsfield (recettes dans banque/media/recettes.json)",
+  "licence": "à vérifier selon les conditions Higgsfield du compte au moment de la génération ; créditer « image générée » si publié",
+  "statut": "non-testé",
+  "cree": "2026-11-14"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "media/specimens",
+  "titre": "Spécimens flottants détourés",
+  "categorie": "media",
+  "resume": "La pièce maîtresse d'un hero : un fragment de nature photoréaliste, comme un objet de musée, au centre de l'écran, avec des cartes de données ou des repères autour (composants/points-chauds, composants/cadre-reperes). Sur ciel clair ou fond noir.",
+  "tags": [
+    "généré",
+    "higgsfield",
+    "image",
+    "specimens"
+  ],
+  "fichiers": [
+    "rocher-cristaux-bleus.png",
+    "rocher-fleurs-blanches.png",
+    "rocher-glace.png",
+    "rocher-lave.png",
+    "rocher-foret.png",
+    "rocher-veines-or.png",
+    "rocher-lichen-champignons.png",
+    "rocher-cascade.png"
+  ],
+  "dependances": [],
+  "vignette": "rocher-cristaux-bleus.png",
+  "reglages": [
+    {
+      "nom": "recettes.json → packs.specimens",
+      "defaut": "gpt_image_2_6",
+      "effet": "modèle, paramètres et prompts pour régénérer ou décliner"
+    }
+  ],
+  "source": "généré avec Higgsfield (recettes dans banque/media/recettes.json)",
+  "licence": "à vérifier selon les conditions Higgsfield du compte au moment de la génération ; créditer « image générée » si publié",
+  "statut": "non-testé",
+  "cree": "2026-11-13"
+}

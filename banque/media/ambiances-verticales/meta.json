@@ -1,0 +1,29 @@
+{
+  "id": "media/ambiances-verticales",
+  "titre": "Ambiances verticales (mobile, stories)",
+  "categorie": "media",
+  "resume": "Version portrait des heros pour le mobile (<picture> avec media) et les visuels réseaux sociaux.",
+  "tags": [
+    "généré",
+    "higgsfield",
+    "image",
+    "ambiances-verticales"
+  ],
+  "fichiers": [
+    "laiton-portrait.png",
+    "atelier-portrait.png"
+  ],
+  "dependances": [],
+  "vignette": "laiton-portrait.png",
+  "reglages": [
+    {
+      "nom": "recettes.json → packs.ambiances-verticales",
+      "defaut": "nano_banana_pro",
+      "effet": "modèle, paramètres et prompts pour régénérer ou décliner"
+    }
+  ],
+  "source": "généré avec Higgsfield (recettes dans banque/media/recettes.json)",
+  "licence": "à vérifier selon les conditions Higgsfield du compte au moment de la génération ; créditer « image générée » si publié",
+  "statut": "non-testé",
+  "cree": "2026-11-13"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "media/abstraits-animes",
+  "titre": "Abstraits animés",
+  "categorie": "media",
+  "resume": "Les images du pack abstrait (et quelques objets) mises en mouvement à partir de l'image d'origine : même rendu, en boucle. Fond de hero vivant, sous un voile, avec bouton pause ; ou en video-scrub pour lier le mouvement au scroll.",
+  "tags": [
+    "généré",
+    "higgsfield",
+    "video",
+    "abstraits-animes"
+  ],
+  "fichiers": [
+    "chrome-plis-anime.mp4",
+    "verre-irise-anime.mp4",
+    "fleur-verre-anime.mp4",
+    "meduse-verre-anime.mp4"
+  ],
+  "dependances": [],
+  "reglages": [
+    {
+      "nom": "recettes.json → packs.abstraits-animes",
+      "defaut": "seedance_2_0",
+      "effet": "modèle, paramètres et prompts pour régénérer ou décliner"
+    }
+  ],
+  "source": "généré avec Higgsfield (recettes dans banque/media/recettes.json)",
+  "licence": "à vérifier selon les conditions Higgsfield du compte au moment de la génération ; créditer « image générée » si publié",
+  "statut": "non-testé",
+  "cree": "2026-11-14"
+}

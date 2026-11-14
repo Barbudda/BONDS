@@ -1,0 +1,29 @@
+{
+  "id": "media/boucles-gif",
+  "titre": "Petites boucles GIF",
+  "categorie": "media",
+  "resume": "Micro-illustrations animées pour une page 404, un état vide ou une confirmation. Préférer une vidéo courte en production si le poids dépasse 300 ko.",
+  "tags": [
+    "généré",
+    "higgsfield",
+    "image",
+    "boucles-gif"
+  ],
+  "fichiers": [
+    "succes-gif.gif",
+    "vide-gif.gif"
+  ],
+  "dependances": [],
+  "vignette": "succes-gif.gif",
+  "reglages": [
+    {
+      "nom": "recettes.json → packs.boucles-gif",
+      "defaut": "gpt_image_2_6",
+      "effet": "modèle, paramètres et prompts pour régénérer ou décliner"
+    }
+  ],
+  "source": "généré avec Higgsfield (recettes dans banque/media/recettes.json)",
+  "licence": "à vérifier selon les conditions Higgsfield du compte au moment de la génération ; créditer « image générée » si publié",
+  "statut": "non-testé",
+  "cree": "2026-11-13"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "media/plans-decor",
+  "titre": "Plans de décor pour parallaxe",
+  "categorie": "media",
+  "resume": "Couches transparentes à empiler pour fabriquer une scène en profondeur : fond (montagnes lointaines), milieu (crêtes, îles), avant (feuillage, nuages). Chaque couche reçoit une vitesse différente dans motion/parallaxe ou --bq-k dans motion/scene-epinglee.",
+  "tags": [
+    "généré",
+    "higgsfield",
+    "image",
+    "plans-decor"
+  ],
+  "fichiers": [
+    "nuages-banc-avant.png",
+    "nuages-epars.png",
+    "brume-bande.png",
+    "feuillage-cadre-gauche.png",
+    "feuillage-cadre-bas.png",
+    "montagnes-loin.png",
+    "montagnes-proches.png",
+    "pins-silhouette.png",
+    "oiseaux-vol.png",
+    "petales-vol.png"
+  ],
+  "dependances": [],
+  "vignette": "nuages-banc-avant.png",
+  "reglages": [
+    {
+      "nom": "recettes.json → packs.plans-decor",
+      "defaut": "gpt_image_2_6",
+      "effet": "modèle, paramètres et prompts pour régénérer ou décliner"
+    }
+  ],
+  "source": "généré avec Higgsfield (recettes dans banque/media/recettes.json)",
+  "licence": "à vérifier selon les conditions Higgsfield du compte au moment de la génération ; créditer « image générée » si publié",
+  "statut": "non-testé",
+  "cree": "2026-11-13"
+}

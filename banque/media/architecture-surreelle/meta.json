@@ -1,0 +1,33 @@
+{
+  "id": "media/architecture-surreelle",
+  "titre": "Architecture surréelle",
+  "categorie": "media",
+  "resume": "Sites d'architectes, de mode, de galeries, de marques de bien-être : un lieu impossible et calme comme décor de hero.",
+  "tags": [
+    "généré",
+    "higgsfield",
+    "image",
+    "architecture-surreelle"
+  ],
+  "fichiers": [
+    "arches-flottantes.png",
+    "piscine-nuages.png",
+    "escaliers-impossibles.png",
+    "porte-ocean.png",
+    "salle-eau-miroir.png",
+    "maison-falaise.png"
+  ],
+  "dependances": [],
+  "vignette": "arches-flottantes.png",
+  "reglages": [
+    {
+      "nom": "recettes.json → packs.architecture-surreelle",
+      "defaut": "nano_banana_pro",
+      "effet": "modèle, paramètres et prompts pour régénérer ou décliner"
+    }
+  ],
+  "source": "généré avec Higgsfield (recettes dans banque/media/recettes.json)",
+  "licence": "à vérifier selon les conditions Higgsfield du compte au moment de la génération ; créditer « image générée » si publié",
+  "statut": "non-testé",
+  "cree": "2026-11-14"
+}

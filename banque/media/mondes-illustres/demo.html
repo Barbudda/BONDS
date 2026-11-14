@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mondes illustrés</title>
+  <link rel="stylesheet" href="../../socle/demo.css">
+  <script src="../../socle/demo.js" defer></script>
+  <style>
+    .planche { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: var(--e-5); padding: var(--e-6) var(--gouttiere); }
+    figure { margin: 0; }
+    figure img, figure video { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: var(--r-m); background: var(--c-surface); }
+    figcaption { font-size: var(--t-xs); color: var(--c-texte-doux); margin-top: var(--e-2); line-height: 1.45; }
+    figcaption code { color: var(--c-texte); font-family: var(--f-mono); }
+  </style>
+</head>
+<body>
+  <main class="planche">
+    <figure><img src="collines-village.png" alt="" loading="lazy"><figcaption><code>collines-village</code> Rolling green hills with a tiny village of white houses and a winding path, big soft clouds.</figcaption></figure>
+    <figure><img src="ile-illustree.png" alt="" loading="lazy"><figcaption><code>ile-illustree</code> A floating island with a small house and a tree drifting above pastel clouds.</figcaption></figure>
+    <figure><img src="lac-lanternes.png" alt="" loading="lazy"><figcaption><code>lac-lanternes</code> A night lake with floating paper lanterns and their reflections, distant mountains.</figcaption></figure>
+    <figure><img src="caravane-dunes.png" alt="" loading="lazy"><figcaption><code>caravane-dunes</code> A small caravan crossing dunes at dusk under a huge amber sky.</figcaption></figure>
+    <figure><img src="foret-kelp.png" alt="" loading="lazy"><figcaption><code>foret-kelp</code> Underwater kelp forest with rays of light from the surface, small fish shapes.</figcaption></figure>
+    <figure><img src="chemin-automne.png" alt="" loading="lazy"><figcaption><code>chemin-automne</code> A forest path in autumn with orange and ochre trees and falling leaves.</figcaption></figure>
+  </main>
+</body>
+</html>

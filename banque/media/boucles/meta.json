@@ -1,0 +1,30 @@
+{
+  "id": "media/boucles",
+  "titre": "Boucles vidéo d'ambiance",
+  "categorie": "media",
+  "resume": "Fonds de hero en <video autoplay muted loop playsinline> avec poster, toujours sous un scrim et avec un bouton pause (composant hero-plein-cadre).",
+  "tags": [
+    "généré",
+    "higgsfield",
+    "video",
+    "boucles"
+  ],
+  "fichiers": [
+    "houle-vue-haut.mp4",
+    "ecume-sable.mp4",
+    "mousse-lavage.mp4",
+    "vague-profil.mp4"
+  ],
+  "dependances": [],
+  "reglages": [
+    {
+      "nom": "recettes.json → packs.boucles",
+      "defaut": "seedance_2_0",
+      "effet": "modèle, paramètres et prompts pour régénérer ou décliner"
+    }
+  ],
+  "source": "généré avec Higgsfield (recettes dans banque/media/recettes.json)",
+  "licence": "à vérifier selon les conditions Higgsfield du compte au moment de la génération ; créditer « image générée » si publié",
+  "statut": "non-testé",
+  "cree": "2026-11-13"
+}

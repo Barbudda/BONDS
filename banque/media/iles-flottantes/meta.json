@@ -1,0 +1,37 @@
+{
+  "id": "media/iles-flottantes",
+  "titre": "Îles flottantes détourées",
+  "categorie": "media",
+  "resume": "Décors de récit au scroll : chaque île est un PNG transparent à poser en couche (motion/parallaxe, motion/flottants, motion/scene-epinglee). Mélanger deux ou trois tailles pour la profondeur, flouter les plus lointaines en CSS.",
+  "tags": [
+    "généré",
+    "higgsfield",
+    "image",
+    "iles-flottantes"
+  ],
+  "fichiers": [
+    "ile-mousse-cascade.png",
+    "ile-pins-neige.png",
+    "ile-desert-arche.png",
+    "ile-cristaux.png",
+    "ile-verger.png",
+    "ile-phare.png",
+    "ile-temple.png",
+    "ile-lac.png",
+    "rochers-flottants.png",
+    "ile-serre.png"
+  ],
+  "dependances": [],
+  "vignette": "ile-mousse-cascade.png",
+  "reglages": [
+    {
+      "nom": "recettes.json → packs.iles-flottantes",
+      "defaut": "gpt_image_2_6",
+      "effet": "modèle, paramètres et prompts pour régénérer ou décliner"
+    }
+  ],
+  "source": "généré avec Higgsfield (recettes dans banque/media/recettes.json)",
+  "licence": "à vérifier selon les conditions Higgsfield du compte au moment de la génération ; créditer « image générée » si publié",
+  "statut": "non-testé",
+  "cree": "2026-11-13"
+}

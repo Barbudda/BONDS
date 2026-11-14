@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ambiances verticales (mobile, stories)</title>
+  <link rel="stylesheet" href="../../socle/demo.css">
+  <script src="../../socle/demo.js" defer></script>
+  <style>
+    .planche { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: var(--e-5); padding: var(--e-6) var(--gouttiere); }
+    figure { margin: 0; }
+    figure img, figure video { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: var(--r-m); background: var(--c-surface); }
+    figcaption { font-size: var(--t-xs); color: var(--c-texte-doux); margin-top: var(--e-2); line-height: 1.45; }
+    figcaption code { color: var(--c-texte); font-family: var(--f-mono); }
+  </style>
+</head>
+<body>
+  <main class="planche">
+    <figure><img src="laiton-portrait.png" alt="" loading="lazy"><figcaption><code>laiton-portrait</code> Vertical shot, brass ship cleat and a coiled white rope on a teak deck, soft sunset light, shallow depth of field, top third clean.</figcaption></figure>
+    <figure><img src="atelier-portrait.png" alt="" loading="lazy"><figcaption><code>atelier-portrait</code> Vertical shot, surfboards standing in a rack in a sunlit workshop, warm light, top third clean for text.</figcaption></figure>
+  </main>
+</body>
+</html>

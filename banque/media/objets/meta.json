@@ -1,0 +1,29 @@
+{
+  "id": "media/objets",
+  "titre": "Objets détourés",
+  "categorie": "media",
+  "resume": "Compositions de hero et cartes produit : PNG à fond transparent, à poser sur une couleur du thème avec une ombre de contact CSS.",
+  "tags": [
+    "généré",
+    "higgsfield",
+    "image",
+    "objets"
+  ],
+  "fichiers": [
+    "coing.png",
+    "barre-laiton.png"
+  ],
+  "dependances": [],
+  "vignette": "coing.png",
+  "reglages": [
+    {
+      "nom": "recettes.json → packs.objets",
+      "defaut": "gpt_image_2_6",
+      "effet": "modèle, paramètres et prompts pour régénérer ou décliner"
+    }
+  ],
+  "source": "généré avec Higgsfield (recettes dans banque/media/recettes.json)",
+  "licence": "à vérifier selon les conditions Higgsfield du compte au moment de la génération ; créditer « image générée » si publié",
+  "statut": "non-testé",
+  "cree": "2026-11-13"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "media/textures",
+  "titre": "Textures sans raccord",
+  "categorie": "media",
+  "resume": "Fonds de section, cartes, surimpressions en multiply. Répéter en background-repeat ou poser en cover.",
+  "tags": [
+    "généré",
+    "higgsfield",
+    "image",
+    "textures"
+  ],
+  "fichiers": [
+    "papier-coton.png",
+    "lin-brut.png",
+    "papier-kraft.png",
+    "liege.png"
+  ],
+  "dependances": [],
+  "vignette": "papier-coton.png",
+  "reglages": [
+    {
+      "nom": "recettes.json → packs.textures",
+      "defaut": "nano_banana_pro",
+      "effet": "modèle, paramètres et prompts pour régénérer ou décliner"
+    }
+  ],
+  "source": "généré avec Higgsfield (recettes dans banque/media/recettes.json)",
+  "licence": "à vérifier selon les conditions Higgsfield du compte au moment de la génération ; créditer « image générée » si publié",
+  "statut": "non-testé",
+  "cree": "2026-11-13"
+}

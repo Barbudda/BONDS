@@ -1,0 +1,34 @@
+{
+  "id": "media/scenes-scroll",
+  "titre": "Scènes de caméra pour le scroll",
+  "categorie": "media",
+  "resume": "Plans continus faits pour motion/video-scrub : la page fait avancer la caméra. Encoder avec une image clé par frame (ffmpeg -g 1) pour un scrub fluide, et poser un poster.",
+  "tags": [
+    "généré",
+    "higgsfield",
+    "video",
+    "scenes-scroll"
+  ],
+  "fichiers": [
+    "plongee-nuages.mp4",
+    "approche-ile.mp4",
+    "traversee-fleurs.mp4",
+    "montee-lac.mp4",
+    "orbite-cristal.mp4",
+    "passage-porte.mp4",
+    "survol-archipel.mp4",
+    "foret-avance.mp4"
+  ],
+  "dependances": [],
+  "reglages": [
+    {
+      "nom": "recettes.json → packs.scenes-scroll",
+      "defaut": "seedance_2_0",
+      "effet": "modèle, paramètres et prompts pour régénérer ou décliner"
+    }
+  ],
+  "source": "généré avec Higgsfield (recettes dans banque/media/recettes.json)",
+  "licence": "à vérifier selon les conditions Higgsfield du compte au moment de la génération ; créditer « image générée » si publié",
+  "statut": "non-testé",
+  "cree": "2026-11-13"
+}

@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Boucles longues (30 s)</title>
+  <link rel="stylesheet" href="../../socle/demo.css">
+  <script src="../../socle/demo.js" defer></script>
+  <style>
+    .planche { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: var(--e-5); padding: var(--e-6) var(--gouttiere); }
+    figure { margin: 0; }
+    figure img, figure video { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: var(--r-m); background: var(--c-surface); }
+    figcaption { font-size: var(--t-xs); color: var(--c-texte-doux); margin-top: var(--e-2); line-height: 1.45; }
+    figcaption code { color: var(--c-texte); font-family: var(--f-mono); }
+  </style>
+</head>
+<body>
+  <main class="planche">
+    <figure><video src="houle-horizon-30.mp4" muted loop playsinline preload="metadata" onmouseenter="this.play()" onmouseleave="this.pause()"></video><figcaption><code>houle-horizon-30</code> Wide shot of gentle ocean swell under an overcast sky, waves rolling slowly toward the camera, 30 seconds, static camera, muted blue grey.</figcaption></figure>
+    <figure><video src="flamme-bougie-30.mp4" muted loop playsinline preload="metadata" onmouseenter="this.play()" onmouseleave="this.pause()"></video><figcaption><code>flamme-bougie-30</code> A single candle flame on a dark background, almost still, tiny flickers, 30 seconds, static macro shot.</figcaption></figure>
+  </main>
+</body>
+</html>

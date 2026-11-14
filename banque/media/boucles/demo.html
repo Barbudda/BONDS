@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Boucles vidéo d'ambiance</title>
+  <link rel="stylesheet" href="../../socle/demo.css">
+  <script src="../../socle/demo.js" defer></script>
+  <style>
+    .planche { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: var(--e-5); padding: var(--e-6) var(--gouttiere); }
+    figure { margin: 0; }
+    figure img, figure video { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: var(--r-m); background: var(--c-surface); }
+    figcaption { font-size: var(--t-xs); color: var(--c-texte-doux); margin-top: var(--e-2); line-height: 1.45; }
+    figcaption code { color: var(--c-texte); font-family: var(--f-mono); }
+  </style>
+</head>
+<body>
+  <main class="planche">
+    <figure><video src="houle-vue-haut.mp4" muted loop playsinline preload="metadata" onmouseenter="this.play()" onmouseleave="this.pause()"></video><figcaption><code>houle-vue-haut</code> Drone shot looking straight down at deep blue Atlantic swell rolling slowly over a sandbar, white foam lines forming and dissolving, very slow forward drift, calm morning light.</figcaption></figure>
+    <figure><video src="ecume-sable.mp4" muted loop playsinline preload="metadata" onmouseenter="this.play()" onmouseleave="this.pause()"></video><figcaption><code>ecume-sable</code> Low angle close shot of a thin sheet of sea foam sliding up wet sand and retreating, late afternoon golden light, shallow depth of field, static camera.</figcaption></figure>
+    <figure><video src="mousse-lavage.mp4" muted loop playsinline preload="metadata" onmouseenter="this.play()" onmouseleave="this.pause()"></video><figcaption><code>mousse-lavage</code> Macro of thick white car wash foam slowly sliding down a dark glossy car door panel, soft studio light, static camera.</figcaption></figure>
+    <figure><video src="vague-profil.mp4" muted loop playsinline preload="metadata" onmouseenter="this.play()" onmouseleave="this.pause()"></video><figcaption><code>vague-profil</code> Side view of a clean glassy wave peeling slowly along a reef, turquoise water, morning light, smooth slow motion, camera on a tripod on the shore.</figcaption></figure>
+  </main>
+</body>
+</html>

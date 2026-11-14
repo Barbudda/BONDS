@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Textures sans raccord</title>
+  <link rel="stylesheet" href="../../socle/demo.css">
+  <script src="../../socle/demo.js" defer></script>
+  <style>
+    .planche { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: var(--e-5); padding: var(--e-6) var(--gouttiere); }
+    figure { margin: 0; }
+    figure img, figure video { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: var(--r-m); background: var(--c-surface); }
+    figcaption { font-size: var(--t-xs); color: var(--c-texte-doux); margin-top: var(--e-2); line-height: 1.45; }
+    figcaption code { color: var(--c-texte); font-family: var(--f-mono); }
+  </style>
+</head>
+<body>
+  <main class="planche">
+    <figure><img src="papier-coton.png" alt="" loading="lazy"><figcaption><code>papier-coton</code> Seamless tileable texture, top-down macro of warm off-white cotton rag paper, visible soft fibres and gentle deckled grain, perfectly flat even diffuse daylight, no shadows, no vignette, no folds, edges tile seamlessly.</figcaption></figure>
+    <figure><img src="lin-brut.png" alt="" loading="lazy"><figcaption><code>lin-brut</code> Seamless tileable texture, top-down view of natural undyed linen fabric, slub weave clearly visible, oatmeal colour, flat even diffuse light, no wrinkles, no vignette, tiles seamlessly.</figcaption></figure>
+    <figure><img src="papier-kraft.png" alt="" loading="lazy"><figcaption><code>papier-kraft</code> Seamless tileable texture, brown kraft paper top-down, visible fibres and slight mottling, flat even light, no creases, tiles seamlessly.</figcaption></figure>
+    <figure><img src="liege.png" alt="" loading="lazy"><figcaption><code>liege</code> Seamless tileable texture, natural cork board top-down, fine granules, warm tan, flat even light, tiles seamlessly.</figcaption></figure>
+  </main>
+</body>
+</html>

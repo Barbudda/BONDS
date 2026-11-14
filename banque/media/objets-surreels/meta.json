@@ -1,0 +1,35 @@
+{
+  "id": "media/objets-surreels",
+  "titre": "Objets surréels détourés",
+  "categorie": "media",
+  "resume": "Pièces centrales de hero créatif, à faire flotter (motion/flottants) ou tourner légèrement au scroll. PNG transparent sur une couleur du thème.",
+  "tags": [
+    "généré",
+    "higgsfield",
+    "image",
+    "objets-surreels"
+  ],
+  "fichiers": [
+    "sphere-chrome.png",
+    "fleur-verre.png",
+    "bonsai-rocher.png",
+    "sablier-dunes.png",
+    "planete-anneaux.png",
+    "eclat-cristal.png",
+    "lune-papier.png",
+    "meduse-verre.png"
+  ],
+  "dependances": [],
+  "vignette": "sphere-chrome.png",
+  "reglages": [
+    {
+      "nom": "recettes.json → packs.objets-surreels",
+      "defaut": "gpt_image_2_6",
+      "effet": "modèle, paramètres et prompts pour régénérer ou décliner"
+    }
+  ],
+  "source": "généré avec Higgsfield (recettes dans banque/media/recettes.json)",
+  "licence": "à vérifier selon les conditions Higgsfield du compte au moment de la génération ; créditer « image générée » si publié",
+  "statut": "non-testé",
+  "cree": "2026-11-13"
+}

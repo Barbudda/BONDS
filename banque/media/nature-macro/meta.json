@@ -1,0 +1,31 @@
+{
+  "id": "media/nature-macro",
+  "titre": "Macros de nature vivante",
+  "categorie": "media",
+  "resume": "Fonds de section sous des cartes de données en verre dépoli (backdrop-filter), heros calmes pour sites nature, climat, bien-être. Profondeur de champ courte : le texte se pose dans le flou.",
+  "tags": [
+    "généré",
+    "higgsfield",
+    "image",
+    "nature-macro"
+  ],
+  "fichiers": [
+    "prairie-rosee.png",
+    "mousse-gouttes.png",
+    "fougeres-contre-jour.png",
+    "eau-ondes.png"
+  ],
+  "dependances": [],
+  "vignette": "prairie-rosee.png",
+  "reglages": [
+    {
+      "nom": "recettes.json → packs.nature-macro",
+      "defaut": "nano_banana_pro",
+      "effet": "modèle, paramètres et prompts pour régénérer ou décliner"
+    }
+  ],
+  "source": "généré avec Higgsfield (recettes dans banque/media/recettes.json)",
+  "licence": "à vérifier selon les conditions Higgsfield du compte au moment de la génération ; créditer « image générée » si publié",
+  "statut": "non-testé",
+  "cree": "2026-11-13"
+}

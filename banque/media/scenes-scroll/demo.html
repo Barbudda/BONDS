@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Scènes de caméra pour le scroll</title>
+  <link rel="stylesheet" href="../../socle/demo.css">
+  <script src="../../socle/demo.js" defer></script>
+  <style>
+    .planche { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: var(--e-5); padding: var(--e-6) var(--gouttiere); }
+    figure { margin: 0; }
+    figure img, figure video { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: var(--r-m); background: var(--c-surface); }
+    figcaption { font-size: var(--t-xs); color: var(--c-texte-doux); margin-top: var(--e-2); line-height: 1.45; }
+    figcaption code { color: var(--c-texte); font-family: var(--f-mono); }
+  </style>
+</head>
+<body>
+  <main class="planche">
+    <figure><video src="plongee-nuages.mp4" muted loop playsinline preload="metadata" onmouseenter="this.play()" onmouseleave="this.pause()"></video><figcaption><code>plongee-nuages</code> The camera descends slowly through thick white clouds and emerges above a green valley with a winding river.</figcaption></figure>
+    <figure><video src="approche-ile.mp4" muted loop playsinline preload="metadata" onmouseenter="this.play()" onmouseleave="this.pause()"></video><figcaption><code>approche-ile</code> Slow forward dolly toward a mossy floating island with a waterfall, floating above a sea of clouds, soft morning light.</figcaption></figure>
+    <figure><video src="traversee-fleurs.mp4" muted loop playsinline preload="metadata" onmouseenter="this.play()" onmouseleave="this.pause()"></video><figcaption><code>traversee-fleurs</code> Low camera gliding forward through a valley of glowing wildflowers at golden hour.</figcaption></figure>
+    <figure><video src="montee-lac.mp4" muted loop playsinline preload="metadata" onmouseenter="this.play()" onmouseleave="this.pause()"></video><figcaption><code>montee-lac</code> The camera rises from just above a still misty lake to reveal mountains behind the fog.</figcaption></figure>
+    <figure><video src="orbite-cristal.mp4" muted loop playsinline preload="metadata" onmouseenter="this.play()" onmouseleave="this.pause()"></video><figcaption><code>orbite-cristal</code> Slow orbit around a large glowing crystal floating in a dark cave, light refracting on the walls.</figcaption></figure>
+    <figure><video src="passage-porte.mp4" muted loop playsinline preload="metadata" onmouseenter="this.play()" onmouseleave="this.pause()"></video><figcaption><code>passage-porte</code> The camera moves forward through an open door frame standing in a pale desert into a lush green meadow.</figcaption></figure>
+    <figure><video src="survol-archipel.mp4" muted loop playsinline preload="metadata" onmouseenter="this.play()" onmouseleave="this.pause()"></video><figcaption><code>survol-archipel</code> Forward flight over an archipelago of floating islands above a sea of clouds.</figcaption></figure>
+    <figure><video src="foret-avance.mp4" muted loop playsinline preload="metadata" onmouseenter="this.play()" onmouseleave="this.pause()"></video><figcaption><code>foret-avance</code> Forward glide along a misty forest path with god rays through the trees.</figcaption></figure>
+  </main>
+</body>
+</html>

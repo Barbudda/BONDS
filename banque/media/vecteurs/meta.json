@@ -1,0 +1,29 @@
+{
+  "id": "media/vecteurs",
+  "titre": "Vecteurs (SVG)",
+  "categorie": "media",
+  "resume": "Ornements et motifs vectoriels. Toujours relire et nettoyer le SVG (SVGOMG), remplacer les couleurs par currentColor.",
+  "tags": [
+    "généré",
+    "higgsfield",
+    "image",
+    "vecteurs"
+  ],
+  "fichiers": [
+    "vagues-lignes.svg",
+    "rose-des-vents.svg"
+  ],
+  "dependances": [],
+  "vignette": "vagues-lignes.svg",
+  "reglages": [
+    {
+      "nom": "recettes.json → packs.vecteurs",
+      "defaut": "gpt_image_2_6",
+      "effet": "modèle, paramètres et prompts pour régénérer ou décliner"
+    }
+  ],
+  "source": "généré avec Higgsfield (recettes dans banque/media/recettes.json)",
+  "licence": "à vérifier selon les conditions Higgsfield du compte au moment de la génération ; créditer « image générée » si publié",
+  "statut": "non-testé",
+  "cree": "2026-11-13"
+}

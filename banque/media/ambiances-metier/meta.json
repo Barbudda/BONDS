@@ -1,0 +1,31 @@
+{
+  "id": "media/ambiances-metier",
+  "titre": "Ambiances métier",
+  "categorie": "media",
+  "resume": "Maquettes et prototypes pour présenter une direction à un client. À remplacer par ses vraies photos avant mise en ligne, ou à créditer « image générée » (docs/PAS-IA.md).",
+  "tags": [
+    "généré",
+    "higgsfield",
+    "image",
+    "ambiances-metier"
+  ],
+  "fichiers": [
+    "detailing-capot.png",
+    "table-terroir.png",
+    "detailing-detail.png",
+    "detailing-jantes.png"
+  ],
+  "dependances": [],
+  "vignette": "detailing-capot.png",
+  "reglages": [
+    {
+      "nom": "recettes.json → packs.ambiances-metier",
+      "defaut": "nano_banana_pro",
+      "effet": "modèle, paramètres et prompts pour régénérer ou décliner"
+    }
+  ],
+  "source": "généré avec Higgsfield (recettes dans banque/media/recettes.json)",
+  "licence": "à vérifier selon les conditions Higgsfield du compte au moment de la génération ; créditer « image générée » si publié",
+  "statut": "non-testé",
+  "cree": "2026-11-13"
+}

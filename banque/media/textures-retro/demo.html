@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Textures rétro et analogiques</title>
+  <link rel="stylesheet" href="../../socle/demo.css">
+  <script src="../../socle/demo.js" defer></script>
+  <style>
+    .planche { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: var(--e-5); padding: var(--e-6) var(--gouttiere); }
+    figure { margin: 0; }
+    figure img, figure video { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: var(--r-m); background: var(--c-surface); }
+    figcaption { font-size: var(--t-xs); color: var(--c-texte-doux); margin-top: var(--e-2); line-height: 1.45; }
+    figcaption code { color: var(--c-texte); font-family: var(--f-mono); }
+  </style>
+</head>
+<body>
+  <main class="planche">
+    <figure><img src="vhs-bruit.png" alt="" loading="lazy"><figcaption><code>vhs-bruit</code> VHS tape static noise with faint horizontal tracking lines and chromatic fringing, dark grey.</figcaption></figure>
+    <figure><img src="pellicule-poussiere.png" alt="" loading="lazy"><figcaption><code>pellicule-poussiere</code> Scanned film with dust specks, fine scratches and grain on a neutral mid grey.</figcaption></figure>
+    <figure><img src="papier-holographique.png" alt="" loading="lazy"><figcaption><code>papier-holographique</code> Holographic foil paper with soft rainbow sheen and fine creases.</figcaption></figure>
+    <figure><img src="grain-riso.png" alt="" loading="lazy"><figcaption><code>grain-riso</code> Risograph print grain, uneven ink coverage, fine dots, off-white paper.</figcaption></figure>
+  </main>
+</body>
+</html>

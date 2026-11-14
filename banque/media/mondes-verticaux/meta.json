@@ -1,0 +1,33 @@
+{
+  "id": "media/mondes-verticaux",
+  "titre": "Mondes oniriques verticaux",
+  "categorie": "media",
+  "resume": "Version mobile des mondes (<picture> avec media), stories et cartes hautes. Le tiers haut reste calme pour le texte.",
+  "tags": [
+    "généré",
+    "higgsfield",
+    "image",
+    "mondes-verticaux"
+  ],
+  "fichiers": [
+    "ile-verticale.png",
+    "cascade-nuages-v.png",
+    "escalier-v.png",
+    "tour-lune.png",
+    "pente-fleurs-v.png",
+    "phare-brume-v.png"
+  ],
+  "dependances": [],
+  "vignette": "ile-verticale.png",
+  "reglages": [
+    {
+      "nom": "recettes.json → packs.mondes-verticaux",
+      "defaut": "nano_banana_pro",
+      "effet": "modèle, paramètres et prompts pour régénérer ou décliner"
+    }
+  ],
+  "source": "généré avec Higgsfield (recettes dans banque/media/recettes.json)",
+  "licence": "à vérifier selon les conditions Higgsfield du compte au moment de la génération ; créditer « image générée » si publié",
+  "statut": "non-testé",
+  "cree": "2026-11-13"
+}

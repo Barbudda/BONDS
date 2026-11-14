@@ -1,0 +1,29 @@
+{
+  "id": "media/paysages",
+  "titre": "Panoramas pour bandeaux larges",
+  "categorie": "media",
+  "resume": "Bandeaux 21:9 de haut de page ou de séparation entre sections, en object-fit: cover avec object-position réglé. Côte basque, Atlantique, campagne.",
+  "tags": [
+    "généré",
+    "higgsfield",
+    "image",
+    "paysages"
+  ],
+  "fichiers": [
+    "falaises-flysch.png",
+    "plage-aube.png"
+  ],
+  "dependances": [],
+  "vignette": "falaises-flysch.png",
+  "reglages": [
+    {
+      "nom": "recettes.json → packs.paysages",
+      "defaut": "nano_banana_pro",
+      "effet": "modèle, paramètres et prompts pour régénérer ou décliner"
+    }
+  ],
+  "source": "généré avec Higgsfield (recettes dans banque/media/recettes.json)",
+  "licence": "à vérifier selon les conditions Higgsfield du compte au moment de la génération ; créditer « image générée » si publié",
+  "statut": "non-testé",
+  "cree": "2026-11-13"
+}

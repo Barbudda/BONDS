@@ -1,0 +1,31 @@
+{
+  "id": "media/textures-retro",
+  "titre": "Textures rétro et analogiques",
+  "categorie": "media",
+  "resume": "Surimpressions en mix-blend-mode (screen, overlay, multiply) pour donner un grain analogique à une page : VHS, pellicule, risographie, holographique.",
+  "tags": [
+    "généré",
+    "higgsfield",
+    "image",
+    "textures-retro"
+  ],
+  "fichiers": [
+    "vhs-bruit.png",
+    "pellicule-poussiere.png",
+    "papier-holographique.png",
+    "grain-riso.png"
+  ],
+  "dependances": [],
+  "vignette": "vhs-bruit.png",
+  "reglages": [
+    {
+      "nom": "recettes.json → packs.textures-retro",
+      "defaut": "nano_banana_pro",
+      "effet": "modèle, paramètres et prompts pour régénérer ou décliner"
+    }
+  ],
+  "source": "généré avec Higgsfield (recettes dans banque/media/recettes.json)",
+  "licence": "à vérifier selon les conditions Higgsfield du compte au moment de la génération ; créditer « image générée » si publié",
+  "statut": "non-testé",
+  "cree": "2026-11-14"
+}

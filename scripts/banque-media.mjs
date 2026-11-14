@@ -4,6 +4,8 @@
 // Usage :
 //   node scripts/banque-media.mjs --liste                 état de chaque recette (rangée ou non)
 //   node scripts/banque-media.mjs --lots [taille]         découpe ce qui reste en lots (media/lots/lot-NN.md)
+//        --packs a,b   seulement ces packs (fichiers media/lots/packs-NN.md)
+//        --prefixe x   nom des fichiers de lots (défaut : lot, ou packs avec --packs)
 //   node scripts/banque-media.mjs --prompt <packs|tout>   message prêt à coller dans Claude chat
 //   node scripts/banque-media.mjs --ranger <fichier>      télécharge et range les médias listés
 //   options : --dry-run (n'écrit rien), --ecraser (remplace un média déjà rangé), --help
@@ -29,7 +31,7 @@ const DOSSIER = join(P.banque, "media");
 const RECETTES = join(DOSSIER, "recettes.json");
 
 if (args.help || (!args.liste && !args.prompt && !args.ranger && !args.lots)) {
-  console.log(readFileSync(new URL(import.meta.url), "utf8").split("\n").slice(1, 20).map((l) => l.replace(/^\/\/ ?/, "")).join("\n"));
+  console.log(readFileSync(new URL(import.meta.url), "utf8").split("\n").slice(1, 22).map((l) => l.replace(/^\/\/ ?/, "")).join("\n"));
   process.exit(args.help ? 0 : 1);
 }
 
@@ -100,7 +102,11 @@ if (args.prompt) {
 // Chaque lot mêle vidéos et images pour occuper les deux files de l'essai en même temps.
 if (args.lots) {
   const taille = args.lots === true ? 12 : Number(args.lots) > 0 ? Number(args.lots) : 12;
-  const restants = aFaire(R.packs);
+  const voulus = args.packs ? String(args.packs).split(",").map((x) => x.trim()) : null;
+  const inconnus = (voulus || []).filter((id) => !R.packs.some((p) => p.id === id));
+  if (inconnus.length) { log.err(`pack(s) inconnu(s) : ${inconnus.join(", ")}`); process.exit(1); }
+  const prefixe = String(args.prefixe || (voulus ? "packs" : "lot")).replace(/[^a-z0-9-]/gi, "");
+  const restants = aFaire(voulus ? R.packs.filter((p) => voulus.includes(p.id)) : R.packs);
   const videos = restants.filter((x) => typeDe(x.pack, x.r) === "video");
   const images = restants.filter((x) => typeDe(x.pack, x.r) !== "video");
   const nbLots = Math.ceil(restants.length / taille);
@@ -115,11 +121,11 @@ if (args.lots) {
   const dossierLots = join(DOSSIER, "lots");
   if (!args["dry-run"]) {
     mkdirSync(dossierLots, { recursive: true });
-    for (const f of readdirSync(dossierLots)) if (/^lot-\d+\.md$/.test(f)) rmSync(join(dossierLots, f));
+    for (const f of readdirSync(dossierLots)) if (f.startsWith(prefixe + "-") && /-\d+\.md$/.test(f)) rmSync(join(dossierLots, f));
   }
   lots.forEach((lot, i) => {
     lot.sort((a, b) => (typeDe(b.pack, b.r) === "video") - (typeDe(a.pack, a.r) === "video"));
-    const nom = `lot-${String(i + 1).padStart(2, "0")}.md`;
+    const nom = `${prefixe}-${String(i + 1).padStart(2, "0")}.md`;
     const nv = lot.filter((x) => typeDe(x.pack, x.r) === "video").length;
     if (!args["dry-run"]) writeFileSync(join(dossierLots, nom), message(lot, `Lot ${i + 1} sur ${nbLots} : ${lot.length} médias dont ${nv} vidéo(s)`));
     log.info(`${nom} : ${lot.length} médias, ${nv} vidéo(s)`);

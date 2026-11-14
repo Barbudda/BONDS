@@ -2,7 +2,18 @@
   "$comment": "Recettes de génération Higgsfield. Source de vérité des médias de la banque : un média rangé garde l'id, le modèle, les paramètres et le prompt qui l'ont produit, donc il se régénère ou se décline. Voir banque/media/README.md.",
   "style_commun": {
     "photo": "Real photograph, natural light, fine film grain, true slightly desaturated colours, no advertising retouch, no text, no logo, no recognisable person.",
-    "video": "Static shot or very slow camera move, real cinema camera look, no cuts, no text, no logo, no people. Made to loop as a website background: first and last frames visually close."
+    "video": "Static shot or very slow camera move, real cinema camera look, no cuts, no text, no logo, no people. Made to loop as a website background: first and last frames visually close.",
+    "reve": "Dreamlike cinematic matte painting, soft atmospheric perspective, gentle volumetric light, refined muted palette with one luminous accent, very detailed, calm and poetic, no text, no logo, no watermark, no people.",
+    "illustre": "Hand-painted storybook illustration, gouache and soft airbrush, visible paper grain, limited harmonious palette, calm, no text, no logo, no watermark, no people.",
+    "detoure": "Photorealistic, highly detailed natural materials, soft diffuse studio light. Isolated on a fully transparent background, clean soft edges, no ground, no cast shadow, no frame, no text, no logo, no watermark.",
+    "scroll": "One continuous shot, no cuts, smooth constant camera movement in a single direction from first to last frame, no speed ramps, no text, no logo, no people. Made to be scrubbed with page scroll: every frame must read as a clean still.",
+    "reve-video": "Dreamlike calm motion, soft light, no cuts, no text, no logo, no people. Made to loop as a website background: first and last frames visually close.",
+    "ciel": "Real photograph, wide lens, natural light, fine film grain, true colours, no birds, no aircraft, no text, no logo, no watermark.",
+    "rotation": "Single object centred, camera perfectly static, the object rotates slowly and evenly around its vertical axis through one full turn, constant speed, no cuts, no text, no logo, no people. Made to be scrubbed with page scroll: every frame must read as a clean still.",
+    "abstrait": "Abstract 3D render, soft studio lighting, gentle shadows, refined restrained palette, very clean composition with generous empty space, no text, no logo, no watermark.",
+    "texture": "Seamless tileable texture, flat even light, edges tile seamlessly, no text, no logo, no watermark.",
+    "cinemagraphe": "Cinemagraph: the camera stays perfectly still and the framing stays identical to the start image; only the natural elements move, gently and continuously. No cuts, no text, no logo, no people. Made to loop as a website background: first and last frames visually close.",
+    "anime-abstrait": "Keep the exact look, colours, lighting and composition of the start image; slow, elegant, continuous motion, no cuts, no text, no logo. Made to loop as a website background: first and last frames visually close."
   },
   "packs": [
     {
@@ -806,6 +817,956 @@
         {
           "id": "polissage-trace",
           "prompt": "Macro of a car paint panel half polished, swirl marks on one side and mirror finish on the other, studio light."
+        }
+      ]
+    },
+    {
+      "id": "iles-flottantes",
+      "titre": "Îles flottantes détourées",
+      "style": "detoure",
+      "defaut": {
+        "type": "image",
+        "model": "gpt_image_2_6",
+        "params": {
+          "quality": "medium",
+          "resolution": "2k",
+          "background": "transparent",
+          "output_format": "png",
+          "aspect_ratio": "1:1"
+        }
+      },
+      "usage": "Décors de récit au scroll : chaque île est un PNG transparent à poser en couche (motion/parallaxe, motion/flottants, motion/scene-epinglee). Mélanger deux ou trois tailles pour la profondeur, flouter les plus lointaines en CSS.",
+      "recettes": [
+        {
+          "id": "ile-mousse-cascade",
+          "prompt": "A floating island chunk of earth and rock seen from slightly below eye level, top covered in thick moss and ferns, a thin waterfall spilling off one edge and dissolving into mist, roots and stones hanging underneath."
+        },
+        {
+          "id": "ile-pins-neige",
+          "prompt": "A floating rock island with snowy pine trees and a tiny wooden cabin with a warm lit window, icicles and rocks hanging underneath."
+        },
+        {
+          "id": "ile-desert-arche",
+          "prompt": "A floating sandstone island with a natural rock arch and a few desert plants, warm ochre and rust tones, crumbling rock underneath."
+        },
+        {
+          "id": "ile-cristaux",
+          "prompt": "A floating dark basalt island with large glowing teal crystals growing from its top, faint light on the rock."
+        },
+        {
+          "id": "ile-verger",
+          "prompt": "A floating grassy island with a small orchard of blossoming trees, a few pink petals drifting off, earth and roots underneath."
+        },
+        {
+          "id": "ile-phare",
+          "prompt": "A floating cliff island with a small white lighthouse on a grassy top, rocky underside."
+        },
+        {
+          "id": "ile-temple",
+          "prompt": "A floating island with a tiny ancient stone temple ruin and two slender cypress trees, weathered rock underneath."
+        },
+        {
+          "id": "ile-lac",
+          "prompt": "A floating island holding a tiny turquoise lake that reflects the sky, reeds on the shore, rocks hanging below."
+        },
+        {
+          "id": "rochers-flottants",
+          "prompt": "A loose cluster of small floating rocks of different sizes with patches of moss, spread out with space between them."
+        },
+        {
+          "id": "ile-serre",
+          "prompt": "A floating island with a small glass greenhouse glowing warmly from inside at dusk, plants visible through the glass."
+        }
+      ]
+    },
+    {
+      "id": "plans-decor",
+      "titre": "Plans de décor pour parallaxe",
+      "style": "detoure",
+      "defaut": {
+        "type": "image",
+        "model": "gpt_image_2_6",
+        "params": {
+          "quality": "medium",
+          "resolution": "2k",
+          "background": "transparent",
+          "output_format": "png",
+          "aspect_ratio": "16:9"
+        }
+      },
+      "usage": "Couches transparentes à empiler pour fabriquer une scène en profondeur : fond (montagnes lointaines), milieu (crêtes, îles), avant (feuillage, nuages). Chaque couche reçoit une vitesse différente dans motion/parallaxe ou --bq-k dans motion/scene-epinglee.",
+      "recettes": [
+        {
+          "id": "nuages-banc-avant",
+          "prompt": "A wide bank of soft white cumulus clouds filling the lower third of the frame, for a foreground layer, upper part empty."
+        },
+        {
+          "id": "nuages-epars",
+          "prompt": "Scattered small wispy white clouds spread across the frame with lots of empty space between them."
+        },
+        {
+          "id": "brume-bande",
+          "prompt": "A long horizontal band of soft translucent white mist across the middle of the frame, feathered edges."
+        },
+        {
+          "id": "feuillage-cadre-gauche",
+          "prompt": "Lush dark green ferns and broad leaves entering from the left edge of the frame as a foreground framing element, rest of the frame empty."
+        },
+        {
+          "id": "feuillage-cadre-bas",
+          "prompt": "Wild flowers and tall grasses along the bottom edge of the frame, backlit, rest of the frame empty."
+        },
+        {
+          "id": "montagnes-loin",
+          "prompt": "A distant layered mountain range seen as flat pale blue-grey silhouettes along the lower half, top half empty."
+        },
+        {
+          "id": "montagnes-proches",
+          "prompt": "A closer mountain ridge as a darker blue silhouette along the bottom of the frame, top empty."
+        },
+        {
+          "id": "pins-silhouette",
+          "prompt": "A row of pine tree silhouettes of varied heights along the bottom of the frame, deep green almost black."
+        },
+        {
+          "id": "oiseaux-vol",
+          "prompt": "A loose flock of small birds in flight as dark silhouettes scattered across the frame."
+        },
+        {
+          "id": "petales-vol",
+          "prompt": "Drifting pale pink cherry blossom petals scattered across the frame at different sizes, some slightly blurred."
+        }
+      ]
+    },
+    {
+      "id": "mondes",
+      "titre": "Mondes oniriques",
+      "style": "reve",
+      "defaut": {
+        "type": "image",
+        "model": "nano_banana_pro",
+        "params": {
+          "resolution": "2k",
+          "aspect_ratio": "16:9"
+        }
+      },
+      "usage": "Heros et sections plein cadre de sites créatifs, en object-fit: cover sous un voile (composants/photo). Laisser respirer : un monde par écran, texte posé dans la zone calme.",
+      "recettes": [
+        {
+          "id": "lac-brume-barque",
+          "prompt": "A perfectly still mountain lake in morning fog, a lone wooden rowing boat in the middle, mirror reflection, pine forest fading into the mist."
+        },
+        {
+          "id": "montagnes-pastel-soleil",
+          "prompt": "Minimal layered pastel mountain ridges receding into haze, teal to cream gradient, a small pale orange sun low in the sky, lots of empty sky."
+        },
+        {
+          "id": "mer-de-nuages-nuit",
+          "prompt": "A sea of clouds seen from above under a deep blue starry night sky, moonlight on the cloud tops."
+        },
+        {
+          "id": "vallee-fleurs",
+          "prompt": "A valley of wildflowers glowing softly at golden hour, tiny floating light particles, distant hills in haze, shallow depth of field."
+        },
+        {
+          "id": "pavillon-mer",
+          "prompt": "A minimal wooden shelter at the end of a stone pier facing a calm sea at dusk, pink and amber sky, long reflections."
+        },
+        {
+          "id": "escalier-nuages",
+          "prompt": "A white stone staircase rising through soft clouds toward a bright opening of light."
+        },
+        {
+          "id": "lune-dunes",
+          "prompt": "A giant pale moon rising over sculpted desert dunes at blue hour, sharp ridge lines, silent."
+        },
+        {
+          "id": "serre-foret-neige",
+          "prompt": "A glass greenhouse glowing warmly in a snowy pine forest at night, snow falling softly."
+        },
+        {
+          "id": "archipel-flottant",
+          "prompt": "An archipelago of floating mossy islands with thin waterfalls above a sea of clouds, distant islands faded in atmospheric haze, soft morning light."
+        },
+        {
+          "id": "bibliotheque-ciel",
+          "prompt": "Tall wooden bookshelves standing in an open sky above the clouds, warm light on the books, surreal and serene."
+        },
+        {
+          "id": "foret-lumiere",
+          "prompt": "An ancient forest with giant mossy trunks, god rays through morning mist, soft green and gold."
+        },
+        {
+          "id": "porte-desert",
+          "prompt": "A lone wooden door frame standing open in a pale desert, through it a lush green meadow under a different sky."
+        },
+        {
+          "id": "jardin-brume",
+          "prompt": "A zen garden with raked gravel, a single red maple and mossy stones, light mist, quiet morning."
+        },
+        {
+          "id": "grotte-cristal",
+          "prompt": "A vast cave with giant translucent crystals and a single beam of light falling from an opening above, dust in the light."
+        }
+      ]
+    },
+    {
+      "id": "mondes-verticaux",
+      "titre": "Mondes oniriques verticaux",
+      "style": "reve",
+      "defaut": {
+        "type": "image",
+        "model": "nano_banana_pro",
+        "params": {
+          "resolution": "2k",
+          "aspect_ratio": "9:16"
+        }
+      },
+      "usage": "Version mobile des mondes (<picture> avec media), stories et cartes hautes. Le tiers haut reste calme pour le texte.",
+      "recettes": [
+        {
+          "id": "ile-verticale",
+          "prompt": "A single floating mossy island with a waterfall high above a sea of clouds, vertical composition, calm upper third."
+        },
+        {
+          "id": "cascade-nuages-v",
+          "prompt": "A tall waterfall falling from a cliff edge into a sea of clouds, vertical composition."
+        },
+        {
+          "id": "escalier-v",
+          "prompt": "A narrow white staircase climbing up through clouds into light, vertical composition."
+        },
+        {
+          "id": "tour-lune",
+          "prompt": "A slender stone tower under a huge pale moon, blue night, vertical composition, calm sky at top."
+        },
+        {
+          "id": "pente-fleurs-v",
+          "prompt": "A steep slope of wildflowers leading up to a single tree at golden hour, vertical composition."
+        },
+        {
+          "id": "phare-brume-v",
+          "prompt": "A white lighthouse on a cliff in thick sea fog, vertical composition, soft light."
+        }
+      ]
+    },
+    {
+      "id": "mondes-illustres",
+      "titre": "Mondes illustrés",
+      "style": "illustre",
+      "defaut": {
+        "type": "image",
+        "model": "nano_banana_pro",
+        "params": {
+          "resolution": "2k",
+          "aspect_ratio": "16:9"
+        }
+      },
+      "usage": "Direction artistique peinte pour marques douces, édition, enfance, culture. Se marie avec fonds/papier et fonds/grain.",
+      "recettes": [
+        {
+          "id": "collines-village",
+          "prompt": "Rolling green hills with a tiny village of white houses and a winding path, big soft clouds."
+        },
+        {
+          "id": "ile-illustree",
+          "prompt": "A floating island with a small house and a tree drifting above pastel clouds."
+        },
+        {
+          "id": "lac-lanternes",
+          "prompt": "A night lake with floating paper lanterns and their reflections, distant mountains."
+        },
+        {
+          "id": "caravane-dunes",
+          "prompt": "A small caravan crossing dunes at dusk under a huge amber sky."
+        },
+        {
+          "id": "foret-kelp",
+          "prompt": "Underwater kelp forest with rays of light from the surface, small fish shapes."
+        },
+        {
+          "id": "chemin-automne",
+          "prompt": "A forest path in autumn with orange and ochre trees and falling leaves."
+        }
+      ]
+    },
+    {
+      "id": "scenes-scroll",
+      "titre": "Scènes de caméra pour le scroll",
+      "style": "scroll",
+      "defaut": {
+        "type": "video",
+        "model": "seedance_2_0",
+        "params": {
+          "resolution": "720p",
+          "duration": 8,
+          "aspect_ratio": "16:9",
+          "generate_audio": false,
+          "mode": "std"
+        }
+      },
+      "usage": "Plans continus faits pour motion/video-scrub : la page fait avancer la caméra. Encoder avec une image clé par frame (ffmpeg -g 1) pour un scrub fluide, et poser un poster.",
+      "recettes": [
+        {
+          "id": "plongee-nuages",
+          "prompt": "The camera descends slowly through thick white clouds and emerges above a green valley with a winding river."
+        },
+        {
+          "id": "approche-ile",
+          "prompt": "Slow forward dolly toward a mossy floating island with a waterfall, floating above a sea of clouds, soft morning light."
+        },
+        {
+          "id": "traversee-fleurs",
+          "prompt": "Low camera gliding forward through a valley of glowing wildflowers at golden hour."
+        },
+        {
+          "id": "montee-lac",
+          "prompt": "The camera rises from just above a still misty lake to reveal mountains behind the fog."
+        },
+        {
+          "id": "orbite-cristal",
+          "prompt": "Slow orbit around a large glowing crystal floating in a dark cave, light refracting on the walls."
+        },
+        {
+          "id": "passage-porte",
+          "prompt": "The camera moves forward through an open door frame standing in a pale desert into a lush green meadow."
+        },
+        {
+          "id": "survol-archipel",
+          "prompt": "Forward flight over an archipelago of floating islands above a sea of clouds."
+        },
+        {
+          "id": "foret-avance",
+          "prompt": "Forward glide along a misty forest path with god rays through the trees."
+        }
+      ]
+    },
+    {
+      "id": "boucles-reves",
+      "titre": "Boucles oniriques et abstraites",
+      "style": "reve-video",
+      "defaut": {
+        "type": "video",
+        "model": "seedance_2_0",
+        "params": {
+          "resolution": "720p",
+          "duration": 8,
+          "aspect_ratio": "16:9",
+          "generate_audio": false,
+          "mode": "std"
+        }
+      },
+      "usage": "Fonds de hero vivants pour sites créatifs, en <video autoplay muted loop playsinline> sous un voile, avec bouton pause (composants/hero-plein-cadre).",
+      "recettes": [
+        {
+          "id": "nuages-derive",
+          "prompt": "Soft clouds drifting slowly across a pastel sky, static camera."
+        },
+        {
+          "id": "rubans-soie",
+          "prompt": "Abstract flowing silk ribbons slowly folding in space, iridescent pale tones on a light background."
+        },
+        {
+          "id": "metal-liquide",
+          "prompt": "A chrome liquid blob slowly morphing in a soft grey studio, gentle reflections."
+        },
+        {
+          "id": "aurore",
+          "prompt": "Aurora borealis rippling slowly over a dark mountain ridge, static camera, stars."
+        },
+        {
+          "id": "encre-eau",
+          "prompt": "Clouds of dark ink slowly blooming in clear water against a white background."
+        },
+        {
+          "id": "cristal-tournant",
+          "prompt": "A faceted clear crystal slowly rotating on a dark background, rainbow light refractions."
+        },
+        {
+          "id": "poussiere-lumiere",
+          "prompt": "Dust particles floating slowly in a single beam of warm light in a dark room."
+        },
+        {
+          "id": "cascade-nuages",
+          "prompt": "A waterfall pouring off a cliff edge into a sea of clouds, slow motion, static camera."
+        }
+      ]
+    },
+    {
+      "id": "objets-surreels",
+      "titre": "Objets surréels détourés",
+      "style": "detoure",
+      "defaut": {
+        "type": "image",
+        "model": "gpt_image_2_6",
+        "params": {
+          "quality": "medium",
+          "resolution": "2k",
+          "background": "transparent",
+          "output_format": "png",
+          "aspect_ratio": "1:1"
+        }
+      },
+      "usage": "Pièces centrales de hero créatif, à faire flotter (motion/flottants) ou tourner légèrement au scroll. PNG transparent sur une couleur du thème.",
+      "recettes": [
+        {
+          "id": "sphere-chrome",
+          "prompt": "A perfect polished chrome sphere reflecting a soft studio environment."
+        },
+        {
+          "id": "fleur-verre",
+          "prompt": "A delicate flower made of clear blown glass with subtle colour tints."
+        },
+        {
+          "id": "bonsai-rocher",
+          "prompt": "A small bonsai tree growing on a floating mossy rock."
+        },
+        {
+          "id": "sablier-dunes",
+          "prompt": "An hourglass containing tiny sand dunes and a miniature moon instead of plain sand."
+        },
+        {
+          "id": "planete-anneaux",
+          "prompt": "A small stylised planet with soft pastel rings, matte surface."
+        },
+        {
+          "id": "eclat-cristal",
+          "prompt": "A glowing teal crystal shard, faceted, emitting soft light."
+        },
+        {
+          "id": "lune-papier",
+          "prompt": "A crescent moon made of folded cream paper, handcrafted."
+        },
+        {
+          "id": "meduse-verre",
+          "prompt": "A translucent glass jellyfish with soft internal glow and trailing tentacles."
+        }
+      ]
+    },
+    {
+      "id": "ciels",
+      "titre": "Ciels de fond",
+      "style": "ciel",
+      "defaut": {
+        "type": "image",
+        "model": "nano_banana_pro",
+        "params": {
+          "resolution": "2k",
+          "aspect_ratio": "16:9"
+        }
+      },
+      "usage": "Le fond derrière les îles et spécimens détourés : ciel en cover, objets PNG en couches par-dessus (motion/flottants, motion/parallaxe). Un ciel clair et nuageux donne l'effet « planète vivante », un ciel nocturne l'effet galerie.",
+      "recettes": [
+        {
+          "id": "ciel-cumulus-clair",
+          "prompt": "Bright soft overcast sky filled with large fluffy white and pale grey cumulus clouds, even luminous light, no horizon."
+        },
+        {
+          "id": "ciel-bleu-cumulus",
+          "prompt": "Deep blue sky with a few big sculpted white cumulus clouds, crisp midday light, no horizon."
+        },
+        {
+          "id": "ciel-aube-pastel",
+          "prompt": "Pastel dawn sky with soft pink, peach and lilac clouds, gentle gradient, no horizon."
+        },
+        {
+          "id": "ciel-orage",
+          "prompt": "Dramatic dark storm clouds with a break of warm light, moody, no horizon."
+        },
+        {
+          "id": "ciel-nuit-voie-lactee",
+          "prompt": "Clear night sky with the Milky Way and dense stars, deep navy to black, no horizon."
+        },
+        {
+          "id": "ciel-au-dessus-nuages",
+          "prompt": "View from above a flat sea of white clouds under a clear pale blue sky, soft sunlight."
+        }
+      ]
+    },
+    {
+      "id": "specimens",
+      "titre": "Spécimens flottants détourés",
+      "style": "detoure",
+      "defaut": {
+        "type": "image",
+        "model": "gpt_image_2_6",
+        "params": {
+          "quality": "medium",
+          "resolution": "2k",
+          "background": "transparent",
+          "output_format": "png",
+          "aspect_ratio": "1:1"
+        }
+      },
+      "usage": "La pièce maîtresse d'un hero : un fragment de nature photoréaliste, comme un objet de musée, au centre de l'écran, avec des cartes de données ou des repères autour (composants/points-chauds, composants/cadre-reperes). Sur ciel clair ou fond noir.",
+      "recettes": [
+        {
+          "id": "rocher-cristaux-bleus",
+          "prompt": "A floating chunk of grey granite with dense clusters of vivid cobalt blue crystals and coral-like growth on top."
+        },
+        {
+          "id": "rocher-fleurs-blanches",
+          "prompt": "A floating rock entirely covered with tiny white wildflowers and fine grass."
+        },
+        {
+          "id": "rocher-glace",
+          "prompt": "A floating block of clear ice with trapped bubbles and a thin layer of snow on top."
+        },
+        {
+          "id": "rocher-lave",
+          "prompt": "A floating piece of black volcanic rock with glowing orange cracks and faint smoke."
+        },
+        {
+          "id": "rocher-foret",
+          "prompt": "A floating rock carrying a miniature dense pine forest with low mist between the trees."
+        },
+        {
+          "id": "rocher-veines-or",
+          "prompt": "A floating dark slate rock with thin veins of polished gold running through it."
+        },
+        {
+          "id": "rocher-lichen-champignons",
+          "prompt": "A floating mossy log fragment with orange lichen and small pale mushrooms."
+        },
+        {
+          "id": "rocher-cascade",
+          "prompt": "A floating rock with a tiny waterfall pouring from its top edge into mist below."
+        }
+      ]
+    },
+    {
+      "id": "rotations",
+      "titre": "Rotations pour le scroll",
+      "style": "rotation",
+      "defaut": {
+        "type": "video",
+        "model": "seedance_2_0",
+        "params": {
+          "resolution": "720p",
+          "duration": 8,
+          "aspect_ratio": "16:9",
+          "generate_audio": false,
+          "mode": "std"
+        }
+      },
+      "usage": "Un spécimen qui fait un tour sur lui-même pendant que la page défile (motion/video-scrub). Fond uni : poser la vidéo en mix-blend-mode ou sur la même couleur que la section. Encoder avec une image clé par frame.",
+      "recettes": [
+        {
+          "id": "rotation-ile-mousse",
+          "prompt": "A floating mossy rock island with ferns on a plain soft white background."
+        },
+        {
+          "id": "rotation-cristaux-noir",
+          "prompt": "A floating granite rock covered with cobalt blue crystals on a pure black background."
+        },
+        {
+          "id": "rotation-fleurs-noir",
+          "prompt": "A floating rock covered with tiny white wildflowers on a pure black background."
+        },
+        {
+          "id": "rotation-glace",
+          "prompt": "A floating block of clear ice on a pale blue-grey background, light passing through it."
+        },
+        {
+          "id": "rotation-sphere-chrome",
+          "prompt": "A polished chrome sphere floating on a soft grey studio background, reflections moving as it turns."
+        },
+        {
+          "id": "rotation-ile-ciel",
+          "prompt": "A floating mossy island with a small waterfall in a bright cloudy sky, clouds drifting behind it."
+        }
+      ]
+    },
+    {
+      "id": "nature-macro",
+      "titre": "Macros de nature vivante",
+      "style": "photo",
+      "defaut": {
+        "type": "image",
+        "model": "nano_banana_pro",
+        "params": {
+          "resolution": "2k",
+          "aspect_ratio": "16:9"
+        }
+      },
+      "usage": "Fonds de section sous des cartes de données en verre dépoli (backdrop-filter), heros calmes pour sites nature, climat, bien-être. Profondeur de champ courte : le texte se pose dans le flou.",
+      "recettes": [
+        {
+          "id": "prairie-rosee",
+          "prompt": "Macro at ground level in a meadow at dawn, small white flowers among dewy grass blades, shallow depth of field, cool green tones."
+        },
+        {
+          "id": "mousse-gouttes",
+          "prompt": "Extreme macro of bright green moss with water droplets, soft diffuse light, shallow depth of field."
+        },
+        {
+          "id": "fougeres-contre-jour",
+          "prompt": "Young fern fronds unfolding, backlit by soft morning sun, shallow depth of field, dark background."
+        },
+        {
+          "id": "eau-ondes",
+          "prompt": "Top-down macro of a dark pond surface with slow concentric ripples and a floating leaf."
+        }
+      ]
+    },
+    {
+      "id": "abstrait",
+      "titre": "Abstraits de matière",
+      "style": "abstrait",
+      "defaut": {
+        "type": "image",
+        "model": "nano_banana_pro",
+        "params": {
+          "resolution": "2k",
+          "aspect_ratio": "16:9"
+        }
+      },
+      "usage": "Heros et visuels de section pour studios, tech créative, mode, produits premium. Poser le texte dans l'espace vide ; fonctionne aussi en fond flouté sous du verre dépoli.",
+      "recettes": [
+        {
+          "id": "verre-irise",
+          "prompt": "Soft waves of iridescent glass sheets overlapping, pearl white with faint rainbow edges."
+        },
+        {
+          "id": "chrome-plis",
+          "prompt": "Large folded sheets of polished chrome bending like fabric, reflections of a soft grey studio."
+        },
+        {
+          "id": "prisme-lumiere",
+          "prompt": "A clear glass prism splitting a beam of light into a soft rainbow across a pale surface."
+        },
+        {
+          "id": "formes-gelatine",
+          "prompt": "Translucent soft jelly shapes in pastel colours stacked and balanced, subsurface glow."
+        },
+        {
+          "id": "dunes-abstraites",
+          "prompt": "Abstract smooth sand dunes in muted terracotta, long soft shadows, minimal."
+        },
+        {
+          "id": "perles-flottantes",
+          "prompt": "Glossy pearls and small glass spheres floating at different depths, soft pastel background, shallow depth of field."
+        },
+        {
+          "id": "fluide-holographique",
+          "prompt": "Holographic liquid ribbon flowing in space, chrome and lilac reflections, dark background."
+        },
+        {
+          "id": "arche-pastel",
+          "prompt": "Minimal pastel arches and steps in soft clay material, sunlight casting long shadows, dreamlike architecture study."
+        }
+      ]
+    },
+    {
+      "id": "espace",
+      "titre": "Espace et cosmos",
+      "style": "reve",
+      "defaut": {
+        "type": "image",
+        "model": "nano_banana_pro",
+        "params": {
+          "resolution": "2k",
+          "aspect_ratio": "16:9"
+        }
+      },
+      "usage": "Heros de sites tech, science, musique, événements nocturnes. Préférer le fond noir pour poser du texte clair ; recadrer en object-position sur l'astre.",
+      "recettes": [
+        {
+          "id": "nebuleuse-rose",
+          "prompt": "A soft pink and violet nebula with dense star fields, deep space."
+        },
+        {
+          "id": "planete-jardin",
+          "prompt": "A tiny planet covered in gardens and trees floating in space, soft sunlight on one side."
+        },
+        {
+          "id": "eclipse-anneau",
+          "prompt": "A total solar eclipse, thin bright ring of light around a black disc, faint corona, black sky."
+        },
+        {
+          "id": "lune-surface",
+          "prompt": "The grey surface of the moon with craters in the foreground and a blue planet rising on the horizon."
+        },
+        {
+          "id": "galaxie-spirale",
+          "prompt": "A spiral galaxy seen at an angle, glowing core, dust lanes, deep black space."
+        },
+        {
+          "id": "anneaux-planete",
+          "prompt": "Close view of a giant planet's rings stretching across the frame, a small moon casting a shadow."
+        }
+      ]
+    },
+    {
+      "id": "architecture-surreelle",
+      "titre": "Architecture surréelle",
+      "style": "reve",
+      "defaut": {
+        "type": "image",
+        "model": "nano_banana_pro",
+        "params": {
+          "resolution": "2k",
+          "aspect_ratio": "16:9"
+        }
+      },
+      "usage": "Sites d'architectes, de mode, de galeries, de marques de bien-être : un lieu impossible et calme comme décor de hero.",
+      "recettes": [
+        {
+          "id": "arches-flottantes",
+          "prompt": "Terracotta arches floating above a still turquoise lake, perfect reflections, clear morning."
+        },
+        {
+          "id": "piscine-nuages",
+          "prompt": "An infinity pool on a rooftop above a sea of clouds, pale stone, sunrise."
+        },
+        {
+          "id": "escaliers-impossibles",
+          "prompt": "Impossible white staircases looping into each other in a bright courtyard, soft shadows."
+        },
+        {
+          "id": "porte-ocean",
+          "prompt": "A tall doorway standing in shallow ocean water at sunset, light pouring through it."
+        },
+        {
+          "id": "salle-eau-miroir",
+          "prompt": "A minimal concrete hall with a floor of still water reflecting columns and a skylight."
+        },
+        {
+          "id": "maison-falaise",
+          "prompt": "A minimal glass house cantilevered from a sea cliff in fog."
+        }
+      ]
+    },
+    {
+      "id": "boucles-abstraites",
+      "titre": "Boucles abstraites et cosmiques",
+      "style": "reve-video",
+      "defaut": {
+        "type": "video",
+        "model": "seedance_2_0",
+        "params": {
+          "resolution": "720p",
+          "duration": 8,
+          "aspect_ratio": "16:9",
+          "generate_audio": false,
+          "mode": "std"
+        }
+      },
+      "usage": "Fonds de hero animés pour sites créatifs, musique, tech : sous un voile, avec bouton pause.",
+      "recettes": [
+        {
+          "id": "fumee-couleur",
+          "prompt": "Slow coloured smoke plumes in teal and coral swirling on a black background."
+        },
+        {
+          "id": "meduses-lumineuses",
+          "prompt": "Glowing translucent jellyfish drifting slowly in dark blue water."
+        },
+        {
+          "id": "verre-irise-ondule",
+          "prompt": "Iridescent glass surface slowly rippling, pearl white with rainbow edges."
+        },
+        {
+          "id": "nebuleuse-derive",
+          "prompt": "Slow drift through a pink and violet nebula with twinkling stars."
+        },
+        {
+          "id": "particules-or",
+          "prompt": "Fine golden particles floating and swirling slowly on a deep black background."
+        },
+        {
+          "id": "planete-tourne",
+          "prompt": "A small planet with soft pastel rings slowly rotating in black space, static camera."
+        }
+      ]
+    },
+    {
+      "id": "textures-retro",
+      "titre": "Textures rétro et analogiques",
+      "style": "texture",
+      "defaut": {
+        "type": "image",
+        "model": "nano_banana_pro",
+        "params": {
+          "resolution": "2k",
+          "aspect_ratio": "1:1"
+        }
+      },
+      "usage": "Surimpressions en mix-blend-mode (screen, overlay, multiply) pour donner un grain analogique à une page : VHS, pellicule, risographie, holographique.",
+      "recettes": [
+        {
+          "id": "vhs-bruit",
+          "prompt": "VHS tape static noise with faint horizontal tracking lines and chromatic fringing, dark grey."
+        },
+        {
+          "id": "pellicule-poussiere",
+          "prompt": "Scanned film with dust specks, fine scratches and grain on a neutral mid grey."
+        },
+        {
+          "id": "papier-holographique",
+          "prompt": "Holographic foil paper with soft rainbow sheen and fine creases."
+        },
+        {
+          "id": "grain-riso",
+          "prompt": "Risograph print grain, uneven ink coverage, fine dots, off-white paper."
+        }
+      ]
+    },
+    {
+      "id": "abstraits-animes",
+      "titre": "Abstraits animés",
+      "style": "anime-abstrait",
+      "defaut": {
+        "type": "video",
+        "model": "seedance_2_0",
+        "params": {
+          "resolution": "720p",
+          "duration": 8,
+          "aspect_ratio": "16:9",
+          "generate_audio": false,
+          "mode": "std"
+        }
+      },
+      "usage": "Les images du pack abstrait (et quelques objets) mises en mouvement à partir de l'image d'origine : même rendu, en boucle. Fond de hero vivant, sous un voile, avec bouton pause ; ou en video-scrub pour lier le mouvement au scroll.",
+      "recettes": [
+        {
+          "id": "chrome-plis-anime",
+          "source": "abstrait/chrome-plis.png",
+          "prompt": "The chrome sheets slowly fold and unfold like heavy silk in a soft breeze, reflections sliding along the folds."
+        },
+        {
+          "id": "verre-irise-anime",
+          "source": "abstrait/verre-irise.png",
+          "prompt": "The iridescent glass sheets gently undulate and slide over each other, rainbow edges shimmering."
+        },
+        {
+          "id": "fluide-holographique-anime",
+          "source": "abstrait/fluide-holographique.png",
+          "prompt": "The holographic liquid ribbon keeps flowing and twisting slowly through space, reflections travelling along it."
+        },
+        {
+          "id": "gelatine-anime",
+          "source": "abstrait/formes-gelatine.png",
+          "prompt": "The jelly shapes wobble softly and settle, as if lightly tapped, subsurface glow pulsing faintly."
+        },
+        {
+          "id": "arche-pastel-anime",
+          "source": "abstrait/arche-pastel.png",
+          "prompt": "Time-lapse of sunlight: the long shadows of the arches slowly sweep across the steps."
+        },
+        {
+          "id": "dunes-abstraites-anime",
+          "source": "abstrait/dunes-abstraites.png",
+          "prompt": "Fine sand slowly blows off the dune crests, shadows shifting very slightly."
+        },
+        {
+          "id": "fleur-verre-anime",
+          "source": "objets-surreels/fleur-verre.png",
+          "prompt": "The glass flower slowly opens its petals on a deep black background, light refracting through the glass."
+        },
+        {
+          "id": "meduse-verre-anime",
+          "source": "objets-surreels/meduse-verre.png",
+          "prompt": "The glass jellyfish pulses slowly and drifts upward on a deep black background, tentacles trailing, inner glow breathing."
+        }
+      ]
+    },
+    {
+      "id": "cinemagraphes",
+      "titre": "Cinémagraphes",
+      "style": "cinemagraphe",
+      "defaut": {
+        "type": "video",
+        "model": "seedance_2_0",
+        "params": {
+          "resolution": "720p",
+          "duration": 8,
+          "aspect_ratio": "16:9",
+          "generate_audio": false,
+          "mode": "std"
+        }
+      },
+      "usage": "Les mondes rangés, animés à partir de l'image d'origine : le cadre ne bouge pas, seuls l'eau, la brume, la lumière ou les étoiles vivent. Le poster de la vidéo est l'image source : aucun saut au chargement.",
+      "recettes": [
+        {
+          "id": "archipel-anime",
+          "source": "mondes/archipel-flottant.png",
+          "prompt": "The waterfalls pour continuously from the floating islands, the sea of clouds drifts slowly below."
+        },
+        {
+          "id": "lac-brume-anime",
+          "source": "mondes/lac-brume-barque.png",
+          "prompt": "Morning mist drifts slowly across the still lake, faint ripples around the boat."
+        },
+        {
+          "id": "vallee-fleurs-anime",
+          "source": "mondes/vallee-fleurs.png",
+          "prompt": "The wildflowers sway gently in a light breeze, tiny light particles float upward."
+        },
+        {
+          "id": "foret-lumiere-anime",
+          "source": "mondes/foret-lumiere.png",
+          "prompt": "The god rays shift softly as mist drifts between the trunks, dust glittering in the light."
+        },
+        {
+          "id": "piscine-nuages-anime",
+          "source": "architecture-surreelle/piscine-nuages.png",
+          "prompt": "The pool surface ripples gently and the sea of clouds below drifts slowly."
+        },
+        {
+          "id": "salle-eau-anime",
+          "source": "architecture-surreelle/salle-eau-miroir.png",
+          "prompt": "Slow ripples cross the water floor, the reflections of the columns waver, light from the skylight shifts."
+        },
+        {
+          "id": "galaxie-anime",
+          "source": "espace/galaxie-spirale.png",
+          "prompt": "The spiral galaxy rotates very slowly, stars twinkling faintly."
+        },
+        {
+          "id": "planete-jardin-anime",
+          "source": "espace/planete-jardin.png",
+          "prompt": "The tiny planet turns slowly, its trees swaying slightly, sunlight sliding across it."
+        },
+        {
+          "id": "grotte-cristal-anime",
+          "source": "mondes/grotte-cristal.png",
+          "prompt": "Dust drifts through the beam of light, the crystals shimmer softly."
+        },
+        {
+          "id": "mer-nuages-nuit-anime",
+          "source": "mondes/mer-de-nuages-nuit.png",
+          "prompt": "The sea of clouds flows slowly under the still starry sky, moonlight moving on the cloud tops."
+        },
+        {
+          "id": "lune-dunes-anime",
+          "source": "mondes/lune-dunes.png",
+          "prompt": "Sand blows gently off the dune ridges, the moon stays still."
+        },
+        {
+          "id": "pavillon-mer-anime",
+          "source": "mondes/pavillon-mer.png",
+          "prompt": "The calm sea moves gently, reflections of the sky shimmer, clouds drift slowly."
+        },
+        {
+          "id": "jardin-brume-anime",
+          "source": "mondes/jardin-brume.png",
+          "prompt": "Light mist drifts through the garden, a few red maple leaves fall slowly."
+        },
+        {
+          "id": "serre-neige-anime",
+          "source": "mondes/serre-foret-neige.png",
+          "prompt": "Snow falls softly in front of the glowing greenhouse, the warm light flickers faintly."
+        },
+        {
+          "id": "eclipse-anime",
+          "source": "espace/eclipse-anneau.png",
+          "prompt": "The corona around the eclipse flickers and breathes slowly, faint light rays shifting."
+        },
+        {
+          "id": "maison-falaise-anime",
+          "source": "architecture-surreelle/maison-falaise.png",
+          "prompt": "Fog rolls slowly past the cliff and the glass house, the sea moves far below."
         }
       ]
     }

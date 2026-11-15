@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "genere_le": "2026-11-14T15:55:32.497Z",
-  "bondsCommit": "10f73dab80d3b4014b5f7defc46ae27818d706fd",
+  "genere_le": "2026-11-15T17:03:18.308Z",
+  "bondsCommit": "77434d9080c8e8506a9177aade69a34156e92a15",
   "compte": {
-    "core": 310,
+    "core": 311,
     "annexe": 811
   },
   "assets": [
@@ -408,6 +408,45 @@
       "importe_le": "2026-09-09",
       "derniere_verif": "2026-09-09",
       "note": "déjà utilisé par Esthetique Nautique"
+    },
+    {
+      "id": "agent:critique-reference",
+      "type": "agent",
+      "tier": "core",
+      "name": "critique-reference",
+      "path": "core/agents/critique-reference.md",
+      "description": "Directeur artistique impitoyable qui met chaque section d'un site à côté de la même section de sa référence (les sites que le client a désignés comme modèles) et dit, sans politesse, où le site s'en écarte : trop de texte, titre trop petit, plusieurs points focaux, schéma qu'on ne comprend pas, carte qui ressemble à un tableau de bord. À utiliser après chaque « make it » visuel, quand le client a dit « copie la manière de X ». Lit des captures, ne code pas.",
+      "hash": "54891d658b061b14e4fbfc871544ca5c1e371fd9",
+      "tools": [
+        "Read",
+        "Glob",
+        "Bash"
+      ],
+      "source": "bonds:core/agents/critique-reference.md",
+      "sourceType": "bonds",
+      "licence": null,
+      "langue": "fr",
+      "statut": "non-testé",
+      "runtime": "markdown",
+      "plateformes": [],
+      "tags": [
+        "critique",
+        "design",
+        "reference",
+        "direction-artistique"
+      ],
+      "categories": [
+        "vitrine-premium",
+        "saas-webapp",
+        "landing-conversion"
+      ],
+      "resume_fr": "Directeur artistique impitoyable qui met chaque section du site face à la même section des sites de référence du client et rend, mesures à l'appui, ce qui ne tient pas et les 7 corrections qui en rapprochent le plus.",
+      "importe_le": "2026-11-15",
+      "derniere_verif": null,
+      "note": "né sur Terouva, demande d'Hugo : « des agents critiques qui critiquent le design », pour copier la manière de FanClaw et Rushlot ; complète critique-utilisateurs (le visiteur) par le regard du directeur artistique",
+      "frontmatter": {
+        "model": "sonnet"
+      }
     },
     {
       "id": "agent:critique-utilisateurs",
@@ -6147,7 +6186,7 @@
       "name": "pole-design",
       "path": "core/skills/pole-design",
       "description": "Cheffe du pôle Design : fait passer un site entier au niveau de son meilleur écran, pour qu'un visiteur comprenne vite, suive un chemin sans cul-de-sac et en prenne plein les yeux. Regarde le site une fois, écrit un brief commun avec un tableau de zones aux fichiers disjoints, lance une session par zone dans le même dossier, intègre, fait passer une session finale mouvement et QA, consolide DESIGN.md, pousse et nourrit BONDS. À utiliser pour /pole-design, « le design peut être amélioré », « refonte écran par écran », « le parcours n'est pas clair », « le site doit impressionner », « pôle design ».",
-      "hash": "cf29b9aa8da84e18fd232eb7f6a63f412db840d7",
+      "hash": "3eebba756009afb5d286415b3aed1a81c4b357e2",
       "tools": [],
       "source": "local:BONDS (créé pour Terouva)",
       "sourceType": "local",

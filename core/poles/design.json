@@ -20,14 +20,17 @@
     "modern-web-guidance",
     "ui-slop-audit",
     "playwright-cli",
-    "verification-before-completion"
+    "verification-before-completion",
+    "token-economy"
   ],
   "agents": [
     "creative-director",
     "design-craft-expert",
     "interaction-designer",
     "motion-designer",
-    "visual-qa"
+    "visual-qa",
+    "critique-utilisateurs",
+    "critique-reference"
   ],
   "mcp": [
     "playwright",
@@ -43,6 +46,7 @@
   "notes_fr": [
     "Le pôle suppose un DESIGN.md dans le projet : sans lui, la direction se pose d’abord (creative-direction, taste-skill).",
     "Les sessions de zone sont les ouvrières ; les agents servent une session qui a besoin d’un second regard (visual-qa en fin de zone, creative-director pour trancher).",
-    "Les textes restent au pôle CTO & Commerce, le contenu au pôle SEO & GEO."
+    "Les textes restent au pôle CTO & Commerce, le contenu au pôle SEO & GEO.",
+    "Deux critiques après chaque « make it » : critique-reference (le directeur artistique, capture contre capture face aux sites modèles) et critique-utilisateurs (le visiteur). Leurs corrections vont aux sessions en une passe, avant la QA (Terouva, 2026-11-15)."
   ]
 }

@@ -55,6 +55,21 @@ règles d'économie, la sortie. Gabarit : celui de Terouva (`docs/design/BRIEF.m
 - Le mouvement transverse, la performance et la QA de tout le site ne se parallélisent pas : ils
   touchent tout. Une **session finale** les fait après l'intégration.
 
+## 2 bis. Make it, critiquer, montrer, puis polir (Terouva, 2026-11-15)
+
+Leçon de la première vague : six zones soignées une à une ont donné une page riche que le client a
+trouvée « trop compliquée » (une frise à graduations qu'on ne comprend pas, trop de texte). Le soin
+ne remplace pas un regard d'ensemble, et un regard d'auteur ne voit pas ce qui est en trop.
+1. Les sessions s'arrêtent au **make it** : build, types, une capture 1440 et une 375 (`token-economy`).
+2. Deux critiques, lancées par toi avec l'outil Agent, en parallèle, sur les mêmes captures :
+   `critique-reference` (le directeur artistique des sites modèles, capture contre capture) et
+   `critique-utilisateurs` (trois visiteurs sans politesse). Chacune rend 7 corrections.
+3. Tu fusionnes en une liste par session (5 lignes chacune), les sessions corrigent en **une** passe.
+4. Une capture part chez le client **avant** la QA ; un refus ne coûte que le make it.
+5. Quand le client dit « copie la manière de X » : une note `docs/design/REFERENCE.md` traduit X en
+   règles mesurables (taille des titres, lignes de texte par section, un visuel par section,
+   alternance des fonds) ; c'est elle que lisent les sessions et `critique-reference`.
+
 ## 3. Intégrer
 
 À chaque note de fin de session : lis son journal (pas sa conversation), `git log` de ses commits,

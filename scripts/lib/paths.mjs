@@ -37,6 +37,12 @@ export const P = {
   banqueRegistreJs: join(BONDS_HOME, "banque", "registre.js"),
   banqueRegistreJson: join(BONDS_HOME, "banque", "registre.json"),
 
+  /** Interface locale (npm run interface) : serveur node:http + page de l'archipel. */
+  interface: join(BONDS_HOME, "interface"),
+  interfacePublic: join(BONDS_HOME, "interface", "public"),
+  /** Cache des vignettes réduites (git-ignoré, se reconstruit seul). */
+  interfaceCache: join(BONDS_HOME, "interface", ".cache"),
+
   veille: join(BONDS_HOME, "veille"),
   veilleSources: join(BONDS_HOME, "veille", "sources"),
   veilleCandidats: join(BONDS_HOME, "veille", "candidats"),

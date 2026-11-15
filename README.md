@@ -18,6 +18,7 @@ npm run manifest                 # régénère bonds.manifest.json (jamais à la
 npm run doctor                   # santé : manifeste, secrets, Windows, tâche planifiée
 npm run install-skill            # installe /bonds dans ~/.claude/skills (visible partout)
 npm run banque                   # valide la banque et régénère sa galerie (banque/index.html)
+npm run interface                # l'archipel : explorer BONDS et équiper les projets (http://127.0.0.1:4317)
 ```
 
 Dans n'importe quel projet, dans une session Claude Code :

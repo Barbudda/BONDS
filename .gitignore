@@ -21,3 +21,6 @@ videos_instagram/
 
 # Captures Playwright (MCP) : jetables, jamais un asset.
 .playwright-mcp/
+
+# Vignettes réduites de l'interface (reconstruites à la demande depuis banque/media).
+interface/.cache/

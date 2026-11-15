@@ -19,7 +19,8 @@
     "test-audit": "node scripts/test-audit.mjs",
     "banque": "node scripts/banque.mjs",
     "banque-media": "node scripts/banque-media.mjs",
-    "banque-composer": "node scripts/banque-composer.mjs"
+    "banque-composer": "node scripts/banque-composer.mjs",
+    "interface": "node interface/serveur.mjs"
   },
   "dependencies": {
     "fast-xml-parser": "^5.2.5",

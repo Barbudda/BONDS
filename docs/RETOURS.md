@@ -1137,3 +1137,20 @@ ce n'était pas une panne. Le navigateur intégré passe le contrôle, Septune a
 **Règle** : skill `ecrire-pour-le-client`, « rangée des plateformes ». Vérifier une mise en ligne par
 un `curl` toutes les 30 s au plus, après une attente initiale d'une minute ; un 403 avec
 `X-Vercel-Mitigated` se lit dans le navigateur, il ne se réessaie pas en rafale.
+
+**R128. Six zones soignées ne font pas une page simple : le client veut le minimum, en grand.** *(Terouva, 2026-11-15)*
+La première vague du pôle Design (six sessions, une matière par section, frise à graduations, mosaïque
+d'instrument) a été jugée par Hugo « trop compliquée, une frise qu'on ne comprend pas ». Chaque zone
+était réussie isolément ; ensemble, elles donnaient huit choses à regarder par écran. La vague 2 a
+copié la manière de FanClaw et Rushlot, mesurée sur leurs pages (titres de 56 à 80 px, graisse 900,
+centrés, deux lignes de texte au plus, un grand visuel par section, crème et deux bandes sombres) et
+fixée dans une note `REFERENCE.md` lue par les sessions. Deux critiques sur les mêmes captures, prises
+une fois par le chef : `critique-reference` (27 cases sur 49 ne tenaient pas, verdict « pas encore la
+même famille ») et `critique-utilisateurs` (« on comprend maintenant »). Une seule passe de corrections
+par session, puis en ligne. Détails qui ont compté : la seconde ligne de titre dans une autre police
+paraît maigre (les références ne changent que la couleur) ; une barre collante sur mobile qui reste
+visible à la descente cache le bas des cartes ; une icône dont le nom est écrit dessous prend `alt=""`
+(Septune le compte comme un manque, c'est voulu).
+**Règle** : skill `pole-design` § 2 bis. Une référence se traduit en règles mesurées avant le code ;
+le chef prend les captures une fois et les deux critiques les lisent ; les corrections partent en
+cinq lignes par session.

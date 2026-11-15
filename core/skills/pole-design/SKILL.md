@@ -66,7 +66,10 @@ ne remplace pas un regard d'ensemble, et un regard d'auteur ne voit pas ce qui e
    `critique-utilisateurs` (trois visiteurs sans politesse). Chacune rend 7 corrections.
 3. Tu fusionnes en une liste par session (5 lignes chacune), les sessions corrigent en **une** passe.
 4. Une capture part chez le client **avant** la QA ; un refus ne coûte que le make it.
-5. Quand le client dit « copie la manière de X » : une note `docs/design/REFERENCE.md` traduit X en
+5. **Plafond de hauteur** dans le brief : une section ≤ un écran à 1440 (≈ 900 px), page ≤ 8 écrans,
+   mesuré par `offsetHeight` après avoir fait défiler la page (R129). Un récit en N étapes : onglets
+   côte à côte plus une scène détaillée, jamais N cartes empilées.
+6. Quand le client dit « copie la manière de X » : une note `docs/design/REFERENCE.md` traduit X en
    règles mesurables (taille des titres, lignes de texte par section, un visuel par section,
    alternance des fonds) ; c'est elle que lisent les sessions et `critique-reference`.
 

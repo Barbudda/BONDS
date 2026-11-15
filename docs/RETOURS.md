@@ -1154,3 +1154,15 @@ visible à la descente cache le bas des cartes ; une icône dont le nom est écr
 **Règle** : skill `pole-design` § 2 bis. Une référence se traduit en règles mesurées avant le code ;
 le chef prend les captures une fois et les deux critiques les lisent ; les corrections partent en
 cinq lignes par session.
+
+**R129. « Une section = un écran » se mesure : 11 000 px de page, c'était trop.** *(Terouva, 2026-11-15)*
+La vague 2 suivait Rushlot à la lettre (une grande carte par étape, l'une sous l'autre) : quatre écrans
+pour une seule idée, chaque carte presque vide. Hugo : « un onglet prend une page entière, il n'y a
+aucun détail, mets-les à côté ou plus fin, raccourcis le scroll ». La page faisait 10 957 px à 1440.
+Les étapes sont passées en quatre onglets côte à côte au-dessus d'une seule scène détaillée, qui
+avancent seuls toutes les 5 s (FanClaw fait pareil avec ses plateformes) : 3 134 → 896 px. Chaque autre
+section ramenée à un écran (marges 128 → 96 px) : 7 328 px au total.
+**Règle** : skill `pole-design`. Plafond par section, écrit dans le brief et mesuré par
+`offsetHeight` après défilement (sinon `content-visibility: auto` renvoie la hauteur provisoire) :
+un écran à 1440 (≈ 900 px), page ≤ 8 écrans. Un récit en N étapes : onglets plus une scène, pas N
+cartes empilées.

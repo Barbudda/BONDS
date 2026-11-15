@@ -1166,3 +1166,12 @@ section ramenée à un écran (marges 128 → 96 px) : 7 328 px au total.
 `offsetHeight` après défilement (sinon `content-visibility: auto` renvoie la hauteur provisoire) :
 un écran à 1440 (≈ 900 px), page ≤ 8 écrans. Un récit en N étapes : onglets plus une scène, pas N
 cartes empilées.
+
+**R130. Mesurer le texte affiché, pas le HTML servi : les entités faussent les longueurs.** *(Terouva, 2026-11-15)*
+Le parcours de `verif-site-en-ligne` a signalé huit descriptions « de plus de 165 signes ». En les
+reprenant, le chef du pôle SEO a vu que rien n'était à corriger : Next sert l'apostrophe en
+`&#x27;`, et le script mesurait la chaîne brute, six signes par apostrophe.
+`garant-location-fonctionnaire` faisait 184 signes bruts pour 154 réels.
+**Règle** : décoder les entités (numériques décimales et hexadécimales, `&amp;`, `&quot;`, `&lt;`,
+`&gt;`, `&nbsp;`) avant toute mesure de longueur ; c'est fait dans `parcourir.mjs`. Devant une
+alerte de longueur, mesurer une page à la main avant de réécrire un texte.

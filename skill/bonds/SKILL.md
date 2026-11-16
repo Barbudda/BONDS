@@ -32,6 +32,7 @@ chemin et `<cwd>` le dossier du projet courant. Lance toujours les scripts avec 
 | `/bonds veille` | Trie les candidats de la veille par lots de 10 |
 | `/bonds status` | Ce qui est installé ici, ce qui est disponible dans BONDS |
 | `/bonds doctor` | Santé de BONDS (`npm run doctor`) |
+| `/bonds flow [list|new|run <id>|status]` | Workflows Maillon (outil à part, ADR 0003) : lister, créer, essayer puis lancer, voir les validations en attente |
 
 Sans argument, demande à Hugo laquelle il veut.
 
@@ -170,6 +171,34 @@ Après chaque lot, demande si Hugo veut continuer. Ne clone jamais sans sa répo
 
 `npm run doctor` dans `<BONDS>` ; reproduis la sortie et propose les corrections (jamais d'édition du
 manifeste à la main : `npm run manifest`).
+
+## flow
+
+Maillon est le moteur de workflows de Hugo ; il vit hors de BONDS (ADR 0003). Le localiser, dans l'ordre :
+`MAILLON_HOME`, puis `~/.claude/skills/maillon/maillon.home.txt`. Aucun chemin codé en dur. Si
+`<MAILLON>/bin/maillon.mjs` est absent, le dire et s'arrêter : `/bonds` marche sans Maillon, aucune autre
+sous-commande n'en dépend. Ci-dessous, `maillon` veut dire `node "<MAILLON>/bin/maillon.mjs"`.
+
+- `/bonds flow` ou `/bonds flow list` : `maillon list`, puis `maillon validations list`. Résumer :
+  workflows (actifs ou non), questions en attente.
+- `/bonds flow new <ce que Hugo veut>` : écrire le workflow en JSON (format n8n ou Maillon, voir
+  `<MAILLON>/exemples/`) dans un fichier temporaire hors de BONDS ; `maillon validate <fichier>` ;
+  `maillon import <fichier> --dry-run` ; montrer le rapport à Hugo ; demander ; seulement sur un oui,
+  `maillon import <fichier>`. Le workflow arrive inactif. Pour le retoucher à la main : l'éditeur
+  (`maillon serve`, ou le bras « Automatisations » de l'archipel).
+- `/bonds flow run <id>` :
+  1. `maillon run <id> --dry-run` ; montrer à Hugo ce que l'essai annonce (nœuds qui écriraient,
+     sortie, erreurs) ;
+  2. demander s'il faut lancer pour de vrai ;
+  3. seulement sur un oui : `maillon run <id> --yes`.
+  Si l'exécution s'arrête sur une question, l'afficher telle quelle avec ses réponses possibles et
+  attendre que Hugo réponde ; ne jamais choisir à sa place.
+- `/bonds flow status` : `maillon executions list --limite=10`, `maillon validations list`, `maillon quota`.
+
+Règles : même discipline que `equip` (essai, montrer, demander, `--yes`). Une réponse à une validation
+recopie mot pour mot ce que Hugo a écrit, en particulier un nom de projet exigé. Rien n'est écrit dans
+BONDS : les données de Maillon sont dans `MAILLON_DATA` (`%LOCALAPPDATA%Maillon`). Si le serveur MCP
+`maillon` est branché, ses outils font la même chose (`lancer_workflow` est en essai par défaut).
 
 ## Règles
 

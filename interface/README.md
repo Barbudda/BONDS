@@ -65,3 +65,12 @@ d'exécution sans l'en-tête `X-Bonds`.
 
 Chaque fiche de projet et le chantier donnent aussi les commandes à copier (à lancer depuis BONDS) et un bloc à coller dans la
 session Claude Code du projet, qui passe par `/bonds` et ses validations.
+
+## Confier à Claude (ADR 0004)
+
+La fiche de chaque projet a un champ « Confier à Claude », et le menu ouvre la fiche « Missions »
+(`#/pilote`) avec le formulaire de nouveau projet. Chaque envoi s'ajoute à la file
+`pilotage/demandes.json` (git-ignorée) par `POST /api/pilote` (en-tête `X-Bonds` exigé, projet du
+Bureau ou nom de nouveau dossier libre) ; une mission en attente s'annule au même endroit. La page ne
+lance rien : `/bonds pilote`, dans une session ouverte sur BONDS, montre la file, demande l'accord et
+ouvre une session par mission.

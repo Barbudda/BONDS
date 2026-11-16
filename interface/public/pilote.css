@@ -1,0 +1,18 @@
+/* BONDS · galaxie — missions confiées à Claude. Reprend les jetons de galaxie.css. */
+
+.pilote { display: grid; gap: 10px; padding-top: 14px; border-top: 1px solid var(--trait); }
+.pilote__titre { margin: 0; font: 400 11px/1.4 var(--f-titre); letter-spacing: .08em; text-transform: uppercase; color: var(--doux); }
+.pilote__form { display: grid; gap: 10px; }
+.pilote__champ { display: grid; gap: 6px; font-size: 12px; color: var(--doux); }
+.pilote textarea, .pilote input {
+  width: 100%; padding: 10px 12px; border-radius: 10px; resize: vertical;
+  background: rgba(0, 0, 0, .3); border: 1px solid var(--trait); color: var(--encre);
+  font: 400 15px/1.45 var(--f-texte);
+}
+.pilote textarea:focus, .pilote input:focus { outline: none; border-color: var(--accent); }
+.pilote textarea::placeholder, .pilote input::placeholder { color: rgba(169, 162, 198, .55); }
+.pilote__liste { margin: 0; padding: 0; list-style: none; display: grid; gap: 8px; }
+.pilote__mission { display: grid; gap: 6px; padding: 10px 12px; border-radius: 12px; background: rgba(255, 255, 255, .03); border: 1px solid var(--trait); }
+.pilote__tete { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.pilote__tete .bouton { margin-left: auto; }
+.pilote__texte { font: 400 14px/1.45 var(--f-texte); white-space: pre-wrap; overflow-wrap: anywhere; }

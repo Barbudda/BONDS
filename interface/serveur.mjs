@@ -17,6 +17,7 @@ import { vignette } from "./lib/png.mjs";
 import * as D from "./lib/donnees.mjs";
 import { preparer, lancer, enClair, listeActions, occupe } from "./lib/commandes.mjs";
 import * as Maillon from "./lib/maillon.mjs"; // bras Automatisations (ADR 0003)
+import * as Pilote from "../scripts/lib/pilote.mjs"; // missions confiées à Claude (/bonds pilote)
 
 const args = parseArgs();
 if (args.help) {
@@ -107,6 +108,31 @@ async function api(req, res, url) {
     }
     case "/api/loadouts": return json(res, 200, D.loadoutsEtPoles());
     case "/api/projets": return json(res, 200, D.projets({ frais: q.has("frais") }));
+    case "/api/pilote": {
+      if (req.method === "GET") return json(res, 200, { demandes: Pilote.lireFile().slice(-40).reverse() });
+      if (req.method !== "POST") return json(res, 405, { erreur: "GET ou POST attendu" });
+      if (req.headers["x-bonds"] !== "interface") return json(res, 403, { erreur: "en-tête X-Bonds manquant" });
+      try {
+        const c = await lireCorps(req);
+        if (c.annuler) {
+          const d = Pilote.trouver(String(c.annuler));
+          if (!d || d.statut !== "en-attente") throw new Error("Seule une mission en attente s'annule ici.");
+          return json(res, 200, Pilote.marquer(d.id, "annulee"));
+        }
+        let projet, chemin;
+        if (c.type === "nouveau") {
+          projet = String(c.projet ?? "").trim();
+          const pb = Pilote.nomNouveauInvalide(projet);
+          if (pb) throw new Error(pb);
+          chemin = join(P.desktop, projet);
+        } else {
+          const p = D.projetParNom(String(c.projet ?? ""));
+          if (!p) throw new Error(`Projet inconnu : « ${c.projet} » (seuls les dossiers du Bureau sont acceptés).`);
+          ({ nom: projet, chemin } = p);
+        }
+        return json(res, 200, Pilote.ajouter({ type: c.type === "nouveau" ? "nouveau" : "projet", projet, chemin, intention: c.intention }));
+      } catch (e) { return json(res, 400, { erreur: e.message }); }
+    }
     case "/api/executer": {
       if (req.method !== "POST") return json(res, 405, { erreur: "POST attendu" });
       if (req.headers["x-bonds"] !== "interface") return json(res, 403, { erreur: "en-tête X-Bonds manquant" });

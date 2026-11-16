@@ -71,6 +71,7 @@
     Object.assign(S, { etat, lp, projets, assets, pieces });
     S.parId = new Map(assets.map((a) => [a.id, a]));
     await window.BondsMaillon?.charger();
+    await window.BondsPilote?.charger();
   }
 
   // ── Familles : chacune sa couleur, son bras, son nom dans le ciel ───
@@ -638,7 +639,9 @@
     const e = S.etat;
     const perime = e.manifeste.bondsCommit && e.head && e.manifeste.bondsCommit !== e.head;
     $("#menu-bouton").classList.toggle("a-signal", !!perime);
+    const missions = window.BondsPilote?.ouvertes() ?? 0;
     $("#menu-liste").innerHTML = `
+      ${window.BondsPilote ? `<button data-pilote-ouvrir>Confier à Claude${missions ? ` <em>${missions} en file</em>` : ""}</button>` : ""}
       <button data-cmd="manifest">Manifeste${perime ? ` <em>périmé</em>` : ""}</button>
       <button data-cmd="banque">Registre banque</button>
       <button data-cmd="doctor">Doctor</button>
@@ -654,6 +657,7 @@
     if (!b) return;
     $("#menu-liste").hidden = true;
     if (b.dataset.relire !== undefined) { await rafraichir(); notifier("Relu"); return; }
+    if (b.dataset.piloteOuvrir !== undefined) { location.hash = "#/pilote"; return; }
     const titres = { manifest: "npm run manifest", banque: "npm run banque", doctor: "npm run doctor" };
     const code = await executer({ action: b.dataset.cmd }, titres[b.dataset.cmd]);
     if (b.dataset.cmd !== "doctor" && code === 0) await rafraichir();
@@ -967,6 +971,7 @@
         <a class="bouton bouton--action" href="#/loadout/${encodeURIComponent(p.suggestion?.loadout ?? "base")}/${encodeURIComponent(p.nom)}">Équiper</a>
         <button class="bouton" data-fp="equip-essai">Essai</button>
       </div>`}
+      ${window.BondsPilote?.blocProjet(p.nom) ?? ""}
       <div class="actions">
         <button class="bouton bouton--fantome" data-copier-fp="lignes">Commandes</button>
         <button class="bouton bouton--fantome" data-copier-fp="bloc">Bloc session</button>
@@ -1149,10 +1154,12 @@
     else if (vue === "piece" && arg) fichePiece(b ? `${arg}/${decodeURIComponent(b)}` : arg); // les ids de pièce contiennent un « / »
     else if (vue === "projet" && arg) ficheProjet(arg);
     else if (vue === "loadout" && arg) ficheLoadout(arg, arg2);
+    else if (vue === "pilote" && window.BondsPilote) { const m = window.BondsPilote.fiche(); ouvrirFiche(m.html, { cle: m.cle }); }
     else if (vue === "maillon" && arg) { const m = window.BondsMaillon?.fiche(arg, arg2); if (m) ouvrirFiche(m.html, { cle: m.cle }); else location.hash = "#/f/automatisations"; }
     else { fermerFiche(); fermerFamille(); }
   }
   addEventListener("hashchange", router);
+  addEventListener("bonds:pilote", () => rendreMenu());
   addEventListener("bonds:maillon", () => { construire(); rendreParties(); if (S.famille) rendreCases(); router(); });
 
   async function rafraichir() {

@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "genere_le": "2026-11-16T12:24:41.562Z",
-  "bondsCommit": "ccb622845d6f9a8beeccd001e527d3935142fa17",
+  "genere_le": "2026-11-16T14:43:31.178Z",
+  "bondsCommit": "364d13820337691514a32e02b6b848889fa804fc",
   "compte": {
     "core": 313,
     "annexe": 811
@@ -15597,7 +15597,7 @@
       "name": "embedded-captions",
       "path": "annexe/skills/autres/hyperframes--embedded-captions",
       "description": "Add captions or subtitles to an existing single-subject talking-head video without editing the footage. Use for plain verbatim captions, cinematic captions embedded behind the subject, VFX captions, “炸/特效/酷炫字幕,” or a named identity from the 35-style catalog. Route by visual identity, not by backend engine. The quiet `anchor` rail is the default; embed every word only when the user explicitly wants a fully cinematic treatment. The workflow runs locally end to end, including transcription and subject matting; split multi-shot footage before applying it.",
-      "hash": "ab2c9fefd07c2f794b06e134547de979096d7ac1",
+      "hash": "22c4c2e6baf00bcc61ee79e4589f8174b32346d7",
       "tools": [],
       "source": "https://github.com/heygen-com/hyperframes",
       "sourceType": "github",

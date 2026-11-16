@@ -70,6 +70,7 @@
     ]);
     Object.assign(S, { etat, lp, projets, assets, pieces });
     S.parId = new Map(assets.map((a) => [a.id, a]));
+    await window.BondsMaillon?.charger();
   }
 
   // ── Familles : chacune sa couleur, son bras, son nom dans le ciel ───
@@ -83,10 +84,11 @@
     { id: "loadouts", nom: "Loadouts", rgb: [255, 214, 140] },
     { id: "projets", nom: "Projets", rgb: [255, 240, 224] },
     { id: "annexe", nom: "Annexe", rgb: [140, 130, 206] },
+    { id: "automatisations", nom: "Automatisations", rgb: [206, 244, 150] }, // Maillon : interface/public/maillon.js
   ];
   const FAM = Object.fromEntries(FAMILLES.map((f) => [f.id, f]));
   const ACCENT = [255, 170, 80];
-  const BRAS = ["skills", "banque", "agents", "mcp", "design"];
+  const BRAS = ["skills", "banque", "agents", "mcp", "design", "automatisations"];
 
   function familleAsset(a) {
     if (a.tier === "annexe") return "annexe";
@@ -138,7 +140,7 @@
     });
 
     // Un bras par famille.
-    const parFam = { skills: [], banque: [], agents: [], mcp: [], design: [], annexe: [] };
+    const parFam = { skills: [], banque: [], agents: [], mcp: [], design: [], annexe: [], automatisations: window.BondsMaillon?.points() ?? [] };
     for (const a of S.assets) {
       const fam = familleAsset(a);
       parFam[fam].push({ cle: `asset:${a.id}`, nom: a.name, sous: fam === "annexe" ? a.type : a.type === "cli" ? "cli" : "", poids: a.projets, route: `#/asset/${encodeURIComponent(a.id)}` });
@@ -563,6 +565,7 @@
   const ligne = (k, v) => (v ? `<dt>${k}</dt><dd>${v}</dd>` : "");
 
   function casesDe(fam) {
+    if (fam === "automatisations") return window.BondsMaillon?.cases() ?? [];
     if (fam === "banque") {
       return S.pieces.map((p) => {
         const img = p.categorie === "media" ? (p.vignette && /\.(png|jpe?g|webp)$/i.test(p.vignette) ? p.vignette : (p.fichiers || []).find((f) => /\.(png|jpe?g|webp)$/i.test(f))) : null;
@@ -1146,9 +1149,11 @@
     else if (vue === "piece" && arg) fichePiece(b ? `${arg}/${decodeURIComponent(b)}` : arg); // les ids de pièce contiennent un « / »
     else if (vue === "projet" && arg) ficheProjet(arg);
     else if (vue === "loadout" && arg) ficheLoadout(arg, arg2);
+    else if (vue === "maillon" && arg) { const m = window.BondsMaillon?.fiche(arg, arg2); if (m) ouvrirFiche(m.html, { cle: m.cle }); else location.hash = "#/f/automatisations"; }
     else { fermerFiche(); fermerFamille(); }
   }
   addEventListener("hashchange", router);
+  addEventListener("bonds:maillon", () => { construire(); rendreParties(); if (S.famille) rendreCases(); router(); });
 
   async function rafraichir() {
     await charger();

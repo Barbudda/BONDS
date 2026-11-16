@@ -1,0 +1,10 @@
+/* BONDS · galaxie — bras « Automatisations » (Maillon). Reprend les jetons de galaxie.css ;
+   n'ajoute que le bloc de commande et l'alerte de quota. */
+
+.maillon__commande {
+  display: block; padding: 10px 12px; border-radius: 9px; background: rgba(0, 0, 0, .32);
+  border: 1px solid var(--trait); white-space: pre-wrap; overflow-wrap: anywhere; font-size: 11.5px; color: #fff;
+}
+.case .maillon__commande { font-size: 10.5px; padding: 8px 10px; }
+.maillon__alerte { color: var(--accent); font-weight: 500; }
+.maillon__dl code { font-size: 11.5px; }

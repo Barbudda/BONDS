@@ -12,6 +12,14 @@ Viser le niveau primé (Awwwards, FWA) **tout en** tenant la barre perf et acces
 **Jamais un rendu standard si une amélioration ambitieuse est possible** : quand deux solutions
 tiennent, prends la moins attendue mais défendable, justifie-la en une phrase, exécute.
 
+## Boîte aux lettres : `.claude/a-faire.md`
+
+**En début de session, lis `.claude/a-faire.md` s'il existe.** BONDS et Maillon y déposent ce
+qui arrive hors session : la mission qu'Hugo a choisie dans la galaxie, les alertes de surveillance
+du site en ligne, le journal de la semaine. Traite d'abord la section « À faire » (dans l'ordre,
+en disant à Hugo ce que tu reprends), puis déplace chaque entrée traitée sous « Fait » avec la date.
+N'efface rien d'autre. Une entrée qui demande une action irréversible attend toujours son accord.
+
 ## Règles d'or (à appliquer systématiquement)
 
 1. **Docs fraîches d'abord** : avant de coder contre une API ou une lib externe (GSAP, three,

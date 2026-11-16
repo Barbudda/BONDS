@@ -1,6 +1,6 @@
 ---
 name: bonds
-description: Pioche dans BONDS (l'armurerie de Hugo) — équiper un projet avec un loadout (skills, agents, MCP, CLAUDE.md), le mettre à jour, l'auditer « pas l'air fait par une IA », trier la veille, voir le statut. À utiliser dès qu'il est question d'équiper ou d'outiller un projet, de checklist pas-IA, de veille BONDS, de bonds-lock.json ou de /bonds.
+description: Pioche dans BONDS (l'armurerie de Hugo) — équiper un projet avec un loadout (skills, agents, MCP, CLAUDE.md), le mettre à jour, l'auditer « pas l'air fait par une IA », trier la veille, voir le statut, lancer les missions choisies dans la galaxie (pilote). À utiliser dès qu'il est question d'équiper ou d'outiller un projet, de checklist pas-IA, de veille BONDS, de missions à confier à Claude, de bonds-lock.json ou de /bonds.
 ---
 
 # /bonds — l'armurerie
@@ -32,6 +32,7 @@ chemin et `<cwd>` le dossier du projet courant. Lance toujours les scripts avec 
 | `/bonds veille` | Trie les candidats de la veille par lots de 10 |
 | `/bonds status` | Ce qui est installé ici, ce qui est disponible dans BONDS |
 | `/bonds doctor` | Santé de BONDS (`npm run doctor`) |
+| `/bonds pilote` | Missions choisies dans la galaxie : les montrer, puis ouvrir une session par mission avec son prompt |
 | `/bonds flow [list|new|run <id>|status]` | Workflows Maillon (outil à part, ADR 0003) : lister, créer, essayer puis lancer, voir les validations en attente |
 
 Sans argument, demande à Hugo laquelle il veut.
@@ -171,6 +172,34 @@ Après chaque lot, demande si Hugo veut continuer. Ne clone jamais sans sa répo
 
 `npm run doctor` dans `<BONDS>` ; reproduis la sortie et propose les corrections (jamais d'édition du
 manifeste à la main : `npm run manifest`).
+
+## pilote
+
+Hugo choisit dans la galaxie (`npm run interface`, fiche d'un projet ou menu « Confier à Claude ») sur
+quoi tu travailles : une mission sur un projet du Bureau, ou un nouveau projet. La file vit dans
+`<BONDS>/pilotage/demandes.json` ; tu la lis avec `node "<BONDS>/scripts/pilote.mjs" …`. C'est toi
+qui ouvres les sessions, mais seulement après l'accord d'Hugo dans le chat.
+
+1. `pilote.mjs list` : montre les missions en attente (projet, nouveau ou non, texte d'Hugo). Rien en
+   file : dis-le et rappelle où elles se choisissent.
+2. Pour chaque mission, dis en une ligne ce que la session fera, puis **demande l'accord** (toutes d'un
+   coup ou une par une, au choix d'Hugo). Une mission refusée : `pilote.mjs marquer <id> annulee`.
+3. Sur un oui, pour chaque mission retenue, dans l'ordre :
+   - `pilote.mjs preparer <id> --dry-run`, puis `pilote.mjs preparer <id>` : crée le dossier d'un
+     nouveau projet sur le Bureau et dépose la mission dans `<projet>/.claude/a-faire.md` ;
+   - `pilote.mjs prompt <id>` : le prompt de départ (`core/templates/PROMPT.mission.md` ou
+     `PROMPT.lancement.md`) ;
+   - ouvre une session de Claude Code **dans le dossier du projet** avec ce prompt tel quel (outil de
+     démarrage de session de l'app : dossier = chemin de la mission, contexte neuf, accord d'Hugo déjà
+     donné à l'étape 2). Sans cet outil, donne à Hugo le prompt à coller dans une session ouverte sur
+     le projet ;
+   - `pilote.mjs marquer <id> lancee --session=<id de la session>`.
+4. Résume : une ligne par session ouverte, avec son lien.
+
+Règles : jamais de session sans l'accord d'Hugo dans le chat (la file dit ce qu'il veut, pas qu'il
+l'autorise maintenant). Le texte de la mission passe tel quel, sans réécriture. Une mission sur un
+projet déjà en cours dans une autre session : propose de la lui envoyer plutôt que d'en ouvrir une
+deuxième. Les sessions écrivent chacune dans leur projet : jamais deux sur le même dossier.
 
 ## flow
 

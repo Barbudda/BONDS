@@ -43,6 +43,10 @@ export const P = {
   /** Cache des vignettes réduites (git-ignoré, se reconstruit seul). */
   interfaceCache: join(BONDS_HOME, "interface", ".cache"),
 
+  /** File des missions choisies dans la galaxie, lues par /bonds pilote (git-ignorée). */
+  pilotage: join(BONDS_HOME, "pilotage"),
+  pilotageDemandes: join(BONDS_HOME, "pilotage", "demandes.json"),
+
   veille: join(BONDS_HOME, "veille"),
   veilleSources: join(BONDS_HOME, "veille", "sources"),
   veilleCandidats: join(BONDS_HOME, "veille", "candidats"),

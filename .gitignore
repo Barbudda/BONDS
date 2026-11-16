@@ -24,3 +24,6 @@ videos_instagram/
 
 # Vignettes réduites de l'interface (reconstruites à la demande depuis banque/media).
 interface/.cache/
+
+# File des missions choisies dans la galaxie (état local, lu par /bonds pilote).
+pilotage/

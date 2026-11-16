@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// interface/serveur.mjs — L'archipel : interface locale pour explorer BONDS et équiper les projets.
+// interface/serveur.mjs — La galaxie : interface locale pour explorer BONDS et équiper les projets.
 //
 // Serveur node:http sans dépendance, lié à 127.0.0.1. Il sert la page (interface/public), les
 // fichiers de la banque (démos, médias, avec Range pour les vidéos), des vignettes réduites des
@@ -21,7 +21,7 @@ const args = parseArgs();
 if (args.help) {
   console.log(`Usage : npm run interface [-- --port=<n>]
 
-Lance l'archipel BONDS sur http://127.0.0.1:<port> (4317 par défaut).
+Lance la galaxie BONDS sur http://127.0.0.1:<port> (4317 par défaut).
 Lit bonds.manifest.json, banque/registre.json, core/loadouts, core/poles et les bonds-lock.json
 des projets du Bureau. Les actions qui écrivent dans un projet demandent de taper son nom.
 Ctrl+C pour arrêter.`);
@@ -107,7 +107,7 @@ async function api(req, res, url) {
     case "/api/projets": return json(res, 200, D.projets({ frais: q.has("frais") }));
     case "/api/executer": {
       if (req.method !== "POST") return json(res, 405, { erreur: "POST attendu" });
-      if (req.headers["x-bonds"] !== "archipel") return json(res, 403, { erreur: "en-tête X-Bonds manquant" });
+      if (req.headers["x-bonds"] !== "interface") return json(res, 403, { erreur: "en-tête X-Bonds manquant" });
       let prep;
       try { prep = preparer(await lireCorps(req)); } catch (e) { return json(res, 400, { erreur: e.message }); }
       if (occupe()) return json(res, 409, { erreur: `Une commande tourne déjà : ${occupe()}` });
@@ -152,7 +152,7 @@ serveur.on("error", (e) => {
 });
 
 serveur.listen(PORT, HOTE, () => {
-  console.log(`\n  BONDS · archipel  →  http://${HOTE}:${PORT}\n`);
+  console.log(`\n  BONDS · galaxie  →  http://${HOTE}:${PORT}\n`);
   console.log(`  Lecture : manifeste, registre de la banque, loadouts, pôles, projets de ${P.desktop.split(sep).join("/")}`);
   console.log("  Ctrl+C pour arrêter.\n");
 });

@@ -1,24 +1,36 @@
-# L'archipel — interface locale de BONDS
+# La galaxie — interface locale de BONDS
 
 ```bash
 npm run interface                 # http://127.0.0.1:4317
 npm run interface -- --port=4400  # autre port
 ```
 
-Un serveur `node:http` sans dépendance, lié à `127.0.0.1`, et une page en vanilla JS. Chaque famille
-de BONDS est une île flottante (les PNG de `banque/media/iles-flottantes/`) dans un ciel de nuit
-(`banque/media/ciels/`, `banque/media/cinemagraphes/mer-nuages-nuit-anime.mp4`) :
+Un serveur `node:http` sans dépendance, lié à `127.0.0.1`, et une page en vanilla JS (canvas 2D).
+Chaque asset est un point d'une galaxie qui tourne lentement (disque incliné et dôme sous le
+curseur, idée reprise du hero de Septune), dans un ciel à BONDS : nuit violette, nébuleuses
+aubergine et sarcelle, cœur cuivré, ambre pour l'attention.
 
-| Île | Ce qu'on y trouve |
+| Où | Quoi |
 |---|---|
-| Skills (cristaux) | skills et CLI du core, filtres statut / catégorie, tri par usage |
-| Agents (temple), MCP (pins), Design-md (serre) | le reste du core |
-| Annexe (rochers dans la brume) | les 800+ assets consultables, jamais injectés |
-| Banque (cascade) | les pièces, avec démo en direct dans chaque vitrine visible, et le panier |
-| Loadouts (arche) | le chantier : loadout + pôles + cible, aperçu de ce qu'equip installera |
-| Ports (phare) | les projets du Bureau, leur lock comparé au manifeste comme `equip --update` |
+| Cœur | le bulbe ; autour, un anneau de loadouts et de pôles |
+| Second anneau | les projets du Bureau ; ambre = en retard sur BONDS |
+| Un bras par famille, sa couleur, sa nébuleuse | skills (les plus installés près du cœur), banque, agents, MCP, design |
+| Halo lointain | l'annexe, consultable, jamais injectée |
 
-`/` ouvre la boussole (recherche dans tout), `Échap` ferme la fiche puis l'île.
+Le parcours :
+
+1. **La galaxie** : chaque partie porte son nom ; survol d'un point = son nom.
+2. **Une partie** : un clic sur un point ou sur un nom plonge vers ce bras, puis l'ouvre en cases
+   (une par asset : nom, statut, résumé, catégories, source, licence, usage), filtrables ; le
+   point cliqué a sa case encadrée.
+3. **Une fiche** : une case ouvre la fiche (asset, pièce avec démo et panier, projet avec ses
+   actions, loadout avec le chantier de composition).
+4. **Retour** : « Galaxie », ou `Échap` qui remonte d'un niveau.
+
+La rotation s'arrête sous le curseur, chaque point est choisi au plus proche et les noms laissent
+passer la souris : tous les points sont cliquables, aucun n'est masqué. `/` cherche partout et va
+droit à la fiche. `?test` dans l'URL expose `window.__galaxie` pour vérifier qu'aucun point n'est
+inatteignable ni recouvert.
 
 ## Ce qu'elle lit
 
@@ -28,7 +40,7 @@ Uniquement des fichiers existants, jamais édités par elle : `bonds.manifest.js
 de résolution d'héritage et de plan sont celles de `scripts/equip.mjs`, importées telles quelles :
 l'interface et le script ne peuvent pas diverger.
 
-Les PNG de 2048 px sont réduits à la volée (`interface/lib/png.mjs`, décodeur et encodeur en pur
+Les PNG de la banque (2048 px) sont réduits à la volée pour les fiches (`interface/lib/png.mjs`, décodeur et encodeur en pur
 Node) et mis en cache dans `interface/.cache/`, git-ignoré.
 
 ## Ce qu'elle lance
@@ -51,5 +63,5 @@ pièces doivent exister, le sous-dossier de la banque est un chemin relatif simp
 tourne à la fois. Le serveur refuse tout autre hôte que `127.0.0.1` / `localhost` et toute requête
 d'exécution sans l'en-tête `X-Bonds`.
 
-Chaque île donne aussi les commandes à copier (à lancer depuis BONDS) et un bloc à coller dans la
+Chaque fiche de projet et le chantier donnent aussi les commandes à copier (à lancer depuis BONDS) et un bloc à coller dans la
 session Claude Code du projet, qui passe par `/bonds` et ses validations.

@@ -2,7 +2,7 @@
   "$comment": "Loadout de repli : tout projet web l'obtient quand aucun autre ne correspond. Les deux autres loadouts en héritent. Les noms renvoient aux dossiers plats de core/ et aux clés de core/mcp/servers.json.",
   "id": "base",
   "nom": "Socle commun",
-  "description_fr": "Méthode de travail (plans, débogage, TDD, vérification), économie de tokens, texte sans tics d'IA et les quatre MCP de base. S'applique à tout projet web ; les loadouts spécialisés l'étendent.",
+  "description_fr": "Méthode de travail (plans, débogage, TDD, vérification), économie de tokens, texte sans tics d'IA, les quatre MCP de base et la porte d’entrée vers Maillon (skill et MCP). S'applique à tout projet web ; les loadouts spécialisés l'étendent.",
   "herite": null,
   "detect": {
     "deps_any": [],
@@ -30,7 +30,8 @@
     "ponytail-review",
     "ponytail-audit",
     "ponytail-debt",
-    "ponytail-help"
+    "ponytail-help",
+    "maillon"
   ],
   "agents": [
     "qa-test-expert"
@@ -39,7 +40,8 @@
     "context7",
     "sequential-thinking",
     "memory",
-    "git"
+    "git",
+    "maillon"
   ],
   "design_md": false,
   "template": "CLAUDE.base.md",
@@ -47,6 +49,7 @@
     "Loadout de repli : choisi quand la détection ne trouve ni front créatif ni backend/SaaS.",
     "hermes-humanizer est le passage obligé du volet « texte » de /bonds audit : tout texte visible y passe avant livraison.",
     "token-economy vient de Poliguide : CLAUDE.md terse et CODEMAP pour des sessions moins coûteuses.",
-    "ponytail (DietrichGebert, MIT) : la plus petite modification qui marche ; ponytail-review et ponytail-audit pour les revues. ponytail-gain reste dans le core, hors socle."
+    "ponytail (DietrichGebert, MIT) : la plus petite modification qui marche ; ponytail-review et ponytail-audit pour les revues. ponytail-gain reste dans le core, hors socle.",
+    "maillon (skill + MCP) : porte d’entrée vers Maillon, le moteur de workflows à part (ADR 0003). Sans MAILLON_HOME, le serveur MCP ne démarre pas et le skill le dit ; le reste du socle n’en dépend pas."
   ]
 }

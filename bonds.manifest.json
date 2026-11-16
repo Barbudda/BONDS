@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "genere_le": "2026-11-15T20:38:12.828Z",
-  "bondsCommit": "7c4075b3ff33eeb082278f6946e83721d8aa474b",
+  "genere_le": "2026-11-16T12:24:41.562Z",
+  "bondsCommit": "ccb622845d6f9a8beeccd001e527d3935142fa17",
   "compte": {
-    "core": 311,
+    "core": 313,
     "annexe": 811
   },
   "assets": [
@@ -1212,6 +1212,39 @@
       "note": "déjà utilisé par Esthetique Nautique"
     },
     {
+      "id": "cli:maillon",
+      "type": "cli",
+      "tier": "core",
+      "name": "maillon",
+      "path": "core/skills/maillon",
+      "description": "Lance, valide et suit les workflows Maillon (moteur de workflows par nœuds de Hugo, en local) ; répond aux validations en attente sur instruction de Hugo. À utiliser quand Hugo parle de Maillon, d'un workflow Maillon, de « maillon run », d'une exécution ou d'une validation Maillon. Pas pour un workflow GitHub Actions ni pour n8n en ligne.",
+      "hash": "8055b954eeca3befbd95369572c5703211f6ad9f",
+      "tools": [],
+      "source": "local",
+      "sourceType": "local",
+      "licence": "UNLICENSED",
+      "langue": "fr",
+      "statut": "non-testé",
+      "runtime": "node",
+      "plateformes": [
+        "windows"
+      ],
+      "tags": [
+        "maillon",
+        "workflow",
+        "automatisation",
+        "cli",
+        "mcp"
+      ],
+      "categories": [
+        "base"
+      ],
+      "resume_fr": "Pilote Maillon, le moteur de workflows local de Hugo : lister, valider, essayer puis lancer un workflow, suivre ses exécutions et répondre à ses validations sur instruction.",
+      "importe_le": "2026-11-16",
+      "derniere_verif": null,
+      "note": "Skill de façade : le moteur vit hors de BONDS (ADR 0003). Localisé par MAILLON_HOME, repli ~/.claude/skills/maillon/maillon.home.txt. Prérequis : Node 22.13 ou plus, dossier Maillon présent. Repris du kit integration/bonds de Maillon le 2026-11-16, sans le troisième repli (chemin Desktop codé en dur). Passe vérifié après un vrai passage dans un projet (maillon run en --dry-run puis --yes)."
+    },
+    {
       "id": "cli:playwright-cli",
       "type": "cli",
       "tier": "core",
@@ -2138,6 +2171,37 @@
       "args": [
         "mcp",
         "serve"
+      ],
+      "secret": []
+    },
+    {
+      "id": "mcp:maillon",
+      "type": "mcp",
+      "tier": "core",
+      "name": "maillon",
+      "path": "core/mcp/servers.json",
+      "description": "Pilote les workflows Maillon depuis une session : lister, valider, lancer en essai, suivre une exécution, lire une sortie, voir le quota et les validations en attente.",
+      "hash": "c146abf75e0e7fa7999958ac92bb09ac75e689db",
+      "tools": [],
+      "source": null,
+      "sourceType": null,
+      "licence": null,
+      "langue": "en",
+      "statut": "non-testé",
+      "runtime": "node",
+      "plateformes": [],
+      "tags": [],
+      "categories": [
+        "base"
+      ],
+      "resume_fr": "Pilote les workflows Maillon depuis une session : lister, valider, lancer en essai, suivre une exécution, lire une sortie, voir le quota et les validations en attente.",
+      "importe_le": "2026-11-16",
+      "derniere_verif": null,
+      "note": "Serveur MCP stdio de Maillon, outil à part (ADR 0003). MAILLON_HOME doit être une variable d’environnement utilisateur (setx MAILLON_HOME ...) : Claude Code développe ${VAR} dans command, args et env d’un .mcp.json. Pas besoin de maillon serve. lancer_workflow est en essai par défaut ; répondre à une validation demande une instruction explicite de Hugo. 8 outils, dans base par choix d’Hugo (une connexion partout).",
+      "command": "node",
+      "args": [
+        "${MAILLON_HOME}/bin/maillon.mjs",
+        "mcp"
       ],
       "secret": []
     },
@@ -9032,7 +9096,7 @@
       "name": "verif-site-en-ligne",
       "path": "core/skills/verif-site-en-ligne",
       "description": "Vérifier un site réellement en production — parcourir toutes les pages, détecter les liens morts et les invariants de référencement cassés (titres et descriptions trop longs, canoniques divergentes, h1 manquants ou multiples, images sans alt), puis prévenir les moteurs d'une publication via IndexNow. À utiliser après chaque mise en ligne, et obligatoirement le jour où un nom de domaine est branché. Deux scripts Node sans dépendance. Né de Terouva (octobre 2026).",
-      "hash": "f7d65880f3ce74641b09bcb45f22245eeb7c8b5d",
+      "hash": "3bbae73511d263db7d2e89e2eda2f27464295530",
       "tools": [],
       "source": "local",
       "sourceType": "local",
@@ -15533,7 +15597,7 @@
       "name": "embedded-captions",
       "path": "annexe/skills/autres/hyperframes--embedded-captions",
       "description": "Add captions or subtitles to an existing single-subject talking-head video without editing the footage. Use for plain verbatim captions, cinematic captions embedded behind the subject, VFX captions, “炸/特效/酷炫字幕,” or a named identity from the 35-style catalog. Route by visual identity, not by backend engine. The quiet `anchor` rail is the default; embed every word only when the user explicitly wants a fully cinematic treatment. The workflow runs locally end to end, including transcription and subject matting; split multi-shot footage before applying it.",
-      "hash": "22c4c2e6baf00bcc61ee79e4589f8174b32346d7",
+      "hash": "ab2c9fefd07c2f794b06e134547de979096d7ac1",
       "tools": [],
       "source": "https://github.com/heygen-com/hyperframes",
       "sourceType": "github",

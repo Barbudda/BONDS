@@ -197,7 +197,7 @@ sous-commande n'en dépend. Ci-dessous, `maillon` veut dire `node "<MAILLON>/bin
 
 Règles : même discipline que `equip` (essai, montrer, demander, `--yes`). Une réponse à une validation
 recopie mot pour mot ce que Hugo a écrit, en particulier un nom de projet exigé. Rien n'est écrit dans
-BONDS : les données de Maillon sont dans `MAILLON_DATA` (`%LOCALAPPDATA%Maillon`). Si le serveur MCP
+BONDS : les données de Maillon sont dans `MAILLON_DATA` (`%LOCALAPPDATA%\Maillon`). Si le serveur MCP
 `maillon` est branché, ses outils font la même chose (`lancer_workflow` est en essai par défaut).
 
 ## Règles

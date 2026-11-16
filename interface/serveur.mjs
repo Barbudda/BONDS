@@ -16,6 +16,7 @@ import { parseArgs } from "../scripts/lib/log.mjs";
 import { vignette } from "./lib/png.mjs";
 import * as D from "./lib/donnees.mjs";
 import { preparer, lancer, enClair, listeActions, occupe } from "./lib/commandes.mjs";
+import * as Maillon from "./lib/maillon.mjs"; // bras Automatisations (ADR 0003)
 
 const args = parseArgs();
 if (args.help) {
@@ -93,6 +94,7 @@ async function api(req, res, url) {
   const q = url.searchParams;
   switch (url.pathname) {
     case "/api/etat": return json(res, 200, { ...D.etat(), actions: listeActions(), occupe: occupe() });
+    case "/api/maillon": return json(res, 200, await Maillon.etat());
     case "/api/assets": return json(res, 200, D.assetsLegers());
     case "/api/asset": {
       const a = D.assetDetail(q.get("id") ?? "");

@@ -55,6 +55,15 @@ export const P = {
   claudeSkills: join(HOME, ".claude", "skills"),
   claudeSkillBonds: join(HOME, ".claude", "skills", "bonds"),
 
+  /** Maillon, outil à part (ADR 0003) : jamais de chemin en dur, MAILLON_HOME ou ce pointeur. */
+  maillon: {
+    pointeur: join(HOME, ".claude", "skills", "maillon", "maillon.home.txt"),
+    /** Données de Maillon (jeton-api, base) : MAILLON_DATA, sinon %LOCALAPPDATA%\Maillon. */
+    donnees: process.env.MAILLON_DATA
+      ? resolve(process.env.MAILLON_DATA)
+      : join(process.env.LOCALAPPDATA || join(HOME, "AppData", "Local"), "Maillon"),
+  },
+
   /** Sources de la migration depuis Second (lecture seule). */
   second: {
     repo: join(DESKTOP, "Second"),

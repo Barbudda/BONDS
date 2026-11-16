@@ -1,0 +1,26 @@
+{
+  "source": "local",
+  "sourceType": "local",
+  "licence": "UNLICENSED",
+  "langue": "fr",
+  "statut": "non-testé",
+  "runtime": "node",
+  "plateformes": [
+    "windows"
+  ],
+  "tags": [
+    "maillon",
+    "workflow",
+    "automatisation",
+    "cli",
+    "mcp"
+  ],
+  "categories": [
+    "base"
+  ],
+  "resume_fr": "Pilote Maillon, le moteur de workflows local de Hugo : lister, valider, essayer puis lancer un workflow, suivre ses exécutions et répondre à ses validations sur instruction.",
+  "importe_le": "2026-11-16",
+  "derniere_verif": null,
+  "note": "Skill de façade : le moteur vit hors de BONDS (ADR 0003). Localisé par MAILLON_HOME, repli ~/.claude/skills/maillon/maillon.home.txt. Prérequis : Node 22.13 ou plus, dossier Maillon présent. Repris du kit integration/bonds de Maillon le 2026-11-16, sans le troisième repli (chemin Desktop codé en dur). Passe vérifié après un vrai passage dans un projet (maillon run en --dry-run puis --yes).",
+  "type": "cli"
+}

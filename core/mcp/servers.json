@@ -353,6 +353,23 @@
         "resume_fr": "Serveur MCP de design : registre de composants shadcn et trente et un thèmes de marque. Demande la création d'une clé gratuite au premier lancement.",
         "importe_le": "2026-11-03"
       }
+    },
+    "maillon": {
+      "command": "node",
+      "args": [
+        "${MAILLON_HOME}/bin/maillon.mjs",
+        "mcp"
+      ],
+      "bonds": {
+        "statut": "non-testé",
+        "note": "Serveur MCP stdio de Maillon, outil à part (ADR 0003). MAILLON_HOME doit être une variable d’environnement utilisateur (setx MAILLON_HOME ...) : Claude Code développe ${VAR} dans command, args et env d’un .mcp.json. Pas besoin de maillon serve. lancer_workflow est en essai par défaut ; répondre à une validation demande une instruction explicite de Hugo. 8 outils, dans base par choix d’Hugo (une connexion partout).",
+        "secret": [],
+        "categories": [
+          "base"
+        ],
+        "resume_fr": "Pilote les workflows Maillon depuis une session : lister, valider, lancer en essai, suivre une exécution, lire une sortie, voir le quota et les validations en attente.",
+        "importe_le": "2026-11-16"
+      }
     }
   }
 }

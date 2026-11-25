@@ -1213,3 +1213,20 @@ La première version signalait `ton="clair"` et `${h.ton}` comme du tutoiement, 
 À l'inverse, un tiret cadratin glissé dans un gabarit `` `${a} — ${b}` `` passait inaperçu.
 **Règle** : skill `verifier-ton` (écarte les chaînes qui contiennent du code, exclut ©®™) ; compléter par
 `grep -rn "—" src` pour les gabarits.
+
+**R136. Une direction écrite peut prescrire les tics qu'on interdit ailleurs.** *(Solenna, 2026-11-25)*
+Pour suivre trois références (RushPilot, fanclaw.ai, rushlot.com), la V3 du `DESIGN.md` a imposé à six sessions à
+la fois des sur-titres « / LABEL », des fins de titre en ambre italique, une phrase-manifeste et des
+formules comme « Rien n'est monté sans votre accord ». Hugo : « ça fait ultra IA ». Or `frontend-design`
+listait déjà le mot accentué, les capitales de libellé et la flèche des boutons. Ce que fait une
+référence n'est pas une permission : sur des pages commerciales, ces procédés passent ; chez nous, ils
+signent la page générée.
+**Règle** : avant de diffuser une direction, la relire contre `frontend-design` (liste des tics) et
+`signaux-vibecodes` (n° 39, 46, 47, 48). Copier une référence, c'est reprendre sa composition et sa matière,
+pas ses tics de texte. `verifier-ton` signale maintenant `italic`, « → » et « A · B ».
+
+**R137. Pour un public en deuil, la simplicité passe avant le joli.** *(Solenna, 2026-11-25)*
+Le parcours du proche était beau mais « légèrement trop complexe quand on arrive dedans ». Les gens viennent
+de perdre quelqu'un, beaucoup sont âgés : ils ne veulent pas se compliquer la vie.
+**Règle** : sur un parcours grand public, chaque écran dit en une phrase ce qu'on y fait et n'offre qu'un
+bouton évident ; aucun geste caché, les choix facultatifs le sont pour de vrai (« Passer » visible).

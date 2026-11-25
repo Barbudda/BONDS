@@ -22,6 +22,13 @@ const DEFAUT = [
   { motif: "—", drapeaux: "gu", raison: "tiret cadratin (signal #9)" },
   { motif: "Découvrez|Discover", drapeaux: "gu", raison: "tic de page générée" },
   { motif: "ce n['’]est pas .{1,40}, c['’]est", drapeaux: "giu", raison: "tournure « ce n'est pas X, c'est Y » (signal #15)" },
+  { motif: "→", drapeaux: "gu", raison: "flèche accolée au texte (frontend-design, chrome de gabarit)" },
+  { motif: String.raw`\p{L}\s·\s\p{L}`, drapeaux: "gu", raison: "« A · B » : mentions jointes par un point médian (signal #39)" },
+];
+
+// Motifs lus dans le code brut, pas dans le texte : ce que le texte visible ne montre pas.
+const CODE = [
+  { motif: String.raw`\bitalic\b|font-style:\s*italic`, drapeaux: "g", raison: "italique d'accent (signal #47, retour R136)" },
 ];
 
 const config = existsSync(fichierRegles) ? JSON.parse(readFileSync(fichierRegles, "utf8")) : {};
@@ -33,7 +40,7 @@ function* fichiers(dir) {
     const chemin = join(dir, nom);
     if (statSync(chemin).isDirectory()) {
       if (!/^(node_modules|\.next.*|dist|build)$/.test(nom)) yield* fichiers(chemin);
-    } else if (/\.(tsx|jsx|ts|js|mdx)$/.test(nom) && !/\.(test|spec)\./.test(nom)) yield chemin;
+    } else if (/\.(tsx|jsx|ts|js|mdx|css)$/.test(nom) && !/\.(test|spec)\./.test(nom)) yield chemin;
   }
 }
 
@@ -47,15 +54,28 @@ function textesVisibles(source) {
   return out.filter((t) => !/[{}]|=>|\w=|\$\{|className/.test(t)).filter((t) => /\p{L}{3,}\s+\p{L}{2,}/u.test(t));
 }
 
+const code = [...CODE, ...(config.code ?? [])].map((r) => ({ ...r, re: new RegExp(r.motif, r.drapeaux ?? "g") }));
 const constats = [];
 for (const d of dossiers)
-  for (const f of fichiers(d))
-    for (const t of textesVisibles(readFileSync(f, "utf8")))
+  for (const f of fichiers(d)) {
+    const source = readFileSync(f, "utf8");
+    // Code : ligne par ligne, commentaires compris exclus grossièrement (une ligne qui commence par // ou *).
+    source.split("\n").forEach((ligne, i) => {
+      if (/^\s*(\/\/|\*|\/\*)/.test(ligne)) return;
+      for (const r of code) {
+        r.re.lastIndex = 0;
+        const m = r.re.exec(ligne);
+        if (m) constats.push({ fichier: `${relative(projet, f)}:${i + 1}`, mot: m[0], raison: r.raison, extrait: ligne.trim().slice(0, 90) });
+      }
+    });
+    if (f.endsWith(".css")) continue;
+    for (const t of textesVisibles(source))
       for (const r of regles) {
         r.re.lastIndex = 0;
         const m = r.re.exec(t);
         if (m) constats.push({ fichier: relative(projet, f), mot: m[0], raison: r.raison, extrait: t.trim().slice(0, 90) });
       }
+  }
 
 if (args.includes("--json")) console.log(JSON.stringify(constats, null, 2));
 else if (!constats.length) console.log(`Ton : aucun interdit (${regles.length} règles, ${existsSync(fichierRegles) ? "ton.regles.json" : "règles par défaut"}).`);

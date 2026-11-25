@@ -38,4 +38,8 @@ Brancher ensuite `"lint:ton": "node .claude/skills/verifier-ton/scripts/verifier
   évite que `ton="clair"` passe pour du tutoiement (faux positif rencontré sur Solenna).
 - Angle mort : un texte fabriqué dans un gabarit `${…}` n'est pas vu. Un tiret cadratin glissé dans
   `` `${a} — ${b}` `` passe ; le chercher aussi avec `grep -rn "—" src`.
+- Une seconde passe lit le **code brut** ligne par ligne (`.tsx`, `.css`…) : `italic` ou `font-style: italic`
+  y est signalé (signal #47, retour R136). Motifs du projet sous la clé `"code"` de `ton.regles.json`, même
+  format que `"interdits"`.
+- Socle par défaut élargi : « → » accolé au texte et « A · B » joints par un point médian.
 - Bornes de mots écrites à la main (`(?<![\p{L}])`) : `\b` ne connaît pas les lettres accentuées.

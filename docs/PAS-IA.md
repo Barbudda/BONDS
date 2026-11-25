@@ -9,10 +9,10 @@
 - **[BLOQUANT]** : le projet ne peut pas être déclaré fini tant que le point échoue.
 - **[AVERTISSEMENT]** : signalé dans le rapport, n'empêche pas la livraison.
 - Outils cités : `scripts/audit.mjs` (partie déterministe : grep, README, commits, secrets et les
-  détecteurs numérotés des 45 signaux « vibecodé »), Impeccable `/audit` et `/critique` (skill
+  détecteurs numérotés des 48 signaux « vibecodé »), Impeccable `/audit` et `/critique` (skill
   `impeccable`), `playwright-cli` (captures et parcours), `chrome-devtools` (`lighthouse_audit`,
   trace perf, émulation), `hermes-humanizer` (réécriture du texte), `git log`.
-- « Signal n » renvoie à la table « Les 45 signaux « vibecodé » » plus bas. Le skill core
+- « Signal n » renvoie à la table « Les 48 signaux « vibecodé » » plus bas. Le skill core
   `signaux-vibecodes` la porte dans les projets, avec le pourquoi et les alternatives.
 - « Retour Rn » renvoie à `docs/RETOURS.md`, la mémoire de terrain : l'incident qui a fait
   naître le critère y est raconté, avec le projet et la date.
@@ -112,7 +112,7 @@ où chacun a correspondu à un défaut trouvé sur un site qu'on croyait propre 
 | BLOQUANT | Ce que la page promet existe : une capture, une démonstration ou une animation montre le produit réel, jamais une maquette présentée comme tel | relecture croisée page / produit |
 | AVERTISSEMENT | Un texte généré par le produit a été relu avec **plusieurs profils**, pas seulement celui de la démonstration (retour R53) | essai manuel du générateur |
 
-## Les 45 signaux « vibecodé »
+## Les 48 signaux « vibecodé »
 
 Source d'origine : reel « 30 reasons your site looks vibecoded » (aj.on.ai, 2026), adopté par Hugo
 comme référence.
@@ -179,6 +179,9 @@ partout. Détection : « audit.mjs n° X » désigne le détecteur du même num�
 | 43 | Huit valeurs d'espacement arbitraires différentes ou plus (`mt-[13px]`, `pb-[31px]`) | AVERTISSEMENT | `audit.mjs` n° 43, à partir de huit valeurs distinctes | l'échelle d'espacement du projet ; une valeur hors échelle se justifie, dix signifient qu'il n'y a plus d'échelle |
 | 44 | shadcn/ui laissé tel quel : rayons, ombres, couleurs et densité d'origine | AVERTISSEMENT | revue visuelle — **pas de détecteur** | retoucher au moins rayons, densité et couleur d'accent ; une bibliothèque non retouchée se reconnaît d'un coup d'œil |
 | 45 | Mode sombre à faible contraste : gris sur gris, texte secondaire illisible | AVERTISSEMENT | mesure sur le rendu — **pas de détecteur** | mesurer chaque paire texte/fond du thème sombre, pas seulement du thème clair |
+| 46 | Sur-titre décoratif en capitales espacées au-dessus d'un titre (« / LE SOUVENIR », « 01 / CRÉER ») | BLOQUANT | revue visuelle — **pas de détecteur** (retour R136, Solenna) | rien ; un libellé seulement s'il informe, en casse normale |
+| 47 | Italique d'accent, ou fin de titre passée en couleur | BLOQUANT | revue visuelle ; `verifier-ton` signale `italic` dans le code (retour R136) | un titre d'une seule voix ; la hiérarchie vient de la taille |
+| 48 | Phrase-formule d'affiche (punchline) qui sonne bien et n'apprend rien | AVERTISSEMENT | lecture humaine — **pas de détecteur** ; test : sonnerait-elle bien sur une affiche ? | dire ce qui se passe, ou rien |
 
 Bloquants de cette table : 1, 4, 7, 9, 12, 15, 31, 33, et 26-27 dès que le site collecte quoi que ce soit.
 

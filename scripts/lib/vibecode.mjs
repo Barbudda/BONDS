@@ -14,7 +14,7 @@ import { extname, join, relative, basename } from "node:path";
 import { existsSync, readdirSync } from "node:fs";
 
 export const CATEGORIE = "Signaux vibecodés";
-export const BLOQUANTS = new Set([1, 4, 7, 9, 12, 15, 26, 27, 31, 33]);
+export const BLOQUANTS = new Set([1, 4, 7, 9, 12, 15, 26, 27, 31, 33, 46, 47]);
 export const SIGNAUX = {
   1: "dégradé violent", 2: "icônes lucide", 3: "fond blanc pur", 4: "texte arc-en-ciel", 5: "ombres portées",
   6: "trois cartes en rang", 7: "emojis", 8: "verre liquide", 9: "tirets cadratins", 10: "Inter / Geist / Space Grotesk",
@@ -41,13 +41,19 @@ export const SIGNAUX = {
   43: "espacements arbitraires et incohérents",
   44: "shadcn/ui laissé par défaut",
   45: "mode sombre à faible contraste",
+  // 46 à 48 : relevés par Hugo sur Solenna le 2026-11-25 (« ça fait ultra IA »), après qu'un DESIGN.md
+  // les avait prescrits à six sessions à la fois. Revue humaine : un détecteur de capitales ou
+  // d'italique relèverait aussi les usages légitimes (nom de champ, titre d'œuvre).
+  46: "sur-titre décoratif en capitales au-dessus d'un titre",
+  47: "italique d'accent ou fin de titre en couleur",
+  48: "phrase-formule d'affiche",
 };
 /**
  * Signaux sans détecteur déterministe : ils restent à la revue visuelle et au skill
  * `signaux-vibecodes`. Déclarés ici pour que la table reste alignée sur docs/PAS-IA.md, et pour que
  * `npm run test-audit` ne les exige pas sur les fixtures.
  */
-export const MANUELS = new Set([31, 32, 36, 37, 38, 44, 45]);
+export const MANUELS = new Set([31, 32, 36, 37, 38, 44, 45, 46, 47, 48]);
 
 const MAX_PAR_SIGNAL = 10;
 const EXT_PROSE = new Set([".md", ".mdx", ".txt", ".html", ".htm"]);

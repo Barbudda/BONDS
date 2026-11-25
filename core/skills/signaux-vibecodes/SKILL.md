@@ -1,6 +1,6 @@
 ---
 name: signaux-vibecodes
-description: Les 45 signaux qui font dire « site vibecodé » (30 du reel aj.on.ai 2026, 4 relevés sur les projets, 4 de deux reels d'avant/après), chacun avec sa sévérité, la raison pour laquelle il sent l'IA et l'alternative concrète. À utiliser avant de designer une page (choisir palette, typographie et icônes hors défauts), pendant la revue d'une UI, et dans /bonds audit. Complète Impeccable et la checklist PAS-IA de BONDS.
+description: Les 48 signaux qui font dire « site vibecodé » (30 du reel aj.on.ai 2026, 4 relevés sur les projets, 4 de deux reels d'avant/après), chacun avec sa sévérité, la raison pour laquelle il sent l'IA et l'alternative concrète. À utiliser avant de designer une page (choisir palette, typographie et icônes hors défauts), pendant la revue d'une UI, et dans /bonds audit. Complète Impeccable et la checklist PAS-IA de BONDS.
 ---
 
 # Signaux « vibecodé »
@@ -8,13 +8,13 @@ description: Les 45 signaux qui font dire « site vibecodé » (30 du reel aj.on
 Un site « vibecodé » se reconnaît en une seconde. Pas parce qu'il est laid : parce qu'il empile les
 valeurs par défaut de tous les générateurs (starter Next, shadcn, Tailwind, lucide, Inter, dégradé
 violet, trois cartes). Chaque défaut pris seul est anodin ; leur accumulation signe l'IA. Ce skill
-liste les 45 signaux, avec deux niveaux.
+liste les 48 signaux, avec deux niveaux.
 
 Le point de départ est le reel « 30 reasons your site looks vibecoded » (aj.on.ai, 2026), retenu
 par Hugo. **Mais la liste n'est pas une copie de ce reel**, et le dire importe : relue image par
 image le 2026-11-11, elle s'en écarte d'un tiers dans les deux sens. Une douzaine de signaux d'ici
 ne viennent pas du reel mais des projets ; six des siens y sont entrés ce jour-là, sous les
-numéros 40 à 45. C'est une liste maison, née d'un reel et nourrie par ce qui a cassé ici.
+numéros 40 à 45 ; 46 à 48 viennent de Solenna (2026-11-25). C'est une liste maison, née d'un reel et nourrie par ce qui a cassé ici.
 
 - **BLOQUANT** : jamais dans un projet fini. `/bonds audit` refuse le verdict « fini » tant qu'il
   en reste un, sauf dérogation explicite d'Hugo consignée dans `bonds-lock.json`.
@@ -69,7 +69,7 @@ Choisis hors défauts et écris-le, sinon le défaut gagne à la première ligne
 4. Le rapport liste les BLOQUANT restants (1, 4, 7, 9, 12, 15, 26, 27) ; le verdict suit la
    checklist PAS-IA de BONDS (`docs/PAS-IA.md`).
 
-## Les 45 signaux
+## Les 48 signaux
 
 Numérotation du reel, reprise par les détecteurs de `scripts/audit.mjs`.
 
@@ -95,6 +95,9 @@ Numérotation du reel, reprise par les détecteurs de `scripts/audit.mjs`.
 | 7 | Emojis dans l'interface ou le README | BLOQUANT | tic de sortie de modèle ; aucune marque premium n'en met dans un bouton | aucun ; SVG cohérent ou rien |
 | 9 | Tirets cadratins (—) dans le texte d'interface, FR ou EN | BLOQUANT | signature d'écriture des modèles, en anglais comme en français | point, deux-points, virgule ; phrases plus courtes |
 | 15 | « Ce n'est pas X, c'est Y » / « it's not X, it's Y » | BLOQUANT | figure rhétorique favorite des modèles ; creuse | dire ce que c'est, directement, avec un fait |
+| 46 | Sur-titre décoratif en capitales espacées au-dessus d'un titre (« / LE SOUVENIR », « 01 / CRÉER », « FILM HOMMAGE · 48 HEURES ») | BLOQUANT | le gabarit de page générée par excellence : une étiquette au-dessus de chaque titre, qui ne dit rien de plus que lui | rien ; un libellé seulement s'il informe (nom de champ, état), en casse normale |
+| 47 | Italique d'accent, ou fin de titre passée en couleur (« Une vie, *racontée par ceux qui l'aiment.* ») | BLOQUANT | le mot accentué est le premier réflexe d'un modèle pour « faire éditorial » ; l'italique partout le signe | un titre d'une seule voix ; la hiérarchie vient de la taille et de la place |
+| 48 | Phrase-formule d'affiche (« Rien n'est monté sans votre accord. », « Marie-Claude, en cinq moments ») | AVERTISSEMENT | elle sonne bien et n'apprend rien ; les modèles en sèment une par section | dire ce qui se passe, simplement, ou ne rien dire |
 
 ### Mise en page
 

@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "genere_le": "2026-11-25T16:45:59.574Z",
-  "bondsCommit": "8275ce9dbd0cc8aa7d231346c0653f5cd759a732",
+  "genere_le": "2026-11-25T19:15:11.529Z",
+  "bondsCommit": "ddb80edfa51a0f0ca41166fc2028024e6ac72f6e",
   "compte": {
     "core": 314,
     "annexe": 811
@@ -7499,8 +7499,8 @@
       "tier": "core",
       "name": "signaux-vibecodes",
       "path": "core/skills/signaux-vibecodes",
-      "description": "Les 45 signaux qui font dire « site vibecodé » (30 du reel aj.on.ai 2026, 4 relevés sur les projets, 4 de deux reels d'avant/après), chacun avec sa sévérité, la raison pour laquelle il sent l'IA et l'alternative concrète. À utiliser avant de designer une page (choisir palette, typographie et icônes hors défauts), pendant la revue d'une UI, et dans /bonds audit. Complète Impeccable et la checklist PAS-IA de BONDS.",
-      "hash": "b9162c637245fc2df202c9844c1a8242a31ad1d4",
+      "description": "Les 48 signaux qui font dire « site vibecodé » (30 du reel aj.on.ai 2026, 4 relevés sur les projets, 4 de deux reels d'avant/après), chacun avec sa sévérité, la raison pour laquelle il sent l'IA et l'alternative concrète. À utiliser avant de designer une page (choisir palette, typographie et icônes hors défauts), pendant la revue d'une UI, et dans /bonds audit. Complète Impeccable et la checklist PAS-IA de BONDS.",
+      "hash": "3f397d590e4c2af9d447ef08ede4d69a394d0fbe",
       "tools": [],
       "source": "local",
       "sourceType": "local",
@@ -9159,7 +9159,7 @@
       "name": "verifier-ton",
       "path": "core/skills/verifier-ton",
       "description": "Vérifie mécaniquement les textes visibles d'un site React/Next contre les mots et tournures interdits par la charte du projet (vocabulaire de marque, tutoiement, emojis, tiret cadratin, « Découvrez », « ce n'est pas X, c'est Y »). Script Node sans dépendance, code de sortie 1 s'il reste un interdit. À utiliser avant chaque livraison d'un projet dont la charte fixe un ton, et dans le volet texte de /bonds audit, en complément de hermes-humanizer.",
-      "hash": "a0adda46e18ba63b93d330543c30b9f3977e7fa1",
+      "hash": "bc29cf088b895122c8e8c1d830c2e49ad26d0bf8",
       "tools": [],
       "source": "local",
       "sourceType": "local",

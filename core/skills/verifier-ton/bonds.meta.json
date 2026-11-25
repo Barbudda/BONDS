@@ -1,0 +1,15 @@
+{
+  "source": "local",
+  "sourceType": "local",
+  "licence": null,
+  "langue": "fr",
+  "statut": "vérifié",
+  "runtime": "node",
+  "plateformes": ["windows", "macos", "linux"],
+  "tags": ["texte", "pas-ia", "audit", "ton"],
+  "categories": ["base", "vitrine-premium", "app-premium", "saas-webapp"],
+  "resume_fr": "Script Node sans dépendance qui bloque (code 1) les mots et tournures interdits par la charte dans les textes visibles d'un site React/Next : socle pas-IA (emojis, cadratin, « Découvrez », « ce n'est pas X, c'est Y ») plus les règles du projet dans ton.regles.json.",
+  "importe_le": "2026-11-25",
+  "derniere_verif": "2026-11-25",
+  "note": "extrait de Solenna (scripts/verifier-ton.mjs), généralisé"
+}

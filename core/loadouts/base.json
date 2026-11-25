@@ -20,6 +20,7 @@
     "ecc-coding-standards",
     "token-economy",
     "hermes-humanizer",
+    "verifier-ton",
     "grill-me",
     "zero-slop",
     "clear-writing",
@@ -48,6 +49,7 @@
   "notes_fr": [
     "Loadout de repli : choisi quand la détection ne trouve ni front créatif ni backend/SaaS.",
     "hermes-humanizer est le passage obligé du volet « texte » de /bonds audit : tout texte visible y passe avant livraison.",
+    "verifier-ton complète hermes-humanizer par une barrière mécanique : les mots que la charte interdit (ton.regles.json) bloquent la livraison (retour R135).",
     "token-economy vient de Poliguide : CLAUDE.md terse et CODEMAP pour des sessions moins coûteuses.",
     "ponytail (DietrichGebert, MIT) : la plus petite modification qui marche ; ponytail-review et ponytail-audit pour les revues. ponytail-gain reste dans le core, hors socle.",
     "maillon (skill + MCP) : porte d’entrée vers Maillon, le moteur de workflows à part (ADR 0003). Sans MAILLON_HOME, le serveur MCP ne démarre pas et le skill le dit ; le reste du socle n’en dépend pas."

@@ -22,6 +22,7 @@
 | Portfolio Hugo | `vitrine-premium` | septembre à octobre 2026 | Next 16 App Router, React 19, Tailwind v4, GSAP et Lenis, Three.js, Vercel |
 | Terouva | `app-premium` | septembre à octobre 2026 | Monorepo Next 15 (site + app local-first), Tauri 2, extension MV3, Tailwind v4, Vercel |
 | RushPilot | `saas-webapp` | octobre 2026 | Next 16 App Router, Tailwind v4, Drizzle, Neon via Vercel, Resend, Vercel |
+| Solenna | `app-premium` | novembre 2026 | Next 16 App Router, Tailwind v4, démo sans base (localStorage), cinq agents en parallèle |
 
 ---
 
@@ -1175,3 +1176,40 @@ reprenant, le chef du pôle SEO a vu que rien n'était à corriger : Next sert l
 **Règle** : décoder les entités (numériques décimales et hexadécimales, `&amp;`, `&quot;`, `&lt;`,
 `&gt;`, `&nbsp;`) avant toute mesure de longueur ; c'est fait dans `parcourir.mjs`. Devant une
 alerte de longueur, mesurer une page à la main avant de réécrire un texte.
+
+## Solenna : un socle posé avant cinq agents en parallèle
+
+**R131. Poser le socle commun avant de lancer les agents, et leur donner des dossiers disjoints.** *(Solenna, 2026-11-25)*
+Cinq agents (accueil, organisateur, proche, scénario et film, photos) ont construit une démo complète en
+une demi-heure sans un seul conflit de fichier. Ce qui l'a permis : la session principale a d'abord écrit
+les jetons de la charte (`globals.css`), les primitives (`Bouton`, `Logo`, `Etape`), le modèle de données
+et le store de démo, un `CLAUDE.md` avec la table « route → dossier », puis lancé un seul serveur de dev
+partagé. Chaque brief disait « tu ne touches qu'à ces chemins ; si un helper manque, écris-le chez toi ».
+**Règle** : socle d'abord, une table route → dossier dans `CLAUDE.md`, un serveur unique que personne ne
+relance, fichiers partagés interdits en écriture aux agents. Opus pour les écrans de design lourd
+(accueil, lecteur), Sonnet pour les parcours, Sonnet en effort bas pour une tâche de collecte.
+
+**R132. Une démo en localStorage garde ses anciennes données : changer la clé quand la graine change.** *(Solenna, 2026-11-25)*
+La banque de photos provisoire a été remplacée par 21 vraies images ; les agents qui avaient déjà ouvert la
+démo voyaient toujours les carrés d'attente, parce que le store relisait la copie locale. Et le film ne
+comptait que 2 chapitres sur 5 : la graine n'utilisait que 10 des 21 photos, donc trois époques étaient vides.
+**Règle** : versionner la clé de stockage (`…-v2`) à chaque changement de graine, et vérifier que la graine
+remplit chaque branche que l'écran affiche (ici, une époque par chapitre) avant de juger l'écran.
+
+**R133. Une charte client prime sur le bloc du loadout : l'écrire au-dessus du bloc.** *(Solenna, 2026-11-25)*
+Le bloc `app-premium` exclut Inter par défaut et demande des jetons en oklch ; la charte de Solenna impose
+Inter et Spectral et donne ses couleurs en hex. Sans arbitrage écrit, chaque agent aurait tranché à sa façon.
+**Règle** : quand une charte existe, ajouter dans `CLAUDE.md`, hors du bloc `bonds:`, une section
+« Priorité des règles » qui dit ce qui prime, et le répéter dans `DESIGN.md`.
+
+**R134. Le panneau navigateur masqué rend des captures vides : passer par Playwright.** *(Solenna, 2026-11-25)*
+Le navigateur intégré de l'app renvoyait des captures presque blanches de la relecture ; `tabs_context`
+disait « pane hidden ». La page était saine (9 430 px de contenu lus en JavaScript).
+**Règle** : avant de conclure qu'un écran est cassé, vérifier que le panneau est visible ; sinon capturer
+avec le MCP Playwright, qui ne dépend pas de l'affichage.
+
+**R135. Le vérificateur de ton prend les noms de props pour du tutoiement.** *(Solenna, 2026-11-25)*
+La première version signalait `ton="clair"` et `${h.ton}` comme du tutoiement, et `©` comme un emoji.
+À l'inverse, un tiret cadratin glissé dans un gabarit `` `${a} — ${b}` `` passait inaperçu.
+**Règle** : skill `verifier-ton` (écarte les chaînes qui contiennent du code, exclut ©®™) ; compléter par
+`grep -rn "—" src` pour les gabarits.

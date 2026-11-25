@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "genere_le": "2026-11-16T15:05:09.041Z",
-  "bondsCommit": "944b70b305c52c43a07429dc399f5451bb573526",
+  "genere_le": "2026-11-25T16:45:59.574Z",
+  "bondsCommit": "8275ce9dbd0cc8aa7d231346c0653f5cd759a732",
   "compte": {
-    "core": 313,
+    "core": 314,
     "annexe": 811
   },
   "assets": [
@@ -9151,6 +9151,43 @@
       "importe_le": "2026-09-09",
       "derniere_verif": "2026-09-09",
       "note": "repris de ~/.second/skills/verification-before-completion ; utilisé dans 4 projets voisins"
+    },
+    {
+      "id": "skill:verifier-ton",
+      "type": "skill",
+      "tier": "core",
+      "name": "verifier-ton",
+      "path": "core/skills/verifier-ton",
+      "description": "Vérifie mécaniquement les textes visibles d'un site React/Next contre les mots et tournures interdits par la charte du projet (vocabulaire de marque, tutoiement, emojis, tiret cadratin, « Découvrez », « ce n'est pas X, c'est Y »). Script Node sans dépendance, code de sortie 1 s'il reste un interdit. À utiliser avant chaque livraison d'un projet dont la charte fixe un ton, et dans le volet texte de /bonds audit, en complément de hermes-humanizer.",
+      "hash": "a0adda46e18ba63b93d330543c30b9f3977e7fa1",
+      "tools": [],
+      "source": "local",
+      "sourceType": "local",
+      "licence": null,
+      "langue": "fr",
+      "statut": "vérifié",
+      "runtime": "node",
+      "plateformes": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "tags": [
+        "texte",
+        "pas-ia",
+        "audit",
+        "ton"
+      ],
+      "categories": [
+        "base",
+        "vitrine-premium",
+        "app-premium",
+        "saas-webapp"
+      ],
+      "resume_fr": "Script Node sans dépendance qui bloque (code 1) les mots et tournures interdits par la charte dans les textes visibles d'un site React/Next : socle pas-IA (emojis, cadratin, « Découvrez », « ce n'est pas X, c'est Y ») plus les règles du projet dans ton.regles.json.",
+      "importe_le": "2026-11-25",
+      "derniere_verif": "2026-11-25",
+      "note": "extrait de Solenna (scripts/verifier-ton.mjs), généralisé"
     },
     {
       "id": "skill:verre-liquide",

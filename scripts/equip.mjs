@@ -571,6 +571,29 @@ Garde-fous : la cible doit contenir ${PROJECT_MARKERS.join(", ")} ; écritures c
 
 // ── 9) Commande principale ──────────────────────────────────────────────────
 
+/**
+ * Rend le template du loadout et remplace le bloc balisé de CLAUDE.md (ou crée le fichier).
+ * `assets` = ceux du loadout seul : les pôles ont leur propre bloc. Renvoie la ligne de compte rendu.
+ */
+function blocClaude(proj, loadout, assets, { dryRun, date = null }) {
+  const tplFile = join(P.coreTemplates, loadout.template);
+  if (!isFile(tplFile)) return `Template introuvable : core/templates/${loadout.template} — CLAUDE.md non touché.`;
+  const par = (t) => assets.filter((a) => a.type === t);
+  const rendu = rendreTemplate(readText(tplFile), {
+    PROJECT_NAME: basename(proj), LOADOUT: loadout.id, DATE: (date ?? new Date().toISOString()).slice(0, 10),
+    SKILLS_LIST: rendreListe(par("skill")), AGENTS_LIST: rendreListe(par("agent")), MCP_LIST: rendreListe(par("mcp")),
+    ...varsProjet(proj),
+  });
+  const claudeMd = dansProjet(proj, join(proj, "CLAUDE.md"));
+  const existant = isFile(claudeMd) ? readText(claudeMd) : null;
+  const nouveau = fusionnerClaudeMd(existant, rendu);
+  if (existant === nouveau) return "CLAUDE.md : bloc BONDS inchangé.";
+  if (!dryRun) writeText(claudeMd, nouveau);
+  const pre = dryRun ? "[dry-run] " : "";
+  return existant == null ? `${pre}CLAUDE.md créé depuis ${loadout.template}.`
+    : `${pre}CLAUDE.md : bloc ${BLOC_DEBUT} … ${BLOC_FIN} ${existant.includes(BLOC_DEBUT) ? "remplacé" : "ajouté en fin de fichier"}.`;
+}
+
 async function modeUpdate(proj, args) {
   const lockFile = join(proj, "bonds-lock.json");
   if (!isFile(lockFile)) throw new Error(`Aucun bonds-lock.json dans ${proj} : lancez d'abord equip sans --update.`);
@@ -582,6 +605,7 @@ async function modeUpdate(proj, args) {
   const { parId } = lireManifeste();
   const catalogue = lireCatalogue();
   const plan = planifier(loadout, parId, catalogue);
+  const assetsLoadout = [...plan.assets]; // avant fusion des pôles : ils ont leur propre bloc CLAUDE.md
   // Les pôles installés font partie de ce que le projet veut : sans eux, leurs assets passeraient
   // pour « hors loadout » et ne seraient jamais mis à jour.
   const polesDispo = loadPoles();
@@ -619,8 +643,16 @@ async function modeUpdate(proj, args) {
   if (horsLoadout.length) liste("Présents dans le lock mais hors loadout actuel (non touchés)", horsLoadout);
 
   const aFaire = [...modifies, ...nouveaux];
-  if (!aFaire.length) { log.ok("Rien à mettre à jour : le projet est aligné sur BONDS."); return 0; }
-  if (!args.force || args["dry-run"]) {
+  // Le bloc CLAUDE.md suit le template du loadout : un template modifié dans BONDS doit arriver ici
+  // aussi. Date d'équipement reprise du lock, pour ne pas la réécrire à chaque mise à jour.
+  const ecrire = !!args.force && !args["dry-run"];
+  const ligneClaude = blocClaude(proj, loadout, assetsLoadout, { dryRun: !ecrire, date: ancien.equipeLe });
+  console.log(`  ${ligneClaude}`);
+  if (!aFaire.length) {
+    log.ok(ecrire || ligneClaude.includes("inchangé") ? "Assets alignés sur BONDS." : "Assets alignés sur BONDS ; --update --force régénère le bloc CLAUDE.md.");
+    return 0;
+  }
+  if (!ecrire) {
     console.log(`\n  ${aFaire.length} changement(s) à appliquer : relancez avec --update --force pour écrire (dry-run : rien n'a été modifié).`);
     return 0;
   }
@@ -719,27 +751,7 @@ async function main() {
   const res = installer(proj, plan.assets, { force: !!args.force, dryRun });
 
   // CLAUDE.md
-  const tplFile = join(P.coreTemplates, loadout.template);
-  const extras = [];
-  if (!isFile(tplFile)) {
-    extras.push(`Template introuvable : core/templates/${loadout.template} — CLAUDE.md non touché.`);
-  } else {
-    const par = (t) => plan.assets.filter((a) => a.type === t);
-    const rendu = rendreTemplate(readText(tplFile), {
-      PROJECT_NAME: profile.name, LOADOUT: loadout.id, DATE: new Date().toISOString().slice(0, 10),
-      SKILLS_LIST: rendreListe(par("skill")), AGENTS_LIST: rendreListe(par("agent")), MCP_LIST: rendreListe(par("mcp")),
-      ...varsProjet(proj),
-    });
-    const claudeMd = dansProjet(proj, join(proj, "CLAUDE.md"));
-    const existant = isFile(claudeMd) ? readText(claudeMd) : null;
-    const nouveau = fusionnerClaudeMd(existant, rendu);
-    if (existant === nouveau) extras.push("CLAUDE.md : bloc BONDS inchangé.");
-    else {
-      if (!dryRun) writeText(claudeMd, nouveau);
-      extras.push(existant == null ? `${dryRun ? "[dry-run] " : ""}CLAUDE.md créé depuis ${loadout.template}.`
-        : `${dryRun ? "[dry-run] " : ""}CLAUDE.md : bloc ${BLOC_DEBUT} … ${BLOC_FIN} ${existant.includes(BLOC_DEBUT) ? "remplacé" : "ajouté en fin de fichier"}.`);
-    }
-  }
+  const extras = [blocClaude(proj, loadout, plan.assets, { dryRun })];
 
   // Lock
   const lockFile = join(proj, "bonds-lock.json");

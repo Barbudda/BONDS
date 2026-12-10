@@ -50,10 +50,16 @@ function commitCourant() {
   return r.status === 0 ? r.stdout.trim() : null;
 }
 
-function commitsDepuis(sha) {
+// Un appel git coûte ~100 ms sous Windows : on garde le résultat tant que HEAD ne bouge pas.
+const retards = new Map();
+function commitsDepuis(sha, head) {
   if (!sha) return null;
+  const cle = `${sha}..${head}`;
+  if (retards.has(cle)) return retards.get(cle);
   const r = spawnSync("git", ["-C", P.root, "rev-list", "--count", `${sha}..HEAD`], { encoding: "utf8" });
-  return r.status === 0 ? Number(r.stdout.trim()) : null;
+  const n = r.status === 0 ? Number(r.stdout.trim()) : null;
+  retards.set(cle, n);
+  return n;
 }
 
 // ── Loadouts et pôles résolus, avec leur plan d'installation ──
@@ -162,18 +168,20 @@ function lireLock(dossier) {
 }
 
 /** Compare un lock au manifeste et aux loadouts, comme `equip --update`. */
-function comparer(lock) {
+function comparer(lock, loadouts = loadLoadouts(), plans = new Map()) {
   const m = manifeste();
   const cat = catalogue().mcpServers ?? {};
-  const loadouts = loadLoadouts();
+  // Plusieurs projets partagent le même loadout : son plan est calculé une fois par passage.
+  const planMemo = (cle, f) => (plans.has(cle) ? plans.get(cle) : (plans.set(cle, f()), plans.get(cle)));
   if (!loadouts[lock.loadout]) {
     return { erreur: `loadout « ${lock.loadout} » introuvable dans core/loadouts/`, modifies: [], nouveaux: [], retires: [], horsLoadout: [], aJour: 0 };
   }
-  const plan = planDe(resolveLoadout(lock.loadout, loadouts));
-  const polesDispo = loadPoles();
+  const base = planMemo(`l:${lock.loadout}`, () => planDe(resolveLoadout(lock.loadout, loadouts)));
+  const plan = { ...base, assets: [...base.assets] };
+  const polesDispo = planMemo("poles", () => loadPoles());
   for (const idPole of Object.keys(lock.poles ?? {})) {
     if (!polesDispo[idPole]) continue;
-    const pp = planDe(resolvePole(idPole, polesDispo));
+    const pp = planMemo(`p:${idPole}`, () => planDe(resolvePole(idPole, polesDispo)));
     const deja = new Set(plan.assets.map((a) => a.id));
     plan.assets.push(...pp.assets.filter((a) => !deja.has(a.id)));
   }
@@ -205,6 +213,7 @@ export function projets({ frais = false } = {}) {
   try { noms = readdirSync(racine, { withFileTypes: true }).filter((d) => d.isDirectory()).map((d) => d.name); } catch { /* Bureau absent */ }
   const head = commitCourant();
   const loadouts = loadLoadouts();
+  const plans = new Map();
   const out = [];
   for (const nom of noms.sort((a, b) => a.localeCompare(b, "fr"))) {
     const chemin = join(racine, nom);
@@ -214,11 +223,11 @@ export function projets({ frais = false } = {}) {
     const p = { nom, chemin: posix(chemin), equipe: !!lock && !lock.illisible };
     if (lock?.illisible) p.erreur = "bonds-lock.json illisible";
     if (p.equipe) {
-      const c = comparer(lock);
+      const c = comparer(lock, loadouts, plans);
       Object.assign(p, {
         loadout: lock.loadout, poles: Object.keys(lock.poles ?? {}),
         equipeLe: lock.equipeLe ?? null, misAJourLe: lock.misAJourLe ?? null,
-        bondsCommit: lock.bondsCommit ?? null, retardCommits: lock.bondsCommit && lock.bondsCommit !== head ? commitsDepuis(lock.bondsCommit) : 0,
+        bondsCommit: lock.bondsCommit ?? null, retardCommits: lock.bondsCommit && lock.bondsCommit !== head ? commitsDepuis(lock.bondsCommit, head) : 0,
         nbAssets: Object.keys(lock.assets ?? {}).length, derogations: lock.derogations ?? [],
         ecart: c,
         etat: c.erreur ? "erreur" : c.modifies.length || c.nouveaux.length ? "en-retard" : "a-jour",

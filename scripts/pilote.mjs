@@ -13,6 +13,7 @@ import { P } from "./lib/paths.mjs";
 import { parseArgs } from "./lib/log.mjs";
 import { readText } from "./lib/fs.mjs";
 import * as F from "./lib/pilote.mjs";
+import { preparerVault } from "./lib/vault.mjs";
 
 const a = parseArgs();
 // parseArgs prend la valeur qui suit un drapeau : « --dry-run <id> » mangerait l'identifiant.
@@ -74,6 +75,10 @@ try {
       const r = F.deposer(d.chemin, { titre: d.type === "nouveau" ? "Lancement du projet" : "Mission", texte: d.intention, source: `galaxie BONDS, mission ${d.id}` }, { dryRun });
       console.log(`${dryRun ? "[dry-run] " : ""}${r.ajoute ? "Mission déposée" : "Mission déjà déposée"} : ${r.fichier}`);
     }
+    // Le dossier du vault, pour que la session tienne sa passation dès le premier chantier.
+    const v = preparerVault(d.projet, d.chemin, { dryRun });
+    if (v.vaultAbsent) console.log("Vault Obsidian introuvable : passation sans vault.");
+    else console.log(v.crees.length ? `${dryRun ? "[dry-run] " : ""}Vault ${v.chemin} : ${v.crees.join(", ")}` : `Vault déjà prêt : ${v.chemin}`);
     if (!dryRun) F.marquer(d.id, "preparee");
   } else if (cmd === "marquer") {
     const [, , statut] = a._;

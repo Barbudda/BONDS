@@ -23,7 +23,8 @@
     "interface": "node interface/serveur.mjs",
     "pilote": "node scripts/pilote.mjs",
     "surveiller-sites": "node scripts/surveiller-sites.mjs",
-    "journal-projets": "node scripts/journal-projets.mjs"
+    "journal-projets": "node scripts/journal-projets.mjs",
+    "vault": "node scripts/vault.mjs"
   },
   "dependencies": {
     "fast-xml-parser": "^5.2.5",

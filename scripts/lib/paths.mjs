@@ -80,6 +80,8 @@ export const P = {
     hubResources: join(HOME, ".second", "resources"),
   },
   desktop: DESKTOP,
+  /** Vault Obsidian d'Hugo : la passation entre sessions de chaque projet (BONDS_VAULT surchargeable). */
+  vault: process.env.BONDS_VAULT ? resolve(process.env.BONDS_VAULT) : join(DESKTOP, "ObidianVault"),
 };
 
 /** Nom du sidecar de métadonnées d'un skill (dans son dossier). */

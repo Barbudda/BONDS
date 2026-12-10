@@ -13,6 +13,7 @@ import { join } from "node:path";
 import { randomBytes } from "node:crypto";
 import { P } from "./paths.mjs";
 import { readJson, writeJson, readText, writeText } from "./fs.mjs";
+import { dossierVault } from "./vault.mjs";
 
 export const BOITE = join(".claude", "a-faire.md");
 export const SITE = join(".claude", "site.json");
@@ -120,6 +121,7 @@ export function prompt(d) {
     .replace(/^<!--[\s\S]*?-->\n*/, "")
     .replaceAll("{{PROJET}}", d.projet)
     .replaceAll("{{CHEMIN}}", d.chemin)
+    .replaceAll("{{VAULT}}", dossierVault(d.projet)?.chemin ?? "(vault Obsidian introuvable)")
     .replaceAll("{{INTENTION}}", d.intention.split("\n").map((l) => `> ${l}`).join("\n"))
     .replaceAll("{{EQUIPEMENT}}", equipe
       ? "Le projet est équipé par BONDS : CLAUDE.md et `.claude/` sont à jour de son loadout."

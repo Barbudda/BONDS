@@ -22,6 +22,7 @@ import { P } from "./lib/paths.mjs";
 import { readJson, writeJson, readText, writeText, listFiles, listDirs, isFile, ensureDir, SKIP_DIRS } from "./lib/fs.mjs";
 import { sha1, hashFile } from "./lib/hash.mjs";
 import { log, parseArgs } from "./lib/log.mjs";
+import { dossierVault } from "./lib/vault.mjs";
 
 const PROJECT_MARKERS = [".git", "package.json", "Cargo.toml", "pyproject.toml", "go.mod"];
 const AGENTS_CAP = 5;
@@ -316,8 +317,11 @@ const ligneListe = (a) => `- ${a.name} — ${a.resume_fr || a.description || "(s
 const rendreListe = (assets) => (assets.length ? assets.map(ligneListe).join("\n") : "- (aucun)");
 
 export function rendreTemplate(text, ctx) {
-  return text.replace(/\{\{(PROJECT_NAME|LOADOUT|DATE|SKILLS_LIST|AGENTS_LIST|MCP_LIST)\}\}/g, (_, k) => ctx[k] ?? "");
+  return text.replace(/\{\{(PROJECT_NAME|LOADOUT|DATE|SKILLS_LIST|AGENTS_LIST|MCP_LIST|VAULT|BONDS)\}\}/g, (_, k) => ctx[k] ?? "");
 }
+
+/** Variables communes à tous les templates : dossier du projet dans le vault (passation), racine de BONDS. */
+const varsProjet = (proj) => ({ VAULT: dossierVault(basename(proj))?.chemin ?? "(vault Obsidian introuvable)", BONDS: P.root });
 
 function extraireBloc(text) {
   const i = text.indexOf(BLOC_DEBUT);
@@ -656,6 +660,7 @@ async function modePole(proj, idPole, args) {
     const rendu = rendreTemplate(readText(tplFile), {
       PROJECT_NAME: basename(proj), LOADOUT: idPole, DATE: new Date().toISOString().slice(0, 10),
       SKILLS_LIST: rendreListe(par("skill")), AGENTS_LIST: rendreListe(par("agent")), MCP_LIST: rendreListe(par("mcp")),
+      ...varsProjet(proj),
     });
     const [debut, fin] = marqueursPole(idPole);
     const claudeMd = dansProjet(proj, join(proj, "CLAUDE.md"));
@@ -723,6 +728,7 @@ async function main() {
     const rendu = rendreTemplate(readText(tplFile), {
       PROJECT_NAME: profile.name, LOADOUT: loadout.id, DATE: new Date().toISOString().slice(0, 10),
       SKILLS_LIST: rendreListe(par("skill")), AGENTS_LIST: rendreListe(par("agent")), MCP_LIST: rendreListe(par("mcp")),
+      ...varsProjet(proj),
     });
     const claudeMd = dansProjet(proj, join(proj, "CLAUDE.md"));
     const existant = isFile(claudeMd) ? readText(claudeMd) : null;

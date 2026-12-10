@@ -186,7 +186,8 @@ qui ouvres les sessions, mais seulement après l'accord d'Hugo dans le chat.
    coup ou une par une, au choix d'Hugo). Une mission refusée : `pilote.mjs marquer <id> annulee`.
 3. Sur un oui, pour chaque mission retenue, dans l'ordre :
    - `pilote.mjs preparer <id> --dry-run`, puis `pilote.mjs preparer <id>` : crée le dossier d'un
-     nouveau projet sur le Bureau et dépose la mission dans `<projet>/.claude/a-faire.md` ;
+     nouveau projet sur le Bureau, dépose la mission dans `<projet>/.claude/a-faire.md` et prépare
+     le dossier du projet dans le vault Obsidian (passation entre sessions, `scripts/vault.mjs`) ;
    - `pilote.mjs prompt <id>` : le prompt de départ (`core/templates/PROMPT.mission.md` ou
      `PROMPT.lancement.md`) ;
    - ouvre une session de Claude Code **dans le dossier du projet** avec ce prompt tel quel (outil de

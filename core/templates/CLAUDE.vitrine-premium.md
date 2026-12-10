@@ -12,6 +12,21 @@ Viser le niveau primé (Awwwards, FWA) **tout en** tenant la barre perf et acces
 **Jamais un rendu standard si une amélioration ambitieuse est possible** : quand deux solutions
 tiennent, prends la moins attendue mais défendable, justifie-la en une phrase, exécute.
 
+## Passation entre sessions : le vault Obsidian
+
+Économie de tokens : `/clear` entre deux gros chantiers ; la mémoire passe par le vault, pas par
+l'historique. Dossier du projet : `{{VAULT}}`.
+
+- **En ouvrant une session (ou après un /clear)** : lis la note « État & Roadmap » (la passation),
+  puis l'Index ; « Architecture » et « Build, run & pièges » seulement si la tâche y touche.
+- **Fin d'un gros chantier** : dis « c'est fini » et la prochaine tâche, mets à jour « État &
+  Roadmap » (état, non commité, prochaine tâche), ajoute 5 lignes au plus dans « Journal des
+  sessions », puis Hugo fait `/clear`. Au-delà de ~250k de contexte : même passation, nouvelle session.
+- Une architecture ou un piège qui change se note dans sa note ; aucune autre note n'est touchée.
+  Format : `_Charte des notes.md` du vault (frontmatter complet, `maj` du jour).
+- Le vault dit où **toi** tu en es ; `.claude/a-faire.md` reçoit ce qui arrive de l'extérieur.
+  Dossier ou note manquante : `node "{{BONDS}}/scripts/vault.mjs" "<dossier du projet>"`.
+
 ## Boîte aux lettres : `.claude/a-faire.md`
 
 **En début de session, lis `.claude/a-faire.md` s'il existe.** BONDS et Maillon y déposent ce

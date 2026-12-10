@@ -28,6 +28,14 @@
    bougé). Les workflows qui les planifient vivent chez Maillon (`exemples/bonds/surveillance-sites.json`,
    `journal-projets.json`, générés par `generer.mjs`), lancés par le nœud `maillon.script`.
 
+5. **Passation par le vault (2026-12-10)** : `/clear` entre deux gros chantiers pour économiser les
+   tokens ; la mémoire d'un projet vit dans `ObidianVault/<projet>/` (`P.vault`). `scripts/vault.mjs`
+   retrouve son dossier (accents et tirets ignorés) et crée les notes dont le rôle manque (Index,
+   Architecture, État & Roadmap, Build, run & pièges, Journal), au format de la charte du vault, sans
+   jamais écraser. `equip` écrit son chemin dans le bloc CLAUDE.md (`{{VAULT}}`), `pilote preparer`
+   le prépare, et les prompts de départ ouvrent et ferment chaque chantier sur « État & Roadmap ».
+   Le vault dit où en est la session ; `.claude/a-faire.md` reçoit ce qui vient de l'extérieur.
+
 ## Conséquences
 
 - Les écritures restent dans le périmètre d'`equip` : `.claude/` du projet, plus le dossier d'un

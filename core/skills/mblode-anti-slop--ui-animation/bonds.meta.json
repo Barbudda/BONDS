@@ -14,5 +14,5 @@
   "resume_fr": "Vingt-huit skills contre le rendu généré : interface, typographie, SEO, design, pull requests, publications, écriture.",
   "importe_le": "2026-11-03",
   "derniere_verif": null,
-  "note": "cœur de métier, markdown ou npx, licence claire (choix d'Hugo du 2026-11-03)"
+  "note": "cœur de métier, markdown ou npx, licence claire (choix d'Hugo du 2026-11-03) Tri du 2026-12-10 : la branche « mesurer une animation depuis une vidéo » ne tourne pas ici (scripts/extract_frames.py demande ffmpeg via brew, track_motion.py et fit_curves.py demandent opencv-python, numpy, scipy par pip). Le reste du skill est du markdown et reste utilisable ; mesurer à l'œil."
 }

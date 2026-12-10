@@ -14,5 +14,5 @@
   "resume_fr": "Vingt-huit skills contre le rendu généré : interface, typographie, SEO, design, pull requests, publications, écriture.",
   "importe_le": "2026-11-03",
   "derniere_verif": null,
-  "note": "cœur de métier, markdown ou npx, licence claire (choix d'Hugo du 2026-11-03)"
+  "note": "cœur de métier, markdown ou npx, licence claire (choix d'Hugo du 2026-11-03) Tri du 2026-12-10 : scripts/prompt-panel.py appelle une API IA avec une clé, contraire à la règle « abonnement, pas de clé » ; ne pas le lancer. Le reste du skill reste utilisable."
 }

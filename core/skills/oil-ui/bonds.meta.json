@@ -14,5 +14,5 @@
   "resume_fr": "Exploration de design d'interface : plusieurs directions comparées côte à côte, puis retouche sur capture d'écran.",
   "importe_le": "2026-11-03",
   "derniere_verif": null,
-  "note": "cœur de métier, markdown ou npx, licence claire (choix d'Hugo du 2026-11-03)"
+  "note": "cœur de métier, markdown ou npx, licence claire (choix d'Hugo du 2026-11-03) Tri du 2026-12-10 : scripts/measure_reference.py importe des paquets Python hors stdlib et ne tourne pas ici ; le reste du skill reste utilisable."
 }
